@@ -220,7 +220,13 @@
           "titular": "Sarmiento se quejó y Vecchio ofreció revancha",
           "texto": "Sarmiento reclamó por **la diferencia de peso**. Vecchio dijo que ganó **los tres rounds** y le ofreció una **revancha** en un peso más parejo."
         }
-      ]
+      ],
+      "angulo": {
+        "pregunta": "¿Quién ganó para vos: Vecchio o Sarmiento?",
+        "datoLocal": "Un clásico rosarino fuera de la cancha: el ex-Central le ganó al ex-Newell's.",
+        "ideaNota": "Preguntarles a hinchas de los dos clubes si quieren ver la revancha."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-19-tevez-despedida",
@@ -255,7 +261,13 @@
           "titular": "Asado y picado en Fuerte Apache",
           "texto": "Tevez dijo que quería llevar a las figuras a **Fuerte Apache**, para que vean de dónde salió. El partido despedida es el **domingo 20** en **La Bombonera**."
         }
-      ]
+      ],
+      "angulo": {
+        "pregunta": "¿A qué figura de la lista te gustaría ver en la cancha?",
+        "datoLocal": "El rosarino Messi está entre los invitados al partido del domingo 20 en La Bombonera.",
+        "ideaNota": "Juntar a hinchas rosarinos que van a viajar a ver la despedida."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-18-paro-bancario",
@@ -285,7 +297,13 @@
           "texto": "Apunta a la **pérdida de poder adquisitivo**, despidos y cierre de empresas, y critica la **reforma laboral**. Habrá **asambleas** en las sucursales."
         }
       ],
-      "tanda": "2026-12-18-2213"
+      "tanda": "2026-12-18-2213",
+      "angulo": {
+        "pregunta": "¿Tenés que hacer trámites en el banco el lunes 21?",
+        "datoLocal": "Las sucursales de Rosario cortan la atención las últimas cuatro horas; el horario lo fija cada seccional.",
+        "ideaNota": "Consultar a la seccional Rosario de La Bancaria a qué hora cierran y avisar a la audiencia."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-18-lla-concejo",
@@ -315,7 +333,13 @@
           "texto": "El bloque quiere habilitar **apps de motos**, **eliminar la tasa vial** y obligar al Ejecutivo a publicar **cuánto cuesta la política** a los vecinos."
         }
       ],
-      "tanda": "2026-12-18-2213"
+      "tanda": "2026-12-18-2213",
+      "angulo": {
+        "pregunta": "¿Usás Uber o Didi en Rosario? ¿Cambió algo para vos?",
+        "datoLocal": "Rige en Rosario: apps de viaje habilitadas, cuidacoches prohibidos y TGI con tope en la inflación.",
+        "ideaNota": "Preguntar a vecinos en el centro si notan menos cuidacoches."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-18-aceiteros-bono",
@@ -345,7 +369,13 @@
           "texto": "La negociación salarial pasó a **cuarto intermedio** y se retoma **la semana próxima**. La federación reclama un **salario mínimo vital y móvil** según la Constitución."
         }
       ],
-      "tanda": "2026-12-18-2213"
+      "tanda": "2026-12-18-2213",
+      "angulo": {
+        "pregunta": "¿En tu trabajo hay bono de fin de año?",
+        "datoLocal": "El sindicato de San Lorenzo, en el cordón industrial del Gran Rosario, es parte del acuerdo.",
+        "ideaNota": "Hablar con trabajadores aceiteros del cordón sobre el bono y la paritaria."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-18-presupuesto-santa-fe",
@@ -375,7 +405,13 @@
           "texto": "Sigue la alícuota de **Ingresos Brutos del 2,5%** para comercio y servicios, con tope de facturación de **$400 millones**, y quien arranque en 2027 queda **exento por tres períodos**."
         }
       ],
-      "tanda": "2026-12-18-2213"
+      "tanda": "2026-12-18-2213",
+      "angulo": {
+        "pregunta": "¿Qué obra te gustaría que se haga en tu barrio en 2027?",
+        "datoLocal": "Ingresos Brutos sigue en 2,5% para comercio y servicios, y quien abra un negocio en 2027 queda exento por tres períodos.",
+        "ideaNota": "Preguntar a comerciantes de Rosario cómo les pega el nuevo esquema."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-18-empresas-empleos",
@@ -405,7 +441,13 @@
           "texto": "La **industria manufacturera** perdió **119.791 trabajadores**. Casi todos los empleadores que cerraron (**99,7%**) tenían hasta 500 empleados."
         }
       ],
-      "tanda": "2026-12-18-2213"
+      "tanda": "2026-12-18-2213",
+      "angulo": {
+        "pregunta": "¿Conocés a alguien que perdió el trabajo este año?",
+        "datoLocal": "La industria manufacturera fue la más golpeada, un sector con mucho peso en Rosario y el cordón.",
+        "ideaNota": "Contar el caso de una pyme rosarina que cerró o achicó personal."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-18-cristina-tobillera",
@@ -440,7 +482,13 @@
           "texto": "El fallo destaca que lleva **un año y medio sin incumplimientos** y tiene **custodia permanente** de la Federal. El fiscal Villar había pedido **rechazar** el planteo."
         }
       ],
-      "tanda": "2026-12-18-2213"
+      "tanda": "2026-12-18-2213",
+      "angulo": {
+        "pregunta": "¿Estás de acuerdo con el fallo?",
+        "datoLocal": "Fallo de la Sala IV de Casación con un voto en disidencia; no hay impacto local directo en la nota.",
+        "ideaNota": "Explicar en un video corto qué cambia en su prisión domiciliaria."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-18-mallo-nacional",
@@ -475,7 +523,13 @@
           "texto": "Fue **titular solo dos veces** en el Clausura y **cinco** en el Apertura. Fue clave en las **Copas de la Liga 2023 y 2024**. Decidirá según la oferta y su deseo."
         }
       ],
-      "tanda": "2026-12-18-2213"
+      "tanda": "2026-12-18-2213",
+      "angulo": {
+        "pregunta": "¿Mallo tiene que quedarse en Central?",
+        "datoLocal": "Tiene contrato con Central hasta diciembre de 2027 y fue clave en las Copas de la Liga 2023 y 2024.",
+        "ideaNota": "Repasar con hinchas canallas sus goles y partidos clave."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-18-milei-rosemblat",
@@ -505,7 +559,13 @@
           "texto": "El Presidente aceptó **en X** y su equipo lo contactará **cuando vuelva de Estados Unidos**. Rosemblat se enteró **al aire** y lo celebró."
         }
       ],
-      "tanda": "2026-12-18-2213"
+      "tanda": "2026-12-18-2213",
+      "angulo": {
+        "pregunta": "¿Qué le preguntarías a Milei en esa entrevista?",
+        "datoLocal": "Todavía no hay fecha: el equipo del Presidente lo contactará cuando vuelva de Estados Unidos.",
+        "ideaNota": "Salir a la calle a juntar preguntas de rosarinos para el Presidente."
+      },
+      "primicia": false
     }
   ]
 }
