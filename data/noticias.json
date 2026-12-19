@@ -22,30 +22,64 @@
       "media": [
         {
           "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg/1280px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Bryan Berlin / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "The White House / Dominio público",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Rodrigo_de_Paul_-_240422_192702_%28cropped%29.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Barcex / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
           "src": "https://www.lanacion.com.ar/resizer/v2/llego-el-dia-se-casan-tini-stoessel-y-rodrigo-de-YH7JC6MXHVDAJG4Q6IQ7LCUIGE.png?auth=d9918b73e5611036596c428db908c1c939ed22cb3f32290dad30d0ee4bca3531&width=1200&height=675&quality=70&smart=true",
           "fuente": "La Nación",
-          "credito": "Instagram @tinistoessel"
+          "credito": "Instagram @tinistoessel",
+          "licencia": "medio",
+          "relacion": "protagonista"
         },
         {
           "kind": "image",
           "src": "https://media.a24.com/p/e3db24a46c10e7b31c5f2d8330e51fc0/adjuntos/296/imagenes/009/865/0009865725/1200x0/smart/ig-tini-stoessel-y-rodrigo-paul-el-dia-su-boda.jpg",
-          "fuente": "A24"
+          "fuente": "A24",
+          "licencia": "medio",
+          "relacion": "protagonista"
         },
         {
           "kind": "image",
           "src": "https://media.a24.com/p/25d1b625c051f4b3181366665b280fbd/adjuntos/296/imagenes/009/865/0009865726/1200x0/smart/castillo-medieval-la-boda-tini-stoessel-y-rodrigo-paul.jpg",
-          "fuente": "A24"
+          "fuente": "A24",
+          "licencia": "medio",
+          "relacion": "protagonista"
         },
         {
           "kind": "image",
           "src": "https://www.lanacion.com.ar/resizer/v2/lionel-messi-dira-presente-en-el-casamiento-de-IUN6N2TKKNBYLHZZ37C5UCDFRM.JPG?auth=7ddfaa1f27eb55313946cb274521b307654819de28b2a7ad566d646ebabffbbe&width=420&height=280&quality=70&smart=true",
           "fuente": "La Nación",
-          "credito": "Aníbal Greco / La Nación"
+          "credito": "Aníbal Greco / La Nación",
+          "licencia": "medio",
+          "relacion": "protagonista"
         },
         {
           "kind": "image",
           "src": "https://uscdn.eltribunodejujuy.com/122026/1797681577068.jpg?&cw=1200&ch=630",
-          "fuente": "El Tribuno de Jujuy"
+          "fuente": "El Tribuno de Jujuy",
+          "licencia": "medio",
+          "relacion": "protagonista"
         }
       ],
       "carrusel": [
@@ -81,23 +115,55 @@
       "media": [
         {
           "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Leo_Ponzio_2016.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Agencia de Noticias ANDES / CC BY-SA 2.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Argentina_national_football_team_-_2_-_2022_%28%C3%81ngel_Correa%29.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Argentina.gob.ar / CC BY 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Emelec_0_River_1_%28Leonardo_Ponzio%29.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Agencia ANDES / CC BY-SA 2.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
           "src": "https://media.lacapital.com.ar/p/8e035af5f002336fb4cf154811bfbb2d/adjuntos/203/imagenes/103/169/0103169865/1200x675/smart/belgrano-river-1.jpg",
-          "fuente": "La Capital"
+          "fuente": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
         },
         {
           "kind": "image",
           "src": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760499_1296x729_16%2D9.png",
-          "fuente": "ESPN"
+          "fuente": "ESPN",
+          "licencia": "medio",
+          "relacion": "hecho"
         },
         {
           "kind": "image",
           "src": "https://a.espncdn.com/combiner/i?img=/photo/2026/1218/r1761517_800x800_1-1.jpg",
-          "fuente": "ESPN"
+          "fuente": "ESPN",
+          "licencia": "medio",
+          "relacion": "hecho"
         },
         {
           "kind": "image",
           "src": "https://media.lacapital.com.ar/p/08cfa8059bd6aadec7455ccd7cdf97ba/adjuntos/203/imagenes/103/172/0103172771/fotos.jpg?2026-05-24-15-45-00",
-          "fuente": "La Capital"
+          "fuente": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
         }
       ],
       "carrusel": [

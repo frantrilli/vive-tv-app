@@ -75,6 +75,7 @@ Fotos
   - Anuncios de la Muni, la Provincia o los clubes: la foto de su comunicado (`oficial`).
 - Usá la URL directa de `upload.wikimedia.org` (si es muy grande, la versión `/thumb/.../1280px-...`). En `credito` va autor y licencia tal como figuran en la página del archivo.
 - Si de verdad no hay ninguna foto libre u oficial que sirva, decilo en el mensaje del commit.
+- Wikimedia limita las consultas: usá su API (`https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=<tema>&gsrnamespace=6&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&format=json`) con `curl -A "vive-tv-bot/1.0"`, una búsqueda por vez y 5 segundos entre una y otra. Si devuelve "too many requests", esperá 30 segundos y seguí.
 
 ## Fuentes oficiales primero (para llegar antes que los medios)
 Antes del Radar de temas, revisá lo que publican quienes dan la información. Muchas veces sale ahí antes que en La Capital o Rosario3.
