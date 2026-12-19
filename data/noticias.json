@@ -1,7 +1,101 @@
 {
-  "actualizado": "2026-12-19T13:15:00-03:00",
-  "tanda": "2026-12-19-1315",
+  "actualizado": "2026-12-19T14:12:00-03:00",
+  "tanda": "2026-12-19-1412",
   "items": [
+    {
+      "id": "2026-12-19-federico-coria-retiro",
+      "cat": "deporte",
+      "volanta": "TENIS",
+      "titulo": "Federico Coria se retira: su despedida será en el Rosario Challenger",
+      "resumen": "El tenista rosarino anunció que deja el profesionalismo y que su último torneo será el Rosario Challenger 2027, en el Jockey Club. Dijo que no jugará el ATP de Buenos Aires para no quitarle el lugar a un joven.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/deportes/federico-coria-anuncio-su-retiro-del-tenis-la-despedida-sera-en-el-rosario-challenger-2027-20261219-0015.html",
+      "fecha": "2026-12-19T13:50:00-03:00",
+      "tanda": "2026-12-19-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué partido de Fede Coria no te olvidás?",
+        "datoLocal": "La despedida es en casa: Rosario Challenger en el Jockey Club, del 31 de enero al 7 de febrero de 2027.",
+        "ideaNota": "Ir al Jockey Club y armar un repaso de la carrera de Coria con chicos que entrenan ahí."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797696927085/sites/rosario3/img/2026/12/19/fede-coria.jpg_928314580.jpg",
+          "fuente": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/1322295c0ea336ef431e57ebb725b74d/adjuntos/203/imagenes/102/177/0102177911/1200x675/smart/coriajpg.jpg",
+          "fuente": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/54b739fc4277eba808012babee03d36f/adjuntos/203/imagenes/100/317/0100317644/1200x675/smart/coriajpg.jpg",
+          "fuente": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "El anuncio",
+          "titular": "\"Me retiro en Rosario\"",
+          "texto": "Federico Coria confirmó que deja el **tenis profesional**. No jugará el **ATP de Buenos Aires**: dijo que no quería sacarle el lugar a un jugador joven."
+        },
+        {
+          "etiqueta": "La despedida",
+          "titular": "Último baile en el Jockey Club",
+          "texto": "Su adiós será en el **Rosario Challenger 2027**, un ATP Challenger 125 que se juega del **31 de enero al 7 de febrero** en el Jockey Club de Rosario."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-festival-faro-2027-grilla",
+      "cat": "noticias-am",
+      "volanta": "FESTIVAL FARO",
+      "titulo": "Festival Faro 2027: Zoe Gotusso, Virus y Cielo Razzo, gratis",
+      "resumen": "Se conoció la grilla del Festival Faro 2027, que será el 29, 30 y 31 de enero en el Parque Urquiza y el Anfiteatro, con entrada gratuita y cupo limitado. Encabezan Valentino Merlo, Gauchito Club, Zoe Gotusso, Cielo Razzo, Virus y Juan Ingaramo.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/ocio/festival-faro-2027-anunciaron-la-grilla-de-artistas-para-las-tres-noches-en-rosario-20261219-0010.html",
+      "fecha": "2026-12-19T12:30:00-03:00",
+      "tanda": "2026-12-19-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿A quién vas a ir a ver al Faro?",
+        "datoLocal": "Parque Urquiza y Anfiteatro Humberto de Nito, 29 al 31 de enero, gratis con QR que se publica más adelante.",
+        "ideaNota": "Preguntar en el Parque Urquiza qué banda rosarina no se pierden y armar un ranking."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797694185154/sites/rosario3/img/2024/02/05/festival_faro_anfi.jpg_1797588571.jpg",
+          "fuente": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/69b76f8e278c4dc75d7ae2648e968c85/adjuntos/203/imagenes/102/183/0102183625/1200x675/smart/image-2025-02-08t193446664jpg.jpg",
+          "fuente": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.ambito.com/p/30e9b73b2ece42812cc3d994b3d13ffa/adjuntos/239/imagenes/043/111/0043111059/730x0/smart/festival-faro1.jpg",
+          "fuente": "Ámbito"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "La grilla",
+          "titular": "Quiénes tocan en el Faro 2027",
+          "texto": "Encabezan **Valentino Merlo, Gauchito Club, Zoe Gotusso**, Cielo Razzo, **Virus** y Juan Ingaramo, entre muchas bandas más. La organización no detalló todavía qué toca cada noche."
+        },
+        {
+          "etiqueta": "Cuándo y dónde",
+          "titular": "29, 30 y 31 de enero, gratis",
+          "texto": "Tres escenarios: **Anfiteatro** (cupo limitado), escenario Parque y escenario Electrónica en el **Parque Urquiza**. Entrada **gratuita**: el QR de acceso se habilita próximamente."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-fito-paez-anfiteatro-hoy",
       "cat": "noticias-am",
@@ -352,44 +446,6 @@
           "etiqueta": "Quiénes estuvieron",
           "titular": "Familia, Susana y mucha música",
           "texto": "Juana Viale, Marcela Tinayre y Nacho Viale, más **Susana Giménez**, Marley y Catherine Fulop. Cantaron **Elena Roger** y **Abel Pintos**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-estacionar-la-florida-6000",
-      "cat": "noticias",
-      "volanta": "VERANO",
-      "titulo": "Estacionar en La Florida costará 6 mil pesos por día",
-      "resumen": "El Concejo aprobó duplicar la tarifa para La Florida, Rambla Catalunya y Costa Alta. Cobra la Cooperadora del Hospital Alberdi.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/estacionar-la-florida-rambla-catalunya-y-costa-alta-costara-6-mil-pesos-dia-n10298292.html",
-      "fecha": "2026-12-18T13:48:00-03:00",
-      "tanda": "2026-12-19-1212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te parece justo pagar 6 mil pesos para estacionar en la costa?",
-        "datoLocal": "Rige en Eudoro Carrasco, entre Massa y Fontanarrosa, y calles y playones cercanos. La temporada pasada eran 3 mil.",
-        "ideaNota": "Ir a La Florida el fin de semana y preguntar a los bañistas cuánto gastan en un día de playa."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/e8b925ab945977a578872a6ceb99237b/adjuntos/203/imagenes/103/599/0103599570/1200x675/smart/la-florida.png",
-          "fuente": "La Capital",
-          "credito": "Leandro Vincenti / La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué cambia",
-          "titular": "La tarifa se duplica",
-          "texto": "Estacionar en La Florida, Rambla Catalunya y Costa Alta pasará a costar **6 mil pesos por día**. La temporada pasada eran **3 mil**. Lo aprobó el Concejo."
-        },
-        {
-          "etiqueta": "A dónde va la plata",
-          "titular": "Mitad para el Hospital Alberdi",
-          "texto": "Cobra la Cooperadora del **Hospital Alberdi**: el **50%** queda para los que venden los tickets y el resto va a obras del hospital. La nota no dice desde qué fecha rige."
         }
       ]
     },
