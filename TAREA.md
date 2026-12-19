@@ -29,7 +29,8 @@ Formato de `data/noticias.json`:
 ```
 
 Reglas
-- 8 noticias por tanda: Rosario y la región, país, deporte (Newell's, Central, Selección) y virales. Sin internacionales salvo que impacten acá.
+- Frecuencia: la tarea revisa cada hora (a los :12). Si hay noticias nuevas, las suma arriba y conserva las anteriores de las últimas 24 h, hasta 12 en total. Si no hay nada nuevo, no publica.
+- Mezcla buscada en el archivo: Rosario y la región, país, deporte (Newell's, Central, Selección) y virales. Sin internacionales salvo que impacten acá.
 - Virales: priorizar los de Rosario y la región (lo que se comparte en redes rosarinas, casos curiosos de la ciudad, videos de vecinos). Buscarlos en La Capital, Rosario3, Rosario Plus y Aire de Santa Fe. Meter al menos uno local por tanda si hay alguno real y reciente; un viral nacional va solo si no hay local.
 - Búsqueda en redes para virales: además de los medios, usar WebSearch con palabras clave y lugares, por ejemplo: "Rosario viral", "video Rosario", "rosarinos", "se hizo viral Rosario", "vecinos Rosario video", y lugares como Monumento a la Bandera, Pichincha, Oroño, La Florida, Costanera, Parque Independencia, Fisherton, Funes, Villa Gobernador Gálvez y Granadero Baigorria. Sumar `site:tiktok.com`, `site:instagram.com`, `site:x.com`, `site:facebook.com` o `site:youtube.com` a la búsqueda (ej.: `Rosario viral site:tiktok.com`).
 - Un viral que solo está en redes (ningún medio lo levantó) también entra, para no perder la primicia: el usuario decide en la app si lo publica. En ese caso se marca con `"soloRedes": true`, `fuente` es la red y la cuenta (ej.: "TikTok · @cuenta"), `url` es el post original, y el resumen aclara que no lo vimos en ningún medio. Tiene que ser de las últimas 24 horas y de Rosario o la región. Solo datos que se vean en el post; nada inventado. Si un medio ya lo levantó, usar la nota del medio y no poner `soloRedes`.
@@ -43,8 +44,8 @@ Reglas
   - `credito` listo para pegar en el copy. `nota`: una línea de por qué se eligió.
   - Al menos 2 items por tanda con video sugerido (virales o noticias). Un viral puede no tener nota periodística: en ese caso `url` es la publicación misma y `media` puede quedar vacío.
 - Video directo: solo si hay un MP4 público (`"kind": "video"` en `media`, con `"w"` y `"h"`).
-- No repetir noticias de las últimas 2 tandas (mirar el historial de git del archivo).
-- Se reemplaza el archivo entero en cada tanda.
+- No repetir: una noticia que ya está en el archivo no se vuelve a agregar (comparar por `url` y por tema). Mirar también las últimas tandas en el historial de git.
+- En cada tanda se reescribe el archivo: nuevas arriba, después las que siguen vigentes (menos de 24 h), máximo 12.
 
 ## Búsqueda de videos sugeridos (obligatorio en cada tanda)
 - Con WebSearch, buscá videos de las últimas 48 h en TikTok, X e Instagram: virales y grabaciones de los hechos de las noticias elegidas. Ejemplos: `site:tiktok.com Rosario`, `video viral Rosario`, `<tema de la nota> video`, `site:x.com <tema>`.

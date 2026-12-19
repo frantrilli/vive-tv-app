@@ -2,7 +2,7 @@
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const VOLS = ['ROSARIO', 'SANTA FE', 'REGIÓN', 'ARGENTINA', 'POLICIALES', 'POLÍTICA', 'ECONOMÍA', 'ESPECTÁCULOS', 'FÚTBOL', 'CLIMA', 'TRÁNSITO', 'SALUD', 'EDUCACIÓN', 'CULTURA'];
-const TANDAS = ['07:12', '10:12', '13:12', '16:12', '19:12', '22:12'];
+const TANDAS = Array.from({ length: 24 }, (_, h) => String(h).padStart(2, '0') + ':12'); // revisa cada hora; publica solo si hay noticias nuevas
 const MAX_REEL = 90;   // segundos máximos de un reel
 const MAX_SLIDE_VID = 15; // segundos máximos de una lámina con video
 
