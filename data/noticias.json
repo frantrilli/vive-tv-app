@@ -1,7 +1,118 @@
 {
-  "actualizado": "2026-12-19T14:12:00-03:00",
-  "tanda": "2026-12-19-1412",
+  "actualizado": "2026-12-19T15:12:00-03:00",
+  "tanda": "2026-12-19-1512",
   "items": [
+    {
+      "id": "2026-12-19-boda-tini-de-paul",
+      "cat": "noticias-am",
+      "volanta": "CASAMIENTO",
+      "titulo": "Tini y De Paul se casan hoy: Messi, entre los 300 invitados",
+      "resumen": "La cantante y el volante de la Selección celebran su unión este sábado en El Dok Haras, en Exaltación de la Cruz. Habrá una ceremonia íntima y después una fiesta para unas 300 personas; los padres de Tini no estarían.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/espectaculos/el-casamiento-de-tini-y-rodrigo-de-paul-en-vivo-invitados-las-mejores-fotos-y-las-perlitas-de-la-nid19122026/",
+      "fecha": "2026-12-19T10:13:00-03:00",
+      "tanda": "2026-12-19-1512",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cuál fue el casamiento famoso que más te gustó? ¿Este lo seguís?",
+        "datoLocal": "Entre los invitados que se mencionan está Messi, rosarino, con Antonela Roccuzzo; también Paredes, Dybala y Luis Suárez.",
+        "ideaNota": "Salir a preguntar en la peatonal qué famoso les gustaría ver casarse y si siguen la boda por redes."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/llego-el-dia-se-casan-tini-stoessel-y-rodrigo-de-YH7JC6MXHVDAJG4Q6IQ7LCUIGE.png?auth=d9918b73e5611036596c428db908c1c939ed22cb3f32290dad30d0ee4bca3531&width=1200&height=675&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Instagram @tinistoessel"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.a24.com/p/e3db24a46c10e7b31c5f2d8330e51fc0/adjuntos/296/imagenes/009/865/0009865725/1200x0/smart/ig-tini-stoessel-y-rodrigo-paul-el-dia-su-boda.jpg",
+          "fuente": "A24"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.a24.com/p/25d1b625c051f4b3181366665b280fbd/adjuntos/296/imagenes/009/865/0009865726/1200x0/smart/castillo-medieval-la-boda-tini-stoessel-y-rodrigo-paul.jpg",
+          "fuente": "A24"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/lionel-messi-dira-presente-en-el-casamiento-de-IUN6N2TKKNBYLHZZ37C5UCDFRM.JPG?auth=7ddfaa1f27eb55313946cb274521b307654819de28b2a7ad566d646ebabffbbe&width=420&height=280&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Aníbal Greco / La Nación"
+        },
+        {
+          "kind": "image",
+          "src": "https://uscdn.eltribunodejujuy.com/122026/1797681577068.jpg?&cw=1200&ch=630",
+          "fuente": "El Tribuno de Jujuy"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Hoy",
+          "titular": "Tini y De Paul, el casamiento del año",
+          "texto": "La celebración es en **El Dok Haras**, Exaltación de la Cruz. Primero una ceremonia reservada para unas **60 personas** y después la fiesta para **más de 300**."
+        },
+        {
+          "etiqueta": "Invitados",
+          "titular": "Messi, Paredes y Dybala, en la lista",
+          "texto": "Se espera a **Messi y Antonela**, Suárez, Paredes, Dybala y María Becerra. Lali está **en duda** por sus shows. Según trascendió, los **padres de Tini** no irán."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-river-belgrano-trofeo-campeones",
+      "cat": "deporte",
+      "volanta": "FINAL",
+      "titulo": "River y Belgrano juegan hoy la final del Trofeo de Campeones",
+      "resumen": "Se enfrentan a las 19.30 en el Kempes de Córdoba, con arbitraje de Sebastián Zunino. River, con el ex-Newell's Leonardo Ponzio como DT, va por otro título.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/a-que-hora-es-el-partido-de-river-vs-belgrano-hoy-nid19122026/",
+      "fecha": "2026-12-19T09:00:00-03:00",
+      "tanda": "2026-12-19-1512",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Quién se queda con el Trofeo de Campeones: River o Belgrano?",
+        "datoLocal": "El DT de River es Leonardo Ponzio, surgido en Newell's. Se ve a las 19.30 por ESPN Premium y TNT Sports (Pack Fútbol).",
+        "ideaNota": "Ver el partido en un bar de Rosario y sumar la mirada de hinchas leprosos sobre Ponzio como técnico."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/8e035af5f002336fb4cf154811bfbb2d/adjuntos/203/imagenes/103/169/0103169865/1200x675/smart/belgrano-river-1.jpg",
+          "fuente": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760499_1296x729_16%2D9.png",
+          "fuente": "ESPN"
+        },
+        {
+          "kind": "image",
+          "src": "https://a.espncdn.com/combiner/i?img=/photo/2026/1218/r1761517_800x800_1-1.jpg",
+          "fuente": "ESPN"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/08cfa8059bd6aadec7455ccd7cdf97ba/adjuntos/203/imagenes/103/172/0103172771/fotos.jpg?2026-05-24-15-45-00",
+          "fuente": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Hoy",
+          "titular": "Final en el Kempes a las 19.30",
+          "texto": "River y Belgrano definen el **Trofeo de Campeones** en Córdoba. Arbitra **Sebastián Zunino** y lo pasan **ESPN Premium y TNT Sports**."
+        },
+        {
+          "etiqueta": "Historial",
+          "titular": "River domina, pero Belgrano sabe ganarle",
+          "texto": "En **43 partidos**, River ganó 27, Belgrano 9 y hubo 7 empates. El último cruce, en octubre, fue **3 a 0 para River**. En el banco, el ex-Newell's **Ponzio**."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-federico-coria-retiro",
       "cat": "deporte",
@@ -141,56 +252,6 @@
           "etiqueta": "Ojo",
           "titular": "El show del jueves pasó al martes 22",
           "texto": "La primera fecha se **suspendió por alerta amarilla** y actividad eléctrica y se reprogramó para el **martes 22**. El domingo 20 hay otra función, también agotada."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-verbo-encarnado-sanciones-fotos",
-      "cat": "noticias",
-      "volanta": "COLEGIOS",
-      "titulo": "Verbo Encarnado sancionó a alumnos por fotos de compañeras",
-      "resumen": "El colegio de República de la Sexta sancionó a estudiantes que sacaron fotos de compañeras sin su consentimiento, en un caso que encuadra en la Ley Ema. No hubo expulsiones y una familia impugnó la medida.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/sancionaron-alumnos-del-verbo-encarnado-tomar-fotos-companeras-consentimiento-n10298289.html",
-      "fecha": "2026-12-18T14:37:00-03:00",
-      "tanda": "2026-12-19-1315",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Alcanzan las sanciones escolares en casos de violencia digital?",
-        "datoLocal": "Colegio Verbo Encarnado, barrio República de la Sexta. Es uno de los primeros casos tratados con la Ley Ema santafesina.",
-        "ideaNota": "Hablar con una especialista en violencia digital y con familias sobre cómo se aplica la Ley Ema en las escuelas de Rosario."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/7cbc36d1218addd5797cce61d466b1c7/adjuntos/203/imagenes/103/599/0103599670/colegio-verbo-encarnado-1.jpeg",
-          "fuente": "La Capital",
-          "credito": "Leonardo Vincenti"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/3a9235c33625b18f8dbf73c58bbf8774/adjuntos/203/imagenes/103/599/0103599675/colegio-verbo-encarnado-1.jpeg",
-          "fuente": "La Capital",
-          "credito": "Leonardo Vincenti"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/84ce695be8ebec890671c01925f69643/adjuntos/203/imagenes/103/599/0103599653/colegio-verbo-encarnado-2.jpeg?2026-12-18-11-48-48",
-          "fuente": "La Capital",
-          "credito": "Leonardo Vincenti"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Fotos sin consentimiento en el aula",
-          "texto": "Alumnos del **Verbo Encarnado** sacaron fotos de compañeras sin permiso. El caso se denunció a fines de octubre y el colegio lo encuadró en la **Ley Ema** de violencia digital."
-        },
-        {
-          "etiqueta": "Las sanciones",
-          "titular": "Sin expulsiones y con una impugnación",
-          "texto": "Un alumno sumó **20 amonestaciones** y rendirá todas las materias libres; su familia impugnó la medida. **Nadie fue expulsado** y el Ministerio de Educación avaló lo resuelto."
         }
       ]
     },
@@ -521,55 +582,6 @@
           "etiqueta": "Lo secuestrado",
           "titular": "Plata, dólares, joyas y un auto",
           "texto": "En Canning se secuestraron **$4.297.300**, **US$5.331**, joyas, siete celulares y un VW Polo Track. En total hubo **más de cien allanamientos** y once detenidos."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-coccaro-se-iria-newells",
-      "cat": "deporte",
-      "volanta": "NEWELL'S",
-      "titulo": "Cóccaro no seguiría en Newell's: se iría libre por una deuda",
-      "resumen": "Según Cadena 3, citada por El Ciudadano, el uruguayo se iría con el pase en su poder por una deuda que el club tenía con él, pese a tener contrato hasta 2028. No está confirmado oficialmente ni se sabe adónde iría.",
-      "fuente": "El Ciudadano",
-      "url": "https://elciudadanoweb.com/baja-en-newells-matias-coccaro-no-continuaria-en-la-lepra/",
-      "fecha": "2026-12-18T14:50:00-03:00",
-      "tanda": "2026-12-19-1012",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Lo dejarías ir o lo retenías para Berizzo?",
-        "datoLocal": "Es una baja para el plantel que recibe el Toto Berizzo, que justo busca delanteros.",
-        "ideaNota": "Repasar con hinchas en el Parque qué necesita la delantera leprosa para 2027."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/1c0778cd69f7cdccc370317f39232b9e/adjuntos/203/imagenes/102/921/0102921642/1200x675/smart/coccaro.jpg",
-          "fuente": "La Capital",
-          "credito": "Archivo La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/08/coccaro.webp",
-          "fuente": "El Ciudadano"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/dae4ab368394a605738986bbde784690/adjuntos/203/imagenes/102/921/0102921643/642x0/smart/zorro-coccaro.jpg",
-          "fuente": "La Capital",
-          "credito": "Archivo La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué se sabe",
-          "titular": "El Zorro, con un pie afuera",
-          "texto": "Tenía contrato **hasta diciembre de 2028**, pero una **deuda del club** con el jugador lo dejaría irse **con el pase en su poder**. Aún no es oficial."
-        },
-        {
-          "etiqueta": "Sus números",
-          "titular": "24 partidos y 6 goles",
-          "texto": "En la Lepra jugó **24 partidos oficiales**, hizo **6 goles** y dio **1 asistencia**. No trascendió a qué club iría."
         }
       ]
     },
