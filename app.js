@@ -46,6 +46,61 @@ function mediaTags(it) {
   if (!t.length) t.push('<span class="mtag no">Sin foto ni video</span>');
   return t.join('');
 }
+/* ================= PEGAR UN LINK ================= */
+/* Sin IA: r.jina.ai lee la nota (título, bajada, fotos y párrafos) y la app arma una publicación editable. */
+let MIS = []; try { MIS = JSON.parse(localStorage.getItem('misLinks') || '[]').filter(it => Date.now() - new Date(it.fecha) < 3 * 864e5); } catch (e) {}
+const saveMis = () => { try { localStorage.setItem('misLinks', JSON.stringify(MIS.slice(0, 15))); } catch (e) {} };
+const SECC = [[/deport|ovacion|futbol|ole\.|tycsports|newell|central/i, 'deporte', 'DEPORTE'], [/espect|show|cultura|zoom|musica/i, 'noticias-am', 'ESPECTÁCULOS'], [/policial|seguridad/i, 'noticias', 'POLICIALES'], [/politic/i, 'noticias', 'POLÍTICA'], [/econom/i, 'noticias', 'ECONOMÍA'], [/la-ciudad|rosario/i, 'noticias', 'ROSARIO']];
+function cutText(t, max) { t = t.replace(/\s+/g, ' ').trim(); if (t.length <= max) return t; const s = t.slice(0, max); const k = Math.max(s.lastIndexOf('. '), s.lastIndexOf('? '), s.lastIndexOf('! ')); return k > max * 0.45 ? s.slice(0, k + 1) : s.slice(0, s.lastIndexOf(' ')) + '…'; }
+function boldKey(t) { // pone en negrita cifras y nombres propios (hasta 2), sin inventar nada
+  let n = 0; return t.replace(/(\$?\d[\d.,]*\s?(%|millones|mil|kilos|años|horas|km\/h)?|[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+(?:\s[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+)+)/g, m => (n++ < 2 && m.length > 2 ? `**${m.trim()}**` : m));
+}
+async function fromLink(url) {
+  const r = await fetch('https://r.jina.ai/' + url, { headers: { Accept: 'application/json', 'X-With-Images-Summary': 'all' } });
+  if (!r.ok) throw new Error(r.status === 429 ? 'Muchos pedidos seguidos: probá en un minuto.' : 'No se pudo leer esa página.');
+  const d = (await r.json()).data || {}; const md = d.metadata || {}; const c = d.content || '';
+  const title = (md['og:title'] || d.title || '').trim(); if (!title) throw new Error('La página no tiene una nota legible.');
+  // zona de la nota: desde el título principal
+  let start = c.indexOf('# ' + title.slice(0, 25)); if (start < 0) start = c.search(/^# /m); if (start < 0) start = 0;
+  const body = c.slice(start, start + 12000);
+  // fotos: og:image + las del cuerpo de la nota, sin íconos, miniaturas ni publicidad
+  const bad = /\.svg|blob:|scorecard|pixel|logo|icon|avatar|112x62|314x176|150x|100x|adzone|doubleclick|gravatar/i;
+  const fname = u => u.split('?')[0].split('/').pop().toLowerCase();
+  const imgs = []; const add = u => { if (u && /^https?:/.test(u) && !bad.test(u) && !imgs.some(x => fname(x) === fname(u))) imgs.push(u); };
+  add(md['og:image'] || md['twitter:image']);
+  // solo fotos de esta nota: el texto alternativo comparte palabras con el título, o están pegadas al comienzo
+  const words = s => new Set(String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9ñ]+/).filter(w => w.length > 3));
+  const tw = words(title + ' ' + (md['og:description'] || ''));
+  for (const m of body.matchAll(/!\[([^\]]*)\]\((https?:[^)\s]+)\)/g)) {
+    const alt = m[1].replace(/^Image \d+(,\d+)*:?\s*/, ''); const near = m.index < 2500;
+    const common = [...words(alt)].filter(w => tw.has(w)).length;
+    if ((alt && common >= 2 && near) || (alt && common >= 3) || (!alt && near)) add(m[2]);
+  }
+  // párrafos de texto corrido
+  const desc = (md['og:description'] || d.description || '').slice(0, 40);
+  const paras = body.split('\n').map(l => l.trim()).filter(l => l.length > 90 && !/^[!#*|>\[-]/.test(l) && !/^\d+ de \w+ \d{4}/.test(l) && !/cookies|suscrib|newsletter|publicidad/i.test(l) && !(desc && l.includes(desc)));
+  const host = new URL(d.url || url).hostname.replace(/^www\./, ''); const sec = SECC.find(s => s[0].test(url)) || [null, 'noticias', 'ROSARIO'];
+  const slide = (et, p) => p ? { etiqueta: et, titular: '', texto: boldKey(cutText(p, 200)) } : null;
+  return {
+    id: 'link-' + Date.now(), mio: true, cat: sec[1], volanta: sec[2], titulo: cutText(title, 90), resumen: cutText(md['og:description'] || d.description || paras[0] || '', 180),
+    fuente: md['og:site_name'] || host, url: d.url || url, fecha: new Date().toISOString(),
+    media: imgs.slice(0, 6).map(src => ({ kind: 'image', src, fuente: md['og:site_name'] || host })),
+    carrusel: [slide('Qué pasó', paras[0]), slide('Más datos', paras[1])].filter(Boolean),
+  };
+}
+function linkModal() {
+  modal(`<h3>Armar desde un link</h3><p class="small">Pegá el link de una nota. Traigo el título, la bajada, las fotos y los primeros párrafos. Revisá los textos antes de exportar: se arman sin IA.</p>
+    <input id="lnk" type="url" inputmode="url" placeholder="https://…" style="width:100%;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#0f0f12;margin:12px 0">
+    <div class="col"><button class="btn p" id="lnkGo">Armar publicación</button><button class="btn" id="mClose">Cancelar</button></div><p class="warn" id="lnkErr" hidden></p>`);
+  $('mClose').onclick = closeModal;
+  navigator.clipboard?.readText?.().then(t => { if (/^https?:\/\//.test(t) && !$('lnk').value) $('lnk').value = t.trim(); }).catch(() => {});
+  $('lnkGo').onclick = async () => {
+    const u = $('lnk').value.trim(); if (!/^https?:\/\/\S+\.\S+/.test(u)) { $('lnkErr').hidden = false; $('lnkErr').textContent = 'Eso no parece un link.'; return; }
+    $('lnkGo').disabled = true; $('lnkGo').textContent = 'Leyendo la nota…';
+    try { const it = await fromLink(u); MIS.unshift(it); saveMis(); closeModal(); renderList(); openItem(it); if (!it.media.length) toast('La nota no trae fotos: subí una.'); }
+    catch (e) { $('lnkErr').hidden = false; $('lnkErr').textContent = e.message || 'No se pudo leer esa página.'; $('lnkGo').disabled = false; $('lnkGo').textContent = 'Armar publicación'; }
+  };
+}
 function renderList() {
   const items = (FEED.items || []).filter(it => FILTER === 'todas' || it.cat === FILTER);
   $('empty').hidden = !!items.length; $('nextT').textContent = nextTanda();
@@ -55,17 +110,19 @@ function renderList() {
     const f = itemFormats(it);
     return `<button class="card" data-id="${esc(it.id)}">
       <div class="th" style="background-image:url('${esc(thumb)}')">${(it.media || []).some(m => m.kind === 'video') || it.video ? `<span class="vid">▶ ${it.video ? esc(it.video.plataforma || 'VIDEO').toUpperCase() : 'VIDEO'}</span>` : ''}</div>
-      <div class="meta"><div class="k"><span class="tag" style="background:${k.bg};color:${k.fg}">${esc(k.name)}</span><span class="vola">${esc(it.volanta || '')}</span>${it.soloRedes ? '<span class="redes">SOLO REDES</span>' : ''}</div>
+      <div class="meta"><div class="k"><span class="tag" style="background:${k.bg};color:${k.fg}">${esc(k.name)}</span><span class="vola">${esc(it.volanta || '')}</span>${it.mio ? '<span class="redes">TU LINK</span>' : ''}${it.soloRedes ? '<span class="redes">SOLO REDES</span>' : ''}</div>
       <h4>${esc(it.titulo)}</h4><div class="res">${esc(it.resumen || '')}</div>
       <div class="mt">${mediaTags(it)}</div>
       <div class="fm">${it.fuente ? `<b>${esc(it.fuente)}</b> · ` : ''}${f.length ? f.join(' · ') : 'Subí tu foto o video'} · ${esc(ago(it.fecha || FEED.actualizado))}</div></div></button>`;
   };
   const isNew = it => !it.tanda || it.tanda === FEED.tanda; // sin tanda = de la última
   const nuevas = items.filter(isNew), viejas = items.filter(it => !isNew(it));
-  $('list').innerHTML = (nuevas.length && viejas.length ? `<div class="lsec">Nuevas · ${nuevas.length}</div>` : '') + nuevas.map(card).join('') +
+  const mis = MIS.filter(it => FILTER === 'todas' || it.cat === FILTER);
+  $('list').innerHTML = (mis.length ? `<div class="lsec">Tus links · ${mis.length}</div>` + mis.map(card).join('') : '') +
+    (nuevas.length && (viejas.length || mis.length) ? `<div class="lsec">Nuevas · ${nuevas.length}</div>` : '') + nuevas.map(card).join('') +
     (viejas.length ? `<button class="more" id="moreBtn">${SHOW_OLD ? 'Ocultar anteriores' : `Ver anteriores (${viejas.length})`}</button>` + (SHOW_OLD ? viejas.map(card).join('') : '') : '');
   if ($('moreBtn')) $('moreBtn').onclick = () => { SHOW_OLD = !SHOW_OLD; renderList(); };
-  $('list').querySelectorAll('.card').forEach(b => b.onclick = () => openItem(FEED.items.find(x => x.id === b.dataset.id)));
+  $('list').querySelectorAll('.card').forEach(b => b.onclick = () => openItem([...MIS, ...FEED.items].find(x => x.id === b.dataset.id)));
 }
 
 /* ================= MEDIA ================= */
@@ -262,6 +319,7 @@ $('sugUp').onchange = async e => {
 const fmtT = t => { t = Math.max(0, t || 0); return `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`; };
 
 $('back').onclick = () => showView('vList');
+$('linkBtn').onclick = linkModal;
 $('refresh').onclick = () => loadFeed(true);
 $('fmt').querySelectorAll('button').forEach(b => b.onclick = () => { if (b.disabled) return; S.fmt = b.dataset.k; S.cur = 0; S.sel = 0; syncUI(true); draw(); });
 $('pages').querySelectorAll('button').forEach(b => b.onclick = () => { S.pages = +b.dataset.k; syncUI(); draw(); });

@@ -70,3 +70,17 @@ Antes de elegir, armá una lista de los temas de los que más se habla AHORA. No
 ## Fotos: completar las noticias vigentes
 - En cada tanda, además de las nuevas, revisá las noticias que se conservan: si alguna tiene menos de 3 fotos, buscale más (mismas reglas) hasta llegar a 3, máximo 6.
 - Que tengan que ver con la noticia: el hecho, el lugar, las personas o el equipo que nombra. Si dudás de que una foto sea de ese tema, no la pongas.
+
+## Tendencias de redes (parte del Radar, en cada tanda)
+- Leé con WebFetch: https://trends24.in/argentina/ (tendencias de X en Argentina, últimas horas), https://trends24.in/ (mundo) y https://trends.google.com/trending/rss?geo=AR (búsquedas en alza en Google Argentina). Si alguna no abre, seguí con las otras.
+- Un tema en tendencia en Argentina que además tenga notas en medios entra sí o sí. Uno internacional entra solo si es tendencia también en Argentina o tiene un ángulo argentino/rosarino.
+- Si es tendencia pero no hay nota en medios, puede ir como viral `soloRedes` (mismas reglas de arriba) con su video sugerido.
+
+## Fotos: cómo elegirlas bien (obligatorio)
+Problema detectado: muchas noticias quedaban con 1 foto genérica (un logo, una foto de archivo) aunque en internet había fotos del hecho. Para evitarlo:
+1. **Buscá la misma noticia en 3 o 4 medios distintos** (WebSearch con nombres propios + el hecho) y abrí cada nota con WebFetch pidiendo TODAS las fotos del cuerpo con su epígrafe/alt. El epígrafe dice qué muestra la foto: elegí por eso.
+2. **Prioridad**: a) foto del hecho en sí (la pelea, el evento, el lugar del accidente, el momento clave); b) las personas protagonistas EN el evento; c) foto de archivo de las personas o del lugar; d) imagen genérica de referencia (ver punto 4). Nunca solo (c) o (d) si existen (a) o (b).
+3. **Mirá las fotos antes de elegirlas**: bajá cada candidata achicada con `curl -s -o /tmp/f1.jpg "https://wsrv.nl/?url=<URL-codificada>&w=600&output=jpg"` y abrila con la herramienta Read para verla. Descartá: logos, flyers, placas o fotos con texto grande encima, capturas de TV con zócalo, fotos que no son del tema, y la misma foto repetida con otro recorte. Si wsrv.nl no responde, elegí por epígrafe y nombre de archivo (descartá los que digan logo, flyer, placa, portada).
+4. **Referencias genéricas** cuando la nota habla de cosas (ej.: Uber, cuidacoches, colectivos, un estadio): sumá 1 o 2 imágenes de referencia de Wikimedia Commons (licencia libre). Buscalas con WebFetch en `https://commons.wikimedia.org/w/index.php?search=<tema>&title=Special:MediaSearch&type=image` y usá la URL de `upload.wikimedia.org`. `fuente`: "Wikimedia Commons".
+5. **Momentos virales en video** (ej.: alguien que se entera en vivo, un clip que levantaron muchos medios): eso va como `video` sugerido (el post original en X, TikTok, Instagram o YouTube del streaming/canal), además de las fotos.
+6. Mínimo 3 fotos útiles por noticia, hasta 6. Si de verdad no hay 3, poné las que haya y anotalo en el commit.
