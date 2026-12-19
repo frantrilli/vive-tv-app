@@ -29,6 +29,7 @@ Formato de `data/noticias.json`:
 
 Reglas
 - 8 noticias por tanda: Rosario y la región, país, deporte (Newell's, Central, Selección) y virales. Sin internacionales salvo que impacten acá.
+- Virales: priorizar los de Rosario y la región (lo que se comparte en redes rosarinas, casos curiosos de la ciudad, videos de vecinos). Buscarlos en La Capital, Rosario3, Rosario Plus y Aire de Santa Fe. Meter al menos uno local por tanda si hay alguno real y reciente; un viral nacional va solo si no hay local.
 - Solo datos que estén en la nota. Nada inventado. Si algo no está confirmado, decirlo.
 - Categorías: `alerta` para clima o emergencias; `ahora` para anuncios del día; `deporte`; `viral`; `noticias` (azul) por defecto y `noticias-am` (amarillo) para espectáculos o agenda.
 - Fotos: la imagen grande del cuerpo de la nota (sacar el tramo `314x176/smart/` o `642x0/smart/` de las URLs de La Capital). Hasta 3 por noticia.
