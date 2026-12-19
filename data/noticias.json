@@ -1,7 +1,338 @@
 {
-  "actualizado": "2026-12-19T10:17:00-03:00",
-  "tanda": "2026-12-19-1012",
+  "actualizado": "2026-12-19T12:30:00-03:00",
+  "tanda": "2026-12-19-1212",
   "items": [
+    {
+      "id": "2026-12-19-todo-el-centro-es-navidad",
+      "cat": "ahora",
+      "volanta": "HOY",
+      "titulo": "Todo el Centro es Navidad: bicis gratis y estacionamiento libre",
+      "resumen": "Este sábado de 10 a 20 el centro rosarino tiene ferias, descuentos y Papá Noel. Mi Bici Tu Bici es gratis y el medido no se cobra a la mañana.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/sociedad/hoy-habra-bicicletas-gratuitas-y-estacionamiento-libre-en-el-centro-rosarino_623247",
+      "fecha": "2026-12-19T08:32:00-03:00",
+      "tanda": "2026-12-19-1212",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Vas a aprovechar para hacer las compras de Navidad en el centro?",
+        "datoLocal": "Peatonales Córdoba y San Martín, San Luis, galerías y Paseo del Siglo. Medido gratis de 9 a 12 entre Oroño, Tucumán, Mendoza y Buenos Aires.",
+        "ideaNota": "Recorrer la peatonal al mediodía y preguntar a comerciantes cómo vienen las ventas de fin de año."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/3a1010fb-e16b-4c08-82e5-fe9fef9d6b43.jpg?width=1200&height=740",
+          "fuente": "Cadena 3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Hoy",
+          "titular": "El centro se viste de Navidad",
+          "texto": "Ferias, descuentos y actividades para chicos de **10 a 20** en peatonales, calle San Luis, galerías y Paseo del Siglo. Papá Noel en **Córdoba y Corrientes** de 10 a 12."
+        },
+        {
+          "etiqueta": "Beneficios",
+          "titular": "Bici gratis y medido libre",
+          "texto": "Mi Bici Tu Bici es **gratis de 9 a 21**. El estacionamiento medido no se cobra de **9 a 12** en el área de Oroño, Tucumán, Mendoza y Buenos Aires."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-aduana-electronica-centro",
+      "cat": "noticias",
+      "volanta": "OPERATIVO",
+      "titulo": "Allanaron 15 locales de electrónica del centro por contrabando",
+      "resumen": "PFA y ARCA secuestraron celulares, notebooks, drones y más de 50 millones de pesos en efectivo en locales del micro y macrocentro y en San Lorenzo. Lo secuestrado se estima en 230 millones.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/el-grinch-aduanero-la-arca-y-la-fiscalia-federal-fueron-por-la-electronica-floja-de-papeles-en-locales-del-centro-20261219-0007.html",
+      "fecha": "2026-12-19T11:00:00-03:00",
+      "tanda": "2026-12-19-1212",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Comprás tecnología en los locales del centro? ¿Te pidieron factura alguna vez?",
+        "datoLocal": "Hubo allanamientos en Rioja 1100, San Martín 800 y 2600, Córdoba 1000, Italia 1100, Santa Fe 1300, Montevideo 2000, Entre Ríos 600, San Lorenzo 1600, San Luis 1100 y Mitre 900.",
+        "ideaNota": "Recorrer las galerías de electrónica del centro y consultar qué tener en cuenta al comprar un celular antes de las fiestas."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797690447531/sites/rosario3/img/2026/12/19/celulares_pfa_arca_rosario.jpg_1070541448.jpg",
+          "fuente": "Rosario3",
+          "credito": "Prensa PFA"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797690238136/sites/rosario3/img/2026/12/19/arca_pfa_centro_aduana_2.jpeg_346160915.jpeg",
+          "fuente": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797689735012/sites/rosario3/img/2026/12/19/arca_pfa_centro_aduana.jpeg_346160915.jpeg",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Operativo en locales del centro",
+          "texto": "La PFA y ARCA hicieron **15 allanamientos** en el micro y macrocentro de Rosario y en San Lorenzo, por orden de la Justicia federal, por presunto ingreso de mercadería sin pagar tributos."
+        },
+        {
+          "etiqueta": "Lo secuestrado",
+          "titular": "Celulares, drones y efectivo",
+          "texto": "Se llevaron celulares, accesorios, notebooks, drones y contadoras de billetes, más de **50 millones de pesos** y unos **9 mil dólares**. Todo suma unos **230 millones**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-motociclista-parque-espana",
+      "cat": "noticias",
+      "volanta": "ZONA SUR",
+      "titulo": "Murió un motociclista de 30 años en Illia y San Martín",
+      "resumen": "El choque fue a las 4.30 de la madrugada cerca de Parque España y la moto se prendió fuego. Todavía no se sabe si perdió el control solo o si hubo otro vehículo.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/murio-un-motociclista-de-30-anos-tras-un-accidente-de-transito-en-zona-sur-20261219-0006.html",
+      "fecha": "2026-12-19T10:45:00-03:00",
+      "tanda": "2026-12-19-1212",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Pasás seguido por esa esquina? ¿Cómo es el tránsito de noche?",
+        "datoLocal": "Esquina de Arturo Illia y San Martín, zona sur cerca de Parque España. Lo llevaron al Heca, donde murió a las 5.30.",
+        "ideaNota": "Hablar con vecinos de la zona sobre la velocidad en Illia y la seguridad vial de madrugada."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797687469297/sites/rosario3/img/2026/12/19/whatsapp_image_2026-12-19_at_10_34_43.jpeg_760710429.jpeg",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Choque fatal de madrugada",
+          "texto": "Un motociclista de **30 años** chocó cerca de las **4.30** en Arturo Illia y San Martín. Llegó al Heca con politraumatismos y murió alrededor de las **5.30**."
+        },
+        {
+          "etiqueta": "Lo que falta saber",
+          "titular": "La moto terminó incendiada",
+          "texto": "La Kawasaki quedó **destruida por el fuego** y los bomberos lo apagaron. **No está confirmado** si perdió el control solo o si participó otro vehículo."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-empalme-graneros-detenido-nena",
+      "cat": "noticias",
+      "volanta": "EMPALME GRANEROS",
+      "titulo": "Detienen a un hombre por el balazo a una nena de 7 en Empalme",
+      "resumen": "Casi un año después del ataque en Génova y Cabal, la PDI detuvo a un hombre de 42 años en silla de ruedas acusado de participar. Será imputado en los próximos días.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/un-hombre-en-silla-de-ruedas-detenido-casi-un-ano-despues-del-balazo-a-una-nena-en-empalme-graneros-20261219-0005.html",
+      "fecha": "2026-12-19T10:00:00-03:00",
+      "tanda": "2026-12-19-1212",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo se vive hoy en Empalme Graneros, a un año de aquel ataque?",
+        "datoLocal": "El balazo fue en Génova y Cabal, en barrio Empalme Graneros (noroeste); la detención fue en Ottone al 900 bis.",
+        "ideaNota": "Volver al barrio a un año del ataque y hablar con vecinos sobre la seguridad en la zona."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797687582459/sites/rosario3/img/2026/12/19/detenido_ottone_900_bis.jpg_1070541448.jpg",
+          "fuente": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797687418614/sites/rosario3/img/2025/12/30/balacera_nena_empalme.jpg_674994428.jpg",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Cayó otro acusado por el ataque",
+          "texto": "La PDI detuvo a un hombre de **42 años** que usa silla de ruedas, acusado de partícipe del balazo que recibió una nena de **7 años** en diciembre de 2025 en Génova y Cabal."
+        },
+        {
+          "etiqueta": "La causa",
+          "titular": "Ya hay cuatro detenidos",
+          "texto": "Antes habían caído un chico de **17 años**, señalado como coautor, y una pareja acusada de esconder la pistola. En el allanamiento secuestraron **un revólver** y balanzas."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-colon-madryn-ascenso",
+      "cat": "deporte",
+      "volanta": "ASCENSO",
+      "titulo": "Colón juega hoy en Madryn la final por el ascenso a Primera",
+      "resumen": "El Sabalero visita a Deportivo Madryn a las 17.30 en la final del Reducido; la ida fue 1 a 1. Si empatan, se define por penales.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/colon-suena-la-primera-division-y-enfrentara-deportivo-madryn-el-ascenso-n10298480.html",
+      "fecha": "2026-12-19T11:22:00-03:00",
+      "tanda": "2026-12-19-1212",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Querés que Colón vuelva a Primera? ¿Cómo sale la final?",
+        "datoLocal": "Un equipo santafesino más en la Liga Profesional 2027 suma otro rival de la provincia para Newell's y Central.",
+        "ideaNota": "Ver la final con hinchas sabaleros que viven en Rosario."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/251281583d99f75a13d22c5630ac081e/adjuntos/203/imagenes/103/601/0103601545/1200x675/smart/colon-2026.png",
+          "fuente": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/040f28f2d00209e05d021892d8d1df23/adjuntos/203/imagenes/103/564/0103564571/642x0/smart/colon-primera-nacional.jpg",
+          "fuente": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "La final",
+          "titular": "Colón va por el ascenso",
+          "texto": "Deportivo Madryn y Colón juegan a las **17.30** en el Abel Sastre. El ganador se queda con el **segundo ascenso** a la Liga Profesional; el primero fue de Godoy Cruz."
+        },
+        {
+          "etiqueta": "Cómo se define",
+          "titular": "Sin alargue: penales si empatan",
+          "texto": "La ida terminó **1 a 1** el 13 de diciembre. Si hay empate en los 90 minutos, va **directo a penales**. Se ve solo por **LPF Play**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-mirtha-ultimo-programa",
+      "cat": "noticias-am",
+      "volanta": "DESPEDIDA",
+      "titulo": "Mirtha Legrand grabó su último programa: sale el lunes 21",
+      "resumen": "A los 99 años, Mirtha grabó su despedida en El Trece con su familia, Susana Giménez y muchos famosos. Se emite el lunes 21 y dura dos horas y media.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/zoom/mirtha-legrand-grabo-su-ultimo-programa-quienes-la-acompanaron-n10298486.html",
+      "fecha": "2026-12-19T11:25:00-03:00",
+      "tanda": "2026-12-19-1212",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué almuerzo o noche de Mirtha no te olvidás más?",
+        "datoLocal": "Se puede ver el lunes 21 por El Trece. Entre los invitados estuvo Catherine Fulop.",
+        "ideaNota": "Preguntar en la peatonal qué recuerdan de Mirtha y si van a ver la despedida."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/f1a4dc18cc69828cc324a1e5bac19ba1/adjuntos/203/imagenes/102/214/0102214196/1200x675/smart/mirtha-legrandjpg.jpg",
+          "fuente": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e1adb2d8be3a23f32e117feb13ea2a99/adjuntos/203/imagenes/103/601/0103601592/642x0/smart/image.png",
+          "fuente": "La Capital",
+          "credito": "RS Fotos"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/5c8e525510d7d01a54d832ecc5d22c22/adjuntos/203/imagenes/103/601/0103601593/642x0/smart/image.png",
+          "fuente": "La Capital",
+          "credito": "RS Fotos"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "La despedida",
+          "titular": "Mirtha grabó su último programa",
+          "texto": "Con **99 años**, grabó el viernes a la noche un especial en El Trece. Los invitados dejaron los celulares para que no haya filtraciones. Sale el **lunes 21**."
+        },
+        {
+          "etiqueta": "Quiénes estuvieron",
+          "titular": "Familia, Susana y mucha música",
+          "texto": "Juana Viale, Marcela Tinayre y Nacho Viale, más **Susana Giménez**, Marley y Catherine Fulop. Cantaron **Elena Roger** y **Abel Pintos**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-estacionar-la-florida-6000",
+      "cat": "noticias",
+      "volanta": "VERANO",
+      "titulo": "Estacionar en La Florida costará 6 mil pesos por día",
+      "resumen": "El Concejo aprobó duplicar la tarifa para La Florida, Rambla Catalunya y Costa Alta. Cobra la Cooperadora del Hospital Alberdi.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/estacionar-la-florida-rambla-catalunya-y-costa-alta-costara-6-mil-pesos-dia-n10298292.html",
+      "fecha": "2026-12-18T13:48:00-03:00",
+      "tanda": "2026-12-19-1212",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te parece justo pagar 6 mil pesos para estacionar en la costa?",
+        "datoLocal": "Rige en Eudoro Carrasco, entre Massa y Fontanarrosa, y calles y playones cercanos. La temporada pasada eran 3 mil.",
+        "ideaNota": "Ir a La Florida el fin de semana y preguntar a los bañistas cuánto gastan en un día de playa."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e8b925ab945977a578872a6ceb99237b/adjuntos/203/imagenes/103/599/0103599570/1200x675/smart/la-florida.png",
+          "fuente": "La Capital",
+          "credito": "Leandro Vincenti / La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué cambia",
+          "titular": "La tarifa se duplica",
+          "texto": "Estacionar en La Florida, Rambla Catalunya y Costa Alta pasará a costar **6 mil pesos por día**. La temporada pasada eran **3 mil**. Lo aprobó el Concejo."
+        },
+        {
+          "etiqueta": "A dónde va la plata",
+          "titular": "Mitad para el Hospital Alberdi",
+          "texto": "Cobra la Cooperadora del **Hospital Alberdi**: el **50%** queda para los que venden los tickets y el resto va a obras del hospital. La nota no dice desde qué fecha rige."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-vuelve-bar-berlin",
+      "cat": "noticias-am",
+      "volanta": "NOCHE ROSARINA",
+      "titulo": "Vuelve Berlín: el Concejo habilitó al histórico bar de la cortada",
+      "resumen": "El Concejo aprobó una excepción para que el edificio de Pasaje Simeoni 1160 vuelva a tener baile. Todavía no hay fecha de reapertura.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/vuelve-berlin-el-concejo-aprobo-una-excepcion-para-que-el-historico-bar-vuelva-a-funcionar-en-la-cortada-20261218-0046.html",
+      "fecha": "2026-12-19T00:00:00-03:00",
+      "tanda": "2026-12-19-1212",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué noche en Berlín te acordás? Contanos tu historia",
+        "datoLocal": "Pasaje Simeoni 1160, en pleno centro. Funcionó 26 años y cerró definitivamente en 2022.",
+        "ideaNota": "Juntar fotos y anécdotas de habitués de Berlín para una nota de memoria de la noche rosarina."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797616598858/sites/rosario3/img/2026/12/18/09062022-img_9758_1_version1797616597810.jpg_1756841869.jpg",
+          "fuente": "Rosario3",
+          "credito": "Alan Monzón / Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Excepción para volver a bailar",
+          "texto": "El Concejo autorizó una excepción a la distancia mínima con el **PAMI I** (a 42 metros) para que el edificio tenga **licencia de baile**. Exige un informe de aislamiento acústico."
+        },
+        {
+          "etiqueta": "El proyecto",
+          "titular": "Café, bar con baile y oficinas",
+          "texto": "Habría un café en planta baja, bar con baile en el ex Berlín y el **sótano**, y oficinas arriba. Funcionó **26 años**. **Todavía no hay fecha** de reapertura."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-los-menores-seis-presos-lavado",
       "cat": "noticias",
@@ -36,37 +367,6 @@
           "etiqueta": "Lo secuestrado",
           "titular": "Plata, dólares, joyas y un auto",
           "texto": "En Canning se secuestraron **$4.297.300**, **US$5.331**, joyas, siete celulares y un VW Polo Track. En total hubo **más de cien allanamientos** y once detenidos."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-villa-banana-red-narco",
-      "cat": "noticias",
-      "volanta": "VILLA BANANA",
-      "titulo": "Cayó una red narco en Villa Banana: 14 imputados y todos presos",
-      "resumen": "La Fiscalía de Microtráfico imputó a 14 personas acusadas de vender cocaína y marihuana en tres puntos del barrio desde agosto de 2025. El juez les dictó prisión preventiva efectiva a todos.",
-      "fuente": "Rosario Plus",
-      "url": "https://www.rosarioplus.com/actualidad/seguridad/villa-banana--cayo-una-presunta-red-narco-que-operaba-en-el-barrio_a6b253d251aa56c5981eca984",
-      "fecha": "2026-12-18T11:08:00-03:00",
-      "tanda": "2026-12-19-1012",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Se nota en tu barrio cuando cae un punto de venta?",
-        "datoLocal": "Los puntos de venta estaban en Villa Banana, cerca de Servando Bayo, Lima, Gálvez, Virasoro y Gutenberg, en el oeste de Rosario.",
-        "ideaNota": "Recorrer Villa Banana y preguntar a los vecinos cómo cambió la zona después de los allanamientos."
-      },
-      "media": [],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "14 imputados por narcomenudeo",
-          "texto": "El fiscal **César Cabrera** imputó a **14 personas** por vender cocaína y marihuana en **tres puntos** de Villa Banana, entre agosto de 2025 y el 4 de diciembre."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Todos con prisión preventiva",
-          "texto": "El juez **Alejandro Negroni** ordenó **prisión preventiva efectiva** para todos, con plazos distintos. Los allanamientos los hizo la **Policía Federal**."
         }
       ]
     },
