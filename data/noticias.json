@@ -1,7 +1,119 @@
 {
-  "actualizado": "2026-12-19T02:12:00-03:00",
-  "tanda": "2026-12-19-0212",
+  "actualizado": "2026-12-19T04:15:00-03:00",
+  "tanda": "2026-12-19-0415",
   "items": [
+    {
+      "id": "2026-12-19-25-anos-2001-rosario",
+      "cat": "noticias",
+      "volanta": "MEMORIA",
+      "tanda": "2026-12-19-0415",
+      "titulo": "A 25 años del 2001, Rosario marchó al Monumento por sus nueve víctimas",
+      "resumen": "Familiares y organizaciones hicieron un acto en Tribunales y marcharon al Monumento a la Bandera para pedir justicia por los muertos de la represión de diciembre de 2001. Hoy siguen los homenajes.",
+      "fuente": "Página 12",
+      "url": "https://www.pagina12.com.ar/2026/12/18/rosario-recordo-a-las-victimas-de-la-represion-de-diciembre-del-2001-la-lucha-sigue/",
+      "fecha": "2026-12-18T21:30:00-03:00",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Dónde estabas el 19 y 20 de diciembre de 2001? Contanos tu recuerdo",
+        "datoLocal": "Hoy sábado hay homenaje en el monolito del Cementerio La Piedad, acto a las 18 en la Plaza de la Madre de Villa Gobernador Gálvez y presencia en el recital de Los Farolitos en Plaza Estación Rosario Oeste.",
+        "ideaNota": "Ir al acto de Villa Gobernador Gálvez y hablar con familiares de las víctimas sobre qué reclaman 25 años después."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.pagina12.com.ar/resizer/v2/W74HQMAEIBHFDBTMUWNNNTWDCI.JPG?smart=true&auth=fb78c09d4082de789b13e92ab4961a533f7fad40fc639b43c00160d2322a16fb&width=1200&height=630",
+          "fuente": "Página 12",
+          "credito": "Andrés Macera / Página 12"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Represion-portada.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Represion-diciembre-2001-1.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Represion-diciembre-2001-2.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Acto en Tribunales y marcha",
+          "texto": "Hubo acto en **Tribunales provinciales** y marcha desde La Toma al **Monumento**. Recordaron a los **nueve muertos** en Santa Fe, entre ellos Pocho Lepratti, Yanina García y Walter Campos."
+        },
+        {
+          "etiqueta": "El reclamo",
+          "titular": "Justicia y una ley de reparación",
+          "texto": "Los familiares piden **justicia** y una **ley de reparación histórica**: según Conclusión, el proyecto se presentó hace un mes en Diputados y **sigue sin tratarse**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-central-almiron-respuesta",
+      "cat": "deporte",
+      "volanta": "CENTRAL",
+      "tanda": "2026-12-19-0415",
+      "titulo": "Central espera el sí de Almirón: la respuesta llegaría hasta el lunes",
+      "resumen": "El DT pidió unos días para pensar si sigue en 2027. Según El Ciudadano, la respuesta podría llegar este fin de semana o, a más tardar, el lunes.",
+      "fuente": "El Ciudadano",
+      "url": "https://elciudadanoweb.com/panorama-auriazul-central-espera-por-la-respuesta-de-jorge-almiron/",
+      "fecha": "2026-12-18T17:43:00-03:00",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Querés que Almirón siga en Central? Dejanos tu opinión",
+        "datoLocal": "Almirón dirigió 50 partidos en Arroyito y ganó la Supercopa Internacional ante Estudiantes; su contrato vence a fin de mes.",
+        "ideaNota": "Salir a preguntarle a hinchas canallas en Arroyito si renovarían a Almirón."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/rc4-2.webp",
+          "fuente": "El Ciudadano",
+          "credito": "Juan José García"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e6835901d3d6cf81d4b01a7978356248/adjuntos/203/imagenes/103/596/0103596338/almironcml.jpg",
+          "fuente": "La Capital",
+          "credito": "Celina Mutti Lovera / La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/7c5d14229071f16e3addbabcaa01e13b/adjuntos/203/imagenes/103/596/0103596328/642x0/smart/central-gano-un-titulo-mano-jorge-almiron-fue-la-supercopa-internacional-estudiantes.jpg",
+          "fuente": "La Capital",
+          "credito": "Leonardo Vincenti / La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.urgente24.com/p/51d89ce01dbae96dc3ba36be2222453d/adjuntos/319/imagenes/003/524/0003524753/1200x0/303x297:323x317/jorge-almiron-rosario-central.jpg",
+          "fuente": "Urgente24",
+          "credito": "X/@RosarioCentral"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "La duda",
+          "titular": "¿Tiene fuerzas para 2027?",
+          "texto": "Almirón almorzó con **Belloso** y dijo que quería pensar si tiene fuerzas para competir en **2027**. Esa noche, **Buljubasich** y el gerente se reunieron con su representante."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Respuesta antes del lunes",
+          "texto": "La respuesta llegaría el **fin de semana** o el **lunes**. El DT viajó a Buenos Aires y pasaría las fiestas en **España**. La duración de la oferta no está confirmada."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-berizzo-newells",
       "cat": "deporte",
