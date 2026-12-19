@@ -2,6 +2,8 @@
 
 Archivos que la tarea puede tocar: `data/noticias.json` y la carpeta `data/media/` (fotos de Pixabay bajadas). Nada más.
 
+Horario: si la hora de Argentina está entre la 1:00 y las 5:59, no busques nada, no hagas commit y terminá con "Pausa nocturna: la próxima tanda es a las 6:12".
+
 Formato de `data/noticias.json`:
 
 ```json
@@ -127,6 +129,8 @@ Antes de elegir, armá una lista de los temas de los que más se habla AHORA. No
 5. Recién después completá con lo local de Último momento y los virales de redes.
 
 ## Búsqueda de videos sugeridos (obligatorio en cada tanda)
+- **Primero, los posts insertados en las notas**: los medios suelen embeber el video original de TikTok, X, Instagram o YouTube dentro de la nota. Para cada noticia elegida, pedile a WebFetch sobre la nota: "listá los links a publicaciones de tiktok.com, x.com/twitter.com, instagram.com y youtube.com que estén insertados en el cuerpo de la nota (no los del menú ni el pie)". Si aparece uno que sea del hecho y no de otro medio, usalo como `video` (`nota`: "Insertado en la nota de <medio>"). Es la forma más segura de llegar al post original, porque X e Instagram no se pueden abrir directo.
+- YouTube también vale: `site:youtube.com <tema>` con WebSearch, del canal de quien lo grabó o de la fuente oficial (club, Municipalidad, Provincia). Nada de transmisiones de TV ni partidos.
 - Con WebSearch, buscá videos de las últimas 48 h en TikTok, X e Instagram: virales y grabaciones de los hechos de las noticias elegidas. Ejemplos: `site:tiktok.com Rosario`, `video viral Rosario`, `<tema de la nota> video`, `site:x.com <tema>`.
 - Al menos 2 items de la tanda llevan `video`. Si no encontrás 2 que cumplan las reglas de arriba, poné los que haya y explicalo en el mensaje del commit.
 - Un viral puede ir como item propio con `cat: "viral"`, sin nota periodística: `url` es la publicación, `media` puede quedar vacío y no hace falta `carrusel`.

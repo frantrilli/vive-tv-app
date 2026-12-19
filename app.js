@@ -2,7 +2,7 @@
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const VOLS = ['ROSARIO', 'SANTA FE', 'REGIÓN', 'ARGENTINA', 'POLICIALES', 'POLÍTICA', 'ECONOMÍA', 'ESPECTÁCULOS', 'FÚTBOL', 'CLIMA', 'TRÁNSITO', 'SALUD', 'EDUCACIÓN', 'CULTURA'];
-const TANDAS = Array.from({ length: 24 }, (_, h) => String(h).padStart(2, '0') + ':12'); // revisa cada hora; publica solo si hay noticias nuevas
+const TANDAS = Array.from({ length: 24 }, (_, h) => h).filter(h => h === 0 || h >= 6).map(h => String(h).padStart(2, '0') + ':12'); // cada hora salvo de 1 a 5 (pausa nocturna); publica solo si hay noticias nuevas
 const MAX_REEL = 90;   // segundos máximos de un reel
 const MAX_SLIDE_VID = 15; // segundos máximos de una lámina con video
 
@@ -273,7 +273,7 @@ function draw() {
   if (!S) return; OVF = false;
   const [W, H] = size(); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
   if (S.fmt === 'reel') renderReel(cx, S); else renderSlide(cx, S, S.cur);
-  $('ovf').hidden = !OVF;
+  $('ovf').hidden = !OVF; syncCopy();
 }
 let raf = 0;
 function loop() {
@@ -398,10 +398,30 @@ $('sugUp').onchange = async e => {
 };
 const fmtT = t => { t = Math.max(0, t || 0); return `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`; };
 
+/* Créditos de las fotos y del video que van en la publicación */
+function creditos() {
+  if (!S) return '';
+  const used = S.fmt === 'carrusel' ? S.slides.slice(0, S.pages).map(s => s.m) : [S.main, S.frame && S.main];
+  const fotos = [...new Set(used.filter(m => m && m.kind === 'image' && (m.credit || m.fuente)).map(m => m.credit ? (/foto/i.test(m.credit) ? m.credit : 'Foto: ' + m.credit) : 'Foto: ' + m.fuente))];
+  const v = S.item.video && S.main && S.fmt === 'reel' ? [credito(S.item.video)] : [];
+  return [...fotos, ...v].join(' · ');
+}
+/* Texto del posteo: título, resumen, pregunta, créditos y hashtags. Se rearma solo hasta que lo edites. */
+const tagify = t => '#' + String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9ñÑ ]/g, '').split(/\s+/).filter(Boolean).map(w => w[0].toUpperCase() + w.slice(1).toLowerCase()).join('');
+function postText() {
+  const it = S.item, an = it.angulo || {}, k = catById(S.cat);
+  const tags = [...new Set(['#ViveTV', '#Rosario', S.volanta && tagify(S.volanta), k.id === 'deporte' && '#Deportes'].filter(t => t && t.length > 2))];
+  const cr = creditos();
+  return [S.titulo, it.resumen, an.pregunta && '💬 ' + an.pregunta, cr && '📷 ' + cr, it.fuente && !it.mio && 'Fuente: ' + it.fuente, '📺 Canal 64 de Claro TV', tags.join(' ')].filter(Boolean).join('\n\n');
+}
+function syncCopy(force) { if (!S || (!force && S.copyEdited)) return; const t = postText(); if ($('copyTx').value !== t) $('copyTx').value = t; }
+$('copyTx').oninput = () => { if (S) S.copyEdited = true; };
+$('copyRe').onclick = () => { if (!S) return; S.copyEdited = false; syncCopy(true); toast('Texto rearmado.'); };
+$('copyBtn').onclick = async () => { const t = $('copyTx').value; try { await navigator.clipboard.writeText(t); toast('Texto copiado: pegalo en Instagram o TikTok.'); } catch (e) { $('copyTx').select(); toast('Mantené apretado el texto para copiarlo.'); } };
 /* Créditos de las fotos que van en la publicación, para pegar en el copy */
 $('credCopy').onclick = async () => {
-  if (!S) return; const used = S.fmt === 'carrusel' ? S.slides.slice(0, S.pages).map(s => s.m) : [];
-  const t = [...new Set(used.filter(m => m && (m.credit || m.fuente)).map(m => m.credit ? (/foto/i.test(m.credit) ? m.credit : 'Foto: ' + m.credit) : 'Foto: ' + m.fuente))].join(' · ');
+  if (!S) return;
+  const t = creditos();
   if (!t) { toast('Estas fotos no traen crédito.'); return; }
   try { await navigator.clipboard.writeText(t); toast('Créditos copiados: pegalos en el copy.'); } catch (e) { toast(t); }
 };
