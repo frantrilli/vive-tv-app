@@ -31,6 +31,7 @@ Formato de `data/noticias.json`:
 
 Reglas
 - Frecuencia: la tarea revisa cada hora (a los :12). Si hay noticias nuevas, las suma arriba y conserva las anteriores de las últimas 24 h, hasta 12 en total. Si no hay nada nuevo, no publica.
+- Prioridad: 1) temas que son tendencia en varios medios (ver Radar de temas), 2) Rosario y la región, 3) virales de Rosario, 4) país y deporte.
 - Mezcla buscada en el archivo: Rosario y la región, país, deporte (Newell's, Central, Selección) y virales. Sin internacionales salvo que impacten acá.
 - Virales: priorizar los de Rosario y la región (lo que se comparte en redes rosarinas, casos curiosos de la ciudad, videos de vecinos). Buscarlos en La Capital, Rosario3, Rosario Plus y Aire de Santa Fe. Meter al menos uno local por tanda si hay alguno real y reciente; un viral nacional va solo si no hay local.
 - Búsqueda en redes para virales: además de los medios, usar WebSearch con palabras clave y lugares, por ejemplo: "Rosario viral", "video Rosario", "rosarinos", "se hizo viral Rosario", "vecinos Rosario video", y lugares como Monumento a la Bandera, Pichincha, Oroño, La Florida, Costanera, Parque Independencia, Fisherton, Funes, Villa Gobernador Gálvez y Granadero Baigorria. Sumar `site:tiktok.com`, `site:instagram.com`, `site:x.com`, `site:facebook.com` o `site:youtube.com` a la búsqueda (ej.: `Rosario viral site:tiktok.com`).
@@ -48,6 +49,14 @@ Reglas
 - No repetir: una noticia que ya está en el archivo no se vuelve a agregar (comparar por `url` y por tema). Mirar también las últimas tandas en el historial de git.
 - Cada item lleva `tanda`: la tanda en la que se agregó (la misma que el `tanda` de arriba si es nueva). Las que se conservan de antes mantienen su `tanda` original. La app muestra arriba las de la última tanda y pliega las anteriores.
 - En cada tanda se reescribe el archivo: nuevas arriba, después las que siguen vigentes (menos de 24 h), máximo 12.
+
+## Radar de temas (primer paso de cada tanda, obligatorio)
+Antes de elegir, armá una lista de los temas de los que más se habla AHORA. No alcanza con "Último momento" de La Capital: tiene sus propios tiempos y WebFetch a veces devuelve una copia guardada de hace horas.
+1. Portadas y "lo más leído": mirá con WebFetch las portadas de La Capital, Rosario3, Rosario Plus, Infobae, TN, Clarín y Olé (si alguna no abre, seguí con las otras). Anotá los temas que aparecen arriba o en "lo más leído".
+2. WebSearch de lo del día: `noticias hoy Rosario`, `viral hoy Argentina`, `qué pasó anoche` + la fecha, y nombres propios que se repitan en el paso 1.
+3. Cruce: un tema que aparece en **2 o más medios distintos** es tendencia y entra sí o sí en la tanda, aunque no sea de Rosario (por ejemplo: un evento de streaming, la despedida de un ídolo, un escándalo político). Si tiene un ángulo rosarino (jugadores de Newell's o Central, rosarinos involucrados), destacalo en la volanta y el carrusel.
+4. Eventos programados: si una nota anterior anunciaba algo para hoy o anoche (pelea, partido, recital, despedida), buscá el resultado o la crónica y sumala como nueva.
+5. Recién después completá con lo local de Último momento y los virales de redes.
 
 ## Búsqueda de videos sugeridos (obligatorio en cada tanda)
 - Con WebSearch, buscá videos de las últimas 48 h en TikTok, X e Instagram: virales y grabaciones de los hechos de las noticias elegidas. Ejemplos: `site:tiktok.com Rosario`, `video viral Rosario`, `<tema de la nota> video`, `site:x.com <tema>`.

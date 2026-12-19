@@ -1,7 +1,72 @@
 {
-  "actualizado": "2026-12-18T22:13:00-03:00",
-  "tanda": "2026-12-18-2213",
+  "actualizado": "2026-12-19T01:08:00-03:00",
+  "tanda": "2026-12-19-0108",
   "items": [
+    {
+      "id": "2026-12-19-vecchio-sarmiento",
+      "cat": "deporte",
+      "volanta": "CLÁSICO",
+      "tanda": "2026-12-19-0108",
+      "titulo": "Párense de Manos: Vecchio le ganó a Sarmiento en el clásico del ring",
+      "resumen": "El ex-Central venció al ex-Newell's por fallo dividido en la cuarta edición del evento, en la cancha de Platense. Los dos quedaron disconformes.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/19/emiliano-vecchio-vencio-por-fallo-dividido-a-brian-sarmiento-en-el-combate-de-futbolistas-del-parense-de-manos-iv/",
+      "fecha": "2026-12-18T22:17:00-03:00",
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797618917958/sites/rosario3/img/2026/12/18/parense-de-manos.jpg_928314581.jpg",
+          "credito": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "La pelea",
+          "titular": "Fallo dividido para el canalla",
+          "texto": "Fueron **tres rounds de tres minutos**. Vecchio pegó más fuerte en el primero y ganó **por fallo dividido**. Había más de **16 kilos** de diferencia entre los dos."
+        },
+        {
+          "etiqueta": "Después",
+          "titular": "Sarmiento se quejó y Vecchio ofreció revancha",
+          "texto": "Sarmiento reclamó por **la diferencia de peso**. Vecchio dijo que ganó **los tres rounds** y le ofreció una **revancha** en un peso más parejo."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-tevez-despedida",
+      "cat": "deporte",
+      "volanta": "TEVEZ",
+      "tanda": "2026-12-19-0108",
+      "titulo": "Tevez se despide con Messi y estrellas, y las invitó a Fuerte Apache",
+      "resumen": "El domingo juega su último partido en La Bombonera. Antes, quería llevar a los invitados a su barrio para un asado y un picado.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/carlos-tevez-tendra-invitados-lujo-su-partido-despedida-y-los-llevara-conocer-fuerte-apache-n10298133.html",
+      "fecha": "2026-12-17T15:17:00-03:00",
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/faef795d8fba36044aaa050f274fac34/adjuntos/203/imagenes/103/597/0103597916/1200x675/smart/image.jpg",
+          "credito": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/d41c1136045595d19fdd134727310fd7/adjuntos/203/imagenes/100/931/0100931536/2023-08-21-tevez-by_mbustamante-78658197jpg.jpg",
+          "credito": "Marcelo Bustamante / La Capital (archivo)"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Los invitados",
+          "titular": "Messi, Buffon, Ferdinand y Giggs",
+          "texto": "Están anunciados **Messi**, Batistuta, **Buffon**, Ferdinand, Giggs, Chiellini y Vidal, entre otros. Dirigen **Bianchi y Mancini**. Riquelme va, pero **no juega**."
+        },
+        {
+          "etiqueta": "El barrio",
+          "titular": "Asado y picado en Fuerte Apache",
+          "texto": "Tevez dijo que quería llevar a las figuras a **Fuerte Apache**, para que vean de dónde salió. El partido despedida es el **domingo 20** en **La Bombonera**."
+        }
+      ]
+    },
     {
       "id": "2026-12-18-paro-bancario",
       "cat": "ahora",
@@ -29,7 +94,8 @@
           "titular": "El gremio habla de crisis insostenible",
           "texto": "Apunta a la **pérdida de poder adquisitivo**, despidos y cierre de empresas, y critica la **reforma laboral**. Habrá **asambleas** en las sucursales."
         }
-      ]
+      ],
+      "tanda": "2026-12-18-2213"
     },
     {
       "id": "2026-12-18-lla-concejo",
@@ -58,7 +124,8 @@
           "titular": "Motos por app y fin de la tasa vial",
           "texto": "El bloque quiere habilitar **apps de motos**, **eliminar la tasa vial** y obligar al Ejecutivo a publicar **cuánto cuesta la política** a los vecinos."
         }
-      ]
+      ],
+      "tanda": "2026-12-18-2213"
     },
     {
       "id": "2026-12-18-aceiteros-bono",
@@ -87,7 +154,8 @@
           "titular": "La paritaria 2027 sigue abierta",
           "texto": "La negociación salarial pasó a **cuarto intermedio** y se retoma **la semana próxima**. La federación reclama un **salario mínimo vital y móvil** según la Constitución."
         }
-      ]
+      ],
+      "tanda": "2026-12-18-2213"
     },
     {
       "id": "2026-12-18-presupuesto-santa-fe",
@@ -116,7 +184,8 @@
           "titular": "Alivios para comercio y nuevos negocios",
           "texto": "Sigue la alícuota de **Ingresos Brutos del 2,5%** para comercio y servicios, con tope de facturación de **$400 millones**, y quien arranque en 2027 queda **exento por tres períodos**."
         }
-      ]
+      ],
+      "tanda": "2026-12-18-2213"
     },
     {
       "id": "2026-12-18-empresas-empleos",
@@ -145,7 +214,8 @@
           "titular": "La industria, la más golpeada",
           "texto": "La **industria manufacturera** perdió **119.791 trabajadores**. Casi todos los empleadores que cerraron (**99,7%**) tenían hasta 500 empleados."
         }
-      ]
+      ],
+      "tanda": "2026-12-18-2213"
     },
     {
       "id": "2026-12-18-cristina-tobillera",
@@ -179,7 +249,8 @@
           "titular": "No ven riesgo de fuga",
           "texto": "El fallo destaca que lleva **un año y medio sin incumplimientos** y tiene **custodia permanente** de la Federal. El fiscal Villar había pedido **rechazar** el planteo."
         }
-      ]
+      ],
+      "tanda": "2026-12-18-2213"
     },
     {
       "id": "2026-12-18-mallo-nacional",
@@ -213,7 +284,8 @@
           "titular": "Pocos minutos en 2026",
           "texto": "Fue **titular solo dos veces** en el Clausura y **cinco** en el Apertura. Fue clave en las **Copas de la Liga 2023 y 2024**. Decidirá según la oferta y su deseo."
         }
-      ]
+      ],
+      "tanda": "2026-12-18-2213"
     },
     {
       "id": "2026-12-18-milei-rosemblat",
@@ -242,7 +314,8 @@
           "titular": "Entrevista en Casa Rosada, sin fecha",
           "texto": "El Presidente aceptó **en X** y su equipo lo contactará **cuando vuelva de Estados Unidos**. Rosemblat se enteró **al aire** y lo celebró."
         }
-      ]
+      ],
+      "tanda": "2026-12-18-2213"
     }
   ]
 }
