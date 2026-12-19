@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-19T04:15:00-03:00",
-  "tanda": "2026-12-19-0415",
+  "actualizado": "2026-12-19T05:25:00-03:00",
+  "tanda": "2026-12-19-0525",
   "items": [
+    {
+      "id": "2026-12-19-morocho-mansilla-allanamientos",
+      "cat": "noticias",
+      "volanta": "POLICIALES",
+      "titulo": "Morocho Mansilla, otra vez en la mira: 19 allanamientos y 5 detenidos",
+      "resumen": "La Fiscalía investiga una red de búnkeres en el oeste rosarino que respondería al narco preso en una cárcel federal. Entre los detenidos habría una hermana y una hija de Mansilla, según trascendió.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/el-narco-morocho-mansilla-otra-vez-bajo-sospecha-cinco-detenidos-en-una-causa-por-drogas-balaceras-y-extorsiones-20261218-0059.html",
+      "fecha": "2026-12-18T21:00:00-03:00",
+      "tanda": "2026-12-19-0525",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Se nota en tu barrio cuando cae una banda así? Contanos",
+        "datoLocal": "Los operativos fueron en barrio Godoy, Santa Lucía, villa San Cayetano y Los Eucaliptos (Pellegrini y Circunvalación), más Pueblo Andino, Puerto Gaboto y Puerto General San Martín.",
+        "ideaNota": "Recorrer el oeste (Pellegrini y Circunvalación) y hablar con vecinos sobre cómo cambia la zona tras los allanamientos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797623223189/sites/rosario3/img/2022/06/16/masilla1.jpg_1362684774.jpg",
+          "fuente": "Rosario3",
+          "credito": "Archivo Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797623645157/sites/rosario3/img/2021/07/06/morocho_mansilla.jpeg_674070907.jpeg",
+          "fuente": "Rosario3",
+          "credito": "Archivo Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Golpe a la red del Morocho Mansilla",
+          "texto": "Hubo **19 allanamientos** en Rosario y la región y quedaron **cinco detenidos**. Según trascendió, entre ellos hay una hermana y una hija del narco, que sigue preso."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Imputación prevista para enero",
+          "texto": "Secuestraron **$4,7 millones**, cocaína, marihuana, una Amarok y **25 celulares**. La causa nació de teléfonos incautados en marzo; la audiencia imputativa sería en enero."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-25-anos-2001-rosario",
       "cat": "noticias",
