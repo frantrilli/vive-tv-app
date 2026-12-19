@@ -1,5 +1,7 @@
 # Tarea "Noticias Vive TV · app"
 
+Archivos que la tarea puede tocar: `data/noticias.json` y la carpeta `data/media/` (fotos de Pixabay bajadas). Nada más.
+
 Formato de `data/noticias.json`:
 
 ```json
@@ -84,8 +86,10 @@ Fotos
 
 ### Bancos de fotos libres (además de Wikimedia)
 - **Pexels** (imágenes ilustrativas y genéricas: tránsito, lluvia, compras, comida, celulares, escuelas). `curl -s -G https://api.pexels.com/v1/search --data-urlencode "query=<tema en inglés>" -d per_page=8 -d orientation=landscape -H "Authorization: dummy"`. La clave real la pone el entorno sola (secreto de red); si responde 401, no hay clave cargada: seguí sin Pexels y anotalo en el commit. Usá `src.large2x` tal cual. `fuente`: "Pexels", `credito`: "Foto: <photographer> / Pexels", `licencia`: "libre", `relacion`: "ilustrativa". Nunca uses Pexels para una persona o un lugar concreto: ahí no hay fotos reales del tema.
+- **Unsplash** (igual que Pexels: ilustrativas). `curl -s -G https://api.unsplash.com/search/photos --data-urlencode "query=<tema en inglés>" -d per_page=8 -d orientation=landscape -H "Authorization: Client-ID dummy"` (la clave real la pone el entorno). Si responde 401, no hay clave: seguí sin Unsplash. Usá `urls.regular` tal cual (Unsplash pide que se enlacen sus URLs, no se copian). `fuente`: "Unsplash", `credito`: "Foto: <user.name> / Unsplash", `licencia`: "libre", `relacion`: "ilustrativa".
+- **Pixabay** (ilustrativas). Solo si existe la variable `PIXABAY_KEY`: `curl -s -G https://pixabay.com/api/ -d key=$PIXABAY_KEY --data-urlencode "q=<tema>" -d lang=es -d image_type=photo -d orientation=horizontal -d per_page=8 -d safesearch=true`. Pixabay NO permite enlazar sus fotos: bajá la elegida (`largeImageURL`) a `data/media/AAAA-MM-DD/<id-noticia>-<n>.jpg`, achicada a 1280 px de ancho y calidad 80 (`python3 -c` con PIL, o `curl` a wsrv.nl con `&w=1280&q=80&output=jpg`), y en `src` poné la ruta relativa `data/media/...`. Máximo 1 foto de Pixabay por noticia. En cada tanda borrá las carpetas de `data/media/` de más de 2 días. `fuente`: "Pixabay", `credito`: "Foto: <user> / Pixabay", `licencia`: "libre", `relacion`: "ilustrativa".
 - **Openverse** (fotos con licencia libre de Flickr, Wikimedia y otros: personas, lugares, eventos de ediciones anteriores). `curl -s -G https://api.openverse.org/v1/images/ --data-urlencode "q=<tema>" -d page_size=8 -d license_type=commercial,modification`. Si existen las variables `OPENVERSE_CLIENT_ID` y `OPENVERSE_CLIENT_SECRET`, pedí antes un token (`POST https://api.openverse.org/v1/auth_tokens/token/` con `grant_type=client_credentials`) y mandalo como `Authorization: Bearer <token>`. Si responde "throttled", seguí sin Openverse. Usá `url` tal cual, y en `credito` "<creator> / <license> <license_version>" y la fuente original (`source`, ej. Flickr). Solo licencias que permiten uso comercial (by, by-sa, cc0, pdm); nada con "nc" ni "nd".
-- Orden para buscar: persona o lugar → Wikimedia, después Openverse; tema genérico → Pexels, después Wikimedia; evento futuro → Openverse o Wikimedia con fotos de ediciones anteriores.
+- Orden para buscar: persona o lugar → Wikimedia, después Openverse; tema genérico → Unsplash, Pexels o Pixabay (el que tenga clave), después Wikimedia; evento futuro → Openverse o Wikimedia con fotos de ediciones anteriores.
 - Wikimedia limita las consultas: usá su API (`https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=<tema>&gsrnamespace=6&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&format=json`) con `curl -A "vive-tv-bot/1.0"`, una búsqueda por vez y 5 segundos entre una y otra. Si devuelve "too many requests", esperá 30 segundos y seguí.
 
 ## Fuentes oficiales primero (para llegar antes que los medios)
