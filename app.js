@@ -148,10 +148,12 @@ function renderList() {
   $('empty').hidden = !!items.length; $('nextT').textContent = nextTanda();
   const card = it => {
     const k = catById(it.cat), th = (it.media || []).find(m => m.kind === 'image') || (it.media || [])[0];
-    const thumb = th ? (th.kind === 'image' ? proxied(th.src, 320) : (th.poster ? proxied(th.poster, 320) : '')) : '';
+    const ts = th ? (th.kind === 'image' ? th.src : th.poster) : '';
+    // dos capas: si la primera no carga, se ve la de abajo
+    const thumb = ts ? [proxied(ts, 320), altSrc(ts, 320)].filter(Boolean).map(u => `url('${esc(u)}')`).join(', ') : '';
     const f = itemFormats(it);
     return `<button class="card" data-id="${esc(it.id)}"><span class="xbtn" role="button" data-x="${esc(it.id)}" title="${it.mio ? 'Eliminar' : 'Ocultar'}" aria-label="${it.mio ? 'Eliminar' : 'Ocultar'}">✕</span>
-      <div class="th" style="background-image:url('${esc(thumb)}')">${(it.media || []).some(m => m.kind === 'video') || it.video ? `<span class="vid">▶ ${it.video ? esc(it.video.plataforma || 'VIDEO').toUpperCase() : 'VIDEO'}</span>` : ''}</div>
+      <div class="th" style="background-image:${thumb || 'none'}">${(it.media || []).some(m => m.kind === 'video') || it.video ? `<span class="vid">▶ ${it.video ? esc(it.video.plataforma || 'VIDEO').toUpperCase() : 'VIDEO'}</span>` : ''}</div>
       <div class="meta"><div class="k"><span class="tag" style="background:${k.bg};color:${k.fg}">${esc(k.name)}</span><span class="vola">${esc(it.volanta || '')}</span>${it.mio ? '<span class="redes">TU LINK</span>' : ''}${it.soloRedes ? '<span class="redes">SOLO REDES</span>' : ''}${it.primicia ? '<span class="redes prim">PRIMICIA</span>' : ''}</div>
       <h4>${esc(it.titulo)}</h4><div class="res">${esc(it.resumen || '')}</div>
       <div class="mt">${mediaTags(it)}</div>
@@ -185,18 +187,27 @@ function loadMedia(m) {
       const el = document.createElement('video'); el.muted = true; el.loop = true; el.playsInline = true; el.setAttribute('playsinline', ''); el.preload = 'auto'; el.crossOrigin = 'anonymous';
       el.src = m.url; vHold().appendChild(el);
       const done = () => { m.el = el; m.w = el.videoWidth; m.h = el.videoHeight; res(m); };
-      el.addEventListener('loadeddata', done, { once: true }); el.addEventListener('error', () => res(null), { once: true });
+      const to = setTimeout(() => res(null), 20000);
+      el.addEventListener('loadeddata', () => { clearTimeout(to); done(); }, { once: true }); el.addEventListener('error', () => { clearTimeout(to); res(null); }, { once: true });
       el.play().catch(() => {});
     } else {
       const el = new Image(); el.crossOrigin = 'anonymous'; el.decoding = 'async';
-      el.onload = () => { m.el = el; m.w = el.naturalWidth; m.h = el.naturalHeight; res(m); }; el.onerror = () => { if (m.alt && el.src !== m.alt) { el.src = m.alt; return; } res(null); }; el.src = m.url;
+      let tried = false, fin = false; const end = v => { if (fin) return; fin = true; clearTimeout(to); res(v); };
+      const to = setTimeout(() => end(null), 10000); // una foto trabada no puede congelar el editor
+      el.onload = () => { m.el = el; m.w = el.naturalWidth; m.h = el.naturalHeight; end(m); };
+      el.onerror = () => { if (m.alt && !tried) { tried = true; el.src = m.alt; return; } end(null); }; el.src = m.url;
     }
   });
 }
 const mk = (kind, url, extra = {}) => ({ kind, url, z: 1, ox: 0, oy: 0, ...extra });
 /* Las fotos de las notas viven en otros sitios: pasan por wsrv.nl, que las achica y permite exportarlas.
    Si wsrv falla (por ejemplo, Wikimedia le limita las descargas), se prueba la foto directa: sirve si el sitio permite CORS. */
-const proxied = (src, w) => /^https?:/i.test(src) && !src.startsWith(location.origin) ? `https://wsrv.nl/?url=${encodeURIComponent(src)}&w=${w || 1600}&we&output=jpg&q=88` : src;
+const wsrv = (src, w) => `https://wsrv.nl/?url=${encodeURIComponent(src)}&w=${w || 1600}&we&output=jpg&q=88`;
+/* Sitios que permiten CORS y no conviene pasar por wsrv (Wikimedia le limita las descargas): van directo. */
+const DIRECT = /^https:\/\/(upload\.wikimedia\.org|api\.openverse\.org|images\.unsplash\.com|images\.pexels\.com)\//i;
+const proxied = (src, w) => !/^https?:/i.test(src) || src.startsWith(location.origin) || DIRECT.test(src) ? src : wsrv(src, w);
+/* Segunda opción si la primera falla: la directa si pasó por wsrv, o wsrv si iba directa. */
+const altSrc = (src, w) => !/^https?:/i.test(src) || src.startsWith(location.origin) ? null : DIRECT.test(src) ? wsrv(src, w) : src;
 const isH = m => m && m.w > m.h;
 
 /* ================= ESTADO DE LA PUBLICACIÓN ================= */
@@ -204,7 +215,7 @@ async function openItem(it) {
   if (!it) return;
   showView('vEdit'); $('ttl').textContent = it.volanta || 'Nueva publicación';
   cx.clearRect(0, 0, cv.width, cv.height);
-  const media = await Promise.all((it.media || []).map(m => loadMedia(mk(m.kind, m.kind === 'image' ? proxied(m.src) : m.src, { credit: m.credito, fuente: m.fuente, alt: m.kind === 'image' && proxied(m.src) !== m.src ? m.src : null }))));
+  const media = await Promise.all((it.media || []).map(m => loadMedia(mk(m.kind, m.kind === 'image' ? proxied(m.src) : m.src, { credit: m.credito, fuente: m.fuente, alt: m.kind === 'image' ? altSrc(m.src) : null }))));
   const ok = media.filter(Boolean);
   const vids = ok.filter(m => m.kind === 'video'), imgs = ok.filter(m => m.kind === 'image');
   const slideMedia = [...imgs, ...vids.filter(isH)];
