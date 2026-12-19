@@ -25,11 +25,12 @@ async function loadFeed(force) {
     if (!r.ok) throw new Error(r.status); FEED = await r.json();
   } catch (e) { if (!FEED.items.length) { $('upd').textContent = 'Sin conexión y sin noticias guardadas.'; return; } }
   $('upd').innerHTML = `Última tanda: <b>${esc(new Date(FEED.actualizado).toLocaleString('es-AR', { weekday: 'short', hour: '2-digit', minute: '2-digit' }))}</b> · próxima a las ${nextTanda()}`;
-  renderList();
+  renderFilters(); renderList();
 }
 function renderFilters() {
   const opts = [{ id: 'todas', label: 'Todas', bg: '#2a2a32', fg: '#fff' }, ...CATS.map(c => ({ id: c.id, label: c.label, bg: c.bg, fg: c.fg }))];
-  $('filters').innerHTML = opts.map(o => `<button class="chip${FILTER === o.id ? ' on' : ''}" data-k="${o.id}" style="background:${o.bg};color:${o.fg}">${esc(o.label)}</button>`).join('');
+  const cnt = id => (FEED.items || []).filter(it => id === 'todas' || it.cat === id).length;
+  $('filters').innerHTML = opts.map(o => `<button class="chip${FILTER === o.id ? ' on' : ''}" data-k="${o.id}" style="background:${o.bg};color:${o.fg}">${esc(o.label)}${(FEED.items || []).length ? ` · ${cnt(o.id)}` : ''}</button>`).join('');
   $('filters').querySelectorAll('button').forEach(b => b.onclick = () => { FILTER = b.dataset.k; renderFilters(); renderList(); });
 }
 function itemFormats(it) {

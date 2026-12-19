@@ -30,7 +30,9 @@ Formato de `data/noticias.json`:
 ```
 
 Reglas
-- Frecuencia: la tarea revisa cada hora (a los :12). Si hay noticias nuevas, las suma arriba y conserva las anteriores de las últimas 24 h, hasta 12 en total. Si no hay nada nuevo, no publica.
+- Frecuencia: la tarea revisa cada hora (a los :12). Si hay noticias nuevas, las suma arriba y conserva las anteriores de las últimas 24 h, hasta 40 en total. Si no hay nada nuevo, no publica.
+- Cantidad: no hay tope por tanda. Sumá TODO lo nuevo que sea relevante para Rosario y el país (lo que un medio local publicaría en redes), no solo lo más destacado. Como guía: 6 a 15 nuevas por tanda en horario diurno, menos de noche. Es mejor que el equipo tenga de más para elegir a que se pierda algo importante. Lo que no entra es lo intrascendente: notas de servicio sin novedad, columnas de opinión, notas comerciales o recomendaciones de series.
+- Fuentes a recorrer en cada tanda (portada, último momento y lo más leído): La Capital, Rosario3, Rosario Plus, Aire de Santa Fe, El Ciudadano, Conclusión, Infobae, TN, Clarín, La Nación, Página 12, Olé, TyC Sports. Más redes con WebSearch (ver abajo). Si una no abre, seguí con las otras.
 - Prioridad: 1) temas que son tendencia en varios medios (ver Radar de temas), 2) Rosario y la región, 3) virales de Rosario, 4) país y deporte.
 - Mezcla buscada en el archivo: Rosario y la región, país, deporte (Newell's, Central, Selección) y virales. Sin internacionales salvo que impacten acá.
 - Virales: priorizar los de Rosario y la región (lo que se comparte en redes rosarinas, casos curiosos de la ciudad, videos de vecinos). Buscarlos en La Capital, Rosario3, Rosario Plus y Aire de Santa Fe. Meter al menos uno local por tanda si hay alguno real y reciente; un viral nacional va solo si no hay local.
@@ -48,7 +50,7 @@ Reglas
 - Video directo: solo si hay un MP4 público (`"kind": "video"` en `media`, con `"w"` y `"h"`).
 - No repetir: una noticia que ya está en el archivo no se vuelve a agregar (comparar por `url` y por tema). Mirar también las últimas tandas en el historial de git.
 - Cada item lleva `tanda`: la tanda en la que se agregó (la misma que el `tanda` de arriba si es nueva). Las que se conservan de antes mantienen su `tanda` original. La app muestra arriba las de la última tanda y pliega las anteriores.
-- En cada tanda se reescribe el archivo: nuevas arriba, después las que siguen vigentes (menos de 24 h), máximo 12.
+- En cada tanda se reescribe el archivo: nuevas arriba, después las que siguen vigentes (menos de 24 h), máximo 40. Si se pasa de 40, salen primero las más viejas y menos relevantes.
 
 ## Radar de temas (primer paso de cada tanda, obligatorio)
 Antes de elegir, armá una lista de los temas de los que más se habla AHORA. No alcanza con "Último momento" de La Capital: tiene sus propios tiempos y WebFetch a veces devuelve una copia guardada de hace horas.
