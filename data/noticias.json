@@ -1,7 +1,288 @@
 {
-  "actualizado": "2026-12-19T05:25:00-03:00",
-  "tanda": "2026-12-19-0525",
+  "actualizado": "2026-12-19T07:15:00-03:00",
+  "tanda": "2026-12-19-0715",
   "items": [
+    {
+      "id": "2026-12-19-desempleo-gran-rosario",
+      "cat": "noticias",
+      "volanta": "EMPLEO",
+      "titulo": "El desempleo trepó al 9,9% en el Gran Rosario, de los más altos",
+      "resumen": "Según el INDEC, la desocupación nacional pasó de 6,6% a 8,3% en un año y el Gran Rosario quedó entre los cuatro aglomerados con peor registro.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/-economia-negocios-agro-/el-desempleo-salto-de-66-a-83-en-el-pais-y-en-el-gran-rosario-llego-a-99-de-los-mas-altos-20261218-0058.html",
+      "fecha": "2026-12-18T12:00:00-03:00",
+      "tanda": "2026-12-19-0715",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te costó conseguir o mantener el laburo este año? Contanos",
+        "datoLocal": "En el Gran Rosario 1 de cada 10 personas que buscan trabajo no lo consigue: 9,9%, un punto más que hace un año. Solo están peor el conurbano, Gran Córdoba y Santa Rosa.",
+        "ideaNota": "Hablar con gente que busca trabajo en la peatonal o en una agencia de empleo de Rosario."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797623139269/sites/rosario3/img/2026/12/18/empleo.jpg_395595010.jpg",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "El desempleo, en su peor nivel en 5 años",
+          "texto": "El INDEC midió **8,3% de desocupación** en el país en el tercer trimestre, contra 6,6% un año antes. Es el registro más alto desde la pandemia."
+        },
+        {
+          "etiqueta": "En Rosario",
+          "titular": "Gran Rosario, entre los más golpeados",
+          "texto": "La región llegó a **9,9%**, un punto más que en 2025. Solo la superan el conurbano (10,2%), **Gran Córdoba (10,9%)** y **Santa Rosa (13,1%)**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-detenido-ataque-pj",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "Detuvieron al sospechoso del ataque incendiario a la sede del PJ",
+      "resumen": "Es un hombre de 56 años identificado con las cámaras Lince. Lo acusan por la molotov contra la casona de Sarmiento al 1700 y será imputado el martes.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/detuvieron-al-sospechoso-del-ataque-incendiario-contra-la-sede-del-pj-de-rosario-tiene-56-anos-y-sera-imputado-el-martes-20261218-0071.html",
+      "fecha": "2026-12-18T12:00:00-03:00",
+      "tanda": "2026-12-19-0715",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué te parece que hayan dado con el autor gracias a las cámaras?",
+        "datoLocal": "El ataque fue el 8 de diciembre en Sarmiento al 1700, cerca de Pellegrini. El detenido cayó en el centro y cerca de Cochabamba al 1800 hallaron un bidón con posible combustible.",
+        "ideaNota": "Ir a la sede del PJ en Sarmiento al 1700 y mostrar cómo quedó la puerta."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/pj-molotov1.jpg",
+          "fuente": "Conclusión"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.perfil.com/prod/images/hero/d44a20235dcf-pj-1.jpg",
+          "fuente": "Perfil",
+          "credito": "NA"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797635999952/sites/rosario3/img/2026/12/09/sede_pj_2.jpg_928314581.jpg",
+          "fuente": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/pj-ataque-incendiario1.jpg",
+          "fuente": "Conclusión"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "Cayó el acusado de la molotov al PJ",
+          "texto": "La PDI detuvo a un **hombre de 56 años** en el centro. Lo identificaron con las imágenes del sistema de **cámaras Lince**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Imputación el martes",
+          "texto": "La fiscal **Noelia Navone** le atribuye daños e intimidación pública. La audiencia está prevista para el **martes 22**. No trascendió su nombre."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-parana-vuelve-a-subir",
+      "cat": "alerta",
+      "volanta": "RÍO PARANÁ",
+      "titulo": "El Paraná volvió a subir en Rosario y quedó a 14 cm de la alerta",
+      "resumen": "El río marcó 4,87 metros en el puerto y el INA anticipa lluvias que podrían sostener la crecida y acercarlo a la alerta en 10 a 15 días.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/el-parana-volvio-a-subir-en-rosario-y-anticipan-lluvias-que-podrian-sostener-la-crecida-en-los-proximos-dias-20261218-0070.html",
+      "fecha": "2026-12-18T12:00:00-03:00",
+      "tanda": "2026-12-19-0715",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Fuiste a ver el río? Mandanos tu foto de la costa",
+        "datoLocal": "La alerta en Rosario es a 5 metros y la evacuación a 5,30. Por ahora no hay evacuados en el departamento Rosario.",
+        "ideaNota": "Recorrer la costanera y la zona de islas para mostrar hasta dónde llega el agua."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1794491331440/sites/rosario3/img/2026/10/26/rioaltura.jpg_815021171.jpg",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "El río, a 4,87 metros en Rosario",
+          "texto": "Subió **2 cm** desde el miércoles y quedó **14 cm debajo de la alerta** (5 m). No hay evacuados en el departamento Rosario."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Podría acercarse a la alerta",
+          "texto": "El INA prevé lluvias en el tramo La Paz–Rosario y una **suba gradual** que en **10 a 15 días** podría acercarse o superar la alerta. Aguas arriba, Paraná ya pasó la evacuación."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-paro-aeropuertos-rosario",
+      "cat": "ahora",
+      "volanta": "FIESTAS",
+      "titulo": "Paro de ATE en aeropuertos: qué pasa con los vuelos de Rosario",
+      "resumen": "ATE listó seis vuelos de Aerolíneas desde Rosario entre el 22 y el 30 de diciembre, pero el aeropuerto aclaró que no se verán afectados.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/paro-en-aeropuertos-con-medidas-de-ate-sobre-100-vuelos-que-pasara-con-los-de-rosario-20261218-0055.html",
+      "fecha": "2026-12-18T12:00:00-03:00",
+      "tanda": "2026-12-19-0715",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Viajás en avión para las Fiestas? ¿Te preocupa el paro?",
+        "datoLocal": "Los vuelos listados desde Rosario son AA 1711, 1715, 1713, 1709 y 1707. El aeropuerto dice que siguen normales porque las tareas de la ANAC ya las hace la Provincia.",
+        "ideaNota": "Ir al aeropuerto de Fisherton y hablar con pasajeros que viajan en las Fiestas."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1791919248698/sites/rosario3/img/2026/10/13/aeropuerto_rosario.png_957223930.png",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "ATE apunta a 100 vuelos de las Fiestas",
+          "texto": "El gremio adhiere al paro del **lunes 21** y publicó vuelos afectados del **22 al 31 de diciembre**. Entre ellos, **seis desde Rosario**."
+        },
+        {
+          "etiqueta": "En Rosario",
+          "titular": "El aeropuerto dice que no hay cambios",
+          "texto": "El Aeropuerto de Rosario aclaró que esos vuelos **no se verán afectados**: las funciones de la ANAC ya las cumple **la Provincia**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-franco-pisso-youtuber-del-ano",
+      "cat": "viral",
+      "volanta": "ROSARINO",
+      "titulo": "El rosarino Franco Pisso, YouTuber del Año, contra las apuestas",
+      "resumen": "Ganó por voto del público en los Premios Laura y, al recibirlo, volvió a cuestionar a quienes promocionan casinos online.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/el-rosarino-franco-pisso-fue-elegido-youtuber-del-ano-y-reafirmo-su-postura-contra-las-apuestas-online-20261218-0049.html",
+      "fecha": "2026-12-18T12:00:00-03:00",
+      "tanda": "2026-12-19-0715",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Los influencers deberían dejar de promocionar apuestas online?",
+        "datoLocal": "Pisso es rosarino y en 2024 el Concejo lo distinguió como comunicador y docente.",
+        "ideaNota": "Preguntar a chicos y padres en la calle qué opinan de la publicidad de casinos online en redes."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797619287818/sites/rosario3/img/2026/12/18/franco_pisso.png_786111822.png",
+          "fuente": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797619341642/sites/rosario3/img/2026/12/18/franco_pisso_1.png_957223930.png",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "Un rosarino, YouTuber del Año",
+          "texto": "Franco Pisso ganó en los **Premios Laura**, la primera premiación de creadores de YouTube del país. Lo eligió **el público**."
+        },
+        {
+          "etiqueta": "Su postura",
+          "titular": "No a los casinos online",
+          "texto": "Dijo que **rechazó ofertas millonarias** para promocionar apuestas y criticó a influencers que lo hacen, por el daño en **adolescentes**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-river-belgrano-trofeo-campeones",
+      "cat": "deporte",
+      "volanta": "FINAL",
+      "titulo": "River y Belgrano juegan hoy el Trofeo de Campeones en Córdoba",
+      "resumen": "La final es este sábado a las 19.30 en el Kempes, por TNT Sports Premium y HBO Max. El ganador jugaría dos veces con Boca en 2027.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/deportes/river-y-belgrano-palpitaron-la-final-de-este-sabado-y-sobrevolo-otra-vez-la-chance-de-dos-superclasicos-motiva-mas-20261218-0074.html",
+      "fecha": "2026-12-18T12:00:00-03:00",
+      "tanda": "2026-12-19-0715",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Quién se queda con el Trofeo de Campeones: River o Belgrano?",
+        "datoLocal": "Se juega a las 19.30 en Córdoba y se ve por TNT Sports Premium y HBO Max.",
+        "ideaNota": "Armar una encuesta en redes con el pronóstico de los hinchas rosarinos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797643432055/sites/rosario3/img/2026/12/18/beltran_zelarayan.jpg_815021172.jpg",
+          "fuente": "Rosario3",
+          "credito": "LPF"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Hoy",
+          "titular": "Final en el Kempes a las 19.30",
+          "texto": "**River y Belgrano** definen el Trofeo de Campeones en Córdoba. Va por **TNT Sports Premium** y **HBO Max**."
+        },
+        {
+          "etiqueta": "Lo que está en juego",
+          "titular": "Dos posibles cruces con Boca",
+          "texto": "El campeón jugará la **Supercopa Argentina** y la **Supercopa Internacional** contra Boca en 2027. Beltrán admitió que eso \"motiva más\"."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-explosivo-ypf-milei",
+      "cat": "noticias",
+      "volanta": "PAÍS",
+      "titulo": "Milei habló de \"intento de atentado\" por el explosivo enviado a YPF",
+      "resumen": "Seguridad de YPF detectó un paquete con explosivos en su sede de Puerto Madero y la Policía lo desactivó. Milei denunció otro envío a Parques Nacionales, sin confirmación oficial aparte.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/milei-califico-como-intento-de-atentado-el-envio-de-explosivos-a-ypf-y-denuncio-otro-caso-contra-un-funcionario-20261218-0073.html",
+      "fecha": "2026-12-18T12:00:00-03:00",
+      "tanda": "2026-12-19-0715",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te preocupa este tipo de hechos? Leemos tus comentarios",
+        "datoLocal": "Hubo también alarma por paquetes sospechosos en el Correo Argentino, según Rosario3.",
+        "ideaNota": "Consultar en el Correo de Rosario si cambiaron los controles de envíos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797639686745/sites/rosario3/img/2026/12/18/milei_1.jpg_760710429.jpg",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "Explosivo en la sede de YPF",
+          "texto": "Seguridad de YPF lo detectó al escanear la correspondencia el **jueves 17** en **Puerto Madero**. La **Policía de la Ciudad** lo desactivó y la Justicia investiga."
+        },
+        {
+          "etiqueta": "Lo que dijo",
+          "titular": "Milei: \"intento de atentado\"",
+          "texto": "Se solidarizó con **Horacio Marín** y denunció otro envío al director de **Parques Nacionales**. Ese caso solo lo mencionó Milei; **no está confirmado** por otra fuente."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-morocho-mansilla-allanamientos",
       "cat": "noticias",
@@ -381,345 +662,6 @@
         "pregunta": "¿Quién ganó para vos: Vecchio o Sarmiento?",
         "datoLocal": "Un clásico rosarino fuera de la cancha: el ex-Central le ganó al ex-Newell's.",
         "ideaNota": "Preguntarles a hinchas de los dos clubes si quieren ver la revancha."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-19-tevez-despedida",
-      "cat": "deporte",
-      "volanta": "TEVEZ",
-      "tanda": "2026-12-19-0108",
-      "titulo": "Tevez se despide con Messi y estrellas, y las invitó a Fuerte Apache",
-      "resumen": "El domingo juega su último partido en La Bombonera. Antes, quería llevar a los invitados a su barrio para un asado y un picado.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/carlos-tevez-tendra-invitados-lujo-su-partido-despedida-y-los-llevara-conocer-fuerte-apache-n10298133.html",
-      "fecha": "2026-12-17T15:17:00-03:00",
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/faef795d8fba36044aaa050f274fac34/adjuntos/203/imagenes/103/597/0103597916/1200x675/smart/image.jpg",
-          "credito": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/d41c1136045595d19fdd134727310fd7/adjuntos/203/imagenes/100/931/0100931536/2023-08-21-tevez-by_mbustamante-78658197jpg.jpg",
-          "credito": "Marcelo Bustamante / La Capital (archivo)"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Los invitados",
-          "titular": "Messi, Buffon, Ferdinand y Giggs",
-          "texto": "Están anunciados **Messi**, Batistuta, **Buffon**, Ferdinand, Giggs, Chiellini y Vidal, entre otros. Dirigen **Bianchi y Mancini**. Riquelme va, pero **no juega**."
-        },
-        {
-          "etiqueta": "El barrio",
-          "titular": "Asado y picado en Fuerte Apache",
-          "texto": "Tevez dijo que quería llevar a las figuras a **Fuerte Apache**, para que vean de dónde salió. El partido despedida es el **domingo 20** en **La Bombonera**."
-        }
-      ],
-      "angulo": {
-        "pregunta": "¿A qué figura de la lista te gustaría ver en la cancha?",
-        "datoLocal": "El rosarino Messi está entre los invitados al partido del domingo 20 en La Bombonera.",
-        "ideaNota": "Juntar a hinchas rosarinos que van a viajar a ver la despedida."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-18-paro-bancario",
-      "cat": "ahora",
-      "volanta": "PARO",
-      "titulo": "Los bancarios se suman al paro de la CGT del 21 de diciembre",
-      "resumen": "La Bancaria frenará la atención en las últimas cuatro horas de la jornada y hará asambleas en los lugares de trabajo.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/los-bancarios-se-suman-al-paro-la-cgt-como-sera-la-medida-fuerza-n10298098.html",
-      "fecha": "2026-12-17T13:06:00-03:00",
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/6799008aa22479fbf0c67c8a0570b4d2/adjuntos/203/imagenes/101/261/0101261756/1200x675/2788x1526:2808x1546/la-bancariajpg.jpg",
-          "credito": "La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Bancos con atención cortada el lunes",
-          "texto": "La Bancaria adhiere al **paro nacional de la CGT** del **21 de diciembre**. Para las **últimas cuatro horas** de la jornada; el horario exacto lo fija cada seccional."
-        },
-        {
-          "etiqueta": "Por qué",
-          "titular": "El gremio habla de crisis insostenible",
-          "texto": "Apunta a la **pérdida de poder adquisitivo**, despidos y cierre de empresas, y critica la **reforma laboral**. Habrá **asambleas** en las sucursales."
-        }
-      ],
-      "tanda": "2026-12-18-2213",
-      "angulo": {
-        "pregunta": "¿Tenés que hacer trámites en el banco el lunes 21?",
-        "datoLocal": "Las sucursales de Rosario cortan la atención las últimas cuatro horas; el horario lo fija cada seccional.",
-        "ideaNota": "Consultar a la seccional Rosario de La Bancaria a qué hora cierran y avisar a la audiencia."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-18-lla-concejo",
-      "cat": "noticias",
-      "volanta": "CONCEJO",
-      "titulo": "Uber, cuidacoches y TGI: el primer año de LLA en el Concejo",
-      "resumen": "El bloque libertario repasó las tres propuestas que se convirtieron en ordenanza y lo que le queda pendiente para 2027.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/uber-habilitado-cuidacoches-y-tope-la-tgi-los-logros-la-libertad-avanza-su-primer-ano-el-concejo-n10298223.html",
-      "fecha": "2026-12-17T22:05:00-03:00",
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/1c1f50003dfbeb41d8ed775e1012d3ac/adjuntos/203/imagenes/103/598/0103598611/2026-12-17-aleart.jpg",
-          "credito": "La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Lo aprobado",
-          "titular": "Tres cambios que ya rigen en Rosario",
-          "texto": "Se habilitaron **apps como Uber y Didi**, se **prohibió la actividad de cuidacoches** y se fijó que la **TGI no aumente por encima de la inflación**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Motos por app y fin de la tasa vial",
-          "texto": "El bloque quiere habilitar **apps de motos**, **eliminar la tasa vial** y obligar al Ejecutivo a publicar **cuánto cuesta la política** a los vecinos."
-        }
-      ],
-      "tanda": "2026-12-18-2213",
-      "angulo": {
-        "pregunta": "¿Usás Uber o Didi en Rosario? ¿Cambió algo para vos?",
-        "datoLocal": "Rige en Rosario: apps de viaje habilitadas, cuidacoches prohibidos y TGI con tope en la inflación.",
-        "ideaNota": "Preguntar a vecinos en el centro si notan menos cuidacoches."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-18-aceiteros-bono",
-      "cat": "noticias",
-      "volanta": "GREMIALES",
-      "titulo": "Aceiteros cobrarán un bono de fin de año de $2,44 millones",
-      "resumen": "La federación y el sindicato de San Lorenzo cerraron con las cámaras del sector una suma extraordinaria no remunerativa en dos cuotas.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/economia/los-trabajadores-aceiteros-cobraran-un-bono-244-millones-fin-ano-n10298209.html",
-      "fecha": "2026-12-17T21:09:00-03:00",
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/964848d708d10935345fca092cdbce09/adjuntos/203/imagenes/103/598/0103598463/1200x675/smart/aceiteros88.jpg",
-          "credito": "La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "El acuerdo",
-          "titular": "$2.443.340 en dos pagos",
-          "texto": "La suma es **no remunerativa** y se paga antes del **10 de enero** y del **10 de febrero de 2027**. El gremio la considera participación en las ganancias."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "La paritaria 2027 sigue abierta",
-          "texto": "La negociación salarial pasó a **cuarto intermedio** y se retoma **la semana próxima**. La federación reclama un **salario mínimo vital y móvil** según la Constitución."
-        }
-      ],
-      "tanda": "2026-12-18-2213",
-      "angulo": {
-        "pregunta": "¿En tu trabajo hay bono de fin de año?",
-        "datoLocal": "El sindicato de San Lorenzo, en el cordón industrial del Gran Rosario, es parte del acuerdo.",
-        "ideaNota": "Hablar con trabajadores aceiteros del cordón sobre el bono y la paritaria."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-18-presupuesto-santa-fe",
-      "cat": "noticias",
-      "volanta": "SANTA FE",
-      "titulo": "Santa Fe ya tiene presupuesto 2027 y nuevo esquema impositivo",
-      "resumen": "El Senado le dio sanción definitiva por unanimidad al presupuesto y a la ley tributaria, con beneficios para comercios, pymes y nuevos emprendimientos.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/economia/el-senado-aprobo-el-presupuesto-provincial-2027-y-el-esquema-impositivo-n10298199.html",
-      "fecha": "2026-12-17T19:45:00-03:00",
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/3016a51d087cbb4aefa1d29b71aa523c/adjuntos/203/imagenes/103/598/0103598344/2026-12-17-senado-santa-fe.jpg",
-          "credito": "La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Los números",
-          "titular": "Casi $19 billones para 2027",
-          "texto": "Prevé recursos por **$18,87 billones** y destina **$2,45 billones** a obras viales, escuelas, salud y agua. Se aprobó **por unanimidad**."
-        },
-        {
-          "etiqueta": "Impuestos",
-          "titular": "Alivios para comercio y nuevos negocios",
-          "texto": "Sigue la alícuota de **Ingresos Brutos del 2,5%** para comercio y servicios, con tope de facturación de **$400 millones**, y quien arranque en 2027 queda **exento por tres períodos**."
-        }
-      ],
-      "tanda": "2026-12-18-2213",
-      "angulo": {
-        "pregunta": "¿Qué obra te gustaría que se haga en tu barrio en 2027?",
-        "datoLocal": "Ingresos Brutos sigue en 2,5% para comercio y servicios, y quien abra un negocio en 2027 queda exento por tres períodos.",
-        "ideaNota": "Preguntar a comerciantes de Rosario cómo les pega el nuevo esquema."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-18-empresas-empleos",
-      "cat": "noticias",
-      "volanta": "EMPLEO",
-      "titulo": "Con Milei se perdieron 32 empresas y 466 empleos por día, según CEPA",
-      "resumen": "Un informe con datos de la Superintendencia de Riesgos del Trabajo mide la caída entre noviembre de 2023 y septiembre de 2026.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/economia/en-la-gestion-milei-se-perdieron-dia-32-empresas-y-466-empleos-n10298207.html",
-      "fecha": "2026-12-17T21:12:00-03:00",
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/704010c6ae1703b2d8c03e2235cfd910/adjuntos/203/imagenes/100/109/0100109752/1200x675/smart/pymesjpg.jpg",
-          "credito": "La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Los datos",
-          "titular": "Casi 483 mil puestos registrados menos",
-          "texto": "En 34 meses cerraron **32.862 empleadores** y se perdieron **482.596 empleos registrados**, un **4,9%** menos. Los datos son de un informe del CEPA."
-        },
-        {
-          "etiqueta": "Quién pierde",
-          "titular": "La industria, la más golpeada",
-          "texto": "La **industria manufacturera** perdió **119.791 trabajadores**. Casi todos los empleadores que cerraron (**99,7%**) tenían hasta 500 empleados."
-        }
-      ],
-      "tanda": "2026-12-18-2213",
-      "angulo": {
-        "pregunta": "¿Conocés a alguien que perdió el trabajo este año?",
-        "datoLocal": "La industria manufacturera fue la más golpeada, un sector con mucho peso en Rosario y el cordón.",
-        "ideaNota": "Contar el caso de una pyme rosarina que cerró o achicó personal."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-18-cristina-tobillera",
-      "cat": "noticias",
-      "volanta": "JUSTICIA",
-      "titulo": "Casación ordenó sacarle la tobillera electrónica a Cristina Kirchner",
-      "resumen": "La Sala IV también levantó las restricciones a las visitas en su prisión domiciliaria, con un voto en disidencia.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/politica/la-justicia-ordeno-sacarle-la-tobillera-cristina-kirchner-y-flexibilizo-el-regimen-visitas-n10298158.html",
-      "fecha": "2026-12-17T16:30:00-03:00",
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/e64d02672baee36305521aa87b65efc0/adjuntos/203/imagenes/103/417/0103417257/2026-09-21-cristina.jpg",
-          "credito": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/2cd88b7d674027f5951ca49b769e345a/adjuntos/203/imagenes/103/598/0103598036/642x0/smart/image.png",
-          "credito": "La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "La decisión",
-          "titular": "Sin tobillera y visitas sin permiso",
-          "texto": "Con los votos de **Borinsky y Barroetaveña** (Hornos votó en contra), podrá recibir gente **sin autorización judicial previa** y ya no usará la **tobillera**."
-        },
-        {
-          "etiqueta": "Los argumentos",
-          "titular": "No ven riesgo de fuga",
-          "texto": "El fallo destaca que lleva **un año y medio sin incumplimientos** y tiene **custodia permanente** de la Federal. El fiscal Villar había pedido **rechazar** el planteo."
-        }
-      ],
-      "tanda": "2026-12-18-2213",
-      "angulo": {
-        "pregunta": "¿Estás de acuerdo con el fallo?",
-        "datoLocal": "Fallo de la Sala IV de Casación con un voto en disidencia; no hay impacto local directo en la nota.",
-        "ideaNota": "Explicar en un video corto qué cambia en su prisión domiciliaria."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-18-mallo-nacional",
-      "cat": "deporte",
-      "volanta": "CENTRAL",
-      "titulo": "Nacional de Montevideo quiere a Facundo Mallo",
-      "resumen": "El club uruguayo busca un central para la Libertadores y confirmó el interés, aunque en Arroyito todavía no hay una oferta formal.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/central-el-mercado-pases-facundo-mallo-interesa-nacional-montevideo-n10298160.html",
-      "fecha": "2026-12-17T16:47:00-03:00",
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/69bc4a22abeff9c85a2e111e79165dde/adjuntos/203/imagenes/103/598/0103598027/mallolv.jpg",
-          "credito": "Leonardo Vincenti / La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/87ecc8d36614ab18d1e559e6db826d80/adjuntos/203/imagenes/103/598/0103598012/642x0/smart/el-zaguero-central-uruguayo-fue-pieza-clave-sus-primeros-anos-el-club-arroyito.jpg",
-          "credito": "Héctor Rio / La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Interés uruguayo, sin oferta formal",
-          "texto": "Nacional necesita un central tras el **retiro de Coates** y la venta de Calvo. Mallo tiene contrato con Central **hasta diciembre de 2027**; **no hay oferta formal** todavía."
-        },
-        {
-          "etiqueta": "Su presente",
-          "titular": "Pocos minutos en 2026",
-          "texto": "Fue **titular solo dos veces** en el Clausura y **cinco** en el Apertura. Fue clave en las **Copas de la Liga 2023 y 2024**. Decidirá según la oferta y su deseo."
-        }
-      ],
-      "tanda": "2026-12-18-2213",
-      "angulo": {
-        "pregunta": "¿Mallo tiene que quedarse en Central?",
-        "datoLocal": "Tiene contrato con Central hasta diciembre de 2027 y fue clave en las Copas de la Liga 2023 y 2024.",
-        "ideaNota": "Repasar con hinchas canallas sus goles y partidos clave."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-18-milei-rosemblat",
-      "cat": "viral",
-      "volanta": "VIRAL",
-      "titulo": "Milei invitó a Pedro Rosemblat a una entrevista en vivo en la Rosada",
-      "resumen": "El conductor de Gelatina propuso dejar las caricaturas con IA y hablar cara a cara, y el Presidente le respondió en X. Todavía no hay fecha.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/politica/mano-mano-milei-invito-pedro-rosemblat-entrevistarlo-vivo-n10298145.html",
-      "fecha": "2026-12-17T16:28:00-03:00",
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/70b09e691e38db935b2687c712592cc1/adjuntos/203/imagenes/103/598/0103598010/1200x675/smart/milei-rosemblat-web.jpeg",
-          "credito": "La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Cómo empezó",
-          "titular": "De un video con IA a un mano a mano",
-          "texto": "Milei publicó un **video hecho con IA** con periodistas tirándole piedras. **Rosemblat** respondió en su programa con una propuesta: charlar **cara a cara**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Entrevista en Casa Rosada, sin fecha",
-          "texto": "El Presidente aceptó **en X** y su equipo lo contactará **cuando vuelva de Estados Unidos**. Rosemblat se enteró **al aire** y lo celebró."
-        }
-      ],
-      "tanda": "2026-12-18-2213",
-      "angulo": {
-        "pregunta": "¿Qué le preguntarías a Milei en esa entrevista?",
-        "datoLocal": "Todavía no hay fecha: el equipo del Presidente lo contactará cuando vuelva de Estados Unidos.",
-        "ideaNota": "Salir a la calle a juntar preguntas de rosarinos para el Presidente."
       },
       "primicia": false
     }
