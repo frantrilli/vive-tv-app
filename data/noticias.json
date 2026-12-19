@@ -1,7 +1,170 @@
 {
-  "actualizado": "2026-12-19T15:12:00-03:00",
-  "tanda": "2026-12-19-1512",
+  "actualizado": "2026-12-19T16:12:00-03:00",
+  "tanda": "2026-12-19-1612",
   "items": [
+    {
+      "id": "2026-12-19-cayo-gazzani-los-menores",
+      "cat": "alerta",
+      "volanta": "NARCO",
+      "titulo": "Cayó Gazzani, el jefe de Los Menores, escondido en Buenos Aires",
+      "resumen": "El rosarino de 30 años, señalado como cabeza de la banda Los Menores y prófugo desde febrero de 2024, fue detenido este sábado en CABA por la CIOPE de la Policía de Santa Fe. La Provincia ofrecía 70 millones de pesos por datos sobre su paradero.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/sociedad/cayo-matias-gazzani-el-profugo-mas-buscado-de-santa-fe_623367",
+      "fecha": "2026-12-19T15:52:00-03:00",
+      "tanda": "2026-12-19-1612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Creés que su captura baja la violencia en los barrios?",
+        "datoLocal": "Los Menores operan en zona oeste de Rosario, sobre todo en barrio 7 de Septiembre, y a Gazzani lo vinculan con el crimen de Andrés \"Pillín\" Bracamonte, jefe de la barra de Central.",
+        "ideaNota": "Recorrer 7 de Septiembre y preguntar a los vecinos qué cambió en el barrio desde que la banda quedó en la mira."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/5e330f4a-4753-4a6f-8b9b-8c617b1fc772.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/2DK5JUMIYBEFHGEW4UVCLIU7QE.jpg?auth=a714892188a11352d3accb8645ae658c7df31882b5f3d48ed0542b03b4b4de2a&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.argentina.gob.ar/sites/default/files/2025/07/matias-i_gazzani.jpg",
+          "fuente": "Ministerio de Seguridad de la Nación",
+          "credito": "Programa Nacional de Recompensas",
+          "licencia": "oficial",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Enterate cómo lo encontraron",
+      "carrusel": [
+        {
+          "etiqueta": "La captura",
+          "titular": "Lo ubicaron en un comercio de Almagro",
+          "texto": "Policías de civil de la **CIOPE santafesina** lo identificaron cerca de **Corrientes y Pringles**, en CABA. Según Cadena 3, tenía la apariencia muy cambiada."
+        },
+        {
+          "etiqueta": "Las causas",
+          "titular": "Narco, lavado y asociación ilícita",
+          "texto": "La Justicia federal lo investiga por **narcotráfico y lavado**, con alerta roja de Interpol. En la provincia está acusado de asociación ilícita. Recompensa: **$70 millones**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-murio-luis-landriscina",
+      "cat": "noticias-am",
+      "volanta": "LUTO",
+      "titulo": "Murió Luis Landriscina el día en que cumplía 91 años",
+      "resumen": "El cuentista chaqueño, que se hizo conocido en Cosquín en 1964 con \"Casi gringo\", falleció en Buenos Aires. La familia lo anunció en redes y lo despedirán el domingo en el Automóvil Club Argentino.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/espectaculos/murio-luis-landriscina-maestro-del-humor-argentino-el-dia-que-cumplia-91-anos_623344",
+      "fecha": "2026-12-19T15:30:00-03:00",
+      "tanda": "2026-12-19-1612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cuál es el cuento de Landriscina que te sabés de memoria?",
+        "datoLocal": "El velatorio abierto al público es el domingo 20, de 10 a 17, en la sede del ACA (Av. del Libertador 1850, Palermo). La familia no informó la causa de muerte.",
+        "ideaNota": "Salir a la peatonal a pedirle a la gente que cuente su anécdota o su cuento favorito de Landriscina."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/b3690488-4e98-4421-b965-3f16eb6da126.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.cronista.com/resizer/v2/luis-landriscina-EB3FYQWQXJFLTMMHQZUKP3VRSA.png?auth=af9eea40ae9e0ecabaed9f3fe1d2fd72ece364fed6233856c25b22d4d787dec1&smart=true&width=800&height=450&quality=70",
+          "fuente": "El Cronista",
+          "credito": "Archivo",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/NZUYVICAURH2VNC54YEPMC3K4I.jpg?auth=20ce91844086c56e58a4ceeeb1eab92edf915fa25e8887c6f2554c722cdcec11&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Conocé su historia y dónde despedirlo",
+      "carrusel": [
+        {
+          "etiqueta": "Su vida",
+          "titular": "De Colonia Baranda a Cosquín",
+          "texto": "Nació en Chaco en 1935. En **1964** ganó el Premio Revelación de Cosquín recitando \"Casi gringo\". Tuvo un **Konex** y un **Martín Fierro** por su programa de radio."
+        },
+        {
+          "etiqueta": "La despedida",
+          "titular": "Velatorio abierto el domingo",
+          "texto": "Será el **domingo 20, de 10 a 17**, en el **Automóvil Club Argentino** de Palermo, un lugar elegido por su pasión por los autos de carrera."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-milei-cadena-rosemblat",
+      "cat": "noticias",
+      "volanta": "POLÍTICA",
+      "titulo": "Milei: cadena nacional el martes y mano a mano con Rosemblat",
+      "resumen": "El Presidente hablará por cadena el martes 22 a las 20.30 y el miércoles 23 a las 16 recibirá a Pedro Rosemblat en la Casa Rosada, en una entrevista en vivo por Gelatina. El contenido del mensaje no se adelantó.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/politica/la-entrevista-que-pedro-rosemblat-le-hara-milei-ya-tiene-fecha-y-hora-cuando-y-donde-sera-n10298423.html",
+      "fecha": "2026-12-18T18:50:00-03:00",
+      "tanda": "2026-12-19-1612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué le preguntarías vos a Milei si tuvieras 5 minutos?",
+        "datoLocal": "Agenda para tener en cuenta: lunes 21 a las 9 entrevista en A24, martes 22 a las 20.30 cadena nacional (unos 20 minutos) y miércoles 23 a las 16 la charla por Gelatina.",
+        "ideaNota": "Preguntar en la calle qué tema debería tocar el Presidente en la cadena y en la entrevista."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/6adf5164e807af80aabf5ede958f520e/adjuntos/203/imagenes/103/600/0103600682/1200x675/smart/milei_rosemblat_1280x720.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/632621_landscape.jpg",
+          "fuente": "iProfesional",
+          "credito": "iProfesional",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        }
+      ],
+      "carruselBajada": "Mirá la agenda presidencial de la semana",
+      "carrusel": [
+        {
+          "etiqueta": "La agenda",
+          "titular": "Tres apariciones en tres días",
+          "texto": "Lunes 21 a las 9, entrevista con Antonio Laje en **A24**. Martes 22 a las **20.30**, cadena nacional de unos 20 minutos. No se informó de qué hablará."
+        },
+        {
+          "etiqueta": "El mano a mano",
+          "titular": "Rosemblat entra a la Casa Rosada",
+          "texto": "Miércoles **23 a las 16**, en vivo por **Gelatina**. La invitación nació tras los videos con IA en los que Milei aparece enfrentado con periodistas."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-boda-tini-de-paul",
       "cat": "noticias-am",
@@ -737,43 +900,6 @@
           "etiqueta": "Por qué",
           "titular": "Una crecida histórica del río Paraguay",
           "texto": "Según Juan Borus (INA), la causa principal es una crecida **repentina e histórica del río Paraguay**. La tendencia sería **persistente** todo el verano, hasta **fines de marzo**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-cuidacoches-adhesion-911",
-      "cat": "noticias",
-      "volanta": "CUIDACOCHES",
-      "titulo": "Cuidacoches: con la firma de Rosario, la Policía podrá intervenir",
-      "resumen": "Rosario, San Lorenzo, Santa Fe, Rafaela y Santo Tomé firmaron con el Ministerio de Seguridad la adhesión a la ley provincial 14.486. Con eso, la Policía puede intervenir cuando los vecinos llamen al 911 donde rige la prohibición municipal.",
-      "fuente": "Rosario Plus",
-      "url": "https://www.rosarioplus.com/actualidad/seguridad/rosario-se-sumo-al-acuerdo-provincial-para-avanzar-contra-los-cuidacoches_a6b22fab3d642ae6fefdf4294",
-      "fecha": "2026-12-18T15:59:00-03:00",
-      "tanda": "2026-12-19-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿En tu barrio hay cuidacoches? ¿Creés que esto va a cambiar algo?",
-        "datoLocal": "Con la firma, un vecino puede llamar al 911 y la Policía intervenir en las zonas donde Rosario prohibió la actividad. Las penas se duplican de 18 a 6 o cerca de escuelas, bancos y comercios.",
-        "ideaNota": "Salir a Pichincha y a la zona de Hospitales de noche y preguntar a vecinos y comerciantes si notan cambios con los cuidacoches."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://elonce-media.elonce.com/fotos/2026/06/05/m_1780661007_62527.webp",
-          "fuente": "Elonce"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué cambia",
-          "titular": "Ahora la Policía puede intervenir",
-          "texto": "Rosario y otras **cuatro ciudades** adhirieron a la **ley 14.486**. La Policía puede actuar cuando un vecino llame al **911** donde rige la prohibición municipal."
-        },
-        {
-          "etiqueta": "Las penas",
-          "titular": "De trabajo comunitario a arresto",
-          "texto": "Primera vez: **2 a 10 días de trabajo comunitario** y no volver al lugar. Si reincide, **10 a 20 días de arresto**. Se duplican con violencia o **entre las 18 y las 6**."
         }
       ]
     },
