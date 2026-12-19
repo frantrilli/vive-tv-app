@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vive TV · Publicaciones</title>
+<meta name="theme-color" content="#0b0b0e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Vive TV">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="ico" id="back" hidden aria-label="Volver">‹</button>
+  <img src="logo_l.png" alt="Vive TV" class="brand">
+  <span class="ttl" id="ttl">Publicaciones</span>
+  <button class="ico" id="refresh" aria-label="Actualizar noticias">↻</button>
+</header>
+
+<!-- LISTA DE NOTICIAS -->
+<section id="vList" class="view on">
+  <div class="upd" id="upd">Cargando noticias…</div>
+  <div class="filters" id="filters"></div>
+  <div id="list" class="list"></div>
+  <p class="empty" id="empty" hidden>No hay noticias en esta categoría por ahora. La próxima tanda llega a las <b id="nextT"></b>.</p>
+  <div id="install" class="install" hidden>
+    <b>Instalala en tu celu</b>
+    <span id="installTxt"></span>
+    <button class="btn p" id="installBtn" hidden>Instalar</button>
+  </div>
+</section>
+
+<!-- EDITOR -->
+<section id="vEdit" class="view">
+  <div class="stage"><canvas id="cv" width="1080" height="1920"></canvas>
+    <div class="dots" id="dots"></div>
+    <div class="hint" id="hint">Arrastrá la imagen para encuadrarla</div>
+  </div>
+  <div class="warn" id="ovf" hidden>El título no entra completo: acortalo o bajá el tamaño.</div>
+
+  <div class="panel">
+    <div class="sec">
+      <label class="f">Formato</label>
+      <div class="seg" id="fmt">
+        <button data-k="reel">Reel 9:16</button>
+        <button data-k="carrusel">Carrusel 4:5</button>
+      </div>
+      <p class="small" id="fmtNote"></p>
+    </div>
+
+    <div class="sec">
+      <label class="f">Categoría</label>
+      <div class="chips" id="cats"></div>
+    </div>
+
+    <div class="sec" id="secPages" hidden>
+      <label class="f">Láminas</label>
+      <div class="seg" id="pages"><button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button></div>
+      <p class="small">La portada usa tu volanta y título. Las láminas 2 y 3 se arman solas con la info de la noticia.</p>
+    </div>
+
+    <div class="sec" id="secText">
+      <label class="f" for="vol">Volanta</label>
+      <input id="vol" type="text" list="vols" maxlength="40" autocomplete="off">
+      <datalist id="vols"></datalist>
+      <label class="f" for="tit">Título</label>
+      <textarea id="tit" rows="3" maxlength="140"></textarea>
+      <label class="f" for="size">Tamaño del título <span id="sizeV"></span></label>
+      <input id="size" type="range" min="48" max="96" step="2">
+    </div>
+
+    <div class="sec" id="secSlide" hidden>
+      <label class="f" for="sEt">Etiqueta</label>
+      <input id="sEt" type="text" maxlength="28">
+      <label class="f" for="sTi">Titular</label>
+      <textarea id="sTi" rows="2" maxlength="110"></textarea>
+      <label class="f" for="sTx">Texto <span class="small">(lo que va entre ** sale en negrita)</span></label>
+      <textarea id="sTx" rows="5" maxlength="420"></textarea>
+    </div>
+
+    <div class="sec">
+      <label class="f" id="mediaLbl">Imagen</label>
+      <div class="row">
+        <label class="btn file"><input type="file" id="file" accept="image/*,video/*"><span id="fileTxt">Cambiar</span></label>
+        <button class="btn" id="resetM">Restablecer</button>
+      </div>
+      <label class="f" for="zoom">Zoom</label>
+      <input id="zoom" type="range" min="1" max="3" step="0.01">
+      <div id="frameBox" hidden>
+        <label class="f" for="frameT">Frame congelado de la mitad de abajo <span id="frameV"></span></label>
+        <input id="frameT" type="range" min="0" max="1" step="0.04">
+      </div>
+      <div id="trimBox" hidden>
+        <label class="f">Recorte del video <span id="trimV"></span></label>
+        <div class="row"><input id="trimA" type="range" min="0" max="1" step="0.1" aria-label="Inicio"><input id="trimB" type="range" min="0" max="1" step="0.1" aria-label="Fin"></div>
+        <label class="tog"><input type="checkbox" id="audio" checked> Con el sonido del video</label>
+      </div>
+      <p class="small" id="mediaNote"></p>
+    </div>
+
+    <div class="sec src" id="srcBox"></div>
+  </div>
+
+  <div class="bar"><button class="btn p big" id="export">Exportar</button></div>
+</section>
+
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="render.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
