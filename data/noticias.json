@@ -1,7 +1,72 @@
 {
-  "actualizado": "2026-12-19T19:12:00-03:00",
-  "tanda": "2026-12-19-1912",
+  "actualizado": "2026-12-19T20:12:00-03:00",
+  "tanda": "2026-12-19-2012",
   "items": [
+    {
+      "id": "2026-12-19-madryn-asciende-colon",
+      "cat": "deporte",
+      "volanta": "ASCENSO",
+      "titulo": "Colón se quedó sin Primera: Madryn le ganó 3-2 y subió",
+      "resumen": "En el Abel Sastre, Deportivo Madryn venció a Colón de Santa Fe en la final del Reducido y jugará en Primera por primera vez en su historia. El Sabalero, con diez desde el final del primer tiempo, seguirá en la Primera Nacional.",
+      "fuente": "Canal 26",
+      "url": "https://www.canal26.com/deportes/2026/12/19/deportivo-madryn-le-gano-a-colon-y-ascendio-a-primera-division-por-primera-vez-en-su-historia/",
+      "fecha": "2026-12-19T19:40:00-03:00",
+      "tanda": "2026-12-19-2012",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te dolió el golpe de Colón o festejás por el equipo nuevo de Chubut? Contanos",
+        "datoLocal": "Colón, el club de la capital provincial, se queda otro año en la Primera Nacional: el último ascenso se fue a Chubut",
+        "ideaNota": "Preguntar a hinchas de Colón que viven en Rosario cómo vivieron la final y qué esperan para el año que viene"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.todojujuy.com/p/74055105913a68533d5bfce86749ab66/adjuntos/227/imagenes/003/495/0003495294/1200x675/1446x1046:1466x1066/deportivo-madryn-ascendio-primera-division.png",
+          "fuente": "TodoJujuy",
+          "credito": "TodoJujuy",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/el-estadio-empieza-a-estar-casi-en-su-capacidad-BJWOBL2RVNHPTER2WD3JLB4EN4.JPEG?auth=2f100082543bf1052fa5368cc8ba7d58e9a650c17468d99420824c6e97954fc4&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Santiago Filipuzzi / La Nación",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/una-vista-del-estadio-sastre-en-puerto-3A6AG2T2DBH6BLYKKNOTJRNWHM.JPEG?auth=2a5ba8539ef99dfaab2be4d0def9a4bbf90d7eb79be6ed74bd64c75f234cb302&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Santiago Filipuzzi / La Nación",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-19/2026-12-19-madryn-asciende-colon-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Fotorech / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo fueron los cinco goles",
+      "carrusel": [
+        {
+          "etiqueta": "El partido",
+          "titular": "Solís, la figura del Madryn",
+          "texto": "**Nazareno Solís** abrió la cuenta apenas arrancó y volvió a marcar a los 6' del complemento. **Alan Bonansea** había igualado para Colón a los 34' del primer tiempo."
+        },
+        {
+          "etiqueta": "El cierre",
+          "titular": "Con diez, Colón no alcanzó",
+          "texto": "**Mauro Peinipil** se fue expulsado por doble amarilla antes del descanso. **Luis Silba** hizo el 3-1 tras revisión del VAR y **Julián Marcioni** descontó a los 26' del segundo tiempo."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-parque-jaaukanigas",
       "cat": "noticias",
