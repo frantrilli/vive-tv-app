@@ -79,7 +79,7 @@ Fotos
   - Lugar (Monumento, estadio, barrio, ruta): foto del lugar en Wikimedia Commons.
   - Evento que va a pasar (festival, partido, recital, torneo): fotos de ediciones anteriores, de la sede o del artista en vivo, con `relacion: "archivo"`.
   - Anuncios de la Muni, la Provincia o los clubes: la foto de su comunicado (`oficial`).
-- Usá la URL directa de `upload.wikimedia.org` (si es muy grande, la versión `/thumb/.../1280px-...`). En `credito` va autor y licencia tal como figuran en la página del archivo.
+- Usá la `thumburl` que devuelve la API con `iiurlwidth=1280`, cambiando `thumb.wikimedia.org` por `upload.wikimedia.org` y sacando lo que va después del `?`. Nunca el original de varios MB: Wikimedia bloquea esas descargas. En `credito` va autor y licencia tal como figuran en la página del archivo.
 - Si de verdad no hay ninguna foto libre u oficial que sirva, decilo en el mensaje del commit.
 - Wikimedia limita las consultas: usá su API (`https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=<tema>&gsrnamespace=6&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&format=json`) con `curl -A "vive-tv-bot/1.0"`, una búsqueda por vez y 5 segundos entre una y otra. Si devuelve "too many requests", esperá 30 segundos y seguí.
 

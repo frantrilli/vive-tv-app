@@ -189,12 +189,13 @@ function loadMedia(m) {
       el.play().catch(() => {});
     } else {
       const el = new Image(); el.crossOrigin = 'anonymous'; el.decoding = 'async';
-      el.onload = () => { m.el = el; m.w = el.naturalWidth; m.h = el.naturalHeight; res(m); }; el.onerror = () => res(null); el.src = m.url;
+      el.onload = () => { m.el = el; m.w = el.naturalWidth; m.h = el.naturalHeight; res(m); }; el.onerror = () => { if (m.alt && el.src !== m.alt) { el.src = m.alt; return; } res(null); }; el.src = m.url;
     }
   });
 }
 const mk = (kind, url, extra = {}) => ({ kind, url, z: 1, ox: 0, oy: 0, ...extra });
-/* Las fotos de las notas viven en otros sitios: pasan por wsrv.nl, que las achica y permite exportarlas. */
+/* Las fotos de las notas viven en otros sitios: pasan por wsrv.nl, que las achica y permite exportarlas.
+   Si wsrv falla (por ejemplo, Wikimedia le limita las descargas), se prueba la foto directa: sirve si el sitio permite CORS. */
 const proxied = (src, w) => /^https?:/i.test(src) && !src.startsWith(location.origin) ? `https://wsrv.nl/?url=${encodeURIComponent(src)}&w=${w || 1600}&we&output=jpg&q=88` : src;
 const isH = m => m && m.w > m.h;
 
@@ -203,7 +204,7 @@ async function openItem(it) {
   if (!it) return;
   showView('vEdit'); $('ttl').textContent = it.volanta || 'Nueva publicación';
   cx.clearRect(0, 0, cv.width, cv.height);
-  const media = await Promise.all((it.media || []).map(m => loadMedia(mk(m.kind, m.kind === 'image' ? proxied(m.src) : m.src, { credit: m.credito, fuente: m.fuente }))));
+  const media = await Promise.all((it.media || []).map(m => loadMedia(mk(m.kind, m.kind === 'image' ? proxied(m.src) : m.src, { credit: m.credito, fuente: m.fuente, alt: m.kind === 'image' && proxied(m.src) !== m.src ? m.src : null }))));
   const ok = media.filter(Boolean);
   const vids = ok.filter(m => m.kind === 'video'), imgs = ok.filter(m => m.kind === 'image');
   const slideMedia = [...imgs, ...vids.filter(isH)];
