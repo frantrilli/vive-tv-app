@@ -44,7 +44,13 @@
           "titular": "Refuerzos en carpeta",
           "texto": "Según Rosario3, el primer refuerzo sería **Lorenzo Faravelli**. Suenan **Milton Giménez** y Tarragona, sin confirmar. **Cóccaro** no seguiría en el club."
         }
-      ]
+      ],
+      "angulo": {
+        "pregunta": "¿Berizzo es el DT que necesitaba Newell's? Dejanos tu opinión",
+        "datoLocal": "Vuelve un campeón de la era Bielsa: el plantel retomaría los entrenamientos alrededor del 26 de diciembre.",
+        "ideaNota": "Preguntarle a hinchas en el Parque Independencia qué esperan del Toto."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-19-temporal-oliveros",
@@ -87,7 +93,13 @@
           "titular": "El noroeste, lo más golpeado",
           "texto": "Hubo **48 mm** en el noroeste y ráfagas de **76 km/h**. En Fisherton cayó un álamo sobre una casa en **Morrison y Juárez Celman**. Oliveros postergó sus festejos navideños."
         }
-      ]
+      ],
+      "angulo": {
+        "pregunta": "¿Cómo pasaste la tormenta en tu barrio? Mandanos tu foto",
+        "datoLocal": "En Rosario lo más golpeado fue el noroeste (48 mm); en Fisherton cayó un álamo sobre una casa.",
+        "ideaNota": "Recorrer Oliveros y hablar con los vecinos que perdieron el techo."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-19-tini-depaul-boda",
@@ -129,7 +141,13 @@
           "titular": "Futbolistas y estrellas de la música",
           "texto": "Se nombran a **Messi y Antonela**, Suárez, Dybala, María Becerra, Emilia y Duki. Según Canal 26, la familia de Tini **no iría**; no está confirmado por los novios."
         }
-      ]
+      ],
+      "angulo": {
+        "pregunta": "¿Qué invitado te sorprendería ver en la boda?",
+        "datoLocal": "Entre los invitados que se nombran está el rosarino Lionel Messi con Antonela.",
+        "ideaNota": "Encuesta en la calle: ¿cuánto gastarías en tu casamiento?"
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-19-aniversario-qatar",
@@ -166,7 +184,13 @@
           "titular": "Thiago, Mateo y Ciro con la Copa",
           "texto": "**Antonela Roccuzzo** compartió en sus historias una imagen de sus **tres hijos** levantando la Copa con **Messi** mirando, con música de La T y La M."
         }
-      ]
+      ],
+      "angulo": {
+        "pregunta": "¿Dónde viviste la final de Qatar? Contanos",
+        "datoLocal": "Los rosarinos Messi y Di María fueron figuras de aquella final.",
+        "ideaNota": "Volver con vecinos al Monumento, donde Rosario festejó la tercera, y pedirles su recuerdo."
+      },
+      "primicia": false
     },
     {
       "id": "2026-12-19-vecchio-sarmiento",

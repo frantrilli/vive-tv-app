@@ -110,7 +110,7 @@ function renderList() {
     const f = itemFormats(it);
     return `<button class="card" data-id="${esc(it.id)}">
       <div class="th" style="background-image:url('${esc(thumb)}')">${(it.media || []).some(m => m.kind === 'video') || it.video ? `<span class="vid">▶ ${it.video ? esc(it.video.plataforma || 'VIDEO').toUpperCase() : 'VIDEO'}</span>` : ''}</div>
-      <div class="meta"><div class="k"><span class="tag" style="background:${k.bg};color:${k.fg}">${esc(k.name)}</span><span class="vola">${esc(it.volanta || '')}</span>${it.mio ? '<span class="redes">TU LINK</span>' : ''}${it.soloRedes ? '<span class="redes">SOLO REDES</span>' : ''}</div>
+      <div class="meta"><div class="k"><span class="tag" style="background:${k.bg};color:${k.fg}">${esc(k.name)}</span><span class="vola">${esc(it.volanta || '')}</span>${it.mio ? '<span class="redes">TU LINK</span>' : ''}${it.soloRedes ? '<span class="redes">SOLO REDES</span>' : ''}${it.primicia ? '<span class="redes prim">PRIMICIA</span>' : ''}</div>
       <h4>${esc(it.titulo)}</h4><div class="res">${esc(it.resumen || '')}</div>
       <div class="mt">${mediaTags(it)}</div>
       <div class="fm">${it.fuente ? `<b>${esc(it.fuente)}</b> · ` : ''}${f.length ? f.join(' · ') : 'Subí tu foto o video'} · ${esc(ago(it.fecha || FEED.actualizado))}</div></div></button>`;
@@ -273,6 +273,12 @@ function syncUI(first) {
   const it = S.item;
   $('srcBox').innerHTML = it.url ? `Fuente: <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.fuente || new URL(it.url).hostname)}</a>${it.resumen ? `<br>${esc(it.resumen)}` : ''}` : esc(it.resumen || '');
   if (it.soloRedes) $('srcBox').innerHTML += '<br><b>⚠ Solo en redes:</b> no lo vimos en ningún medio. Revisalo antes de publicar.';
+  if (it.primicia) $('srcBox').innerHTML += '<br><b>⚡ Primicia:</b> sale de una fuente oficial y no la vimos todavía en los medios locales. Confirmala y publicala rápido.';
+  const an = it.angulo || {};
+  if (an.pregunta || an.datoLocal || an.ideaNota) $('srcBox').innerHTML += '<div class="ang"><b>Ángulo propio</b>' +
+    (an.pregunta ? `<div><span>Pregunta para la audiencia</span>${esc(an.pregunta)}</div>` : '') +
+    (an.datoLocal ? `<div><span>Para el rosarino</span>${esc(an.datoLocal)}</div>` : '') +
+    (an.ideaNota ? `<div><span>Idea de nota propia</span>${esc(an.ideaNota)}</div>` : '') + '</div>';
 }
 function syncMediaUI() {
   const car = S.fmt === 'carrusel';

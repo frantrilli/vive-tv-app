@@ -18,6 +18,8 @@ Formato de `data/noticias.json`:
       "fecha": "ISO con -03:00",
       "tanda": "2026-12-18-2212",
       "soloRedes": false,
+      "primicia": false,
+      "angulo": { "pregunta": "Pregunta corta para que opine la audiencia", "datoLocal": "Qué le cambia al rosarino: barrio, precio, horario, a quién afecta", "ideaNota": "Nota propia que puede salir a hacer el equipo" },
       "media": [ { "kind": "image", "src": "https://… foto grande de la nota", "fuente": "La Capital", "credito": "Autor / Medio" }, { "kind": "image", "src": "https://… foto de otro medio", "fuente": "Rosario3" } ],
       "video": { "url": "https://www.tiktok.com/@usuario/video/123", "plataforma": "TikTok", "autor": "@usuario", "credito": "Video: @usuario en TikTok", "nota": "Grabación original del usuario, sin zócalos" },
       "carrusel": [
@@ -52,6 +54,30 @@ Reglas
 - No repetir: una noticia que ya está en el archivo no se vuelve a agregar (comparar por `url` y por tema). Mirar también las últimas tandas en el historial de git.
 - Cada item lleva `tanda`: la tanda en la que se agregó (la misma que el `tanda` de arriba si es nueva). Las que se conservan de antes mantienen su `tanda` original. La app muestra arriba las de la última tanda y pliega las anteriores.
 - En cada tanda se reescribe el archivo: nuevas arriba, después las que siguen vigentes (menos de 24 h), máximo 40. Si se pasa de 40, salen primero las más viejas y menos relevantes.
+
+## Fuentes oficiales primero (para llegar antes que los medios)
+Antes del Radar de temas, revisá lo que publican quienes dan la información. Muchas veces sale ahí antes que en La Capital o Rosario3.
+- Municipalidad de Rosario: https://www.rosarionoticias.gob.ar (sala de prensa). Cortes de calle, transporte, operativos, anuncios.
+- Provincia de Santa Fe: noticias del portal santafe.gob.ar y Ministerio de Seguridad.
+- Clima: alertas del Servicio Meteorológico Nacional para Rosario y el sur de Santa Fe, y Protección Civil de Rosario.
+- Justicia y seguridad: Ministerio Público de la Acusación (MPA) de Santa Fe.
+- Deporte: sitios oficiales de Newell's, Rosario Central y AFA (anuncios de DT, refuerzos, entradas, horarios).
+- Servicios: EPE (cortes de luz), Aguas Santafesinas, Litoral Gas, ANSES (fechas de cobro).
+- Si una página oficial no abre, buscala con WebSearch (ej.: `site:rosarionoticias.gob.ar` + tema) y seguí.
+- Si algo salió en una fuente oficial en las últimas 3 horas y NO lo encontrás en La Capital, Rosario3, Rosario Plus ni Aire de Santa Fe, va con `"primicia": true`. `fuente` es el organismo (ej.: "Municipalidad de Rosario") y `url` es el comunicado. La app lo marca con la etiqueta PRIMICIA. Si ya lo publicó un medio, `primicia` queda en `false`.
+- Las primicias van primero en la tanda, aunque sean de menor peso.
+
+## Lectura de redes (X, Instagram, TikTok)
+- X e Instagram no se pueden abrir con WebFetch: los sitios lo bloquean (robots) y la búsqueda con `site:x.com` o `site:instagram.com` casi no devuelve posts. No pierdas tiempo reintentando ni uses espejos.
+- TikTok sí aparece en WebSearch (`site:tiktok.com` + tema), aunque con atraso: chequeá la fecha del video antes de usarlo.
+- Para posts de X o Instagram, buscá la nota de un medio que los levantó y tomá de ahí el link al post original.
+
+## Ángulo propio (obligatorio en cada noticia)
+Para que ninguna tarjeta sea igual a la del medio, cada item lleva `angulo` con tres campos, todos con datos de la nota (nada inventado):
+- `pregunta`: una pregunta corta para que opine la audiencia en los comentarios (ej.: "¿Te afectó el temporal? Mandanos tu foto"). Que invite a responder, sin tomar partido político.
+- `datoLocal`: qué le cambia al rosarino. Barrio, calle, precio, horario, a quién afecta. Si la noticia es nacional, el ángulo rosarino (jugadores de Newell's o Central, rosarinos involucrados, cómo impacta acá). Si no hay ninguno en la nota, poné el dato más útil para el lector.
+- `ideaNota`: una nota propia que puede salir a hacer el equipo de Vive TV para tener material original (ej.: "Recorrer Oliveros y hablar con los vecinos", "Preguntar en la peatonal qué opinan").
+La app los muestra en la pantalla de edición, debajo de la fuente.
 
 ## Radar de temas (primer paso de cada tanda, obligatorio)
 Antes de elegir, armá una lista de los temas de los que más se habla AHORA. No alcanza con "Último momento" de La Capital: tiene sus propios tiempos y WebFetch a veces devuelve una copia guardada de hace horas.
