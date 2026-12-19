@@ -37,7 +37,7 @@ Reglas
 - Solo datos que estén en la nota. Nada inventado. Si algo no está confirmado, decirlo.
 - `fuente` es obligatoria en todas las noticias: el medio (ej.: "La Capital", "Rosario3") o la red y la cuenta si es solo de redes. La app la muestra en cada tarjeta.
 - Categorías: `alerta` para clima o emergencias; `ahora` para anuncios del día; `deporte`; `viral`; `noticias` (azul) por defecto y `noticias-am` (amarillo) para espectáculos o agenda.
-- Fotos: la imagen grande del cuerpo de la nota (sacar el tramo `314x176/smart/` o `642x0/smart/` de las URLs de La Capital). Hasta 3 por noticia.
+- Fotos: la imagen grande del cuerpo de la nota. En La Capital NO recortes la URL: el código después de `/p/` va atado al tamaño y si sacás `642x0/smart/` la foto no carga. Usá la URL del cuerpo tal cual (si no tiene tramo de tamaño, ya es la grande) o, mejor, la `og:image` de 1200x675. Hasta 3 por noticia.
 - Video sugerido (`video`, opcional): link a la publicación ORIGINAL en TikTok, X o Instagram del hecho o del viral. La app lo baja con SaveFrom y el usuario lo sube.
   - Que sea del creador o de quien lo grabó, no un reposteo de otro medio (los reposteos suelen traer zócalos, logos o marcas de agua).
   - Descartar si el texto de la publicación dice que no se puede usar o pide permiso, o si es contenido de TV, cine, música o deporte con transmisión oficial (derechos de terceros).

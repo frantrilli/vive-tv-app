@@ -382,7 +382,11 @@ $('installBtn').onclick = async () => { if (!deferred) return; deferred.prompt()
   if (standalone) return;
   if (/iphone|ipad|ipod/i.test(navigator.userAgent)) { $('install').hidden = false; $('installTxt').innerHTML = 'En Safari tocá <b>Compartir</b> y después <b>Agregar a pantalla de inicio</b>.'; }
 })();
-if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+if ('serviceWorker' in navigator) {
+  const hadSW = !!navigator.serviceWorker.controller; let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadSW && !reloaded) { reloaded = true; location.reload(); } }); // versión nueva: recarga sola
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(r => r.update()).catch(() => {}));
+}
 
 /* ================= INICIO ================= */
 $('vols').innerHTML = VOLS.map(v => `<option value="${v}">`).join('');
