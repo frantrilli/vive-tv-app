@@ -1,7 +1,198 @@
 {
-  "actualizado": "2026-12-19T09:12:00-03:00",
-  "tanda": "2026-12-19-0912",
+  "actualizado": "2026-12-19T10:17:00-03:00",
+  "tanda": "2026-12-19-1012",
   "items": [
+    {
+      "id": "2026-12-19-los-menores-seis-presos-lavado",
+      "cat": "noticias",
+      "volanta": "NARCO",
+      "titulo": "Los Menores: seis nuevos presos por lavado y venta de drogas",
+      "resumen": "La Justicia federal dictó prisión preventiva hasta junio de 2027 para seis imputados de la causa contra Los Menores, cinco de ellos detenidos en Canning. Entre ellos está Lisandro \"Limón\" Contreras, señalado como administrador de bienes a nombre de terceros.",
+      "fuente": "El Ciudadano",
+      "url": "https://elciudadanoweb.com/golpe-al-aparato-economico-de-los-menores-seis-nuevos-imputados-y-prision-preventiva-por-lavado-y-venta-de-drogas/",
+      "fecha": "2026-12-18T19:41:00-03:00",
+      "tanda": "2026-12-19-1012",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Creés que pegarle a la plata es la forma de desarmar a las bandas?",
+        "datoLocal": "Los Menores es la banda que, según la investigación, reconfiguró el mapa criminal de Rosario; ahora la causa apunta a su estructura económica.",
+        "ideaNota": "Explicar con un especialista cómo funciona el lavado de las bandas rosarinas y qué pasa con los bienes secuestrados."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/S6JEPWC5JJDTPITVKH6DF52VZY.webp",
+          "fuente": "El Ciudadano"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Preventiva para seis de Los Menores",
+          "texto": "El juez **Eduardo Rodrigues Da Cruz** dictó prisión preventiva **hasta junio de 2027** para seis imputados: cinco detenidos en **Canning** y \"Limón\" Contreras."
+        },
+        {
+          "etiqueta": "Lo secuestrado",
+          "titular": "Plata, dólares, joyas y un auto",
+          "texto": "En Canning se secuestraron **$4.297.300**, **US$5.331**, joyas, siete celulares y un VW Polo Track. En total hubo **más de cien allanamientos** y once detenidos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-villa-banana-red-narco",
+      "cat": "noticias",
+      "volanta": "VILLA BANANA",
+      "titulo": "Cayó una red narco en Villa Banana: 14 imputados y todos presos",
+      "resumen": "La Fiscalía de Microtráfico imputó a 14 personas acusadas de vender cocaína y marihuana en tres puntos del barrio desde agosto de 2025. El juez les dictó prisión preventiva efectiva a todos.",
+      "fuente": "Rosario Plus",
+      "url": "https://www.rosarioplus.com/actualidad/seguridad/villa-banana--cayo-una-presunta-red-narco-que-operaba-en-el-barrio_a6b253d251aa56c5981eca984",
+      "fecha": "2026-12-18T11:08:00-03:00",
+      "tanda": "2026-12-19-1012",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Se nota en tu barrio cuando cae un punto de venta?",
+        "datoLocal": "Los puntos de venta estaban en Villa Banana, cerca de Servando Bayo, Lima, Gálvez, Virasoro y Gutenberg, en el oeste de Rosario.",
+        "ideaNota": "Recorrer Villa Banana y preguntar a los vecinos cómo cambió la zona después de los allanamientos."
+      },
+      "media": [],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "14 imputados por narcomenudeo",
+          "texto": "El fiscal **César Cabrera** imputó a **14 personas** por vender cocaína y marihuana en **tres puntos** de Villa Banana, entre agosto de 2025 y el 4 de diciembre."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Todos con prisión preventiva",
+          "texto": "El juez **Alejandro Negroni** ordenó **prisión preventiva efectiva** para todos, con plazos distintos. Los allanamientos los hizo la **Policía Federal**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-escuelas-tecnicas-recorte",
+      "cat": "noticias",
+      "volanta": "EDUCACIÓN",
+      "titulo": "El fondo nacional para escuelas técnicas de Santa Fe cayó casi 94%",
+      "resumen": "Según un informe del CEPA con datos del INET, la plata que Nación manda a la educación técnica santafesina pasó de $11.373 millones en 2023 a $693 millones en 2026, en términos reales. Afecta a 274 escuelas y unos 90 mil alumnos.",
+      "fuente": "Rosario Plus",
+      "url": "https://www.rosarioplus.com/en-otros-temas/educacion/el-financiamiento-de-las-escuelas-tecnicas-cayo-casi-un-94--en-santa-fe_a6b2554121aa56c5981f06f26",
+      "fecha": "2026-12-18T12:47:00-03:00",
+      "tanda": "2026-12-19-1012",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Fuiste a una técnica? Contanos qué te dejó",
+        "datoLocal": "Según el informe, Nación le debe a las escuelas técnicas de Rosario $677 millones; el departamento Rosario suma $811 millones.",
+        "ideaNota": "Visitar una escuela técnica rosarina y preguntar a directivos cómo se arreglan con talleres e insumos."
+      },
+      "media": [],
+      "carrusel": [
+        {
+          "etiqueta": "El dato",
+          "titular": "De $11.373 a $693 millones",
+          "texto": "El Fondo para la Educación Técnico Profesional para Santa Fe cayó **93,9%** real entre 2023 y 2026. Por alumno pasó de **$126.000** a menos de **$7.700**."
+        },
+        {
+          "etiqueta": "A quién afecta",
+          "titular": "274 escuelas y 90 mil alumnos",
+          "texto": "El recorte pega en **274 instituciones** y **90.039 estudiantes**. La Provincia creó un fondo de **$3.500 millones**, que según el CEPA cubre un tercio del recorte."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-coccaro-se-iria-newells",
+      "cat": "deporte",
+      "volanta": "NEWELL'S",
+      "titulo": "Cóccaro no seguiría en Newell's: se iría libre por una deuda",
+      "resumen": "Según Cadena 3, citada por El Ciudadano, el uruguayo se iría con el pase en su poder por una deuda que el club tenía con él, pese a tener contrato hasta 2028. No está confirmado oficialmente ni se sabe adónde iría.",
+      "fuente": "El Ciudadano",
+      "url": "https://elciudadanoweb.com/baja-en-newells-matias-coccaro-no-continuaria-en-la-lepra/",
+      "fecha": "2026-12-18T14:50:00-03:00",
+      "tanda": "2026-12-19-1012",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Lo dejarías ir o lo retenías para Berizzo?",
+        "datoLocal": "Es una baja para el plantel que recibe el Toto Berizzo, que justo busca delanteros.",
+        "ideaNota": "Repasar con hinchas en el Parque qué necesita la delantera leprosa para 2027."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/1c0778cd69f7cdccc370317f39232b9e/adjuntos/203/imagenes/102/921/0102921642/1200x675/smart/coccaro.jpg",
+          "fuente": "La Capital",
+          "credito": "Archivo La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/08/coccaro.webp",
+          "fuente": "El Ciudadano"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/dae4ab368394a605738986bbde784690/adjuntos/203/imagenes/102/921/0102921643/642x0/smart/zorro-coccaro.jpg",
+          "fuente": "La Capital",
+          "credito": "Archivo La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué se sabe",
+          "titular": "El Zorro, con un pie afuera",
+          "texto": "Tenía contrato **hasta diciembre de 2028**, pero una **deuda del club** con el jugador lo dejaría irse **con el pase en su poder**. Aún no es oficial."
+        },
+        {
+          "etiqueta": "Sus números",
+          "titular": "24 partidos y 6 goles",
+          "texto": "En la Lepra jugó **24 partidos oficiales**, hizo **6 goles** y dio **1 asistencia**. No trascendió a qué club iría."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-venado-buzones-de-la-vida",
+      "cat": "noticias",
+      "volanta": "VENADO TUERTO",
+      "titulo": "Buzones de la Vida: 91 posibles denuncias por narco y trata",
+      "resumen": "En la última apertura del año en Venado Tuerto se juntaron 91 sobres con posibles denuncias anónimas, menos que en diciembre pasado. Quedaron en manos de la fiscal Mayra Vuletic.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-region/venado-tuerto-los-buzones-la-vida-cerraron-el-ano-91-posibles-denuncias-narcotrafico-y-trata-n10298429.html",
+      "fecha": "2026-12-19T08:00:00-03:00",
+      "tanda": "2026-12-19-1012",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te animarías a denunciar de forma anónima en un buzón?",
+        "datoLocal": "Para denunciar narcotráfico están el 0800-888-8888 y el 911; para trata, el 145.",
+        "ideaNota": "Averiguar si en Rosario funciona algo parecido y cuántas denuncias anónimas llegan."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/9cd3c14a118d5f384afebd2d115900f3/adjuntos/203/imagenes/103/601/0103601237/venado-buzon-lavida.jpg",
+          "fuente": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/82f0b66579346c02c46fb741cbe880c0/adjuntos/203/imagenes/103/601/0103601242/venado-buzon-lavida.jpg",
+          "fuente": "La Capital",
+          "credito": "El intendente Leonel Chiarella en la apertura"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Se abrieron los ocho buzones",
+          "texto": "En la quinta y última apertura de 2026 se juntaron **91 posibles denuncias** anónimas por **narcotráfico y trata**, menos que en diciembre del año pasado."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Los sobres van a la Fiscalía",
+          "texto": "Los recibió la fiscal **Mayra Vuletic** para el MPA. La próxima apertura será en **febrero de 2027**. Líneas: **0800-888-8888**, 911 y 145."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-parana-evacuacion-enero",
       "cat": "alerta",
@@ -1030,49 +1221,6 @@
         "pregunta": "¿Qué invitado te sorprendería ver en la boda?",
         "datoLocal": "Entre los invitados que se nombran está el rosarino Lionel Messi con Antonela.",
         "ideaNota": "Encuesta en la calle: ¿cuánto gastarías en tu casamiento?"
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-19-aniversario-qatar",
-      "cat": "deporte",
-      "volanta": "SELECCIÓN",
-      "tanda": "2026-12-19-0212",
-      "titulo": "Cuatro años de Qatar: la Selección y Antonela recordaron la tercera",
-      "resumen": "Las redes de la Selección publicaron un video y un posteo por el aniversario del título. Antonela Roccuzzo compartió una foto de sus hijos con la Copa.",
-      "fuente": "LM Neuquén",
-      "url": "https://www.lmneuquen.com/deportes/a-4-anos-la-seleccion-argentina-recordo-el-titulo-la-copa-del-mundo-2022-un-video-emotivo-n1265425",
-      "fecha": "2026-12-18T09:06:00-03:00",
-      "soloRedes": false,
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lmneuquen.com/p/f281412a1f61f6d45d5300ade14f9757/adjuntos/195/imagenes/008/468/0008468350/1200x675/smart/argentina-campeona-del-mundo-portada.jpg",
-          "fuente": "LM Neuquén"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/anto-roccuzzo-celebro-el-cuarto-aniversario-del-KVK4J3NVOZE4BGGRNB5RJNJ6XU.png?auth=73dab9958297843e809c5dc92a5af367fe63f0fc2b86ef129b39918681b2c872&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Instagram @antonelaroccuzzo"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "El recuerdo",
-          "titular": "18/12/2022, la mejor Navidad",
-          "texto": "La Selección subió una **carta a Papá Noel** con la fecha de la final y un posteo con **16 de los 26** campeones: \"A cuatro años de las tres estrellas\"."
-        },
-        {
-          "etiqueta": "Los Messi",
-          "titular": "Thiago, Mateo y Ciro con la Copa",
-          "texto": "**Antonela Roccuzzo** compartió en sus historias una imagen de sus **tres hijos** levantando la Copa con **Messi** mirando, con música de La T y La M."
-        }
-      ],
-      "angulo": {
-        "pregunta": "¿Dónde viviste la final de Qatar? Contanos",
-        "datoLocal": "Los rosarinos Messi y Di María fueron figuras de aquella final.",
-        "ideaNota": "Volver con vecinos al Monumento, donde Rosario festejó la tercera, y pedirles su recuerdo."
       },
       "primicia": false
     },
