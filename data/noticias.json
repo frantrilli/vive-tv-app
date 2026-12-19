@@ -1,248 +1,248 @@
 {
- "actualizado": "2026-12-18T22:00:00-03:00",
- "tanda": "2026-12-18-2200",
- "items": [
-  {
-   "id": "2026-12-18-berizzo",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "El Toto Berizzo, a un paso de ser el nuevo DT de Newell's",
-   "resumen": "El club ajusta los últimos detalles del contrato tras la salida de Frank Kudelka.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/newells-esta-todo-listo-el-desembarco-del-toto-berizzo-el-parque-n10298201.html",
-   "fecha": "2026-12-18T06:00:00-03:00",
-   "media": [
+  "actualizado": "2026-12-18T22:13:00-03:00",
+  "tanda": "2026-12-18-2213",
+  "items": [
     {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5c9465fbb7cb36fb8d572472cbd27d00/adjuntos/203/imagenes/103/598/0103598388/nob-ber-571.jpg",
-     "credito": "La Capital"
-    }
-   ],
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasa",
-     "titular": "Se cierra el reemplazo de Kudelka",
-     "texto": "Newell's ajusta los **últimos detalles contractuales** con Eduardo Berizzo. El anuncio oficial se espera **para este viernes** y dirigiría al equipo desde 2027."
+      "id": "2026-12-18-paro-bancario",
+      "cat": "ahora",
+      "volanta": "PARO",
+      "titulo": "Los bancarios se suman al paro de la CGT del 21 de diciembre",
+      "resumen": "La Bancaria frenará la atención en las últimas cuatro horas de la jornada y hará asambleas en los lugares de trabajo.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/los-bancarios-se-suman-al-paro-la-cgt-como-sera-la-medida-fuerza-n10298098.html",
+      "fecha": "2026-12-17T13:06:00-03:00",
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/6799008aa22479fbf0c67c8a0570b4d2/adjuntos/203/imagenes/101/261/0101261756/1200x675/2788x1526:2808x1546/la-bancariajpg.jpg",
+          "credito": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "Bancos con atención cortada el lunes",
+          "texto": "La Bancaria adhiere al **paro nacional de la CGT** del **21 de diciembre**. Para las **últimas cuatro horas** de la jornada; el horario exacto lo fija cada seccional."
+        },
+        {
+          "etiqueta": "Por qué",
+          "titular": "El gremio habla de crisis insostenible",
+          "texto": "Apunta a la **pérdida de poder adquisitivo**, despidos y cierre de empresas, y critica la **reforma laboral**. Habrá **asambleas** en las sucursales."
+        }
+      ]
     },
     {
-     "etiqueta": "Quién es",
-     "titular": "Un hijo del club con escuela Bielsa",
-     "texto": "Berizzo se formó en **Newell's** como jugador. Como entrenador dirigió a **Chile, Paraguay, Sevilla, Celta y León de México**, entre otros."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-18-almiron",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Almirón analiza si sigue en Central",
-   "resumen": "El técnico pidió unos días para responder la oferta de renovación del club.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/con-la-oferta-central-la-mesa-jorge-almiron-analiza-si-seguira-o-no-arroyito-n10297988.html",
-   "fecha": "2026-12-17T17:59:00-03:00",
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/bf109d07d82acdd432561482b6ef33d2/adjuntos/203/imagenes/103/596/0103596344/almironcml.jpg",
-     "credito": "Celina Mutti Lovera / La Capital"
+      "id": "2026-12-18-lla-concejo",
+      "cat": "noticias",
+      "volanta": "CONCEJO",
+      "titulo": "Uber, cuidacoches y TGI: el primer año de LLA en el Concejo",
+      "resumen": "El bloque libertario repasó las tres propuestas que se convirtieron en ordenanza y lo que le queda pendiente para 2027.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/uber-habilitado-cuidacoches-y-tope-la-tgi-los-logros-la-libertad-avanza-su-primer-ano-el-concejo-n10298223.html",
+      "fecha": "2026-12-17T22:05:00-03:00",
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/1c1f50003dfbeb41d8ed775e1012d3ac/adjuntos/203/imagenes/103/598/0103598611/2026-12-17-aleart.jpg",
+          "credito": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Lo aprobado",
+          "titular": "Tres cambios que ya rigen en Rosario",
+          "texto": "Se habilitaron **apps como Uber y Didi**, se **prohibió la actividad de cuidacoches** y se fijó que la **TGI no aumente por encima de la inflación**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Motos por app y fin de la tasa vial",
+          "texto": "El bloque quiere habilitar **apps de motos**, **eliminar la tasa vial** y obligar al Ejecutivo a publicar **cuánto cuesta la política** a los vecinos."
+        }
+      ]
     },
     {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7c5d14229071f16e3addbabcaa01e13b/adjuntos/203/imagenes/103/596/0103596328/central-gano-un-titulo-mano-jorge-almiron-fue-la-supercopa-internacional-estudiantes.jpg",
-     "credito": "Leonardo Vincenti / La Capital"
+      "id": "2026-12-18-aceiteros-bono",
+      "cat": "noticias",
+      "volanta": "GREMIALES",
+      "titulo": "Aceiteros cobrarán un bono de fin de año de $2,44 millones",
+      "resumen": "La federación y el sindicato de San Lorenzo cerraron con las cámaras del sector una suma extraordinaria no remunerativa en dos cuotas.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/economia/los-trabajadores-aceiteros-cobraran-un-bono-244-millones-fin-ano-n10298209.html",
+      "fecha": "2026-12-17T21:09:00-03:00",
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/1cdcde95f3ea1b04ab807ffa37a54586/adjuntos/203/imagenes/103/598/0103598463/aceiteros88.jpg",
+          "credito": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "El acuerdo",
+          "titular": "$2.443.340 en dos pagos",
+          "texto": "La suma es **no remunerativa** y se paga antes del **10 de enero** y del **10 de febrero de 2027**. El gremio la considera participación en las ganancias."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "La paritaria 2027 sigue abierta",
+          "texto": "La negociación salarial pasó a **cuarto intermedio** y se retoma **la semana próxima**. La federación reclama un **salario mínimo vital y móvil** según la Constitución."
+        }
+      ]
     },
     {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/cedf1bf03e826e06ac857ebf566aaa84/adjuntos/203/imagenes/103/596/0103596327/al-final-del-primer-semestre-y-antes-muchos-cuestionamientos-belloso-salio-bancar-el-proceso-almiron-central.jpg",
-     "credito": "Sebastián Suárez Meccia / La Capital"
-    }
-   ],
-   "carrusel": [
-    {
-     "etiqueta": "La oferta",
-     "titular": "Central quiere renovarle el contrato",
-     "texto": "Almirón pidió **unos días para pensar**. El nuevo director deportivo, **José María Buljubasich**, se mostró optimista con la respuesta."
+      "id": "2026-12-18-presupuesto-santa-fe",
+      "cat": "noticias",
+      "volanta": "SANTA FE",
+      "titulo": "Santa Fe ya tiene presupuesto 2027 y nuevo esquema impositivo",
+      "resumen": "El Senado le dio sanción definitiva por unanimidad al presupuesto y a la ley tributaria, con beneficios para comercios, pymes y nuevos emprendimientos.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/economia/el-senado-aprobo-el-presupuesto-provincial-2027-y-el-esquema-impositivo-n10298199.html",
+      "fecha": "2026-12-17T19:45:00-03:00",
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/3016a51d087cbb4aefa1d29b71aa523c/adjuntos/203/imagenes/103/598/0103598344/2026-12-17-senado-santa-fe.jpg",
+          "credito": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "Casi $19 billones para 2027",
+          "texto": "Prevé recursos por **$18,87 billones** y destina **$2,45 billones** a obras viales, escuelas, salud y agua. Se aprobó **por unanimidad**."
+        },
+        {
+          "etiqueta": "Impuestos",
+          "titular": "Alivios para comercio y nuevos negocios",
+          "texto": "Sigue la alícuota de **Ingresos Brutos del 2,5%** para comercio y servicios, con tope de facturación de **$400 millones**, y quien arranque en 2027 queda **exento por tres períodos**."
+        }
+      ]
     },
     {
-     "etiqueta": "Sus números",
-     "titular": "Un año con título incluido",
-     "texto": "Dirigió **50 partidos**: 28 triunfos, 12 empates y 10 derrotas. Ganó la **Supercopa Internacional** ante Estudiantes y fue finalista del Clausura."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-18-alerta-tormentas",
-   "cat": "alerta",
-   "volanta": "CLIMA",
-   "titulo": "Alerta amarilla por tormentas fuertes en Rosario",
-   "resumen": "El SMN advierte por granizo y ráfagas de hasta 90 km/h para la madrugada y la mañana del viernes.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-el-viernes-arranca-alerta-amarillo-y-tendria-una-maxima-30-n10298229.html",
-   "fecha": "2026-12-17T23:17:00-03:00",
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/57837fbbd909f92694ae0c16f4e5972c/adjuntos/203/imagenes/103/598/0103598748/2026-12-17-clima-cmutti-llovizna.jpg",
-     "credito": "Celina Mutti Lovera / La Capital"
-    }
-   ],
-   "carrusel": [
-    {
-     "etiqueta": "Qué esperar",
-     "titular": "Tormentas con granizo y mucho viento",
-     "texto": "El alerta rige para la **madrugada y la mañana del viernes**: lluvias, granizo, **ráfagas de hasta 90 km/h** y actividad eléctrica frecuente."
+      "id": "2026-12-18-empresas-empleos",
+      "cat": "noticias",
+      "volanta": "EMPLEO",
+      "titulo": "Con Milei se perdieron 32 empresas y 466 empleos por día, según CEPA",
+      "resumen": "Un informe con datos de la Superintendencia de Riesgos del Trabajo mide la caída entre noviembre de 2023 y septiembre de 2026.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/economia/en-la-gestion-milei-se-perdieron-dia-32-empresas-y-466-empleos-n10298207.html",
+      "fecha": "2026-12-17T21:12:00-03:00",
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/9e5a6ffa116be386dc63b01f2417b825/adjuntos/203/imagenes/100/109/0100109752/pymesjpg.jpg",
+          "credito": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Los datos",
+          "titular": "Casi 483 mil puestos registrados menos",
+          "texto": "En 34 meses cerraron **32.862 empleadores** y se perdieron **482.596 empleos registrados**, un **4,9%** menos. Los datos son de un informe del CEPA."
+        },
+        {
+          "etiqueta": "Quién pierde",
+          "titular": "La industria, la más golpeada",
+          "texto": "La **industria manufacturera** perdió **119.791 trabajadores**. Casi todos los empleadores que cerraron (**99,7%**) tenían hasta 500 empleados."
+        }
+      ]
     },
     {
-     "etiqueta": "El finde",
-     "titular": "Vuelve el calor",
-     "texto": "El viernes la máxima llega a **30°**. El sábado y el domingo sube a **33°**, con cielo parcialmente nublado."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-18-fito-paez",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Fito Páez suspendió su show en el Anfiteatro por la tormenta",
-   "resumen": "El recital del jueves se reprogramará. Los shows del sábado y domingo siguen en pie.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/fito-paez-suspendio-el-show-el-anfiteatro-la-tormenta-n10298210.html",
-   "fecha": "2026-12-17T21:04:00-03:00",
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6db5ed5357518dfe4000ff0498d089d8/adjuntos/203/imagenes/103/598/0103598480/2026-12-17-suspension-show-fito-paez.jpg",
-     "credito": "Captura de Telefé Rosario"
-    }
-   ],
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Público en la fila y show suspendido",
-     "texto": "La **actividad eléctrica** y el alerta por tormentas obligaron a suspender el recital del jueves. Ya había gente haciendo fila cuando avisaron."
+      "id": "2026-12-18-cristina-tobillera",
+      "cat": "noticias",
+      "volanta": "JUSTICIA",
+      "titulo": "Casación ordenó sacarle la tobillera electrónica a Cristina Kirchner",
+      "resumen": "La Sala IV también levantó las restricciones a las visitas en su prisión domiciliaria, con un voto en disidencia.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/politica/la-justicia-ordeno-sacarle-la-tobillera-cristina-kirchner-y-flexibilizo-el-regimen-visitas-n10298158.html",
+      "fecha": "2026-12-17T16:30:00-03:00",
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e64d02672baee36305521aa87b65efc0/adjuntos/203/imagenes/103/417/0103417257/2026-09-21-cristina.jpg",
+          "credito": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/2cd88b7d674027f5951ca49b769e345a/adjuntos/203/imagenes/103/598/0103598036/image.png",
+          "credito": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "La decisión",
+          "titular": "Sin tobillera y visitas sin permiso",
+          "texto": "Con los votos de **Borinsky y Barroetaveña** (Hornos votó en contra), podrá recibir gente **sin autorización judicial previa** y ya no usará la **tobillera**."
+        },
+        {
+          "etiqueta": "Los argumentos",
+          "titular": "No ven riesgo de fuga",
+          "texto": "El fallo destaca que lleva **un año y medio sin incumplimientos** y tiene **custodia permanente** de la Federal. El fiscal Villar había pedido **rechazar** el planteo."
+        }
+      ]
     },
     {
-     "etiqueta": "Lo que sigue",
-     "titular": "Sábado y domingo, a sala llena",
-     "texto": "El show del jueves **se reprogramará**. Las fechas del **sábado 19 y domingo 20** se mantienen y tienen las entradas agotadas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-18-asueto",
-   "cat": "ahora",
-   "volanta": "SANTA FE",
-   "titulo": "Asueto administrativo el 24 y el 31 de diciembre",
-   "resumen": "Lo decretó el gobierno provincial. La Municipalidad de Rosario ya lo había dispuesto.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/informacion-general/rosario-y-la-provincia-santa-fe-tendran-asueto-administrativo-el-24-y-el-31-diciembre-n10298195.html",
-   "fecha": "2026-12-17T19:17:00-03:00",
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/b84cdfcf37b39cd7e554477d55b6e22c/adjuntos/203/imagenes/103/598/0103598278/casa-gris.jpg",
-     "credito": ""
-    }
-   ],
-   "carrusel": [
-    {
-     "etiqueta": "Provincia",
-     "titular": "Lo firmó Pullaro",
-     "texto": "El decreto alcanza a la **administración pública provincial** los días 24 y 31. Los servicios esenciales **deben seguir funcionando**."
+      "id": "2026-12-18-mallo-nacional",
+      "cat": "deporte",
+      "volanta": "CENTRAL",
+      "titulo": "Nacional de Montevideo quiere a Facundo Mallo",
+      "resumen": "El club uruguayo busca un central para la Libertadores y confirmó el interés, aunque en Arroyito todavía no hay una oferta formal.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/central-el-mercado-pases-facundo-mallo-interesa-nacional-montevideo-n10298160.html",
+      "fecha": "2026-12-17T16:47:00-03:00",
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/69bc4a22abeff9c85a2e111e79165dde/adjuntos/203/imagenes/103/598/0103598027/mallolv.jpg",
+          "credito": "Leonardo Vincenti / La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/87ecc8d36614ab18d1e559e6db826d80/adjuntos/203/imagenes/103/598/0103598012/el-zaguero-central-uruguayo-fue-pieza-clave-sus-primeros-anos-el-club-arroyito.jpg",
+          "credito": "Héctor Rio / La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "Interés uruguayo, sin oferta formal",
+          "texto": "Nacional necesita un central tras el **retiro de Coates** y la venta de Calvo. Mallo tiene contrato con Central **hasta diciembre de 2027**; **no hay oferta formal** todavía."
+        },
+        {
+          "etiqueta": "Su presente",
+          "titular": "Pocos minutos en 2026",
+          "texto": "Fue **titular solo dos veces** en el Clausura y **cinco** en el Apertura. Fue clave en las **Copas de la Liga 2023 y 2024**. Decidirá según la oferta y su deseo."
+        }
+      ]
     },
     {
-     "etiqueta": "Rosario",
-     "titular": "Cómo es en la Municipalidad",
-     "texto": "Para los empleados municipales, el **24 rige desde las 12** y el **31, todo el día**."
+      "id": "2026-12-18-milei-rosemblat",
+      "cat": "viral",
+      "volanta": "VIRAL",
+      "titulo": "Milei invitó a Pedro Rosemblat a una entrevista en vivo en la Rosada",
+      "resumen": "El conductor de Gelatina propuso dejar las caricaturas con IA y hablar cara a cara, y el Presidente le respondió en X. Todavía no hay fecha.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/politica/mano-mano-milei-invito-pedro-rosemblat-entrevistarlo-vivo-n10298145.html",
+      "fecha": "2026-12-17T16:28:00-03:00",
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e0a79f3f631cd1cb5ccfaaba4fa934b8/adjuntos/203/imagenes/103/598/0103598010/milei-rosemblat-web.jpeg",
+          "credito": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Cómo empezó",
+          "titular": "De un video con IA a un mano a mano",
+          "texto": "Milei publicó un **video hecho con IA** con periodistas tirándole piedras. **Rosemblat** respondió en su programa con una propuesta: charlar **cara a cara**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Entrevista en Casa Rosada, sin fecha",
+          "texto": "El Presidente aceptó **en X** y su equipo lo contactará **cuando vuelva de Estados Unidos**. Rosemblat se enteró **al aire** y lo celebró."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "2026-12-18-centro-navidad",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Todo el centro es Navidad: música, descuentos y más de cien artistas",
-   "resumen": "El sábado 19, de 10 a 20, en peatonales, galerías y Paseo del Siglo. Cierre en plaza San Martín.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/zoom/todo-el-centro-es-navidad-rosario-tendra-musica-actividades-y-un-show-mas-cien-artistas-n10298101.html",
-   "fecha": "2026-12-18T06:30:00-03:00",
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/87d14bbff6cbba3322e0663c686a3496/adjuntos/203/imagenes/101/284/0101284402/navidadjpg.jpg",
-     "credito": ""
-    }
-   ],
-   "carrusel": [
-    {
-     "etiqueta": "Cuándo y dónde",
-     "titular": "Sábado 19, de 10 a 20",
-     "texto": "Peatonales **Córdoba y San Martín**, calle San Luis, galerías y **Paseo del Siglo**. Habrá descuentos, música en vivo y Papá Noel."
-    },
-    {
-     "etiqueta": "El cierre",
-     "titular": "Santa Fe canta la Navidad",
-     "texto": "A las **20.30** en plaza San Martín, con **más de cien artistas** dirigidos por Néstor Mozzoni."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-18-museo-marc",
-   "cat": "noticias",
-   "volanta": "CULTURA",
-   "titulo": "El Museo Histórico terminó su ampliación y abre sus salas vacías por una noche",
-   "resumen": "La fiesta Final de obra es el viernes desde las 20.30 en el parque Independencia.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/terminaron-las-obras-ampliacion-y-primera-vez-el-museo-historico-podra-recorrerse-vacio-n10298151.html",
-   "fecha": "2026-12-18T05:05:00-03:00",
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/01cf2c24c2db0f580341d863492aea92/adjuntos/203/imagenes/101/730/0101730720/museo_marc_01-1jpg.jpg",
-     "credito": ""
-    }
-   ],
-   "carrusel": [
-    {
-     "etiqueta": "La fiesta",
-     "titular": "Recorrido inédito",
-     "texto": "Este **viernes desde las 20.30** se podrán recorrer las salas **vacías** del Museo Julio Marc, en el parque Independencia."
-    },
-    {
-     "etiqueta": "En números",
-     "titular": "Una obra de dos años",
-     "texto": "Se invirtieron **más de $2.900 millones**. El museo tiene **más de 20 salas** y reabre en abril con una nueva muestra de arte americano."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-18-netflix-mundial",
-   "cat": "viral",
-   "volanta": "MUNDIAL",
-   "titulo": "Netflix transmitirá los Mundiales 2030 y 2034 en Estados Unidos",
-   "resumen": "Le ganó la pulseada a Amazon y a Fox con Univision. En Argentina no se verá por Netflix.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/netflix-transmitira-el-mundial-2030-estados-unidos-n10298218.html",
-   "fecha": "2026-12-17T21:54:00-03:00",
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/eada07ad75d8eb562756196529119988/adjuntos/203/imagenes/103/598/0103598590/2026-12-17-netflix-mundial.jpg",
-     "credito": ""
-    }
-   ],
-   "carrusel": [
-    {
-     "etiqueta": "El acuerdo",
-     "titular": "Los 104 partidos de 2030",
-     "texto": "Netflix tendrá los derechos para **Estados Unidos y Puerto Rico**. Desde Argentina **no se podrá ver** por la plataforma."
-    },
-    {
-     "etiqueta": "La cifra",
-     "titular": "La apuesta más grande de Netflix",
-     "texto": "No hay monto oficial, pero Variety lo estima en **4.000 millones de dólares**. Incluye además los Mundiales femeninos de 2027 y 2031."
-    }
-   ]
-  }
- ]
+  ]
 }
