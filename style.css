@@ -87,8 +87,13 @@ a.btn{text-decoration:none;color:inherit}
 .mtag{font-size:11px;font-weight:800;padding:3px 8px;border-radius:7px;background:#26262e;color:#ddd}
 .mtag.v{background:#3a1f66;color:#e6d8ff}
 .mtag.no{background:#3b1a1a;color:#ffb4b4}
+.stage{position:relative}
+.loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;color:#ccc;background:#111c;border-radius:14px}
 .pick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 10px}
 .pick button{aspect-ratio:4/3;border-radius:10px;border:2px solid transparent;background:#2a2a32 center/cover no-repeat;cursor:pointer;position:relative;padding:0}
+.pick button i.lic{position:absolute;left:4px;top:4px;font-size:9px;font-style:normal;font-weight:900;border-radius:4px;padding:1px 4px;background:#2b8a3e;color:#fff}
+.pick button i.lic.medio{background:#b02a37}.pick button i.lic.oficial{background:#1c5fd1}
+.cred{font-size:12px;color:#bbb;margin:0 0 10px;display:flex;flex-direction:column;gap:6px}.cred .btn{align-self:flex-start;padding:6px 10px;font-size:12px}
 .pick button.on{border-color:#fff;box-shadow:0 0 0 2px #b98cff}
 .pick button span{position:absolute;left:4px;bottom:4px;right:4px;font-size:10px;font-weight:800;background:#000b;border-radius:5px;padding:1px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}
 .linkbtn{width:100%;margin:0 0 10px;background:#1f1630;border-color:#5b2bb5}

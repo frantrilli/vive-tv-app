@@ -130,7 +130,7 @@ async function fromLink(url) {
   };
 }
 function linkModal() {
-  modal(`<h3>Armar desde un link</h3><p class="small">Pegá el link de una nota. Traigo el título, la bajada, las fotos y los primeros párrafos. Revisá los textos antes de exportar: se arman sin IA.</p>
+  modal(`<h3>Armar desde un link</h3><p class="small">Pegá el link de una nota. Traigo el título, la bajada, las fotos y los primeros párrafos. Los textos salen tal cual de la nota (se arman sin IA): <b>reescribilos con tus palabras antes de publicar</b> y cambiá las fotos del medio por una libre u oficial si podés.</p>
     <input id="lnk" type="url" inputmode="url" placeholder="https://…" style="width:100%;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#0f0f12;margin:12px 0">
     <div class="col"><button class="btn p" id="lnkGo">Armar publicación</button><button class="btn" id="mClose">Cancelar</button></div><p class="warn" id="lnkErr" hidden></p>`);
   $('mClose').onclick = closeModal;
@@ -149,8 +149,9 @@ function renderList() {
   const card = it => {
     const k = catById(it.cat), th = (it.media || []).find(m => m.kind === 'image') || (it.media || [])[0];
     const ts = th ? (th.kind === 'image' ? th.src : th.poster) : '';
-    // dos capas: si la primera no carga, se ve la de abajo
-    const thumb = ts ? [proxied(ts, 320), altSrc(ts, 320)].filter(Boolean).map(u => `url('${esc(u)}')`).join(', ') : '';
+    // miniatura: la primera foto que no sea de un medio (libre u oficial) si hay; una sola descarga por tarjeta
+    const lib = (it.media || []).find(m => m.kind === 'image' && (m.licencia === 'libre' || m.licencia === 'oficial'));
+    const thumb = ts ? `url('${esc(proxied(lib ? lib.src : ts, 320))}')` : '';
     const f = itemFormats(it);
     return `<button class="card" data-id="${esc(it.id)}"><span class="xbtn" role="button" data-x="${esc(it.id)}" title="${it.mio ? 'Eliminar' : 'Ocultar'}" aria-label="${it.mio ? 'Eliminar' : 'Ocultar'}">✕</span>
       <div class="th" style="background-image:${thumb || 'none'}">${(it.media || []).some(m => m.kind === 'video') || it.video ? `<span class="vid">▶ ${it.video ? esc(it.video.plataforma || 'VIDEO').toUpperCase() : 'VIDEO'}</span>` : ''}</div>
@@ -214,8 +215,13 @@ const isH = m => m && m.w > m.h;
 async function openItem(it) {
   if (!it) return;
   showView('vEdit'); $('ttl').textContent = it.volanta || 'Nueva publicación';
-  cx.clearRect(0, 0, cv.width, cv.height);
-  const media = await Promise.all((it.media || []).map(m => loadMedia(mk(m.kind, m.kind === 'image' ? proxied(m.src) : m.src, { credit: m.credito, fuente: m.fuente, alt: m.kind === 'image' ? altSrc(m.src) : null }))));
+  cx.clearRect(0, 0, cv.width, cv.height); S = null; $('loading').hidden = false;
+  const tok = openItem._tok = (openItem._tok || 0) + 1; // si se abre otra noticia mientras carga, esta se descarta
+  const media = await Promise.all((it.media || []).map(m => loadMedia(mk(m.kind, m.kind === 'image' ? proxied(m.src) : m.src, { credit: m.credito, fuente: m.fuente, licencia: m.licencia, alt: m.kind === 'image' ? altSrc(m.src) : null }))));
+  if (tok !== openItem._tok) return;
+  $('loading').hidden = true;
+  const failed = media.length - media.filter(Boolean).length;
+  if (failed) toast(failed === 1 ? '1 foto no cargó: elegí otra de las opciones.' : `${failed} fotos no cargaron: elegí otras de las opciones.`);
   const ok = media.filter(Boolean);
   const vids = ok.filter(m => m.kind === 'video'), imgs = ok.filter(m => m.kind === 'image');
   const slideMedia = [...imgs, ...vids.filter(isH)];
@@ -275,7 +281,8 @@ function loop() {
   const tick = () => {
     if (!S || !$('vEdit').classList.contains('on')) return;
     if (S.fmt === 'reel' && S.main && !TRIM_DRAG) { const v = S.main.el; if (v.currentTime < S.trimA - 0.2 || v.currentTime >= S.trimB) { try { v.currentTime = S.trimA; } catch (e) {} } if (v.paused && !EXPORTING) v.play().catch(() => {}); if (!$('trimBox').hidden) $('tph').style.left = (v.currentTime / (v.duration || 1) * 100) + '%'; }
-    if (!EXPORTING) draw();
+    const vid = S.fmt === 'reel' ? !!S.main : !!(S.slides[S.cur] && S.slides[S.cur].m && S.slides[S.cur].m.kind === 'video');
+    const now = performance.now(); if (!EXPORTING && (vid || now - (tick._t || 0) > 250)) { tick._t = now; draw(); }
     raf = requestAnimationFrame(tick);
   };
   raf = requestAnimationFrame(tick);
@@ -353,9 +360,12 @@ function syncMediaUI() {
   const pool = car ? (S.pool || []) : [], cur = S.slides[S.cur] && S.slides[S.cur].m;
   $('pick').hidden = pool.length < 2;
   if (pool.length > 1) {
-    $('pick').innerHTML = pool.map((p, j) => `<button class="${cur && cur.url === p.url ? 'on' : ''}" data-j="${j}" aria-label="Foto ${j + 1}" style="background-image:url('${esc(p.url)}')">${p.fuente ? `<span>${esc(p.fuente)}</span>` : ''}</button>`).join('');
+    $('pick').innerHTML = pool.map((p, j) => `<button class="${cur && cur.url === p.url ? 'on' : ''}" data-j="${j}" aria-label="Foto ${j + 1}" style="background-image:url('${esc(p.url)}')">${p.licencia ? `<i class="lic ${esc(p.licencia)}">${p.licencia === 'libre' ? 'LIBRE' : p.licencia === 'oficial' ? 'OFICIAL' : 'MEDIO'}</i>` : ''}${p.fuente ? `<span>${esc(p.fuente)}</span>` : ''}</button>`).join('');
     $('pick').querySelectorAll('button').forEach(b => b.onclick = () => { S.slides[S.cur].m = cloneMedia(pool[+b.dataset.j], 1); syncMediaUI(); draw(); });
   }
+  const cm = car && cur && (cur.credit || cur.licencia);
+  $('credBox').hidden = !cm;
+  if (cm) $('credTxt').innerHTML = (cur.licencia === 'medio' ? '<b>⚠ Foto de un medio, con derechos de autor.</b> Mejor usá una libre u oficial. ' : cur.licencia === 'libre' ? '<b>Foto libre:</b> poné el crédito en el copy. ' : cur.licencia === 'oficial' ? '<b>Foto oficial:</b> citá la fuente en el copy. ' : '') + esc(cur.credit || cur.fuente || '');
   $('file').accept = car ? 'image/*,video/*' : 'video/*';
   $('zoom').value = m ? m.z : 1; $('zoom').disabled = !m;
   const split = !car && S.reelVar === 'split' && S.main;
@@ -388,6 +398,13 @@ $('sugUp').onchange = async e => {
 };
 const fmtT = t => { t = Math.max(0, t || 0); return `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`; };
 
+/* Créditos de las fotos que van en la publicación, para pegar en el copy */
+$('credCopy').onclick = async () => {
+  if (!S) return; const used = S.fmt === 'carrusel' ? S.slides.slice(0, S.pages).map(s => s.m) : [];
+  const t = [...new Set(used.filter(m => m && (m.credit || m.fuente)).map(m => m.credit ? (/foto/i.test(m.credit) ? m.credit : 'Foto: ' + m.credit) : 'Foto: ' + m.fuente))].join(' · ');
+  if (!t) { toast('Estas fotos no traen crédito.'); return; }
+  try { await navigator.clipboard.writeText(t); toast('Créditos copiados: pegalos en el copy.'); } catch (e) { toast(t); }
+};
 $('back').onclick = () => showView('vList');
 $('linkBtn').onclick = linkModal;
 $('refresh').onclick = () => loadFeed(true);
