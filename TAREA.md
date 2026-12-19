@@ -16,6 +16,7 @@ Formato de `data/noticias.json`:
       "fuente": "La Capital",
       "url": "https://… (nota original)",
       "fecha": "ISO con -03:00",
+      "tanda": "2026-12-18-2212",
       "soloRedes": false,
       "media": [ { "kind": "image", "src": "https://… foto grande de la nota", "credito": "Autor / Medio" } ],
       "video": { "url": "https://www.tiktok.com/@usuario/video/123", "plataforma": "TikTok", "autor": "@usuario", "credito": "Video: @usuario en TikTok", "nota": "Grabación original del usuario, sin zócalos" },
@@ -45,6 +46,7 @@ Reglas
   - Al menos 2 items por tanda con video sugerido (virales o noticias). Un viral puede no tener nota periodística: en ese caso `url` es la publicación misma y `media` puede quedar vacío.
 - Video directo: solo si hay un MP4 público (`"kind": "video"` en `media`, con `"w"` y `"h"`).
 - No repetir: una noticia que ya está en el archivo no se vuelve a agregar (comparar por `url` y por tema). Mirar también las últimas tandas en el historial de git.
+- Cada item lleva `tanda`: la tanda en la que se agregó (la misma que el `tanda` de arriba si es nueva). Las que se conservan de antes mantienen su `tanda` original. La app muestra arriba las de la última tanda y pliega las anteriores.
 - En cada tanda se reescribe el archivo: nuevas arriba, después las que siguen vigentes (menos de 24 h), máximo 12.
 
 ## Búsqueda de videos sugeridos (obligatorio en cada tanda)

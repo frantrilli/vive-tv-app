@@ -6,7 +6,7 @@ const TANDAS = Array.from({ length: 24 }, (_, h) => String(h).padStart(2, '0') +
 const MAX_REEL = 90;   // segundos máximos de un reel
 const MAX_SLIDE_VID = 15; // segundos máximos de una lámina con video
 
-let FEED = { items: [] }, FILTER = 'todas', S = null;
+let FEED = { items: [] }, FILTER = 'todas', S = null, SHOW_OLD = false;
 const cv = $('cv'), cx = cv.getContext('2d');
 
 function toast(t) { const e = $('toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast._t); toast._t = setTimeout(() => e.classList.remove('on'), 2600); }
@@ -39,7 +39,7 @@ function itemFormats(it) {
 function renderList() {
   const items = (FEED.items || []).filter(it => FILTER === 'todas' || it.cat === FILTER);
   $('empty').hidden = !!items.length; $('nextT').textContent = nextTanda();
-  $('list').innerHTML = items.map((it, i) => {
+  const card = it => {
     const k = catById(it.cat), th = (it.media || []).find(m => m.kind === 'image') || (it.media || [])[0];
     const thumb = th ? (th.kind === 'image' ? proxied(th.src, 320) : (th.poster ? proxied(th.poster, 320) : '')) : '';
     const f = itemFormats(it);
@@ -48,7 +48,12 @@ function renderList() {
       <div class="meta"><div class="k"><span class="tag" style="background:${k.bg};color:${k.fg}">${esc(k.name)}</span><span class="vola">${esc(it.volanta || '')}</span>${it.soloRedes ? '<span class="redes">SOLO REDES</span>' : ''}</div>
       <h4>${esc(it.titulo)}</h4><div class="res">${esc(it.resumen || '')}</div>
       <div class="fm">${it.fuente ? `<b>${esc(it.fuente)}</b> · ` : ''}${f.length ? f.join(' · ') : 'Subí tu foto o video'} · ${esc(ago(it.fecha || FEED.actualizado))}</div></div></button>`;
-  }).join('');
+  };
+  const isNew = it => !it.tanda || it.tanda === FEED.tanda; // sin tanda = de la última
+  const nuevas = items.filter(isNew), viejas = items.filter(it => !isNew(it));
+  $('list').innerHTML = (nuevas.length && viejas.length ? `<div class="lsec">Nuevas · ${nuevas.length}</div>` : '') + nuevas.map(card).join('') +
+    (viejas.length ? `<button class="more" id="moreBtn">${SHOW_OLD ? 'Ocultar anteriores' : `Ver anteriores (${viejas.length})`}</button>` + (SHOW_OLD ? viejas.map(card).join('') : '') : '');
+  if ($('moreBtn')) $('moreBtn').onclick = () => { SHOW_OLD = !SHOW_OLD; renderList(); };
   $('list').querySelectorAll('.card').forEach(b => b.onclick = () => openItem(FEED.items.find(x => x.id === b.dataset.id)));
 }
 
