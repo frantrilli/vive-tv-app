@@ -25,16 +25,12 @@
 
 <!-- LISTA DE NOTICIAS -->
 <section id="vList" class="view on">
+  <button class="instbar" id="install" hidden>📲 <span><b>Instalá la app en tu celu</b><br>Abre sola, sin navegador. Tocá acá.</span></button>
   <div class="upd" id="upd">Cargando noticias…</div>
   <button class="btn linkbtn" id="linkBtn">🔗 Armar desde un link</button>
   <div class="filters" id="filters"></div>
   <div id="list" class="list"></div>
   <p class="empty" id="empty" hidden>No hay noticias en esta categoría por ahora. La próxima tanda llega a las <b id="nextT"></b>.</p>
-  <div id="install" class="install" hidden>
-    <b>Instalala en tu celu</b>
-    <span id="installTxt"></span>
-    <button class="btn p" id="installBtn" hidden>Instalar</button>
-  </div>
 </section>
 
 <!-- EDITOR -->
@@ -129,6 +125,16 @@
 
 <div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
 <div class="toast" id="toast"></div>
+
+<!-- BIENVENIDA / INSTALAR -->
+<div class="gate" id="gate" hidden>
+  <div class="gbox">
+    <img src="icons/icon-192.png" alt="" class="gicon">
+    <h1>Vive TV Noticias</h1>
+    <div id="gBody"></div>
+    <button class="gskip" id="gSkip">Seguir sin instalar</button>
+  </div>
+</div>
 
 <script src="render.js"></script>
 <script src="app.js"></script>

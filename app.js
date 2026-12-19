@@ -541,13 +541,72 @@ function closeModal() { $('modal').classList.remove('on'); }
 $('export').onclick = doExport;
 
 /* ================= INSTALAR ================= */
+// Pantalla de bienvenida que explica cómo instalar según el celu y el navegador.
+// Si el link se abrió dentro de WhatsApp/Instagram/Facebook, primero hay que pasar a Chrome o Safari.
+const UA = navigator.userAgent;
+const IS_IOS = /iphone|ipad|ipod/i.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const IS_AND = /android/i.test(UA);
+const STANDALONE = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const APP_URL = location.origin + location.pathname.replace(/index\.html$/, '');
+const INAPP_NAME = /WhatsApp/i.test(UA) ? 'WhatsApp' : /Instagram/i.test(UA) ? 'Instagram' : /FBAN|FBAV|FB_IAB|FBIOS/i.test(UA) ? 'Facebook' : /TikTok|musical_ly|BytedanceWebview/i.test(UA) ? 'TikTok' : /Telegram/i.test(UA) ? 'Telegram' : /Line\//i.test(UA) ? 'Line' : /Twitter/i.test(UA) ? 'X' : /LinkedInApp/i.test(UA) ? 'LinkedIn' : '';
+const IN_APP = !!INAPP_NAME || (IS_AND && /; wv\)/.test(UA)) || (IS_IOS && !/Safari\//.test(UA));
+const IOS_OTHER = IS_IOS && /CriOS|FxiOS|EdgiOS|OPiOS/.test(UA);
+const ICO = {
+  share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>',
+  add: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg>'
+};
 let deferred = null;
-window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; $('install').hidden = false; $('installBtn').hidden = false; $('installTxt').textContent = 'Queda en tu pantalla de inicio y abre sin el navegador.'; });
-$('installBtn').onclick = async () => { if (!deferred) return; deferred.prompt(); await deferred.userChoice; deferred = null; $('install').hidden = true; };
+const step = (n, html) => `<li><span class="n">${n}</span><span>${html}</span></li>`;
+function gateHTML() {
+  const linkBox = `<button class="glink" id="gCopy">📋 Copiar link de la app</button>`;
+  if (IN_APP && IS_AND) {
+    const intent = `intent://${location.host}${location.pathname}#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(APP_URL)};end`;
+    return `<p class="gwarn">Estás viendo la app adentro de <b>${INAPP_NAME || 'WhatsApp u otra app'}</b>. Desde acá no se puede instalar: primero abrila en Chrome.</p>
+      <a class="gbig" href="${intent}">Abrir en Chrome</a>
+      <ol class="gsteps">${step(1, 'Si el botón no anda, tocá los <span class="ic">⋮</span> de arriba a la derecha.')}${step(2, 'Elegí <b>Abrir en Chrome</b> (o “Abrir en el navegador”).')}${step(3, 'Ya en Chrome, vas a ver el botón <b>Instalar</b>.')}</ol>${linkBox}`;
+  }
+  if (IN_APP && IS_IOS) {
+    return `<p class="gwarn">Estás viendo la app adentro de <b>${INAPP_NAME || 'WhatsApp u otra app'}</b>. Para instalarla en el iPhone primero hay que abrirla en <b>Safari</b>.</p>
+      <ol class="gsteps">${step(1, 'Tocá el menú del navegador de ' + (INAPP_NAME || 'la app') + ': <span class="ic">≡</span> o <span class="ic">⋯</span> (abajo o arriba a la derecha).')}${step(2, 'Elegí <b>Abrir en Safari</b> (o “Abrir en el navegador”).')}${step(3, 'En Safari te aparecen los pasos para instalarla.')}</ol>
+      <p class="gdone">¿No encontrás la opción? Copiá el link, abrí Safari y pegalo arriba.</p>${linkBox}`;
+  }
+  if (IS_IOS) {
+    const br = IOS_OTHER ? 'este navegador' : 'Safari';
+    return `<p class="glead">Instalala en tu iPhone en <b>3 pasos</b> y abrila desde la pantalla de inicio, como cualquier app.</p>
+      <ol class="gsteps">${step(1, `En ${br}, tocá <span class="ic">⋯</span> al lado de la barra de la dirección y después <b>Compartir</b> <span class="ic">${ICO.share}</span>.<small>En iPhones más viejos el botón <span class="ic">${ICO.share}</span> está directo en la barra de abajo.</small>`)}${step(2, `Bajá y tocá <b>Agregar a pantalla de inicio</b> <span class="ic">${ICO.add}</span>.<small>Si no la ves, tocá “Ver más”. Si tampoco está, abriste el link desde WhatsApp: tocá el ícono de Safari 🧭 y repetí.</small>`)}${step(3, 'Tocá <b>Agregar</b> arriba a la derecha. Listo: buscá el ícono de Vive TV en tu pantalla.')}</ol>`;
+  }
+  if (IS_AND) {
+    if (deferred) return `<p class="glead">Instalala en tu celu con <b>un toque</b> y abrila desde la pantalla de inicio, como cualquier app.</p>
+      <button class="gbig" id="gInstall">📲 Instalar app</button>`;
+    return `<p class="glead">Instalala en tu celu en <b>3 pasos</b> y abrila desde la pantalla de inicio, como cualquier app.</p>
+      <ol class="gsteps">${step(1, 'Tocá los <span class="ic">⋮</span> de arriba a la derecha de Chrome.')}${step(2, 'Elegí <b>Instalar app</b> (o “Agregar a la pantalla principal”).')}${step(3, 'Confirmá con <b>Instalar</b>. Listo: buscá el ícono de Vive TV.')}</ol>`;
+  }
+  if (deferred) return `<p class="glead">Instalala en la compu y abrila como una app.</p><button class="gbig" id="gInstall">Instalar app</button>`;
+  return '';
+}
+function renderGate() {
+  $('gBody').innerHTML = gateHTML();
+  const ib = $('gInstall'); if (ib) ib.onclick = doInstall;
+  const cb = $('gCopy'); if (cb) cb.onclick = async () => {
+    try { await navigator.clipboard.writeText(APP_URL); cb.textContent = '✓ Link copiado: pegalo en ' + (IS_IOS ? 'Safari' : 'Chrome'); }
+    catch { cb.textContent = APP_URL; }
+  };
+}
+function openGate() { renderGate(); if ($('gBody').innerHTML) $('gate').hidden = false; }
+function closeGate() { $('gate').hidden = true; }
+async function doInstall() { if (!deferred) return openGate(); deferred.prompt(); const r = await deferred.userChoice; deferred = null; if (r && r.outcome === 'accepted') { closeGate(); $('install').hidden = true; } else renderGate(); }
+$('gSkip').onclick = () => { localStorage.setItem('gateSkip', Date.now()); closeGate(); };
+$('install').onclick = () => (IS_AND && deferred ? doInstall() : openGate());
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; if (!STANDALONE) $('install').hidden = false; if (!$('gate').hidden) renderGate(); });
+window.addEventListener('appinstalled', () => { deferred = null; closeGate(); $('install').hidden = true; toast('¡Listo! Ya está en tu pantalla de inicio.'); });
 (function installHint() {
-  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  if (standalone) return;
-  if (/iphone|ipad|ipod/i.test(navigator.userAgent)) { $('install').hidden = false; $('installTxt').innerHTML = 'En Safari tocá <b>Compartir</b> y después <b>Agregar a pantalla de inicio</b>.'; }
+  if (STANDALONE) return;
+  const mobile = IS_IOS || IS_AND;
+  if (mobile) $('install').hidden = false;
+  const skipped = +localStorage.getItem('gateSkip') || 0;
+  // En el celu se muestra al entrar; si eligió “seguir sin instalar”, vuelve a aparecer a los 2 días.
+  // Dentro de WhatsApp/Instagram se muestra siempre: ahí no se puede instalar.
+  if (mobile && (IN_APP || Date.now() - skipped > 2 * 864e5)) openGate();
 })();
 if ('serviceWorker' in navigator) {
   const hadSW = !!navigator.serviceWorker.controller; let reloaded = false;
