@@ -17,6 +17,7 @@ Formato de `data/noticias.json`:
       "url": "https://… (nota original)",
       "fecha": "ISO con -03:00",
       "media": [ { "kind": "image", "src": "https://… foto grande de la nota", "credito": "Autor / Medio" } ],
+      "video": { "url": "https://www.tiktok.com/@usuario/video/123", "plataforma": "TikTok", "autor": "@usuario", "credito": "Video: @usuario en TikTok", "nota": "Grabación original del usuario, sin zócalos" },
       "carrusel": [
         { "etiqueta": "Qué pasa", "titular": "Hasta ~45 caracteres", "texto": "Hasta ~200 caracteres. **Negrita** en 2 o 3 datos clave." },
         { "etiqueta": "Lo que sigue", "titular": "…", "texto": "…" }
@@ -31,6 +32,11 @@ Reglas
 - Solo datos que estén en la nota. Nada inventado. Si algo no está confirmado, decirlo.
 - Categorías: `alerta` para clima o emergencias; `ahora` para anuncios del día; `deporte`; `viral`; `noticias` (azul) por defecto y `noticias-am` (amarillo) para espectáculos o agenda.
 - Fotos: la imagen grande del cuerpo de la nota (sacar el tramo `314x176/smart/` o `642x0/smart/` de las URLs de La Capital). Hasta 3 por noticia.
-- Video: solo si hay un MP4 directo y público (`"kind": "video"`, con `"w"` y `"h"`). Si no, ninguno.
+- Video sugerido (`video`, opcional): link a la publicación ORIGINAL en TikTok, X o Instagram del hecho o del viral. La app lo baja con SaveFrom y el usuario lo sube.
+  - Que sea del creador o de quien lo grabó, no un reposteo de otro medio (los reposteos suelen traer zócalos, logos o marcas de agua).
+  - Descartar si el texto de la publicación dice que no se puede usar o pide permiso, o si es contenido de TV, cine, música o deporte con transmisión oficial (derechos de terceros).
+  - `credito` listo para pegar en el copy. `nota`: una línea de por qué se eligió.
+  - Al menos 2 items por tanda con video sugerido (virales o noticias). Un viral puede no tener nota periodística: en ese caso `url` es la publicación misma y `media` puede quedar vacío.
+- Video directo: solo si hay un MP4 público (`"kind": "video"` en `media`, con `"w"` y `"h"`).
 - No repetir noticias de las últimas 2 tandas (mirar el historial de git del archivo).
 - Se reemplaza el archivo entero en cada tanda.

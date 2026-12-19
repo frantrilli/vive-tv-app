@@ -34,7 +34,7 @@ function renderFilters() {
 }
 function itemFormats(it) {
   const vids = (it.media || []).filter(m => m.kind === 'video'), imgs = (it.media || []).filter(m => m.kind === 'image');
-  const f = []; if (vids.length) f.push('Reel'); if (imgs.length || vids.some(v => v.w > v.h)) f.push('Carrusel'); return f;
+  const f = []; if (vids.length || it.video) f.push(vids.length ? 'Reel' : 'Reel (bajar video)'); if (imgs.length || vids.some(v => v.w > v.h)) f.push('Carrusel'); return f;
 }
 function renderList() {
   const items = (FEED.items || []).filter(it => FILTER === 'todas' || it.cat === FILTER);
@@ -44,7 +44,7 @@ function renderList() {
     const thumb = th ? (th.kind === 'image' ? proxied(th.src, 320) : (th.poster ? proxied(th.poster, 320) : '')) : '';
     const f = itemFormats(it);
     return `<button class="card" data-id="${esc(it.id)}">
-      <div class="th" style="background-image:url('${esc(thumb)}')">${(it.media || []).some(m => m.kind === 'video') ? '<span class="vid">▶ VIDEO</span>' : ''}</div>
+      <div class="th" style="background-image:url('${esc(thumb)}')">${(it.media || []).some(m => m.kind === 'video') || it.video ? `<span class="vid">▶ ${it.video ? esc(it.video.plataforma || 'VIDEO').toUpperCase() : 'VIDEO'}</span>` : ''}</div>
       <div class="meta"><div class="k"><span class="tag" style="background:${k.bg};color:${k.fg}">${esc(k.name)}</span><span class="vola">${esc(it.volanta || '')}</span></div>
       <h4>${esc(it.titulo)}</h4><div class="res">${esc(it.resumen || '')}</div>
       <div class="fm">${f.length ? f.join(' · ') : 'Subí tu foto o video'} · ${esc(ago(it.fecha || FEED.actualizado))}</div></div></button>`;
@@ -99,8 +99,9 @@ async function openItem(it) {
   }
   if (S.slides[0].m) S.slides[0].m = cloneMedia(S.slides[0].m, 1);
   setMainVideo(S.main);
-  S.fmt = S.main ? 'reel' : 'carrusel';
-  if (!S.main && !slideMedia.length) S.fmt = 'carrusel';
+  S.fmt = S.main || it.video || !slideMedia.length ? 'reel' : 'carrusel';
+  if (!S.main && !it.video && !slideMedia.length) S.fmt = 'carrusel';
+  if (!S.main) S.reelVar = 'negro';
   syncUI(true); loop();
 }
 function cloneMedia(m, z) { const c = { ...m, z: z || 1, ox: 0, oy: 0 }; if (z > 1) c.ox = (z - 1) * 60; return c; }
@@ -167,12 +168,12 @@ function showView(id) {
   if (id === 'vList') { $('ttl').textContent = 'Publicaciones'; cancelAnimationFrame(raf); if (S && S.main) S.main.el.pause(); }
   window.scrollTo(0, 0);
 }
-function canReel() { return !!S.main; }
+function canReel() { return !!S.main || !!S.item.video; }
 function canCar() { return true; }
 function syncUI(first) {
   // formato
   $('fmt').querySelectorAll('button').forEach(b => { b.classList.toggle('on', b.dataset.k === S.fmt); b.disabled = b.dataset.k === 'reel' ? !canReel() : !canCar(); });
-  $('fmtNote').textContent = !S.main ? 'Esta noticia no trae video, por eso solo sale como carrusel. Si subís un video, se habilita el reel.'
+  $('fmtNote').textContent = !S.main && S.item.video ? 'Hay un video sugerido: bajalo con SaveFrom y subilo acá abajo para armar el reel.' : !S.main ? 'Esta noticia no trae video, por eso solo sale como carrusel. Si subís un video, se habilita el reel.'
     : S.fmt === 'reel' ? (S.reelVar === 'split' ? 'Video horizontal: va en pantalla dividida, con un frame congelado abajo.' : 'Video vertical: va con la plantilla de sombra negra.') : 'Carrusel sólido, sin lámina final.';
   // categorías
   $('cats').innerHTML = CATS.map(c => `<button class="chip${S.cat === c.id ? ' on' : ''}" data-k="${c.id}" style="background:${c.bg};color:${c.fg}">${esc(c.label)}</button>`).join('');
@@ -193,6 +194,7 @@ function syncUI(first) {
     const sz = car ? S.sizeC : S.size; $('size').min = car ? 52 : 48; $('size').max = car ? 96 : 90; $('size').value = sz; $('sizeV').textContent = sz;
   }
   if (!portada) { const sl = S.slides[S.cur]; $('sEt').value = sl.etiqueta; $('sTi').value = sl.titular; $('sTx').value = sl.texto; }
+  syncSug();
   syncMediaUI();
   // fuente
   const it = S.item;
@@ -213,6 +215,26 @@ function syncMediaUI() {
   $('mediaNote').textContent = split ? 'Tocá la mitad de arriba o la de abajo para ajustar cada una.' : car ? 'Fotos o videos horizontales.' : '';
   $('hint').textContent = car && S.cur > 0 ? 'Arrastrá la foto para encuadrarla dentro del recuadro' : 'Arrastrá la imagen para encuadrarla';
 }
+/* Video sugerido: link de TikTok, X o Instagram para bajar con SaveFrom y subir */
+function credito(v) { return v.credito || `Video: ${v.autor || ''}${v.plataforma ? ' en ' + v.plataforma : ''}`.trim(); }
+function syncSug() {
+  const v = S.item.video; $('secSug').hidden = !v; if (!v) return;
+  $('sugInfo').innerHTML = `<b>${esc(v.plataforma || 'Video')}</b>${v.autor ? ' · ' + esc(v.autor) : ''}${v.nota ? '<br>' + esc(v.nota) : ''}${S.main ? '<br>✓ Ya subiste un video.' : ''}`;
+  $('sugOpen').href = v.url;
+}
+$('sugDl').onclick = () => {
+  const v = S && S.item.video; if (!v) return;
+  try { navigator.clipboard.writeText(v.url); } catch (e) {}
+  window.open('https://es.savefrom.net/#url=' + encodeURIComponent(v.url), '_blank', 'noopener');
+  toast('Copié el link por si SaveFrom te lo pide.');
+};
+$('sugCopy').onclick = async () => { try { await navigator.clipboard.writeText(credito(S.item.video)); toast('Crédito copiado: pegalo en el copy.'); } catch (e) { toast(credito(S.item.video)); } };
+$('sugUp').onchange = async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  const m = await loadMedia(mk('video', URL.createObjectURL(f))); if (!m) { toast('No se pudo abrir ese video.'); return; }
+  if (S.main && S.main.el !== m.el) S.main.el.pause();
+  setMainVideo(m); S.fmt = 'reel'; S.sel = 0; syncUI(true); draw();
+};
 const fmtT = t => { t = Math.max(0, t || 0); return `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`; };
 
 $('back').onclick = () => showView('vList');
