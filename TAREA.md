@@ -20,7 +20,7 @@ Formato de `data/noticias.json`:
       "soloRedes": false,
       "primicia": false,
       "angulo": { "pregunta": "Pregunta corta para que opine la audiencia", "datoLocal": "Qué le cambia al rosarino: barrio, precio, horario, a quién afecta", "ideaNota": "Nota propia que puede salir a hacer el equipo" },
-      "media": [ { "kind": "image", "src": "https://… foto grande de la nota", "fuente": "La Capital", "credito": "Autor / Medio" }, { "kind": "image", "src": "https://… foto de otro medio", "fuente": "Rosario3" } ],
+      "media": [ { "kind": "image", "src": "https://… foto grande de la nota", "fuente": "La Capital", "credito": "Autor / Medio", "licencia": "medio" }, { "kind": "image", "src": "https://upload.wikimedia.org/… foto libre", "fuente": "Wikimedia Commons", "credito": "Autor / CC BY-SA 4.0", "licencia": "libre", "relacion": "archivo" } ],
       "video": { "url": "https://www.tiktok.com/@usuario/video/123", "plataforma": "TikTok", "autor": "@usuario", "credito": "Video: @usuario en TikTok", "nota": "Grabación original del usuario, sin zócalos" },
       "carrusel": [
         { "etiqueta": "Qué pasa", "titular": "Hasta ~45 caracteres", "texto": "Hasta ~200 caracteres. **Negrita** en 2 o 3 datos clave." },
@@ -54,6 +54,27 @@ Reglas
 - No repetir: una noticia que ya está en el archivo no se vuelve a agregar (comparar por `url` y por tema). Mirar también las últimas tandas en el historial de git.
 - Cada item lleva `tanda`: la tanda en la que se agregó (la misma que el `tanda` de arriba si es nueva). Las que se conservan de antes mantienen su `tanda` original. La app muestra arriba las de la última tanda y pliega las anteriores.
 - En cada tanda se reescribe el archivo: nuevas arriba, después las que siguen vigentes (menos de 24 h), máximo 40. Si se pasa de 40, salen primero las más viejas y menos relevantes.
+
+## Texto y fotos propios (MUY IMPORTANTE, manda sobre las reglas de fotos de abajo)
+Pedido del equipo: nada puede quedar igual a la nota del medio.
+
+Texto
+- Título, resumen y carrusel se escriben con palabras propias. Nunca copiar frases de la nota, ni siquiera cambiando una palabra. Cambiá el orden de la información, el arranque y el vocabulario (ej.: la nota dice "Detuvieron al sospechoso del ataque a la sede del PJ" → "Cayó un hombre de 56 años por el ataque al PJ de Rosario").
+- Las citas textuales solo van entre comillas y atribuidas, y como mucho una por noticia.
+- Los datos (cifras, nombres, horarios) se mantienen exactos: se cambia cómo se cuenta, no lo que pasó.
+
+Fotos
+- Cada foto lleva `"licencia"`: `"libre"` (Wikimedia Commons u otra con licencia CC o dominio público; poné autor y licencia en `credito`), `"oficial"` (difundida por el organismo, club o protagonista para prensa: Municipalidad, Provincia, clubes, AFA, cuenta oficial del protagonista) o `"medio"` (foto de un medio, con derechos de autor).
+- Cada foto lleva `"relacion"`: `"hecho"` (del hecho mismo), `"protagonista"` (la persona o el equipo, foto actual), `"archivo"` (ediciones anteriores, el lugar, foto vieja de la persona) o `"ilustrativa"` (imagen genérica del tema).
+- Cada noticia tiene que tener AL MENOS 2 fotos que no sean de la nota original, y de esas, al menos 1 con licencia `libre` u `oficial`. Las fotos `medio` pueden ir como opción, pero nunca ser las únicas.
+- Dónde buscar alternativas:
+  - Persona (jugador, artista, político): foto actual en Wikimedia Commons (`https://commons.wikimedia.org/w/index.php?search=<nombre>&title=Special:MediaSearch&type=image`, elegí la más reciente) o la que publicó su club u organismo.
+  - Tema o cosa (cuidacoches, colectivos, Uber, lluvia, inflación): imagen genérica ilustrativa de Wikimedia Commons.
+  - Lugar (Monumento, estadio, barrio, ruta): foto del lugar en Wikimedia Commons.
+  - Evento que va a pasar (festival, partido, recital, torneo): fotos de ediciones anteriores, de la sede o del artista en vivo, con `relacion: "archivo"`.
+  - Anuncios de la Muni, la Provincia o los clubes: la foto de su comunicado (`oficial`).
+- Usá la URL directa de `upload.wikimedia.org` (si es muy grande, la versión `/thumb/.../1280px-...`). En `credito` va autor y licencia tal como figuran en la página del archivo.
+- Si de verdad no hay ninguna foto libre u oficial que sirva, decilo en el mensaje del commit.
 
 ## Fuentes oficiales primero (para llegar antes que los medios)
 Antes del Radar de temas, revisá lo que publican quienes dan la información. Muchas veces sale ahí antes que en La Capital o Rosario3.
