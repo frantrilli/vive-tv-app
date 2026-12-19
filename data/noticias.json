@@ -1,7 +1,105 @@
 {
-  "actualizado": "2026-12-19T12:30:00-03:00",
-  "tanda": "2026-12-19-1212",
+  "actualizado": "2026-12-19T13:15:00-03:00",
+  "tanda": "2026-12-19-1315",
   "items": [
+    {
+      "id": "2026-12-19-fito-paez-anfiteatro-hoy",
+      "cat": "noticias-am",
+      "volanta": "FITO EN CASA",
+      "titulo": "Fito Páez toca hoy en el Anfiteatro: entradas agotadas",
+      "resumen": "Fito Páez da esta noche a las 21 su show de clásicos en el Anfiteatro Humberto de Nito, con entradas agotadas. El del jueves se suspendió por la tormenta y pasó al martes 22.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/fito-paez-suspendio-el-show-el-anfiteatro-la-tormenta-n10298210.html",
+      "fecha": "2026-12-19T13:20:00-03:00",
+      "tanda": "2026-12-19-1315",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Vas al Anfi a ver a Fito? ¿Qué tema no puede faltar?",
+        "datoLocal": "Anfiteatro Municipal, sábado y domingo a las 21, ambas noches agotadas; quienes tenían entrada para el jueves suspendido van el martes 22.",
+        "ideaNota": "Cubrir la previa en la puerta del Anfiteatro y preguntarle a la gente qué canción esperan."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/f44add24c4c7cb1df094e72bb6c0aa7e/adjuntos/203/imagenes/103/505/0103505820/1200x675/smart/image-2026-11-01t182714447.jpg",
+          "fuente": "La Capital",
+          "credito": "Guido Adler"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/28f228e89d06cb2d236b4e0ee11db168/adjuntos/203/imagenes/103/445/0103445424/1200x675/smart/image-2026-10-04t104256669.jpg",
+          "fuente": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/5901d3b3-c622-49b0-ab36-3b6fca934cf8.jpg?width=1200&height=740",
+          "fuente": "Cadena 3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Esta noche",
+          "titular": "Fito, de vuelta en el Anfiteatro",
+          "texto": "El rosarino toca hoy a las **21** en el **Anfiteatro Humberto de Nito** un repertorio de clásicos, con 11 y 6 y Mariposa Tecknicolor anunciados. Las entradas están **agotadas**."
+        },
+        {
+          "etiqueta": "Ojo",
+          "titular": "El show del jueves pasó al martes 22",
+          "texto": "La primera fecha se **suspendió por alerta amarilla** y actividad eléctrica y se reprogramó para el **martes 22**. El domingo 20 hay otra función, también agotada."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-verbo-encarnado-sanciones-fotos",
+      "cat": "noticias",
+      "volanta": "COLEGIOS",
+      "titulo": "Verbo Encarnado sancionó a alumnos por fotos de compañeras",
+      "resumen": "El colegio de República de la Sexta sancionó a estudiantes que sacaron fotos de compañeras sin su consentimiento, en un caso que encuadra en la Ley Ema. No hubo expulsiones y una familia impugnó la medida.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/sancionaron-alumnos-del-verbo-encarnado-tomar-fotos-companeras-consentimiento-n10298289.html",
+      "fecha": "2026-12-18T14:37:00-03:00",
+      "tanda": "2026-12-19-1315",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Alcanzan las sanciones escolares en casos de violencia digital?",
+        "datoLocal": "Colegio Verbo Encarnado, barrio República de la Sexta. Es uno de los primeros casos tratados con la Ley Ema santafesina.",
+        "ideaNota": "Hablar con una especialista en violencia digital y con familias sobre cómo se aplica la Ley Ema en las escuelas de Rosario."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/7cbc36d1218addd5797cce61d466b1c7/adjuntos/203/imagenes/103/599/0103599670/colegio-verbo-encarnado-1.jpeg",
+          "fuente": "La Capital",
+          "credito": "Leonardo Vincenti"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/3a9235c33625b18f8dbf73c58bbf8774/adjuntos/203/imagenes/103/599/0103599675/colegio-verbo-encarnado-1.jpeg",
+          "fuente": "La Capital",
+          "credito": "Leonardo Vincenti"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/84ce695be8ebec890671c01925f69643/adjuntos/203/imagenes/103/599/0103599653/colegio-verbo-encarnado-2.jpeg?2026-12-18-11-48-48",
+          "fuente": "La Capital",
+          "credito": "Leonardo Vincenti"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Fotos sin consentimiento en el aula",
+          "texto": "Alumnos del **Verbo Encarnado** sacaron fotos de compañeras sin permiso. El caso se denunció a fines de octubre y el colegio lo encuadró en la **Ley Ema** de violencia digital."
+        },
+        {
+          "etiqueta": "Las sanciones",
+          "titular": "Sin expulsiones y con una impugnación",
+          "texto": "Un alumno sumó **20 amonestaciones** y rendirá todas las materias libres; su familia impugnó la medida. **Nadie fue expulsado** y el Ministerio de Educación avaló lo resuelto."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-todo-el-centro-es-navidad",
       "cat": "ahora",
@@ -367,37 +465,6 @@
           "etiqueta": "Lo secuestrado",
           "titular": "Plata, dólares, joyas y un auto",
           "texto": "En Canning se secuestraron **$4.297.300**, **US$5.331**, joyas, siete celulares y un VW Polo Track. En total hubo **más de cien allanamientos** y once detenidos."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-escuelas-tecnicas-recorte",
-      "cat": "noticias",
-      "volanta": "EDUCACIÓN",
-      "titulo": "El fondo nacional para escuelas técnicas de Santa Fe cayó casi 94%",
-      "resumen": "Según un informe del CEPA con datos del INET, la plata que Nación manda a la educación técnica santafesina pasó de $11.373 millones en 2023 a $693 millones en 2026, en términos reales. Afecta a 274 escuelas y unos 90 mil alumnos.",
-      "fuente": "Rosario Plus",
-      "url": "https://www.rosarioplus.com/en-otros-temas/educacion/el-financiamiento-de-las-escuelas-tecnicas-cayo-casi-un-94--en-santa-fe_a6b2554121aa56c5981f06f26",
-      "fecha": "2026-12-18T12:47:00-03:00",
-      "tanda": "2026-12-19-1012",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Fuiste a una técnica? Contanos qué te dejó",
-        "datoLocal": "Según el informe, Nación le debe a las escuelas técnicas de Rosario $677 millones; el departamento Rosario suma $811 millones.",
-        "ideaNota": "Visitar una escuela técnica rosarina y preguntar a directivos cómo se arreglan con talleres e insumos."
-      },
-      "media": [],
-      "carrusel": [
-        {
-          "etiqueta": "El dato",
-          "titular": "De $11.373 a $693 millones",
-          "texto": "El Fondo para la Educación Técnico Profesional para Santa Fe cayó **93,9%** real entre 2023 y 2026. Por alumno pasó de **$126.000** a menos de **$7.700**."
-        },
-        {
-          "etiqueta": "A quién afecta",
-          "titular": "274 escuelas y 90 mil alumnos",
-          "texto": "El recorte pega en **274 instituciones** y **90.039 estudiantes**. La Provincia creó un fondo de **$3.500 millones**, que según el CEPA cubre un tercio del recorte."
         }
       ]
     },
@@ -798,48 +865,6 @@
       ]
     },
     {
-      "id": "2026-12-19-runa-ciudadano-transferencias",
-      "cat": "noticias",
-      "volanta": "AUTOS",
-      "titulo": "Desde enero se podrán transferir autos y motos usados 100% online",
-      "resumen": "El Ministerio de Justicia lanzó Runa Ciudadano: comprador y vendedor hacen la transferencia a distancia con firma digital y un arancel único de 0,8% del valor. Arranca el 4 de enero y es optativo.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/el-gobierno-lanzo-runa-ciudadano-un-sistema-para-realizar-transferencias-de-autos-y-motos-usados-de-manera-100-digital-20261218-0060.html",
-      "fecha": "2026-12-18T12:00:00-03:00",
-      "tanda": "2026-12-19-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te animarías a comprar o vender un auto sin pisar el registro?",
-        "datoLocal": "Sirve para cualquier rosarino que compre o venda un usado: cuesta 0,8% contra el 1% del trámite presencial. Ambas partes necesitan firma digital.",
-        "ideaNota": "Consultar a un registro automotor de Rosario y a una agencia de usados cómo cambia el trámite."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797623746324/sites/rosario3/img/2026/12/18/runaautos.jpg_982625323.jpg",
-          "fuente": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797623720423/sites/rosario3/img/2026/12/18/llaveauto.jpg_553089656.jpg",
-          "fuente": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué es",
-          "titular": "Transferencia sin ir al registro",
-          "texto": "**Runa Ciudadano** permite transferir autos y motos usados **100% online**: se carga todo, se firma el **08 digital** y se paga. Arranca el **4 de enero**."
-        },
-        {
-          "etiqueta": "Cuánto cuesta",
-          "titular": "0,8% del valor del vehículo",
-          "texto": "Un **arancel único de 0,8%** (el presencial es 1%) incluye firma, cédula, título y placas. Las dos partes necesitan **firma digital**. Es **optativo**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-19-leptospirosis-rosario",
       "cat": "alerta",
       "volanta": "SALUD",
@@ -937,287 +962,6 @@
           "etiqueta": "Sus números",
           "titular": "108 goles, récord canalla",
           "texto": "**108 goles en 297 partidos**, récord del profesionalismo en Central. Campeón de la **Copa Argentina 2018** y la **Supercopa Internacional 2026**, y goleador de Primera en 2015."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-desempleo-gran-rosario",
-      "cat": "noticias",
-      "volanta": "EMPLEO",
-      "titulo": "El desempleo trepó al 9,9% en el Gran Rosario, de los más altos",
-      "resumen": "Según el INDEC, la desocupación nacional pasó de 6,6% a 8,3% en un año y el Gran Rosario quedó entre los cuatro aglomerados con peor registro.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/-economia-negocios-agro-/el-desempleo-salto-de-66-a-83-en-el-pais-y-en-el-gran-rosario-llego-a-99-de-los-mas-altos-20261218-0058.html",
-      "fecha": "2026-12-18T12:00:00-03:00",
-      "tanda": "2026-12-19-0715",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te costó conseguir o mantener el laburo este año? Contanos",
-        "datoLocal": "En el Gran Rosario 1 de cada 10 personas que buscan trabajo no lo consigue: 9,9%, un punto más que hace un año. Solo están peor el conurbano, Gran Córdoba y Santa Rosa.",
-        "ideaNota": "Hablar con gente que busca trabajo en la peatonal o en una agencia de empleo de Rosario."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797623139269/sites/rosario3/img/2026/12/18/empleo.jpg_395595010.jpg",
-          "fuente": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "El desempleo, en su peor nivel en 5 años",
-          "texto": "El INDEC midió **8,3% de desocupación** en el país en el tercer trimestre, contra 6,6% un año antes. Es el registro más alto desde la pandemia."
-        },
-        {
-          "etiqueta": "En Rosario",
-          "titular": "Gran Rosario, entre los más golpeados",
-          "texto": "La región llegó a **9,9%**, un punto más que en 2025. Solo la superan el conurbano (10,2%), **Gran Córdoba (10,9%)** y **Santa Rosa (13,1%)**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-detenido-ataque-pj",
-      "cat": "noticias",
-      "volanta": "ROSARIO",
-      "titulo": "Detuvieron al sospechoso del ataque incendiario a la sede del PJ",
-      "resumen": "Es un hombre de 56 años identificado con las cámaras Lince. Lo acusan por la molotov contra la casona de Sarmiento al 1700 y será imputado el martes.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/policiales/detuvieron-al-sospechoso-del-ataque-incendiario-contra-la-sede-del-pj-de-rosario-tiene-56-anos-y-sera-imputado-el-martes-20261218-0071.html",
-      "fecha": "2026-12-18T12:00:00-03:00",
-      "tanda": "2026-12-19-0715",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué te parece que hayan dado con el autor gracias a las cámaras?",
-        "datoLocal": "El ataque fue el 8 de diciembre en Sarmiento al 1700, cerca de Pellegrini. El detenido cayó en el centro y cerca de Cochabamba al 1800 hallaron un bidón con posible combustible.",
-        "ideaNota": "Ir a la sede del PJ en Sarmiento al 1700 y mostrar cómo quedó la puerta."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/pj-molotov1.jpg",
-          "fuente": "Conclusión"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.perfil.com/prod/images/hero/d44a20235dcf-pj-1.jpg",
-          "fuente": "Perfil",
-          "credito": "NA"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797635999952/sites/rosario3/img/2026/12/09/sede_pj_2.jpg_928314581.jpg",
-          "fuente": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/pj-ataque-incendiario1.jpg",
-          "fuente": "Conclusión"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Cayó el acusado de la molotov al PJ",
-          "texto": "La PDI detuvo a un **hombre de 56 años** en el centro. Lo identificaron con las imágenes del sistema de **cámaras Lince**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Imputación el martes",
-          "texto": "La fiscal **Noelia Navone** le atribuye daños e intimidación pública. La audiencia está prevista para el **martes 22**. No trascendió su nombre."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-parana-vuelve-a-subir",
-      "cat": "alerta",
-      "volanta": "RÍO PARANÁ",
-      "titulo": "El Paraná volvió a subir en Rosario y quedó a 14 cm de la alerta",
-      "resumen": "El río marcó 4,87 metros en el puerto y el INA anticipa lluvias que podrían sostener la crecida y acercarlo a la alerta en 10 a 15 días.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/el-parana-volvio-a-subir-en-rosario-y-anticipan-lluvias-que-podrian-sostener-la-crecida-en-los-proximos-dias-20261218-0070.html",
-      "fecha": "2026-12-18T12:00:00-03:00",
-      "tanda": "2026-12-19-0715",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Fuiste a ver el río? Mandanos tu foto de la costa",
-        "datoLocal": "La alerta en Rosario es a 5 metros y la evacuación a 5,30. Por ahora no hay evacuados en el departamento Rosario.",
-        "ideaNota": "Recorrer la costanera y la zona de islas para mostrar hasta dónde llega el agua."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1794491331440/sites/rosario3/img/2026/10/26/rioaltura.jpg_815021171.jpg",
-          "fuente": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "El río, a 4,87 metros en Rosario",
-          "texto": "Subió **2 cm** desde el miércoles y quedó **14 cm debajo de la alerta** (5 m). No hay evacuados en el departamento Rosario."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Podría acercarse a la alerta",
-          "texto": "El INA prevé lluvias en el tramo La Paz–Rosario y una **suba gradual** que en **10 a 15 días** podría acercarse o superar la alerta. Aguas arriba, Paraná ya pasó la evacuación."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-paro-aeropuertos-rosario",
-      "cat": "ahora",
-      "volanta": "FIESTAS",
-      "titulo": "Paro de ATE en aeropuertos: qué pasa con los vuelos de Rosario",
-      "resumen": "ATE listó seis vuelos de Aerolíneas desde Rosario entre el 22 y el 30 de diciembre, pero el aeropuerto aclaró que no se verán afectados.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/paro-en-aeropuertos-con-medidas-de-ate-sobre-100-vuelos-que-pasara-con-los-de-rosario-20261218-0055.html",
-      "fecha": "2026-12-18T12:00:00-03:00",
-      "tanda": "2026-12-19-0715",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Viajás en avión para las Fiestas? ¿Te preocupa el paro?",
-        "datoLocal": "Los vuelos listados desde Rosario son AA 1711, 1715, 1713, 1709 y 1707. El aeropuerto dice que siguen normales porque las tareas de la ANAC ya las hace la Provincia.",
-        "ideaNota": "Ir al aeropuerto de Fisherton y hablar con pasajeros que viajan en las Fiestas."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1791919248698/sites/rosario3/img/2026/10/13/aeropuerto_rosario.png_957223930.png",
-          "fuente": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "ATE apunta a 100 vuelos de las Fiestas",
-          "texto": "El gremio adhiere al paro del **lunes 21** y publicó vuelos afectados del **22 al 31 de diciembre**. Entre ellos, **seis desde Rosario**."
-        },
-        {
-          "etiqueta": "En Rosario",
-          "titular": "El aeropuerto dice que no hay cambios",
-          "texto": "El Aeropuerto de Rosario aclaró que esos vuelos **no se verán afectados**: las funciones de la ANAC ya las cumple **la Provincia**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-franco-pisso-youtuber-del-ano",
-      "cat": "viral",
-      "volanta": "ROSARINO",
-      "titulo": "El rosarino Franco Pisso, YouTuber del Año, contra las apuestas",
-      "resumen": "Ganó por voto del público en los Premios Laura y, al recibirlo, volvió a cuestionar a quienes promocionan casinos online.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/el-rosarino-franco-pisso-fue-elegido-youtuber-del-ano-y-reafirmo-su-postura-contra-las-apuestas-online-20261218-0049.html",
-      "fecha": "2026-12-18T12:00:00-03:00",
-      "tanda": "2026-12-19-0715",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Los influencers deberían dejar de promocionar apuestas online?",
-        "datoLocal": "Pisso es rosarino y en 2024 el Concejo lo distinguió como comunicador y docente.",
-        "ideaNota": "Preguntar a chicos y padres en la calle qué opinan de la publicidad de casinos online en redes."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797619287818/sites/rosario3/img/2026/12/18/franco_pisso.png_786111822.png",
-          "fuente": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797619341642/sites/rosario3/img/2026/12/18/franco_pisso_1.png_957223930.png",
-          "fuente": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Un rosarino, YouTuber del Año",
-          "texto": "Franco Pisso ganó en los **Premios Laura**, la primera premiación de creadores de YouTube del país. Lo eligió **el público**."
-        },
-        {
-          "etiqueta": "Su postura",
-          "titular": "No a los casinos online",
-          "texto": "Dijo que **rechazó ofertas millonarias** para promocionar apuestas y criticó a influencers que lo hacen, por el daño en **adolescentes**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-river-belgrano-trofeo-campeones",
-      "cat": "deporte",
-      "volanta": "FINAL",
-      "titulo": "River y Belgrano juegan hoy el Trofeo de Campeones en Córdoba",
-      "resumen": "La final es este sábado a las 19.30 en el Kempes, por TNT Sports Premium y HBO Max. El ganador jugaría dos veces con Boca en 2027.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/deportes/river-y-belgrano-palpitaron-la-final-de-este-sabado-y-sobrevolo-otra-vez-la-chance-de-dos-superclasicos-motiva-mas-20261218-0074.html",
-      "fecha": "2026-12-18T12:00:00-03:00",
-      "tanda": "2026-12-19-0715",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Quién se queda con el Trofeo de Campeones: River o Belgrano?",
-        "datoLocal": "Se juega a las 19.30 en Córdoba y se ve por TNT Sports Premium y HBO Max.",
-        "ideaNota": "Armar una encuesta en redes con el pronóstico de los hinchas rosarinos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797643432055/sites/rosario3/img/2026/12/18/beltran_zelarayan.jpg_815021172.jpg",
-          "fuente": "Rosario3",
-          "credito": "LPF"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Hoy",
-          "titular": "Final en el Kempes a las 19.30",
-          "texto": "**River y Belgrano** definen el Trofeo de Campeones en Córdoba. Va por **TNT Sports Premium** y **HBO Max**."
-        },
-        {
-          "etiqueta": "Lo que está en juego",
-          "titular": "Dos posibles cruces con Boca",
-          "texto": "El campeón jugará la **Supercopa Argentina** y la **Supercopa Internacional** contra Boca en 2027. Beltrán admitió que eso \"motiva más\"."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-explosivo-ypf-milei",
-      "cat": "noticias",
-      "volanta": "PAÍS",
-      "titulo": "Milei habló de \"intento de atentado\" por el explosivo enviado a YPF",
-      "resumen": "Seguridad de YPF detectó un paquete con explosivos en su sede de Puerto Madero y la Policía lo desactivó. Milei denunció otro envío a Parques Nacionales, sin confirmación oficial aparte.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/milei-califico-como-intento-de-atentado-el-envio-de-explosivos-a-ypf-y-denuncio-otro-caso-contra-un-funcionario-20261218-0073.html",
-      "fecha": "2026-12-18T12:00:00-03:00",
-      "tanda": "2026-12-19-0715",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te preocupa este tipo de hechos? Leemos tus comentarios",
-        "datoLocal": "Hubo también alarma por paquetes sospechosos en el Correo Argentino, según Rosario3.",
-        "ideaNota": "Consultar en el Correo de Rosario si cambiaron los controles de envíos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797639686745/sites/rosario3/img/2026/12/18/milei_1.jpg_760710429.jpg",
-          "fuente": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Explosivo en la sede de YPF",
-          "texto": "Seguridad de YPF lo detectó al escanear la correspondencia el **jueves 17** en **Puerto Madero**. La **Policía de la Ciudad** lo desactivó y la Justicia investiga."
-        },
-        {
-          "etiqueta": "Lo que dijo",
-          "titular": "Milei: \"intento de atentado\"",
-          "texto": "Se solidarizó con **Horacio Marín** y denunció otro envío al director de **Parques Nacionales**. Ese caso solo lo mencionó Milei; **no está confirmado** por otra fuente."
         }
       ]
     },
@@ -1424,103 +1168,6 @@
         "pregunta": "¿Berizzo es el DT que necesitaba Newell's? Dejanos tu opinión",
         "datoLocal": "Vuelve un campeón de la era Bielsa: el plantel retomaría los entrenamientos alrededor del 26 de diciembre.",
         "ideaNota": "Preguntarle a hinchas en el Parque Independencia qué esperan del Toto."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-19-temporal-oliveros",
-      "cat": "alerta",
-      "volanta": "TEMPORAL",
-      "tanda": "2026-12-19-0212",
-      "titulo": "Cola de tornado en Oliveros: techos volados y el pueblo sin luz",
-      "resumen": "La tormenta de la madrugada del viernes dejó 102 mm en Oliveros y daños en casas, una fábrica y la escuela en construcción. En Rosario pegó más fuerte en el noroeste.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/temporal-en-la-region-severos-danos-en-oliveros-tras-el-paso-de-una-cola-de-tornado-y-efecto-dispar-en-rosario-20261218-0048.html",
-      "fecha": "2026-12-18T12:00:00-03:00",
-      "soloRedes": false,
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797617713552/sites/rosario3/img/2026/12/18/techos_oliveros.jpg_506286608.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://pregon.me/wp-content/uploads/2026/12/oliveros-destrozos.jpg",
-          "fuente": "Pregón"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797617022198/sites/rosario3/img/2026/12/18/arbol_caido_fisherton.jpg_674994428.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3 (álamo caído en Fisherton)"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Oliveros",
-          "titular": "102 mm y un viento incalculable",
-          "texto": "Volaron techos de una casa, una **fábrica de chacinados** y el galpón comunal. Se cortaron **luz, fibra y telefonía**. **No hubo heridos** y no está confirmado que fuera un tornado."
-        },
-        {
-          "etiqueta": "Rosario",
-          "titular": "El noroeste, lo más golpeado",
-          "texto": "Hubo **48 mm** en el noroeste y ráfagas de **76 km/h**. En Fisherton cayó un álamo sobre una casa en **Morrison y Juárez Celman**. Oliveros postergó sus festejos navideños."
-        }
-      ],
-      "angulo": {
-        "pregunta": "¿Cómo pasaste la tormenta en tu barrio? Mandanos tu foto",
-        "datoLocal": "En Rosario lo más golpeado fue el noroeste (48 mm); en Fisherton cayó un álamo sobre una casa.",
-        "ideaNota": "Recorrer Oliveros y hablar con los vecinos que perdieron el techo."
-      },
-      "primicia": false
-    },
-    {
-      "id": "2026-12-19-tini-depaul-boda",
-      "cat": "noticias-am",
-      "volanta": "HOY",
-      "tanda": "2026-12-19-0212",
-      "titulo": "Tini y De Paul se casan hoy: Messi en la lista y celulares prohibidos",
-      "resumen": "La boda es esta noche en un haras de Exaltación de la Cruz, con unos 300 invitados. No habrá transmisión oficial y los novios elegirán qué fotos se muestran.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/espectaculos/casamiento-de-tini-y-rodrigo-de-paul-a-que-hora-empieza-invitados-y-donde-verlo-nid18122026/",
-      "fecha": "2026-12-18T12:35:00-03:00",
-      "soloRedes": false,
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/rodrigo-de-paul-y-tini-stoessel-se-casan-este-ZTG4OLZ7KBGB5JLKEXN4CPOFPY.png?auth=768ccf92a59c8edb1239ae525ccccd3da03af44386958f79aac355548b34c091&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Instagram @rodridepaul"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.canal26.com/resizer/v2/WZBCY4IBHZFFRBBID7P4TLP5EM.jpg?auth=68231ea84db3d1d034df911f914fecd0e9a92891c21b938c78cfcb8e22e8d080&height=630&width=1200&quality=70&focal=584%2C361",
-          "fuente": "Canal 26"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.hola.com/horizon/landscape/1200/ff6485d62e08-saveclipapp614843120185470396540569846864777546667426875n.jpg",
-          "fuente": "¡Hola!"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "La fiesta",
-          "titular": "Tres días de festejo y sin celulares",
-          "texto": "Es en **El Dok Haras**, Exaltación de la Cruz, desde las **21**. Habrá un rito simbólico, sin civil ni iglesia. Los invitados **no podrán usar el celular**."
-        },
-        {
-          "etiqueta": "Los invitados",
-          "titular": "Futbolistas y estrellas de la música",
-          "texto": "Se nombran a **Messi y Antonela**, Suárez, Dybala, María Becerra, Emilia y Duki. Según Canal 26, la familia de Tini **no iría**; no está confirmado por los novios."
-        }
-      ],
-      "angulo": {
-        "pregunta": "¿Qué invitado te sorprendería ver en la boda?",
-        "datoLocal": "Entre los invitados que se nombran está el rosarino Lionel Messi con Antonela.",
-        "ideaNota": "Encuesta en la calle: ¿cuánto gastarías en tu casamiento?"
       },
       "primicia": false
     },
