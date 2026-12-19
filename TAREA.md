@@ -40,3 +40,9 @@ Reglas
 - Video directo: solo si hay un MP4 público (`"kind": "video"` en `media`, con `"w"` y `"h"`).
 - No repetir noticias de las últimas 2 tandas (mirar el historial de git del archivo).
 - Se reemplaza el archivo entero en cada tanda.
+
+## Búsqueda de videos sugeridos (obligatorio en cada tanda)
+- Con WebSearch, buscá videos de las últimas 48 h en TikTok, X e Instagram: virales y grabaciones de los hechos de las noticias elegidas. Ejemplos: `site:tiktok.com Rosario`, `video viral Rosario`, `<tema de la nota> video`, `site:x.com <tema>`.
+- Al menos 2 items de la tanda llevan `video`. Si no encontrás 2 que cumplan las reglas de arriba, poné los que haya y explicalo en el mensaje del commit.
+- Un viral puede ir como item propio con `cat: "viral"`, sin nota periodística: `url` es la publicación, `media` puede quedar vacío y no hace falta `carrusel`.
+- No repetir videos de las últimas 2 tandas.
