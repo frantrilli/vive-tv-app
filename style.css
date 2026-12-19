@@ -84,3 +84,7 @@ input[type=range]{width:100%;accent-color:#b98cff;height:30px}
 .sugInfo{margin:0 0 10px;font-size:13px;color:#ddd}
 .sugInfo b{color:#fff}
 a.btn{text-decoration:none;color:inherit}
+.card .mt{display:flex;flex-wrap:wrap;gap:6px}
+.mtag{font-size:11px;font-weight:800;padding:3px 8px;border-radius:7px;background:#26262e;color:#ddd}
+.mtag.v{background:#3a1f66;color:#e6d8ff}
+.mtag.no{background:#3b1a1a;color:#ffb4b4}

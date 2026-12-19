@@ -36,6 +36,15 @@ function itemFormats(it) {
   const vids = (it.media || []).filter(m => m.kind === 'video'), imgs = (it.media || []).filter(m => m.kind === 'image');
   const f = []; if (vids.length || it.video) f.push(vids.length ? 'Reel' : 'Reel (bajar video)'); if (imgs.length || vids.some(v => v.w > v.h)) f.push('Carrusel'); return f;
 }
+/* Qué trae cada noticia: fotos, video directo o video sugerido para bajar */
+function mediaTags(it) {
+  const ms = it.media || [], nI = ms.filter(m => m.kind === 'image').length, nV = ms.filter(m => m.kind === 'video').length, t = [];
+  if (nI) t.push(`<span class="mtag">📷 ${nI} ${nI > 1 ? 'fotos' : 'foto'}</span>`);
+  if (nV) t.push(`<span class="mtag v">▶ ${nV > 1 ? nV + ' videos' : 'Video'}</span>`);
+  if (it.video) t.push(`<span class="mtag v">▶ Video de ${esc(it.video.plataforma || 'redes')}</span>`);
+  if (!t.length) t.push('<span class="mtag no">Sin foto ni video</span>');
+  return t.join('');
+}
 function renderList() {
   const items = (FEED.items || []).filter(it => FILTER === 'todas' || it.cat === FILTER);
   $('empty').hidden = !!items.length; $('nextT').textContent = nextTanda();
@@ -47,6 +56,7 @@ function renderList() {
       <div class="th" style="background-image:url('${esc(thumb)}')">${(it.media || []).some(m => m.kind === 'video') || it.video ? `<span class="vid">▶ ${it.video ? esc(it.video.plataforma || 'VIDEO').toUpperCase() : 'VIDEO'}</span>` : ''}</div>
       <div class="meta"><div class="k"><span class="tag" style="background:${k.bg};color:${k.fg}">${esc(k.name)}</span><span class="vola">${esc(it.volanta || '')}</span>${it.soloRedes ? '<span class="redes">SOLO REDES</span>' : ''}</div>
       <h4>${esc(it.titulo)}</h4><div class="res">${esc(it.resumen || '')}</div>
+      <div class="mt">${mediaTags(it)}</div>
       <div class="fm">${it.fuente ? `<b>${esc(it.fuente)}</b> · ` : ''}${f.length ? f.join(' · ') : 'Subí tu foto o video'} · ${esc(ago(it.fecha || FEED.actualizado))}</div></div></button>`;
   };
   const isNew = it => !it.tanda || it.tanda === FEED.tanda; // sin tanda = de la última
