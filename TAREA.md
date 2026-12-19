@@ -16,6 +16,7 @@ Formato de `data/noticias.json`:
       "fuente": "La Capital",
       "url": "https://… (nota original)",
       "fecha": "ISO con -03:00",
+      "soloRedes": false,
       "media": [ { "kind": "image", "src": "https://… foto grande de la nota", "credito": "Autor / Medio" } ],
       "video": { "url": "https://www.tiktok.com/@usuario/video/123", "plataforma": "TikTok", "autor": "@usuario", "credito": "Video: @usuario en TikTok", "nota": "Grabación original del usuario, sin zócalos" },
       "carrusel": [
@@ -31,7 +32,7 @@ Reglas
 - 8 noticias por tanda: Rosario y la región, país, deporte (Newell's, Central, Selección) y virales. Sin internacionales salvo que impacten acá.
 - Virales: priorizar los de Rosario y la región (lo que se comparte en redes rosarinas, casos curiosos de la ciudad, videos de vecinos). Buscarlos en La Capital, Rosario3, Rosario Plus y Aire de Santa Fe. Meter al menos uno local por tanda si hay alguno real y reciente; un viral nacional va solo si no hay local.
 - Búsqueda en redes para virales: además de los medios, usar WebSearch con palabras clave y lugares, por ejemplo: "Rosario viral", "video Rosario", "rosarinos", "se hizo viral Rosario", "vecinos Rosario video", y lugares como Monumento a la Bandera, Pichincha, Oroño, La Florida, Costanera, Parque Independencia, Fisherton, Funes, Villa Gobernador Gálvez y Granadero Baigorria. Sumar `site:tiktok.com`, `site:instagram.com`, `site:x.com`, `site:facebook.com` o `site:youtube.com` a la búsqueda (ej.: `Rosario viral site:tiktok.com`).
-- Un viral de redes entra solo si es de las últimas 24 horas y lo levantó al menos un medio (La Capital, Rosario3, Rosario Plus, Aire, etc.). En ese caso, `url` y `fuente` son los de la nota del medio y se puede nombrar la cuenta original. Si solo está en redes y no se puede confirmar, no se publica.
+- Un viral que solo está en redes (ningún medio lo levantó) también entra, para no perder la primicia: el usuario decide en la app si lo publica. En ese caso se marca con `"soloRedes": true`, `fuente` es la red y la cuenta (ej.: "TikTok · @cuenta"), `url` es el post original, y el resumen aclara que no lo vimos en ningún medio. Tiene que ser de las últimas 24 horas y de Rosario o la región. Solo datos que se vean en el post; nada inventado. Si un medio ya lo levantó, usar la nota del medio y no poner `soloRedes`.
 - Solo datos que estén en la nota. Nada inventado. Si algo no está confirmado, decirlo.
 - Categorías: `alerta` para clima o emergencias; `ahora` para anuncios del día; `deporte`; `viral`; `noticias` (azul) por defecto y `noticias-am` (amarillo) para espectáculos o agenda.
 - Fotos: la imagen grande del cuerpo de la nota (sacar el tramo `314x176/smart/` o `642x0/smart/` de las URLs de La Capital). Hasta 3 por noticia.
