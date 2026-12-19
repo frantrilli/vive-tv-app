@@ -1,7 +1,72 @@
 {
-  "actualizado": "2026-12-19T17:12:00-03:00",
-  "tanda": "2026-12-19-1712",
+  "actualizado": "2026-12-19T19:12:00-03:00",
+  "tanda": "2026-12-19-1912",
   "items": [
+    {
+      "id": "2026-12-19-parque-jaaukanigas",
+      "cat": "noticias",
+      "volanta": "SANTA FE",
+      "titulo": "Jaaukanigás ya es parque provincial: la Legislatura votó la ley",
+      "resumen": "Con el aval de Diputados y Senadores, Santa Fe suma un parque de unas 8 mil hectáreas y una reserva hídrica de 120 mil en el humedal del norte provincial. La ley también protege la laguna El Hinojo, en Venado Tuerto.",
+      "fuente": "El Ciudadano",
+      "url": "https://elciudadanoweb.com/santa-fe-tendra-una-nueva-area-protegida-la-legislatura-aprobo-la-creacion-del-parque-provincial-jaaukanigas/",
+      "fecha": "2026-12-18T19:28:00-03:00",
+      "tanda": "2026-12-19-1912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Conocés Jaaukanigás o la laguna El Hinojo? Contanos qué lugar natural de Santa Fe recomendás",
+        "datoLocal": "El humedal es parte del Paraná medio, el mismo río que pasa por Rosario; además, la laguna El Hinojo de Venado Tuerto, en el sur santafesino, queda como paisaje protegido",
+        "ideaNota": "Hablar con algún guardaparque o especialista de humedales de la región sobre qué cambia con la ley para el Paraná frente a Rosario"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/in1797599274033.webp",
+          "fuente": "El Ciudadano",
+          "credito": "El Ciudadano",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.ellitoral.com/images/2026/10/27/TPxU28upb_870x580__1.jpg",
+          "fuente": "El Litoral",
+          "credito": "El Litoral",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.ellitoral.com/images/2025/05/02/3QffbDjuz_870x580__1.jpg",
+          "fuente": "El Litoral",
+          "credito": "Archivo El Litoral",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-19/2026-12-19-parque-jaaukanigas-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: KIMDAEJEUNG / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué protege la nueva ley",
+      "carrusel": [
+        {
+          "etiqueta": "Qué se aprobó",
+          "titular": "Un parque y una reserva en el norte",
+          "texto": "En el departamento **General Obligado** nace un parque provincial de unas **8 mil hectáreas**, junto a una reserva hídrica natural de cerca de **120 mil hectáreas**."
+        },
+        {
+          "etiqueta": "Qué cuida",
+          "titular": "El humedal más diverso del Paraná medio",
+          "texto": "Ahí viven más de **800 especies de plantas**, unas 240 de peces y **355 de aves**, además del ciervo de los pantanos y el yacaré. El Hinojo, en Venado Tuerto, queda como **paisaje protegido**."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-capi-vuelve-a-la-venta",
       "cat": "viral",
