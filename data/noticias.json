@@ -1,7 +1,173 @@
 {
-  "actualizado": "2026-12-19T01:08:00-03:00",
-  "tanda": "2026-12-19-0108",
+  "actualizado": "2026-12-19T02:12:00-03:00",
+  "tanda": "2026-12-19-0212",
   "items": [
+    {
+      "id": "2026-12-19-berizzo-newells",
+      "cat": "deporte",
+      "volanta": "NEWELL'S",
+      "tanda": "2026-12-19-0212",
+      "titulo": "Berizzo es el nuevo DT de Newell's y vuelve al fútbol argentino",
+      "resumen": "El Toto reemplaza a Kudelka y vuelve a dirigir en el país después de 15 años. Su último club argentino fue Estudiantes, en 2011.",
+      "fuente": "Uno Santa Fe",
+      "url": "https://www.unosantafe.com.ar/ovacion/berizzo-es-el-nuevo-dt-newells-y-volvera-dirigir-argentina-15-anos-n10298406.html",
+      "fecha": "2026-12-18T17:55:00-03:00",
+      "soloRedes": false,
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/586e43cfea2d24e57b0607f170bf3c6e/adjuntos/204/imagenes/100/981/0100981921/berizzojpg.png",
+          "fuente": "Uno Santa Fe",
+          "credito": "Uno Santa Fe"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797612633036/sites/rosario3/img/2026/12/18/berizzo.jpg_928314581.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/05b09d23-4963-4109-94d6-dc01328f27d6.jpg?width=1200&height=823",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "El elegido",
+          "titular": "Un hombre de la casa para 2027",
+          "texto": "Berizzo debutó en Newell's en **1988** y fue titular con **Bielsa**: ganó el **90-91** y el **Clausura '92**. Como DT pasó por Chile, Paraguay, Sevilla, Celta y Athletic."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Refuerzos en carpeta",
+          "texto": "Según Rosario3, el primer refuerzo sería **Lorenzo Faravelli**. Suenan **Milton Giménez** y Tarragona, sin confirmar. **Cóccaro** no seguiría en el club."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-temporal-oliveros",
+      "cat": "alerta",
+      "volanta": "TEMPORAL",
+      "tanda": "2026-12-19-0212",
+      "titulo": "Cola de tornado en Oliveros: techos volados y el pueblo sin luz",
+      "resumen": "La tormenta de la madrugada del viernes dejó 102 mm en Oliveros y daños en casas, una fábrica y la escuela en construcción. En Rosario pegó más fuerte en el noroeste.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/temporal-en-la-region-severos-danos-en-oliveros-tras-el-paso-de-una-cola-de-tornado-y-efecto-dispar-en-rosario-20261218-0048.html",
+      "fecha": "2026-12-18T12:00:00-03:00",
+      "soloRedes": false,
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797617713552/sites/rosario3/img/2026/12/18/techos_oliveros.jpg_506286608.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://pregon.me/wp-content/uploads/2026/12/oliveros-destrozos.jpg",
+          "fuente": "Pregón"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797617022198/sites/rosario3/img/2026/12/18/arbol_caido_fisherton.jpg_674994428.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3 (álamo caído en Fisherton)"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Oliveros",
+          "titular": "102 mm y un viento incalculable",
+          "texto": "Volaron techos de una casa, una **fábrica de chacinados** y el galpón comunal. Se cortaron **luz, fibra y telefonía**. **No hubo heridos** y no está confirmado que fuera un tornado."
+        },
+        {
+          "etiqueta": "Rosario",
+          "titular": "El noroeste, lo más golpeado",
+          "texto": "Hubo **48 mm** en el noroeste y ráfagas de **76 km/h**. En Fisherton cayó un álamo sobre una casa en **Morrison y Juárez Celman**. Oliveros postergó sus festejos navideños."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-tini-depaul-boda",
+      "cat": "noticias-am",
+      "volanta": "HOY",
+      "tanda": "2026-12-19-0212",
+      "titulo": "Tini y De Paul se casan hoy: Messi en la lista y celulares prohibidos",
+      "resumen": "La boda es esta noche en un haras de Exaltación de la Cruz, con unos 300 invitados. No habrá transmisión oficial y los novios elegirán qué fotos se muestran.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/espectaculos/casamiento-de-tini-y-rodrigo-de-paul-a-que-hora-empieza-invitados-y-donde-verlo-nid18122026/",
+      "fecha": "2026-12-18T12:35:00-03:00",
+      "soloRedes": false,
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/rodrigo-de-paul-y-tini-stoessel-se-casan-este-ZTG4OLZ7KBGB5JLKEXN4CPOFPY.png?auth=768ccf92a59c8edb1239ae525ccccd3da03af44386958f79aac355548b34c091&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Instagram @rodridepaul"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.canal26.com/resizer/v2/WZBCY4IBHZFFRBBID7P4TLP5EM.jpg?auth=68231ea84db3d1d034df911f914fecd0e9a92891c21b938c78cfcb8e22e8d080&height=630&width=1200&quality=70&focal=584%2C361",
+          "fuente": "Canal 26"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.hola.com/horizon/landscape/1200/ff6485d62e08-saveclipapp614843120185470396540569846864777546667426875n.jpg",
+          "fuente": "¡Hola!"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "La fiesta",
+          "titular": "Tres días de festejo y sin celulares",
+          "texto": "Es en **El Dok Haras**, Exaltación de la Cruz, desde las **21**. Habrá un rito simbólico, sin civil ni iglesia. Los invitados **no podrán usar el celular**."
+        },
+        {
+          "etiqueta": "Los invitados",
+          "titular": "Futbolistas y estrellas de la música",
+          "texto": "Se nombran a **Messi y Antonela**, Suárez, Dybala, María Becerra, Emilia y Duki. Según Canal 26, la familia de Tini **no iría**; no está confirmado por los novios."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-aniversario-qatar",
+      "cat": "deporte",
+      "volanta": "SELECCIÓN",
+      "tanda": "2026-12-19-0212",
+      "titulo": "Cuatro años de Qatar: la Selección y Antonela recordaron la tercera",
+      "resumen": "Las redes de la Selección publicaron un video y un posteo por el aniversario del título. Antonela Roccuzzo compartió una foto de sus hijos con la Copa.",
+      "fuente": "LM Neuquén",
+      "url": "https://www.lmneuquen.com/deportes/a-4-anos-la-seleccion-argentina-recordo-el-titulo-la-copa-del-mundo-2022-un-video-emotivo-n1265425",
+      "fecha": "2026-12-18T09:06:00-03:00",
+      "soloRedes": false,
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lmneuquen.com/p/f281412a1f61f6d45d5300ade14f9757/adjuntos/195/imagenes/008/468/0008468350/1200x675/smart/argentina-campeona-del-mundo-portada.jpg",
+          "fuente": "LM Neuquén"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/anto-roccuzzo-celebro-el-cuarto-aniversario-del-KVK4J3NVOZE4BGGRNB5RJNJ6XU.png?auth=73dab9958297843e809c5dc92a5af367fe63f0fc2b86ef129b39918681b2c872&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Instagram @antonelaroccuzzo"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "El recuerdo",
+          "titular": "18/12/2022, la mejor Navidad",
+          "texto": "La Selección subió una **carta a Papá Noel** con la fecha de la final y un posteo con **16 de los 26** campeones: \"A cuatro años de las tres estrellas\"."
+        },
+        {
+          "etiqueta": "Los Messi",
+          "titular": "Thiago, Mateo y Ciro con la Copa",
+          "texto": "**Antonela Roccuzzo** compartió en sus historias una imagen de sus **tres hijos** levantando la Copa con **Messi** mirando, con música de La T y La M."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-vecchio-sarmiento",
       "cat": "deporte",
