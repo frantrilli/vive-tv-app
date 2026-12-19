@@ -47,7 +47,7 @@ function renderList() {
       <div class="th" style="background-image:url('${esc(thumb)}')">${(it.media || []).some(m => m.kind === 'video') || it.video ? `<span class="vid">▶ ${it.video ? esc(it.video.plataforma || 'VIDEO').toUpperCase() : 'VIDEO'}</span>` : ''}</div>
       <div class="meta"><div class="k"><span class="tag" style="background:${k.bg};color:${k.fg}">${esc(k.name)}</span><span class="vola">${esc(it.volanta || '')}</span>${it.soloRedes ? '<span class="redes">SOLO REDES</span>' : ''}</div>
       <h4>${esc(it.titulo)}</h4><div class="res">${esc(it.resumen || '')}</div>
-      <div class="fm">${f.length ? f.join(' · ') : 'Subí tu foto o video'} · ${esc(ago(it.fecha || FEED.actualizado))}</div></div></button>`;
+      <div class="fm">${it.fuente ? `<b>${esc(it.fuente)}</b> · ` : ''}${f.length ? f.join(' · ') : 'Subí tu foto o video'} · ${esc(ago(it.fecha || FEED.actualizado))}</div></div></button>`;
   }).join('');
   $('list').querySelectorAll('.card').forEach(b => b.onclick = () => openItem(FEED.items.find(x => x.id === b.dataset.id)));
 }
