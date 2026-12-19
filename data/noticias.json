@@ -1,7 +1,353 @@
 {
-  "actualizado": "2026-12-19T08:12:00-03:00",
-  "tanda": "2026-12-19-0812",
+  "actualizado": "2026-12-19T09:12:00-03:00",
+  "tanda": "2026-12-19-0912",
   "items": [
+    {
+      "id": "2026-12-19-parana-evacuacion-enero",
+      "cat": "alerta",
+      "volanta": "CRECIDA",
+      "titulo": "El Paraná pasaría el nivel de evacuación en Rosario hacia el 10 de enero",
+      "resumen": "El INA pronostica un repunte del río hasta unos 5,35 metros en el puerto de Rosario alrededor del 10 de enero, por encima de los 5 metros de evacuación. Hoy está en 4,84 m y la tendencia seguiría hasta fines de marzo.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/crecida-del-rio-parana-anticipan-un-repunte-encima-del-nivel-evacuacion-el-10-enero-n10298332.html",
+      "fecha": "2026-12-19T06:05:00-03:00",
+      "tanda": "2026-12-19-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Vivís o tenés algo cerca del río? ¿Cómo te estás preparando para la crecida?",
+        "datoLocal": "El río superaría los 5 metros en el puerto de Rosario cerca del 29 de diciembre y tocaría su pico en la primera semana de enero. El INA sugiere volver a los niveles de 4,30 m (alerta) y 5 m (evacuación).",
+        "ideaNota": "Recorrer la costa y las zonas bajas con isleños y vecinos ribereños para ver cómo se preparan para el pico de enero."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/390b61e6d71da678dcc4b3457fa5f1cc/adjuntos/203/imagenes/103/551/0103551572/2026-11-24-crecida-rio-parana-by_vbenedetto-82889343.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/4e1fcfd4f25963f1b72e3e79118974a2/adjuntos/203/imagenes/103/551/0103551577/2026-11-24-crecida-rio-parana-by_vbenedetto-82889343.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué se espera",
+          "titular": "Pico de 5,35 m cerca del 10 de enero",
+          "texto": "El INA prevé que el Paraná supere los 5 m hacia el **29 de diciembre** y llegue a unos **5,35 metros** en Rosario alrededor del **10 de enero**. Hoy marca 4,84 m."
+        },
+        {
+          "etiqueta": "Por qué",
+          "titular": "Una crecida histórica del río Paraguay",
+          "texto": "Según Juan Borus (INA), la causa principal es una crecida **repentina e histórica del río Paraguay**. La tendencia sería **persistente** todo el verano, hasta **fines de marzo**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-cuidacoches-adhesion-911",
+      "cat": "noticias",
+      "volanta": "CUIDACOCHES",
+      "titulo": "Cuidacoches: con la firma de Rosario, la Policía podrá intervenir",
+      "resumen": "Rosario, San Lorenzo, Santa Fe, Rafaela y Santo Tomé firmaron con el Ministerio de Seguridad la adhesión a la ley provincial 14.486. Con eso, la Policía puede intervenir cuando los vecinos llamen al 911 donde rige la prohibición municipal.",
+      "fuente": "Rosario Plus",
+      "url": "https://www.rosarioplus.com/actualidad/seguridad/rosario-se-sumo-al-acuerdo-provincial-para-avanzar-contra-los-cuidacoches_a6b22fab3d642ae6fefdf4294",
+      "fecha": "2026-12-18T15:59:00-03:00",
+      "tanda": "2026-12-19-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿En tu barrio hay cuidacoches? ¿Creés que esto va a cambiar algo?",
+        "datoLocal": "Con la firma, un vecino puede llamar al 911 y la Policía intervenir en las zonas donde Rosario prohibió la actividad. Las penas se duplican de 18 a 6 o cerca de escuelas, bancos y comercios.",
+        "ideaNota": "Salir a Pichincha y a la zona de Hospitales de noche y preguntar a vecinos y comerciantes si notan cambios con los cuidacoches."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elonce-media.elonce.com/fotos/2026/06/05/m_1780661007_62527.webp",
+          "fuente": "Elonce"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué cambia",
+          "titular": "Ahora la Policía puede intervenir",
+          "texto": "Rosario y otras **cuatro ciudades** adhirieron a la **ley 14.486**. La Policía puede actuar cuando un vecino llame al **911** donde rige la prohibición municipal."
+        },
+        {
+          "etiqueta": "Las penas",
+          "titular": "De trabajo comunitario a arresto",
+          "texto": "Primera vez: **2 a 10 días de trabajo comunitario** y no volver al lugar. Si reincide, **10 a 20 días de arresto**. Se duplican con violencia o **entre las 18 y las 6**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-los-picudos-detenidos-escuelas",
+      "cat": "noticias",
+      "volanta": "NARCO",
+      "titulo": "Cayeron cuatro de Los Picudos, acusados de amenazar escuelas",
+      "resumen": "La Policía Federal hizo ocho allanamientos en Las Flores y Tablada y detuvo a dos mujeres y dos hombres de una facción ligada a Los Picudos. Los investigan por drogas, balaceras, extorsiones y amenazas a escuelas.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/nuevo-golpe-a-los-picudos-caen-cuatro-presuntos-integrantes-en-allanamientos-por-drogas-y-amenazas-a-escuelas-20261218-0065.html",
+      "fecha": "2026-12-18T21:47:00-03:00",
+      "tanda": "2026-12-19-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Las amenazas a escuelas cambiaron algo en tu familia este año?",
+        "datoLocal": "Los allanamientos fueron en Las Flores y Tablada. Las amenazas a escuelas rosarinas exigían mejores condiciones o que no trasladaran a presos de alta peligrosidad.",
+        "ideaNota": "Hablar con directivos o familias de escuelas de zona sur sobre cómo vivieron las amenazas durante el año."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797628280990/sites/rosario3/img/2026/12/18/detenidos.jpg_982625323.jpg",
+          "fuente": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/58af78caeda91b961263501da9ee84c1/adjuntos/203/imagenes/103/600/0103600469/1200x675/smart/pik.jpg",
+          "fuente": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797628236088/sites/rosario3/img/2026/12/18/celulares.jpg_332566983.jpg",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "El operativo",
+          "titular": "Ocho allanamientos y cuatro detenidos",
+          "texto": "La **PFA** allanó en **Las Flores y Tablada** y detuvo a dos mujeres y dos hombres. Secuestraron **18 celulares** y **$428.000** en efectivo."
+        },
+        {
+          "etiqueta": "La banda",
+          "titular": "Órdenes desde la cárcel de Piñero",
+          "texto": "Señalan como líder a **\"el Polaquito\"**, preso por homicidio. Las **amenazas a escuelas** pedían mejoras para presos. Investiga la fiscal **Alejandra Raigal**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-penalista-calavera-pelozo",
+      "cat": "noticias",
+      "volanta": "JUSTICIA",
+      "titulo": "Seis años de cárcel para el abogado que era nexo de Calavera Pelozo",
+      "resumen": "El penalista Gregorio Gómez fue condenado en juicio abreviado por la Justicia federal de Rosario. Usaba sus visitas como defensor para pasar órdenes de Pelozo, preso en Ezeiza, en el traslado de casi 465 kilos de cocaína.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/asesoramiento-juridico-y-algo-mas-condenan-a-seis-anos-a-penalista-que-estaba-al-servicio-del-narco-calavera-pelozo-20261218-0052.html",
+      "fecha": "2026-12-18T19:52:00-03:00",
+      "tanda": "2026-12-19-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué castigo te parece justo para un abogado que trabaja para un narco?",
+        "datoLocal": "Lo condenó el Tribunal Oral Federal N°3 de Rosario. La cocaína se interceptó en julio de 2024 en la ruta 11, a la altura de San Justo.",
+        "ideaNota": "Consultar a un especialista en derecho penal sobre los límites entre defender a un acusado y formar parte de la banda."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797621204476/sites/rosario3/img/2026/12/18/calavera_pelozo.jpeg_272875998.jpeg",
+          "fuente": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797620333435/sites/rosario3/img/2024/07/02/gendarmeria_san_justo.jpg_674994428.jpg",
+          "fuente": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/0f519eddd290e5ab923c4c7db4ec1176/adjuntos/203/imagenes/100/053/0100053889/1200x675/smart/image-2022-03-10t165007141jpg.jpg",
+          "fuente": "La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797620107871/sites/rosario3/img/2024/08/19/pelozo.jpg_674994428.jpg",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "La condena",
+          "titular": "Seis años para Gregorio Gómez",
+          "texto": "El penalista de 55 años recibió **6 años de prisión** e **inhabilitación por 4 años** para ejercer. Fue por **asociación ilícita** y tráfico de drogas agravado."
+        },
+        {
+          "etiqueta": "Qué hizo",
+          "titular": "Llevaba órdenes del narco preso",
+          "texto": "Visitaba a **Calavera Pelozo** en Ezeiza como defensor y transmitía sus órdenes para mover casi **465 kilos de cocaína**, frenados en **San Justo** en 2024."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-newells-cheques-rechazados",
+      "cat": "deporte",
+      "volanta": "NEWELL'S",
+      "titulo": "Newell's, segundo en cheques rechazados: culpan a la gestión anterior",
+      "resumen": "Según el Banco Central, Newell's tuvo 47 cheques rechazados en 2026 por $3.053 millones, segundo en Primera. La dirigencia de Ignacio Boero dice que todos fueron librados por la gestión de Ignacio Astore.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/deportes/newells-entre-los-clubes-con-mas-cheques-rechazados-durante-2026-el-comunicado-de-la-dirigencia-20261218-0062.html",
+      "fecha": "2026-12-18T17:40:00-03:00",
+      "tanda": "2026-12-19-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "Hincha leproso: ¿confiás en que el club ordena las cuentas?",
+        "datoLocal": "El club dice que bajó más de 60% el déficit operativo, que los sueldos están al día y que pagó más de US$5 millones de deudas heredadas.",
+        "ideaNota": "Consultar a socios en el Coloso qué opinan del estado financiero del club en la llegada de Berizzo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/6433a15641143e66c4c449621a7dd3fe/adjuntos/203/imagenes/103/438/0103438291/1200x675/smart/nob-boero-24157.jpg",
+          "fuente": "La Capital",
+          "credito": "Marcelo Bustamante / La Capital"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797625809216/sites/rosario3/img/2025/11/13/entrada_nob_coloso.jpg_506286608.jpg",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "47 cheques rechazados en 2026",
+          "texto": "Según el **BCRA**, Newell's tuvo **47 cheques rechazados por $3.053 millones** y es **segundo** en Primera. Lidera Argentinos Juniors con 751."
+        },
+        {
+          "etiqueta": "La respuesta",
+          "titular": "\"Ninguno es de esta gestión\"",
+          "texto": "La CD de **Ignacio Boero** dice que los libró la gestión de **Astore**. Una auditoría halló **147 cheques diferidos** de 2025 por más de **$7.000 millones**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-ibarra-atlas-central",
+      "cat": "deporte",
+      "volanta": "CENTRAL",
+      "titulo": "Central niega ofertas por Ibarra, pero en México lo ubican en Atlas",
+      "resumen": "Medios mexicanos dan por hecho que Franco Ibarra jugará en el Atlas de Hernán Crespo, que pagaría unos 7 millones de dólares. En Central aseguran que nunca llegó una oferta oficial; no está confirmado.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/central-dice-que-no-recibio-ofertas-franco-ibarra-pero-mexico-aseguran-que-jugara-atlas-n10298386.html",
+      "fecha": "2026-12-18T16:42:00-03:00",
+      "tanda": "2026-12-19-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Lo venderías a Ibarra por 7 millones de dólares?",
+        "datoLocal": "Ibarra jugó 115 partidos en Central desde 2024 y es el motor del mediocampo canalla. También lo siguen Olimpiacos y Vasco da Gama.",
+        "ideaNota": "Preguntar a hinchas en Arroyito si prefieren vender a Ibarra o retenerlo para 2027."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/db174304634f3d6969a590cb961e8288/adjuntos/203/imagenes/103/124/0103124771/1200x675/smart/image-4.jpg",
+          "fuente": "La Capital",
+          "credito": "Club Rosario Central"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/1e0450530e66012320479c7b28c6576d/adjuntos/203/imagenes/103/559/0103559145/642x0/smart/franco-ibarra-intentara-ser-como-tantas-otras-veces-el-motor-central-el-mediocampo.jpg",
+          "fuente": "La Capital",
+          "credito": "Marcelo Bustamante / La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Desde México",
+          "titular": "Atlas pagaría US$7 millones",
+          "texto": "En Guadalajara aseguran que **Ibarra** llegaría la **próxima semana** al Atlas de **Hernán Crespo**, que pagaría unos **7 millones de dólares**."
+        },
+        {
+          "etiqueta": "En Arroyito",
+          "titular": "\"Nunca llegó una oferta oficial\"",
+          "texto": "Central dice que **no hay negociación formal**. Ibarra, de 25 años, suma **115 partidos** en el club. También lo siguen **Olimpiacos** y **Vasco da Gama**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-feriantes-rambla-catalunya",
+      "cat": "noticias",
+      "volanta": "LA FLORIDA",
+      "titulo": "Los feriantes de la Rambla Catalunya se quedan hasta Navidad",
+      "resumen": "La Municipalidad y los más de 15 emprendedores firmaron un acuerdo: siguen sobre avenida Carrasco hasta Navidad y después pasan a la playa seca de Carrasco y Gallo. Se revirtió el desalojo previsto para este 19 de diciembre.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/feriantes-la-rambla-catalunya-mantendran-sus-puestos-navidad-y-luego-seran-reubicados-n10298394.html",
+      "fecha": "2026-12-18T17:49:00-03:00",
+      "tanda": "2026-12-19-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Comprás en la feria de la Rambla Catalunya? ¿Te parece bien el traslado?",
+        "datoLocal": "Después de Navidad la feria pasa a la playa seca de Carrasco y Gallo, en La Florida. La rambla tiene que quedar libre para el acceso al río por el plan de obras.",
+        "ideaNota": "Ir a la Rambla Catalunya y charlar con los feriantes sobre el acuerdo y la mudanza."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/3e02695f4d1f78dbd1d65a12ba2ac44c/adjuntos/203/imagenes/103/600/0103600604/1200x675/smart/acuerdo-feriantes-1812.jpg",
+          "fuente": "La Capital"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "El acuerdo",
+          "titular": "Sin desalojo antes de Navidad",
+          "texto": "Más de **15 emprendedores** siguen en avenida Carrasco **hasta Navidad**. Lo firmó Willy Burguener, subsecretario de **Economía Social**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "A la playa seca de Carrasco y Gallo",
+          "texto": "Después pasan a **Carrasco y Gallo**, que será la **feria número 110** de la ciudad. La rambla queda libre para el **acceso al río**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-runa-ciudadano-transferencias",
+      "cat": "noticias",
+      "volanta": "AUTOS",
+      "titulo": "Desde enero se podrán transferir autos y motos usados 100% online",
+      "resumen": "El Ministerio de Justicia lanzó Runa Ciudadano: comprador y vendedor hacen la transferencia a distancia con firma digital y un arancel único de 0,8% del valor. Arranca el 4 de enero y es optativo.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/el-gobierno-lanzo-runa-ciudadano-un-sistema-para-realizar-transferencias-de-autos-y-motos-usados-de-manera-100-digital-20261218-0060.html",
+      "fecha": "2026-12-18T12:00:00-03:00",
+      "tanda": "2026-12-19-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te animarías a comprar o vender un auto sin pisar el registro?",
+        "datoLocal": "Sirve para cualquier rosarino que compre o venda un usado: cuesta 0,8% contra el 1% del trámite presencial. Ambas partes necesitan firma digital.",
+        "ideaNota": "Consultar a un registro automotor de Rosario y a una agencia de usados cómo cambia el trámite."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797623746324/sites/rosario3/img/2026/12/18/runaautos.jpg_982625323.jpg",
+          "fuente": "Rosario3"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797623720423/sites/rosario3/img/2026/12/18/llaveauto.jpg_553089656.jpg",
+          "fuente": "Rosario3"
+        }
+      ],
+      "carrusel": [
+        {
+          "etiqueta": "Qué es",
+          "titular": "Transferencia sin ir al registro",
+          "texto": "**Runa Ciudadano** permite transferir autos y motos usados **100% online**: se carga todo, se firma el **08 digital** y se paga. Arranca el **4 de enero**."
+        },
+        {
+          "etiqueta": "Cuánto cuesta",
+          "titular": "0,8% del valor del vehículo",
+          "texto": "Un **arancel único de 0,8%** (el presencial es 1%) incluye firma, cédula, título y placas. Las dos partes necesitan **firma digital**. Es **optativo**."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-leptospirosis-rosario",
       "cat": "alerta",
