@@ -41,8 +41,8 @@ Reglas
 - Solo datos que estén en la nota. Nada inventado. Si algo no está confirmado, decirlo.
 - `fuente` es obligatoria en todas las noticias: el medio (ej.: "La Capital", "Rosario3") o la red y la cuenta si es solo de redes. La app la muestra en cada tarjeta.
 - Categorías: `alerta` para clima o emergencias; `ahora` para anuncios del día; `deporte`; `viral`; `noticias` (azul) por defecto y `noticias-am` (amarillo) para espectáculos o agenda.
-- Fotos: la imagen grande del cuerpo de la nota. En La Capital NO recortes la URL: el código después de `/p/` va atado al tamaño y si sacás `642x0/smart/` la foto no carga. Usá la URL del cuerpo tal cual (si no tiene tramo de tamaño, ya es la grande) o, mejor, la `og:image` de 1200x675. Hasta 3 por noticia.
-- Opciones de foto (hasta 3 por noticia, distintas entre sí): además de la foto de la fuente, buscá la misma noticia en otros medios (WebSearch con el tema + nombres propios) y sumá sus fotos (`og:image` de cada nota). Que sean fotos DISTINTAS (otro ángulo, otro momento, la persona protagonista), no la misma foto recortada ni de agencia repetida. Cada foto lleva `"fuente"` (medio) y `"credito"` si figura. Prioridad: 1) foto del hecho o de la persona protagonista, 2) foto de archivo de la persona o lugar, 3) imagen genérica. Nada de fotos con texto grande encima, flyers ni capturas de TV con zócalo.
+- Fotos: la imagen grande del cuerpo de la nota. En La Capital NO recortes la URL: el código después de `/p/` va atado al tamaño y si sacás `642x0/smart/` la foto no carga. Usá la URL del cuerpo tal cual (si no tiene tramo de tamaño, ya es la grande) o, mejor, la `og:image` de 1200x675. Ver opciones de foto abajo.
+- Opciones de foto (MÍNIMO 3 y hasta 6 por noticia, distintas entre sí; si de verdad no existen 3, poné las que haya y anotalo en el commit): además de la foto de la fuente, buscá la misma noticia en otros medios (WebSearch con el tema + nombres propios) y sumá sus fotos (`og:image` de cada nota). Que sean fotos DISTINTAS (otro ángulo, otro momento, la persona protagonista), no la misma foto recortada ni de agencia repetida. Cada foto lleva `"fuente"` (medio) y `"credito"` si figura. Prioridad: 1) foto del hecho o de la persona protagonista, 2) foto de archivo de la persona o lugar, 3) imagen genérica. Nada de fotos con texto grande encima, flyers ni capturas de TV con zócalo.
 - Video sugerido (`video`, opcional): link a la publicación ORIGINAL en TikTok, X o Instagram del hecho o del viral. La app lo baja con SaveFrom y el usuario lo sube.
   - Que sea del creador o de quien lo grabó, no un reposteo de otro medio (los reposteos suelen traer zócalos, logos o marcas de agua).
   - Descartar si el texto de la publicación dice que no se puede usar o pide permiso, o si es contenido de TV, cine, música o deporte con transmisión oficial (derechos de terceros).
@@ -66,3 +66,7 @@ Antes de elegir, armá una lista de los temas de los que más se habla AHORA. No
 - Al menos 2 items de la tanda llevan `video`. Si no encontrás 2 que cumplan las reglas de arriba, poné los que haya y explicalo en el mensaje del commit.
 - Un viral puede ir como item propio con `cat: "viral"`, sin nota periodística: `url` es la publicación, `media` puede quedar vacío y no hace falta `carrusel`.
 - No repetir videos de las últimas 2 tandas.
+
+## Fotos: completar las noticias vigentes
+- En cada tanda, además de las nuevas, revisá las noticias que se conservan: si alguna tiene menos de 3 fotos, buscale más (mismas reglas) hasta llegar a 3, máximo 6.
+- Que tengan que ver con la noticia: el hecho, el lugar, las personas o el equipo que nombra. Si dudás de que una foto sea de ese tema, no la pongas.

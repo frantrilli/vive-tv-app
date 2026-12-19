@@ -1,4 +1,4 @@
-/* Vive TV · Publicaciones (app mobile). Sin login: lee data/noticias.json, que actualiza una tarea automática. */
+/* Vive TV Noticias (app mobile). Sin login: lee data/noticias.json, que actualiza una tarea automática. */
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const VOLS = ['ROSARIO', 'SANTA FE', 'REGIÓN', 'ARGENTINA', 'POLICIALES', 'POLÍTICA', 'ECONOMÍA', 'ESPECTÁCULOS', 'FÚTBOL', 'CLIMA', 'TRÁNSITO', 'SALUD', 'EDUCACIÓN', 'CULTURA'];
@@ -181,7 +181,7 @@ cv.addEventListener('pointercancel', () => { drag = null; });
 function showView(id) {
   document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === id));
   $('back').hidden = id === 'vList'; $('refresh').hidden = id !== 'vList';
-  if (id === 'vList') { $('ttl').textContent = 'Publicaciones'; cancelAnimationFrame(raf); if (S && S.main) S.main.el.pause(); }
+  if (id === 'vList') { $('ttl').textContent = 'Noticias'; cancelAnimationFrame(raf); if (S && S.main) S.main.el.pause(); }
   window.scrollTo(0, 0);
 }
 function canReel() { return !!S.main || !!S.item.video; }

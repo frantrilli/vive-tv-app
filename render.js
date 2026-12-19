@@ -178,7 +178,7 @@ function renderReel(c, S) {
 }
 
 /* ---------- CARRUSEL 4:5 ---------- */
-const BOX_ACCENT = 16;
+const BOX_ACCENT = 0; // antes el acento iba desplazado; ahora es un contorno
 function slideRegions(S, i) {
   const sl = S.slides[i]; if (!sl) return [];
   if (i === 0) return [{ k: 'm', x: 0, y: 0, w: 1080, h: 940 }];
@@ -198,12 +198,18 @@ function renderSlide(c, S, i) {
     canal(c, 1258, false); logo(c, 759, 1230, 261, 86, false); return;
   }
   const L = layoutInner(S, i); sl._L = L;
+  // fondo: la misma foto de la lámina, desenfocada y detrás de una capa gris translúcida
+  if (sl.m && sl.m.el) {
+    c.save(); try { c.filter = 'blur(10px)'; } catch (e) {}
+    drawMedia(c, { el: sl.m.el, z: 1.08, ox: 0, oy: 0 }, { x: 0, y: 0, w: 1080, h: 1350 });
+    c.restore(); c.fillStyle = 'rgba(30,30,34,.82)'; c.fillRect(0, 0, 1080, 1350);
+  }
   catPill(c, k, 46, 89, 46, 1038);
   counter(c, i, S.pages);
-  // recuadro de foto con acento geométrico desplazado
+  // recuadro de foto con contorno del color de la categoría
   const b = L.box;
-  c.fillStyle = k.bg; rr(c, b.x + BOX_ACCENT, b.y + BOX_ACCENT, b.w, b.h, b.rad); c.fill();
   if (!drawMedia(c, sl.m, b)) placeholder(c, b, 'Foto de la lámina');
+  c.strokeStyle = k.bg; c.lineWidth = 8; rr(c, b.x - 4, b.y - 4, b.w + 8, b.h + 8, b.rad + 4); c.stroke();
   // etiqueta
   if (sl.etiqueta) pill(c, L.tag.x, L.tag.y, 64, sl.etiqueta.toLocaleUpperCase('es'), fT(34), k.bg, k.fg, { pad: 28, radius: 12, fit: fT, size: 34, maxW: 700 });
   // titular suelto
