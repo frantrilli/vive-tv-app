@@ -97,3 +97,13 @@ a.btn{text-decoration:none;color:inherit}
 .ang{margin-top:10px;padding:10px;border-radius:12px;background:#ffffff0d;display:flex;flex-direction:column;gap:6px}
 .ang>b{font:800 12px Poppins,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#c9b6ff}
 .ang span{display:block;font-size:11px;font-weight:800;color:var(--mute)}
+.ttrk{position:relative;height:52px;margin:8px 22px 4px;background:var(--bg,#0f0f12);border-radius:6px;touch-action:none;user-select:none}
+.tdim{position:absolute;top:0;bottom:0;background:rgba(0,0,0,.55)}.tdim.l{left:0;border-radius:6px 0 0 6px}.tdim.r{right:0;border-radius:0 6px 6px 0}
+.tsel{position:absolute;top:0;bottom:0;border-top:4px solid #fbc100;border-bottom:4px solid #fbc100;box-sizing:border-box}
+.th8{position:absolute;top:0;bottom:0;width:22px;background:#fbc100;display:flex;align-items:center;justify-content:center;cursor:ew-resize;touch-action:none;color:#222;font:900 15px/1 sans-serif;z-index:2;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.th8.a{margin-left:-22px;border-radius:8px 0 0 8px}.th8.b{border-radius:0 8px 8px 0}
+.tph{position:absolute;top:-4px;bottom:-4px;width:3px;margin-left:-1px;background:#ff2d55;z-index:1;pointer-events:none}
+.trow{justify-content:space-between;font-size:13px;margin-bottom:8px}
+.card{position:relative}
+.card .xbtn{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:999px;background:#26262e;color:#bbb;display:flex;align-items:center;justify-content:center;font:800 14px/1 sans-serif;z-index:2}
+.card .meta{padding-right:26px}

@@ -110,9 +110,13 @@
         <input id="frameT" type="range" min="0" max="1" step="0.04">
       </div>
       <div id="trimBox" hidden>
-        <label class="f">Recorte del video <span id="trimV"></span></label>
-        <div class="row"><input id="trimA" type="range" min="0" max="1" step="0.1" aria-label="Inicio"><input id="trimB" type="range" min="0" max="1" step="0.1" aria-label="Fin"></div>
-        <label class="tog"><input type="checkbox" id="audio" checked> Con el sonido del video</label>
+        <label class="f">Recorte del video</label>
+        <p class="small">Arrastrá las manijas amarillas: la izquierda corta el principio y la derecha corta el final.</p>
+        <div id="ttrk" class="ttrk"><div id="tdL" class="tdim l"></div><div id="tdR" class="tdim r"></div><div id="tsel" class="tsel"></div>
+          <div id="thA" class="th8 a" title="Arrastrá para cortar el principio">❮</div><div id="thB" class="th8 b" title="Arrastrá para cortar el final">❯</div><div id="tph" class="tph"></div></div>
+        <div class="row trow"><span>Inicio <b id="tA"></b></span><span id="tL"></span><span>Fin <b id="tB"></b></span></div>
+        <div class="row"><button class="btn" id="tPlay">▶ Ver recorte</button><button class="btn" id="sndBtn">🔇 Escuchar</button></div>
+        <label class="tog"><input type="checkbox" id="audio" checked> Exportar con el sonido del video</label>
       </div>
       <p class="small" id="mediaNote"></p>
     </div>

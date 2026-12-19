@@ -48,7 +48,12 @@ function mediaTags(it) {
 }
 /* ================= PEGAR UN LINK ================= */
 /* Sin IA: r.jina.ai lee la nota (título, bajada, fotos y párrafos) y la app arma una publicación editable. */
-let MIS = []; try { MIS = JSON.parse(localStorage.getItem('misLinks') || '[]').filter(it => Date.now() - new Date(it.fecha) < 3 * 864e5); } catch (e) {}
+const DAY = 864e5; // las tarjetas duran 1 día: después desaparecen solas
+let MIS = []; try { MIS = JSON.parse(localStorage.getItem('misLinks') || '[]').filter(it => Date.now() - new Date(it.fecha) < DAY); } catch (e) {}
+let HID = {}; try { HID = JSON.parse(localStorage.getItem('ocultas') || '{}'); for (const k in HID) if (Date.now() - HID[k] > 2 * DAY) delete HID[k]; } catch (e) {}
+const saveHid = () => { try { localStorage.setItem('ocultas', JSON.stringify(HID)); } catch (e) {} };
+function tandaTime(t) { const m = String(t || '').match(/^(\d{4})-(\d{2})-(\d{2})-(\d{2})(\d{2})$/); return m ? new Date(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:00-03:00`).getTime() : NaN; }
+function vigente(it) { const t = tandaTime(it.tanda); return isNaN(t) || Date.now() - t < DAY; }
 const saveMis = () => { try { localStorage.setItem('misLinks', JSON.stringify(MIS.slice(0, 15))); } catch (e) {} };
 const SECC = [[/deport|ovacion|futbol|ole\.|tycsports|newell|central/i, 'deporte', 'DEPORTE'], [/espect|show|cultura|zoom|musica/i, 'noticias-am', 'ESPECTÁCULOS'], [/policial|seguridad/i, 'noticias', 'POLICIALES'], [/politic/i, 'noticias', 'POLÍTICA'], [/econom/i, 'noticias', 'ECONOMÍA'], [/la-ciudad|rosario/i, 'noticias', 'ROSARIO']];
 function cutText(t, max) { t = t.replace(/\s+/g, ' ').trim(); if (t.length <= max) return t; const s = t.slice(0, max); const k = Math.max(s.lastIndexOf('. '), s.lastIndexOf('? '), s.lastIndexOf('! ')); return k > max * 0.45 ? s.slice(0, k + 1) : s.slice(0, s.lastIndexOf(' ')) + '…'; }
@@ -138,13 +143,14 @@ function linkModal() {
   };
 }
 function renderList() {
-  const items = (FEED.items || []).filter(it => FILTER === 'todas' || it.cat === FILTER);
+  const all = (FEED.items || []).filter(it => (FILTER === 'todas' || it.cat === FILTER) && vigente(it));
+  const items = all.filter(it => !HID[it.id]), nHid = all.length - items.length;
   $('empty').hidden = !!items.length; $('nextT').textContent = nextTanda();
   const card = it => {
     const k = catById(it.cat), th = (it.media || []).find(m => m.kind === 'image') || (it.media || [])[0];
     const thumb = th ? (th.kind === 'image' ? proxied(th.src, 320) : (th.poster ? proxied(th.poster, 320) : '')) : '';
     const f = itemFormats(it);
-    return `<button class="card" data-id="${esc(it.id)}">
+    return `<button class="card" data-id="${esc(it.id)}"><span class="xbtn" role="button" data-x="${esc(it.id)}" title="${it.mio ? 'Eliminar' : 'Ocultar'}" aria-label="${it.mio ? 'Eliminar' : 'Ocultar'}">✕</span>
       <div class="th" style="background-image:url('${esc(thumb)}')">${(it.media || []).some(m => m.kind === 'video') || it.video ? `<span class="vid">▶ ${it.video ? esc(it.video.plataforma || 'VIDEO').toUpperCase() : 'VIDEO'}</span>` : ''}</div>
       <div class="meta"><div class="k"><span class="tag" style="background:${k.bg};color:${k.fg}">${esc(k.name)}</span><span class="vola">${esc(it.volanta || '')}</span>${it.mio ? '<span class="redes">TU LINK</span>' : ''}${it.soloRedes ? '<span class="redes">SOLO REDES</span>' : ''}${it.primicia ? '<span class="redes prim">PRIMICIA</span>' : ''}</div>
       <h4>${esc(it.titulo)}</h4><div class="res">${esc(it.resumen || '')}</div>
@@ -156,7 +162,15 @@ function renderList() {
   const mis = MIS.filter(it => FILTER === 'todas' || it.cat === FILTER);
   $('list').innerHTML = (mis.length ? `<div class="lsec">Tus links · ${mis.length}</div>` + mis.map(card).join('') : '') +
     (nuevas.length && (viejas.length || mis.length) ? `<div class="lsec">Nuevas · ${nuevas.length}</div>` : '') + nuevas.map(card).join('') +
-    (viejas.length ? `<button class="more" id="moreBtn">${SHOW_OLD ? 'Ocultar anteriores' : `Ver anteriores (${viejas.length})`}</button>` + (SHOW_OLD ? viejas.map(card).join('') : '') : '');
+    (viejas.length ? `<button class="more" id="moreBtn">${SHOW_OLD ? 'Ocultar anteriores' : `Ver anteriores (${viejas.length})`}</button>` + (SHOW_OLD ? viejas.map(card).join('') : '') : '') +
+    (nHid ? `<button class="more" id="unhideBtn">Volver a mostrar las ocultas (${nHid})</button>` : '');
+  if ($('unhideBtn')) $('unhideBtn').onclick = () => { for (const it of all) delete HID[it.id]; saveHid(); renderList(); };
+  $('list').querySelectorAll('.xbtn').forEach(x => x.onclick = e => {
+    e.stopPropagation(); const id = x.dataset.x;
+    if (MIS.some(it => it.id === id)) { MIS = MIS.filter(it => it.id !== id); saveMis(); toast('Tarjeta eliminada.'); }
+    else { HID[id] = Date.now(); saveHid(); toast('Tarjeta oculta. Podés volver a mostrarla abajo de todo.'); }
+    renderList();
+  });
   if ($('moreBtn')) $('moreBtn').onclick = () => { SHOW_OLD = !SHOW_OLD; renderList(); };
   $('list').querySelectorAll('.card').forEach(b => b.onclick = () => openItem([...MIS, ...FEED.items].find(x => x.id === b.dataset.id)));
 }
@@ -247,7 +261,7 @@ function loop() {
   cancelAnimationFrame(raf);
   const tick = () => {
     if (!S || !$('vEdit').classList.contains('on')) return;
-    if (S.fmt === 'reel' && S.main) { const v = S.main.el; if (v.currentTime < S.trimA - 0.2 || v.currentTime >= S.trimB) { try { v.currentTime = S.trimA; } catch (e) {} } if (v.paused && !EXPORTING) v.play().catch(() => {}); }
+    if (S.fmt === 'reel' && S.main && !TRIM_DRAG) { const v = S.main.el; if (v.currentTime < S.trimA - 0.2 || v.currentTime >= S.trimB) { try { v.currentTime = S.trimA; } catch (e) {} } if (v.paused && !EXPORTING) v.play().catch(() => {}); if (!$('trimBox').hidden) $('tph').style.left = (v.currentTime / (v.duration || 1) * 100) + '%'; }
     if (!EXPORTING) draw();
     raf = requestAnimationFrame(tick);
   };
@@ -274,7 +288,7 @@ cv.addEventListener('pointercancel', () => { drag = null; });
 function showView(id) {
   document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === id));
   $('back').hidden = id === 'vList'; $('refresh').hidden = id !== 'vList';
-  if (id === 'vList') { $('ttl').textContent = 'Noticias'; cancelAnimationFrame(raf); if (S && S.main) S.main.el.pause(); }
+  if (id === 'vList') { $('ttl').textContent = 'Noticias'; cancelAnimationFrame(raf); if (S && S.main) { S.main.el.pause(); S.main.el.muted = true; } SND = false; }
   window.scrollTo(0, 0);
 }
 function canReel() { return !!S.main || !!S.item.video; }
@@ -334,7 +348,7 @@ function syncMediaUI() {
   $('frameBox').hidden = !split;
   if (split) { const D = S.main.el.duration || 1; $('frameT').max = D; $('frameT').value = S.frameT; $('frameV').textContent = fmtT(S.frameT); }
   $('trimBox').hidden = car || !S.main;
-  if (!car && S.main) { const D = S.main.el.duration || 1; for (const id of ['trimA', 'trimB']) $(id).max = D; $('trimA').value = S.trimA; $('trimB').value = S.trimB; $('trimV').textContent = `${fmtT(S.trimA)} a ${fmtT(S.trimB)} (${Math.round(S.trimB - S.trimA)} s)`; $('audio').checked = S.audio; }
+  if (!car && S.main) { trimUpd(); $('audio').checked = S.audio; sndUpd(); }
   $('mediaNote').textContent = split ? 'Tocá la mitad de arriba o la de abajo para ajustar cada una.' : car ? 'Fotos o videos horizontales.' : '';
   $('hint').textContent = car && S.cur > 0 ? 'Arrastrá la foto para encuadrarla dentro del recuadro' : 'Arrastrá la imagen para encuadrarla';
 }
@@ -374,8 +388,36 @@ $('sTi').oninput = e => { S.slides[S.cur].titular = e.target.value; draw(); };
 $('sTx').oninput = e => { S.slides[S.cur].texto = e.target.value; draw(); };
 $('zoom').oninput = e => { const r = selRegion(); const m = r && regMedia(r); if (m) { m.z = +e.target.value; draw(); } };
 $('frameT').oninput = e => { S.frameT = +e.target.value; $('frameV').textContent = fmtT(S.frameT); clearTimeout(grabFrame._t); grabFrame._t = setTimeout(grabFrame, 60); };
-$('trimA').oninput = e => { S.trimA = Math.min(+e.target.value, S.trimB - 1); if (S.trimB - S.trimA > MAX_REEL) S.trimB = S.trimA + MAX_REEL; syncMediaUI(); try { S.main.el.currentTime = S.trimA; } catch (x) {} };
-$('trimB').oninput = e => { S.trimB = Math.max(+e.target.value, S.trimA + 1); if (S.trimB - S.trimA > MAX_REEL) S.trimA = S.trimB - MAX_REEL; syncMediaUI(); };
+/* Recorte: misma barra que el Editor de redes VIVE TV (manijas amarillas) */
+let TRIM_DRAG = false;
+function trimUpd() {
+  if (!S || !S.main) return; const D = S.main.el.duration || 1, pc = t => (t / D * 100) + '%';
+  $('tA').textContent = fmtT(S.trimA); $('tB').textContent = fmtT(S.trimB); $('tL').textContent = 'Duración: ' + fmtT(S.trimB - S.trimA);
+  $('tsel').style.left = pc(S.trimA); $('tsel').style.width = pc(S.trimB - S.trimA); $('thA').style.left = pc(S.trimA); $('thB').style.left = pc(S.trimB);
+  $('tdL').style.width = pc(S.trimA); $('tdR').style.width = pc(D - S.trimB); $('tph').style.left = pc(S.main.el.currentTime || 0);
+}
+function trimDrag(h, isA) {
+  h.onpointerdown = e => {
+    if (!S || !S.main) return; e.preventDefault(); h.setPointerCapture(e.pointerId); TRIM_DRAG = true; const v = S.main.el; v.pause();
+    const D = v.duration || 1, MIN = Math.min(1, D);
+    h.onpointermove = ev => {
+      const r = $('ttrk').getBoundingClientRect(); const t = Math.max(0, Math.min(D, (ev.clientX - r.left) / r.width * D));
+      if (isA) { S.trimA = Math.min(t, S.trimB - MIN); if (S.trimB - S.trimA > MAX_REEL) S.trimB = S.trimA + MAX_REEL; v.currentTime = S.trimA; }
+      else { S.trimB = Math.max(t, S.trimA + MIN); if (S.trimB - S.trimA > MAX_REEL) S.trimA = S.trimB - MAX_REEL; v.currentTime = S.trimB; }
+      trimUpd(); draw();
+    };
+    h.onpointerup = h.onpointercancel = () => { h.onpointermove = null; TRIM_DRAG = false; try { v.currentTime = S.trimA; } catch (x) {} };
+  };
+}
+trimDrag($('thA'), true); trimDrag($('thB'), false);
+$('tPlay').onclick = () => { if (!S || !S.main) return; S.main.el.currentTime = S.trimA; S.main.el.play().catch(() => {}); };
+/* Sonido en la vista previa: arranca en silencio (los celus no dejan reproducir con sonido solo) */
+let SND = false;
+function sndRoute(v) { // si el video ya pasó por la exportación, el sonido va por el AudioContext
+  const s = srcMap.get(v); if (!s || !actx) return; try { s.disconnect(); } catch (e) {} s.connect(actx.destination); actx.resume().catch(() => {});
+}
+function sndUpd() { if (!S || !S.main) return; $('sndBtn').textContent = SND ? '🔊 Silenciar' : '🔇 Escuchar'; S.main.el.muted = !SND; if (SND) sndRoute(S.main.el); }
+$('sndBtn').onclick = () => { SND = !SND; sndUpd(); if (SND && S.main.el.paused) S.main.el.play().catch(() => {}); };
 $('audio').onchange = e => { S.audio = e.target.checked; };
 $('resetM').onclick = () => { const r = selRegion(); const m = r && regMedia(r); if (m) { m.z = 1; m.ox = 0; m.oy = 0; syncMediaUI(); draw(); } };
 $('file').onchange = async e => {
@@ -437,7 +479,9 @@ async function recordClip(W, H, v, a, b, paint, onProg, audio) {
     step();
   });
   await new Promise(r => { rec.onstop = r; rec.stop(); });
-  EXPORTING = false; v.muted = true; v.loop = true; v.play().catch(() => {});
+  EXPORTING = false; v.loop = true;
+  { const s = srcMap.get(v); if (s) { try { s.disconnect(); } catch (e) {} s.connect(actx.destination); } }
+  v.muted = !(SND && S && S.main && S.main.el === v); v.play().catch(() => {});
   if (CANCEL) throw new Error('cancel');
   const type = mime.split(';')[0];
   return { blob: await fixMp4(new Blob(chunks, { type })), ext: type === 'video/mp4' ? 'mp4' : 'webm', video: true };
