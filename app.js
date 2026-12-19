@@ -96,7 +96,7 @@ async function openItem(it) {
   if (!it) return;
   showView('vEdit'); $('ttl').textContent = it.volanta || 'Nueva publicación';
   cx.clearRect(0, 0, cv.width, cv.height);
-  const media = await Promise.all((it.media || []).map(m => loadMedia(mk(m.kind, m.kind === 'image' ? proxied(m.src) : m.src, { credit: m.credito }))));
+  const media = await Promise.all((it.media || []).map(m => loadMedia(mk(m.kind, m.kind === 'image' ? proxied(m.src) : m.src, { credit: m.credito, fuente: m.fuente }))));
   const ok = media.filter(Boolean);
   const vids = ok.filter(m => m.kind === 'video'), imgs = ok.filter(m => m.kind === 'image');
   const slideMedia = [...imgs, ...vids.filter(isH)];
@@ -222,6 +222,13 @@ function syncMediaUI() {
   const r = selRegion(); const m = r ? regMedia(r) : null;
   $('mediaLbl').textContent = car ? (S.cur === 0 ? 'Foto o video de la portada' : `Foto de la lámina ${S.cur + 1}`) : (r && r.k === 'frame' ? 'Frame congelado' : 'Video');
   $('fileTxt').textContent = car ? 'Cambiar foto o video' : 'Cambiar video';
+  // opciones de foto de la noticia (de la fuente y de otros medios)
+  const pool = car ? (S.pool || []) : [], cur = S.slides[S.cur] && S.slides[S.cur].m;
+  $('pick').hidden = pool.length < 2;
+  if (pool.length > 1) {
+    $('pick').innerHTML = pool.map((p, j) => `<button class="${cur && cur.url === p.url ? 'on' : ''}" data-j="${j}" aria-label="Foto ${j + 1}" style="background-image:url('${esc(p.url)}')">${p.fuente ? `<span>${esc(p.fuente)}</span>` : ''}</button>`).join('');
+    $('pick').querySelectorAll('button').forEach(b => b.onclick = () => { S.slides[S.cur].m = cloneMedia(pool[+b.dataset.j], 1); syncMediaUI(); draw(); });
+  }
   $('file').accept = car ? 'image/*,video/*' : 'video/*';
   $('zoom').value = m ? m.z : 1; $('zoom').disabled = !m;
   const split = !car && S.reelVar === 'split' && S.main;
