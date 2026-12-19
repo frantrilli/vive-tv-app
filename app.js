@@ -214,6 +214,7 @@ async function openItem(it) {
     pages: Math.min(3, 1 + car.length), cur: 0, sel: 0,
     slides: [{ m: slideMedia[0] || null }, ...[0, 1].map(i => ({ etiqueta: car[i]?.etiqueta || '', titular: car[i]?.titular || '', texto: car[i]?.texto || '', m: null }))],
     pool: slideMedia,
+    bajada: it.carruselBajada || (car.length ? 'Deslizá y enterate de más' : ''),
   };
   // al menos una imagen por lámina: si faltan fotos, se reutiliza otra con un encuadre distinto
   for (let i = 1; i < 3; i++) {
@@ -312,8 +313,9 @@ function syncUI(first) {
   // textos
   const portada = !car || S.cur === 0;
   $('secText').hidden = !portada; $('secSlide').hidden = portada;
+  $('bajBox').hidden = !(car && S.cur === 0 && S.pages > 1);
   if (first || portada) {
-    $('vol').value = S.volanta; $('tit').value = S.titulo;
+    $('vol').value = S.volanta; $('tit').value = S.titulo; $('baj').value = S.bajada || '';
     const sz = car ? S.sizeC : S.size; $('size').min = car ? 52 : 48; $('size').max = car ? 96 : 90; $('size').value = sz; $('sizeV').textContent = sz;
   }
   if (!portada) { const sl = S.slides[S.cur]; $('sEt').value = sl.etiqueta; $('sTi').value = sl.titular; $('sTx').value = sl.texto; }
@@ -380,6 +382,7 @@ $('refresh').onclick = () => loadFeed(true);
 $('fmt').querySelectorAll('button').forEach(b => b.onclick = () => { if (b.disabled) return; S.fmt = b.dataset.k; S.cur = 0; S.sel = 0; syncUI(true); draw(); });
 $('pages').querySelectorAll('button').forEach(b => b.onclick = () => { S.pages = +b.dataset.k; syncUI(); draw(); });
 $('vol').oninput = e => { S.volanta = e.target.value; draw(); };
+$('baj').oninput = e => { S.bajada = e.target.value.replace(/\*/g, ''); draw(); };
 $('vol').onblur = e => { S.volanta = e.target.value.toLocaleUpperCase('es'); e.target.value = S.volanta; draw(); };
 $('tit').oninput = e => { S.titulo = e.target.value.replace(/\*/g, ''); draw(); };
 $('size').oninput = e => { const v = +e.target.value; if (S.fmt === 'carrusel') S.sizeC = v; else S.size = v; $('sizeV').textContent = v; draw(); };

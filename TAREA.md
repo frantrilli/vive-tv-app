@@ -22,6 +22,7 @@ Formato de `data/noticias.json`:
       "angulo": { "pregunta": "Pregunta corta para que opine la audiencia", "datoLocal": "Qué le cambia al rosarino: barrio, precio, horario, a quién afecta", "ideaNota": "Nota propia que puede salir a hacer el equipo" },
       "media": [ { "kind": "image", "src": "https://… foto grande de la nota", "fuente": "La Capital", "credito": "Autor / Medio", "licencia": "medio" }, { "kind": "image", "src": "https://upload.wikimedia.org/… foto libre", "fuente": "Wikimedia Commons", "credito": "Autor / CC BY-SA 4.0", "licencia": "libre", "relacion": "archivo" } ],
       "video": { "url": "https://www.tiktok.com/@usuario/video/123", "plataforma": "TikTok", "autor": "@usuario", "credito": "Video: @usuario en TikTok", "nota": "Grabación original del usuario, sin zócalos" },
+      "carruselBajada": "Mirá las bandas y el cronograma",
       "carrusel": [
         { "etiqueta": "Qué pasa", "titular": "Hasta ~45 caracteres", "texto": "Hasta ~200 caracteres. **Negrita** en 2 o 3 datos clave." },
         { "etiqueta": "Lo que sigue", "titular": "…", "texto": "…" }
@@ -54,6 +55,11 @@ Reglas
 - No repetir: una noticia que ya está en el archivo no se vuelve a agregar (comparar por `url` y por tema). Mirar también las últimas tandas en el historial de git.
 - Cada item lleva `tanda`: la tanda en la que se agregó (la misma que el `tanda` de arriba si es nueva). Las que se conservan de antes mantienen su `tanda` original. La app muestra arriba las de la última tanda y pliega las anteriores.
 - En cada tanda se reescribe el archivo: nuevas arriba, después las que siguen vigentes (menos de 24 h), máximo 40. Si se pasa de 40, salen primero las más viejas y menos relevantes.
+
+## Bajada de portada del carrusel (obligatoria)
+- Cada noticia con `carrusel` lleva `carruselBajada`: una frase corta (máximo 40 caracteres) que va debajo del título de la portada, junto a una flecha, e invita a deslizar.
+- Tiene que anticipar lo que hay en las láminas siguientes, no repetir el título. Ejemplos: "Mirá las bandas y el cronograma", "Así quedó el auto: mirá las fotos", "Los números que dejó el partido", "Qué cambia para tu barrio".
+- Arrancá con un verbo que invite (Mirá, Enterate, Conocé, Descubrí) y no uses signos de exclamación ni emojis. La app agrega la flecha.
 
 ## Texto y fotos propios (MUY IMPORTANTE, manda sobre las reglas de fotos de abajo)
 Pedido del equipo: nada puede quedar igual a la nota del medio.

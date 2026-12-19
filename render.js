@@ -188,12 +188,14 @@ function renderSlide(c, S, i) {
   const k = catById(S.cat), sl = S.slides[i];
   c.fillStyle = '#222'; c.fillRect(0, 0, 1080, 1350);
   if (i === 0) {
-    // portada "sólido" del editor, sin bajada
+    // portada "sólido" del editor; con más de una lámina lleva una bajada con flecha que invita a deslizar
     const r = { x: 0, y: 0, w: 1080, h: 940 }; if (!drawMedia(c, sl.m, r)) placeholder(c, r, 'Foto de portada');
     grad(c, 0, 0, 1080, 140, '#222222', 'rgba(0,0,0,0)'); grad(c, 0, 730, 1080, 212, 'rgba(0,0,0,0)', '#222222'); c.fillStyle = '#222'; c.fillRect(0, 926, 1080, 424);
     catPill(c, k, 46, 89, 46, 1038);
     if (S.volanta) pill(c, 63, 879, 82, S.volanta.toLocaleUpperCase('es'), fT(50), k.bg, k.fg, { pad: 34, fit: fT, size: 50, maxW: 560 });
-    drawTitle(c, S.titulo || 'Escribí el título', { x: 72, y: 990, w: 936, size: S.sizeC, lh: 1.0, align: 'left', color: '#ffffff', maxLines: 4, caps: true, font: fT, min: 48, maxH: 232 });
+    const baj = S.pages > 1 && (S.bajada || '').trim();
+    const th = drawTitle(c, S.titulo || 'Escribí el título', { x: 72, y: 990, w: 936, size: S.sizeC, lh: 1.0, align: 'left', color: '#ffffff', maxLines: baj ? 3 : 4, caps: true, font: fT, min: 48, maxH: baj ? 172 : 232 });
+    if (baj) swipeHint(c, baj, Math.min(990 + th + 28, 1168), k);
     if (S.pages > 1) counter(c, 0, S.pages);
     canal(c, 1258, false); logo(c, 759, 1230, 261, 86, false); return;
   }
@@ -222,6 +224,21 @@ function renderSlide(c, S, i) {
     richText(c, sl.texto, { x: t.x, y: t.y, w: t.w, size: t.size, lh: 1.22, maxLines: 7, min: 28, fonts: { n: fB, b: fBb }, color: L.inv ? '#3a3a40' : '#d9d9de', bcolor: L.inv ? '#0a0a0a' : '#ffffff' });
   }
   canal(c, 1258, false); logo(c, 759, 1230, 261, 86, false);
+}
+/* Bajada de portada + flecha: invita a pasar a la lámina siguiente */
+function swipeHint(c, txt, y, k) {
+  const X = 72, AW = 64, GAP = 22; let size = 38;
+  c.textBaseline = 'middle';
+  for (; size > 26; size -= 2) { c.font = fBb(size); if (c.measureText(txt).width <= 936 - AW - GAP) break; }
+  c.font = fBb(size); let t = txt; while (c.measureText(t).width > 936 - AW - GAP && t.length > 4) t = t.slice(0, -2).trimEnd() + '…';
+  const tw = c.measureText(t).width, cy = y + 26;
+  c.fillStyle = '#e8e8ec'; c.fillText(t, X, cy);
+  // flecha en círculo del color de la categoría
+  const ax = X + tw + GAP + AW / 2;
+  c.fillStyle = k.bg; c.beginPath(); c.arc(ax, cy, AW / 2, 0, Math.PI * 2); c.fill();
+  c.strokeStyle = k.fg; c.lineWidth = 6; c.lineCap = 'round'; c.lineJoin = 'round';
+  c.beginPath(); c.moveTo(ax - 14, cy); c.lineTo(ax + 13, cy); c.moveTo(ax + 2, cy - 12); c.lineTo(ax + 14, cy); c.lineTo(ax + 2, cy + 12); c.stroke();
+  c.lineCap = 'butt'; c.lineJoin = 'miter';
 }
 function counter(c, i, n) {
   c.font = fP(30); c.fillStyle = 'rgba(255,255,255,.7)'; c.textBaseline = 'middle'; c.fillText(`${String(i + 1).padStart(2, '0')}/${String(n).padStart(2, '0')}`, 63, 46 + 44.5);
