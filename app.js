@@ -55,11 +55,46 @@ function cutText(t, max) { t = t.replace(/\s+/g, ' ').trim(); if (t.length <= ma
 function boldKey(t) { // pone en negrita cifras y nombres propios (hasta 2), sin inventar nada
   let n = 0; return t.replace(/(\$?\d[\d.,]*\s?(%|millones|mil|kilos|años|horas|km\/h)?|[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+(?:\s[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+)+)/g, m => (n++ < 2 && m.length > 2 ? `**${m.trim()}**` : m));
 }
+/* Videos: TikTok, Instagram, X, YouTube, Facebook, Dailymotion o un MP4. Se proponen como "video sugerido" para bajar con SaveFrom. */
+const VID_RX = [
+  [/https?:\/\/(?:www\.|m\.)?tiktok\.com\/@([\w.-]+)\/video\/(\d+)/, m => ({ url: `https://www.tiktok.com/@${m[1]}/video/${m[2]}`, plataforma: 'TikTok', autor: '@' + m[1] })],
+  [/https?:\/\/(?:www\.)?instagram\.com\/(?:[\w.]+\/)?(p|reel|reels|tv)\/([\w-]+)/, m => ({ url: `https://www.instagram.com/${m[1] === 'p' ? 'p' : 'reel'}/${m[2]}/`, plataforma: 'Instagram' })],
+  [/https?:\/\/(?:www\.|mobile\.)?(?:twitter|x)\.com\/(\w+)\/status\/(\d+)/, m => ({ url: `https://x.com/${m[1]}/status/${m[2]}`, plataforma: 'X', autor: '@' + m[1] })],
+  [/https?:\/\/(?:www\.|m\.)?(?:youtube(?:-nocookie)?\.com\/(?:watch\?(?:[^"'\s]*?&(?:amp;)?)?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([\w-]{11})/, m => ({ url: `https://www.youtube.com/watch?v=${m[1]}`, plataforma: 'YouTube' })],
+  [/https?:\/\/(?:www\.|geo\.)?dailymotion\.com\/(?:video\/|embed\/video\/|player\/[\w.]+\?(?:[^"'\s]*?&(?:amp;)?)?video=)([a-z0-9]+)/i, m => ({ url: `https://www.dailymotion.com/video/${m[1]}`, plataforma: 'Dailymotion' })],
+  [/https?:\/\/(?:www\.|m\.)?facebook\.com\/(?:[\w.]+\/videos\/[\w.-]*\/?\d+|watch\/?\?v=\d+|reel\/\d+)/, m => ({ url: m[0], plataforma: 'Facebook' })],
+  [/https?:\/\/[^"'\s<>]+?\.mp4(?:\?[^"'\s<>]*)?/i, m => ({ url: m[0].replace(/&amp;/g, '&'), plataforma: 'MP4' })],
+];
+function findVideo(text) {
+  let best = null;
+  for (const [rx, f] of VID_RX) { const m = text.match(rx); if (m && (!best || m.index < best.i)) best = { i: m.index, v: f(m) }; }
+  return best ? best.v : null;
+}
+async function videoInPage(url, title) {
+  try {
+    const r = await fetch('https://r.jina.ai/' + url, { headers: { 'X-Return-Format': 'html' } }); if (!r.ok) return null;
+    let h = await r.text();
+    const og = h.match(/<meta[^>]+property=["']og:video(?::secure_url|:url)?["'][^>]+content=["']([^"']+)/i); if (og) { const v = findVideo(og[1]); if (v) return v; }
+    // desde el título de la nota, para no tomar videos de la portada o del menú
+    const t = title.slice(0, 20).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); const k = h.search(new RegExp('<h1[^>]*>[^<]*' + t)); if (k > 0) h = h.slice(k);
+    h = h.slice(0, 60000); // los perfiles sueltos no cuentan: cada patrón pide el id del post
+    return findVideo(h);
+  } catch (e) { return null; }
+}
 async function fromLink(url) {
+  const direct = findVideo(url);
   const r = await fetch('https://r.jina.ai/' + url, { headers: { Accept: 'application/json', 'X-With-Images-Summary': 'all' } });
-  if (!r.ok) throw new Error(r.status === 429 ? 'Muchos pedidos seguidos: probá en un minuto.' : 'No se pudo leer esa página.');
-  const d = (await r.json()).data || {}; const md = d.metadata || {}; const c = d.content || '';
-  const title = (md['og:title'] || d.title || '').trim(); if (!title) throw new Error('La página no tiene una nota legible.');
+  if (!r.ok && !direct) throw new Error(r.status === 429 ? 'Muchos pedidos seguidos: probá en un minuto.' : 'No se pudo leer esa página.');
+  const d = r.ok ? ((await r.json()).data || {}) : {}; const md = d.metadata || {}; const c = d.content || '';
+  let title = (md['og:title'] || d.title || '').trim();
+  if (direct) { // "Cuenta on Instagram: "texto"" → autor y texto del post
+    const m = title.match(/^(.+?) (?:on|en) (?:Instagram|TikTok|X|Facebook)\s*:?\s*[“"]?([\s\S]*?)[”"]?$/i);
+    if (m) { if (!direct.autor) direct.autor = m[1].trim(); title = m[2].trim(); }
+    if (!title || /^(tiktok|instagram|x|youtube)\b/i.test(title)) title = md['og:description'] || `Video de ${direct.plataforma}${direct.autor ? ' de ' + direct.autor : ''}`;
+  }
+  if (!title) throw new Error('La página no tiene una nota legible.');
+  const video = direct || await videoInPage(url, title);
+  if (video) { video.credito = `Video: ${video.autor || md['og:site_name'] || new URL(url).hostname.replace(/^www\./, '')}${video.plataforma !== 'MP4' ? ' en ' + video.plataforma : ''}`; video.nota = direct ? 'El link que pegaste es un video.' : 'Video que aparece en la nota. Fijate que no tenga zócalos ni logos de otro medio.'; }
   // zona de la nota: desde el título principal
   let start = c.indexOf('# ' + title.slice(0, 25)); if (start < 0) start = c.search(/^# /m); if (start < 0) start = 0;
   const body = c.slice(start, start + 12000);
@@ -86,6 +121,7 @@ async function fromLink(url) {
     fuente: md['og:site_name'] || host, url: d.url || url, fecha: new Date().toISOString(),
     media: imgs.slice(0, 6).map(src => ({ kind: 'image', src, fuente: md['og:site_name'] || host })),
     carrusel: [slide('Qué pasó', paras[0]), slide('Más datos', paras[1])].filter(Boolean),
+    ...(video ? { video } : {}),
   };
 }
 function linkModal() {
