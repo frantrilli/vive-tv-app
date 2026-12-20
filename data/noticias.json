@@ -1,7 +1,140 @@
 {
-  "actualizado": "2026-12-20T06:12:00-03:00",
-  "tanda": "2026-12-20-0612",
+  "actualizado": "2026-12-20T07:12:00-03:00",
+  "tanda": "2026-12-20-0712",
   "items": [
+    {
+      "id": "2026-12-20-detenido-ataque-pj",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "Cayó un vecino de 56 años por el fuego en la sede del PJ",
+      "resumen": "La PDI detuvo el viernes a C. R., que vive a media cuadra de la Departamental de Sarmiento 1735, por el incendio de la puerta del 8 de diciembre. Lo marcaron las cámaras y el sistema Lince; el móvil todavía no está claro.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/atentado-politico-vive-a-menos-de-media-cuadra-de-la-departamental-del-pj-y-lo-identificaron-por-las-camaras-20261219-0020.html",
+      "fecha": "2026-12-19T18:00:00-03:00",
+      "tanda": "2026-12-20-0712",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te sentís más seguro con tantas cámaras en el centro?",
+        "datoLocal": "Pasó en pleno centro, en Sarmiento al 1700; el sospechoso vive en Pellegrini y Sarmiento. Lo ubicaron revisando unas 50 cámaras de la zona.",
+        "ideaNota": "Ir a la sede del PJ de Sarmiento 1735 a ver cómo quedó la puerta y hablar con vecinos de la cuadra; consultar a la Muni cómo funciona el sistema Lince."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797703735043/sites/rosario3/img/2026/12/19/detenido_pj_incendio.jpg_672794304.jpg",
+          "fuente": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797634962588/sites/rosario3/img/2026/12/18/detenidos_1.jpg_674070907.jpg",
+          "fuente": "Rosario3",
+          "credito": "PDI Santa Fe (vía Rosario3)",
+          "licencia": "oficial",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797702666790/sites/rosario3/img/2026/12/09/sede_pj_2.jpg_674070907.jpg",
+          "fuente": "Rosario3",
+          "credito": "Alan Monzón / Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1796832203634/sites/rosario3/img/2026/12/09/sede_pj_1.jpg_928314581.jpg",
+          "fuente": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-detenido-ataque-pj-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: SatyaPrem / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo llegaron hasta él",
+      "carrusel": [
+        {
+          "etiqueta": "El hecho",
+          "titular": "Nafta y fuego en la puerta del PJ",
+          "texto": "En la madrugada del **8 de diciembre** alguien roció con un líquido inflamable la base de las puertas de madera de **Sarmiento 1735** y las prendió fuego. Las cámaras lo tomaron a las 2.08 y a las 2.24."
+        },
+        {
+          "etiqueta": "La investigación",
+          "titular": "Las cámaras lo llevaron a su casa",
+          "texto": "Revisaron unas **50 cámaras** y el sistema **Lince**. En su departamento hallaron la ropa de las imágenes. Lo imputarían por **intimidación pública y daños**; peritan su celular y su notebook."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-coudet-elche",
+      "cat": "deporte",
+      "volanta": "EX CENTRAL",
+      "titulo": "El Chacho Coudet vuelve a España: es el nuevo DT del Elche",
+      "resumen": "El ex técnico de Central firmó hasta junio de 2028 y reemplaza a Martín Anselmi. Asume después del partido ante el Alavés, que dirige como interino Pepe Contreras.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/deportes/el-chacho-coudet-vuelve-a-espana-fue-anunciado-como-nuevo-entrenador-del-elche-tras-su-paso-por-river-20261219-0031.html",
+      "fecha": "2026-12-19T20:00:00-03:00",
+      "tanda": "2026-12-20-0712",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué recordás del Central del Chacho? ¿Te gustaría que vuelva algún día?",
+        "datoLocal": "Coudet dirigió a Central entre 2015 y 2016 y lo llevó a la final de la Copa Argentina 2015. Ahora suma su cuarto club en Europa después de Celta y Alavés.",
+        "ideaNota": "Armar un repaso con hinchas de Central en el Gigante sobre el ciclo del Chacho y su paso por River."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797720178741/sites/rosario3/img/2026/12/19/chachismo.jpg_1559198253.jpg",
+          "fuente": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.elgoldigital.com/wp-content/uploads/2026/12/Chacho-coudet-candidato-tecnico-elche.jpg",
+          "fuente": "El Gol Digital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Exterior_del_estadio_Mart%C3%ADnez_Valero.jpg/1280px-Exterior_del_estadio_Mart%C3%ADnez_Valero.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Magicloren / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        }
+      ],
+      "video": {
+        "url": "https://x.com/elchecf/status/2134385818324066753",
+        "plataforma": "X",
+        "autor": "@elchecf",
+        "credito": "Video: @elchecf en X",
+        "nota": "Anuncio oficial del Elche, insertado en la nota de Rosario3; chequear si el post trae video o solo imagen"
+      },
+      "carruselBajada": "Conocé su contrato y su recorrido",
+      "carrusel": [
+        {
+          "etiqueta": "El contrato",
+          "titular": "Firmó hasta junio de 2028",
+          "texto": "Llega por lo que queda de la **temporada 2026/27** y hasta **junio de 2028**, con un año más opcional si cumple objetivos. Reemplaza a **Martín Anselmi**, que se fue por malos resultados."
+        },
+        {
+          "etiqueta": "Su camino",
+          "titular": "De Arroyito a la Liga española",
+          "texto": "Dirigió a **Central** en 2015 y 2016, después Racing, Celta y **Alavés**. En marzo de 2026 tomó River y se fue en agosto tras quedar afuera de la **Sudamericana**."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-despedida-tevez-messi",
       "cat": "deporte",
@@ -1341,151 +1474,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "Los sobres van a la Fiscalía",
           "texto": "Los recibió la fiscal **Mayra Vuletic** para el MPA. La próxima apertura será en **febrero de 2027**. Líneas: **0800-888-8888**, 911 y 145."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-parana-evacuacion-enero",
-      "cat": "alerta",
-      "volanta": "CRECIDA",
-      "titulo": "El Paraná pasaría el nivel de evacuación en Rosario hacia el 10 de enero",
-      "resumen": "El INA pronostica un repunte del río hasta unos 5,35 metros en el puerto de Rosario alrededor del 10 de enero, por encima de los 5 metros de evacuación. Hoy está en 4,84 m y la tendencia seguiría hasta fines de marzo.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/crecida-del-rio-parana-anticipan-un-repunte-encima-del-nivel-evacuacion-el-10-enero-n10298332.html",
-      "fecha": "2026-12-19T06:05:00-03:00",
-      "tanda": "2026-12-19-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Vivís o tenés algo cerca del río? ¿Cómo te estás preparando para la crecida?",
-        "datoLocal": "El río superaría los 5 metros en el puerto de Rosario cerca del 29 de diciembre y tocaría su pico en la primera semana de enero. El INA sugiere volver a los niveles de 4,30 m (alerta) y 5 m (evacuación).",
-        "ideaNota": "Recorrer la costa y las zonas bajas con isleños y vecinos ribereños para ver cómo se preparan para el pico de enero."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/390b61e6d71da678dcc4b3457fa5f1cc/adjuntos/203/imagenes/103/551/0103551572/2026-11-24-crecida-rio-parana-by_vbenedetto-82889343.jpg",
-          "fuente": "La Capital",
-          "credito": "Virginia Benedetto / La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/4e1fcfd4f25963f1b72e3e79118974a2/adjuntos/203/imagenes/103/551/0103551577/2026-11-24-crecida-rio-parana-by_vbenedetto-82889343.jpg",
-          "fuente": "La Capital",
-          "credito": "Virginia Benedetto / La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué se espera",
-          "titular": "Pico de 5,35 m cerca del 10 de enero",
-          "texto": "El INA prevé que el Paraná supere los 5 m hacia el **29 de diciembre** y llegue a unos **5,35 metros** en Rosario alrededor del **10 de enero**. Hoy marca 4,84 m."
-        },
-        {
-          "etiqueta": "Por qué",
-          "titular": "Una crecida histórica del río Paraguay",
-          "texto": "Según Juan Borus (INA), la causa principal es una crecida **repentina e histórica del río Paraguay**. La tendencia sería **persistente** todo el verano, hasta **fines de marzo**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-leptospirosis-rosario",
-      "cat": "alerta",
-      "volanta": "SALUD",
-      "titulo": "Alerta por leptospirosis en Rosario tras las lluvias de El Niño",
-      "resumen": "La Municipalidad advirtió por la leptospirosis después de las lluvias de noviembre: ya hay ocho casos en Rosario este año y siete probables. Pide consultar ante fiebre, dolor de cabeza fuerte y dolores musculares.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/el-nino-provoca-alerta-leptospirosis-rosario-las-senales-que-hay-que-tener-cuenta-n10298337.html",
-      "fecha": "2026-12-19T06:30:00-03:00",
-      "tanda": "2026-12-19-0812",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿En tu barrio quedan charcos o agua estancada después de las lluvias? Contanos dónde",
-        "datoLocal": "Ocho rosarinos tuvieron leptospirosis en 2026, tres en noviembre. El riesgo está en charcos, barro, parques y mascotas sin vacunar, aunque no vivas en zona rural.",
-        "ideaNota": "Consultar a un médico de un centro de salud barrial sobre síntomas y cuidados, y recorrer zonas con agua acumulada tras las lluvias."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/5d6be13783243ffa1362528bd5feb2d1/adjuntos/203/imagenes/103/600/0103600110/1200x675/smart/inundacion-leptospirosis.jpg",
-          "fuente": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/b6c0c610737204fba26d454bac069697/adjuntos/203/imagenes/103/600/0103600118/642x0/smart/leptospirosis.jpg",
-          "fuente": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/c7c41b97c7832e3b75f4f20fdea26ed3/adjuntos/203/imagenes/102/673/0102673553/642x0/smart/dolor-cabeza-migrana.jpg",
-          "fuente": "La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Ocho casos de leptospirosis en Rosario",
-          "texto": "Salud municipal alertó tras las lluvias de noviembre. Hay **8 casos en 2026** (3 en noviembre) y **7 probables**. En la provincia hubo **58 internaciones** y un fallecido."
-        },
-        {
-          "etiqueta": "Cómo cuidarte",
-          "titular": "Fiebre y dolor muscular: consultá",
-          "texto": "Se contagia por **orina de roedores** y otros animales en agua o barro. Síntomas: **fiebre, dolor de cabeza intenso** y dolores musculares. No hay vacuna; se trata con **antibióticos**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-marco-ruben-retiro",
-      "cat": "deporte",
-      "volanta": "CENTRAL",
-      "titulo": "Marco Ruben se retira: el goleador histórico de Central cuelga los botines",
-      "resumen": "A los 40 años, Marco Ruben deja el fútbol profesional cuando vence su contrato con Central, el 31 de diciembre. Se va con 108 goles en 297 partidos, récord del club en el profesionalismo.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/en-central-no-dejan-aplaudir-al-goleador-historico-esta-vez-si-se-retira-marco-ruben-n10298433.html",
-      "fecha": "2026-12-19T06:10:00-03:00",
-      "tanda": "2026-12-19-0812",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cuál es el gol de Marco Ruben que nunca te vas a olvidar?",
-        "datoLocal": "Es el máximo goleador del profesionalismo canalla y del fútbol rosarino. Ganó la Copa Argentina 2018 y la Supercopa Internacional 2026 con Central.",
-        "ideaNota": "Salir al Gigante de Arroyito y a la Plaza Jewell a buscar hinchas que cuenten su recuerdo favorito de Ruben."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/361607f983f9d16759694616bd98a10b/adjuntos/203/imagenes/103/600/0103600768/9.jpeg",
-          "fuente": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/b50edbb81c322b0d337fe7aa03c429a4/adjuntos/203/imagenes/103/600/0103600773/9.jpeg",
-          "fuente": "La Capital",
-          "credito": "Sebastián Suarez Meccia / La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infocielo.com/wp-content/uploads/2026/12/marco-ruben-1351575.jpg",
-          "fuente": "Infocielo"
-        },
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/ruben.webp",
-          "fuente": "El Ciudadano",
-          "credito": "Juan José García"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Se retira",
-          "titular": "Ruben cuelga los botines a los 40",
-          "texto": "Su contrato con Central vence el **31 de diciembre**. Esta vez todo indica que es el **retiro definitivo**: en 2026 jugó 15 partidos y hizo **2 goles**."
-        },
-        {
-          "etiqueta": "Sus números",
-          "titular": "108 goles, récord canalla",
-          "texto": "**108 goles en 297 partidos**, récord del profesionalismo en Central. Campeón de la **Copa Argentina 2018** y la **Supercopa Internacional 2026**, y goleador de Primera en 2015."
         }
       ]
     }
