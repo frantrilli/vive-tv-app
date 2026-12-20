@@ -1,7 +1,72 @@
 {
-  "actualizado": "2026-12-19T20:12:00-03:00",
-  "tanda": "2026-12-19-2012",
+  "actualizado": "2026-12-19T21:12:00-03:00",
+  "tanda": "2026-12-19-2112",
   "items": [
+    {
+      "id": "2026-12-19-river-belgrano-trofeo",
+      "cat": "deporte",
+      "volanta": "FINAL",
+      "titulo": "River le pasó por arriba a Belgrano: 4-0 en la final del Kempes",
+      "resumen": "Con goles de Driussi, Almada, Montiel y Correa, River goleaba 4-0 a Belgrano a los 83 minutos de la final del Trofeo de Campeones en Córdoba. El pitazo final y la vuelta olímpica todavía no estaban confirmados en las coberturas al momento de esta tanda.",
+      "fuente": "Noticias Argentinas",
+      "url": "https://noticiasargentinas.com/deportes/river-y-belgrano-se-enfrentan-por-el-titulo-en-el-trofeo-de-campeones_a6b2551904a5b9f0f0b924383",
+      "fecha": "2026-12-19T21:06:00-03:00",
+      "tanda": "2026-12-19-2112",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Quién fue la figura de la final? Dejanos tu voto",
+        "datoLocal": "Es el último título que se juega en el fútbol argentino este año; Central había perdido con River la final del Clausura por penales",
+        "ideaNota": "Salir a preguntar a hinchas rosarinos si River es el mejor equipo del año y cómo ven a Central y Newell's para 2027"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://pxcdn.0223.com.ar/f/122026/1797722572640.jpeg",
+          "fuente": "0223",
+          "credito": "0223",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.diariouno.com.ar/p/4cafaa1d9173e3a5d648b4946ded9682/adjuntos/298/imagenes/009/865/0009865925/1200x675/smart/river-belgrano2.jpg",
+          "fuente": "Diario UNO",
+          "credito": "Diario UNO",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.diariouno.com.ar/p/5796a15b51aada886773006055f430df/adjuntos/298/imagenes/009/865/0009865912/1200x0/smart/river-belgrano1.jpg",
+          "fuente": "Diario UNO",
+          "credito": "Diario UNO",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-19/2026-12-19-river-belgrano-trofeo-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo cayeron los cuatro goles",
+      "carrusel": [
+        {
+          "etiqueta": "Los goles",
+          "titular": "Driussi abrió y el resto fue fiesta",
+          "texto": "**Sebastián Driussi** puso el 1-0 a los 32' tras un pase de Montiel. En el complemento estiraron **Thiago Almada** y **Gonzalo Montiel**, y **Ángel Correa** cerró la goleada."
+        },
+        {
+          "etiqueta": "Se picó",
+          "titular": "Tensión en el cierre del partido",
+          "texto": "En el segundo tiempo hubo expulsiones: el arquero suplente de River **Ezequiel Centurión** y dos ayudantes de **Ricardo Zielinski**, el DT de Belgrano, según **Diario UNO**."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-madryn-asciende-colon",
       "cat": "deporte",
@@ -64,71 +129,6 @@
           "etiqueta": "El cierre",
           "titular": "Con diez, Colón no alcanzó",
           "texto": "**Mauro Peinipil** se fue expulsado por doble amarilla antes del descanso. **Luis Silba** hizo el 3-1 tras revisión del VAR y **Julián Marcioni** descontó a los 26' del segundo tiempo."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-parque-jaaukanigas",
-      "cat": "noticias",
-      "volanta": "SANTA FE",
-      "titulo": "Jaaukanigás ya es parque provincial: la Legislatura votó la ley",
-      "resumen": "Con el aval de Diputados y Senadores, Santa Fe suma un parque de unas 8 mil hectáreas y una reserva hídrica de 120 mil en el humedal del norte provincial. La ley también protege la laguna El Hinojo, en Venado Tuerto.",
-      "fuente": "El Ciudadano",
-      "url": "https://elciudadanoweb.com/santa-fe-tendra-una-nueva-area-protegida-la-legislatura-aprobo-la-creacion-del-parque-provincial-jaaukanigas/",
-      "fecha": "2026-12-18T19:28:00-03:00",
-      "tanda": "2026-12-19-1912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Conocés Jaaukanigás o la laguna El Hinojo? Contanos qué lugar natural de Santa Fe recomendás",
-        "datoLocal": "El humedal es parte del Paraná medio, el mismo río que pasa por Rosario; además, la laguna El Hinojo de Venado Tuerto, en el sur santafesino, queda como paisaje protegido",
-        "ideaNota": "Hablar con algún guardaparque o especialista de humedales de la región sobre qué cambia con la ley para el Paraná frente a Rosario"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/in1797599274033.webp",
-          "fuente": "El Ciudadano",
-          "credito": "El Ciudadano",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.ellitoral.com/images/2026/10/27/TPxU28upb_870x580__1.jpg",
-          "fuente": "El Litoral",
-          "credito": "El Litoral",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.ellitoral.com/images/2025/05/02/3QffbDjuz_870x580__1.jpg",
-          "fuente": "El Litoral",
-          "credito": "Archivo El Litoral",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-19/2026-12-19-parque-jaaukanigas-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: KIMDAEJEUNG / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé qué protege la nueva ley",
-      "carrusel": [
-        {
-          "etiqueta": "Qué se aprobó",
-          "titular": "Un parque y una reserva en el norte",
-          "texto": "En el departamento **General Obligado** nace un parque provincial de unas **8 mil hectáreas**, junto a una reserva hídrica natural de cerca de **120 mil hectáreas**."
-        },
-        {
-          "etiqueta": "Qué cuida",
-          "titular": "El humedal más diverso del Paraná medio",
-          "texto": "Ahí viven más de **800 especies de plantas**, unas 240 de peces y **355 de aves**, además del ciervo de los pantanos y el yacaré. El Hinojo, en Venado Tuerto, queda como **paisaje protegido**."
         }
       ]
     },
@@ -390,55 +390,6 @@
           "etiqueta": "La despedida",
           "titular": "Velatorio abierto el domingo",
           "texto": "Será el **domingo 20, de 10 a 17**, en el **Automóvil Club Argentino** de Palermo, un lugar elegido por su pasión por los autos de carrera."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-milei-cadena-rosemblat",
-      "cat": "noticias",
-      "volanta": "POLÍTICA",
-      "titulo": "Milei: cadena nacional el martes y mano a mano con Rosemblat",
-      "resumen": "El Presidente hablará por cadena el martes 22 a las 20.30 y el miércoles 23 a las 16 recibirá a Pedro Rosemblat en la Casa Rosada, en una entrevista en vivo por Gelatina. El contenido del mensaje no se adelantó.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/politica/la-entrevista-que-pedro-rosemblat-le-hara-milei-ya-tiene-fecha-y-hora-cuando-y-donde-sera-n10298423.html",
-      "fecha": "2026-12-18T18:50:00-03:00",
-      "tanda": "2026-12-19-1612",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué le preguntarías vos a Milei si tuvieras 5 minutos?",
-        "datoLocal": "Agenda para tener en cuenta: lunes 21 a las 9 entrevista en A24, martes 22 a las 20.30 cadena nacional (unos 20 minutos) y miércoles 23 a las 16 la charla por Gelatina.",
-        "ideaNota": "Preguntar en la calle qué tema debería tocar el Presidente en la cadena y en la entrevista."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/6adf5164e807af80aabf5ede958f520e/adjuntos/203/imagenes/103/600/0103600682/1200x675/smart/milei_rosemblat_1280x720.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/632621_landscape.jpg",
-          "fuente": "iProfesional",
-          "credito": "iProfesional",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        }
-      ],
-      "carruselBajada": "Mirá la agenda presidencial de la semana",
-      "carrusel": [
-        {
-          "etiqueta": "La agenda",
-          "titular": "Tres apariciones en tres días",
-          "texto": "Lunes 21 a las 9, entrevista con Antonio Laje en **A24**. Martes 22 a las **20.30**, cadena nacional de unos 20 minutos. No se informó de qué hablará."
-        },
-        {
-          "etiqueta": "El mano a mano",
-          "titular": "Rosemblat entra a la Casa Rosada",
-          "texto": "Miércoles **23 a las 16**, en vivo por **Gelatina**. La invitación nació tras los videos con IA en los que Milei aparece enfrentado con periodistas."
         }
       ]
     },
@@ -1065,43 +1016,6 @@
       ]
     },
     {
-      "id": "2026-12-19-los-menores-seis-presos-lavado",
-      "cat": "noticias",
-      "volanta": "NARCO",
-      "titulo": "Los Menores: seis nuevos presos por lavado y venta de drogas",
-      "resumen": "La Justicia federal dictó prisión preventiva hasta junio de 2027 para seis imputados de la causa contra Los Menores, cinco de ellos detenidos en Canning. Entre ellos está Lisandro \"Limón\" Contreras, señalado como administrador de bienes a nombre de terceros.",
-      "fuente": "El Ciudadano",
-      "url": "https://elciudadanoweb.com/golpe-al-aparato-economico-de-los-menores-seis-nuevos-imputados-y-prision-preventiva-por-lavado-y-venta-de-drogas/",
-      "fecha": "2026-12-18T19:41:00-03:00",
-      "tanda": "2026-12-19-1012",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Creés que pegarle a la plata es la forma de desarmar a las bandas?",
-        "datoLocal": "Los Menores es la banda que, según la investigación, reconfiguró el mapa criminal de Rosario; ahora la causa apunta a su estructura económica.",
-        "ideaNota": "Explicar con un especialista cómo funciona el lavado de las bandas rosarinas y qué pasa con los bienes secuestrados."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/S6JEPWC5JJDTPITVKH6DF52VZY.webp",
-          "fuente": "El Ciudadano"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Preventiva para seis de Los Menores",
-          "texto": "El juez **Eduardo Rodrigues Da Cruz** dictó prisión preventiva **hasta junio de 2027** para seis imputados: cinco detenidos en **Canning** y \"Limón\" Contreras."
-        },
-        {
-          "etiqueta": "Lo secuestrado",
-          "titular": "Plata, dólares, joyas y un auto",
-          "texto": "En Canning se secuestraron **$4.297.300**, **US$5.331**, joyas, siete celulares y un VW Polo Track. En total hubo **más de cien allanamientos** y once detenidos."
-        }
-      ]
-    },
-    {
       "id": "2026-12-19-venado-buzones-de-la-vida",
       "cat": "noticias",
       "volanta": "VENADO TUERTO",
@@ -1236,138 +1150,6 @@
       ]
     },
     {
-      "id": "2026-12-19-penalista-calavera-pelozo",
-      "cat": "noticias",
-      "volanta": "JUSTICIA",
-      "titulo": "Seis años de cárcel para el abogado que era nexo de Calavera Pelozo",
-      "resumen": "El penalista Gregorio Gómez fue condenado en juicio abreviado por la Justicia federal de Rosario. Usaba sus visitas como defensor para pasar órdenes de Pelozo, preso en Ezeiza, en el traslado de casi 465 kilos de cocaína.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/policiales/asesoramiento-juridico-y-algo-mas-condenan-a-seis-anos-a-penalista-que-estaba-al-servicio-del-narco-calavera-pelozo-20261218-0052.html",
-      "fecha": "2026-12-18T19:52:00-03:00",
-      "tanda": "2026-12-19-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué castigo te parece justo para un abogado que trabaja para un narco?",
-        "datoLocal": "Lo condenó el Tribunal Oral Federal N°3 de Rosario. La cocaína se interceptó en julio de 2024 en la ruta 11, a la altura de San Justo.",
-        "ideaNota": "Consultar a un especialista en derecho penal sobre los límites entre defender a un acusado y formar parte de la banda."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797621204476/sites/rosario3/img/2026/12/18/calavera_pelozo.jpeg_272875998.jpeg",
-          "fuente": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797620333435/sites/rosario3/img/2024/07/02/gendarmeria_san_justo.jpg_674994428.jpg",
-          "fuente": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/0f519eddd290e5ab923c4c7db4ec1176/adjuntos/203/imagenes/100/053/0100053889/1200x675/smart/image-2022-03-10t165007141jpg.jpg",
-          "fuente": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797620107871/sites/rosario3/img/2024/08/19/pelozo.jpg_674994428.jpg",
-          "fuente": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "La condena",
-          "titular": "Seis años para Gregorio Gómez",
-          "texto": "El penalista de 55 años recibió **6 años de prisión** e **inhabilitación por 4 años** para ejercer. Fue por **asociación ilícita** y tráfico de drogas agravado."
-        },
-        {
-          "etiqueta": "Qué hizo",
-          "titular": "Llevaba órdenes del narco preso",
-          "texto": "Visitaba a **Calavera Pelozo** en Ezeiza como defensor y transmitía sus órdenes para mover casi **465 kilos de cocaína**, frenados en **San Justo** en 2024."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-newells-cheques-rechazados",
-      "cat": "deporte",
-      "volanta": "NEWELL'S",
-      "titulo": "Newell's, segundo en cheques rechazados: culpan a la gestión anterior",
-      "resumen": "Según el Banco Central, Newell's tuvo 47 cheques rechazados en 2026 por $3.053 millones, segundo en Primera. La dirigencia de Ignacio Boero dice que todos fueron librados por la gestión de Ignacio Astore.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/deportes/newells-entre-los-clubes-con-mas-cheques-rechazados-durante-2026-el-comunicado-de-la-dirigencia-20261218-0062.html",
-      "fecha": "2026-12-18T17:40:00-03:00",
-      "tanda": "2026-12-19-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "Hincha leproso: ¿confiás en que el club ordena las cuentas?",
-        "datoLocal": "El club dice que bajó más de 60% el déficit operativo, que los sueldos están al día y que pagó más de US$5 millones de deudas heredadas.",
-        "ideaNota": "Consultar a socios en el Coloso qué opinan del estado financiero del club en la llegada de Berizzo."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/6433a15641143e66c4c449621a7dd3fe/adjuntos/203/imagenes/103/438/0103438291/1200x675/smart/nob-boero-24157.jpg",
-          "fuente": "La Capital",
-          "credito": "Marcelo Bustamante / La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797625809216/sites/rosario3/img/2025/11/13/entrada_nob_coloso.jpg_506286608.jpg",
-          "fuente": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Los números",
-          "titular": "47 cheques rechazados en 2026",
-          "texto": "Según el **BCRA**, Newell's tuvo **47 cheques rechazados por $3.053 millones** y es **segundo** en Primera. Lidera Argentinos Juniors con 751."
-        },
-        {
-          "etiqueta": "La respuesta",
-          "titular": "\"Ninguno es de esta gestión\"",
-          "texto": "La CD de **Ignacio Boero** dice que los libró la gestión de **Astore**. Una auditoría halló **147 cheques diferidos** de 2025 por más de **$7.000 millones**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-feriantes-rambla-catalunya",
-      "cat": "noticias",
-      "volanta": "LA FLORIDA",
-      "titulo": "Los feriantes de la Rambla Catalunya se quedan hasta Navidad",
-      "resumen": "La Municipalidad y los más de 15 emprendedores firmaron un acuerdo: siguen sobre avenida Carrasco hasta Navidad y después pasan a la playa seca de Carrasco y Gallo. Se revirtió el desalojo previsto para este 19 de diciembre.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/feriantes-la-rambla-catalunya-mantendran-sus-puestos-navidad-y-luego-seran-reubicados-n10298394.html",
-      "fecha": "2026-12-18T17:49:00-03:00",
-      "tanda": "2026-12-19-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Comprás en la feria de la Rambla Catalunya? ¿Te parece bien el traslado?",
-        "datoLocal": "Después de Navidad la feria pasa a la playa seca de Carrasco y Gallo, en La Florida. La rambla tiene que quedar libre para el acceso al río por el plan de obras.",
-        "ideaNota": "Ir a la Rambla Catalunya y charlar con los feriantes sobre el acuerdo y la mudanza."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/3e02695f4d1f78dbd1d65a12ba2ac44c/adjuntos/203/imagenes/103/600/0103600604/1200x675/smart/acuerdo-feriantes-1812.jpg",
-          "fuente": "La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "El acuerdo",
-          "titular": "Sin desalojo antes de Navidad",
-          "texto": "Más de **15 emprendedores** siguen en avenida Carrasco **hasta Navidad**. Lo firmó Willy Burguener, subsecretario de **Economía Social**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "A la playa seca de Carrasco y Gallo",
-          "texto": "Después pasan a **Carrasco y Gallo**, que será la **feria número 110** de la ciudad. La rambla queda libre para el **acceso al río**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-19-leptospirosis-rosario",
       "cat": "alerta",
       "volanta": "SALUD",
@@ -1469,50 +1251,6 @@
       ]
     },
     {
-      "id": "2026-12-19-morocho-mansilla-allanamientos",
-      "cat": "noticias",
-      "volanta": "POLICIALES",
-      "titulo": "Morocho Mansilla, otra vez en la mira: 19 allanamientos y 5 detenidos",
-      "resumen": "La Fiscalía investiga una red de búnkeres en el oeste rosarino que respondería al narco preso en una cárcel federal. Entre los detenidos habría una hermana y una hija de Mansilla, según trascendió.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/policiales/el-narco-morocho-mansilla-otra-vez-bajo-sospecha-cinco-detenidos-en-una-causa-por-drogas-balaceras-y-extorsiones-20261218-0059.html",
-      "fecha": "2026-12-18T21:00:00-03:00",
-      "tanda": "2026-12-19-0525",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Se nota en tu barrio cuando cae una banda así? Contanos",
-        "datoLocal": "Los operativos fueron en barrio Godoy, Santa Lucía, villa San Cayetano y Los Eucaliptos (Pellegrini y Circunvalación), más Pueblo Andino, Puerto Gaboto y Puerto General San Martín.",
-        "ideaNota": "Recorrer el oeste (Pellegrini y Circunvalación) y hablar con vecinos sobre cómo cambia la zona tras los allanamientos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797623223189/sites/rosario3/img/2022/06/16/masilla1.jpg_1362684774.jpg",
-          "fuente": "Rosario3",
-          "credito": "Archivo Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797623645157/sites/rosario3/img/2021/07/06/morocho_mansilla.jpeg_674070907.jpeg",
-          "fuente": "Rosario3",
-          "credito": "Archivo Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Golpe a la red del Morocho Mansilla",
-          "texto": "Hubo **19 allanamientos** en Rosario y la región y quedaron **cinco detenidos**. Según trascendió, entre ellos hay una hermana y una hija del narco, que sigue preso."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Imputación prevista para enero",
-          "texto": "Secuestraron **$4,7 millones**, cocaína, marihuana, una Amarok y **25 celulares**. La causa nació de teléfonos incautados en marzo; la audiencia imputativa sería en enero."
-        }
-      ]
-    },
-    {
       "id": "2026-12-19-25-anos-2001-rosario",
       "cat": "noticias",
       "volanta": "MEMORIA",
@@ -1567,112 +1305,6 @@
           "texto": "Los familiares piden **justicia** y una **ley de reparación histórica**: según Conclusión, el proyecto se presentó hace un mes en Diputados y **sigue sin tratarse**."
         }
       ]
-    },
-    {
-      "id": "2026-12-19-central-almiron-respuesta",
-      "cat": "deporte",
-      "volanta": "CENTRAL",
-      "tanda": "2026-12-19-0415",
-      "titulo": "Central espera el sí de Almirón: la respuesta llegaría hasta el lunes",
-      "resumen": "El DT pidió unos días para pensar si sigue en 2027. Según El Ciudadano, la respuesta podría llegar este fin de semana o, a más tardar, el lunes.",
-      "fuente": "El Ciudadano",
-      "url": "https://elciudadanoweb.com/panorama-auriazul-central-espera-por-la-respuesta-de-jorge-almiron/",
-      "fecha": "2026-12-18T17:43:00-03:00",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Querés que Almirón siga en Central? Dejanos tu opinión",
-        "datoLocal": "Almirón dirigió 50 partidos en Arroyito y ganó la Supercopa Internacional ante Estudiantes; su contrato vence a fin de mes.",
-        "ideaNota": "Salir a preguntarle a hinchas canallas en Arroyito si renovarían a Almirón."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/rc4-2.webp",
-          "fuente": "El Ciudadano",
-          "credito": "Juan José García"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/e6835901d3d6cf81d4b01a7978356248/adjuntos/203/imagenes/103/596/0103596338/almironcml.jpg",
-          "fuente": "La Capital",
-          "credito": "Celina Mutti Lovera / La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/7c5d14229071f16e3addbabcaa01e13b/adjuntos/203/imagenes/103/596/0103596328/642x0/smart/central-gano-un-titulo-mano-jorge-almiron-fue-la-supercopa-internacional-estudiantes.jpg",
-          "fuente": "La Capital",
-          "credito": "Leonardo Vincenti / La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.urgente24.com/p/51d89ce01dbae96dc3ba36be2222453d/adjuntos/319/imagenes/003/524/0003524753/1200x0/303x297:323x317/jorge-almiron-rosario-central.jpg",
-          "fuente": "Urgente24",
-          "credito": "X/@RosarioCentral"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "La duda",
-          "titular": "¿Tiene fuerzas para 2027?",
-          "texto": "Almirón almorzó con **Belloso** y dijo que quería pensar si tiene fuerzas para competir en **2027**. Esa noche, **Buljubasich** y el gerente se reunieron con su representante."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Respuesta antes del lunes",
-          "texto": "La respuesta llegaría el **fin de semana** o el **lunes**. El DT viajó a Buenos Aires y pasaría las fiestas en **España**. La duración de la oferta no está confirmada."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-berizzo-newells",
-      "cat": "deporte",
-      "volanta": "NEWELL'S",
-      "tanda": "2026-12-19-0212",
-      "titulo": "Berizzo es el nuevo DT de Newell's y vuelve al fútbol argentino",
-      "resumen": "El Toto reemplaza a Kudelka y vuelve a dirigir en el país después de 15 años. Su último club argentino fue Estudiantes, en 2011.",
-      "fuente": "Uno Santa Fe",
-      "url": "https://www.unosantafe.com.ar/ovacion/berizzo-es-el-nuevo-dt-newells-y-volvera-dirigir-argentina-15-anos-n10298406.html",
-      "fecha": "2026-12-18T17:55:00-03:00",
-      "soloRedes": false,
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/586e43cfea2d24e57b0607f170bf3c6e/adjuntos/204/imagenes/100/981/0100981921/berizzojpg.png",
-          "fuente": "Uno Santa Fe",
-          "credito": "Uno Santa Fe"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797612633036/sites/rosario3/img/2026/12/18/berizzo.jpg_928314581.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/05b09d23-4963-4109-94d6-dc01328f27d6.jpg?width=1200&height=823",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "El elegido",
-          "titular": "Un hombre de la casa para 2027",
-          "texto": "Berizzo debutó en Newell's en **1988** y fue titular con **Bielsa**: ganó el **90-91** y el **Clausura '92**. Como DT pasó por Chile, Paraguay, Sevilla, Celta y Athletic."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Refuerzos en carpeta",
-          "texto": "Según Rosario3, el primer refuerzo sería **Lorenzo Faravelli**. Suenan **Milton Giménez** y Tarragona, sin confirmar. **Cóccaro** no seguiría en el club."
-        }
-      ],
-      "angulo": {
-        "pregunta": "¿Berizzo es el DT que necesitaba Newell's? Dejanos tu opinión",
-        "datoLocal": "Vuelve un campeón de la era Bielsa: el plantel retomaría los entrenamientos alrededor del 26 de diciembre.",
-        "ideaNota": "Preguntarle a hinchas en el Parque Independencia qué esperan del Toto."
-      },
-      "primicia": false
     },
     {
       "id": "2026-12-19-vecchio-sarmiento",
