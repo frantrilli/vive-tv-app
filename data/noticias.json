@@ -1,7 +1,300 @@
 {
-  "actualizado": "2026-12-20T12:12:00-03:00",
-  "tanda": "2026-12-20-1212",
+  "actualizado": "2026-12-20T14:12:00-03:00",
+  "tanda": "2026-12-20-1412",
   "items": [
+    {
+      "id": "2026-12-20-crimen-zona-sur",
+      "cat": "noticias",
+      "volanta": "ZONA SUR",
+      "titulo": "Ataque a tiros cerca de la colectora: un muerto y un herido grave",
+      "resumen": "El sábado a la noche, cerca de Pago de los Arroyos al 6800, encontraron a un hombre sin vida y a otro de 30 años con varios balazos, que quedó en estado crítico en el Heca. Todavía no se sabe quién disparó ni por qué.",
+      "fuente": "El Ciudadano",
+      "url": "https://elciudadanoweb.com/violento-episodio-en-zona-sur-un-hombre-murio-y-otro-permanece-en-estado-critico-tras-un-ataque-a-tiros/",
+      "fecha": "2026-12-20T12:56:00-03:00",
+      "tanda": "2026-12-20-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo está la seguridad en tu barrio de zona sur?",
+        "datoLocal": "Pasó en la zona de Pago de los Arroyos y la colectora José María Rosa, cerca de Pineda. Los medios no coinciden en el barrio: Rosario3 dice San Martín Sur y El Ciudadano, Roque Sáenz Peña.",
+        "ideaNota": "Hablar con vecinos de la colectora sobre la iluminación y los patrullajes de noche"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/1e00e23c-c91b-483a-8bdc-1b102472e42a.jpg?width=1200&height=851",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797780593459/sites/rosario3/img/2026/12/20/heca.jpg_1825222445.jpg",
+          "fuente": "Rosario3",
+          "credito": "Archivo / Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://radiofonica.com/wp-content/uploads/2026/08/heca-rosario.jpg",
+          "fuente": "Radiofónica",
+          "credito": "Radiofónica",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-crimen-zona-sur-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Military_Material / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué encontró la policía",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Dos baleados a 100 metros",
+          "texto": "Cerca de las **21 del sábado**, la policía halló a un hombre muerto sobre la colectora y, a unos **100 metros**, a otro de **30 años** con heridas de bala."
+        },
+        {
+          "etiqueta": "La pista",
+          "titular": "Una moto sin patente",
+          "texto": "Cerca había una **moto sin chapa**, con el motor en marcha y posibles rastros de sangre, y **cartuchos calibre .22**. Investiga la fiscal **Agustina Eiris**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-vgg-nena-detenido",
+      "cat": "noticias",
+      "volanta": "VILLA G. GÁLVEZ",
+      "titulo": "VGG: detienen a un hombre acusado de querer llevarse a una nena",
+      "resumen": "Una mujer denunció que un desconocido entró a su casa en Mosconi al 2600 e intentó llevarse a su hija de 3 años. La policía lo encontró golpeando a un vecino y lo detuvo; las acusaciones salen de la denuncia y todavía no tienen confirmación judicial.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/sociedad/detuvieron-a-un-hombre-acusado-de-agredir-a-un-vecino-e-intentar-llevarse-a-una-nina_623476",
+      "fecha": "2026-12-20T12:03:00-03:00",
+      "tanda": "2026-12-20-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Sabés a qué número llamar si ves algo raro en tu cuadra?",
+        "datoLocal": "Pasó el sábado cerca de las 23.10 en Mosconi al 2600, en Villa Gobernador Gálvez. La causa quedó en la Comisaría 26ª.",
+        "ideaNota": "Recorrer la cuadra y hablar con los vecinos sobre cómo reaccionaron y la respuesta del 911"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://radiofonica.com/wp-content/uploads/2026/12/d7b28354-a171-4fd5-94b4-beec1209df36.jpeg",
+          "fuente": "Radiofónica",
+          "credito": "Radiofónica",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-vgg-nena-detenido-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: RayMediaGroup / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué dice la denuncia",
+      "carrusel": [
+        {
+          "etiqueta": "La denuncia",
+          "titular": "Entró a una casa de Mosconi al 2600",
+          "texto": "Según una mujer de **22 años**, el hombre entró, tiró una botella contra la pared y quiso llevarse a su hija de **3 años**. Ella dijo no conocerlo."
+        },
+        {
+          "etiqueta": "La detención",
+          "titular": "Lo encontraron pegándole a un vecino",
+          "texto": "El Comando Radioeléctrico lo halló golpeando a un hombre de **50 años**. Se resistió y fue reducido. Tiene **39 años** y **no tenía armas**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-semana-calor-lluvias",
+      "cat": "alerta",
+      "volanta": "PRONÓSTICO",
+      "titulo": "Semana de Navidad: lunes con 37 grados y lluvias fuertes el miércoles",
+      "resumen": "Después de las tormentas del domingo, el lunes llegaría a 37° con lluvias, y el miércoles 23 viene con precipitaciones muy intensas. Para Navidad se espera un día parcialmente nublado.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/clima/clima-en-rosario-como-seguira-el-tiempo-este-domingo-20-de-diciembre_623478",
+      "fecha": "2026-12-20T12:11:00-03:00",
+      "tanda": "2026-12-20-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo te preparás para el calor de esta semana?",
+        "datoLocal": "En Rosario: lunes 24° a 37°, miércoles con lluvias muy intensas y el 25 entre 22° y 33°. Es pronóstico: puede cambiar.",
+        "ideaNota": "Salir a la calle el lunes a la siesta y mostrar cómo se refrescan los rosarinos"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/8c6fe0e0-75ad-428c-8d0e-44285d5f3f4c.jpg?width=1200&height=800",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-semana-calor-lluvias-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Mollyroselee / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá el pronóstico día por día",
+      "carrusel": [
+        {
+          "etiqueta": "Lunes y martes",
+          "titular": "Pico de calor y después alivio",
+          "texto": "El **lunes 21** iría de 24° a **37°** con lluvias moderadas. El **martes** la máxima bajaría a **29°**."
+        },
+        {
+          "etiqueta": "Hacia Navidad",
+          "titular": "Miércoles pasado por agua",
+          "texto": "El **miércoles 23** se esperan **lluvias muy intensas** y 25° de máxima. El jueves 24 vuelve a 32° y el **25** sería parcialmente nublado."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-rio-uruguay-navidad",
+      "cat": "alerta",
+      "volanta": "LITORAL",
+      "titulo": "El río Uruguay crece y el pico llegaría para Navidad en Concordia",
+      "resumen": "Se pronostican lluvias de 100 a 300 mm en la cuenca hasta el 25 de diciembre y el río podría rondar los 11 metros en Concordia. Salto Grande habla de una crecida ordinaria y por ahora no prevé evacuaciones.",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.com.ar/noticias/prediccion/rio-uruguay-en-alerta-por-nuevas-crecidas-lluvias-extraordinarias-de-200-mm-hasta-navidad-dejaran-zonas-inundadas.html",
+      "fecha": "2026-12-20T11:01:00-03:00",
+      "tanda": "2026-12-20-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tenés familia en Entre Ríos o Corrientes? Contanos cómo están",
+        "datoLocal": "Santa Fe también está bajo alerta por tormentas. La nota no prevé crecidas en Rosario, pero las lluvias en la provincia pueden pesar sobre el Paraná.",
+        "ideaNota": "Consultar a Prefectura cómo está hoy el Paraná frente a Rosario y qué se espera para las fiestas"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://diarioriouruguay.com/galeria/fotos/2026/12/17/o_1797528524_54847.webp",
+          "fuente": "Diario Río Uruguay",
+          "credito": "Diario Río Uruguay",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://diarioriouruguay.com/galeria/fotos/2026/12/16/e_1797442686_21578.webp",
+          "fuente": "Diario Río Uruguay",
+          "credito": "Diario Río Uruguay",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.eldiario.com.ar/wp-content/uploads/2026/12/m-1797353333-64731.webp",
+          "fuente": "El Diario (Paraná)",
+          "credito": "El Diario",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-rio-uruguay-navidad-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Hermann / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cuánto puede subir el río",
+      "carrusel": [
+        {
+          "etiqueta": "Las lluvias",
+          "titular": "Hasta 300 mm antes del 25",
+          "texto": "El modelo europeo marca núcleos de **100 a 300 mm** desde hoy hasta la mañana de Navidad en el centro-este del Litoral. Hay alerta por tormentas en **Santa Fe** y Entre Ríos."
+        },
+        {
+          "etiqueta": "El río",
+          "titular": "Concordia, cerca de los 11 metros",
+          "texto": "Paso de los Libres marcaba **8,10 m** y evacúa en 8,50. En Concordia rondaría **11 m**; según Salto Grande es una crecida **ordinaria** y no harían falta evacuaciones."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-uvita-zielinski",
+      "cat": "deporte",
+      "volanta": "PICANTE",
+      "titulo": "Uvita Fernández, contra el Ruso Zielinski tras el 0-4 con River",
+      "resumen": "El delantero de Belgrano dijo que el técnico se equivocó al dejarlo en el banco en la final del Trofeo de Campeones, que River ganó 4-0 en el Kempes. Sus palabras ya son tendencia.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/20/explosivas-declaraciones-de-una-figura-de-belgrano-contra-zielinski-tras-la-abultada-derrota-ante-river-se-equivoco-bastante/",
+      "fecha": "2026-12-20T12:11:00-03:00",
+      "tanda": "2026-12-20-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Un jugador tiene derecho a criticar al DT en público?",
+        "datoLocal": "El Ruso Zielinski es un técnico muy conocido en el ascenso y el fútbol del interior. La final se jugó en Córdoba.",
+        "ideaNota": "Preguntar en la calle a hinchas de Newell's y Central si se banca que un jugador critique al técnico"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/6L4TLZWSO5EUBOY3EKOTCNEIZU.jpg?auth=7489a8fcdc8ee312a485ecc5d3549e101a1aebf3a4b06b2382d17e19295c0e4d&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://santafedeportivo.com.ar/wp-content/uploads/2026/12/uvita_862x485.webp",
+          "fuente": "Santa Fe Deportivo",
+          "credito": "Santa Fe Deportivo",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://srt-app.tadevel-cdn.com/hostname/www.cba24n.com.ar/api/v1/image/article/6b27da69c879738ed643f1b2/facebook?v=60c9a05b144adaa93e1cd446f43a0c94&s=084cbec2746961996ef5b3c88251d7f8",
+          "fuente": "Cba24n",
+          "credito": "Cba24n",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-uvita-zielinski-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Fotorech / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué le reprochó al técnico",
+      "carrusel": [
+        {
+          "etiqueta": "La bronca",
+          "titular": "No se banca el banco",
+          "texto": "Uvita dijo que el DT **\"se equivocó bastante\"** y que no le gusta ser suplente. Entró recién a los **15 minutos del segundo tiempo**."
+        },
+        {
+          "etiqueta": "El contexto",
+          "titular": "Una final para el olvido",
+          "texto": "**River goleó 4-0** a Belgrano en el **Kempes** y ganó el Trofeo de Campeones. Belgrano había llegado como campeón del **Apertura**."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-mclaren-monumento",
       "cat": "viral",
@@ -1729,148 +2022,6 @@
           "etiqueta": "Invitados",
           "titular": "Messi, Paredes y Dybala, en la lista",
           "texto": "Se espera a **Messi y Antonela**, Suárez, Paredes, Dybala y María Becerra. Lali está **en duda** por sus shows. Según trascendió, los **padres de Tini** no irán."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-federico-coria-retiro",
-      "cat": "deporte",
-      "volanta": "TENIS",
-      "titulo": "Federico Coria se retira: su despedida será en el Rosario Challenger",
-      "resumen": "El tenista rosarino anunció que deja el profesionalismo y que su último torneo será el Rosario Challenger 2027, en el Jockey Club. Dijo que no jugará el ATP de Buenos Aires para no quitarle el lugar a un joven.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/deportes/federico-coria-anuncio-su-retiro-del-tenis-la-despedida-sera-en-el-rosario-challenger-2027-20261219-0015.html",
-      "fecha": "2026-12-19T13:50:00-03:00",
-      "tanda": "2026-12-19-1412",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué partido de Fede Coria no te olvidás?",
-        "datoLocal": "La despedida es en casa: Rosario Challenger en el Jockey Club, del 31 de enero al 7 de febrero de 2027.",
-        "ideaNota": "Ir al Jockey Club y armar un repaso de la carrera de Coria con chicos que entrenan ahí."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797696927085/sites/rosario3/img/2026/12/19/fede-coria.jpg_928314580.jpg",
-          "fuente": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/1322295c0ea336ef431e57ebb725b74d/adjuntos/203/imagenes/102/177/0102177911/1200x675/smart/coriajpg.jpg",
-          "fuente": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/54b739fc4277eba808012babee03d36f/adjuntos/203/imagenes/100/317/0100317644/1200x675/smart/coriajpg.jpg",
-          "fuente": "La Capital"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "El anuncio",
-          "titular": "\"Me retiro en Rosario\"",
-          "texto": "Federico Coria confirmó que deja el **tenis profesional**. No jugará el **ATP de Buenos Aires**: dijo que no quería sacarle el lugar a un jugador joven."
-        },
-        {
-          "etiqueta": "La despedida",
-          "titular": "Último baile en el Jockey Club",
-          "texto": "Su adiós será en el **Rosario Challenger 2027**, un ATP Challenger 125 que se juega del **31 de enero al 7 de febrero** en el Jockey Club de Rosario."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-festival-faro-2027-grilla",
-      "cat": "noticias-am",
-      "volanta": "FESTIVAL FARO",
-      "titulo": "Festival Faro 2027: Zoe Gotusso, Virus y Cielo Razzo, gratis",
-      "resumen": "Se conoció la grilla del Festival Faro 2027, que será el 29, 30 y 31 de enero en el Parque Urquiza y el Anfiteatro, con entrada gratuita y cupo limitado. Encabezan Valentino Merlo, Gauchito Club, Zoe Gotusso, Cielo Razzo, Virus y Juan Ingaramo.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/ocio/festival-faro-2027-anunciaron-la-grilla-de-artistas-para-las-tres-noches-en-rosario-20261219-0010.html",
-      "fecha": "2026-12-19T12:30:00-03:00",
-      "tanda": "2026-12-19-1412",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿A quién vas a ir a ver al Faro?",
-        "datoLocal": "Parque Urquiza y Anfiteatro Humberto de Nito, 29 al 31 de enero, gratis con QR que se publica más adelante.",
-        "ideaNota": "Preguntar en el Parque Urquiza qué banda rosarina no se pierden y armar un ranking."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797694185154/sites/rosario3/img/2024/02/05/festival_faro_anfi.jpg_1797588571.jpg",
-          "fuente": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/69b76f8e278c4dc75d7ae2648e968c85/adjuntos/203/imagenes/102/183/0102183625/1200x675/smart/image-2025-02-08t193446664jpg.jpg",
-          "fuente": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.ambito.com/p/30e9b73b2ece42812cc3d994b3d13ffa/adjuntos/239/imagenes/043/111/0043111059/730x0/smart/festival-faro1.jpg",
-          "fuente": "Ámbito"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "La grilla",
-          "titular": "Quiénes tocan en el Faro 2027",
-          "texto": "Encabezan **Valentino Merlo, Gauchito Club, Zoe Gotusso**, Cielo Razzo, **Virus** y Juan Ingaramo, entre muchas bandas más. La organización no detalló todavía qué toca cada noche."
-        },
-        {
-          "etiqueta": "Cuándo y dónde",
-          "titular": "29, 30 y 31 de enero, gratis",
-          "texto": "Tres escenarios: **Anfiteatro** (cupo limitado), escenario Parque y escenario Electrónica en el **Parque Urquiza**. Entrada **gratuita**: el QR de acceso se habilita próximamente."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-fito-paez-anfiteatro-hoy",
-      "cat": "noticias-am",
-      "volanta": "FITO EN CASA",
-      "titulo": "Fito Páez toca hoy en el Anfiteatro: entradas agotadas",
-      "resumen": "Fito Páez da esta noche a las 21 su show de clásicos en el Anfiteatro Humberto de Nito, con entradas agotadas. El del jueves se suspendió por la tormenta y pasó al martes 22.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/fito-paez-suspendio-el-show-el-anfiteatro-la-tormenta-n10298210.html",
-      "fecha": "2026-12-19T13:20:00-03:00",
-      "tanda": "2026-12-19-1315",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Vas al Anfi a ver a Fito? ¿Qué tema no puede faltar?",
-        "datoLocal": "Anfiteatro Municipal, sábado y domingo a las 21, ambas noches agotadas; quienes tenían entrada para el jueves suspendido van el martes 22.",
-        "ideaNota": "Cubrir la previa en la puerta del Anfiteatro y preguntarle a la gente qué canción esperan."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/f44add24c4c7cb1df094e72bb6c0aa7e/adjuntos/203/imagenes/103/505/0103505820/1200x675/smart/image-2026-11-01t182714447.jpg",
-          "fuente": "La Capital",
-          "credito": "Guido Adler"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/28f228e89d06cb2d236b4e0ee11db168/adjuntos/203/imagenes/103/445/0103445424/1200x675/smart/image-2026-10-04t104256669.jpg",
-          "fuente": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/5901d3b3-c622-49b0-ab36-3b6fca934cf8.jpg?width=1200&height=740",
-          "fuente": "Cadena 3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Esta noche",
-          "titular": "Fito, de vuelta en el Anfiteatro",
-          "texto": "El rosarino toca hoy a las **21** en el **Anfiteatro Humberto de Nito** un repertorio de clásicos, con 11 y 6 y Mariposa Tecknicolor anunciados. Las entradas están **agotadas**."
-        },
-        {
-          "etiqueta": "Ojo",
-          "titular": "El show del jueves pasó al martes 22",
-          "texto": "La primera fecha se **suspendió por alerta amarilla** y actividad eléctrica y se reprogramó para el **martes 22**. El domingo 20 hay otra función, también agotada."
         }
       ]
     }
