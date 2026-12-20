@@ -1,7 +1,113 @@
 {
-  "actualizado": "2026-12-20T09:25:00-03:00",
-  "tanda": "2026-12-20-0912",
+  "actualizado": "2026-12-20T10:12:00-03:00",
+  "tanda": "2026-12-20-1012",
   "items": [
+    {
+      "id": "2026-12-20-navidad-cerdo-rosario",
+      "cat": "noticias",
+      "volanta": "FIESTAS",
+      "titulo": "El cerdo gana la mesa navideña: el kilo sale menos de la mitad que la vaca",
+      "resumen": "Con la pulpa de cerdo a unos $10 mil el kilo contra $23 mil o $24 mil del vacuno, los carniceros rosarinos ven que cada vez más familias lo eligen para las fiestas.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/navidad-mas-cerdo-el-bolsillo-cambia-la-mesa-las-fiestas-rosario-n10297885.html",
+      "fecha": "2026-12-20T06:25:00-03:00",
+      "tanda": "2026-12-20-1012",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué va a haber en tu mesa esta Navidad? Contanos",
+        "datoLocal": "En Rosario el cerdo ya es el 20% de la carne que se consume (era 6% en 2005), según la Sociedad de Carniceros; el vacuno y el pollo rondan el 40% cada uno.",
+        "ideaNota": "Recorrer carnicerías de barrio y armar la comparación de precios para la cena del 24"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/644a23ad21d0d670ef8f0e4f056046c2/adjuntos/203/imagenes/103/595/0103595651/1200x675/smart/80432761.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-navidad-cerdo-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: vika-imperia550 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cuánto cuesta cada corte",
+      "carrusel": [
+        {
+          "etiqueta": "Los precios",
+          "titular": "Cerdo vs. vaca en la carnicería",
+          "texto": "La pulpa de cerdo ronda los **$10 mil el kilo**, mientras el vacuno anda entre **$23 mil y $24 mil**. El pollo entero, cerca de **$5.550**."
+        },
+        {
+          "etiqueta": "El cambio",
+          "titular": "De 6% a 20% en dos décadas",
+          "texto": "Según la **Sociedad de Carniceros de Rosario**, el cerdo pasó del **6% al 20%** del consumo de carnes en la ciudad. Los mismos cortes que iban al horno con vaca hoy se usan con cerdo."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-desocupacion-gran-rosario",
+      "cat": "noticias",
+      "volanta": "EMPLEO",
+      "titulo": "El desempleo trepó al 9,9% en el Gran Rosario: cuarto peor del país",
+      "resumen": "Según el INDEC, en el tercer trimestre hubo 71 mil desocupados en el aglomerado, 7 mil más, y se perdieron 14 mil puestos. La subocupación saltó al 12,9%.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/economia/las-ciudades-la-region-pampeana-encabezan-el-ranking-desocupacion-n10298565.html",
+      "fecha": "2026-12-19T19:37:00-03:00",
+      "tanda": "2026-12-20-1012",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te costó conseguir trabajo este año? Contanos tu experiencia",
+        "datoLocal": "El Gran Rosario (9,9%) quedó muy por encima de la ciudad de Santa Fe (4,5%) y de la media nacional (8,3%); solo lo superan Santa Rosa-Toay, Gran Córdoba y el Conurbano.",
+        "ideaNota": "Hablar con una consultora de empleo rosarina y con gente que busca trabajo en el centro"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/49ec4727fcbb12f1af3eceaaf0a6bd82/adjuntos/203/imagenes/024/528/0024528421/1200x675/smart/desocupacion.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital (archivo)",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/busqueda-laboral-curriculum-trabajo5.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-desocupacion-gran-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: kalhh / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé el ranking de ciudades",
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "71 mil rosarinos sin trabajo",
+          "texto": "La desocupación llegó al **9,9%** en el tercer trimestre. Hay **7 mil desocupados más** y se perdieron **14 mil puestos**, según la EPH del INDEC."
+        },
+        {
+          "etiqueta": "El ranking",
+          "titular": "Solo tres aglomerados están peor",
+          "texto": "Encabeza **Santa Rosa-Toay (13,1%)**, sigue **Gran Córdoba (10,9%)** y el **Conurbano (10,2%)**. La media nacional quedó en **8,3%** y la ciudad de Santa Fe, en 4,5%."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-sampaoli-demanda-lequipe",
       "cat": "deporte",
@@ -1189,91 +1295,6 @@
       ]
     },
     {
-      "id": "2026-12-19-river-belgrano-trofeo-campeones",
-      "cat": "deporte",
-      "volanta": "FINAL",
-      "titulo": "River y Belgrano juegan hoy la final del Trofeo de Campeones",
-      "resumen": "Se enfrentan a las 19.30 en el Kempes de Córdoba, con arbitraje de Sebastián Zunino. River, con el ex-Newell's Leonardo Ponzio como DT, va por otro título.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/deportes/futbol/a-que-hora-es-el-partido-de-river-vs-belgrano-hoy-nid19122026/",
-      "fecha": "2026-12-19T09:00:00-03:00",
-      "tanda": "2026-12-19-1512",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Quién se queda con el Trofeo de Campeones: River o Belgrano?",
-        "datoLocal": "El DT de River es Leonardo Ponzio, surgido en Newell's. Se ve a las 19.30 por ESPN Premium y TNT Sports (Pack Fútbol).",
-        "ideaNota": "Ver el partido en un bar de Rosario y sumar la mirada de hinchas leprosos sobre Ponzio como técnico."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Leo_Ponzio_2016.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Agencia de Noticias ANDES / CC BY-SA 2.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Argentina_national_football_team_-_2_-_2022_%28%C3%81ngel_Correa%29.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Argentina.gob.ar / CC BY 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Emelec_0_River_1_%28Leonardo_Ponzio%29.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Agencia ANDES / CC BY-SA 2.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/8e035af5f002336fb4cf154811bfbb2d/adjuntos/203/imagenes/103/169/0103169865/1200x675/smart/belgrano-river-1.jpg",
-          "fuente": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760499_1296x729_16%2D9.png",
-          "fuente": "ESPN",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://a.espncdn.com/combiner/i?img=/photo/2026/1218/r1761517_800x800_1-1.jpg",
-          "fuente": "ESPN",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/08cfa8059bd6aadec7455ccd7cdf97ba/adjuntos/203/imagenes/103/172/0103172771/fotos.jpg?2026-05-24-15-45-00",
-          "fuente": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        }
-      ],
-      "carruselBajada": "Horario, TV y el historial del cruce",
-      "carrusel": [
-        {
-          "etiqueta": "Hoy",
-          "titular": "Final en el Kempes a las 19.30",
-          "texto": "River y Belgrano definen el **Trofeo de Campeones** en Córdoba. Arbitra **Sebastián Zunino** y lo pasan **ESPN Premium y TNT Sports**."
-        },
-        {
-          "etiqueta": "Historial",
-          "titular": "River domina, pero Belgrano sabe ganarle",
-          "texto": "En **43 partidos**, River ganó 27, Belgrano 9 y hubo 7 empates. El último cruce, en octubre, fue **3 a 0 para River**. En el banco, el ex-Newell's **Ponzio**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-19-federico-coria-retiro",
       "cat": "deporte",
       "volanta": "TENIS",
@@ -1416,43 +1437,6 @@
       ]
     },
     {
-      "id": "2026-12-19-todo-el-centro-es-navidad",
-      "cat": "ahora",
-      "volanta": "HOY",
-      "titulo": "Todo el Centro es Navidad: bicis gratis y estacionamiento libre",
-      "resumen": "Este sábado de 10 a 20 el centro rosarino tiene ferias, descuentos y Papá Noel. Mi Bici Tu Bici es gratis y el medido no se cobra a la mañana.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/sociedad/hoy-habra-bicicletas-gratuitas-y-estacionamiento-libre-en-el-centro-rosarino_623247",
-      "fecha": "2026-12-19T08:32:00-03:00",
-      "tanda": "2026-12-19-1212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Vas a aprovechar para hacer las compras de Navidad en el centro?",
-        "datoLocal": "Peatonales Córdoba y San Martín, San Luis, galerías y Paseo del Siglo. Medido gratis de 9 a 12 entre Oroño, Tucumán, Mendoza y Buenos Aires.",
-        "ideaNota": "Recorrer la peatonal al mediodía y preguntar a comerciantes cómo vienen las ventas de fin de año."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/3a1010fb-e16b-4c08-82e5-fe9fef9d6b43.jpg?width=1200&height=740",
-          "fuente": "Cadena 3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Hoy",
-          "titular": "El centro se viste de Navidad",
-          "texto": "Ferias, descuentos y actividades para chicos de **10 a 20** en peatonales, calle San Luis, galerías y Paseo del Siglo. Papá Noel en **Córdoba y Corrientes** de 10 a 12."
-        },
-        {
-          "etiqueta": "Beneficios",
-          "titular": "Bici gratis y medido libre",
-          "texto": "Mi Bici Tu Bici es **gratis de 9 a 21**. El estacionamiento medido no se cobra de **9 a 12** en el área de Oroño, Tucumán, Mendoza y Buenos Aires."
-        }
-      ]
-    },
-    {
       "id": "2026-12-19-aduana-electronica-centro",
       "cat": "noticias",
       "volanta": "OPERATIVO",
@@ -1534,48 +1518,6 @@
           "etiqueta": "Lo que falta saber",
           "titular": "La moto terminó incendiada",
           "texto": "La Kawasaki quedó **destruida por el fuego** y los bomberos lo apagaron. **No está confirmado** si perdió el control solo o si participó otro vehículo."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-empalme-graneros-detenido-nena",
-      "cat": "noticias",
-      "volanta": "EMPALME GRANEROS",
-      "titulo": "Detienen a un hombre por el balazo a una nena de 7 en Empalme",
-      "resumen": "Casi un año después del ataque en Génova y Cabal, la PDI detuvo a un hombre de 42 años en silla de ruedas acusado de participar. Será imputado en los próximos días.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/policiales/un-hombre-en-silla-de-ruedas-detenido-casi-un-ano-despues-del-balazo-a-una-nena-en-empalme-graneros-20261219-0005.html",
-      "fecha": "2026-12-19T10:00:00-03:00",
-      "tanda": "2026-12-19-1212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo se vive hoy en Empalme Graneros, a un año de aquel ataque?",
-        "datoLocal": "El balazo fue en Génova y Cabal, en barrio Empalme Graneros (noroeste); la detención fue en Ottone al 900 bis.",
-        "ideaNota": "Volver al barrio a un año del ataque y hablar con vecinos sobre la seguridad en la zona."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797687582459/sites/rosario3/img/2026/12/19/detenido_ottone_900_bis.jpg_1070541448.jpg",
-          "fuente": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797687418614/sites/rosario3/img/2025/12/30/balacera_nena_empalme.jpg_674994428.jpg",
-          "fuente": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Cayó otro acusado por el ataque",
-          "texto": "La PDI detuvo a un hombre de **42 años** que usa silla de ruedas, acusado de partícipe del balazo que recibió una nena de **7 años** en diciembre de 2025 en Génova y Cabal."
-        },
-        {
-          "etiqueta": "La causa",
-          "titular": "Ya hay cuatro detenidos",
-          "texto": "Antes habían caído un chico de **17 años**, señalado como coautor, y una pareja acusada de esconder la pistola. En el allanamiento secuestraron **un revólver** y balanzas."
         }
       ]
     },
