@@ -1,7 +1,69 @@
 {
-  "actualizado": "2026-12-19T23:12:00-03:00",
-  "tanda": "2026-12-19-2312",
+  "actualizado": "2026-12-20T00:12:00-03:00",
+  "tanda": "2026-12-20-0012",
   "items": [
+    {
+      "id": "2026-12-20-pablo-vi-campeon-ivancich",
+      "cat": "deporte",
+      "volanta": "ROSARINA",
+      "titulo": "Pablo VI levantó por primera vez la Copa Ivancich: 5-3 por penales",
+      "resumen": "Pablo VI y Provincial empataron 1 a 1 en la final del torneo Hermenegildo Ivancich de la Asociación Rosarina, y el Papal se quedó con la copa en los penales. Es su primer título en este torneo, que volvió después de ocho años.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/rosarina-futbol-pablo-vi-grito-campeon-primera-vez-el-torneo-hermenegildo-ivancich-n10298586.html",
+      "fecha": "2026-12-19T21:33:00-03:00",
+      "tanda": "2026-12-20-0012",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Sos de Pablo VI o de Provincial? Contanos cómo viviste la final",
+        "datoLocal": "Fútbol de la Rosarina: el Papal le ganó a Provincial en la final de un torneo que no se jugaba desde hacía ocho años.",
+        "ideaNota": "Ir al club Pablo VI a charlar con el capitán Claudio Escobar y los hinchas sobre el primer título en el Ivancich."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/0f45178f84b166bf9c5b4ee10bac0c5e/adjuntos/203/imagenes/103/602/0103602776/642x0/smart/papales-2026.jpg",
+          "fuente": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/caf2f5142f384efe56b807c358ee9c45/adjuntos/203/imagenes/103/602/0103602774/1200x675/smart/image-2026-12-19t215257498.png",
+          "fuente": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://elmonterizo.com/storage/articles/260456.webp",
+          "fuente": "El Monterizo",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-pablo-vi-campeon-ivancich-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: AllgyerDaniel / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo se definió la final",
+      "carrusel": [
+        {
+          "etiqueta": "La final",
+          "titular": "Empate agónico y a los penales",
+          "texto": "**Nahuel Fernández** puso arriba a Pablo VI antes del descanso. Provincial lo igualó con un penal de **Valentino Carelli** en el tercer minuto de descuento. Pablo VI terminó con diez por la roja a Luciano Bargas."
+        },
+        {
+          "etiqueta": "La definición",
+          "titular": "Monzón atajó y Escobar la cerró",
+          "texto": "El arquero **Lucas Monzón** tapó un remate y el capitán **Claudio Escobar** metió el penal del **5 a 3**. Primer título del Papal en el Ivancich, que volvió tras ocho años."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-tini-de-paul-se-casaron",
       "cat": "noticias-am",
@@ -1045,44 +1107,6 @@
           "etiqueta": "Quiénes estuvieron",
           "titular": "Familia, Susana y mucha música",
           "texto": "Juana Viale, Marcela Tinayre y Nacho Viale, más **Susana Giménez**, Marley y Catherine Fulop. Cantaron **Elena Roger** y **Abel Pintos**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-vuelve-bar-berlin",
-      "cat": "noticias-am",
-      "volanta": "NOCHE ROSARINA",
-      "titulo": "Vuelve Berlín: el Concejo habilitó al histórico bar de la cortada",
-      "resumen": "El Concejo aprobó una excepción para que el edificio de Pasaje Simeoni 1160 vuelva a tener baile. Todavía no hay fecha de reapertura.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/vuelve-berlin-el-concejo-aprobo-una-excepcion-para-que-el-historico-bar-vuelva-a-funcionar-en-la-cortada-20261218-0046.html",
-      "fecha": "2026-12-19T00:00:00-03:00",
-      "tanda": "2026-12-19-1212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué noche en Berlín te acordás? Contanos tu historia",
-        "datoLocal": "Pasaje Simeoni 1160, en pleno centro. Funcionó 26 años y cerró definitivamente en 2022.",
-        "ideaNota": "Juntar fotos y anécdotas de habitués de Berlín para una nota de memoria de la noche rosarina."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797616598858/sites/rosario3/img/2026/12/18/09062022-img_9758_1_version1797616597810.jpg_1756841869.jpg",
-          "fuente": "Rosario3",
-          "credito": "Alan Monzón / Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Excepción para volver a bailar",
-          "texto": "El Concejo autorizó una excepción a la distancia mínima con el **PAMI I** (a 42 metros) para que el edificio tenga **licencia de baile**. Exige un informe de aislamiento acústico."
-        },
-        {
-          "etiqueta": "El proyecto",
-          "titular": "Café, bar con baile y oficinas",
-          "texto": "Habría un café en planta baja, bar con baile en el ex Berlín y el **sótano**, y oficinas arriba. Funcionó **26 años**. **Todavía no hay fecha** de reapertura."
         }
       ]
     },
