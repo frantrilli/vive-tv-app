@@ -1,7 +1,121 @@
 {
-  "actualizado": "2026-12-20T08:12:00-03:00",
-  "tanda": "2026-12-20-0812",
+  "actualizado": "2026-12-20T09:25:00-03:00",
+  "tanda": "2026-12-20-0912",
   "items": [
+    {
+      "id": "2026-12-20-sampaoli-demanda-lequipe",
+      "cat": "deporte",
+      "volanta": "SAMPAOLI",
+      "titulo": "Sampaoli va a la Justicia contra L'Equipe por la nota de la marihuana",
+      "resumen": "El DT de Casilda negó la versión del diario francés, que lo vinculó con el consumo junto al presidente del Olympique de Marsella, y anunció acciones legales.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/jorge-sampaoli-demandara-al-prestigioso-diario-frances-lequipe-publicar-que-fumaba-marihuana-n10298547.html",
+      "fecha": "2026-12-19T17:08:00-03:00",
+      "tanda": "2026-12-20-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Hace bien en ir a la Justicia? Opiná",
+        "datoLocal": "Sampaoli es de Casilda, sur santafesino, y tiene un largo historial con el fútbol rosarino",
+        "ideaNota": "Hablar con un abogado rosarino sobre qué puede pasar con una demanda a un medio extranjero"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/29df77d54ff09c34cfe6e8d26a30abd4/adjuntos/203/imagenes/029/643/0029643627/1200x675/smart/sampaolijpg.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/f2/03/f2038e9176f408a0814c291f796ffaf074e7a8e3.jpg",
+          "fuente": "El Gráfico",
+          "credito": "AFP",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/12b7b40c19ec4efa1a154d094815d106/adjuntos/203/imagenes/101/039/0101039654/2023-09-28-sampaolijpg.jpg?2023-09-28-22-14-36",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-sampaoli-lequipe-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: 652234 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué dijo el DT",
+      "carrusel": [
+        {
+          "etiqueta": "La acusación",
+          "titular": "Lo que publicó el diario",
+          "texto": "Según L'Equipe, Sampaoli fumaba **marihuana** en Marsella con **Pablo Longoria**, cuando dirigía al Olympique. La nota no fue confirmada por otras fuentes."
+        },
+        {
+          "etiqueta": "La respuesta",
+          "titular": "\"No es mi caso\"",
+          "texto": "El entrenador dijo que es **falso**, que nadie lo consultó y que ya instruyó a sus **abogados** para demandar al diario."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-almiron-central-espera",
+      "cat": "deporte",
+      "volanta": "CENTRAL",
+      "titulo": "Central sigue esperando a Almirón: la respuesta, entre hoy y mañana",
+      "resumen": "El técnico pidió unos días para decidir si renueva. El club necesita definir el DT antes de arrancar la pretemporada.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/suspenso-gigante-almiron-dilato-demasiado-la-respuesta-y-central-necesita-rapido-un-dt-n10298581.html",
+      "fecha": "2026-12-20T06:10:00-03:00",
+      "tanda": "2026-12-20-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tiene que seguir Almirón en Central? Votá",
+        "datoLocal": "La definición impacta en la pretemporada canalla, que todavía no tiene fecha confirmada",
+        "ideaNota": "Preguntar en Arroyito qué opinan los hinchas sobre la continuidad del DT"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/f6d92ea06a8fe44aaf969ab4b75f02cc/adjuntos/203/imagenes/103/602/0103602693/rcccc.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-almiron-central-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: KEREM_TASER / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué opciones tiene el club",
+      "carrusel": [
+        {
+          "etiqueta": "La espera",
+          "titular": "Domingo o lunes",
+          "texto": "La decisión de **Almirón** se conocería **hoy o el lunes** a más tardar. Central puede renovarle o salir a buscar otro entrenador."
+        },
+        {
+          "etiqueta": "Un dato",
+          "titular": "Una puerta que se cerró",
+          "texto": "Según la nota, **Tigres** de México ya cerró a **Tiago Nunes**, así que esa opción quedó descartada para Almirón."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-paro-cgt-lunes-rosario",
       "cat": "ahora",
