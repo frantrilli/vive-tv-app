@@ -1,7 +1,186 @@
 {
-  "actualizado": "2026-12-20T14:12:00-03:00",
-  "tanda": "2026-12-20-1412",
+  "actualizado": "2026-12-20T15:12:00-03:00",
+  "tanda": "2026-12-20-1512",
   "items": [
+    {
+      "id": "2026-12-20-fiesta-electronica-drogas",
+      "cat": "noticias",
+      "volanta": "OPERATIVO",
+      "titulo": "Fiesta electrónica en la costanera: tres detenidos con drogas",
+      "resumen": "La PDI hizo dos procedimientos el sábado a la noche en Playa de la Música, en avenida Frondizi al 100. Secuestraron cocaína, pastillas de MDMA, celulares y plata; quedaron detenidas tres personas.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/secuestraron-cocaina-y-extasis-durante-controles-policiales-en-una-fiesta-electronica-en-rosario-tres-detenidos-20261220-0010.html",
+      "fecha": "2026-12-20T11:00:00-03:00",
+      "tanda": "2026-12-20-1512",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Alcanzan los controles en la puerta de las fiestas? Te leemos",
+        "datoLocal": "Pasó en el predio Playa de la Música (Av. Frondizi al 100, camping de los municipales). Una pareja quedó en la comisaría 10ª; él es de Marcos Juárez y ella vive en Rosario.",
+        "ideaNota": "Hablar con organizadores de fiestas de verano sobre los controles y la prevención para la temporada"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797778333990/sites/rosario3/img/2026/12/20/0.jpg_1825222445.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/export/sites/rosario3/img/2026/12/20/golosinas.jpg_65838805.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-fiesta-electronica-drogas-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué secuestraron y a quiénes",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Dos procedimientos en plena fiesta",
+          "texto": "La PDI controló el evento del sábado en **Playa de la Música** y en el primer operativo halló **22 gramos de cocaína** en 20 envoltorios y **20 pastillas de MDMA**, más tres celulares y $36.600."
+        },
+        {
+          "etiqueta": "Detenidos",
+          "titular": "Una pareja y una joven de 29",
+          "texto": "Cayeron un hombre de **37 años** de Marcos Juárez, una mujer de **34** de Rosario y otra de **29**. Todo quedó en manos de la Fiscalía; la nota no detalla los cargos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-paro-cgt-que-funciona",
+      "cat": "ahora",
+      "volanta": "PARO CGT",
+      "titulo": "Paro de la CGT mañana: de 10 a 14, sin vuelos y con colectivos",
+      "resumen": "La medida de cuatro horas del lunes deja sin vuelos esa franja y con guardias mínimas en hospitales. UTA y La Fraternidad avisaron que colectivos y trenes funcionan normal.",
+      "fuente": "El Ciudadano",
+      "url": "https://elciudadanoweb.com/paro-de-la-cgt-que-servicios-y-actividades-estaran-afectados-este-21-de-diciembre/",
+      "fecha": "2026-12-20T12:06:00-03:00",
+      "tanda": "2026-12-20-1512",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Mañana trabajás o te para el paro? Contanos",
+        "datoLocal": "Los colectivos andarían normal según UTA; en Rosario los bancos cierran la atención al público en las últimas horas. La nota no detalla cómo sigue la recolección en la ciudad.",
+        "ideaNota": "Recorrer el centro y el aeropuerto de Fisherton durante el paro y contar qué funciona"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.c5n.com/p/4075484abf0efdc8e790f409548c12f8/adjuntos/326/imagenes/000/369/0000369535/1200x675/smart/paro-cgt-febrero-2026.jpeg",
+          "fuente": "C5N",
+          "credito": "C5N",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/paro-2.webp",
+          "fuente": "El Ciudadano",
+          "credito": "El Ciudadano",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/632569_landscape.jpg",
+          "fuente": "iProfesional",
+          "credito": "iProfesional",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-paro-cgt-que-funciona-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: JESHOOTS-com / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué funciona y qué no",
+      "carrusel": [
+        {
+          "etiqueta": "Lo que para",
+          "titular": "Vuelos frenados y salud con guardias",
+          "texto": "Entre las **10 y las 14** no habrá vuelos por la adhesión de APLA y Aeronavegantes. Sanidad se suma: los hospitales atienden solo con **guardias mínimas**."
+        },
+        {
+          "etiqueta": "Lo que anda",
+          "titular": "Colectivos y trenes, en marcha",
+          "texto": "UTA y La Fraternidad dijeron que el servicio va **con normalidad**. Los bancarios cortan la atención en las **últimas cuatro horas** y ATE hace aparte un paro de 24 horas."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-congreso-martes-presupuesto",
+      "cat": "noticias",
+      "volanta": "CONGRESO",
+      "titulo": "Martes clave en el Congreso: Presupuesto 2027 y acuerdo con EE.UU.",
+      "resumen": "Diputados vuelve a tratar el Presupuesto y el Súper RIGI con los cambios del Senado. La Cámara alta retoma el acuerdo comercial con Estados Unidos, que la semana pasada no tuvo consenso.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/politica/diputados-y-el-senado-sesionan-este-martes-con-el-presupuesto-2027-y-el-acuerdo-con-estados-unidos-en-agenda-20261220-0005.html",
+      "fecha": "2026-12-20T10:00:00-03:00",
+      "tanda": "2026-12-20-1512",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué le pedirías al Presupuesto 2027? Te leemos",
+        "datoLocal": "El Presupuesto define 9,3 billones para universidades, con lo que se pagan sueldos en casas como la UNR. También entra la ley de ludopatía contra sitios de apuestas ilegales.",
+        "ideaNota": "Consultar a docentes y no docentes de la UNR qué esperan del financiamiento universitario"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.a24.com/p/fee6b01fd49854d88fd0ce7cdac42e93/adjuntos/296/imagenes/009/865/0009865082/1200x675/smart/senado-sesion-presupuesto-super-rigi-y-hojarasca.jpg",
+          "fuente": "A24",
+          "credito": "A24",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797772675678/sites/rosario3/img/2026/12/20/congreso.jpg_1825222445.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-congreso-martes-presupuesto-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: MarreKrisu / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué se vota y a qué hora",
+      "carrusel": [
+        {
+          "etiqueta": "Diputados",
+          "titular": "A las 15, Presupuesto y Súper RIGI",
+          "texto": "Para universidades habría **9,3 billones de pesos**, 90% para sueldos. El Súper RIGI sube la multa por no comprar insumos nacionales del 3% al **100%**. También va **Ludopatía II**."
+        },
+        {
+          "etiqueta": "Senado",
+          "titular": "Al mediodía, el acuerdo con EE.UU.",
+          "texto": "Desde las **12** vuelve el ARTI, el acuerdo de comercio con Estados Unidos. Gobernadores pidieron más tiempo y el radical **Eduardo Vischi** propuso tratarlo separado del resto."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-crimen-zona-sur",
       "cat": "noticias",
@@ -954,128 +1133,6 @@
       ]
     },
     {
-      "id": "2026-12-20-paro-cgt-lunes-rosario",
-      "cat": "ahora",
-      "volanta": "PARO CGT",
-      "titulo": "Lunes con paro de 4 horas: bancos cerrados de 11.15 a 13.15",
-      "resumen": "La CGT para mañana con asambleas, en general de 10 a 14. En Rosario los bancos no atienden al público en ese tramo y lo de los colectivos sigue sin confirmarse.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/el-paro-de-la-cgt-afectara-a-los-bancos-como-atenderan-el-lunes-en-rosario-20261217-0039.html",
-      "fecha": "2026-12-17T12:00:00-03:00",
-      "tanda": "2026-12-20-0812",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tenés que ir al banco el lunes? Contanos cómo te organizás",
-        "datoLocal": "Los bancos de Rosario cortan la atención entre las 11.15 y las 13.15; la adhesión de los choferes de colectivos no estaba confirmada.",
-        "ideaNota": "Recorrer bancos del centro el lunes a media mañana y chequear paradas de colectivos durante el paro"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797524480169/sites/rosario3/img/2022/04/27/la_bancaria_x1x.jpg_566798719.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3 (archivo)",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/91edbd06adca2e92e86b9ccc18d72e2a/adjuntos/203/imagenes/102/367/0102367665/1200x675/smart/colectivos-transporte-rosariojpg.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital / Héctor Rio",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.c5n.com/p/4075484abf0efdc8e790f409548c12f8/adjuntos/326/imagenes/000/369/0000369535/1200x675/smart/paro-cgt-febrero-2026.jpeg",
-          "fuente": "C5N",
-          "credito": "C5N",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-paro-cgt-lunes-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Peggy_Marco / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué funciona y qué no",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "La CGT frena 4 horas este lunes 21",
-          "texto": "Es un cese con **asambleas en los lugares de trabajo** y sin marcha. La franja sugerida es **de 10 a 14**, aunque cada gremio define su horario. ATE suma un **paro de 24 horas**."
-        },
-        {
-          "etiqueta": "En Rosario",
-          "titular": "Bancos sin atención y colectivos en duda",
-          "texto": "La Bancaria corta la atención al público **de 11.15 a 13.15**. Cajeros y home banking andan. La UTA no adhiere a nivel nacional y la postura de los **choferes rosarinos no estaba confirmada**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-vuelos-rosario-paro-anac",
-      "cat": "noticias",
-      "volanta": "FISHERTON",
-      "titulo": "Paro en la ANAC: el aeropuerto de Rosario sigue volando en las fiestas",
-      "resumen": "La Provincia aseguró que Fisherton no se frena por la huelga de la ANAC porque esas tareas las cubre personal provincial. Igual ya se cayeron seis vuelos a Aeroparque y Ezeiza.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/rosario-sostendra-los-vuelos-las-fiestas-fin-ano-el-paro-aeropuertos-n10298479.html",
-      "fecha": "2026-12-19T11:16:00-03:00",
-      "tanda": "2026-12-20-0812",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Viajás en avión estas fiestas? Contanos si te cambiaron el vuelo",
-        "datoLocal": "Quien vuele desde Fisherton a Buenos Aires tiene que revisar su reserva: se suspendieron seis vuelos, casi todos de Aerolíneas Argentinas.",
-        "ideaNota": "Ir al Aeropuerto Islas Malvinas y hablar con pasajeros que viajan por las fiestas"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/ff47b048e4f00f6f5a981ce9818c1362/adjuntos/203/imagenes/103/466/0103466357/1200x675/smart/a7117d82-0f74-4df4-acfa-dc4a095d975a.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://viapais.com.ar/resizer/v2/QTIHZVL3VFBDJHHZN2W2VZXILU.jpg",
-          "fuente": "Vía País",
-          "credito": "Vía País (archivo)",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-vuelos-rosario-paro-anac-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: wal_172619 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué vuelos se cayeron",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Fisherton esquiva la huelga de la ANAC",
-          "texto": "La Provincia dice que el aeropuerto rosarino **no se ve afectado** porque las tareas de la ANAC las hace **personal provincial**. El paro, según la nota, va **hasta el 31 de diciembre**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Seis vuelos menos y protesta en Aeroparque",
-          "texto": "Igual se suspendieron **seis vuelos** desde Rosario a Aeroparque y Ezeiza. ATE prevé frenar **unos cien vuelos** en el país entre el **22 y el 31** y protestar el lunes en Aeroparque."
-        }
-      ]
-    },
-    {
       "id": "2026-12-20-detenido-ataque-pj",
       "cat": "noticias",
       "volanta": "ROSARIO",
@@ -1663,153 +1720,6 @@
       ]
     },
     {
-      "id": "2026-12-19-capi-vuelve-a-la-venta",
-      "cat": "viral",
-      "volanta": "VUELVE CAPI",
-      "titulo": "Capi vuelve a las góndolas: el peluche furor cuesta $25.000",
-      "resumen": "El muñeco del carpincho de los Juegos Suramericanos, que se agotó durante la competencia, volvió a venderse en Rosario al mismo precio de entonces.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/capi-la-mascota-furor-de-los-juegos-suramericanos-vuelve-a-estar-a-la-venta-cuanto-cuesta-y-donde-conseguirla-20261219-0017.html",
-      "fecha": "2026-12-19T14:07:00-03:00",
-      "tanda": "2026-12-19-1712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te quedaste sin tu Capi en los Juegos? Contanos si vas a ir a buscarlo",
-        "datoLocal": "Se consigue en el Museo del Deporte de Rosario o en la tienda online oficial (tienda.santafe2026.ar), a $25.000",
-        "ideaNota": "Ir al Museo del Deporte y hablar con quienes hacen fila para llevarse el peluche antes de Navidad"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797700027509/sites/rosario3/img/2026/12/19/img_3850_version1797700026895.jpg_1789015294.jpg",
-          "fuente": "Rosario3",
-          "credito": "Alan Monzón / Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797699847580/sites/rosario3/img/2026/12/19/dsc09845_version1797699846743.jpg_674994428.jpg",
-          "fuente": "Rosario3",
-          "credito": "Alan Monzón / Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/3ad9f77f-47a2-4f9c-8e4e-6f2e96a656c1.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Enterate dónde conseguirlo",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "El carpincho más buscado, otra vez a la venta",
-          "texto": "Durante los Suramericanos la demanda superó lo previsto y el stock **se agotó**. Desde este **19 de diciembre** se puede volver a comprar, al mismo precio de **$25.000**."
-        },
-        {
-          "etiqueta": "Dónde",
-          "titular": "Museo del Deporte o tienda online",
-          "texto": "Se vende en el **Museo del Deporte** de Rosario y en la tienda virtual **tienda.santafe2026.ar**. Además, el museo prepara **una habitación dedicada a Capi**, todavía sin fecha."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-presa-luduena",
-      "cat": "noticias",
-      "volanta": "OBRAS",
-      "titulo": "Ponen a punto la presa del Ludueña: $750 millones contra crecidas",
-      "resumen": "La Provincia adjudicó el reacondicionamiento de la presa retardadora del arroyo Ludueña, que protege a siete localidades, entre ellas Rosario y Funes. La obra dura un año.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/avanza-el-reacondicionamiento-de-la-presa-del-arroyo-luduena-que-protege-de-crecidas-a-siete-localidades-de-la-region-20261219-0016.html",
-      "fecha": "2026-12-19T13:36:00-03:00",
-      "tanda": "2026-12-19-1712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Vivís cerca del Ludueña? ¿Te preocupan las crecidas con El Niño?",
-        "datoLocal": "Protege de crecidas a Rosario, Funes, Pérez, Ibarlucea, Zavalla, Pujato y Soldini, en una cuenca de 760 km²",
-        "ideaNota": "Recorrer la presa y hablar con vecinos de la zona oeste que sufrieron inundaciones del Ludueña"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797698187989/sites/rosario3/img/2026/12/19/presa_arroyo_luduexa.jpg_506286608.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797698168480/sites/rosario3/img/2026/12/19/presa_arroyo_ludue-a_-1-.jpg_674994428.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        }
-      ],
-      "carruselBajada": "Conocé qué incluye la obra",
-      "carrusel": [
-        {
-          "etiqueta": "La obra",
-          "titular": "Un año de trabajo y $750 millones",
-          "texto": "La Provincia adjudicó a **Ingeniería y Servicios Delgado S.A.** el arreglo de la presa: sacar sedimentos, gaviones, puentes, taludes y **9 pozos** para monitorear napas. Plazo: **12 meses**."
-        },
-        {
-          "etiqueta": "A quién protege",
-          "titular": "Siete localidades de la región",
-          "texto": "El terraplén de **6,5 km** frena las crecidas de una cuenca de **760 km²** y cuida a **Rosario, Funes, Pérez, Ibarlucea, Zavalla, Pujato y Soldini**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-municipio-alimentos-navidad",
-      "cat": "noticias",
-      "volanta": "ROSARIO",
-      "titulo": "La Muni da comida a 200 mil rosarinos y la demanda subió 17%",
-      "resumen": "El secretario de Desarrollo Humano, Nicolás Gianelloni, contó cuánta gente recibe ayuda alimentaria y adelantó un operativo con la Provincia para Navidad. Además sigue la colecta de juguetes Rosario Cuida.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/el-municipio-asiste-con-alimentos-a-200-mil-personas-en-rosario-y-prepara-un-operativo-especial-por-navidad-20261219-0004.html",
-      "fecha": "2026-12-19T10:21:00-03:00",
-      "tanda": "2026-12-19-1712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Vas a donar un juguete esta Navidad? Contanos dónde lo llevás",
-        "datoLocal": "Los juguetes para Rosario Cuida se reciben hasta el 23 de diciembre en los seis distritos y en la Casa de las Infancias (Mitre y San Lorenzo)",
-        "ideaNota": "Ir a un centro de distrito a ver cómo llegan las donaciones y hablar con voluntarios de la colecta"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797686518283/sites/rosario3/img/2026/12/19/nicolasgianelloni_1766755693_3796144357074892532_1632803163_version1797686517620.jpg_2032239209.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        }
-      ],
-      "carruselBajada": "Mirá los números y cómo ayudar",
-      "carrusel": [
-        {
-          "etiqueta": "Los números",
-          "titular": "Más gente pidiendo un plato de comida",
-          "texto": "Unas **200 mil personas** reciben alimentos de los centros municipales y el pedido de ayuda creció **17%** contra fines de 2025. El Indec cuenta **271 mil** con problemas de empleo en el Gran Rosario."
-        },
-        {
-          "etiqueta": "Cómo ayudar",
-          "titular": "Colecta de juguetes hasta el 23",
-          "texto": "La 3ª edición de **Rosario Cuida** junta juguetes, cuentos y juegos nuevos o en buen estado en los **seis distritos** y en la **Casa de las Infancias** (Mitre y San Lorenzo)."
-        }
-      ]
-    },
-    {
       "id": "2026-12-19-cayo-gazzani-los-menores",
       "cat": "alerta",
       "volanta": "NARCO",
@@ -1920,108 +1830,6 @@
           "etiqueta": "La despedida",
           "titular": "Velatorio abierto el domingo",
           "texto": "Será el **domingo 20, de 10 a 17**, en el **Automóvil Club Argentino** de Palermo, un lugar elegido por su pasión por los autos de carrera."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-boda-tini-de-paul",
-      "cat": "noticias-am",
-      "volanta": "CASAMIENTO",
-      "titulo": "Tini y De Paul se casan hoy: Messi, entre los 300 invitados",
-      "resumen": "La cantante y el volante de la Selección celebran su unión este sábado en El Dok Haras, en Exaltación de la Cruz. Habrá una ceremonia íntima y después una fiesta para unas 300 personas; los padres de Tini no estarían.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/espectaculos/el-casamiento-de-tini-y-rodrigo-de-paul-en-vivo-invitados-las-mejores-fotos-y-las-perlitas-de-la-nid19122026/",
-      "fecha": "2026-12-19T10:13:00-03:00",
-      "tanda": "2026-12-19-1512",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cuál fue el casamiento famoso que más te gustó? ¿Este lo seguís?",
-        "datoLocal": "Entre los invitados que se mencionan está Messi, rosarino, con Antonela Roccuzzo; también Paredes, Dybala y Luis Suárez.",
-        "ideaNota": "Salir a preguntar en la peatonal qué famoso les gustaría ver casarse y si siguen la boda por redes."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg/1280px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Bryan Berlin / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "The White House / Dominio público",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Rodrigo_de_Paul_-_240422_192702_%28cropped%29.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Barcex / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-19/2026-12-19-boda-tini-de-paul-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Pexels / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/llego-el-dia-se-casan-tini-stoessel-y-rodrigo-de-YH7JC6MXHVDAJG4Q6IQ7LCUIGE.png?auth=d9918b73e5611036596c428db908c1c939ed22cb3f32290dad30d0ee4bca3531&width=1200&height=675&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Instagram @tinistoessel",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.a24.com/p/e3db24a46c10e7b31c5f2d8330e51fc0/adjuntos/296/imagenes/009/865/0009865725/1200x0/smart/ig-tini-stoessel-y-rodrigo-paul-el-dia-su-boda.jpg",
-          "fuente": "A24",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.a24.com/p/25d1b625c051f4b3181366665b280fbd/adjuntos/296/imagenes/009/865/0009865726/1200x0/smart/castillo-medieval-la-boda-tini-stoessel-y-rodrigo-paul.jpg",
-          "fuente": "A24",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/lionel-messi-dira-presente-en-el-casamiento-de-IUN6N2TKKNBYLHZZ37C5UCDFRM.JPG?auth=7ddfaa1f27eb55313946cb274521b307654819de28b2a7ad566d646ebabffbbe&width=420&height=280&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Aníbal Greco / La Nación",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://uscdn.eltribunodejujuy.com/122026/1797681577068.jpg?&cw=1200&ch=630",
-          "fuente": "El Tribuno de Jujuy",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        }
-      ],
-      "carruselBajada": "Mirá quiénes van y cómo será la fiesta",
-      "carrusel": [
-        {
-          "etiqueta": "Hoy",
-          "titular": "Tini y De Paul, el casamiento del año",
-          "texto": "La celebración es en **El Dok Haras**, Exaltación de la Cruz. Primero una ceremonia reservada para unas **60 personas** y después la fiesta para **más de 300**."
-        },
-        {
-          "etiqueta": "Invitados",
-          "titular": "Messi, Paredes y Dybala, en la lista",
-          "texto": "Se espera a **Messi y Antonela**, Suárez, Paredes, Dybala y María Becerra. Lali está **en duda** por sus shows. Según trascendió, los **padres de Tini** no irán."
         }
       ]
     }
