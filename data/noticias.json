@@ -1,7 +1,121 @@
 {
-  "actualizado": "2026-12-20T15:12:00-03:00",
-  "tanda": "2026-12-20-1512",
+  "actualizado": "2026-12-20T16:12:00-03:00",
+  "tanda": "2026-12-20-1612",
   "items": [
+    {
+      "id": "2026-12-20-parana-alerta-santa-fe",
+      "cat": "alerta",
+      "volanta": "RÍO PARANÁ",
+      "titulo": "El Paraná llegó a 5,30 metros y entró en alerta en Santa Fe",
+      "resumen": "Con la crecida por El Niño, el hidrómetro del puerto santafesino marcó el nivel de alerta este domingo al mediodía. La evacuación se fija en 5,70 metros.",
+      "fuente": "Aire de Santa Fe",
+      "url": "https://www.airedesantafe.com.ar/santa-fe/fenomeno-el-nino-el-rio-parana-toco-el-nivel-alerta-el-puerto-santa-fe-n680793",
+      "fecha": "2026-12-20T13:37:00-03:00",
+      "tanda": "2026-12-20-1612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Vivís cerca del río? Contanos cómo lo ves en tu zona",
+        "datoLocal": "La medición es del puerto de Santa Fe, aguas arriba de Rosario. La nota no trae datos del río frente a Rosario.",
+        "ideaNota": "Ir a la costanera rosarina y a las islas a ver cómo está el río y hablar con pescadores y guardavidas"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/4c3cd7ecced54025e4547fd7a2f93235/adjuntos/268/imagenes/003/981/0003981041/1200x675/smart/rio-parana-zona-del-puerto-santa-fe.png",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/051d836e53b636aeaf6adc3d6519cbdd/adjuntos/268/imagenes/003/981/0003981042/1200x0/smart/rio-parana-zona-del-puerto-santa-fe1.png",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.ellitoral.com/images/2023/12/07/FKrjvdYT-_1300x655__1.jpg",
+          "fuente": "El Litoral",
+          "credito": "El Litoral (crecida de diciembre de 2023)",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-parana-alerta-santa-fe-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Hermann / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cuánto falta para la evacuación",
+      "carrusel": [
+        {
+          "etiqueta": "La medición",
+          "titular": "Dos centímetros más en medio día",
+          "texto": "Prefectura registró **5,30 metros** a las 12 del domingo, contra 5,28 a la medianoche. La semana pasada el río había quedado en **5,23**, a un paso del alerta."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "La evacuación, a 40 centímetros",
+          "texto": "El umbral de evacuación en el puerto es **5,70 metros**. La crecida se explica por **El Niño**; la nota no detalla el pronóstico del INA para los próximos días."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-samco-arroyo-seco-intervencion",
+      "cat": "noticias",
+      "volanta": "ARROYO SECO",
+      "titulo": "Salud intervino el Samco de Arroyo Seco por 90 días",
+      "resumen": "El Ministerio de Salud de Santa Fe desplazó a la conducción del hospital y abrió un sumario por presuntas irregularidades. Una contadora queda al frente como normalizadora.",
+      "fuente": "El Ciudadano",
+      "url": "https://elciudadanoweb.com/el-ministerio-de-salud-dispuso-la-intervencion-del-samco-de-arroyo-seco-por-90-dias/",
+      "fecha": "2026-12-19T16:00:00-03:00",
+      "tanda": "2026-12-20-1612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te atendés en el Samco de Arroyo Seco? ¿Cómo funciona?",
+        "datoLocal": "Arroyo Seco está a unos 30 km al sur de Rosario. La nota no dice si cambia algo en la atención a los pacientes.",
+        "ideaNota": "Ir al hospital y preguntar a vecinos y trabajadores cómo sigue la atención durante la intervención"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/unnamed-2.webp",
+          "fuente": "El Ciudadano",
+          "credito": "El Ciudadano",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-samco-arroyo-seco-intervencion-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Parentingupstream / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate quién queda a cargo",
+      "carrusel": [
+        {
+          "etiqueta": "La medida",
+          "titular": "Afuera el Consejo y sumario abierto",
+          "texto": "La resolución da por terminados los mandatos del **Consejo de Administración** y de la Comisión Ejecutiva, y abre un **sumario administrativo** para investigar las supuestas irregularidades."
+        },
+        {
+          "etiqueta": "Quién manda",
+          "titular": "Una normalizadora por 90 días",
+          "texto": "La contadora **Marilina Andrea Mendoza** queda como delegada normalizadora. Desde Participación Social, Lisandro Vaccaro dijo que intervenir es \"siempre el último recurso\". El plazo es de **90 días**."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-fiesta-electronica-drogas",
       "cat": "noticias",
@@ -1716,120 +1830,6 @@
           "etiqueta": "El cierre",
           "titular": "Con diez, Colón no alcanzó",
           "texto": "**Mauro Peinipil** se fue expulsado por doble amarilla antes del descanso. **Luis Silba** hizo el 3-1 tras revisión del VAR y **Julián Marcioni** descontó a los 26' del segundo tiempo."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-cayo-gazzani-los-menores",
-      "cat": "alerta",
-      "volanta": "NARCO",
-      "titulo": "Cayó Gazzani, el jefe de Los Menores, escondido en Buenos Aires",
-      "resumen": "El rosarino de 30 años, señalado como cabeza de la banda Los Menores y prófugo desde febrero de 2024, fue detenido este sábado en CABA por la CIOPE de la Policía de Santa Fe. La Provincia ofrecía 70 millones de pesos por datos sobre su paradero.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/sociedad/cayo-matias-gazzani-el-profugo-mas-buscado-de-santa-fe_623367",
-      "fecha": "2026-12-19T15:52:00-03:00",
-      "tanda": "2026-12-19-1612",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Creés que su captura baja la violencia en los barrios?",
-        "datoLocal": "Los Menores operan en zona oeste de Rosario, sobre todo en barrio 7 de Septiembre, y a Gazzani lo vinculan con el crimen de Andrés \"Pillín\" Bracamonte, jefe de la barra de Central.",
-        "ideaNota": "Recorrer 7 de Septiembre y preguntar a los vecinos qué cambió en el barrio desde que la banda quedó en la mira."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/5e330f4a-4753-4a6f-8b9b-8c617b1fc772.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/2DK5JUMIYBEFHGEW4UVCLIU7QE.jpg?auth=a714892188a11352d3accb8645ae658c7df31882b5f3d48ed0542b03b4b4de2a&smart=true&width=1200&height=630&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.argentina.gob.ar/sites/default/files/2025/07/matias-i_gazzani.jpg",
-          "fuente": "Ministerio de Seguridad de la Nación",
-          "credito": "Programa Nacional de Recompensas",
-          "licencia": "oficial",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Enterate cómo lo encontraron",
-      "carrusel": [
-        {
-          "etiqueta": "La captura",
-          "titular": "Lo ubicaron en un comercio de Almagro",
-          "texto": "Policías de civil de la **CIOPE santafesina** lo identificaron cerca de **Corrientes y Pringles**, en CABA. Según Cadena 3, tenía la apariencia muy cambiada."
-        },
-        {
-          "etiqueta": "Las causas",
-          "titular": "Narco, lavado y asociación ilícita",
-          "texto": "La Justicia federal lo investiga por **narcotráfico y lavado**, con alerta roja de Interpol. En la provincia está acusado de asociación ilícita. Recompensa: **$70 millones**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-murio-luis-landriscina",
-      "cat": "noticias-am",
-      "volanta": "LUTO",
-      "titulo": "Murió Luis Landriscina el día en que cumplía 91 años",
-      "resumen": "El cuentista chaqueño, que se hizo conocido en Cosquín en 1964 con \"Casi gringo\", falleció en Buenos Aires. La familia lo anunció en redes y lo despedirán el domingo en el Automóvil Club Argentino.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/espectaculos/murio-luis-landriscina-maestro-del-humor-argentino-el-dia-que-cumplia-91-anos_623344",
-      "fecha": "2026-12-19T15:30:00-03:00",
-      "tanda": "2026-12-19-1612",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cuál es el cuento de Landriscina que te sabés de memoria?",
-        "datoLocal": "El velatorio abierto al público es el domingo 20, de 10 a 17, en la sede del ACA (Av. del Libertador 1850, Palermo). La familia no informó la causa de muerte.",
-        "ideaNota": "Salir a la peatonal a pedirle a la gente que cuente su anécdota o su cuento favorito de Landriscina."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/b3690488-4e98-4421-b965-3f16eb6da126.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.cronista.com/resizer/v2/luis-landriscina-EB3FYQWQXJFLTMMHQZUKP3VRSA.png?auth=af9eea40ae9e0ecabaed9f3fe1d2fd72ece364fed6233856c25b22d4d787dec1&smart=true&width=800&height=450&quality=70",
-          "fuente": "El Cronista",
-          "credito": "Archivo",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/NZUYVICAURH2VNC54YEPMC3K4I.jpg?auth=20ce91844086c56e58a4ceeeb1eab92edf915fa25e8887c6f2554c722cdcec11&smart=true&width=1200&height=630&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Conocé su historia y dónde despedirlo",
-      "carrusel": [
-        {
-          "etiqueta": "Su vida",
-          "titular": "De Colonia Baranda a Cosquín",
-          "texto": "Nació en Chaco en 1935. En **1964** ganó el Premio Revelación de Cosquín recitando \"Casi gringo\". Tuvo un **Konex** y un **Martín Fierro** por su programa de radio."
-        },
-        {
-          "etiqueta": "La despedida",
-          "titular": "Velatorio abierto el domingo",
-          "texto": "Será el **domingo 20, de 10 a 17**, en el **Automóvil Club Argentino** de Palermo, un lugar elegido por su pasión por los autos de carrera."
         }
       ]
     }
