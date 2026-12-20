@@ -1,7 +1,79 @@
 {
-  "actualizado": "2026-12-20T18:12:00-03:00",
-  "tanda": "2026-12-20-1812",
+  "actualizado": "2026-12-20T19:12:00-03:00",
+  "tanda": "2026-12-20-1912",
   "items": [
+    {
+      "id": "2026-12-20-fito-paez-deja-escenarios-2027",
+      "cat": "noticias-am",
+      "volanta": "FITO PÁEZ",
+      "titulo": "Fito Páez se baja de los escenarios en 2027 para estudiar música",
+      "resumen": "Lo contó en pleno show en el Anfiteatro de Rosario: el año que viene se dedica a formarse para componer y dirigir para orquestas. Igual mantiene tres conciertos en abril y promete volver fuerte en 2028.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/zoom/fito-paez-anuncio-que-2027-dejara-los-escenarios-estudiar-musica-n10298642.html",
+      "fecha": "2026-12-20T17:16:00-03:00",
+      "tanda": "2026-12-20-1912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué canción de Fito querés que toque antes de su año sabático?",
+        "datoLocal": "El anuncio fue en el Anfiteatro Humberto de Nito del Parque Urquiza, en la primera de tres fechas de La rueda mágica: quedan la de este domingo y la del martes 22.",
+        "ideaNota": "Ir a la puerta del Anfiteatro antes del show y preguntarle a los fans qué les genera que Fito se tome 2027 para estudiar."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/9173170f87b89330e71350bd191ef444/adjuntos/203/imagenes/103/603/0103603288/1200x675/smart/fito.jpg",
+          "fuente": "La Capital",
+          "credito": "Foto: @maximilianoconforti / La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/P4DTMT7UVZC7TC2VK754WUI3DA.jpg?auth=73f6e3f34d1574467a4e6307635fd447a5713454f2b5a998de640dd166cd8f4a&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/QLDKE7SQ4JECFE6XDNMDFPW4XA.jpg?auth=b3bff73a8c5c24c87a13948e514931cfda9e75ccfe0ed3b8779e8c58f4a2ad67&smart=true&width=1200&height=800&quality=85",
+          "fuente": "Infobae",
+          "credito": "Fito Páez en una masterclass en Berklee / Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-fito-paez-deja-escenarios-2027-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: takazart / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "video": {
+        "url": "https://www.instagram.com/reel/DhJyEeMNmtD/",
+        "plataforma": "Instagram",
+        "autor": "Comunidad AsfaltoAllpress",
+        "credito": "Video: Comunidad AsfaltoAllpress en Instagram",
+        "nota": "Insertado en la nota de La Capital; chequear que no tenga zócalos antes de usarlo"
+      },
+      "carruselBajada": "Enterate qué planea y cuándo vuelve",
+      "carrusel": [
+        {
+          "etiqueta": "El anuncio",
+          "titular": "Un 2027 lejos del show en vivo",
+          "texto": "Fito lo dijo arriba del escenario del **Anfiteatro de Rosario**, en la primera de **tres fechas** de La rueda mágica: el año próximo lo dedica a **estudiar música**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Orquestas, abril y un 2028 a pleno",
+          "texto": "Quiere aprender a **componer para orquesta**. Igual sostiene **tres conciertos en abril de 2027** y avisó que en **2028** vuelve con todo. En Rosario le quedan hoy y el martes 22."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-arthur-sales-grave",
       "cat": "deporte",
