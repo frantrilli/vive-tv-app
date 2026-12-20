@@ -1,7 +1,78 @@
 {
-  "actualizado": "2026-12-19T21:12:00-03:00",
-  "tanda": "2026-12-19-2112",
+  "actualizado": "2026-12-19T23:12:00-03:00",
+  "tanda": "2026-12-19-2312",
   "items": [
+    {
+      "id": "2026-12-19-tini-de-paul-se-casaron",
+      "cat": "noticias-am",
+      "volanta": "BODA",
+      "titulo": "Ya son marido y mujer: Tini y De Paul se casaron en Exaltación",
+      "resumen": "La cantante y el volante de la Selección dieron el sí en una ceremonia reservada en El Dok Haras, con Messi y Antonela entre los invitados. Después arrancó la fiesta para unas 300 personas, con los celulares prohibidos.",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/entretenimiento/tini-stoessel-y-rodrigo-de-paul-se-casaron-en-una-ceremonia-intima-en-exaltacion-de-la-cruz-aiHan5k40Fzr",
+      "fecha": "2026-12-19T21:23:00-03:00",
+      "tanda": "2026-12-19-2312",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué famoso te sorprendió ver en la boda? ¿La seguiste por redes?",
+        "datoLocal": "El rosarino Messi llegó con Antonela Roccuzzo en una camioneta escoltada por la policía.",
+        "ideaNota": "Preguntar en el Monumento o la peatonal si siguieron la boda y qué casamiento famoso recuerdan."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.perfil.com/prod/images/hero/7b8e008faecf-foto-apertura-notas-2026-12-19t135030245.jpg",
+          "fuente": "Perfil",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.ciudad.com.ar/resizer/v2/tini-stoessel-y-rodrigo-de-paul-fotos-instagram-tinistoessel-y-rodridepaul-4YJLEHVSIZHPDEO5QLEBZ5IZBU.jpg?auth=fed83a26fd996ca4d688508d65dfe7549fba8a945210c6d8b176ea4d3da94d92&width=1023",
+          "fuente": "Ciudad Magazine",
+          "credito": "Instagram @tinistoessel y @rodridepaul",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/AETFJIPMEFG2HJEN5CP2JIKLFU.png?auth=4a830359960e09d9622c4d687c5b57e38a25697108fa627c74452a846191d5c3&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg/1280px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Bryan Berlin / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "The White House / Dominio público",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        }
+      ],
+      "carruselBajada": "Mirá quiénes llegaron y cómo fue",
+      "carrusel": [
+        {
+          "etiqueta": "El sí",
+          "titular": "Ceremonia chica y fiesta grande",
+          "texto": "Primero un festejo reservado para entre **60 y 75 personas** en El Dok Haras. A las **21** arrancaba la fiesta para unos **300 invitados**, con estética inspirada en Enredados."
+        },
+        {
+          "etiqueta": "Invitados",
+          "titular": "Messi, Lele Pons y Ricky Montaner",
+          "texto": "**Messi y Antonela** llegaron escoltados por la policía. También se vio a **Lele Pons**, Greeicy, Stefi Roitman y Ángela Torres. Según trascendió, ofició **Guido, hermano de De Paul**."
+        }
+      ]
+    },
     {
       "id": "2026-12-19-river-belgrano-trofeo",
       "cat": "deporte",
@@ -1103,53 +1174,6 @@
       ]
     },
     {
-      "id": "2026-12-19-los-picudos-detenidos-escuelas",
-      "cat": "noticias",
-      "volanta": "NARCO",
-      "titulo": "Cayeron cuatro de Los Picudos, acusados de amenazar escuelas",
-      "resumen": "La Policía Federal hizo ocho allanamientos en Las Flores y Tablada y detuvo a dos mujeres y dos hombres de una facción ligada a Los Picudos. Los investigan por drogas, balaceras, extorsiones y amenazas a escuelas.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/policiales/nuevo-golpe-a-los-picudos-caen-cuatro-presuntos-integrantes-en-allanamientos-por-drogas-y-amenazas-a-escuelas-20261218-0065.html",
-      "fecha": "2026-12-18T21:47:00-03:00",
-      "tanda": "2026-12-19-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Las amenazas a escuelas cambiaron algo en tu familia este año?",
-        "datoLocal": "Los allanamientos fueron en Las Flores y Tablada. Las amenazas a escuelas rosarinas exigían mejores condiciones o que no trasladaran a presos de alta peligrosidad.",
-        "ideaNota": "Hablar con directivos o familias de escuelas de zona sur sobre cómo vivieron las amenazas durante el año."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797628280990/sites/rosario3/img/2026/12/18/detenidos.jpg_982625323.jpg",
-          "fuente": "Rosario3"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/58af78caeda91b961263501da9ee84c1/adjuntos/203/imagenes/103/600/0103600469/1200x675/smart/pik.jpg",
-          "fuente": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797628236088/sites/rosario3/img/2026/12/18/celulares.jpg_332566983.jpg",
-          "fuente": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "El operativo",
-          "titular": "Ocho allanamientos y cuatro detenidos",
-          "texto": "La **PFA** allanó en **Las Flores y Tablada** y detuvo a dos mujeres y dos hombres. Secuestraron **18 celulares** y **$428.000** en efectivo."
-        },
-        {
-          "etiqueta": "La banda",
-          "titular": "Órdenes desde la cárcel de Piñero",
-          "texto": "Señalan como líder a **\"el Polaquito\"**, preso por homicidio. Las **amenazas a escuelas** pedían mejoras para presos. Investiga la fiscal **Alejandra Raigal**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-19-leptospirosis-rosario",
       "cat": "alerta",
       "volanta": "SALUD",
@@ -1249,98 +1273,6 @@
           "texto": "**108 goles en 297 partidos**, récord del profesionalismo en Central. Campeón de la **Copa Argentina 2018** y la **Supercopa Internacional 2026**, y goleador de Primera en 2015."
         }
       ]
-    },
-    {
-      "id": "2026-12-19-25-anos-2001-rosario",
-      "cat": "noticias",
-      "volanta": "MEMORIA",
-      "tanda": "2026-12-19-0415",
-      "titulo": "A 25 años del 2001, Rosario marchó al Monumento por sus nueve víctimas",
-      "resumen": "Familiares y organizaciones hicieron un acto en Tribunales y marcharon al Monumento a la Bandera para pedir justicia por los muertos de la represión de diciembre de 2001. Hoy siguen los homenajes.",
-      "fuente": "Página 12",
-      "url": "https://www.pagina12.com.ar/2026/12/18/rosario-recordo-a-las-victimas-de-la-represion-de-diciembre-del-2001-la-lucha-sigue/",
-      "fecha": "2026-12-18T21:30:00-03:00",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Dónde estabas el 19 y 20 de diciembre de 2001? Contanos tu recuerdo",
-        "datoLocal": "Hoy sábado hay homenaje en el monolito del Cementerio La Piedad, acto a las 18 en la Plaza de la Madre de Villa Gobernador Gálvez y presencia en el recital de Los Farolitos en Plaza Estación Rosario Oeste.",
-        "ideaNota": "Ir al acto de Villa Gobernador Gálvez y hablar con familiares de las víctimas sobre qué reclaman 25 años después."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.pagina12.com.ar/resizer/v2/W74HQMAEIBHFDBTMUWNNNTWDCI.JPG?smart=true&auth=fb78c09d4082de789b13e92ab4961a533f7fad40fc639b43c00160d2322a16fb&width=1200&height=630",
-          "fuente": "Página 12",
-          "credito": "Andrés Macera / Página 12"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Represion-portada.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Represion-diciembre-2001-1.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Represion-diciembre-2001-2.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Acto en Tribunales y marcha",
-          "texto": "Hubo acto en **Tribunales provinciales** y marcha desde La Toma al **Monumento**. Recordaron a los **nueve muertos** en Santa Fe, entre ellos Pocho Lepratti, Yanina García y Walter Campos."
-        },
-        {
-          "etiqueta": "El reclamo",
-          "titular": "Justicia y una ley de reparación",
-          "texto": "Los familiares piden **justicia** y una **ley de reparación histórica**: según Conclusión, el proyecto se presentó hace un mes en Diputados y **sigue sin tratarse**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-vecchio-sarmiento",
-      "cat": "deporte",
-      "volanta": "CLÁSICO",
-      "tanda": "2026-12-19-0108",
-      "titulo": "Párense de Manos: Vecchio le ganó a Sarmiento en el clásico del ring",
-      "resumen": "El ex-Central venció al ex-Newell's por fallo dividido en la cuarta edición del evento, en la cancha de Platense. Los dos quedaron disconformes.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/deportes/2026/12/19/emiliano-vecchio-vencio-por-fallo-dividido-a-brian-sarmiento-en-el-combate-de-futbolistas-del-parense-de-manos-iv/",
-      "fecha": "2026-12-18T22:17:00-03:00",
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797618917958/sites/rosario3/img/2026/12/18/parense-de-manos.jpg_928314581.jpg",
-          "credito": "Rosario3"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "La pelea",
-          "titular": "Fallo dividido para el canalla",
-          "texto": "Fueron **tres rounds de tres minutos**. Vecchio pegó más fuerte en el primero y ganó **por fallo dividido**. Había más de **16 kilos** de diferencia entre los dos."
-        },
-        {
-          "etiqueta": "Después",
-          "titular": "Sarmiento se quejó y Vecchio ofreció revancha",
-          "texto": "Sarmiento reclamó por **la diferencia de peso**. Vecchio dijo que ganó **los tres rounds** y le ofreció una **revancha** en un peso más parejo."
-        }
-      ],
-      "angulo": {
-        "pregunta": "¿Quién ganó para vos: Vecchio o Sarmiento?",
-        "datoLocal": "Un clásico rosarino fuera de la cancha: el ex-Central le ganó al ex-Newell's.",
-        "ideaNota": "Preguntarles a hinchas de los dos clubes si quieren ver la revancha."
-      },
-      "primicia": false
     }
   ]
 }
