@@ -1,7 +1,64 @@
 {
-  "actualizado": "2026-12-20T10:12:00-03:00",
-  "tanda": "2026-12-20-1012",
+  "actualizado": "2026-12-20T11:12:00-03:00",
+  "tanda": "2026-12-20-1112",
   "items": [
+    {
+      "id": "2026-12-20-condominios-adultos-mayores",
+      "cat": "noticias",
+      "volanta": "VIVIENDA",
+      "titulo": "Condominios para mayores: los primeros proyectos que asoman en Rosario",
+      "resumen": "Desarrolladoras rosarinas preparan complejos pensados para personas mayores independientes, como uno en Fisherton que saldría a la venta en 2027. El Defensor de las Personas Mayores pide además vivienda pública.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/en-rosario-ya-asoman-proyectos-condominios-y-edificios-adultos-mayores-n10296614.html",
+      "fecha": "2026-12-20T06:30:00-03:00",
+      "tanda": "2026-12-20-1112",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te mudarías a un condominio pensado para mayores? ¿O lo elegirías para tus viejos?",
+        "datoLocal": "Según proyecciones municipales, en seis años los rosarinos de más de 65 serían 11% más y los menores de 14, 10,2% menos. El proyecto más avanzado está en Fisherton.",
+        "ideaNota": "Preguntar en un centro de jubilados de Fisherton o del centro si les interesa este tipo de vivienda y cuánto podrían pagar"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/64494136f2ad7058a2600363b7070b44/adjuntos/203/imagenes/103/597/0103597734/1200x675/smart/cinqueterre1.jpg",
+          "fuente": "La Capital",
+          "credito": "Render Cinque Terre / Edilizia (vía La Capital)",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/42157a619623ee4a0071830b9db1b73c/adjuntos/203/imagenes/103/597/0103597733/642x0/smart/cinqueterre2.jpg",
+          "fuente": "La Capital",
+          "credito": "Render Cinque Terre / Edilizia (vía La Capital)",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-condominios-adultos-mayores-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: geralt / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé los proyectos y dónde estarán",
+      "carrusel": [
+        {
+          "etiqueta": "Los proyectos",
+          "titular": "De Fisherton a avenida San Martín",
+          "texto": "**Cinque Terre**, de Edilizia, se lanzaría en **2027** en Fisherton, con entregas a los 30 meses. Una torre de 10 pisos en San Martín y Dean Funes terminó vendida como departamentos comunes."
+        },
+        {
+          "etiqueta": "Por qué ahora",
+          "titular": "Una ciudad que envejece",
+          "texto": "La Muni proyecta **11% más** de mayores de 65 en seis años. El Defensor de las Personas Mayores, **Luis Fernández Risso**, reclama que el Estado vuelva a tener planes de vivienda para el sector."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-navidad-cerdo-rosario",
       "cat": "noticias",
