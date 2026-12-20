@@ -1,7 +1,129 @@
 {
-  "actualizado": "2026-12-20T07:12:00-03:00",
-  "tanda": "2026-12-20-0712",
+  "actualizado": "2026-12-20T08:12:00-03:00",
+  "tanda": "2026-12-20-0812",
   "items": [
+    {
+      "id": "2026-12-20-paro-cgt-lunes-rosario",
+      "cat": "ahora",
+      "volanta": "PARO CGT",
+      "titulo": "Lunes con paro de 4 horas: bancos cerrados de 11.15 a 13.15",
+      "resumen": "La CGT para mañana con asambleas, en general de 10 a 14. En Rosario los bancos no atienden al público en ese tramo y lo de los colectivos sigue sin confirmarse.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/el-paro-de-la-cgt-afectara-a-los-bancos-como-atenderan-el-lunes-en-rosario-20261217-0039.html",
+      "fecha": "2026-12-17T12:00:00-03:00",
+      "tanda": "2026-12-20-0812",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tenés que ir al banco el lunes? Contanos cómo te organizás",
+        "datoLocal": "Los bancos de Rosario cortan la atención entre las 11.15 y las 13.15; la adhesión de los choferes de colectivos no estaba confirmada.",
+        "ideaNota": "Recorrer bancos del centro el lunes a media mañana y chequear paradas de colectivos durante el paro"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797524480169/sites/rosario3/img/2022/04/27/la_bancaria_x1x.jpg_566798719.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3 (archivo)",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/91edbd06adca2e92e86b9ccc18d72e2a/adjuntos/203/imagenes/102/367/0102367665/1200x675/smart/colectivos-transporte-rosariojpg.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital / Héctor Rio",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.c5n.com/p/4075484abf0efdc8e790f409548c12f8/adjuntos/326/imagenes/000/369/0000369535/1200x675/smart/paro-cgt-febrero-2026.jpeg",
+          "fuente": "C5N",
+          "credito": "C5N",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-paro-cgt-lunes-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Peggy_Marco / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué funciona y qué no",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "La CGT frena 4 horas este lunes 21",
+          "texto": "Es un cese con **asambleas en los lugares de trabajo** y sin marcha. La franja sugerida es **de 10 a 14**, aunque cada gremio define su horario. ATE suma un **paro de 24 horas**."
+        },
+        {
+          "etiqueta": "En Rosario",
+          "titular": "Bancos sin atención y colectivos en duda",
+          "texto": "La Bancaria corta la atención al público **de 11.15 a 13.15**. Cajeros y home banking andan. La UTA no adhiere a nivel nacional y la postura de los **choferes rosarinos no estaba confirmada**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-vuelos-rosario-paro-anac",
+      "cat": "noticias",
+      "volanta": "FISHERTON",
+      "titulo": "Paro en la ANAC: el aeropuerto de Rosario sigue volando en las fiestas",
+      "resumen": "La Provincia aseguró que Fisherton no se frena por la huelga de la ANAC porque esas tareas las cubre personal provincial. Igual ya se cayeron seis vuelos a Aeroparque y Ezeiza.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/rosario-sostendra-los-vuelos-las-fiestas-fin-ano-el-paro-aeropuertos-n10298479.html",
+      "fecha": "2026-12-19T11:16:00-03:00",
+      "tanda": "2026-12-20-0812",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Viajás en avión estas fiestas? Contanos si te cambiaron el vuelo",
+        "datoLocal": "Quien vuele desde Fisherton a Buenos Aires tiene que revisar su reserva: se suspendieron seis vuelos, casi todos de Aerolíneas Argentinas.",
+        "ideaNota": "Ir al Aeropuerto Islas Malvinas y hablar con pasajeros que viajan por las fiestas"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/ff47b048e4f00f6f5a981ce9818c1362/adjuntos/203/imagenes/103/466/0103466357/1200x675/smart/a7117d82-0f74-4df4-acfa-dc4a095d975a.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://viapais.com.ar/resizer/v2/QTIHZVL3VFBDJHHZN2W2VZXILU.jpg",
+          "fuente": "Vía País",
+          "credito": "Vía País (archivo)",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-vuelos-rosario-paro-anac-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: wal_172619 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué vuelos se cayeron",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "Fisherton esquiva la huelga de la ANAC",
+          "texto": "La Provincia dice que el aeropuerto rosarino **no se ve afectado** porque las tareas de la ANAC las hace **personal provincial**. El paro, según la nota, va **hasta el 31 de diciembre**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Seis vuelos menos y protesta en Aeroparque",
+          "texto": "Igual se suspendieron **seis vuelos** desde Rosario a Aeroparque y Ezeiza. ATE prevé frenar **unos cien vuelos** en el país entre el **22 y el 31** y protestar el lunes en Aeroparque."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-detenido-ataque-pj",
       "cat": "noticias",
@@ -1431,49 +1553,6 @@
           "etiqueta": "Quiénes estuvieron",
           "titular": "Familia, Susana y mucha música",
           "texto": "Juana Viale, Marcela Tinayre y Nacho Viale, más **Susana Giménez**, Marley y Catherine Fulop. Cantaron **Elena Roger** y **Abel Pintos**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-venado-buzones-de-la-vida",
-      "cat": "noticias",
-      "volanta": "VENADO TUERTO",
-      "titulo": "Buzones de la Vida: 91 posibles denuncias por narco y trata",
-      "resumen": "En la última apertura del año en Venado Tuerto se juntaron 91 sobres con posibles denuncias anónimas, menos que en diciembre pasado. Quedaron en manos de la fiscal Mayra Vuletic.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-region/venado-tuerto-los-buzones-la-vida-cerraron-el-ano-91-posibles-denuncias-narcotrafico-y-trata-n10298429.html",
-      "fecha": "2026-12-19T08:00:00-03:00",
-      "tanda": "2026-12-19-1012",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te animarías a denunciar de forma anónima en un buzón?",
-        "datoLocal": "Para denunciar narcotráfico están el 0800-888-8888 y el 911; para trata, el 145.",
-        "ideaNota": "Averiguar si en Rosario funciona algo parecido y cuántas denuncias anónimas llegan."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/9cd3c14a118d5f384afebd2d115900f3/adjuntos/203/imagenes/103/601/0103601237/venado-buzon-lavida.jpg",
-          "fuente": "La Capital"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/82f0b66579346c02c46fb741cbe880c0/adjuntos/203/imagenes/103/601/0103601242/venado-buzon-lavida.jpg",
-          "fuente": "La Capital",
-          "credito": "El intendente Leonel Chiarella en la apertura"
-        }
-      ],
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Se abrieron los ocho buzones",
-          "texto": "En la quinta y última apertura de 2026 se juntaron **91 posibles denuncias** anónimas por **narcotráfico y trata**, menos que en diciembre del año pasado."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Los sobres van a la Fiscalía",
-          "texto": "Los recibió la fiscal **Mayra Vuletic** para el MPA. La próxima apertura será en **febrero de 2027**. Líneas: **0800-888-8888**, 911 y 145."
         }
       ]
     }
