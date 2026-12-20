@@ -1,7 +1,198 @@
 {
-  "actualizado": "2026-12-20T00:12:00-03:00",
-  "tanda": "2026-12-20-0012",
+  "actualizado": "2026-12-20T06:12:00-03:00",
+  "tanda": "2026-12-20-0612",
   "items": [
+    {
+      "id": "2026-12-20-despedida-tevez-messi",
+      "cat": "deporte",
+      "volanta": "CON MESSI",
+      "titulo": "Messi, en la lista: hoy a las 19 Tevez se despide en la Bombonera",
+      "resumen": "El rosarino juega con los Amigos de Tevez ante un equipo de históricos de Boca, en una fiesta con shows desde las 16. Se ve por ESPN y Disney+ desde las 18:45.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/leo-messi-engalanara-este-domingo-la-despedida-carlos-tevez-la-bombonera-n10298554.html",
+      "fecha": "2026-12-19T18:21:00-03:00",
+      "tanda": "2026-12-20-0612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Lo vas a mirar? ¿Qué jugada de Tevez no te olvidás?",
+        "datoLocal": "Messi se quedó en el país después de la boda de De Paul y Tini y suma un partido más en Argentina. Arranca a las 19 y se puede ver por ESPN.",
+        "ideaNota": "Buscar hinchas de Boca en Rosario que viajen a la Bombonera o armar una juntada para verlo y grabar sus reacciones con Messi en cancha."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/65b208a8984a9c4d24edcf66caccba7a/adjuntos/203/imagenes/103/602/0103602202/tev-0000000-930.jpg",
+          "fuente": "La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "The White House / Dominio público",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-despedida-tevez-messi-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: GRAPHICALBRAIN / Pixabay",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.bloomberglinea.com/resizer/v2/LEEJ57FPI5C2BNIA5HXITSJ7ZU.jpg?auth=6db0b46ad92ed56e7e118e1b1c1a89c54c5b22299c6c203714a77cd91cdd4c88&width=1200&height=630&quality=80&smart=true",
+          "fuente": "Bloomberg Línea",
+          "credito": "Instagram @adiosapacheoficial",
+          "licencia": "oficial",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/carlos-tevez-jugara-su-ultimo-partido-este-LIO2WPF2YZH5PAFR3SBBU44R44.jpg?auth=0fd38bfbdec3c32c89c08ac5fdb1ea848cb8ac2d8f9d831ab546e0144e39304f&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Instagram",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        }
+      ],
+      "video": {
+        "url": "https://www.instagram.com/reel/DhGRujcRngS/",
+        "plataforma": "Instagram",
+        "autor": "(chequear cuenta)",
+        "credito": "Video: Instagram",
+        "nota": "Insertado en la nota de Bloomberg Línea sobre la despedida; confirmar que sea de la cuenta oficial del evento antes de usar"
+      },
+      "carruselBajada": "Conocé los equipos y el horario",
+      "carrusel": [
+        {
+          "etiqueta": "Los equipos",
+          "titular": "Amigos de Tevez contra los históricos",
+          "texto": "Con **Messi**, Buffon, Chiellini, Giggs y Sorín de un lado; del otro, ex Boca como Palermo y Batistuta. **Riquelme** va como invitado de honor pero no juega. Cristiano Ronaldo no viene."
+        },
+        {
+          "etiqueta": "La agenda",
+          "titular": "Shows a las 16 y pelota a las 19",
+          "texto": "Tocan **Damas Gratis**, los Manseros Santiagueños y **la Mona Jiménez**. El partido arranca a las 19 y la transmisión de **ESPN y Disney+** empieza a las 18:45."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-alerta-tormentas-domingo",
+      "cat": "alerta",
+      "volanta": "ALERTA",
+      "titulo": "Domingo bajo alerta amarilla: tormentas fuertes y después calor",
+      "resumen": "El SMN puso en alerta amarilla a Rosario, San Lorenzo, Constitución e Iriondo por tormentas con granizo y ráfagas para la madrugada. A la tarde se espera hasta 33 grados y las lluvias vuelven desde el lunes a la noche.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-domingo-alerta-amarilla-tormentas-y-calor-n10298566.html",
+      "fecha": "2026-12-19T19:29:00-03:00",
+      "tanda": "2026-12-20-0612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo pasó la tormenta por tu barrio? Mandanos fotos",
+        "datoLocal": "Para emergencias está la línea gratuita 103 de Protección Civil y el MuniBot por WhatsApp al 341 544 0147. Piden no dejar el auto debajo de árboles.",
+        "ideaNota": "Recorrer a la mañana los barrios con más reclamos (árboles caídos, calles anegadas) y hablar con vecinos y cuadrillas."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-alerta-tormentas-domingo-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: WikimediaImages / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infocielo.com/wp-content/uploads/2026/12/Rosario-lluvia.jpeg",
+          "fuente": "Infocielo",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.versionrosario.com.ar/wp-content/uploads/2024/10/clima-rosario-lluvias-tormentas-2024-1-e1731281733213-1024x576.jpg",
+          "fuente": "Versión Rosario",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Enterate qué puede pasar y hasta cuándo",
+      "carrusel": [
+        {
+          "etiqueta": "El aviso",
+          "titular": "Granizo y viento de hasta 90 km/h",
+          "texto": "Rige para la **madrugada del domingo** en Rosario, San Lorenzo, Constitución e Iriondo. Puede llover entre **30 y 60 mm** en poco tiempo, con mucha actividad eléctrica."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Tarde pesada y más agua en la semana",
+          "texto": "Hacia la mañana quedan tormentas aisladas y a la tarde la máxima llega a **33 grados**. Las lluvias vuelven desde el **lunes a la noche** y siguen hasta el jueves."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-maradona-veredicto-martes",
+      "cat": "noticias",
+      "volanta": "JUICIO",
+      "titulo": "Caso Maradona: el martes al mediodía se conoce el veredicto",
+      "resumen": "El Tribunal Oral 7 de San Isidro dará su fallo el 22 a las 12. La gran duda es si condena por homicidio con dolo eventual o si lo trata como mala praxis.",
+      "fuente": "Página 12",
+      "url": "https://www.pagina12.com.ar/2026/12/20/dolo-eventual-o-mala-praxis-la-incognita-del-fallo-por-maradona/",
+      "fecha": "2026-12-20T03:01:00-03:00",
+      "tanda": "2026-12-20-0612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué fallo esperás para los acusados por la muerte de Diego?",
+        "datoLocal": "Maradona jugó en Newell's en 1993, así que el fallo también se sigue de cerca en Rosario.",
+        "ideaNota": "Preguntar a hinchas de Newell's que lo vieron jugar en el Coloso qué esperan del fallo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.pagina12.com.ar/resizer/v2/G5AP2EFYVZDVPLVCPAH4BYRWNI.jpg?smart=true&auth=769f3b61d431dcbf6218ee81e41916128a04c08e8f440bddec930ffeebab8be9&width=1200&height=630",
+          "fuente": "Página 12",
+          "credito": "AFP",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-maradona-veredicto-martes-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: qimono / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá quiénes llegan acusados",
+      "carrusel": [
+        {
+          "etiqueta": "Los acusados",
+          "titular": "Tres por dolo eventual, tres por culposo",
+          "texto": "**Luque, Forlini y Cosachov** enfrentan la figura más grave, con un piso de **ocho años**. Díaz, Perroni y Almirón están acusados de homicidio culposo."
+        },
+        {
+          "etiqueta": "La fecha",
+          "titular": "Martes 22, a las 12, en San Isidro",
+          "texto": "El **Tribunal Oral 7** leerá el veredicto. Lo que se discute es si hubo **dolo eventual** o si fue mala praxis."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-pablo-vi-campeon-ivancich",
       "cat": "deporte",
