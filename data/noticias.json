@@ -1,7 +1,72 @@
 {
-  "actualizado": "2026-12-20T17:12:00-03:00",
-  "tanda": "2026-12-20-1712",
+  "actualizado": "2026-12-20T18:12:00-03:00",
+  "tanda": "2026-12-20-1812",
   "items": [
+    {
+      "id": "2026-12-20-arthur-sales-grave",
+      "cat": "deporte",
+      "volanta": "PREOCUPACIÓN",
+      "titulo": "Arthur Sales, rival del PSG en la Intercontinental, operado y grave",
+      "resumen": "El delantero brasileño del Mamelodi Sundowns, de 24 años, se golpeó la cabeza en un entrenamiento y lo operaron de urgencia en Ciudad del Cabo. Medios brasileños dicen que está en terapia intensiva, algo que el club no confirmó.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/20/jugo-la-final-intercontinental-contra-psg-sufrio-un-accidente-en-una-practica-tuvo-que-ser-operado-y-esta-en-grave-estado/",
+      "fecha": "2026-12-20T14:16:00-03:00",
+      "tanda": "2026-12-20-1812",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué tan seguido se habla de los golpes en la cabeza en el fútbol? Contanos qué pensás",
+        "datoLocal": "Es tendencia en Google Argentina. Jugó 64 minutos en la final que el Sundowns perdió 2-0 con el PSG hace pocos días.",
+        "ideaNota": "Hablar con un médico deportológico de Newell's o Central sobre cómo se manejan los golpes en la cabeza en los entrenamientos"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/2WIGYEC5CJDDXOZV4YLZVS32OM.JPG?auth=352709f210fbd3302172c1da0bdb6bf7c9f3d6a0694338f543a117590e15fb0a&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "Reuters / Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/64RGSIKREJF6NHHRFBTDWEKOSI.jpg?auth=7b03bc25701091499b92298ed9eab554dc46b95e3e6040c46f4343ad19ae8245&smart=true&width=350&height=197&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://img.mdzol.com/nesHLHO44kzMQPlfqZqblQePkPICp9NliwdyNz-v32U/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy9lZmUvNTUwMjIyOTA1ODQwMDEuanBn",
+          "fuente": "MDZ",
+          "credito": "EFE / MDZ",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-arthur-sales-grave-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: sasint / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué se sabe de su salud",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Un golpe en la práctica del sábado",
+          "texto": "El delantero de **24 años** se lesionó la cabeza entrenando con el **Mamelodi Sundowns** y fue operado de urgencia. El club no detalló la lesión ni la cirugía."
+        },
+        {
+          "etiqueta": "Cómo sigue",
+          "titular": "Internado en Ciudad del Cabo",
+          "texto": "Según **CNN Brasil**, está en terapia intensiva; el club **no lo confirmó**. Se postergó el partido ante **Stellenbosch** por la liga sudafricana."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-murio-raul-padovani",
       "cat": "noticias-am",
