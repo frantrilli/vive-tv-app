@@ -1,7 +1,137 @@
 {
-  "actualizado": "2026-12-20T16:12:00-03:00",
-  "tanda": "2026-12-20-1612",
+  "actualizado": "2026-12-20T17:12:00-03:00",
+  "tanda": "2026-12-20-1712",
   "items": [
+    {
+      "id": "2026-12-20-murio-raul-padovani",
+      "cat": "noticias-am",
+      "volanta": "ADIÓS",
+      "titulo": "Murió Raúl Padovani, el galán de Música en libertad",
+      "resumen": "El cantante y actor tenía 76 años y se hizo conocido en los 70 con el ciclo juvenil de Canal 9. La noticia se conoció este domingo; no se informó la causa.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/teleshow/2026/12/20/murio-el-cantante-raul-padovani/",
+      "fecha": "2026-12-20T15:09:00-03:00",
+      "tanda": "2026-12-20-1712",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te acordás de Música en libertad? Contanos qué canción suya tarareabas",
+        "datoLocal": "Es tendencia en Google Argentina. Un dato curioso: en la película ¡Qué linda es mi familia! (1980) le puso la voz a Diego Maradona.",
+        "ideaNota": "Salir a la peatonal con su hit 'Una noche excepcional' y preguntar a los mayores de 60 si lo reconocen"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/SGP5PGRANVDUFNMXZHNSZ633YQ.jpg?auth=2981f730a250a21b66c2668b1e643120a1872a044b77aaf61c3b4aef2fb4957f&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://cdn1.eldia.com/122026/1797795732379.jpeg?&cw=1200&ch=630",
+          "fuente": "El Día",
+          "credito": "El Día",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/6TS6PQZB75E5XMLQQLLWDFMENY.jpg?auth=72f09b694f06042121e88d05685f6de6f3f8f4ca2bbc2eec31911df27e5e165d&smart=true&width=350&height=263&quality=85",
+          "fuente": "Infobae",
+          "credito": "Elenco de Música en libertad / Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-murio-raul-padovani-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: tookapic / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé sus hits y sus películas",
+      "carrusel": [
+        {
+          "etiqueta": "Su carrera",
+          "titular": "De Avellaneda a la TV de los 70",
+          "texto": "Nació en **1949** en Avellaneda y debutó en **1970** en Música en libertad, por Canal 9, donde integró el grupo **Los Cactus**."
+        },
+        {
+          "etiqueta": "El recuerdo",
+          "titular": "Un hit de Palito y la voz de Diego",
+          "texto": "Su gran éxito fue **Una noche excepcional**, tema de Palito Ortega. En el cine actuó con **Luis Sandrini** y dobló la voz de **Maradona** en 1980."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-arquero-salvo-rival",
+      "cat": "deporte",
+      "volanta": "QUÉ GESTO",
+      "titulo": "Un arquero dejó el arco y le salvó la vida a un rival desmayado",
+      "resumen": "Pasó en un partido de la Copa Confederación africana en Argelia: tras un choque, el defensor quedó inconsciente y el árbitro siguió el juego. El arquero lo asistió y el jugador ya está fuera de peligro.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/20/impactante-video-un-arquero-le-salvo-la-vida-a-un-rival-tras-un-choque-entre-ambos-que-dejo-inconsciente-al-jugador/",
+      "fecha": "2026-12-20T08:57:00-03:00",
+      "tanda": "2026-12-20-1712",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Viste alguna vez algo así en una cancha? ¿Quién merece un premio?",
+        "datoLocal": "El nombre del arquero, Farid Chaâl, es tendencia en Google Argentina. Sirve para recordar qué hacer ante un desmayo en el fútbol amateur del fin de semana.",
+        "ideaNota": "Consultar a un médico de la Liga Rosarina o del SIES sobre primeros auxilios en canchas de barrio"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/XYY2HMYURFFF7KT47H57JULJNA.jpg?auth=76cdd6c78653c4f3edf635ee7eb7178e2a6ebb6f3617a48300bb14aca6bf5e8c&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797710192699/sites/rosario3/img/2026/12/19/arquero.jpg_928314580.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/6SC3EAS2AVCJLA5KOCG6YQYZB4.jpg?auth=d3b64ca7d7c58626e30efbce049efa86c55b73940686013b721ea8e26405474d&smart=true&width=350&height=197&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-arquero-salvo-rival-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: KeithJJ / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo fue la jugada",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Un choque en el minuto 78",
+          "texto": "**Farid Chaâl**, arquero del Belouizdad, chocó con **Exoucia Moanda** (Maniema Union). El defensor cayó inconsciente y el juez no frenó el partido."
+        },
+        {
+          "etiqueta": "El gesto",
+          "titular": "Le despejó las vías aéreas",
+          "texto": "El arquero le levantó la cabeza y le abrió la boca para que no se ahogara. Moanda salió en **camilla**, despertó y su club dice que está **fuera de peligro**."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-parana-alerta-santa-fe",
       "cat": "alerta",
