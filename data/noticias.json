@@ -1,7 +1,71 @@
 {
-  "actualizado": "2026-12-20T19:12:00-03:00",
-  "tanda": "2026-12-20-1912",
+  "actualizado": "2026-12-20T21:16:00-03:00",
+  "tanda": "2026-12-20-2116",
   "items": [
+    {
+      "id": "2026-12-20-despedida-tevez-goles",
+      "cat": "deporte",
+      "volanta": "ADIÓS APACHE",
+      "titulo": "Doblete de Messi y gol del Kily en la fiesta de Tevez",
+      "resumen": "Al descanso, los Amigos del Apache le ganaban 4-3 a los históricos de Boca, con dos goles de Messi y uno del rosarino Kily González. Tevez metió dos y Palermo el otro; el resultado final no estaba confirmado al cierre de esta tanda.",
+      "fuente": "T13",
+      "url": "https://www.t13.cl/noticia/deportes13/goles-despedida-tevez-resumen-vivo-videos-del-boca-vs-amigos-del-apache-20-12-2026",
+      "fecha": "2026-12-20T21:01:00-03:00",
+      "tanda": "2026-12-20-2116",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué te quedó de la noche: el doblete de Messi o el llanto de Palermo?",
+        "datoLocal": "Dos rosarinos en la red: Messi hizo dos goles para los Amigos del Apache y Kily González marcó el tercero con asistencia de Leo.",
+        "ideaNota": "Juntar hinchas de Boca de Rosario que vieron la despedida y pedirles su recuerdo del Apache; sumar la mirada de los canallas sobre el gol del Kily."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.minutouno.com/p/43d859a1f70d1cb94e5a1bccee759653/adjuntos/150/imagenes/043/845/0043845691/1200x675/smart/tevez.jpg",
+          "fuente": "Minuto Uno",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.c5n.com/p/cae9e30fa5e873f2d8046036a0d4278d/adjuntos/326/imagenes/000/397/0000397543/790x0/smart/boca-carlos-tevez.jpg",
+          "fuente": "C5N",
+          "credito": "REUTERS/Natacha Pisarenko",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Carlitos_Tevez_at_La_Boca%2C_Buenos_Aires_ARG.jpg/1280px-Carlitos_Tevez_at_La_Boca%2C_Buenos_Aires_ARG.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Stefano Vigorelli / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "The White House / Dominio público",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        }
+      ],
+      "carruselBajada": "Mirá los goles y lo más emotivo",
+      "carrusel": [
+        {
+          "etiqueta": "El primer tiempo",
+          "titular": "Siete goles antes del descanso",
+          "texto": "**Messi** abrió a los 9 con pase de Giggs y repitió de cabeza a los 33 tras centro del Kun. Giggs y el **Kily González** también marcaron. Al descanso: **4-3** para los Amigos."
+        },
+        {
+          "etiqueta": "Los momentos",
+          "titular": "La 10 de Diego y el llanto del Titán",
+          "texto": "Tevez hizo **dos goles** y pidió una camiseta de Boca con el **10 de 1981** en homenaje a Maradona. **Palermo** entró de la mano de un nene, lloró con la ovación y también convirtió."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-fito-paez-deja-escenarios-2027",
       "cat": "noticias-am",
@@ -1967,136 +2031,6 @@
           "etiqueta": "Invitados",
           "titular": "Messi, Lele Pons y Ricky Montaner",
           "texto": "**Messi y Antonela** llegaron escoltados por la policía. También se vio a **Lele Pons**, Greeicy, Stefi Roitman y Ángela Torres. Según trascendió, ofició **Guido, hermano de De Paul**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-river-belgrano-trofeo",
-      "cat": "deporte",
-      "volanta": "FINAL",
-      "titulo": "River le pasó por arriba a Belgrano: 4-0 en la final del Kempes",
-      "resumen": "Con goles de Driussi, Almada, Montiel y Correa, River goleaba 4-0 a Belgrano a los 83 minutos de la final del Trofeo de Campeones en Córdoba. El pitazo final y la vuelta olímpica todavía no estaban confirmados en las coberturas al momento de esta tanda.",
-      "fuente": "Noticias Argentinas",
-      "url": "https://noticiasargentinas.com/deportes/river-y-belgrano-se-enfrentan-por-el-titulo-en-el-trofeo-de-campeones_a6b2551904a5b9f0f0b924383",
-      "fecha": "2026-12-19T21:06:00-03:00",
-      "tanda": "2026-12-19-2112",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Quién fue la figura de la final? Dejanos tu voto",
-        "datoLocal": "Es el último título que se juega en el fútbol argentino este año; Central había perdido con River la final del Clausura por penales",
-        "ideaNota": "Salir a preguntar a hinchas rosarinos si River es el mejor equipo del año y cómo ven a Central y Newell's para 2027"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://pxcdn.0223.com.ar/f/122026/1797722572640.jpeg",
-          "fuente": "0223",
-          "credito": "0223",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.diariouno.com.ar/p/4cafaa1d9173e3a5d648b4946ded9682/adjuntos/298/imagenes/009/865/0009865925/1200x675/smart/river-belgrano2.jpg",
-          "fuente": "Diario UNO",
-          "credito": "Diario UNO",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.diariouno.com.ar/p/5796a15b51aada886773006055f430df/adjuntos/298/imagenes/009/865/0009865912/1200x0/smart/river-belgrano1.jpg",
-          "fuente": "Diario UNO",
-          "credito": "Diario UNO",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-19/2026-12-19-river-belgrano-trofeo-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Pexels / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo cayeron los cuatro goles",
-      "carrusel": [
-        {
-          "etiqueta": "Los goles",
-          "titular": "Driussi abrió y el resto fue fiesta",
-          "texto": "**Sebastián Driussi** puso el 1-0 a los 32' tras un pase de Montiel. En el complemento estiraron **Thiago Almada** y **Gonzalo Montiel**, y **Ángel Correa** cerró la goleada."
-        },
-        {
-          "etiqueta": "Se picó",
-          "titular": "Tensión en el cierre del partido",
-          "texto": "En el segundo tiempo hubo expulsiones: el arquero suplente de River **Ezequiel Centurión** y dos ayudantes de **Ricardo Zielinski**, el DT de Belgrano, según **Diario UNO**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-madryn-asciende-colon",
-      "cat": "deporte",
-      "volanta": "ASCENSO",
-      "titulo": "Colón se quedó sin Primera: Madryn le ganó 3-2 y subió",
-      "resumen": "En el Abel Sastre, Deportivo Madryn venció a Colón de Santa Fe en la final del Reducido y jugará en Primera por primera vez en su historia. El Sabalero, con diez desde el final del primer tiempo, seguirá en la Primera Nacional.",
-      "fuente": "Canal 26",
-      "url": "https://www.canal26.com/deportes/2026/12/19/deportivo-madryn-le-gano-a-colon-y-ascendio-a-primera-division-por-primera-vez-en-su-historia/",
-      "fecha": "2026-12-19T19:40:00-03:00",
-      "tanda": "2026-12-19-2012",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te dolió el golpe de Colón o festejás por el equipo nuevo de Chubut? Contanos",
-        "datoLocal": "Colón, el club de la capital provincial, se queda otro año en la Primera Nacional: el último ascenso se fue a Chubut",
-        "ideaNota": "Preguntar a hinchas de Colón que viven en Rosario cómo vivieron la final y qué esperan para el año que viene"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.todojujuy.com/p/74055105913a68533d5bfce86749ab66/adjuntos/227/imagenes/003/495/0003495294/1200x675/1446x1046:1466x1066/deportivo-madryn-ascendio-primera-division.png",
-          "fuente": "TodoJujuy",
-          "credito": "TodoJujuy",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/el-estadio-empieza-a-estar-casi-en-su-capacidad-BJWOBL2RVNHPTER2WD3JLB4EN4.JPEG?auth=2f100082543bf1052fa5368cc8ba7d58e9a650c17468d99420824c6e97954fc4&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Santiago Filipuzzi / La Nación",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/una-vista-del-estadio-sastre-en-puerto-3A6AG2T2DBH6BLYKKNOTJRNWHM.JPEG?auth=2a5ba8539ef99dfaab2be4d0def9a4bbf90d7eb79be6ed74bd64c75f234cb302&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Santiago Filipuzzi / La Nación",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-19/2026-12-19-madryn-asciende-colon-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Fotorech / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo fueron los cinco goles",
-      "carrusel": [
-        {
-          "etiqueta": "El partido",
-          "titular": "Solís, la figura del Madryn",
-          "texto": "**Nazareno Solís** abrió la cuenta apenas arrancó y volvió a marcar a los 6' del complemento. **Alan Bonansea** había igualado para Colón a los 34' del primer tiempo."
-        },
-        {
-          "etiqueta": "El cierre",
-          "titular": "Con diez, Colón no alcanzó",
-          "texto": "**Mauro Peinipil** se fue expulsado por doble amarilla antes del descanso. **Luis Silba** hizo el 3-1 tras revisión del VAR y **Julián Marcioni** descontó a los 26' del segundo tiempo."
         }
       ]
     }
