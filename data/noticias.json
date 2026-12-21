@@ -1,7 +1,105 @@
 {
-  "actualizado": "2026-12-21T10:12:00-03:00",
-  "tanda": "2026-12-21-1012",
+  "actualizado": "2026-12-21T11:12:00-03:00",
+  "tanda": "2026-12-21-1112",
   "items": [
+    {
+      "id": "2026-12-21-quini-navidad-siempre-sale",
+      "cat": "noticias",
+      "volanta": "QUINI 6",
+      "titulo": "Quini 6 navideño: 47 ganadores de más de US$63.000, tres santafesinos",
+      "resumen": "El sorteo especial del domingo dejó vacantes los pozos grandes, pero el Siempre Sale repartió 63.829 dólares a cada uno de 47 apostadores. El miércoles se juegan $10.600 millones.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/informacion-general/quini-6-especial-navidad-cuantos-millones-se-llevaron-los-ganadores-del-siempre-sale-n10298696.html",
+      "fecha": "2026-12-21T08:26:00-03:00",
+      "tanda": "2026-12-21-1112",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Jugaste al Quini de Navidad? ¿Qué harías con el pozo del miércoles?",
+        "datoLocal": "Tres de los 47 ganadores del Siempre Sale son de la provincia de Santa Fe; la nota no dice si alguno es de Rosario",
+        "ideaNota": "Visitar agencias de lotería de Rosario y preguntar si vendieron alguna boleta ganadora"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/534b9998140a584acae704f71d0df392/adjuntos/203/imagenes/102/151/0102151657/1200x675/smart/image-2025-01-23t164754292jpg.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital / Archivo",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-quini-navidad-siempre-sale-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Carlos_Bonilla_Miranda / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números y los premios",
+      "carrusel": [
+        {
+          "etiqueta": "El sorteo",
+          "titular": "Pozos vacantes y un Siempre Sale generoso",
+          "texto": "Nadie acertó los seis en Tradicional, La Segunda ni Revancha. En el **Siempre Sale** cobran **47 apostadores**, **63.829 dólares** cada uno; tres son santafesinos."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "El miércoles, un pozo de $10.600 millones",
+          "texto": "El próximo sorteo es el **miércoles 23** a las **21.15**. Los números del Tradicional fueron **09, 28, 31, 34, 35 y 45**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-doble-nocaut-viral",
+      "cat": "viral",
+      "volanta": "INSÓLITO",
+      "titulo": "Doble nocaut: se pegaron a la vez y cayeron juntos a la lona",
+      "resumen": "En una velada en Wolverhampton, Inglaterra, Ashley Small y Tim Healy se conectaron al mismo tiempo en el segundo round. El árbitro le dio la victoria a Small.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/deportes/insolito-doble-nocaut-se-golpearon-al-mismo-tiempo-y-cayeron-juntos-a-la-lona-20261220-0021.html",
+      "fecha": "2026-12-20T18:00:00-03:00",
+      "tanda": "2026-12-21-1112",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Quién ganó para vos? Mirá la imagen y opiná",
+        "datoLocal": "No apareció un viral rosarino nuevo en esta tanda; este es de alcance mundial",
+        "ideaNota": "Preguntarle a un boxeador o árbitro rosarino cómo se resuelve un doble nocaut"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797806901367/sites/rosario3/img/2026/12/20/box.jpg_2006535973.jpg",
+          "fuente": "Rosario3",
+          "credito": "Imagen TV",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-doble-nocaut-viral-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: WikiImages / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate cómo lo definió el árbitro",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Golpe cruzado a los 20 segundos",
+          "texto": "En el **segundo asalto**, Ashley Small y Tim Healy lanzaron la mano a la vez y **los dos cayeron**. Fue en la velada **Reign II**, en Wolverhampton."
+        },
+        {
+          "etiqueta": "El fallo",
+          "titular": "Ganó el que se levantó",
+          "texto": "El árbitro **Kenny Rainford** cortó la pelea porque Healy no podía seguir y declaró ganador a **Small por nocaut técnico**."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-ciclista-82-avellaneda",
       "cat": "noticias",
