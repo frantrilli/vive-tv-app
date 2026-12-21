@@ -1,7 +1,258 @@
 {
-  "actualizado": "2026-12-21T13:12:00-03:00",
-  "tanda": "2026-12-21-1312",
+  "actualizado": "2026-12-21T14:12:00-03:00",
+  "tanda": "2026-12-21-1412",
   "items": [
+    {
+      "id": "2026-12-21-corte-luz-centro-rosario",
+      "cat": "alerta",
+      "volanta": "APAGÓN",
+      "titulo": "Apagón al mediodía: el centro y la peatonal Córdoba quedaron sin luz",
+      "resumen": "Cerca de las 12 se cortó la luz en el centro, barrio Martin, República de la Sexta y parte de zona norte. En la mayoría de los casos volvió entre media hora y una hora después; la EPE no confirmó la causa.",
+      "fuente": "Radiofónica",
+      "url": "https://radiofonica.com/apagon-en-plena-previa-navidena-el-centro-de-rosario-se-quedo-sin-luz/",
+      "fecha": "2026-12-21T14:05:00-03:00",
+      "tanda": "2026-12-21-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te agarró el corte en el centro? ¿Cuánto tardó en volver en tu cuadra?",
+        "datoLocal": "Afectó la peatonal Córdoba y el microcentro, barrio Martin, República de la Sexta y puntos de zona norte, en plena semana de compras navideñas.",
+        "ideaNota": "Recorrer la peatonal Córdoba y preguntar a los comerciantes cuánto les costó el corte en la previa de Navidad."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/38c87775e68c75f4ccd54067eeb2b261/adjuntos/203/imagenes/103/604/0103604646/1200x675/smart/corte-luz.jpg",
+          "fuente": "La Capital",
+          "credito": "Sebastián Suárez Meccia / La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://radiofonica.com/wp-content/uploads/2026/03/epe-santa-fe.jpg",
+          "fuente": "Radiofónica",
+          "credito": "Radiofónica (archivo)",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://rosariolaciudad.com.ar/assets/Corte-de-luz-en-Rosario-el-centro-y-varios-barrios-quedaron-sin-suministro-electrico.webp",
+          "fuente": "Rosario la Ciudad",
+          "credito": "Rosario la Ciudad",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-corte-luz-centro-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Couleur / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué zonas y cuánto duró",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Sin luz en pleno microcentro",
+          "texto": "El corte arrancó **cerca de las 12** y pegó fuerte en la **peatonal Córdoba**, además de barrio Martin, República de la Sexta y parte de **zona norte**."
+        },
+        {
+          "etiqueta": "Qué dijo la EPE",
+          "titular": "Volvió, pero sin causa confirmada",
+          "texto": "El servicio regresó en general **entre 30 minutos y una hora**. La EPE mencionó **ensayos** por la nueva estación de Mendoza y Buenos Aires, pero no aclaró si tuvieron que ver."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-google-alerta-inundacion-rosario",
+      "cat": "noticias",
+      "volanta": "OJO AL AVISO",
+      "titulo": "La alerta de Google por inundación en Rosario: qué significa",
+      "resumen": "Muchos rosarinos recibieron en el celular un aviso de Google de riesgo de inundación repentina. Es una predicción hecha con inteligencia artificial, no una orden de evacuación, y el Paraná sigue debajo del nivel de alerta.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/riesgo-inundacion-rosario-que-hay-detras-la-notificacion-que-envio-google-n10298753.html",
+      "fecha": "2026-12-21T12:32:00-03:00",
+      "tanda": "2026-12-21-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te llegó el aviso de Google? ¿Te asustaste o lo ignoraste?",
+        "datoLocal": "El río marcaba 4,87 m en el puerto de Rosario: 13 cm por debajo del alerta (5 m) y 43 cm del nivel de evacuación (5,30 m). Protección Civil no reportaba evacuados en el departamento.",
+        "ideaNota": "Mostrar en cámara cómo llega la notificación y consultar a Protección Civil qué hacer cuando aparece un aviso así."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/4a149ddf329f5e7381ea50ab16751443/adjuntos/203/imagenes/103/604/0103604558/642x0/smart/riesgo-inundacion-repentina.png",
+          "fuente": "La Capital",
+          "credito": "La Capital (captura de la notificación)",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/26229bbdc21b5bc23e5c3eb369f17f51/adjuntos/203/imagenes/103/604/0103604556/1200x675/smart/crecida-parana.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Screenshot_2023-05-30_2.53.01_PM.width-1300.png",
+          "fuente": "Google",
+          "credito": "Google Flood Hub (blog oficial de Google)",
+          "licencia": "oficial",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-google-alerta-inundacion-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: PublicDomainPictures / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué dice el río de verdad",
+      "carrusel": [
+        {
+          "etiqueta": "El aviso",
+          "titular": "Una predicción, no una evacuación",
+          "texto": "Google estima con **inteligencia artificial** la chance de una crecida en las **próximas 24 horas**, cruzando lluvias, ríos, satélite y terreno, en zonas de **20 x 20 km**."
+        },
+        {
+          "etiqueta": "El río hoy",
+          "titular": "El Paraná, debajo del alerta",
+          "texto": "El parte provincial marcaba **4,87 m** en el puerto de Rosario, sin cambios en 24 horas. El alerta es a los **5 m** y la evacuación a los **5,30 m**. No había evacuados."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-ginobili-salon-fama-fiba",
+      "cat": "deporte",
+      "volanta": "BÁSQUET",
+      "titulo": "Manu Ginóbili, otra vez inmortal: entra al Salón de la Fama FIBA",
+      "resumen": "El bahiense integra la clase 2027 del Salón de la Fama de la FIBA junto a Tony Parker y Carmelo Anthony. La ceremonia será en Doha, en el cierre del Mundial de Qatar.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/merecido-reconocimiento-manu-ginobili-ingresara-al-salon-la-fama-la-fiba-n10298791.html",
+      "fecha": "2026-12-21T13:35:00-03:00",
+      "tanda": "2026-12-21-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cuál es tu jugada favorita de Manu? Contanos en los comentarios",
+        "datoLocal": "Es el segundo Salón de la Fama para Ginóbili, que ya había entrado al de la NBA en 2022. La ceremonia será en Doha durante el último fin de semana del Mundial (27 de agosto al 12 de septiembre).",
+        "ideaNota": "Hablar con un club de básquet de Rosario sobre qué significó la Generación Dorada para los chicos que hoy entrenan."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/65c2b08884ca7ff671af1fd04c0e5a42/adjuntos/203/imagenes/100/123/0100123113/1200x675/smart/manu-ginobilipng.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.a24.com/p/cdeac7528337ec73491e615b8c9a8a6f/adjuntos/296/imagenes/009/866/0009866558/1200x675/smart/imagenes-notas-a24-2026-12-21t133721052.png",
+          "fuente": "A24",
+          "credito": "A24",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-ginobili-salon-fama-fiba-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: daschorsch / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "video": {
+        "url": "https://x.com/FIBA/status/2134968983535407210",
+        "plataforma": "X",
+        "autor": "@FIBA",
+        "credito": "Video: @FIBA en X",
+        "nota": "Anuncio oficial de FIBA insertado en la nota de La Capital; revisar si trae video antes de bajarlo"
+      },
+      "carruselBajada": "Conocé con quiénes entra y su legado",
+      "carrusel": [
+        {
+          "etiqueta": "La clase 2027",
+          "titular": "Junto a Parker y Carmelo Anthony",
+          "texto": "También entran **Sheryl Swoopes**, Lauren Jackson, Hamchetou Maïga-Ba y Ann Wauters, más el DT **Zeljko Obradovic**. La ceremonia será en **Doha**, en el Mundial."
+        },
+        {
+          "etiqueta": "El legado",
+          "titular": "Oro olímpico y cuatro anillos",
+          "texto": "Lideró el **oro en Atenas 2004**, sumó el bronce en Beijing 2008 y **cuatro títulos NBA** con San Antonio. Jugó **104 partidos** con la Selección y su 5 está retirada."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-illya-kuryaki-rosario-lunario",
+      "cat": "noticias-am",
+      "volanta": "RECITAL",
+      "titulo": "Illya Kuryaki vuelve a tocar en Rosario después de 11 años",
+      "resumen": "Dante Spinetta y Emmanuel Horvilleur abren las Noches del Lunario 2027: tocan el sábado 13 de febrero en el Anfiteatro Municipal. Las entradas ya están a la venta.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/zoom/illya-kuryaki-the-valderramas-vuelve-rosario-despues-once-anos-n10298778.html",
+      "fecha": "2026-12-21T13:01:00-03:00",
+      "tanda": "2026-12-21-1412",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Fuiste a verlos hace 11 años? ¿Qué tema no puede faltar?",
+        "datoLocal": "Es el primer show confirmado de Noches del Lunario 2027, el sábado 13 de febrero en el Anfiteatro Municipal. Entradas por EntradaPlay; la nota no informa precios.",
+        "ideaNota": "Preguntar en la Costanera qué banda quieren ver en el próximo Lunario y armar un ranking con los fans."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/63d42a700c40b655444eefa80e7b08b7/adjuntos/203/imagenes/005/867/0005867735/1200x675/smart/illya-kuryaki-la-jornada-cierre-del-cosquin-rock.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital (Cosquín Rock, archivo)",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://es.rollingstone.com/wp-content/uploads/2025/01/VVXNYLY7FRECXMHDVO6CHGKIVY.jpg",
+          "fuente": "Rolling Stone",
+          "credito": "Marcelo Gómez / Archivo LN",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-illya-kuryaki-rosario-lunario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Activedia / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cuándo tocan y dónde sacar entradas",
+      "carrusel": [
+        {
+          "etiqueta": "El show",
+          "titular": "Sábado 13 de febrero, Anfiteatro",
+          "texto": "El dúo de **Dante Spinetta** y **Emmanuel Horvilleur** inaugura la grilla de **Noches del Lunario 2027** en el Anfiteatro Municipal."
+        },
+        {
+          "etiqueta": "Entradas",
+          "titular": "Ya están a la venta",
+          "texto": "Se consiguen por **EntradaPlay**. La nota no detalla precios. Es su regreso a Rosario después de **11 años**."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-paro-cgt-ollas-cortes-rosario",
       "cat": "ahora",
@@ -758,78 +1009,6 @@
       ]
     },
     {
-      "id": "2026-12-21-coudet-elche",
-      "cat": "deporte",
-      "volanta": "EX CENTRAL",
-      "titulo": "El Chacho Coudet dirigirá al Elche y vuelve a España",
-      "resumen": "El ex DT de Central y River firmó con el club español hasta diciembre de 2028, con opción a un año más. Así queda descartado como alternativa para el banco canalla.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/el-chacho-coudet-vuelve-dirigir-europa-luego-su-frustrante-paso-river-n10298623.html",
-      "fecha": "2026-12-20T13:10:00-03:00",
-      "tanda": "2026-12-21-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te hubiera gustado que el Chacho volviera a Central?",
-        "datoLocal": "Belloso contó que lo llamó varias veces para que regrese a Arroyito; con este pase queda afuera de la lista para el banco canalla",
-        "ideaNota": "Repasar con hinchas canallas el ciclo del Chacho en Central"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/b25c90748ab2aaed31c7f3ed60aa8390/adjuntos/203/imagenes/103/362/0103362637/2026-08-27-coudet.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/8b815752ac8895fec5dcf90d75cd30d4/adjuntos/203/imagenes/103/154/0103154064/642x0/smart/la-primera-vez-que-coudet-enfrento-central-como-tecnico-al-canalla-lo-dirigia-leo-fernandez.JPG",
-          "fuente": "La Capital",
-          "credito": "Héctor Río / La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Exterior_del_estadio_Mart%C3%ADnez_Valero.jpg/1280px-Exterior_del_estadio_Mart%C3%ADnez_Valero.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Magicloren / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-coudet-elche-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: derJani / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "video": {
-        "url": "https://x.com/elchecf/status/2134385818324066753",
-        "plataforma": "X",
-        "autor": "@elchecf",
-        "credito": "Video: @elchecf en X",
-        "nota": "Insertado en la nota de La Capital: anuncio oficial del Elche"
-      },
-      "carruselBajada": "Mirá los detalles del contrato",
-      "carrusel": [
-        {
-          "etiqueta": "El pase",
-          "titular": "Contrato hasta 2028 en España",
-          "texto": "El **Elche** lo eligió para reemplazar a **Martín Anselmi**. Firmó hasta **diciembre de 2028**, con una temporada más si se cumplen objetivos."
-        },
-        {
-          "etiqueta": "El contexto",
-          "titular": "Tras River, y lejos de Arroyito",
-          "texto": "Dejó **River** hace tres meses por malos resultados. **Belloso** lo había tentado para volver a Central, pero el Chacho respondió que todavía **no quería regresar** al país."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-consumo-problematico-santa-fe",
       "cat": "noticias",
       "volanta": "SALUD",
@@ -875,63 +1054,6 @@
           "etiqueta": "Dónde pedir ayuda",
           "titular": "Líneas y espacios en la provincia",
           "texto": "Los teléfonos son **0800-268-5640** y **3415407653**. Además hay **15 espacios Acompañarte** en 13 departamentos y unos **150 dispositivos** de Redes de Cuidado."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-rocio-robles-madre",
-      "cat": "noticias",
-      "volanta": "ROSARIO",
-      "titulo": "La mamá de Rocío Robles cree que le robaron a su beba en 1990",
-      "resumen": "Susana Tucio contó que su hija Florencia, nacida en el Hospital Provincial, fue declarada muerta días después y cuestiona esa versión. Presentó una denuncia ante la fiscalía federal.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/tras-el-testimonio-rocio-robles-su-mama-expuso-el-presunto-robo-su-hija-por-primera-vez-me-escuchan-n10298536.html",
-      "fecha": "2026-12-20T14:07:00-03:00",
-      "tanda": "2026-12-21-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Conocés algún caso de bebés robados en Rosario? Escribinos",
-        "datoLocal": "El caso apunta al Hospital Provincial, en zona sur, y se suma a las denuncias contra parteras rosarinas que impulsa el grupo Cardumen",
-        "ideaNota": "Entrevistar a integrantes de Cardumen sobre las búsquedas abiertas en Rosario"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/93e7ed7657b5f62ad8e2e0e1b6aeb661/adjuntos/203/imagenes/103/602/0103602072/1200x675/smart/susana-tucio-1912.jpg",
-          "fuente": "La Capital",
-          "credito": "Celina Mutti Lovera / La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/29725a06297e4c217d4ab868b6185dd9/adjuntos/203/imagenes/103/602/0103602074/642x0/smart/robles-1912.jpg",
-          "fuente": "La Capital",
-          "credito": "Celina Mutti Lovera / La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-rocio-robles-madre-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Engin_Akyurt / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué denunció la familia",
-      "carrusel": [
-        {
-          "etiqueta": "La historia",
-          "titular": "Florencia nació en julio de 1990",
-          "texto": "La beba nació el **10 de julio de 1990** en el **Hospital Provincial** y a los pocos días le dijeron a la familia que había muerto. Su madre duda de la autopsia y de los restos que le entregaron."
-        },
-        {
-          "etiqueta": "La causa",
-          "titular": "Denuncia en la Justicia federal",
-          "texto": "Tucio se presentó ante la fiscal federal **Soledad García**. En **2017** un ADN no logró identificar los restos. Por ahora **no hay imputados** en la causa."
         }
       ]
     },
@@ -1645,136 +1767,6 @@
           "etiqueta": "El recuerdo",
           "titular": "Un hit de Palito y la voz de Diego",
           "texto": "Su gran éxito fue **Una noche excepcional**, tema de Palito Ortega. En el cine actuó con **Luis Sandrini** y dobló la voz de **Maradona** en 1980."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-parana-alerta-santa-fe",
-      "cat": "alerta",
-      "volanta": "RÍO PARANÁ",
-      "titulo": "El Paraná llegó a 5,30 metros y entró en alerta en Santa Fe",
-      "resumen": "Con la crecida por El Niño, el hidrómetro del puerto santafesino marcó el nivel de alerta este domingo al mediodía. La evacuación se fija en 5,70 metros.",
-      "fuente": "Aire de Santa Fe",
-      "url": "https://www.airedesantafe.com.ar/santa-fe/fenomeno-el-nino-el-rio-parana-toco-el-nivel-alerta-el-puerto-santa-fe-n680793",
-      "fecha": "2026-12-20T13:37:00-03:00",
-      "tanda": "2026-12-20-1612",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Vivís cerca del río? Contanos cómo lo ves en tu zona",
-        "datoLocal": "La medición es del puerto de Santa Fe, aguas arriba de Rosario. La nota no trae datos del río frente a Rosario.",
-        "ideaNota": "Ir a la costanera rosarina y a las islas a ver cómo está el río y hablar con pescadores y guardavidas"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/4c3cd7ecced54025e4547fd7a2f93235/adjuntos/268/imagenes/003/981/0003981041/1200x675/smart/rio-parana-zona-del-puerto-santa-fe.png",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Aire de Santa Fe",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/051d836e53b636aeaf6adc3d6519cbdd/adjuntos/268/imagenes/003/981/0003981042/1200x0/smart/rio-parana-zona-del-puerto-santa-fe1.png",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Aire de Santa Fe",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.ellitoral.com/images/2023/12/07/FKrjvdYT-_1300x655__1.jpg",
-          "fuente": "El Litoral",
-          "credito": "El Litoral (crecida de diciembre de 2023)",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-parana-alerta-santa-fe-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Hermann / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cuánto falta para la evacuación",
-      "carrusel": [
-        {
-          "etiqueta": "La medición",
-          "titular": "Dos centímetros más en medio día",
-          "texto": "Prefectura registró **5,30 metros** a las 12 del domingo, contra 5,28 a la medianoche. La semana pasada el río había quedado en **5,23**, a un paso del alerta."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "La evacuación, a 40 centímetros",
-          "texto": "El umbral de evacuación en el puerto es **5,70 metros**. La crecida se explica por **El Niño**; la nota no detalla el pronóstico del INA para los próximos días."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-crimen-zona-sur",
-      "cat": "noticias",
-      "volanta": "ZONA SUR",
-      "titulo": "Ataque a tiros cerca de la colectora: un muerto y un herido grave",
-      "resumen": "El sábado a la noche, cerca de Pago de los Arroyos al 6800, encontraron a un hombre sin vida y a otro de 30 años con varios balazos, que quedó en estado crítico en el Heca. Todavía no se sabe quién disparó ni por qué.",
-      "fuente": "El Ciudadano",
-      "url": "https://elciudadanoweb.com/violento-episodio-en-zona-sur-un-hombre-murio-y-otro-permanece-en-estado-critico-tras-un-ataque-a-tiros/",
-      "fecha": "2026-12-20T12:56:00-03:00",
-      "tanda": "2026-12-20-1412",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo está la seguridad en tu barrio de zona sur?",
-        "datoLocal": "Pasó en la zona de Pago de los Arroyos y la colectora José María Rosa, cerca de Pineda. Los medios no coinciden en el barrio: Rosario3 dice San Martín Sur y El Ciudadano, Roque Sáenz Peña.",
-        "ideaNota": "Hablar con vecinos de la colectora sobre la iluminación y los patrullajes de noche"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/1e00e23c-c91b-483a-8bdc-1b102472e42a.jpg?width=1200&height=851",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797780593459/sites/rosario3/img/2026/12/20/heca.jpg_1825222445.jpg",
-          "fuente": "Rosario3",
-          "credito": "Archivo / Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://radiofonica.com/wp-content/uploads/2026/08/heca-rosario.jpg",
-          "fuente": "Radiofónica",
-          "credito": "Radiofónica",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-crimen-zona-sur-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Military_Material / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué encontró la policía",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Dos baleados a 100 metros",
-          "texto": "Cerca de las **21 del sábado**, la policía halló a un hombre muerto sobre la colectora y, a unos **100 metros**, a otro de **30 años** con heridas de bala."
-        },
-        {
-          "etiqueta": "La pista",
-          "titular": "Una moto sin patente",
-          "texto": "Cerca había una **moto sin chapa**, con el motor en marcha y posibles rastros de sangre, y **cartuchos calibre .22**. Investiga la fiscal **Agustina Eiris**."
         }
       ]
     }
