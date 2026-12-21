@@ -1,7 +1,178 @@
 {
-  "actualizado": "2026-12-21T15:12:00-03:00",
-  "tanda": "2026-12-21-1512",
+  "actualizado": "2026-12-21T16:12:00-03:00",
+  "tanda": "2026-12-21-1612",
   "items": [
+    {
+      "id": "2026-12-21-coto-ventas-online",
+      "cat": "ahora",
+      "volanta": "COMPRAS",
+      "titulo": "Coto apagó su tienda online por un problema de seguridad informática",
+      "resumen": "La cadena frenó de forma preventiva las compras por internet tras detectar movimientos raros en sus sistemas. Los locales atienden normal y la empresa no confirmó si hubo robo de datos.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/ecos365/noticias/coto-suspendio-las-ventas-online-en-plena-previa-de-navidad-por-una-amenaza-informatica-20261221-0013.html",
+      "fecha": "2026-12-21T15:33:00-03:00",
+      "tanda": "2026-12-21-1612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tenías un pedido online en Coto para las fiestas? Contanos qué te pasó",
+        "datoLocal": "A las 15 del lunes la web seguía cerrada y sin fecha de vuelta; quien necesite hacer las compras de Navidad tiene que ir a la sucursal, que funciona normal.",
+        "ideaNota": "Recorrer una sucursal de Coto en Rosario y preguntar a los clientes si se enteraron y cómo resolvieron las compras de las fiestas."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797878213205/sites/rosario3/img/2019/04/05/coto_fallo_justicia.jpg_1221018236.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Supermercado_Coto_en_Flores%2C_Ciudad_de_Buenos_Aires.jpg/1280px-Supermercado_Coto_en_Flores%2C_Ciudad_de_Buenos_Aires.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Just a Man / CC BY 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-coto-ventas-online-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Alexas_Fotos / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué se sabe y qué no",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "La web de Coto, fuera de servicio",
+          "texto": "La cadena activó sus protocolos y cortó las compras online tras ver **actividades inusuales**. Los reclamos en Downdetector crecieron desde el **domingo 20**, según la nota."
+        },
+        {
+          "etiqueta": "Lo que falta saber",
+          "titular": "Sin fecha de vuelta ni datos del alcance",
+          "texto": "Coto **no confirmó** filtración de datos ni robo de información bancaria. Tampoco se sabe qué pasa con los pedidos ya hechos. Las **sucursales** abren normal."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-anmat-reforma",
+      "cat": "noticias",
+      "volanta": "PAÍS",
+      "titulo": "Anmat: deja de controlar alimentos y cosméticos y cambia de nombre",
+      "resumen": "Un decreto publicado este lunes le cambia el nombre al organismo, disuelve el Instituto Nacional de Alimentos y reparte el control de comida y cosméticos entre Salud, Senasa e Industria.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/el-gobierno-reforma-la-anmat-cambia-de-nombre-y-no-controlara-mas-alimentos-y-cosmeticos-20261221-0009.html",
+      "fecha": "2026-12-21T09:30:00-03:00",
+      "tanda": "2026-12-21-1612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te da más o menos tranquilidad este cambio en los controles?",
+        "datoLocal": "Lo que comprás en el súper, desde alimentos hasta shampoo y lavandina, pasa a tener otros organismos de control; la Anmat queda para medicamentos, tecnología médica y ensayos clínicos.",
+        "ideaNota": "Consultar a una farmacéutica o a la delegación de Bromatología de Rosario qué cambia en el día a día con la nueva distribución de controles."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797857201543/sites/rosario3/img/2026/08/04/720_-_2026-08-04t184351_738.jpg_1221029627.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.ellitoral.com/images/2026/12/01/xtVCn0Aaj_1300x655__1.jpg",
+          "fuente": "El Litoral",
+          "credito": "El Litoral (imagen ilustrativa)",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-anmat-reforma-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá quién controla ahora cada cosa",
+      "carrusel": [
+        {
+          "etiqueta": "El decreto",
+          "titular": "Nuevo nombre, misma sigla",
+          "texto": "El **Decreto 1497/2026** la rebautiza Agencia Nacional de Medicamentos y Análisis de Tecnología Sanitaria. Se disuelven el **Inal**, la Conetec y la Catpros."
+        },
+        {
+          "etiqueta": "Quién controla qué",
+          "titular": "Alimentos y cosméticos cambian de manos",
+          "texto": "Los alimentos pasan a **Salud** con parte en el Senasa. Cosméticos, higiene y limpieza van a la **Secretaría de Industria** en 180 días. La Anmat queda con remedios y ensayos clínicos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-motochorros-jubilada-alberdi",
+      "cat": "noticias",
+      "volanta": "ZONA NORTE",
+      "titulo": "Iba al PAMI y dos motochorros la tiraron: tiene las dos muñecas rotas",
+      "resumen": "Una mujer de 65 años fue asaltada a las 6 de la mañana en Superí al 900, en barrio Alberdi. Le arrancaron la riñonera, cayó al piso y quedó internada.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/motochorros-asaltaron-a-una-jubilada-en-zona-norte-termino-internada-con-ambas-munecas-fracturadas-20261221-0012.html",
+      "fecha": "2026-12-21T10:30:00-03:00",
+      "tanda": "2026-12-21-1612",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te pasó algo parecido en tu barrio? ¿A qué hora salís a hacer trámites?",
+        "datoLocal": "Pasó en Superí al 900, cerca de Zelaya, en Alberdi, de madrugada y en el camino al PAMI. La nota no menciona detenidos.",
+        "ideaNota": "Ir a Superí y Zelaya a hablar con los vecinos que la ayudaron y preguntar por la seguridad en la zona a la mañana temprano."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797858176847/sites/rosario3/img/2026/12/21/superi_900_asalto.jpg_506286608.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Sin-titulo-4.png",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-motochorros-jubilada-alberdi-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Ikaika / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate cómo fue el ataque",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Le arrancaron la riñonera en la vereda",
+          "texto": "Dos hombres en una moto se subieron a la vereda en **Superí al 900** cerca de las **6** y le sacaron la riñonera con llaves, celular y documentos. Iba a sacar turnos al PAMI."
+        },
+        {
+          "etiqueta": "Cómo está",
+          "titular": "Internada en un sanatorio del centro",
+          "texto": "Tiene **las dos muñecas fracturadas** y, según su hijo, le van a hacer una placa de cadera. Perdió el conocimiento un rato. Hasta ahora **no hay detenidos** informados."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-circunvalacion-venado-tuerto",
       "cat": "noticias",
@@ -1127,55 +1298,6 @@
           "etiqueta": "El riesgo",
           "titular": "Prestaciones y locales en peligro",
           "texto": "La **Confederación Farmacéutica Argentina** advierte que varias farmacias podrían **dejar de dar algunas prestaciones** y otras están en **riesgo de cierre**. Piden revisar plazos y contratos."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-consumo-problematico-santa-fe",
-      "cat": "noticias",
-      "volanta": "SALUD",
-      "titulo": "Consumos problemáticos: Santa Fe atiende 150% más casos que en 2023",
-      "resumen": "La agencia provincial Aprecod pasó de 72.000 situaciones abordadas en 2023 a más de 182.000 en 2025, y en el primer semestre de 2026 ya superó las 103.000.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/consumo-problematico-los-casos-abordados-santa-fe-crecieron-mas-del-150-dos-anos-n10298634.html",
-      "fecha": "2026-12-20T15:23:00-03:00",
-      "tanda": "2026-12-21-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Conocés algún espacio de ayuda en tu barrio? Compartilo",
-        "datoLocal": "Quien necesite ayuda puede llamar al 0800-268-5640 o al 3415407653",
-        "ideaNota": "Visitar un dispositivo de Redes de Cuidado en Rosario y contar cómo trabajan"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/1172e0d7fbf641245ea40009822cad10/adjuntos/203/imagenes/103/603/0103603152/1200x675/smart/image-69.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-consumo-problematico-santa-fe-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: rebcenter-moscow / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé los números y dónde pedir ayuda",
-      "carrusel": [
-        {
-          "etiqueta": "Los números",
-          "titular": "De 72.000 a 182.000 casos",
-          "texto": "Aprecod abordó **72.000** situaciones en 2023 y **182.219** en 2025. En la primera mitad de 2026 ya van **más de 103.500**, el 56,8% de todo el año anterior."
-        },
-        {
-          "etiqueta": "Dónde pedir ayuda",
-          "titular": "Líneas y espacios en la provincia",
-          "texto": "Los teléfonos son **0800-268-5640** y **3415407653**. Además hay **15 espacios Acompañarte** en 13 departamentos y unos **150 dispositivos** de Redes de Cuidado."
         }
       ]
     },
