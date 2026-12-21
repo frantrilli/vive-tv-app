@@ -1,7 +1,788 @@
 {
-  "actualizado": "2026-12-21T17:21:00-03:00",
-  "tanda": "2026-12-21-1721",
+  "actualizado": "2026-12-21T18:21:00-03:00",
+  "tanda": "2026-12-21-1821",
   "items": [
+    {
+      "id": "2026-12-21-epe-factura-unico-vencimiento",
+      "cat": "noticias",
+      "volanta": "LUZ",
+      "titulo": "La boleta de la EPE pasa a tener un solo vencimiento",
+      "resumen": "Se termina el segundo vencimiento con recargo en la factura de luz. Quien pague tarde verá ese extra sumado en la boleta siguiente, sin hacer trámites.",
+      "fuente": "Aire de Santa Fe",
+      "url": "https://www.airedesantafe.com.ar/santa-fe/la-epe-modifica-las-facturas-luz-que-cambia-los-vencimientos-y-como-se-aplicaran-los-recargos-n680861",
+      "fecha": "2026-12-21T11:39:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te sirve el vencimiento único o preferías tener una segunda fecha?",
+        "datoLocal": "Vale para los usuarios de la EPE en toda la provincia, Rosario incluida. Las notas no precisan desde qué factura se aplica.",
+        "ideaNota": "Explicar con una boleta nueva en la mano dónde figuran la fecha límite y los recargos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/514b5aba2c0ae1cbfbe097ea9ea1b7e7/adjuntos/204/imagenes/103/605/0103605182/1200x675/smart/epe-factura.jpg",
+          "fuente": "UNO Santa Fe",
+          "credito": "UNO Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/cc18306dccaa48067e2ba0d10ba6dafb/adjuntos/268/imagenes/002/073/0002073394/1200x675/smart/epe-factura.png",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/f538c7ac20fdbf878b23beecde62b366/adjuntos/268/imagenes/003/801/0003801921/1156x0/smart/epe-conexiones-irregulares-energia-luz-puerto-santa-fe.jpeg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-epe-factura-unico-vencimiento-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: stevepb / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué pasa si pagás tarde",
+      "carrusel": [
+        {
+          "etiqueta": "Qué cambia",
+          "titular": "Una fecha límite por cuota",
+          "texto": "Cada cuota tendrá **un único vencimiento**. Desaparecen las fechas posteriores con recargo y también la **última fecha de pago en bancos**."
+        },
+        {
+          "etiqueta": "Si te atrasás",
+          "titular": "El recargo llega en la próxima",
+          "texto": "El extra se carga **solo** en la **boleta siguiente**, sin pasar por la oficina comercial. La factura estrena diseño y **código de barras**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-conciliacion-ate-anac",
+      "cat": "ahora",
+      "volanta": "FIESTAS",
+      "titulo": "Conciliación obligatoria: ATE frena las protestas en aeropuertos",
+      "resumen": "Trabajo intervino por 15 días en el conflicto entre ATE y la ANAC. El gremio dijo que acatará, así que quedan en pausa las medidas previstas del 22 al 31.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/21/paro-aeronautico-el-gobierno-dicto-la-conciliacion-obligatoria-para-garantizar-vuelos-en-las-fiestas/",
+      "fecha": "2026-12-21T17:23:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Volás en estas fiestas? Contanos si te tocaron la reserva",
+        "datoLocal": "En la lista de ATE había seis vuelos de Rosario. Figurar ahí no significaba estar cancelado: conviene confirmar el estado con la aerolínea.",
+        "ideaNota": "Ir al aeropuerto de Fisherton y consultar a pasajeros que viajan antes de Nochebuena."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/IXHE5H75KRA5DPNN4ZQSASNIL4.jpg?auth=679736d25a07402d757b352755e68ef64e8b240a288bd7a73a65488440c10621&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Jaime Olivos / Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2025/12/IMG_0286-1024x683.jpg",
+          "fuente": "RedBoing",
+          "credito": "Farid Dumat Kelzi / RedBoing",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/ff47b048e4f00f6f5a981ce9818c1362/adjuntos/203/imagenes/103/466/0103466357/1200x675/smart/a7117d82-0f74-4df4-acfa-dc4a095d975a.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-conciliacion-ate-anac-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: ClickerHappy / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué pasa con los vuelos",
+      "carrusel": [
+        {
+          "etiqueta": "La medida",
+          "titular": "Quince días sin protestas",
+          "texto": "La audiencia terminó **sin acuerdo** y el Gobierno dictó la conciliación por **15 días**. ATE debe levantar las medidas y la ANAC no puede tomar represalias."
+        },
+        {
+          "etiqueta": "Lo que estaba en juego",
+          "titular": "Eran 101 vuelos en nueve aeropuertos",
+          "texto": "El plan del gremio alcanzaba **85 vuelos de Aerolíneas**, 13 de JetSMART y 3 de American Jet. En la lista aparecían **seis de Rosario**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-mirtha-despedida-esta-noche",
+      "cat": "noticias-am",
+      "volanta": "ESTA NOCHE",
+      "titulo": "Mirtha se despide de la tele: a qué hora ver su último programa",
+      "resumen": "A los 99 años, la conductora cierra su ciclo con un especial grabado el viernes, con cena junto a Susana Giménez y más de cien invitados. Va a las 22.30 por El Trece.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/zoom/mirtha-legrand-se-despide-la-television-este-lunes-se-emite-su-ultimo-programa-n10298824.html",
+      "fecha": "2026-12-21T16:16:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué recuerdo te queda de los almuerzos de Mirtha?",
+        "datoLocal": "Se ve hoy, lunes 21, a las 22.30 por El Trece.",
+        "ideaNota": "Preguntar en la peatonal a distintas generaciones con quién miraban los almuerzos de Mirtha."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/IOQ5EIZHZBE55DDGAUQKJOGB7I.png?auth=0dea54896a44b080409f3ffd9a4e235053feecc0f2b55c109af93fc2a920b456&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/J6QTV3O7Z5D3HKGF7H6OIM6LGQ.png?auth=8219b7ce730fa1210cb6f6af2a7da4d3038f0534de6afed3aa1c213da6aa8a8d&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e5feaa5597f1b82775e428782c20ec8c/adjuntos/203/imagenes/101/453/0101453015/1200x675/smart/mirtha-legrandpng.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/DV5JHVBCGNH7RF56EFJX73YI3A.JPG?auth=9df67dfccbb0f41b17b88be883a9ce3578cad8333f0b325e905690af033a6f0a&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "RS Fotos / Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-mirtha-despedida-esta-noche-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: This_is_Engineering / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá quiénes estuvieron con ella",
+      "carrusel": [
+        {
+          "etiqueta": "La despedida",
+          "titular": "Una cena con Susana y un brindis",
+          "texto": "El especial se grabó en **Villa Ortúzar**. Hubo una cena con **Susana Giménez** y un brindis final. También fueron **Juana Viale** y Nacha Guevara, entre otros."
+        },
+        {
+          "etiqueta": "La historia",
+          "titular": "Un ciclo que nació en 1968",
+          "texto": "Arrancó el **3 de junio de 1968** como Almorzando con las estrellas. En cine había debutado mucho antes: fue en **1940**, a los **13 años**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-sorteo-copa-argentina",
+      "cat": "deporte",
+      "volanta": "COPA ARGENTINA",
+      "titulo": "Central y Newell’s conocen mañana su camino en la Copa Argentina",
+      "resumen": "El martes a las 14 se sortean en el predio de AFA los cruces de los 32avos de final de la edición 2027. Los dos rosarinos están en el bombo 2.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/sorteo-la-copa-argentina-central-y-newells-conoceran-sus-rivales-el-certamen-federal-n10298821.html",
+      "fecha": "2026-12-21T15:53:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué rival querés para tu equipo en el debut?",
+        "datoLocal": "El bombo 2 se cruza con el 5, según C5N. Ahí están Douglas Haig, Arsenal, Talleres de Escalada y Defensores de Villa Ramallo, entre otros.",
+        "ideaNota": "Hacer un sorteo casero con hinchas de los dos clubes antes del oficial."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/16f807443d08b85ed37436126158a86a/adjuntos/203/imagenes/103/605/0103605233/trofeo-copa-argentina-495066-131657.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.c5n.com/p/564843dad4591086a8c75bdf02f6bfb5/adjuntos/326/imagenes/000/413/0000413847/790x0/smart/copa-argentina.png",
+          "fuente": "C5N",
+          "credito": "C5N",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-sorteo-copa-argentina-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: planet_fox / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Descubrí los rivales posibles",
+      "carrusel": [
+        {
+          "etiqueta": "El sorteo",
+          "titular": "Mañana a las 14 en el predio de AFA",
+          "texto": "Participan **64 equipos**, repartidos en **seis bombos**. Todo se juega a partido único en cancha neutral y, si hay empate, se define por **penales**."
+        },
+        {
+          "etiqueta": "Lo que viene",
+          "titular": "Arranca el 20 de enero",
+          "texto": "Boca, el último campeón, abre el torneo. En el **bombo 5**, el de los posibles rivales rosarinos, aparecen **Douglas Haig**, **Arsenal** y Excursionistas."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-emae-octubre-baja",
+      "cat": "noticias",
+      "volanta": "ECONOMÍA",
+      "titulo": "Cuarto mes en baja: la actividad cayó 1,8% interanual en octubre",
+      "resumen": "Es el peor registro interanual del año. El comercio y la industria fueron los que más empujaron hacia abajo; minería y turismo quedaron entre los pocos que crecieron.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/economia/la-economia-argentina-encadeno-su-cuarto-mes-consecutivo-baja-n10298834.html",
+      "fecha": "2026-12-21T16:55:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo vienen las ventas de fin de año en tu barrio?",
+        "datoLocal": "El comercio, un sector con mucho peso en la ciudad, retrocedió 5,6% a nivel país. La nota no trae datos propios de Rosario.",
+        "ideaNota": "Recorrer San Luis y la peatonal para saber cómo comparan esta Navidad con la anterior."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/c97212d2a49f85f5fd3c39e3de2de47b/adjuntos/203/imagenes/103/269/0103269177/642x0/smart/comercios-mrb-117-1.jpg",
+          "fuente": "La Capital",
+          "credito": "Marcelo Rubén Bustamante / La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/Locales-vacios-calle-Rioja-5-1024x683-jpg.webp",
+          "fuente": "RedBoing",
+          "credito": "Farid Dumat Kelzi / RedBoing",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-emae-octubre-baja-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: nhattienle94 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué sectores crecen y cuáles no",
+      "carrusel": [
+        {
+          "etiqueta": "En rojo",
+          "titular": "Comercio e industria, los más pesados",
+          "texto": "El comercio bajó **5,6%** y la industria **2,6%** frente a octubre de 2025. La pesca se desplomó **51,1%**. Contra septiembre, el nivel general no se movió."
+        },
+        {
+          "etiqueta": "En verde",
+          "titular": "Solo 4 de 15 sectores subieron",
+          "texto": "Crecieron minería (**11,5%**), hoteles y restaurantes (**8,4%**), energía y salud. En diez meses, la economía todavía acumula una suba de **0,7%**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-identificaron-victima-zona-sur",
+      "cat": "noticias",
+      "volanta": "ZONA SUR",
+      "titulo": "Identificaron al hombre asesinado cerca de la colectora",
+      "resumen": "La víctima del ataque del sábado es Alan Domínguez, de 30 años. El otro baleado fue operado en el Heca y está estable. El motivo sigue sin conocerse.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/policiales/identificaron-un-joven-asesinado-este-fin-semana-la-zona-sur-rosario-n10298823.html",
+      "fecha": "2026-12-21T15:45:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué cambiarías para que tu barrio sea más seguro de noche?",
+        "datoLocal": "Ocurrió en Pago de los Arroyos al 6800, entre la colectora José María Rosa y Arequito, en San Martín Sur.",
+        "ideaNota": "Hablar con vecinos de San Martín Sur sobre la iluminación y los patrullajes en la colectora."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/5f0e722d32c6254ba35964b7e168cf79/adjuntos/203/imagenes/103/605/0103605207/642x0/smart/zona-sur-jose-maria-rosa-900-2112.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/1e00e23c-c91b-483a-8bdc-1b102472e42a.jpg?width=1200&height=851",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-identificaron-victima-zona-sur-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: ValynPi14 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué se sabe hasta ahora",
+      "carrusel": [
+        {
+          "etiqueta": "El caso",
+          "titular": "Confirmaron quién era la víctima",
+          "texto": "A **Alan Domínguez** lo hallaron en José María Rosa al 900, a unos **100 metros** del ataque. El sobreviviente recibió **cuatro balazos**."
+        },
+        {
+          "etiqueta": "La investigación",
+          "titular": "Una moto y cinco cartuchos",
+          "texto": "En la zona había una **KTM Duke 200**, dos proyectiles y **cinco cartuchos calibre 22**. La fiscal **Agustina Eiris** pidió testimonios y cámaras."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-sismo-tucuman",
+      "cat": "alerta",
+      "volanta": "TEMBLOR",
+      "titulo": "Tucumán tembló a la madrugada: el sismo fue de magnitud 4,9",
+      "resumen": "Ocurrió a las 4.23 de este lunes en el sur tucumano y se sintió también en Catamarca y Santiago del Estero. No se reportaron heridos ni daños.",
+      "fuente": "A24",
+      "url": "https://www.a24.com/actualidad/un-sismo-magnitud-49-sacudio-tucuman-la-madrugada-y-se-sintio-otras-dos-provincias-n1627907",
+      "fecha": "2026-12-21T10:27:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Sentiste alguna vez un temblor? Contanos dónde estabas",
+        "datoLocal": "No hay reportes de que se haya percibido en Rosario. Si tenés familia en el norte, la información inicial habla de cero heridos.",
+        "ideaNota": "Contactar por videollamada a rosarinos que viven en Tucumán para que cuenten cómo lo vivieron."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elonce-media.elonce.com/fotos/2026/12/21/m_1797866726_97493.webp",
+          "fuente": "El Once",
+          "credito": "Mapa: Inpres / El Once",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-sismo-tucuman-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Tumisu / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá dónde fue el epicentro",
+      "carrusel": [
+        {
+          "etiqueta": "El sismo",
+          "titular": "Epicentro cerca de La Cocha",
+          "texto": "El Inpres lo ubicó **24 km al oeste de La Cocha**, a **11 km** de profundidad. El primer cálculo daba 5,1 y después se corrigió a **4,9**."
+        },
+        {
+          "etiqueta": "Dónde se sintió",
+          "titular": "Tres provincias se despertaron",
+          "texto": "Se percibió en **Tucumán**, **Catamarca** y **Santiago del Estero**. La intensidad más alta fue en La Cocha y localidades catamarqueñas."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-uia-caputo-pacto-fiscal",
+      "cat": "noticias",
+      "volanta": "INDUSTRIA",
+      "titulo": "La UIA le llevó a Caputo un plan para bajar impuestos",
+      "resumen": "Los industriales entregaron un documento de 35 páginas que propone un pacto fiscal con las provincias. El sector suma 95.000 empleos formales menos desde agosto de 2023.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/economia/la-uia-le-presento-caputo-una-propuesta-reducir-presion-tributaria-y-fomentar-empleo-la-industria-n10298829.html",
+      "fecha": "2026-12-21T16:23:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué impuesto habría que bajar primero para que haya más trabajo?",
+        "datoLocal": "El plan apunta a Ingresos Brutos y Sellos, dos tributos que cobran las provincias, Santa Fe incluida.",
+        "ideaNota": "Visitar una pyme metalúrgica de la región y ver cuánto pesan los impuestos en un producto."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/534d565b5191d6515f047b51e969dfee/adjuntos/203/imagenes/103/605/0103605243/1200x675/smart/uia-caputo.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/09/luis-caputo-CFOSummit2026-1024x683.jpg",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-uia-caputo-pacto-fiscal-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: 652234 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué piden los industriales",
+      "carrusel": [
+        {
+          "etiqueta": "El pedido",
+          "titular": "Un pacto entre Nación y provincias",
+          "texto": "La UIA propone descontar **contribuciones patronales del IVA**, por etapas, y achicar **Ingresos Brutos** y **Sellos**. También pide más control del contrabando."
+        },
+        {
+          "etiqueta": "El contexto",
+          "titular": "Una industria que produce menos",
+          "texto": "En diez meses la actividad industrial bajó **2,6%** interanual y está **12%** por debajo de **2022**, según datos del Indec citados en la nota."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-jujuy-sadir-gabinete",
+      "cat": "noticias",
+      "volanta": "JUJUY",
+      "titulo": "Sadir le pidió la renuncia a todo su gabinete en Jujuy",
+      "resumen": "El gobernador les dio plazo a sus funcionarios hasta el 28 de diciembre. La decisión llega tras las críticas de su antecesor, Gerardo Morales.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/21/tras-la-arremetida-de-gerardo-morales-el-gobernador-sadir-echo-a-todos-sus-funcionarios-para-depurar-el-gobierno/",
+      "fecha": "2026-12-21T17:02:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Sirve cambiar todo un gabinete para ordenar un gobierno?",
+        "datoLocal": "Es una pelea interna de la UCR jujeña. La nota no menciona efectos en Santa Fe.",
+        "ideaNota": "Consultar a un analista político rosarino cómo repercute la interna radical fuera de Jujuy."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/2ATNASZG3BEU3HSSK3FELVT25E.jpg?auth=fee39e5f524420b6c006d9d7a5e375db1d2340a2d6aac474ec5eded98162cd14&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.ambito.com/p/f416630fc946bfedb55bc9ad6ec40385/adjuntos/239/imagenes/043/108/0043108860/655x368/469x335:489x355/carlos-sadir.jpg",
+          "fuente": "Ámbito",
+          "credito": "Ámbito",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.ambito.com/p/4f6f814ebafbf0cc42e4c2ab0d4d902d/adjuntos/239/imagenes/043/276/0043276392/730x0/smart/sadir-morales.jpg",
+          "fuente": "Ámbito",
+          "credito": "Ámbito",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-jujuy-sadir-gabinete-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Jonny_Joka / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate quiénes quedan en la mira",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Renuncias pedidas por escrito",
+          "texto": "**Carlos Sadir** las reclamó para asegurar la gobernabilidad y definirá cuáles acepta. El plazo vence el **28 de diciembre**."
+        },
+        {
+          "etiqueta": "La interna",
+          "titular": "El hermano de Morales, en la mira",
+          "texto": "El más señalado es **Freddy Morales**, jefe de Gabinete y hermano del exgobernador. También se nombra al ministro **Juan Carlos Abud Robles**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-caf-credito-250-millones",
+      "cat": "noticias",
+      "volanta": "DEUDA",
+      "titulo": "La CAF le presta US$250 millones al país para pagar en enero",
+      "resumen": "Caputo anunció una línea de crédito que se desembolsa el 28 de diciembre. Se suma al swap con China para cubrir el vencimiento de bonos del 9 de enero.",
+      "fuente": "RedBoing",
+      "url": "https://redboing.com/caputo-anuncio-un-nuevo-credito-por-us250-m-para-afrontar-los-vencimientos-de-enero/",
+      "fecha": "2026-12-21T13:47:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tomar deuda para pagar deuda es una salida o un problema?",
+        "datoLocal": "Es una operación nacional. La nota no detalla un impacto directo en Rosario.",
+        "ideaNota": "Pedirle a un economista de la UNR que explique en un minuto cómo se paga este vencimiento."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/luis-caputo-credito-caf-pago-vencimientos-1024x570.avif",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/09/luis-caputo-CFOSummit2026-1024x683.jpg",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-caf-credito-250-millones-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: pasja1000 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cuánto se paga en enero",
+      "carrusel": [
+        {
+          "etiqueta": "El crédito",
+          "titular": "Un solo giro antes de fin de año",
+          "texto": "La **CAF** aprobó **US$250 millones** de liquidez, que entran el **28 de diciembre** en un único desembolso para completar los recursos del Tesoro."
+        },
+        {
+          "etiqueta": "El vencimiento",
+          "titular": "Unos US$4.400 millones en juego",
+          "texto": "Es lo que vence en bonos a comienzos de **enero**, entre capital e intereses. El Central ya destinó **US$1.788 millones** del swap con China."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-fangio-ranking-f1",
+      "cat": "deporte",
+      "volanta": "FÓRMULA 1",
+      "titulo": "Fangio, segundo mejor piloto de la historia; Senna quedó afuera",
+      "resumen": "Un ranking del sitio Planet F1 puso primero a Max Verstappen y al argentino como escolta. La ausencia de Ayrton Senna entre los diez abrió el debate.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/21/el-particular-ranking-de-los-mejores-10-pilotos-de-la-historia-de-la-formula-1-que-llamo-la-atencion-en-que-puesto-quedo-fangio-y-una-insolita-ausencia/",
+      "fecha": "2026-12-21T12:04:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Quién es para vos el mejor piloto de todos los tiempos?",
+        "datoLocal": "Es uno de los temas en alza en Google Argentina este lunes.",
+        "ideaNota": "Armar un top 5 con fierreros rosarinos y compararlo con el del ranking."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/DT4OMEIS35H6DPH2H43GL5KLOU.jpg?auth=bfd5a900e9154394421e37e3b99de4f3b09c1beafce198678b46a0c3731390fb&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.ambito.com/p/03805de96231baf709bbfcce1adea629/adjuntos/239/imagenes/043/847/0043847213/655x368/smart/fangio.webp",
+          "fuente": "Ámbito",
+          "credito": "Ámbito",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/WLZJKRU33JHJ5KHBYPXNA2ESMY?auth=cafe2311c39ecdb8f0e88207af1261592e6cd3d6641a440965719f47cdc45717&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Reuters / Kamran Jebreili",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/SWFMVZWLK5EEZB6ZWLIK4FANPQ.jpg?auth=445c421bf6a98c80ce71417be5be78f483d7639ff4523618bd7203abea876dfa&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-fangio-ranking-f1-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Toby_Parsons / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Descubrí quiénes están en el top 5",
+      "carrusel": [
+        {
+          "etiqueta": "El podio",
+          "titular": "Verstappen, Fangio y Clark",
+          "texto": "El neerlandés sumó **2.088 puntos**; Fangio, **2.067**; y Jim Clark, **2.034**. Detrás quedaron **Schumacher** y **Hamilton**."
+        },
+        {
+          "etiqueta": "El método",
+          "titular": "Un sistema que viene del ajedrez",
+          "texto": "Usa el **puntaje Elo**: compara a cada piloto con su **compañero de equipo**. A **Senna** lo perjudicaron sus resultados frente a Alain Prost."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-general-lagos-ciudad",
+      "cat": "noticias",
+      "volanta": "LA REGIÓN",
+      "titulo": "General Lagos se prepara para ser ciudad y estrenó identidad",
+      "resumen": "La comuna presentó “Lagos Ciudad” en el Parque Central. El paso a municipio es posible por la reforma de la Constitución santafesina y será gradual.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-region/general-lagos-presento-su-nueva-identidad-institucional-y-comenzo-transitar-el-camino-ser-ciudad-n10298770.html",
+      "fecha": "2026-12-21T12:16:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Vivís en Lagos? ¿Qué esperás que cambie cuando sea ciudad?",
+        "datoLocal": "Es un cambio en una localidad vecina, al sur de Rosario. La transición se hará en los próximos meses.",
+        "ideaNota": "Recorrer General Lagos y preguntar a los vecinos qué le falta para sentirse ciudad."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/322993f08e6f5ff539e7f9abdf648492/adjuntos/203/imagenes/103/604/0103604587/642x0/smart/grallagos-lafosciudad-1.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/d4da3ef0f008506a4e86816c65892144/adjuntos/203/imagenes/103/604/0103604589/642x0/smart/grallagos-lafosciudad-3.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/83528ec6c78cbb2d18e97439977bf928/adjuntos/203/imagenes/103/604/0103604588/642x0/smart/grallagos-lafosciudad-2.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        }
+      ],
+      "carruselBajada": "Conocé qué cambia en el pueblo",
+      "carrusel": [
+        {
+          "etiqueta": "El anuncio",
+          "titular": "De comuna a municipio",
+          "texto": "La nueva imagen se mostró en el **Parque Central** ante vecinos, instituciones y empresas. Acompaña el cambio que habilitó la **reforma constitucional**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Una transición por etapas",
+          "texto": "El presidente comunal, **Esteban Ferri**, destacó las políticas de educación, vivienda y salud, y una nueva **escuela preuniversitaria**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-pilcomayo-cierre-paso-clorinda",
+      "cat": "alerta",
+      "volanta": "CRECIDA",
+      "titulo": "El Pilcomayo cerró el paso Clorinda-Puerto Falcón a Paraguay",
+      "resumen": "El río llegó a 8,07 metros y dejó casi bajo el agua el centro de frontera. El cruce está suspendido desde este lunes y no hay fecha de reapertura.",
+      "fuente": "Radiofónica",
+      "url": "https://radiofonica.com/bajo-el-agua-cierran-el-paso-clorinda-puerto-falcon-por-la-crecida-historica-del-rio-pilcomayo/",
+      "fecha": "2026-12-21T09:06:00-03:00",
+      "tanda": "2026-12-21-1821",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tenías pensado viajar a Paraguay en estas fiestas?",
+        "datoLocal": "Si salís desde Rosario hacia Asunción, la recomendación oficial es cruzar por Posadas-Encarnación.",
+        "ideaNota": "Consultar a transportistas y agencias rosarinas cómo reorganizan los viajes a Paraguay."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://radiofonica.com/wp-content/uploads/2026/12/foto-afp-pobladores-afectados-por-las-GN3FDIPDBZARTK7DX62L3X6OFU.avif",
+          "fuente": "Radiofónica",
+          "credito": "AFP / Radiofónica",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-pilcomayo-cierre-paso-clorinda-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: distelAPPArath / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate por dónde se puede cruzar",
+      "carrusel": [
+        {
+          "etiqueta": "La situación",
+          "titular": "Dos metros sobre la evacuación",
+          "texto": "El nivel de evacuación es de **6 metros** y el río marcó **8,07**. Por ese paso circulan unos **600 camiones por día**, además de autos y turistas."
+        },
+        {
+          "etiqueta": "La alternativa",
+          "titular": "El desvío es por Misiones",
+          "texto": "El cruce habilitado es **Posadas-Encarnación**. La crecida se relaciona con las lluvias de **El Niño**, que ya provocaron **25 muertes** en la región."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-pirotecnia-aberturas",
       "cat": "noticias",
@@ -20,6 +801,14 @@
         "ideaNota": "Hablar con familias de chicos con autismo y con veterinarias del oeste sobre cómo se preparan para los ruidos de Nochebuena."
       },
       "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797875100355/sites/rosario3/img/2026/12/21/pirotecnia1.jpg_928314581.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
         {
           "kind": "image",
           "src": "data/media/2026-12-21/2026-12-21-pirotecnia-aberturas-1.jpg",
@@ -61,6 +850,22 @@
         "ideaNota": "Consultar en la puerta del Gigante a los hinchas y repasar qué juveniles subieron a Primera este año."
       },
       "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797865413276/sites/rosario3/img/2026/12/21/ferrari_version1797865412595.jpg_1194476301.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797864631410/sites/rosario3/img/2026/12/21/paulo_ferrari.jpg_674994428.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
         {
           "kind": "image",
           "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
@@ -112,6 +917,22 @@
       "media": [
         {
           "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797863353082/sites/rosario3/img/2026/12/16/kudelka_-3-.jpg_506286608.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e905703f2039a17215ba8a7ffc84cb95/adjuntos/203/imagenes/103/544/0103544614/1200x675/smart/image-6.jpg",
+          "fuente": "La Capital",
+          "credito": "Sebastián Suárez Meccia / La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
           "src": "data/media/2026-12-21/2026-12-21-kudelka-talleres-1.jpg",
           "fuente": "Pixabay",
           "credito": "Foto: jarmoluk / Pixabay",
@@ -151,6 +972,14 @@
         "ideaNota": "Ir a un gimnasio de boxeo de Rosario y preguntar qué estudios y cuánto entrenamiento hacen falta para una primera pelea."
       },
       "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797867770046/sites/rosario3/img/2026/12/21/parense-de-manos2.jpg_928314580.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
         {
           "kind": "image",
           "src": "data/media/2026-12-21/2026-12-21-boxeo-parense-de-manos-1.jpg",
@@ -194,6 +1023,14 @@
       "media": [
         {
           "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797863302428/sites/rosario3/img/2026/12/21/moria_casxn.jpg_54252853.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
           "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg/1280px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg",
           "fuente": "Wikimedia Commons",
           "credito": "Bryan Berlin / CC BY-SA 4.0",
@@ -235,6 +1072,22 @@
       "media": [
         {
           "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797872571628/sites/rosario3/img/2026/12/21/sangre.jpg_928314581.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/d9954e077f52d492217ed504aad0f657/adjuntos/203/imagenes/100/169/0100169029/1200x675/smart/imagen-donacion-funesjpg.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
           "src": "data/media/2026-12-21/2026-12-21-colecta-sangre-1.jpg",
           "fuente": "Pixabay",
           "credito": "Foto: rdelarosa0 / Pixabay",
@@ -257,63 +1110,6 @@
       ]
     },
     {
-      "id": "2026-12-21-vandalismo-rural",
-      "cat": "noticias",
-      "volanta": "CAMPO",
-      "titulo": "Entrar a un campo sin permiso ya es delito: las nuevas penas",
-      "resumen": "Se promulgó la ley 27.837, que suma dos artículos al Código Penal. Dañar silobolsas, cultivos o ganado puede costar hasta 10 años de cárcel en los casos más graves.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/-economia-negocios-agro-/el-gobierno-endurecio-las-penas-por-danos-a-la-produccion-agropecuaria-y-penalizo-el-ingreso-a-campos-20261221-0044.html",
-      "fecha": "2026-12-21T08:05:00-03:00",
-      "tanda": "2026-12-21-1721",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te parecen justas las nuevas penas para quien entra a un campo ajeno?",
-        "datoLocal": "Alcanza a cualquiera que pase un alambrado o un cartel de prohibición. No hay delito si se entra por una necesidad justificada o para auxiliar a alguien.",
-        "ideaNota": "Consultar a productores del sur santafesino cuántas veces les rompieron silobolsas y si creen que la ley alcanza."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Silo_bolsas_-_Prov_Buenos_Aires_-2008.jpg/1280px-Silo_bolsas_-_Prov_Buenos_Aires_-2008.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Roblespepe / CC BY-SA 3.0",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Ruta_Fort%C3%ADn_Olavarr%C3%ADa_-_Trenque_Lauquen_69_silobolsas.JPG/1280px-Ruta_Fort%C3%ADn_Olavarr%C3%ADa_-_Trenque_Lauquen_69_silobolsas.JPG",
-          "fuente": "Wikimedia Commons",
-          "credito": "RoRo / CC0",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-vandalismo-rural-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: lucasgeorgewendt / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué se castiga y cuánto",
-      "carrusel": [
-        {
-          "etiqueta": "Ingresar",
-          "titular": "De un mes a un año de prisión",
-          "texto": "Pasar sin permiso tiene pena de **1 mes a 1 año**. Sube a **2 años** si frena la producción o pone en peligro a **personas, animales o cultivos**."
-        },
-        {
-          "etiqueta": "Dañar",
-          "titular": "De 2 a 8 años, con multa",
-          "texto": "Romper producción o instalaciones se castiga con **2 a 8 años** y multa de **3 a 12 veces** el daño. El máximo es de **10 años** si actúan tres o más, o si hay violencia."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-belgrano-cargas-ofertas",
       "cat": "noticias",
       "volanta": "TRENES",
@@ -331,6 +1127,14 @@
         "ideaNota": "Entrevistar a Pose SA y a la Bolsa de Comercio sobre qué cambiaría para los puertos del Gran Rosario."
       },
       "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797863835450/sites/rosario3/img/2026/12/21/belgrano-cargas-24072025-2067617.jpg_1828403796.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
         {
           "kind": "image",
           "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Belgrano_cargas_tren_delviso.jpg/1280px-Belgrano_cargas_tren_delviso.jpg",
@@ -382,6 +1186,14 @@
       "media": [
         {
           "kind": "image",
+          "src": "https://www.rosario3.com/__export/1792435545536/sites/rosario3/img/2026/10/19/oro.jpg_25343506.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
           "src": "data/media/2026-12-21/2026-12-21-swap-china-riesgo-pais-1.jpg",
           "fuente": "Pixabay",
           "credito": "Foto: PublicDomainPictures / Pixabay",
@@ -423,6 +1235,22 @@
       "media": [
         {
           "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/629dc7db4322bae89fe023a088d5a9ef/adjuntos/268/imagenes/003/980/0003980141/1200x0/631x260:651x280/nuevo-puente-carretero-maquina-lanzavigas-dji_20261207112641_0084_d_mth-1200.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Maiquel Torcatt / Aire Digital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/2c7b84abeda64c84d61ab9f4a6cf017e/adjuntos/268/imagenes/003/980/0003980148/1200x0/521x234:541x254/nuevo-puente-carretero-dji_20261122182446_0012_d_mth-1200.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Maiquel Torcatt / Aire Digital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
           "src": "data/media/2026-12-21/2026-12-21-puente-santa-fe-santo-tome-1.jpg",
           "fuente": "Pixabay",
           "credito": "Foto: hpgruesen / Pixabay",
@@ -462,6 +1290,22 @@
         "ideaNota": "Hablar con investigadores del Conicet Rosario que trabajan en cáncer y mostrar su laboratorio."
       },
       "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797866913194/sites/rosario3/img/2026/12/21/investigadores_conicet.jpg_674994428.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797866926602/sites/rosario3/img/2026/12/21/celulas.jpg_506286608.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
         {
           "kind": "image",
           "src": "data/media/2026-12-21/2026-12-21-conicet-glioblastoma-1.jpg",
@@ -1265,104 +2109,6 @@
       ]
     },
     {
-      "id": "2026-12-21-quini-navidad-siempre-sale",
-      "cat": "noticias",
-      "volanta": "QUINI 6",
-      "titulo": "Quini 6 navideño: 47 ganadores de más de US$63.000, tres santafesinos",
-      "resumen": "El sorteo especial del domingo dejó vacantes los pozos grandes, pero el Siempre Sale repartió 63.829 dólares a cada uno de 47 apostadores. El miércoles se juegan $10.600 millones.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/informacion-general/quini-6-especial-navidad-cuantos-millones-se-llevaron-los-ganadores-del-siempre-sale-n10298696.html",
-      "fecha": "2026-12-21T08:26:00-03:00",
-      "tanda": "2026-12-21-1112",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Jugaste al Quini de Navidad? ¿Qué harías con el pozo del miércoles?",
-        "datoLocal": "Tres de los 47 ganadores del Siempre Sale son de la provincia de Santa Fe; la nota no dice si alguno es de Rosario",
-        "ideaNota": "Visitar agencias de lotería de Rosario y preguntar si vendieron alguna boleta ganadora"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/534b9998140a584acae704f71d0df392/adjuntos/203/imagenes/102/151/0102151657/1200x675/smart/image-2025-01-23t164754292jpg.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital / Archivo",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-quini-navidad-siempre-sale-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Carlos_Bonilla_Miranda / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá los números y los premios",
-      "carrusel": [
-        {
-          "etiqueta": "El sorteo",
-          "titular": "Pozos vacantes y un Siempre Sale generoso",
-          "texto": "Nadie acertó los seis en Tradicional, La Segunda ni Revancha. En el **Siempre Sale** cobran **47 apostadores**, **63.829 dólares** cada uno; tres son santafesinos."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "El miércoles, un pozo de $10.600 millones",
-          "texto": "El próximo sorteo es el **miércoles 23** a las **21.15**. Los números del Tradicional fueron **09, 28, 31, 34, 35 y 45**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-doble-nocaut-viral",
-      "cat": "viral",
-      "volanta": "INSÓLITO",
-      "titulo": "Doble nocaut: se pegaron a la vez y cayeron juntos a la lona",
-      "resumen": "En una velada en Wolverhampton, Inglaterra, Ashley Small y Tim Healy se conectaron al mismo tiempo en el segundo round. El árbitro le dio la victoria a Small.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/deportes/insolito-doble-nocaut-se-golpearon-al-mismo-tiempo-y-cayeron-juntos-a-la-lona-20261220-0021.html",
-      "fecha": "2026-12-20T18:00:00-03:00",
-      "tanda": "2026-12-21-1112",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Quién ganó para vos? Mirá la imagen y opiná",
-        "datoLocal": "No apareció un viral rosarino nuevo en esta tanda; este es de alcance mundial",
-        "ideaNota": "Preguntarle a un boxeador o árbitro rosarino cómo se resuelve un doble nocaut"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797806901367/sites/rosario3/img/2026/12/20/box.jpg_2006535973.jpg",
-          "fuente": "Rosario3",
-          "credito": "Imagen TV",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-doble-nocaut-viral-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: WikiImages / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate cómo lo definió el árbitro",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Golpe cruzado a los 20 segundos",
-          "texto": "En el **segundo asalto**, Ashley Small y Tim Healy lanzaron la mano a la vez y **los dos cayeron**. Fue en la velada **Reign II**, en Wolverhampton."
-        },
-        {
-          "etiqueta": "El fallo",
-          "titular": "Ganó el que se levantó",
-          "texto": "El árbitro **Kenny Rainford** cortó la pelea porque Healy no podía seguir y declaró ganador a **Small por nocaut técnico**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-ciclista-82-avellaneda",
       "cat": "noticias",
       "volanta": "ZONA SUR",
@@ -1477,192 +2223,6 @@
       "primicia": false
     },
     {
-      "id": "2026-12-21-apeadero-sur-abandono",
-      "cat": "noticias",
-      "volanta": "TRENES",
-      "titulo": "Apeadero Sur, diez años después: sin baños, sin bar y a oscuras",
-      "resumen": "La estación de San Martín y Batlle y Ordóñez abrió en 2015 y hoy tiene escaleras mecánicas paradas, baños clausurados y boleterías que atienden solo de noche. Vecinos y especialistas reclaman inversión a Nación.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/apeadero-sur-una-decada-su-apertura-la-estacion-trenes-esta-librada-su-suerte-n10297950.html",
-      "fecha": "2026-12-21T08:50:00-03:00",
-      "angulo": {
-        "pregunta": "¿Usás el tren a Retiro desde Rosario Sur? ¿Cómo la ves?",
-        "datoLocal": "Es la parada del tren Rosario–Retiro en zona sur; las boleterías abren de 22 a 6 y solo venden con DNI físico",
-        "ideaNota": "Ir una noche al Apeadero Sur antes del tren a Retiro y mostrar cómo esperan los pasajeros"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/a43dcd25755adecbb2b16844121a7fff/adjuntos/203/imagenes/103/596/0103596122/1200x675/smart/apeadero.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/164abe4d9117f79e20c6e61ed89246f1/adjuntos/203/imagenes/100/325/0100325702/1200x675/smart/78910301jpeg.jpeg",
-          "fuente": "La Capital",
-          "credito": "Foto: Celina Mutti Lovera / La Capital (2023)",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-apeadero-sur-abandono-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Didgeman / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo está la estación hoy",
-      "carrusel": [
-        {
-          "etiqueta": "Cómo está",
-          "titular": "Escaleras paradas y baños cerrados",
-          "texto": "Parte del andén **no tiene techo** y queda a oscuras de noche. No hay bar ni kiosco y la planta alta la ocupa la **Policía Federal**. Las boleterías abren **de 22 a 6**."
-        },
-        {
-          "etiqueta": "El reclamo",
-          "titular": "Vecinos piden lo básico",
-          "texto": "La vecinal **Bernardo de Irigoyen** pide cafetería, cajero, baños y paradas de taxi. La estación es de **Sofse**, de Nación. Los trenes a **Tucumán y Córdoba** siguen suspendidos."
-        }
-      ],
-      "tanda": "2026-12-21-1012",
-      "soloRedes": false,
-      "primicia": false
-    },
-    {
-      "id": "2026-12-21-cierre-industrias-santa-fe",
-      "cat": "noticias",
-      "volanta": "INDUSTRIA",
-      "titulo": "Santa Fe perdió 527 empresas industriales y 13.000 empleos",
-      "resumen": "El balance de 2026 muestra la ola de cierres en la provincia desde diciembre de 2023. La Federación Industrial lo resume en cuatro fábricas menos por semana y apunta al consumo y las tarifas.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/economia/balance-2026-un-ano-marcado-el-cierre-industrias-n10298663.html",
-      "fecha": "2026-12-21T06:15:00-03:00",
-      "angulo": {
-        "pregunta": "¿Conocés alguna fábrica de tu barrio que haya cerrado este año?",
-        "datoLocal": "Según Fisfe, el golpe se siente más en las ciudades chicas que en las grandes como Rosario; la metalurgia cayó más de 30%",
-        "ideaNota": "Visitar un parque industrial del Gran Rosario y hablar con trabajadores y dueños de pymes"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/bc87e07099b0bb8b192e22662c899158/adjuntos/203/imagenes/103/291/0103291372/1200x675/644x713:664x733/vgg-industria.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797795805568/sites/rosario3/img/2026/12/20/foto1.jpg_2106848869.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797795869795/sites/rosario3/img/2026/12/20/foto2.jpg_315682333.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-cierre-industrias-santa-fe-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: 652234 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé los números del año",
-      "carrusel": [
-        {
-          "etiqueta": "En la provincia",
-          "titular": "527 empleadores menos",
-          "texto": "Entre **diciembre de 2023 y septiembre de 2026** la provincia perdió **527 empresas** con empleados en la industria y **13.000 trabajadores** cubiertos. Fisfe lo traduce en **cuatro por semana**."
-        },
-        {
-          "etiqueta": "En el país",
-          "titular": "100.000 industriales sin trabajo",
-          "texto": "A nivel nacional hay unas **32.800 empresas empleadoras menos** desde noviembre de 2023. Solo en septiembre se perdieron **5.673 puestos**, el peor dato desde 2019."
-        }
-      ],
-      "tanda": "2026-12-21-1012",
-      "soloRedes": false,
-      "primicia": false
-    },
-    {
-      "id": "2026-12-21-arquero-salvo-rival",
-      "cat": "viral",
-      "volanta": "VIRAL",
-      "titulo": "Un arquero dejó su arco para salvarle la vida a un rival",
-      "resumen": "Farid Chaal, del CR Belouizdad de Argelia, asistió a Exaucia Moanda, del AS Maniema congoleño, que quedó inconsciente tras un choque. El defensor ya está estable y su club apuntó contra el árbitro por no frenar el juego.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/un-arquero-le-la-vida-un-defensor-del-equipo-rival-pleno-partido-argelia-n10298690.html",
-      "fecha": "2026-12-21T08:33:00-03:00",
-      "angulo": {
-        "pregunta": "¿Viste alguna vez un gesto así en una cancha? Contanos",
-        "datoLocal": "El dato útil: lo puso de costado y le sostuvo la cabeza, la maniobra básica de primeros auxilios ante una pérdida de conocimiento",
-        "ideaNota": "Pedirle a un médico de un club rosarino que muestre en cámara qué hacer si un jugador queda inconsciente"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/eda957aeabb37e5d2a362088189b6557/adjuntos/203/imagenes/103/603/0103603845/1200x675/smart/image-1.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797710192699/sites/rosario3/img/2026/12/19/arquero.jpg_928314580.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-arquero-salvo-rival-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: pixel2013 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "video": {
-        "url": "https://x.com/AsManiema/status/2134208391840927883",
-        "plataforma": "X",
-        "autor": "@AsManiema",
-        "credito": "Video: AS Maniema Union (@AsManiema) en X",
-        "nota": "Post del club del jugador asistido, insertado en las notas de La Capital y Rosario3. Revisar que no sean imágenes de la transmisión oficial antes de usarlo"
-      },
-      "carruselBajada": "Mirá cómo fue la jugada",
-      "carrusel": [
-        {
-          "etiqueta": "La jugada",
-          "titular": "Choque de cabezas en el área",
-          "texto": "Fue cerca del **minuto 78** por la **Copa Confederación de la CAF**, con Belouizdad 2-0 arriba. El árbitro no paró el juego y el médico tardó **unos 45 segundos** en entrar."
-        },
-        {
-          "etiqueta": "El gesto",
-          "titular": "\"No hay colores de camiseta\"",
-          "texto": "**Farid Chaal** le sostuvo la cabeza y lo puso de costado. **Moanda** salió en camilla, recuperó el conocimiento y está **fuera de peligro**. Su club le agradeció al arquero."
-        }
-      ],
-      "tanda": "2026-12-21-1012",
-      "soloRedes": false,
-      "primicia": false
-    },
-    {
       "id": "2026-12-21-central-espera-almiron",
       "cat": "deporte",
       "volanta": "CENTRAL",
@@ -1720,71 +2280,6 @@
       ]
     },
     {
-      "id": "2026-12-21-farmacias-mora-cierre",
-      "cat": "noticias",
-      "volanta": "FARMACIAS",
-      "titulo": "Farmacias en alerta: cobran a 90 días y temen cierres",
-      "resumen": "El sector farmacéutico, con apoyo del Colegio de la segunda circunscripción, denuncia que obras sociales y prepagas les pagan con hasta tres meses de atraso. Advierten que algunas podrían cerrar.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/las-farmacias-denuncian-mora-90-dias-el-cobro-y-advierten-riesgo-cierre-n10298153.html",
-      "fecha": "2026-12-21T06:10:00-03:00",
-      "tanda": "2026-12-21-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te pasó que en tu farmacia no te aceptaran la obra social? Contanos",
-        "datoLocal": "Rosario tiene cientos de farmacias de barrio que pagan a proveedores a 21 días y cobran prestaciones a 60 o 90",
-        "ideaNota": "Recorrer farmacias de barrio y preguntar a los dueños cómo los afecta el atraso en los pagos"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/2646689cf74cb9e4351f255858e3d48c/adjuntos/203/imagenes/101/600/0101600996/1200x675/smart/farmaciasjpg.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/1ede672e32763a402340875876a6c20a/adjuntos/203/imagenes/102/064/0102064550/642x0/smart/farmacia-y-perfumeria-fueron-los-rubros-mas-afectados-la-caida-interanual.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Medicamentos-a.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-farmacias-mora-cierre-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Pexels / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate por qué peligran",
-      "carrusel": [
-        {
-          "etiqueta": "El problema",
-          "titular": "Pagan en 21 días, cobran en 90",
-          "texto": "Las farmacias le pagan a los proveedores en **21 días como máximo**, pero las obras sociales y prepagas les depositan con una mora promedio de **60 días**, y muchas veces **más de 90**."
-        },
-        {
-          "etiqueta": "El riesgo",
-          "titular": "Prestaciones y locales en peligro",
-          "texto": "La **Confederación Farmacéutica Argentina** advierte que varias farmacias podrían **dejar de dar algunas prestaciones** y otras están en **riesgo de cierre**. Piden revisar plazos y contratos."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-ley-ludopatia-vigente",
       "cat": "ahora",
       "volanta": "APUESTAS",
@@ -1838,395 +2333,6 @@
           "etiqueta": "Qué cambia",
           "titular": "Menores afuera y menos publicidad",
           "texto": "Exige controles de **identidad y edad** para cerrar las apuestas online a **menores de 18**, recorta publicidad, bonos y patrocinios, y crea un **Registro Nacional de Autoexclusión**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-messi-miami-planes",
-      "cat": "deporte",
-      "volanta": "MESSI",
-      "titulo": "Messi le contó a Tevez que lo más probable es seguir en Miami",
-      "resumen": "En la previa de la despedida del Apache, el rosarino dijo que vuelve a Estados Unidos para el inicio de clases de sus hijos y que está muy cómodo allá. Ante la chance de volver al Barcelona, dudó.",
-      "fuente": "Aire de Santa Fe",
-      "url": "https://www.airedesantafe.com.ar/deportes/lionel-messi-le-revelo-carlos-tevez-sus-planes-familiares-se-queda-vivir-miami-n680819",
-      "fecha": "2026-12-20T22:02:00-03:00",
-      "tanda": "2026-12-21-0712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te gustaría ver a Messi cerrar su carrera en Newell's?",
-        "datoLocal": "Los Messi pasan las fiestas en Argentina y vuelven a Miami: las clases de los chicos arrancan el 4 de enero y la pretemporada, el día después",
-        "ideaNota": "Preguntar en la peatonal dónde quieren los rosarinos que Messi termine su carrera"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/f47d0441fbfc85541275f9b07a37a6ac/adjuntos/268/imagenes/003/981/0003981871/1200x675/smart/messi-tevez.jpg",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Aire de Santa Fe",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797814096588/sites/rosario3/img/2026/12/20/00025038-05.jpg_933642138.jpg",
-          "fuente": "Rosario3",
-          "credito": "FotoBaires",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797814179592/sites/rosario3/img/2026/12/20/00025038-03.jpg_674994428.jpg",
-          "fuente": "Rosario3",
-          "credito": "FotoBaires",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-20-messi-miami-planes-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: smattern / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué le dijo al Apache",
-      "carrusel": [
-        {
-          "etiqueta": "Qué dijo",
-          "titular": "Vuelta a Miami a principios de enero",
-          "texto": "Messi contó que regresa a Estados Unidos para que sus hijos empiecen las clases el **4 de enero**; su equipo arranca la **pretemporada al día siguiente**. Dijo sentirse **\"espectacular\"** allá."
-        },
-        {
-          "etiqueta": "¿Y el Barça?",
-          "titular": "Una respuesta con dudas",
-          "texto": "Cuando Tevez le preguntó por una **vuelta al Barcelona**, se mostró dubitativo y remarcó que sus hijos están **muy bien en Miami**. Nada está confirmado."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-alerta-naranja-lunes",
-      "cat": "alerta",
-      "volanta": "ALERTA NARANJA",
-      "titulo": "Subió a naranja la alerta por tormentas para Rosario este lunes",
-      "resumen": "El SMN elevó el aviso: entre la tarde y la noche puede haber tormentas fuertes a severas con granizo, ráfagas de más de 90 km/h y hasta 100 mm. El martes sigue en amarillo.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-lunes-alerta-naranja-y-martes-alerta-amarillo-n10298685.html",
-      "fecha": "2026-12-20T23:12:00-03:00",
-      "tanda": "2026-12-21-0615",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos foto o video si empieza a llover fuerte",
-        "datoLocal": "Lo peor llegaría de la tarde a la noche, justo después del paro de la CGT (10 a 14) y con máxima de 35°. Pueden caer entre 70 y 100 mm en pocas horas.",
-        "ideaNota": "Salir a la tarde con cámara por las calles que suelen anegarse y consultar a Protección Civil cómo se preparan"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/c259dd35021164138968e9830914e0c4/adjuntos/203/imagenes/103/603/0103603736/2026-12-20-clima-cmutti-78755839.jpg",
-          "fuente": "La Capital",
-          "credito": "Celina Mutti Lovera / La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-tormentas-lunes-severas-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Schäferle2 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
-          "fuente": "La Capital",
-          "credito": "Virginia Benedetto / La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Mirá qué esperar hoy y el resto de la semana",
-      "carrusel": [
-        {
-          "etiqueta": "Hoy",
-          "titular": "Tarde y noche, lo más complicado",
-          "texto": "Aviso **naranja** del SMN: tormentas fuertes a severas, **granizo**, ráfagas de más de **90 km/h** y mucha actividad eléctrica. Se esperan de 70 a 100 mm."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Martes en amarillo y Nochebuena inestable",
-          "texto": "El **martes** sigue la alerta amarilla de la madrugada a la noche. El **miércoles** hay 70% de chances de tormenta a la mañana y el **24** no se descartan chaparrones aislados."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-tevez-final-messi-hattrick",
-      "cat": "deporte",
-      "volanta": "ADIÓS APACHE",
-      "titulo": "Terminó 7-5 la fiesta de Tevez: póker del Apache y tres de Messi",
-      "resumen": "Los Amigos del Apache le ganaron 7-5 a los históricos de Boca. Tevez metió cuatro, Messi se fue con tres goles y dos asistencias, y Palermo convirtió al tercer intento ante Buffon.",
-      "fuente": "Perfil (442)",
-      "url": "https://442.perfil.com/noticias/futbol/fue-de-invitado-y-se-robo-el-show-messi-regalo-una-noche-inolvidable-en-la-despedida-de-tevez.phtml",
-      "fecha": "2026-12-20T23:05:00-03:00",
-      "tanda": "2026-12-21-0615",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cuál fue el mejor gol de Messi en la Bombonera?",
-        "datoLocal": "Dos rosarinos en la red: Messi hizo tres y le dio el pase gol al Kily González, que también marcó.",
-        "ideaNota": "Preguntar en la peatonal a hinchas de Central y Newell's qué sintieron al ver a Messi ovacionado en la cancha de Boca"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://fotos.perfil.com/2026/12/21/trim/1140/641/lionel-messi-2378718.jpg",
-          "fuente": "Perfil",
-          "credito": "Perfil / X",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://fotos.perfil.com///2026/12/21/900/0/messi-en-la-despedida-de-tevez-2378721.jpg",
-          "fuente": "Perfil",
-          "credito": "Perfil",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://fotos.perfil.com///2026/12/21/900/0/messi-en-la-despedida-de-tevez-2378720.jpg",
-          "fuente": "Perfil",
-          "credito": "Perfil",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://pxcdn.lanueva.com/122026/1797819339477.jpg?&cw=600&ch=365",
-          "fuente": "La Nueva",
-          "credito": "La Nueva",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "The White House / Dominio público",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Carlitos_Tevez_at_La_Boca%2C_Buenos_Aires_ARG.jpg/1280px-Carlitos_Tevez_at_La_Boca%2C_Buenos_Aires_ARG.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Stefano Vigorelli / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Conocé los números de la despedida",
-      "carrusel": [
-        {
-          "etiqueta": "El resultado",
-          "titular": "Los Apaches ganaron un partido de 12 goles",
-          "texto": "Final **7-5** en la Bombonera. **Tevez** hizo cuatro, uno de penal, y **Palermo** convirtió recién en el tercer intento: Buffon le atajó dos y Baldassi hizo repetir."
-        },
-        {
-          "etiqueta": "La figura",
-          "titular": "Messi, invitado y protagonista",
-          "texto": "Se fue con **tres goles y dos asistencias**, entre ellas el pase al **Kily González**. El partido se frenó en el segundo tiempo para un **video homenaje a Maradona**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-tormentas-lunes-severas",
-      "cat": "alerta",
-      "volanta": "CLIMA",
-      "titulo": "Lunes con tormentas severas desde el mediodía: granizo y ráfagas",
-      "resumen": "El SAT anticipa tormentas fuertes en el centro del país a partir del mediodía del lunes, con Santa Fe en la zona de impacto. No descarta algún fenómeno tornádico, pero aclara que es solo un escenario posible.",
-      "fuente": "Cadena 3 Rosario",
-      "url": "https://www.cadena3.com/noticia/clima/advierten-por-tormentas-fuertes-y-no-descartan-fenomenos-tornadicos-en-la-region_623514",
-      "fecha": "2026-12-20T18:00:00-03:00",
-      "tanda": "2026-12-20-2212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Ya guardaste el auto bajo techo? Contanos cómo está el cielo en tu barrio",
-        "datoLocal": "Pega en pleno paro de la CGT del lunes (10 a 14): quien salga después del mediodía puede encontrarse con granizo y ráfagas. Para Navidad recomiendan reuniones bajo techo.",
-        "ideaNota": "Recorrer desagües y bocas de tormenta de barrios que suelen anegarse y preguntar a Protección Civil cómo se preparan"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/6fd14373-bec0-492c-a82a-9ad7b1024481.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-tormentas-lunes-severas-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Schäferle2 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
-          "fuente": "La Capital",
-          "credito": "Virginia Benedetto / La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Mirá día por día hasta Navidad",
-      "carrusel": [
-        {
-          "etiqueta": "Lunes",
-          "titular": "Desde el mediodía, lo más fuerte",
-          "texto": "Se esperan **granizo**, ráfagas muy intensas, mucha actividad eléctrica y lluvias fuertes en poco tiempo. Un **fenómeno tornádico** es posible, pero **no está confirmado**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Martes y miércoles, otra tanda más suave",
-          "texto": "Vuelve a llover de la tarde del **martes** a la madrugada del **miércoles**. El 24 a la noche no se descarta lluvia y para el **25** sugieren juntarse bajo techo."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-faravelli-vuelve-newells",
-      "cat": "deporte",
-      "volanta": "NEWELL'S",
-      "titulo": "Faravelli vuelve a la Lepra: acuerdo de palabra por dos años",
-      "resumen": "El volante rosarino de 33 años, que quedó libre de Necaxa a fines de noviembre, dio el sí para regresar a Newell's en 2027. Falta la firma del contrato.",
-      "fuente": "El Ciudadano",
-      "url": "https://elciudadanoweb.com/lorenzo-faravelli-acordo-de-palabra-su-esperado-regreso-a-newells/",
-      "fecha": "2026-12-20T20:28:00-03:00",
-      "tanda": "2026-12-20-2212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te gusta la vuelta de Faravelli? ¿Qué le falta a Newell's para 2027?",
-        "datoLocal": "Es rosarino, hincha leproso y debutó en el club en 2011; llega con Berizzo recién asumido como DT.",
-        "ideaNota": "Armar la lista de repatriados de Newell's en los últimos años y salir a preguntar a los hinchas en el Coloso"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/FARAVELLI.webp",
-          "fuente": "El Ciudadano",
-          "credito": "El Ciudadano",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/5760dcfe06129b2be35d23c16a5854ab/adjuntos/203/imagenes/103/201/0103201169/1200x675/smart/image-89.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/5d70201688b8b7aa0f30a2acf5c98195/adjuntos/203/imagenes/103/201/0103201170/642x0/smart/image-90.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-faravelli-vuelve-newells-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jarmoluk / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé su recorrido antes de volver",
-      "carrusel": [
-        {
-          "etiqueta": "El regreso",
-          "titular": "Dijo que sí y firmaría por dos temporadas",
-          "texto": "Tiene **33 años** y quedó libre de **Necaxa** en noviembre. Rechazó sondeos de **Gimnasia** e **Independiente del Valle** para volver a Rosario."
-        },
-        {
-          "etiqueta": "Su carrera",
-          "titular": "Copas en Ecuador y en México",
-          "texto": "Debutó en Newell's en **febrero de 2011**. En Independiente del Valle ganó cinco títulos, con la **Sudamericana 2022**, y con Cruz Azul la **Concacaf 2025**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-despedida-tevez-goles",
-      "cat": "deporte",
-      "volanta": "ADIÓS APACHE",
-      "titulo": "Doblete de Messi y gol del Kily en la fiesta de Tevez",
-      "resumen": "Al descanso, los Amigos del Apache le ganaban 4-3 a los históricos de Boca, con dos goles de Messi y uno del rosarino Kily González. Tevez metió dos y Palermo el otro; el resultado final no estaba confirmado al cierre de esta tanda.",
-      "fuente": "T13",
-      "url": "https://www.t13.cl/noticia/deportes13/goles-despedida-tevez-resumen-vivo-videos-del-boca-vs-amigos-del-apache-20-12-2026",
-      "fecha": "2026-12-20T21:01:00-03:00",
-      "tanda": "2026-12-20-2116",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué te quedó de la noche: el doblete de Messi o el llanto de Palermo?",
-        "datoLocal": "Dos rosarinos en la red: Messi hizo dos goles para los Amigos del Apache y Kily González marcó el tercero con asistencia de Leo.",
-        "ideaNota": "Juntar hinchas de Boca de Rosario que vieron la despedida y pedirles su recuerdo del Apache; sumar la mirada de los canallas sobre el gol del Kily."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.minutouno.com/p/43d859a1f70d1cb94e5a1bccee759653/adjuntos/150/imagenes/043/845/0043845691/1200x675/smart/tevez.jpg",
-          "fuente": "Minuto Uno",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.c5n.com/p/cae9e30fa5e873f2d8046036a0d4278d/adjuntos/326/imagenes/000/397/0000397543/790x0/smart/boca-carlos-tevez.jpg",
-          "fuente": "C5N",
-          "credito": "REUTERS/Natacha Pisarenko",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Carlitos_Tevez_at_La_Boca%2C_Buenos_Aires_ARG.jpg/1280px-Carlitos_Tevez_at_La_Boca%2C_Buenos_Aires_ARG.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Stefano Vigorelli / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "The White House / Dominio público",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        }
-      ],
-      "carruselBajada": "Mirá los goles y lo más emotivo",
-      "carrusel": [
-        {
-          "etiqueta": "El primer tiempo",
-          "titular": "Siete goles antes del descanso",
-          "texto": "**Messi** abrió a los 9 con pase de Giggs y repitió de cabeza a los 33 tras centro del Kun. Giggs y el **Kily González** también marcaron. Al descanso: **4-3** para los Amigos."
-        },
-        {
-          "etiqueta": "Los momentos",
-          "titular": "La 10 de Diego y el llanto del Titán",
-          "texto": "Tevez hizo **dos goles** y pidió una camiseta de Boca con el **10 de 1981** en homenaje a Maradona. **Palermo** entró de la mano de un nene, lloró con la ovación y también convirtió."
         }
       ]
     }
