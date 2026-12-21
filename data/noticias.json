@@ -1,7 +1,372 @@
 {
-  "actualizado": "2026-12-21T09:12:00-03:00",
-  "tanda": "2026-12-21-0912",
+  "actualizado": "2026-12-21T10:12:00-03:00",
+  "tanda": "2026-12-21-1012",
   "items": [
+    {
+      "id": "2026-12-21-ciclista-82-avellaneda",
+      "cat": "noticias",
+      "volanta": "ZONA SUR",
+      "titulo": "Mató a un ciclista de 82 años y dio positivo de alcohol y drogas",
+      "resumen": "Un conductor de 35 años que iba en una Hilux atropelló a Raúl José Ludueña en Avellaneda al 2600 el sábado a la tarde. Los test de Tránsito dieron positivo de alcoholemia y narcolemia; la nota no informa si quedó detenido.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/un-conductor-que-estaba-drogado-y-borracho-mato-un-ciclista-82-anos-n10298704.html",
+      "fecha": "2026-12-21T09:42:00-03:00",
+      "angulo": {
+        "pregunta": "¿Te sentís seguro andando en bici por Avellaneda? Contanos",
+        "datoLocal": "Pasó en Avellaneda al 2600, zona sur; la víctima vivía en Garay al 4100",
+        "ideaNota": "Ir a Avellaneda y Garay a hablar con vecinos y ciclistas sobre la velocidad en la avenida"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/3aab2a43cd2fe4d90960074213bc7654/adjuntos/203/imagenes/103/604/0103604000/1200x675/smart/ciclista-embestido.jpg",
+          "fuente": "La Capital",
+          "credito": "Google Street View / La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/f71cf45b51278d62095774e066999b5f/adjuntos/203/imagenes/102/287/0102287629/1200x675/smart/alcoholemiajpg.jpg",
+          "fuente": "La Capital",
+          "credito": "Secretaría de Control y Convivencia (archivo, La Capital)",
+          "licencia": "oficial",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-ciclista-82-avellaneda-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: 652234 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate cómo fue el choque",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Lo embistió una Hilux en Avellaneda",
+          "texto": "Fue el **sábado cerca de las 19** en **Avellaneda al 2600**. Tras pegarle al ciclista, la camioneta se subió al cantero y chocó **dos autos estacionados** sin nadie adentro."
+        },
+        {
+          "etiqueta": "Los test",
+          "titular": "Doble positivo al volante",
+          "texto": "El conductor, **Mauro C., de 35 años**, dio positivo en **alcoholemia y narcolemia**, según fuentes oficiales. La víctima, **Raúl José Ludueña**, murió en el lugar. Falta saber qué medidas tomó la Justicia."
+        }
+      ],
+      "tanda": "2026-12-21-1012",
+      "soloRedes": false,
+      "primicia": false
+    },
+    {
+      "id": "2026-12-21-natalidad-santa-fe",
+      "cat": "noticias",
+      "volanta": "SANTA FE",
+      "titulo": "Cada vez nacen menos: 2.500 bebés menos que en 2025 en Santa Fe",
+      "resumen": "El Registro Civil provincial anotó poco más de 30.000 nacimientos en 2026, contra 38.400 en 2023. En Rosario la caída es del 38% en una década y solo crecen los partos de mujeres de más de 40.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/la-natalidad-sigue-cayendo-santa-fe-2026-hubo-2500-menos-nacimientos-que-el-ano-pasado-n10298709.html",
+      "fecha": "2026-12-21T09:41:00-03:00",
+      "angulo": {
+        "pregunta": "¿Tener hijos hoy es una decisión más difícil que antes? Te leemos",
+        "datoLocal": "En Rosario nacieron 15.720 bebés en 2024, casi 10.000 menos que en 2015 (25.717)",
+        "ideaNota": "Charlar con parejas jóvenes en el Parque Independencia sobre si piensan tener hijos y por qué"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e9fb5022b207ea4cc0192356fb81ecad/adjuntos/203/imagenes/102/956/0102956603/1200x675/smart/imageembarazo.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/0be2f8d3318d68e067f4f7a5ed5597c2/adjuntos/203/imagenes/101/304/0101304323/1200x675/smart/bebepng.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-natalidad-santa-fe-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: kelin / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números de Rosario",
+      "carrusel": [
+        {
+          "etiqueta": "La provincia",
+          "titular": "De 38.400 a poco más de 30.000",
+          "texto": "Así cayeron los nacimientos en Santa Fe entre **2023 y 2026**, con **2.500 menos** que el año pasado. Para el Registro Civil, el motivo es **centralmente cultural**."
+        },
+        {
+          "etiqueta": "Rosario",
+          "titular": "Un 38% menos en diez años",
+          "texto": "Pasó de **25.717** nacidos en 2015 a **15.720** en 2024. El embarazo adolescente bajó de 3.054 a 1.098 y los nacimientos de madres de **40 a 44 años** subieron 3,5%."
+        }
+      ],
+      "tanda": "2026-12-21-1012",
+      "soloRedes": false,
+      "primicia": false
+    },
+    {
+      "id": "2026-12-21-apeadero-sur-abandono",
+      "cat": "noticias",
+      "volanta": "TRENES",
+      "titulo": "Apeadero Sur, diez años después: sin baños, sin bar y a oscuras",
+      "resumen": "La estación de San Martín y Batlle y Ordóñez abrió en 2015 y hoy tiene escaleras mecánicas paradas, baños clausurados y boleterías que atienden solo de noche. Vecinos y especialistas reclaman inversión a Nación.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/apeadero-sur-una-decada-su-apertura-la-estacion-trenes-esta-librada-su-suerte-n10297950.html",
+      "fecha": "2026-12-21T08:50:00-03:00",
+      "angulo": {
+        "pregunta": "¿Usás el tren a Retiro desde Rosario Sur? ¿Cómo la ves?",
+        "datoLocal": "Es la parada del tren Rosario–Retiro en zona sur; las boleterías abren de 22 a 6 y solo venden con DNI físico",
+        "ideaNota": "Ir una noche al Apeadero Sur antes del tren a Retiro y mostrar cómo esperan los pasajeros"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/a43dcd25755adecbb2b16844121a7fff/adjuntos/203/imagenes/103/596/0103596122/1200x675/smart/apeadero.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/164abe4d9117f79e20c6e61ed89246f1/adjuntos/203/imagenes/100/325/0100325702/1200x675/smart/78910301jpeg.jpeg",
+          "fuente": "La Capital",
+          "credito": "Foto: Celina Mutti Lovera / La Capital (2023)",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-apeadero-sur-abandono-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Didgeman / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo está la estación hoy",
+      "carrusel": [
+        {
+          "etiqueta": "Cómo está",
+          "titular": "Escaleras paradas y baños cerrados",
+          "texto": "Parte del andén **no tiene techo** y queda a oscuras de noche. No hay bar ni kiosco y la planta alta la ocupa la **Policía Federal**. Las boleterías abren **de 22 a 6**."
+        },
+        {
+          "etiqueta": "El reclamo",
+          "titular": "Vecinos piden lo básico",
+          "texto": "La vecinal **Bernardo de Irigoyen** pide cafetería, cajero, baños y paradas de taxi. La estación es de **Sofse**, de Nación. Los trenes a **Tucumán y Córdoba** siguen suspendidos."
+        }
+      ],
+      "tanda": "2026-12-21-1012",
+      "soloRedes": false,
+      "primicia": false
+    },
+    {
+      "id": "2026-12-21-cierre-industrias-santa-fe",
+      "cat": "noticias",
+      "volanta": "INDUSTRIA",
+      "titulo": "Santa Fe perdió 527 empresas industriales y 13.000 empleos",
+      "resumen": "El balance de 2026 muestra la ola de cierres en la provincia desde diciembre de 2023. La Federación Industrial lo resume en cuatro fábricas menos por semana y apunta al consumo y las tarifas.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/economia/balance-2026-un-ano-marcado-el-cierre-industrias-n10298663.html",
+      "fecha": "2026-12-21T06:15:00-03:00",
+      "angulo": {
+        "pregunta": "¿Conocés alguna fábrica de tu barrio que haya cerrado este año?",
+        "datoLocal": "Según Fisfe, el golpe se siente más en las ciudades chicas que en las grandes como Rosario; la metalurgia cayó más de 30%",
+        "ideaNota": "Visitar un parque industrial del Gran Rosario y hablar con trabajadores y dueños de pymes"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/bc87e07099b0bb8b192e22662c899158/adjuntos/203/imagenes/103/291/0103291372/1200x675/644x713:664x733/vgg-industria.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797795805568/sites/rosario3/img/2026/12/20/foto1.jpg_2106848869.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797795869795/sites/rosario3/img/2026/12/20/foto2.jpg_315682333.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-cierre-industrias-santa-fe-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: 652234 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé los números del año",
+      "carrusel": [
+        {
+          "etiqueta": "En la provincia",
+          "titular": "527 empleadores menos",
+          "texto": "Entre **diciembre de 2023 y septiembre de 2026** la provincia perdió **527 empresas** con empleados en la industria y **13.000 trabajadores** cubiertos. Fisfe lo traduce en **cuatro por semana**."
+        },
+        {
+          "etiqueta": "En el país",
+          "titular": "100.000 industriales sin trabajo",
+          "texto": "A nivel nacional hay unas **32.800 empresas empleadoras menos** desde noviembre de 2023. Solo en septiembre se perdieron **5.673 puestos**, el peor dato desde 2019."
+        }
+      ],
+      "tanda": "2026-12-21-1012",
+      "soloRedes": false,
+      "primicia": false
+    },
+    {
+      "id": "2026-12-21-arquero-salvo-rival",
+      "cat": "viral",
+      "volanta": "VIRAL",
+      "titulo": "Un arquero dejó su arco para salvarle la vida a un rival",
+      "resumen": "Farid Chaal, del CR Belouizdad de Argelia, asistió a Exaucia Moanda, del AS Maniema congoleño, que quedó inconsciente tras un choque. El defensor ya está estable y su club apuntó contra el árbitro por no frenar el juego.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/un-arquero-le-la-vida-un-defensor-del-equipo-rival-pleno-partido-argelia-n10298690.html",
+      "fecha": "2026-12-21T08:33:00-03:00",
+      "angulo": {
+        "pregunta": "¿Viste alguna vez un gesto así en una cancha? Contanos",
+        "datoLocal": "El dato útil: lo puso de costado y le sostuvo la cabeza, la maniobra básica de primeros auxilios ante una pérdida de conocimiento",
+        "ideaNota": "Pedirle a un médico de un club rosarino que muestre en cámara qué hacer si un jugador queda inconsciente"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/eda957aeabb37e5d2a362088189b6557/adjuntos/203/imagenes/103/603/0103603845/1200x675/smart/image-1.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797710192699/sites/rosario3/img/2026/12/19/arquero.jpg_928314580.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-arquero-salvo-rival-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: pixel2013 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "video": {
+        "url": "https://x.com/AsManiema/status/2134208391840927883",
+        "plataforma": "X",
+        "autor": "@AsManiema",
+        "credito": "Video: AS Maniema Union (@AsManiema) en X",
+        "nota": "Post del club del jugador asistido, insertado en las notas de La Capital y Rosario3. Revisar que no sean imágenes de la transmisión oficial antes de usarlo"
+      },
+      "carruselBajada": "Mirá cómo fue la jugada",
+      "carrusel": [
+        {
+          "etiqueta": "La jugada",
+          "titular": "Choque de cabezas en el área",
+          "texto": "Fue cerca del **minuto 78** por la **Copa Confederación de la CAF**, con Belouizdad 2-0 arriba. El árbitro no paró el juego y el médico tardó **unos 45 segundos** en entrar."
+        },
+        {
+          "etiqueta": "El gesto",
+          "titular": "\"No hay colores de camiseta\"",
+          "texto": "**Farid Chaal** le sostuvo la cabeza y lo puso de costado. **Moanda** salió en camilla, recuperó el conocimiento y está **fuera de peligro**. Su club le agradeció al arquero."
+        }
+      ],
+      "tanda": "2026-12-21-1012",
+      "soloRedes": false,
+      "primicia": false
+    },
+    {
+      "id": "2026-12-21-veredicto-maradona-martes",
+      "cat": "noticias",
+      "volanta": "CASO MARADONA",
+      "titulo": "Mañana a las 12 se conoce el veredicto por la muerte de Maradona",
+      "resumen": "El Tribunal Oral en lo Criminal 7 de San Isidro leerá el martes 22 el fallo del segundo juicio, con seis acusados. Diego Junior ya llegó al país para escucharlo y pidió no entrar en peleas familiares.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/ocio/diego-maradona-junior-esta-en-argentina-yo-estoy-aca-para-escuchar-la-sentencia-20261220-0009.html",
+      "fecha": "2026-12-20T12:00:00-03:00",
+      "angulo": {
+        "pregunta": "¿Qué esperás del veredicto por la muerte de Diego?",
+        "datoLocal": "El fallo se lee mañana martes al mediodía, en plena semana de Navidad, y lo siguen de cerca los hinchas de toda la región",
+        "ideaNota": "Recorrer el Coloso y la peña maradoniana de Rosario para saber qué esperan los hinchas"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797777135013/sites/rosario3/img/2026/12/20/diego_maradona_junior.jpg_1768679257.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.c5n.com/p/917df67f9033d59a05d4e6f0b86c0d5c/adjuntos/326/imagenes/000/384/0000384712/1200x675/smart/maradona-gorra-indio.jpg",
+          "fuente": "C5N",
+          "credito": "C5N",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.c5n.com/p/f231f16c23a09decd52931b34320c511/adjuntos/326/imagenes/000/403/0000403300/790x0/smart/leopoldo-luque-neurocirujano-diego-maradona.jpg",
+          "fuente": "C5N",
+          "credito": "C5N",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-veredicto-maradona-martes-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: qimono / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué se define mañana",
+      "carrusel": [
+        {
+          "etiqueta": "El fallo",
+          "titular": "Martes 22, a las 12",
+          "texto": "El **TOC 7 de San Isidro** lee el veredicto del **segundo juicio** por la muerte de Diego, con **seis acusados** en el banquillo, entre ellos el neurocirujano **Leopoldo Luque**."
+        },
+        {
+          "etiqueta": "La familia",
+          "titular": "Diego Junior ya está en el país",
+          "texto": "Llegó el **viernes a la noche** y dijo que vino a **escuchar la sentencia**. Evitó meterse en la pelea entre sus hermanas y contó que habló con **Jana**: \"el rencor no forma parte de mi vida\"."
+        }
+      ],
+      "tanda": "2026-12-21-1012",
+      "soloRedes": false,
+      "primicia": false
+    },
     {
       "id": "2026-12-21-central-espera-almiron",
       "cat": "deporte",
