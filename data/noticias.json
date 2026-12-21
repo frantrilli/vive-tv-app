@@ -1,7 +1,72 @@
 {
-  "actualizado": "2026-12-21T12:12:00-03:00",
-  "tanda": "2026-12-21-1212",
+  "actualizado": "2026-12-21T13:12:00-03:00",
+  "tanda": "2026-12-21-1312",
   "items": [
+    {
+      "id": "2026-12-21-paro-cgt-ollas-cortes-rosario",
+      "cat": "ahora",
+      "volanta": "PARO CGT",
+      "titulo": "Paro de la CGT en Rosario: ollas, cinco cortes y bancos sin atención",
+      "resumen": "El cese de cuatro horas de la CGT se sintió en el Gran Rosario con ollas populares y cortes en cinco puntos, aunque colectivos, PAMI y el aeropuerto funcionaron. El cierre es a las 18 en Plaza Pringles.",
+      "fuente": "Rosario Plus",
+      "url": "https://www.rosarioplus.com/actualidad/politica/paro-de-la-cgt-en-rosario--ollas-populares--cortes-y-bancos-cerrados_a6b2949961aa56c5981313b7a",
+      "fecha": "2026-12-21T12:48:00-03:00",
+      "tanda": "2026-12-21-1312",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te complicó el paro? ¿Pudiste ir al banco o te quedaste afuera?",
+        "datoLocal": "Cortes en Perón y Circunvalación, Travesía y Juan José Paso, Alfonsín y Laguna, San Martín y Circunvalación (VGG) y la Esquina de los Bancos de San Lorenzo. Bancos cerrados de 11.15 a 15.15; sin recolección de residuos a la mañana.",
+        "ideaNota": "Ir a Plaza Pringles a las 18 para el acto de cierre y preguntar a los manifestantes qué esperan de la reunión con Pettovello del 29."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b2949961aa56c5981313b7a/facebook?v=7107b40ddcd056b67792bc0a106487fa&s=db926a131ad27e95047e7ba2e761a939",
+          "fuente": "Rosario Plus",
+          "credito": "Foto: CCC / Rosario Plus",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/paro-2.webp",
+          "fuente": "El Ciudadano",
+          "credito": "El Ciudadano",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.c5n.com/p/4075484abf0efdc8e790f409548c12f8/adjuntos/326/imagenes/000/369/0000369535/1200x675/smart/paro-cgt-febrero-2026.jpeg",
+          "fuente": "C5N",
+          "credito": "C5N",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-paro-cgt-lunes-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Peggy_Marco / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá dónde cortaron y qué funcionó",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "Ollas y cortes en cinco puntos",
+          "texto": "Bajo la autopista en **Perón y Circunvalación**, en Travesía y Juan José Paso, Alfonsín y Laguna, VGG y San Lorenzo. Los cortes estaban previstos **hasta las 13** y el paro, **hasta las 14**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Acto a las 18 en Plaza Pringles",
+          "texto": "Colectivos, PAMI y el aeropuerto anduvieron; bancos cerrados **de 11.15 a 15.15** y sin recolección a la mañana. ATE para 24 h. El **29 de diciembre** se reúnen con Pettovello."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-berizzo-dt-newells",
       "cat": "deporte",
