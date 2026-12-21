@@ -1,7 +1,707 @@
 {
-  "actualizado": "2026-12-21T18:21:00-03:00",
-  "tanda": "2026-12-21-1821",
+  "actualizado": "2026-12-21T19:18:00-03:00",
+  "tanda": "2026-12-21-1918",
   "items": [
+    {
+      "id": "2026-12-21-berizzo-presentacion-newells",
+      "cat": "deporte",
+      "volanta": "NEWELL'S",
+      "titulo": "Berizzo ya habló como DT: quiere una Lepra valiente y protagonista",
+      "resumen": "El Toto fue presentado en Bella Vista junto al presidente Ignacio Boero. Prometió un equipo que maneje la pelota y dijo que todavía no definió qué jugadores siguen.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/eduardo-berizzo-queria-volver-y-regrese-devolver-algo-todo-lo-que-me-dieron-n10298855.html",
+      "fecha": "2026-12-21T17:33:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué le pedís al Newell's de Berizzo para 2027?",
+        "datoLocal": "El plantel arranca el sábado 26 en una pretemporada corta, con el torneo encima en enero.",
+        "ideaNota": "Preguntarles a hinchas en el Parque Independencia qué refuerzo le pedirían al Toto."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/bc6ac17b20e6f32581038b66c59116e0/adjuntos/203/imagenes/103/605/0103605605/toto.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/IMG_7356.JPG-1024x684.jpeg",
+          "fuente": "RedBoing",
+          "credito": "Farid Dumat Kelzi / RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/IMG_7354.JPG-1024x684-jpeg.webp",
+          "fuente": "RedBoing",
+          "credito": "Farid Dumat Kelzi / RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "PitchdGroundhopping / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Conocé el plan del Toto",
+      "carrusel": [
+        {
+          "etiqueta": "La idea",
+          "titular": "Pelota al piso y defensa firme",
+          "texto": "Busca **dominar con el balón** y salir jugando desde el fondo, sin descuidar la defensa. Valoró que Kudelka **estabilizó** al equipo en un año complejo."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Arranca el 26 de diciembre",
+          "texto": "Firmó por **una temporada**. El **sábado 26** dirige su primera práctica y ahí evaluará al plantel. También quiere potenciar a los **juveniles**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-celulares-ilegales-allanamientos",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "Celulares sin papeles: secuestran mercadería por $230 millones",
+      "resumen": "La Policía Federal allanó locales y otros puntos de Rosario por la venta de teléfonos y accesorios que habrían entrado al país sin control aduanero. Hay 30 personas identificadas.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/policiales/desbaratan-una-banda-que-vendia-ilegalmente-telefonos-celulares-n10298776.html",
+      "fecha": "2026-12-21T15:36:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Pedís factura y garantía cuando comprás un celular?",
+        "datoLocal": "Los procedimientos fueron en distintos puntos de Rosario. Varios comercios tampoco tenían habilitación fiscal, según la investigación.",
+        "ideaNota": "Consultar a un especialista cómo chequear que un celular sea legal antes de comprarlo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/825088ebc6aee05d11eebf756db973f8/adjuntos/203/imagenes/103/604/0103604716/642x0/smart/allanamientos-celulares-ilegales.jpg",
+          "fuente": "La Capital",
+          "credito": "PFA",
+          "licencia": "oficial",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/bab3e1ae4ac4b8faa690b065c2037ebb/adjuntos/203/imagenes/103/604/0103604693/1200x675/smart/telefonia-celular-allanamientos.png",
+          "fuente": "La Capital",
+          "credito": "PFA",
+          "licencia": "oficial",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/21e7fbec8e949d9680dfda844647eeee/adjuntos/203/imagenes/103/604/0103604711/642x0/smart/telefonia-celular-allanamientos-3.jpg",
+          "fuente": "La Capital",
+          "credito": "PFA",
+          "licencia": "oficial",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/bbf173171eb05afb62d56fbac25b012a/adjuntos/203/imagenes/103/604/0103604694/642x0/smart/telefonia-celular-procedimiento.jpg",
+          "fuente": "La Capital",
+          "credito": "PFA",
+          "licencia": "oficial",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-celulares-ilegales-allanamientos-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: JESHOOTS-com / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá todo lo que secuestraron",
+      "carrusel": [
+        {
+          "etiqueta": "El operativo",
+          "titular": "Más de siete meses de seguimiento",
+          "texto": "La causa empezó en **mayo** y reunió nueve expedientes por infracciones aduaneras. La Justicia federal ordenó **16 allanamientos** y contó con apoyo de ARCA."
+        },
+        {
+          "etiqueta": "Lo incautado",
+          "titular": "110 teléfonos y plata en efectivo",
+          "texto": "Se llevaron unos **110 celulares**, 2.400 baterías, 6.500 fundas y más de **$50 millones** en efectivo. También había dólares, algunos falsos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-banco-nacion-drei-rosario",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "El Banco Nación y la Muni cierran su pelea judicial por el DReI",
+      "resumen": "El acuerdo baja la alícuota que paga el banco y le asegura a Rosario un mínimo mensual, más un aporte de $3.600 millones. Falta que lo apruebe el Concejo.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/-economia-negocios-agro-/el-banco-nacion-y-la-municipalidad-de-rosario-sellaron-la-paz-por-el-cobro-del-drei-20261221-0061.html",
+      "fecha": "2026-12-21T16:30:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿En qué obra pondrías los $3.600 millones?",
+        "datoLocal": "El aporte es para gastos de capital de la ciudad. Además habría créditos por hasta $220.000 millones, sujetos a evaluación del banco.",
+        "ideaNota": "Consultar a concejales de distintos bloques si van a acompañar el convenio y a qué obras iría la plata."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797881623439/sites/rosario3/img/2026/12/21/dsc03794_version1797881622421.jpg_1096344066.jpg",
+          "fuente": "Rosario3",
+          "credito": "Alan Monzón / Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/3ed6e023b39b061c0aecfec30bf2fe4a/adjuntos/203/imagenes/028/453/0028453211/1200x675/smart/12_lc_75998155__30-06-2020__300x1100jpg.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-banco-nacion-drei-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: TheDigitalArtist / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números del acuerdo",
+      "carrusel": [
+        {
+          "etiqueta": "El acuerdo",
+          "titular": "La alícuota baja al 30 por mil",
+          "texto": "En 2023 la tasa para bancos había subido del 39 al **50 por mil**. El Nación pagará el **30 por mil**, con un piso de **$350 millones** por mes que se ajusta por inflación."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "La última palabra es del Concejo",
+          "texto": "Si lo ratifica, el banco deposita **$3.600 millones** en **tres días hábiles**. Las dos partes renuncian a nuevos reclamos por los períodos incluidos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-sobreendeudamiento-rosario",
+      "cat": "noticias",
+      "volanta": "BOLSILLO",
+      "titulo": "Rosarinos endeudados: suben más del 50% las consultas",
+      "resumen": "La Oficina Municipal del Consumidor recibe cada vez más vecinos que sacan un crédito para tapar otro. Muchos no llegan a denunciar: buscan orientación.",
+      "fuente": "Conclusión",
+      "url": "https://www.conclusion.com.ar/la-ciudad/crecimiento-del-sobreendeudamiento-en-rosario-el-credito-paso-a-ser-un-medio-de-subsistencia/12/2026/",
+      "fecha": "2026-12-21T16:00:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tuviste que pedir plata para pagar otra deuda este año?",
+        "datoLocal": "La oficina municipal atiende en persona de lunes a viernes de 8 a 16 durante el verano. También tiene una línea gratuita 0800.",
+        "ideaNota": "Hablar con la titular de la oficina, Nadia Amalevi, y armar una guía de qué mirar antes de firmar un crédito."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Diseno-sin-titulo-4-1.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-sobreendeudamiento-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate dónde pedir ayuda",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "Un crédito para pagar otro",
+          "texto": "Los reclamos por temas financieros van **primeros**. Se repite el **endeudamiento circular**, agravado por **tasas altas** y cláusulas abusivas."
+        },
+        {
+          "etiqueta": "Dónde ir",
+          "titular": "Hay orientación gratuita",
+          "texto": "Ya hubo más de **3.000 consultas** por la línea 0800. En forma presencial atienden de **lunes a viernes de 8 a 16** en el horario de verano."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-messi-firma-camiseta-newells-maradona",
+      "cat": "deporte",
+      "volanta": "MESSI",
+      "titulo": "Messi firmó una camiseta de Newell's como la que usó Diego",
+      "resumen": "Fue en el vestuario de la Bombonera, durante la despedida de Tevez. Se la acercó Marito De Stéfano, utilero de la Selección, y Leo dejó su firma en la espalda.",
+      "fuente": "RedBoing",
+      "url": "https://redboing.com/messi-maradona-y-newells-la-camiseta-historica-que-firmo-el-capitan-en-el-vestuario-de-la-despedida-de-tevez/",
+      "fecha": "2026-12-21T11:33:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Dónde guardarías una camiseta así?",
+        "datoLocal": "A los 6 años, Leo estuvo en el Coloso el día del debut de Maradona en Newell's: 7 de octubre de 1993, ante Emelec.",
+        "ideaNota": "Buscar a hinchas leprosos que hayan estado en el debut de Diego y que muestren sus recuerdos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/messi-con-camiseta-de-newells-1024x683.jpg",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "PitchdGroundhopping / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-messi-firma-camiseta-newells-maradona-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé la historia de esa 10",
+      "carrusel": [
+        {
+          "etiqueta": "El gesto",
+          "titular": "Su firma, sobre el número 10",
+          "texto": "La camiseta es una **réplica** de la que Maradona vistió en Newell's. Se la llevó **Marito De Stéfano** y Messi la firmó en la espalda."
+        },
+        {
+          "etiqueta": "La historia",
+          "titular": "El homenaje que dio la vuelta al mundo",
+          "texto": "El **29 de noviembre de 2020**, tras un gol a **Osasuna**, Messi mostró una réplica igual debajo de la del Barcelona. Diego había muerto cuatro días antes."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-ciberataque-coto-la-anonima",
+      "cat": "ahora",
+      "volanta": "COMPRAS",
+      "titulo": "También La Anónima: ya son dos los súper con ciberataques",
+      "resumen": "Coto y La Anónima activaron sus protocolos de seguridad a días de Navidad. No está confirmado que se hayan filtrado datos de clientes.",
+      "fuente": "RedBoing",
+      "url": "https://redboing.com/alerta-en-los-supermercados-dos-grandes-cadenas-sufrieron-ciberataques-antes-de-navidad/",
+      "fecha": "2026-12-21T15:21:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Comprás en el súper por internet o preferís ir en persona?",
+        "datoLocal": "La tienda online de Coto está fuera de servicio desde el sábado 19. Si esperabas un pedido navideño, conviene consultar con la empresa.",
+        "ideaNota": "Consultar a un especialista en ciberseguridad de Rosario qué hacer si tenés la tarjeta cargada en una tienda online."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/08/ventas-supermercados-1024x576.jpg",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Supermercado_Coto_en_Flores%2C_Ciudad_de_Buenos_Aires.jpg/1280px-Supermercado_Coto_en_Flores%2C_Ciudad_de_Buenos_Aires.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Just a Man / CC BY 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-ciberataque-coto-la-anonima-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Innovalabs / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué se sabe hasta ahora",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Dos cadenas, el mismo problema",
+          "texto": "Los ataques alcanzaron los sistemas de **Coto** y **La Anónima**. Coto frenó de forma preventiva su **venta online**, caída desde el sábado."
+        },
+        {
+          "etiqueta": "Tus datos",
+          "titular": "Sin filtración confirmada",
+          "texto": "No se confirmó que haya **tarjetas expuestas** ni compras anteriores comprometidas. El **alcance** de los ataques todavía no se conoce."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-inundaciones-corrientes-chaco",
+      "cat": "alerta",
+      "volanta": "LITORAL",
+      "titulo": "El Paraná tapó gran parte de Paso de la Patria y sigue subiendo",
+      "resumen": "El agua cubre entre el 70 y el 80% de la localidad correntina y superó la defensa. En Chaco ya hay 2.010 evacuados.",
+      "fuente": "Conclusión",
+      "url": "https://www.conclusion.com.ar/info-general/inundaciones-en-corrientes-el-agua-cubrio-las-viviendas-y-el-intendente-de-paso-de-la-patria-califico-la-situacion-como-catastrofica/12/2026/",
+      "fecha": "2026-12-21T17:40:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tenés familia o amigos en la zona inundada? Contanos cómo están",
+        "datoLocal": "Es el mismo río que pasa por Rosario, aguas abajo. La nota no da pronóstico para nuestra ciudad.",
+        "ideaNota": "Averiguar si hay colectas en Rosario para los evacuados y hablar con quienes las organizan."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/XX78ruzM.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-153047.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.perfil.com/prod/images/embedded_image/1c96971b6020-bf97f995-a217-4310-8e24-eb89d05f142cmedio.jpg",
+          "fuente": "Perfil",
+          "credito": "Gobierno de Corrientes",
+          "licencia": "oficial",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.perfil.com/prod/images/hero/4b5ebd35dc7b-9581544601704443514468349920419591632267918n.jpg",
+          "fuente": "Perfil",
+          "credito": "Noticias Itateñas",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-inundaciones-corrientes-chaco-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: lmaresz / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá hasta dónde llegó el agua",
+      "carrusel": [
+        {
+          "etiqueta": "Corrientes",
+          "titular": "El río pasó la defensa",
+          "texto": "La contención se pensó para 8,50 metros y el Paraná llegó a **8,58**. Hay **270 evacuados** en centros y más de **400 familias** que se fueron por su cuenta."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Esperan más agua para el 29",
+          "texto": "En Paso de la Patria prevén **8,70 metros** hacia el **29 de diciembre**. En Chaco hay nueve localidades en **alerta roja** y 2.010 personas evacuadas."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-nombres-bebes-santa-fe-2026",
+      "cat": "noticias",
+      "volanta": "SANTA FE",
+      "titulo": "Mateo y Olivia, los nombres más elegidos de 2026 en Santa Fe",
+      "resumen": "Enzo y Liam completan el podio de los varones, e Isabella y Emilia el de las nenas. Fue un año con unos 2.500 nacimientos menos que 2025.",
+      "fuente": "RedBoing",
+      "url": "https://redboing.com/santa-fe-registro-apenas-30-mil-nacimientos-en-2026-cuales-fueron-los-nombres-favoritos/",
+      "fecha": "2026-12-21T12:58:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué nombre le pusiste a tu bebé este año?",
+        "datoLocal": "El ranking es de toda la provincia, con Rosario incluida. Hubo cerca de 30.000 nacimientos en 2026.",
+        "ideaNota": "Ir a una maternidad de Rosario y preguntar a familias por qué eligieron el nombre."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/08/baja-natalidad-ninos-argentina-1024x682.jpg",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Hospital.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-nombres-bebes-santa-fe-2026-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: kelin / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá el podio completo",
+      "carrusel": [
+        {
+          "etiqueta": "El podio",
+          "titular": "Los favoritos de las familias",
+          "texto": "Varones: **Mateo**, **Enzo** y Liam, que se sumó este año. Mujeres: **Olivia**, Isabella y Emilia."
+        },
+        {
+          "etiqueta": "El contexto",
+          "titular": "Cada vez menos bebés",
+          "texto": "Se anotaron unos **30.000** en el año. En **2023** habían sido **38.468** en toda la provincia."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-avengers-doomsday-taquilla",
+      "cat": "noticias-am",
+      "volanta": "CINE",
+      "titulo": "Avengers ya vendió más de un millón de entradas en Argentina",
+      "resumen": "Doomsday fue la película de 2026 que más rápido pasó el millón de entradas. Se quedó con casi nueve de cada diez tickets del fin de semana.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/ocio/el-estreno-de-avengers-doomsday-sacudio-la-taquilla-en-los-cines-argentinos-que-crecio-casi-el-600-20261221-0026.html",
+      "fecha": "2026-12-21T11:30:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Ya la viste? Puntuala del 1 al 10, sin spoilers",
+        "datoLocal": "La película también está en los cines de Rosario, igual que la tercera parte de Duna.",
+        "ideaNota": "Esperar a la salida de una función en Rosario y pedirles a los fans su veredicto sin spoilers."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797865100432/sites/rosario3/img/2026/12/21/avengers.jpg_54252853.jpg",
+          "fuente": "Rosario3",
+          "credito": "Disney",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://statics.forbesargentina.com/2026/12/6b259eac3ef72.jpg",
+          "fuente": "Forbes Argentina",
+          "credito": "Disney",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-avengers-doomsday-taquilla-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: mermyhh / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números del estreno",
+      "carrusel": [
+        {
+          "etiqueta": "El estreno",
+          "titular": "1.044.313 entradas con la preventa",
+          "texto": "De jueves a domingo vendió **734.472** entradas en **733 pantallas**. La preventa del miércoles había sumado otras 305.278, según Ultracine."
+        },
+        {
+          "etiqueta": "El resto",
+          "titular": "Duna quedó segunda, muy lejos",
+          "texto": "**Duna: parte tres** vendió **57.252** entradas. En total, la venta de entradas creció **575%** en el fin de semana, según Ultracine."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-gustavo-alvarez-independiente",
+      "cat": "deporte",
+      "volanta": "INDEPENDIENTE",
+      "titulo": "Gustavo Álvarez es el nuevo técnico de Independiente",
+      "resumen": "Es la primera gran decisión de la dirigencia de Luciano Nakis. Reemplaza a Jadson Viera y firmaría el contrato en los próximos días.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/deportes/la-nueva-dirigencia-de-independiente-confirmo-a-gustavo-alvarez-como-tecnico-20261221-0010.html",
+      "fecha": "2026-12-21T09:00:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Es el técnico que necesita el Rojo?",
+        "datoLocal": "Será uno de los rivales de Newell's y Central en Primera. La pretemporada del Rojo arranca el 26, el mismo día que la de Berizzo.",
+        "ideaNota": "Armar un repaso de los técnicos que cambian de club para 2027 y consultar a hinchas rosarinos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.minutouno.com/p/bb911f27465bb5688a4c8bb648242e96/adjuntos/150/imagenes/043/386/0043386209/1200x675/smart/gustavo-alvarez.jpg",
+          "fuente": "Minuto Uno",
+          "credito": "Minuto Uno",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797857048076/sites/rosario3/img/2026/12/21/gustavo_alvarez_tecnico.jpg_506286608.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://fotos.perfil.com/2026/03/23/trim/1140/641/gustavo-alvarez-2207904.jpg",
+          "fuente": "442 / Perfil",
+          "credito": "San Lorenzo Prensa",
+          "licencia": "oficial",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-gustavo-alvarez-independiente-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: KEREM_TASER / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé su recorrido",
+      "carrusel": [
+        {
+          "etiqueta": "El elegido",
+          "titular": "Antes sonaron otros nombres",
+          "texto": "La dirigencia había evaluado a **Milito**, **Holan** y Nicolás Diez. Viera se fue tras el **6-1** en la semifinal del Clausura."
+        },
+        {
+          "etiqueta": "Su carrera",
+          "titular": "Campeón en Chile con Huachipato",
+          "texto": "Ganó la liga chilena en **2023** y llegó a semifinales de la **Sudamericana 2025** con la U. de Chile. Este año pasó por San Lorenzo y Liga de Quito."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-apunalado-kiosco-zona-oeste",
+      "cat": "noticias",
+      "volanta": "ZONA OESTE",
+      "titulo": "Atacó a dos amigos en un kiosco: un joven de 24 años está grave",
+      "resumen": "Un hombre los hirió con una cuchilla en Garay y Valparaíso y escapó. El joven quedó internado en el Heca, con riesgo de vida.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/apunalado-mientras-bebia-en-un-kiosco-de-zona-oeste-fue-internado-grave-en-el-heca-20261221-0008.html",
+      "fecha": "2026-12-21T08:30:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo está la seguridad en tu barrio?",
+        "datoLocal": "Fue en la puerta de un kiosco de Garay y Valparaíso. El agresor huyó por Garay hacia Lima.",
+        "ideaNota": "Consultar a la Fiscalía si hay detenidos y hablar con vecinos de la zona."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797381955637/sites/rosario3/img/2026/12/15/heca_noche.jpg_1825222445.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-apunalado-kiosco-zona-oeste-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: AlexDE / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate cómo fue el ataque",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Estaban tomando algo en la puerta",
+          "texto": "Un hombre de unos **50 años** se acercó y apuñaló al joven debajo del brazo. Un segundo hombre fue herido en el **pecho**, con una lesión **menos grave**."
+        },
+        {
+          "etiqueta": "Cómo sigue",
+          "titular": "Internado con pronóstico reservado",
+          "texto": "Lo derivaron del **Carrasco** al **Heca**, donde lo atiende el equipo de cirugía. La nota no informa detenidos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-mudese-senora-viral",
+      "cat": "viral",
+      "volanta": "VIRAL",
+      "titulo": "“Múdese, señora”: la pelea por la música que divide a las redes",
+      "resumen": "Una vecina pidió bajar el volumen y dos jóvenes le contestaron que se mudara. El video circula en X y la mayoría se puso del lado de ella. No se informó en qué ciudad fue.",
+      "fuente": "Rosario Plus",
+      "url": "https://www.rosarioplus.com/en-la-reposera/tendencias/-mudese--senora---el-video-de-una-pelea-de-consorcio-que-se-hizo-viral_a6b2928ca1aa56c59812a80ca",
+      "fecha": "2026-12-21T10:31:00-03:00",
+      "tanda": "2026-12-21-1918",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿De qué lado estás: la vecina o los jóvenes?",
+        "datoLocal": "La nota no dice dónde ocurrió. Con las fiestas encima, los ruidos entre vecinos son un tema en cualquier edificio de Rosario.",
+        "ideaNota": "Preguntarle a un administrador de consorcios de Rosario qué se puede hacer ante ruidos molestos en las fiestas."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-mudese-senora-viral-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Republica / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé los dos lados de la pelea",
+      "carrusel": [
+        {
+          "etiqueta": "El reclamo",
+          "titular": "Música de madrugada y hasta las 14",
+          "texto": "La mujer dijo que el volumen estaba a pleno desde las **2 de la mañana** hasta las **14**. Fue a pedirles que lo **bajaran**."
+        },
+        {
+          "etiqueta": "La respuesta",
+          "titular": "Una frase que se hizo viral",
+          "texto": "Le contestaron **“Múdese, señora, esta es mi casa”**. En X, la mayoría de los comentarios **criticó** a los jóvenes."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-epe-factura-unico-vencimiento",
       "cat": "noticias",
@@ -377,307 +1077,6 @@
       ]
     },
     {
-      "id": "2026-12-21-sismo-tucuman",
-      "cat": "alerta",
-      "volanta": "TEMBLOR",
-      "titulo": "Tucumán tembló a la madrugada: el sismo fue de magnitud 4,9",
-      "resumen": "Ocurrió a las 4.23 de este lunes en el sur tucumano y se sintió también en Catamarca y Santiago del Estero. No se reportaron heridos ni daños.",
-      "fuente": "A24",
-      "url": "https://www.a24.com/actualidad/un-sismo-magnitud-49-sacudio-tucuman-la-madrugada-y-se-sintio-otras-dos-provincias-n1627907",
-      "fecha": "2026-12-21T10:27:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Sentiste alguna vez un temblor? Contanos dónde estabas",
-        "datoLocal": "No hay reportes de que se haya percibido en Rosario. Si tenés familia en el norte, la información inicial habla de cero heridos.",
-        "ideaNota": "Contactar por videollamada a rosarinos que viven en Tucumán para que cuenten cómo lo vivieron."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://elonce-media.elonce.com/fotos/2026/12/21/m_1797866726_97493.webp",
-          "fuente": "El Once",
-          "credito": "Mapa: Inpres / El Once",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-sismo-tucuman-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Tumisu / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá dónde fue el epicentro",
-      "carrusel": [
-        {
-          "etiqueta": "El sismo",
-          "titular": "Epicentro cerca de La Cocha",
-          "texto": "El Inpres lo ubicó **24 km al oeste de La Cocha**, a **11 km** de profundidad. El primer cálculo daba 5,1 y después se corrigió a **4,9**."
-        },
-        {
-          "etiqueta": "Dónde se sintió",
-          "titular": "Tres provincias se despertaron",
-          "texto": "Se percibió en **Tucumán**, **Catamarca** y **Santiago del Estero**. La intensidad más alta fue en La Cocha y localidades catamarqueñas."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-uia-caputo-pacto-fiscal",
-      "cat": "noticias",
-      "volanta": "INDUSTRIA",
-      "titulo": "La UIA le llevó a Caputo un plan para bajar impuestos",
-      "resumen": "Los industriales entregaron un documento de 35 páginas que propone un pacto fiscal con las provincias. El sector suma 95.000 empleos formales menos desde agosto de 2023.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/economia/la-uia-le-presento-caputo-una-propuesta-reducir-presion-tributaria-y-fomentar-empleo-la-industria-n10298829.html",
-      "fecha": "2026-12-21T16:23:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué impuesto habría que bajar primero para que haya más trabajo?",
-        "datoLocal": "El plan apunta a Ingresos Brutos y Sellos, dos tributos que cobran las provincias, Santa Fe incluida.",
-        "ideaNota": "Visitar una pyme metalúrgica de la región y ver cuánto pesan los impuestos en un producto."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/534d565b5191d6515f047b51e969dfee/adjuntos/203/imagenes/103/605/0103605243/1200x675/smart/uia-caputo.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/09/luis-caputo-CFOSummit2026-1024x683.jpg",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-uia-caputo-pacto-fiscal-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: 652234 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé qué piden los industriales",
-      "carrusel": [
-        {
-          "etiqueta": "El pedido",
-          "titular": "Un pacto entre Nación y provincias",
-          "texto": "La UIA propone descontar **contribuciones patronales del IVA**, por etapas, y achicar **Ingresos Brutos** y **Sellos**. También pide más control del contrabando."
-        },
-        {
-          "etiqueta": "El contexto",
-          "titular": "Una industria que produce menos",
-          "texto": "En diez meses la actividad industrial bajó **2,6%** interanual y está **12%** por debajo de **2022**, según datos del Indec citados en la nota."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-jujuy-sadir-gabinete",
-      "cat": "noticias",
-      "volanta": "JUJUY",
-      "titulo": "Sadir le pidió la renuncia a todo su gabinete en Jujuy",
-      "resumen": "El gobernador les dio plazo a sus funcionarios hasta el 28 de diciembre. La decisión llega tras las críticas de su antecesor, Gerardo Morales.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/21/tras-la-arremetida-de-gerardo-morales-el-gobernador-sadir-echo-a-todos-sus-funcionarios-para-depurar-el-gobierno/",
-      "fecha": "2026-12-21T17:02:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Sirve cambiar todo un gabinete para ordenar un gobierno?",
-        "datoLocal": "Es una pelea interna de la UCR jujeña. La nota no menciona efectos en Santa Fe.",
-        "ideaNota": "Consultar a un analista político rosarino cómo repercute la interna radical fuera de Jujuy."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/2ATNASZG3BEU3HSSK3FELVT25E.jpg?auth=fee39e5f524420b6c006d9d7a5e375db1d2340a2d6aac474ec5eded98162cd14&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.ambito.com/p/f416630fc946bfedb55bc9ad6ec40385/adjuntos/239/imagenes/043/108/0043108860/655x368/469x335:489x355/carlos-sadir.jpg",
-          "fuente": "Ámbito",
-          "credito": "Ámbito",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.ambito.com/p/4f6f814ebafbf0cc42e4c2ab0d4d902d/adjuntos/239/imagenes/043/276/0043276392/730x0/smart/sadir-morales.jpg",
-          "fuente": "Ámbito",
-          "credito": "Ámbito",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-jujuy-sadir-gabinete-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Jonny_Joka / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate quiénes quedan en la mira",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Renuncias pedidas por escrito",
-          "texto": "**Carlos Sadir** las reclamó para asegurar la gobernabilidad y definirá cuáles acepta. El plazo vence el **28 de diciembre**."
-        },
-        {
-          "etiqueta": "La interna",
-          "titular": "El hermano de Morales, en la mira",
-          "texto": "El más señalado es **Freddy Morales**, jefe de Gabinete y hermano del exgobernador. También se nombra al ministro **Juan Carlos Abud Robles**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-caf-credito-250-millones",
-      "cat": "noticias",
-      "volanta": "DEUDA",
-      "titulo": "La CAF le presta US$250 millones al país para pagar en enero",
-      "resumen": "Caputo anunció una línea de crédito que se desembolsa el 28 de diciembre. Se suma al swap con China para cubrir el vencimiento de bonos del 9 de enero.",
-      "fuente": "RedBoing",
-      "url": "https://redboing.com/caputo-anuncio-un-nuevo-credito-por-us250-m-para-afrontar-los-vencimientos-de-enero/",
-      "fecha": "2026-12-21T13:47:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tomar deuda para pagar deuda es una salida o un problema?",
-        "datoLocal": "Es una operación nacional. La nota no detalla un impacto directo en Rosario.",
-        "ideaNota": "Pedirle a un economista de la UNR que explique en un minuto cómo se paga este vencimiento."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/12/luis-caputo-credito-caf-pago-vencimientos-1024x570.avif",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/09/luis-caputo-CFOSummit2026-1024x683.jpg",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-caf-credito-250-millones-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: pasja1000 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cuánto se paga en enero",
-      "carrusel": [
-        {
-          "etiqueta": "El crédito",
-          "titular": "Un solo giro antes de fin de año",
-          "texto": "La **CAF** aprobó **US$250 millones** de liquidez, que entran el **28 de diciembre** en un único desembolso para completar los recursos del Tesoro."
-        },
-        {
-          "etiqueta": "El vencimiento",
-          "titular": "Unos US$4.400 millones en juego",
-          "texto": "Es lo que vence en bonos a comienzos de **enero**, entre capital e intereses. El Central ya destinó **US$1.788 millones** del swap con China."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-fangio-ranking-f1",
-      "cat": "deporte",
-      "volanta": "FÓRMULA 1",
-      "titulo": "Fangio, segundo mejor piloto de la historia; Senna quedó afuera",
-      "resumen": "Un ranking del sitio Planet F1 puso primero a Max Verstappen y al argentino como escolta. La ausencia de Ayrton Senna entre los diez abrió el debate.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/deportes/2026/12/21/el-particular-ranking-de-los-mejores-10-pilotos-de-la-historia-de-la-formula-1-que-llamo-la-atencion-en-que-puesto-quedo-fangio-y-una-insolita-ausencia/",
-      "fecha": "2026-12-21T12:04:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Quién es para vos el mejor piloto de todos los tiempos?",
-        "datoLocal": "Es uno de los temas en alza en Google Argentina este lunes.",
-        "ideaNota": "Armar un top 5 con fierreros rosarinos y compararlo con el del ranking."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/DT4OMEIS35H6DPH2H43GL5KLOU.jpg?auth=bfd5a900e9154394421e37e3b99de4f3b09c1beafce198678b46a0c3731390fb&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.ambito.com/p/03805de96231baf709bbfcce1adea629/adjuntos/239/imagenes/043/847/0043847213/655x368/smart/fangio.webp",
-          "fuente": "Ámbito",
-          "credito": "Ámbito",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/WLZJKRU33JHJ5KHBYPXNA2ESMY?auth=cafe2311c39ecdb8f0e88207af1261592e6cd3d6641a440965719f47cdc45717&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Reuters / Kamran Jebreili",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/SWFMVZWLK5EEZB6ZWLIK4FANPQ.jpg?auth=445c421bf6a98c80ce71417be5be78f483d7639ff4523618bd7203abea876dfa&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-fangio-ranking-f1-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Toby_Parsons / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Descubrí quiénes están en el top 5",
-      "carrusel": [
-        {
-          "etiqueta": "El podio",
-          "titular": "Verstappen, Fangio y Clark",
-          "texto": "El neerlandés sumó **2.088 puntos**; Fangio, **2.067**; y Jim Clark, **2.034**. Detrás quedaron **Schumacher** y **Hamilton**."
-        },
-        {
-          "etiqueta": "El método",
-          "titular": "Un sistema que viene del ajedrez",
-          "texto": "Usa el **puntaje Elo**: compara a cada piloto con su **compañero de equipo**. A **Senna** lo perjudicaron sus resultados frente a Alain Prost."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-general-lagos-ciudad",
       "cat": "noticias",
       "volanta": "LA REGIÓN",
@@ -731,55 +1130,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "Una transición por etapas",
           "texto": "El presidente comunal, **Esteban Ferri**, destacó las políticas de educación, vivienda y salud, y una nueva **escuela preuniversitaria**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-pilcomayo-cierre-paso-clorinda",
-      "cat": "alerta",
-      "volanta": "CRECIDA",
-      "titulo": "El Pilcomayo cerró el paso Clorinda-Puerto Falcón a Paraguay",
-      "resumen": "El río llegó a 8,07 metros y dejó casi bajo el agua el centro de frontera. El cruce está suspendido desde este lunes y no hay fecha de reapertura.",
-      "fuente": "Radiofónica",
-      "url": "https://radiofonica.com/bajo-el-agua-cierran-el-paso-clorinda-puerto-falcon-por-la-crecida-historica-del-rio-pilcomayo/",
-      "fecha": "2026-12-21T09:06:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tenías pensado viajar a Paraguay en estas fiestas?",
-        "datoLocal": "Si salís desde Rosario hacia Asunción, la recomendación oficial es cruzar por Posadas-Encarnación.",
-        "ideaNota": "Consultar a transportistas y agencias rosarinas cómo reorganizan los viajes a Paraguay."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://radiofonica.com/wp-content/uploads/2026/12/foto-afp-pobladores-afectados-por-las-GN3FDIPDBZARTK7DX62L3X6OFU.avif",
-          "fuente": "Radiofónica",
-          "credito": "AFP / Radiofónica",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-pilcomayo-cierre-paso-clorinda-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: distelAPPArath / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate por dónde se puede cruzar",
-      "carrusel": [
-        {
-          "etiqueta": "La situación",
-          "titular": "Dos metros sobre la evacuación",
-          "texto": "El nivel de evacuación es de **6 metros** y el río marcó **8,07**. Por ese paso circulan unos **600 camiones por día**, además de autos y turistas."
-        },
-        {
-          "etiqueta": "La alternativa",
-          "titular": "El desvío es por Misiones",
-          "texto": "El cruce habilitado es **Posadas-Encarnación**. La crecida se relaciona con las lluvias de **El Niño**, que ya provocaron **25 muertes** en la región."
         }
       ]
     },
@@ -1004,55 +1354,6 @@
       ]
     },
     {
-      "id": "2026-12-21-look-messi-boda-tini",
-      "cat": "viral",
-      "volanta": "MESSI",
-      "titulo": "El traje de Messi en la boda de Tini que dio que hablar",
-      "resumen": "El rosarino fue al casamiento con un conjunto satinado color chocolate, camisa y corbata negras. El look llegó hasta el programa de Moria Casán.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/ocio/que-dijo-moria-casan-sobre-el-look-de-lionel-messi-en-la-boda-de-tini-stoessel-y-rodrigo-de-paul-20261221-0021.html",
-      "fecha": "2026-12-21T11:28:00-03:00",
-      "tanda": "2026-12-21-1721",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "Del 1 al 10, ¿qué puntaje le ponés al look de Leo?",
-        "datoLocal": "Los rosarinos Lionel Messi y Antonela Roccuzzo estuvieron entre los invitados. Ella eligió un vestido violeta de Claudio Cosano.",
-        "ideaNota": "Mostrarle la foto del traje a la gente en la peatonal Córdoba y pedirle un puntaje."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797863302428/sites/rosario3/img/2026/12/21/moria_casxn.jpg_54252853.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg/1280px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Bryan Berlin / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        }
-      ],
-      "carruselBajada": "Conocé los detalles del look",
-      "carrusel": [
-        {
-          "etiqueta": "El look",
-          "titular": "Seda satinada color chocolate",
-          "texto": "El diseñador **Claudio Cosano**, invitado a la fiesta, contó en la tele que el traje era de **seda satinada** con matices **borgoña**, combinado con negro."
-        },
-        {
-          "etiqueta": "El detalle",
-          "titular": "Combinó con la mamá de De Paul",
-          "texto": "Según Cosano, el tono coincidió con el de la **madre del novio**. **Antonela** fue de violeta, con escote profundo y un collar de **perlas** de varias vueltas."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-colecta-sangre",
       "cat": "ahora",
       "volanta": "ROSARIO",
@@ -1106,63 +1407,6 @@
           "etiqueta": "Requisitos",
           "titular": "DNI y más de 16 años",
           "texto": "Hay que tener **más de 16 años** y llevar el **DNI**. Antes de la extracción se hace una **entrevista** con un control de salud, explicó Andrea Acosta, del Cudaio."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-belgrano-cargas-ofertas",
-      "cat": "noticias",
-      "volanta": "TRENES",
-      "titulo": "Belgrano Cargas: una firma con sede en Rosario va por las vías",
-      "resumen": "Cuatro grupos se presentaron para manejar por 50 años unos 7.594 km de vías en 16 provincias. Pose SA compite, entre otros, con una empresa ligada a Manzano y Vila.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/-economia-negocios-agro-/la-licitacion-del-ferrocarril-belgrano-tuvo-cuatro-oferentes-uno-de-ellos-manzano-20261221-0028.html",
-      "fecha": "2026-12-21T11:37:00-03:00",
-      "tanda": "2026-12-21-1721",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Privatizar los trenes de carga va a mejorar el servicio?",
-        "datoLocal": "Pose SA tiene su sede central en Rosario. Las grandes cerealeras, con fuerte presencia en la región, no se presentaron.",
-        "ideaNota": "Entrevistar a Pose SA y a la Bolsa de Comercio sobre qué cambiaría para los puertos del Gran Rosario."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797863835450/sites/rosario3/img/2026/12/21/belgrano-cargas-24072025-2067617.jpg_1828403796.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Belgrano_cargas_tren_delviso.jpg/1280px-Belgrano_cargas_tren_delviso.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Jose Carrizo / CC BY 2.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-belgrano-cargas-ofertas-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: fancycrave1 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé quiénes se presentaron",
-      "carrusel": [
-        {
-          "etiqueta": "Los oferentes",
-          "titular": "Cuatro grupos en carrera",
-          "texto": "Son **Pose SA**, **Andina Electricidad** (vinculada a Manzano y Vila), la mendocina **CEOSA** y **TBSA**, con proyectos en Añelo. Las ofertas todavía deben evaluarse."
-        },
-        {
-          "etiqueta": "Las reglas",
-          "titular": "El Estado conserva las vías",
-          "texto": "La concesión dura **50 años** y abarca las líneas **Belgrano, San Martín y Urquiza**. Quien gane mantiene la red y deja pasar a otros operadores a cambio de un **peaje**."
         }
       ]
     },
@@ -1269,120 +1513,6 @@
           "etiqueta": "Lo que falta",
           "titular": "Accesos, veredas y semáforos",
           "texto": "Restan la **estructura superior**, los **accesos** y obras urbanas en Santo Tomé. La Provincia tomó a su cargo un proyecto que originalmente era de la **Nación**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-conicet-glioblastoma",
-      "cat": "noticias",
-      "volanta": "CIENCIA",
-      "titulo": "Un remedio digestivo debilitó en laboratorio un tumor cerebral",
-      "resumen": "Un equipo del Conicet y la UBA probó en células un fármaco que ya se usa en Europa y Asia. Es un avance inicial: todavía no se ensayó en pacientes.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/investigadores-argentinos-descubrieron-que-un-medicamento-digestivo-debilita-celulas-de-un-agresivo-tumor-cerebral-20261221-0032.html",
-      "fecha": "2026-12-21T12:28:00-03:00",
-      "tanda": "2026-12-21-1721",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Conocías el trabajo de los científicos argentinos contra el cáncer?",
-        "datoLocal": "Es una investigación de laboratorio, no un tratamiento disponible. Nadie debería tomar el fármaco ni cambiar su medicación por esta noticia.",
-        "ideaNota": "Hablar con investigadores del Conicet Rosario que trabajan en cáncer y mostrar su laboratorio."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797866913194/sites/rosario3/img/2026/12/21/investigadores_conicet.jpg_674994428.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797866926602/sites/rosario3/img/2026/12/21/celulas.jpg_506286608.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-conicet-glioblastoma-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Kost9n4 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé qué lograron y qué falta",
-      "carrusel": [
-        {
-          "etiqueta": "El hallazgo",
-          "titular": "Atacó el tumor sin dañar células sanas",
-          "texto": "La droga, llamada **4MU**, le quitó energía a células de **glioblastoma** y potenció la quimioterapia habitual. En cultivos no afectó a **células sanas** de ratón."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Falta probarlo en animales",
-          "texto": "Los próximos pasos son los **modelos animales** y las **biopsias** de pacientes. Resta resolver cómo llegar al **cerebro** en dosis suficientes. Salió en Scientific Reports."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-coto-ventas-online",
-      "cat": "ahora",
-      "volanta": "COMPRAS",
-      "titulo": "Coto apagó su tienda online por un problema de seguridad informática",
-      "resumen": "La cadena frenó de forma preventiva las compras por internet tras detectar movimientos raros en sus sistemas. Los locales atienden normal y la empresa no confirmó si hubo robo de datos.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/ecos365/noticias/coto-suspendio-las-ventas-online-en-plena-previa-de-navidad-por-una-amenaza-informatica-20261221-0013.html",
-      "fecha": "2026-12-21T15:33:00-03:00",
-      "tanda": "2026-12-21-1612",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tenías un pedido online en Coto para las fiestas? Contanos qué te pasó",
-        "datoLocal": "A las 15 del lunes la web seguía cerrada y sin fecha de vuelta; quien necesite hacer las compras de Navidad tiene que ir a la sucursal, que funciona normal.",
-        "ideaNota": "Recorrer una sucursal de Coto en Rosario y preguntar a los clientes si se enteraron y cómo resolvieron las compras de las fiestas."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797878213205/sites/rosario3/img/2019/04/05/coto_fallo_justicia.jpg_1221018236.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Supermercado_Coto_en_Flores%2C_Ciudad_de_Buenos_Aires.jpg/1280px-Supermercado_Coto_en_Flores%2C_Ciudad_de_Buenos_Aires.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Just a Man / CC BY 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-coto-ventas-online-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Alexas_Fotos / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué se sabe y qué no",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "La web de Coto, fuera de servicio",
-          "texto": "La cadena activó sus protocolos y cortó las compras online tras ver **actividades inusuales**. Los reclamos en Downdetector crecieron desde el **domingo 20**, según la nota."
-        },
-        {
-          "etiqueta": "Lo que falta saber",
-          "titular": "Sin fecha de vuelta ni datos del alcance",
-          "texto": "Coto **no confirmó** filtración de datos ni robo de información bancaria. Tampoco se sabe qué pasa con los pedidos ya hechos. Las **sucursales** abren normal."
         }
       ]
     },
@@ -1874,71 +2004,6 @@
       ]
     },
     {
-      "id": "2026-12-21-paro-cgt-ollas-cortes-rosario",
-      "cat": "ahora",
-      "volanta": "PARO CGT",
-      "titulo": "Paro de la CGT en Rosario: ollas, cinco cortes y bancos sin atención",
-      "resumen": "El cese de cuatro horas de la CGT se sintió en el Gran Rosario con ollas populares y cortes en cinco puntos, aunque colectivos, PAMI y el aeropuerto funcionaron. El cierre es a las 18 en Plaza Pringles.",
-      "fuente": "Rosario Plus",
-      "url": "https://www.rosarioplus.com/actualidad/politica/paro-de-la-cgt-en-rosario--ollas-populares--cortes-y-bancos-cerrados_a6b2949961aa56c5981313b7a",
-      "fecha": "2026-12-21T12:48:00-03:00",
-      "tanda": "2026-12-21-1312",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te complicó el paro? ¿Pudiste ir al banco o te quedaste afuera?",
-        "datoLocal": "Cortes en Perón y Circunvalación, Travesía y Juan José Paso, Alfonsín y Laguna, San Martín y Circunvalación (VGG) y la Esquina de los Bancos de San Lorenzo. Bancos cerrados de 11.15 a 15.15; sin recolección de residuos a la mañana.",
-        "ideaNota": "Ir a Plaza Pringles a las 18 para el acto de cierre y preguntar a los manifestantes qué esperan de la reunión con Pettovello del 29."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b2949961aa56c5981313b7a/facebook?v=7107b40ddcd056b67792bc0a106487fa&s=db926a131ad27e95047e7ba2e761a939",
-          "fuente": "Rosario Plus",
-          "credito": "Foto: CCC / Rosario Plus",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/paro-2.webp",
-          "fuente": "El Ciudadano",
-          "credito": "El Ciudadano",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.c5n.com/p/4075484abf0efdc8e790f409548c12f8/adjuntos/326/imagenes/000/369/0000369535/1200x675/smart/paro-cgt-febrero-2026.jpeg",
-          "fuente": "C5N",
-          "credito": "C5N",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-paro-cgt-lunes-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Peggy_Marco / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá dónde cortaron y qué funcionó",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Ollas y cortes en cinco puntos",
-          "texto": "Bajo la autopista en **Perón y Circunvalación**, en Travesía y Juan José Paso, Alfonsín y Laguna, VGG y San Lorenzo. Los cortes estaban previstos **hasta las 13** y el paro, **hasta las 14**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Acto a las 18 en Plaza Pringles",
-          "texto": "Colectivos, PAMI y el aeropuerto anduvieron; bancos cerrados **de 11.15 a 15.15** y sin recolección a la mañana. ATE para 24 h. El **29 de diciembre** se reúnen con Pettovello."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-berizzo-dt-newells",
       "cat": "deporte",
       "volanta": "NEWELL'S",
@@ -2159,63 +2224,6 @@
           "etiqueta": "Los test",
           "titular": "Doble positivo al volante",
           "texto": "El conductor, **Mauro C., de 35 años**, dio positivo en **alcoholemia y narcolemia**, según fuentes oficiales. La víctima, **Raúl José Ludueña**, murió en el lugar. Falta saber qué medidas tomó la Justicia."
-        }
-      ],
-      "tanda": "2026-12-21-1012",
-      "soloRedes": false,
-      "primicia": false
-    },
-    {
-      "id": "2026-12-21-natalidad-santa-fe",
-      "cat": "noticias",
-      "volanta": "SANTA FE",
-      "titulo": "Cada vez nacen menos: 2.500 bebés menos que en 2025 en Santa Fe",
-      "resumen": "El Registro Civil provincial anotó poco más de 30.000 nacimientos en 2026, contra 38.400 en 2023. En Rosario la caída es del 38% en una década y solo crecen los partos de mujeres de más de 40.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/la-natalidad-sigue-cayendo-santa-fe-2026-hubo-2500-menos-nacimientos-que-el-ano-pasado-n10298709.html",
-      "fecha": "2026-12-21T09:41:00-03:00",
-      "angulo": {
-        "pregunta": "¿Tener hijos hoy es una decisión más difícil que antes? Te leemos",
-        "datoLocal": "En Rosario nacieron 15.720 bebés en 2024, casi 10.000 menos que en 2015 (25.717)",
-        "ideaNota": "Charlar con parejas jóvenes en el Parque Independencia sobre si piensan tener hijos y por qué"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/e9fb5022b207ea4cc0192356fb81ecad/adjuntos/203/imagenes/102/956/0102956603/1200x675/smart/imageembarazo.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/0be2f8d3318d68e067f4f7a5ed5597c2/adjuntos/203/imagenes/101/304/0101304323/1200x675/smart/bebepng.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-natalidad-santa-fe-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: kelin / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá los números de Rosario",
-      "carrusel": [
-        {
-          "etiqueta": "La provincia",
-          "titular": "De 38.400 a poco más de 30.000",
-          "texto": "Así cayeron los nacimientos en Santa Fe entre **2023 y 2026**, con **2.500 menos** que el año pasado. Para el Registro Civil, el motivo es **centralmente cultural**."
-        },
-        {
-          "etiqueta": "Rosario",
-          "titular": "Un 38% menos en diez años",
-          "texto": "Pasó de **25.717** nacidos en 2015 a **15.720** en 2024. El embarazo adolescente bajó de 3.054 a 1.098 y los nacimientos de madres de **40 a 44 años** subieron 3,5%."
         }
       ],
       "tanda": "2026-12-21-1012",
