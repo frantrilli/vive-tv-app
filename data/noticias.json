@@ -1,7 +1,379 @@
 {
-  "actualizado": "2026-12-21T07:12:00-03:00",
-  "tanda": "2026-12-21-0712",
+  "actualizado": "2026-12-21T09:12:00-03:00",
+  "tanda": "2026-12-21-0912",
   "items": [
+    {
+      "id": "2026-12-21-central-espera-almiron",
+      "cat": "deporte",
+      "volanta": "CENTRAL",
+      "titulo": "Central espera el sí de Almirón para seguir en 2027",
+      "resumen": "El Canalla le ofreció al DT extender su contrato una temporada más y él todavía no contestó. Se espera una definición este lunes, mientras vuelven varios jugadores de sus préstamos.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/central-la-espera-del-si-almiron-los-que-vuelven-sus-prestamos-n10298673.html",
+      "fecha": "2026-12-21T06:10:00-03:00",
+      "tanda": "2026-12-21-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Querés que Almirón siga en Central en 2027?",
+        "datoLocal": "El plantel canalla arma el 2027 en Arroyito con Buljubasich como nuevo director deportivo y una docena de jugadores que vuelven de préstamos",
+        "ideaNota": "Salir a preguntar a hinchas canallas en el Gigante si quieren que siga Almirón"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/39c35bfcf3a7586ac36f21c5ce84c050/adjuntos/203/imagenes/103/603/0103603566/1200x675/smart/image-2026-12-20t200121005.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/1ada2249-6459-4296-98ca-6c178bb78ef8-768x464-1.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-central-espera-almiron-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá quiénes vuelven a Arroyito",
+      "carrusel": [
+        {
+          "etiqueta": "La decisión",
+          "titular": "Una oferta por un año más",
+          "texto": "Central le propuso a Almirón **renovar por 2027** y el DT pidió tiempo. Su ciclo: **50 partidos** con **64% de efectividad** (28 ganados, 12 empatados y 10 perdidos)."
+        },
+        {
+          "etiqueta": "Los que vuelven",
+          "titular": "Regresan los prestados",
+          "texto": "Vuelven, entre otros, **Maximiliano Lovera** (Independiente Santa Fe), **Tomás O'Connor** (Gimnasia de Mendoza) y **Luciano Ferreyra**. Oviedo y Cervera regresarían a mitad de 2027."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-farmacias-mora-cierre",
+      "cat": "noticias",
+      "volanta": "FARMACIAS",
+      "titulo": "Farmacias en alerta: cobran a 90 días y temen cierres",
+      "resumen": "El sector farmacéutico, con apoyo del Colegio de la segunda circunscripción, denuncia que obras sociales y prepagas les pagan con hasta tres meses de atraso. Advierten que algunas podrían cerrar.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/las-farmacias-denuncian-mora-90-dias-el-cobro-y-advierten-riesgo-cierre-n10298153.html",
+      "fecha": "2026-12-21T06:10:00-03:00",
+      "tanda": "2026-12-21-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te pasó que en tu farmacia no te aceptaran la obra social? Contanos",
+        "datoLocal": "Rosario tiene cientos de farmacias de barrio que pagan a proveedores a 21 días y cobran prestaciones a 60 o 90",
+        "ideaNota": "Recorrer farmacias de barrio y preguntar a los dueños cómo los afecta el atraso en los pagos"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/2646689cf74cb9e4351f255858e3d48c/adjuntos/203/imagenes/101/600/0101600996/1200x675/smart/farmaciasjpg.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/1ede672e32763a402340875876a6c20a/adjuntos/203/imagenes/102/064/0102064550/642x0/smart/farmacia-y-perfumeria-fueron-los-rubros-mas-afectados-la-caida-interanual.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Medicamentos-a.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-farmacias-mora-cierre-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate por qué peligran",
+      "carrusel": [
+        {
+          "etiqueta": "El problema",
+          "titular": "Pagan en 21 días, cobran en 90",
+          "texto": "Las farmacias le pagan a los proveedores en **21 días como máximo**, pero las obras sociales y prepagas les depositan con una mora promedio de **60 días**, y muchas veces **más de 90**."
+        },
+        {
+          "etiqueta": "El riesgo",
+          "titular": "Prestaciones y locales en peligro",
+          "texto": "La **Confederación Farmacéutica Argentina** advierte que varias farmacias podrían **dejar de dar algunas prestaciones** y otras están en **riesgo de cierre**. Piden revisar plazos y contratos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-gazzani-ezeiza",
+      "cat": "noticias",
+      "volanta": "LOS MENORES",
+      "titulo": "Gazzani, el jefe de Los Menores, ya está aislado en Ezeiza",
+      "resumen": "Tras su captura en una vinoteca porteña, el líder de la banda que operaba en el noroeste rosarino fue llevado al penal federal de Ezeiza, bajo el régimen de alto riesgo.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/policiales/matias-gazzani-fue-trasladado-ezeiza-y-quedo-un-regimen-aislamiento-y-vigilancia-extrema-n10298613.html",
+      "fecha": "2026-12-20T11:23:00-03:00",
+      "tanda": "2026-12-21-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Creés que su detención cambia algo en los barrios del noroeste?",
+        "datoLocal": "Los Menores operaba en el noroeste de Rosario; la Provincia había subido la recompensa por él a $70 millones",
+        "ideaNota": "Hablar con vecinos del noroeste rosarino sobre cómo vivieron los años de la banda"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/d468ac34179edb65fb996dc08c7bac71/adjuntos/203/imagenes/103/603/0103603004/1200x675/smart/gazzani-ezeiza1.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797774620653/sites/rosario3/img/2026/12/20/matias_gazzani.jpeg_1825222467.jpeg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/60531eb4a10a448444661b5f501d7e62/adjuntos/203/imagenes/103/603/0103603002/642x0/smart/gazzani-ezeiza3.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-gazzani-ezeiza-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Ichigo121212 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "video": {
+        "url": "https://x.com/AleMonteoliva/status/2134629420262469755",
+        "plataforma": "X",
+        "autor": "@AleMonteoliva",
+        "credito": "Video: @AleMonteoliva en X",
+        "nota": "Insertado en la nota de La Capital y Rosario3: posteo de la ministra de Seguridad sobre el traslado"
+      },
+      "carruselBajada": "Conocé cómo queda detenido",
+      "carrusel": [
+        {
+          "etiqueta": "La captura",
+          "titular": "Cayó en una vinoteca de Buenos Aires",
+          "texto": "La **Ciope** santafesina lo detuvo el sábado en un local de **avenida Corrientes al 4400**, en CABA. Lo buscaban por narcotráfico, asociación ilícita y lavado; la recompensa llegó a **$70 millones**."
+        },
+        {
+          "etiqueta": "En Ezeiza",
+          "titular": "Régimen de alto riesgo",
+          "texto": "Quedó en el **Complejo Penitenciario Federal I**, con **controles reforzados** sobre sus movimientos y comunicaciones. La ministra Monteoliva dijo que estará \"aislado, bajo máxima vigilancia\"."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-coudet-elche",
+      "cat": "deporte",
+      "volanta": "EX CENTRAL",
+      "titulo": "El Chacho Coudet dirigirá al Elche y vuelve a España",
+      "resumen": "El ex DT de Central y River firmó con el club español hasta diciembre de 2028, con opción a un año más. Así queda descartado como alternativa para el banco canalla.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/el-chacho-coudet-vuelve-dirigir-europa-luego-su-frustrante-paso-river-n10298623.html",
+      "fecha": "2026-12-20T13:10:00-03:00",
+      "tanda": "2026-12-21-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te hubiera gustado que el Chacho volviera a Central?",
+        "datoLocal": "Belloso contó que lo llamó varias veces para que regrese a Arroyito; con este pase queda afuera de la lista para el banco canalla",
+        "ideaNota": "Repasar con hinchas canallas el ciclo del Chacho en Central"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/b25c90748ab2aaed31c7f3ed60aa8390/adjuntos/203/imagenes/103/362/0103362637/2026-08-27-coudet.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/8b815752ac8895fec5dcf90d75cd30d4/adjuntos/203/imagenes/103/154/0103154064/642x0/smart/la-primera-vez-que-coudet-enfrento-central-como-tecnico-al-canalla-lo-dirigia-leo-fernandez.JPG",
+          "fuente": "La Capital",
+          "credito": "Héctor Río / La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Exterior_del_estadio_Mart%C3%ADnez_Valero.jpg/1280px-Exterior_del_estadio_Mart%C3%ADnez_Valero.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Magicloren / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-coudet-elche-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: derJani / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "video": {
+        "url": "https://x.com/elchecf/status/2134385818324066753",
+        "plataforma": "X",
+        "autor": "@elchecf",
+        "credito": "Video: @elchecf en X",
+        "nota": "Insertado en la nota de La Capital: anuncio oficial del Elche"
+      },
+      "carruselBajada": "Mirá los detalles del contrato",
+      "carrusel": [
+        {
+          "etiqueta": "El pase",
+          "titular": "Contrato hasta 2028 en España",
+          "texto": "El **Elche** lo eligió para reemplazar a **Martín Anselmi**. Firmó hasta **diciembre de 2028**, con una temporada más si se cumplen objetivos."
+        },
+        {
+          "etiqueta": "El contexto",
+          "titular": "Tras River, y lejos de Arroyito",
+          "texto": "Dejó **River** hace tres meses por malos resultados. **Belloso** lo había tentado para volver a Central, pero el Chacho respondió que todavía **no quería regresar** al país."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-consumo-problematico-santa-fe",
+      "cat": "noticias",
+      "volanta": "SALUD",
+      "titulo": "Consumos problemáticos: Santa Fe atiende 150% más casos que en 2023",
+      "resumen": "La agencia provincial Aprecod pasó de 72.000 situaciones abordadas en 2023 a más de 182.000 en 2025, y en el primer semestre de 2026 ya superó las 103.000.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/consumo-problematico-los-casos-abordados-santa-fe-crecieron-mas-del-150-dos-anos-n10298634.html",
+      "fecha": "2026-12-20T15:23:00-03:00",
+      "tanda": "2026-12-21-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Conocés algún espacio de ayuda en tu barrio? Compartilo",
+        "datoLocal": "Quien necesite ayuda puede llamar al 0800-268-5640 o al 3415407653",
+        "ideaNota": "Visitar un dispositivo de Redes de Cuidado en Rosario y contar cómo trabajan"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/1172e0d7fbf641245ea40009822cad10/adjuntos/203/imagenes/103/603/0103603152/1200x675/smart/image-69.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-consumo-problematico-santa-fe-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: rebcenter-moscow / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé los números y dónde pedir ayuda",
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "De 72.000 a 182.000 casos",
+          "texto": "Aprecod abordó **72.000** situaciones en 2023 y **182.219** en 2025. En la primera mitad de 2026 ya van **más de 103.500**, el 56,8% de todo el año anterior."
+        },
+        {
+          "etiqueta": "Dónde pedir ayuda",
+          "titular": "Líneas y espacios en la provincia",
+          "texto": "Los teléfonos son **0800-268-5640** y **3415407653**. Además hay **15 espacios Acompañarte** en 13 departamentos y unos **150 dispositivos** de Redes de Cuidado."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-rocio-robles-madre",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "La mamá de Rocío Robles cree que le robaron a su beba en 1990",
+      "resumen": "Susana Tucio contó que su hija Florencia, nacida en el Hospital Provincial, fue declarada muerta días después y cuestiona esa versión. Presentó una denuncia ante la fiscalía federal.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/tras-el-testimonio-rocio-robles-su-mama-expuso-el-presunto-robo-su-hija-por-primera-vez-me-escuchan-n10298536.html",
+      "fecha": "2026-12-20T14:07:00-03:00",
+      "tanda": "2026-12-21-0912",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Conocés algún caso de bebés robados en Rosario? Escribinos",
+        "datoLocal": "El caso apunta al Hospital Provincial, en zona sur, y se suma a las denuncias contra parteras rosarinas que impulsa el grupo Cardumen",
+        "ideaNota": "Entrevistar a integrantes de Cardumen sobre las búsquedas abiertas en Rosario"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/93e7ed7657b5f62ad8e2e0e1b6aeb661/adjuntos/203/imagenes/103/602/0103602072/1200x675/smart/susana-tucio-1912.jpg",
+          "fuente": "La Capital",
+          "credito": "Celina Mutti Lovera / La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/29725a06297e4c217d4ab868b6185dd9/adjuntos/203/imagenes/103/602/0103602074/642x0/smart/robles-1912.jpg",
+          "fuente": "La Capital",
+          "credito": "Celina Mutti Lovera / La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-rocio-robles-madre-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Engin_Akyurt / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué denunció la familia",
+      "carrusel": [
+        {
+          "etiqueta": "La historia",
+          "titular": "Florencia nació en julio de 1990",
+          "texto": "La beba nació el **10 de julio de 1990** en el **Hospital Provincial** y a los pocos días le dijeron a la familia que había muerto. Su madre duda de la autopsia y de los restos que le entregaron."
+        },
+        {
+          "etiqueta": "La causa",
+          "titular": "Denuncia en la Justicia federal",
+          "texto": "Tucio se presentó ante la fiscal federal **Soledad García**. En **2017** un ADN no logró identificar los restos. Por ahora **no hay imputados** en la causa."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-ley-ludopatia-vigente",
       "cat": "ahora",
@@ -121,63 +493,6 @@
           "etiqueta": "En Rosario",
           "titular": "Dos de cada tres casos, con autor",
           "texto": "La identificación formal de autores pasó del **38%** en 2023 al **67%** este año. La fiscal general **María Cecilia Vranicich** lo atribuye a las unidades especiales contra la violencia (UVAL)."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-cierre-fabricas-santa-fe",
-      "cat": "noticias",
-      "volanta": "INDUSTRIA",
-      "titulo": "Industriales santafesinos alertan: 527 fábricas cerradas desde 2023",
-      "resumen": "El titular de la Federación Industrial de Santa Fe, Javier Martín, dijo que la actividad fabril cayó 8,2% en diez meses y que en tres años se perdieron 13 mil empleos.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/-economia-negocios-agro-/alerta-por-el-cierre-de-fabricas-y-la-caida-de-la-produccion-en-santa-fe-perdemos-cuatro-industrias-por-semana-20261220-0016.html",
-      "fecha": "2026-12-20T00:00:00-03:00",
-      "tanda": "2026-12-21-0712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Trabajás en una fábrica o pyme? Contanos cómo viene tu sector",
-        "datoLocal": "El golpe más fuerte es en la metalurgia, con una caída de más del 30%, un rubro con mucho peso en Rosario y el Gran Rosario",
-        "ideaNota": "Visitar una metalúrgica del cordón industrial y hablar con dueños y operarios sobre cómo cierran el año"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797795805568/sites/rosario3/img/2026/12/20/foto1.jpg_2106848869.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-20-cierre-fabricas-santa-fe-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: TheOtherKev / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/517806430c8cd9df47e45c6db238e418/adjuntos/268/imagenes/003/848/0003848385/1200x675/smart/industria-2024-recesion-produccionjpg.jpg",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Aire de Santa Fe",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá los números de la caída",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Cuatro industrias menos por semana",
-          "texto": "Según **Javier Martín** (Fisfe), desde diciembre de 2023 cerraron **527 plantas**, casi **16,5 por mes**, y se perdieron **13 mil puestos** de trabajo en la provincia."
-        },
-        {
-          "etiqueta": "Los números",
-          "titular": "La metalurgia, la que más cae",
-          "texto": "La actividad fabril retrocedió **8,2%** entre enero y octubre, la manufactura cayó **3,9%** y el rubro metalúrgico se desplomó **más de 30%**."
         }
       ]
     },
@@ -769,71 +1084,6 @@
           "etiqueta": "El recuerdo",
           "titular": "Un hit de Palito y la voz de Diego",
           "texto": "Su gran éxito fue **Una noche excepcional**, tema de Palito Ortega. En el cine actuó con **Luis Sandrini** y dobló la voz de **Maradona** en 1980."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-arquero-salvo-rival",
-      "cat": "deporte",
-      "volanta": "QUÉ GESTO",
-      "titulo": "Un arquero dejó el arco y le salvó la vida a un rival desmayado",
-      "resumen": "Pasó en un partido de la Copa Confederación africana en Argelia: tras un choque, el defensor quedó inconsciente y el árbitro siguió el juego. El arquero lo asistió y el jugador ya está fuera de peligro.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/deportes/2026/12/20/impactante-video-un-arquero-le-salvo-la-vida-a-un-rival-tras-un-choque-entre-ambos-que-dejo-inconsciente-al-jugador/",
-      "fecha": "2026-12-20T08:57:00-03:00",
-      "tanda": "2026-12-20-1712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Viste alguna vez algo así en una cancha? ¿Quién merece un premio?",
-        "datoLocal": "El nombre del arquero, Farid Chaâl, es tendencia en Google Argentina. Sirve para recordar qué hacer ante un desmayo en el fútbol amateur del fin de semana.",
-        "ideaNota": "Consultar a un médico de la Liga Rosarina o del SIES sobre primeros auxilios en canchas de barrio"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/XYY2HMYURFFF7KT47H57JULJNA.jpg?auth=76cdd6c78653c4f3edf635ee7eb7178e2a6ebb6f3617a48300bb14aca6bf5e8c&smart=true&width=1200&height=630&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797710192699/sites/rosario3/img/2026/12/19/arquero.jpg_928314580.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/6SC3EAS2AVCJLA5KOCG6YQYZB4.jpg?auth=d3b64ca7d7c58626e30efbce049efa86c55b73940686013b721ea8e26405474d&smart=true&width=350&height=197&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-arquero-salvo-rival-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: KeithJJ / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo fue la jugada",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Un choque en el minuto 78",
-          "texto": "**Farid Chaâl**, arquero del Belouizdad, chocó con **Exoucia Moanda** (Maniema Union). El defensor cayó inconsciente y el juez no frenó el partido."
-        },
-        {
-          "etiqueta": "El gesto",
-          "titular": "Le despejó las vías aéreas",
-          "texto": "El arquero le levantó la cabeza y le abrió la boca para que no se ahogara. Moanda salió en **camilla**, despertó y su club dice que está **fuera de peligro**."
         }
       ]
     },
@@ -1456,63 +1706,6 @@
       ]
     },
     {
-      "id": "2026-12-20-festival-navideno-costanera",
-      "cat": "noticias-am",
-      "volanta": "PLAN DE HOY",
-      "titulo": "Feria navideña en la Costanera: 200 puestos, Papá Noel y música gratis",
-      "resumen": "Esta tarde, de 18 a 22, frente a El Aura se arma un festival con más de 200 emprendedores, talleres y shows navideños. Ojo: el domingo arrancó con alerta amarilla por tormentas.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/planazo-domingo-festival-navideno-emprendedores-musica-y-actividades-toda-la-familia-n10298596.html",
-      "fecha": "2026-12-20T08:49:00-03:00",
-      "tanda": "2026-12-20-1212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Ya tenés los regalos o salís a buscarlos a último momento?",
-        "datoLocal": "Costanera central, Estévez Boero 750, de 18 a 22, entrada libre. Hay foto con Papá Noel y un stand sobre cómo cuidar a las mascotas de la pirotecnia.",
-        "ideaNota": "Recorrer la feria y preguntar a los emprendedores qué es lo que más se vende y a qué precio"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/74b972835b7ca138b1ab889075ede0ea/adjuntos/203/imagenes/103/137/0103137401/1200x675/smart/emprendedores.png",
-          "fuente": "La Capital",
-          "credito": "Foto: Virginia Benedetto / La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Feria-navidena-3.jpg",
-          "fuente": "Conclusión",
-          "credito": "Foto: Darío Soldani / Conclusión",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-festival-navideno-costanera-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Leonhard_Niederwimmer / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué hay y a qué hora",
-      "carrusel": [
-        {
-          "etiqueta": "Dónde y cuándo",
-          "titular": "Frente a El Aura, de 18 a 22",
-          "texto": "En la **Costanera central** (Estévez Boero 750). Más de **200 emprendedores** locales, propuestas gastronómicas y talleres. La entrada es **libre y gratuita**."
-        },
-        {
-          "etiqueta": "La música",
-          "titular": "Villancicos y cierre a puro baile",
-          "texto": "**Kimbara** canta temas navideños y **La Banda Mágica** cierra la noche. Hay un rincón para la **foto con Papá Noel**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-20-portal-rosario-aperturas",
       "cat": "noticias",
       "volanta": "ZONA NORTE",
@@ -1680,184 +1873,6 @@
           "etiqueta": "Por qué",
           "titular": "Más lluvia, más sedimento",
           "texto": "**El Niño** aumenta las lluvias en la cuenca y el río arrastra más barro. En **diez días** llegaría la Ibn Battuta, desde Croacia, para el canal Emilio Mitre."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-paralamas-rosario",
-      "cat": "noticias-am",
-      "volanta": "SHOWS",
-      "titulo": "Os Paralamas do Sucesso vuelve a Rosario después de casi 16 años",
-      "resumen": "La banda brasileña toca el jueves 25 de marzo de 2027 en el Metropolitano junto a Nonpalidece. La última vez que pasó por la ciudad fue en 2011, en El Círculo.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/zoom/os-paralamas-do-sucesso-la-iconica-banda-brasilena-vuelve-rosario-n10298305.html",
-      "fecha": "2026-12-20T08:00:00-03:00",
-      "tanda": "2026-12-20-1212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cuál es tu tema preferido de Paralamas?",
-        "datoLocal": "Metropolitano (Junín 501), 21 hs. Entradas por TurboEntrada o en Mitre 737 y la boletería del Metropolitano. La nota no informa precios.",
-        "ideaNota": "Buscar rosarinos que fueron al show de 2011 en El Círculo y que cuenten cómo fue"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/da09711b5cfbbd39b9b8f31e26cbe198/adjuntos/203/imagenes/103/599/0103599799/1200x675/smart/image-2026-12-18t125518460.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://s.13.cl/sites/default/files/styles/manualcrop_1600x800/public/13c/articulos/field-imagen/2026-09/1789659663.jpeg?h=bb7bbd9f&itok=ieYSOaHj",
-          "fuente": "13.cl",
-          "credito": "13.cl",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.pagina12.com.ar/resizer/v2/MJRGGNDEMFSTAYRXMYYTINRQME.jpg?smart=true&auth=e3961b600be558968b587f2b63d8c87dc8fdb182f2ab2525b5f2f3d3a7af4289&width=1200&height=630",
-          "fuente": "Página 12",
-          "credito": "Página 12",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-paralamas-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Pexels / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "video": {
-        "url": "https://www.instagram.com/p/Dg79clSRm_M/",
-        "plataforma": "Instagram",
-        "autor": "Dosdosuno Prensa",
-        "credito": "Video: Dosdosuno Prensa en Instagram",
-        "nota": "Insertado en la nota de La Capital; es de la prensa del show. Chequear que sea video antes de bajarlo"
-      },
-      "carruselBajada": "Mirá fecha, lugar y dónde comprar",
-      "carrusel": [
-        {
-          "etiqueta": "El show",
-          "titular": "25 de marzo en el Metropolitano",
-          "texto": "Jueves **25 de marzo de 2027**, a las **21**, en Junín 501. Comparten la noche con **Nonpalidece**."
-        },
-        {
-          "etiqueta": "Entradas",
-          "titular": "Dónde conseguirlas",
-          "texto": "Por **TurboEntrada** o en persona en **Mitre 737** y la boletería del Metropolitano. Es su primera visita a Rosario desde **2011**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-condominios-adultos-mayores",
-      "cat": "noticias",
-      "volanta": "VIVIENDA",
-      "titulo": "Condominios para mayores: los primeros proyectos que asoman en Rosario",
-      "resumen": "Desarrolladoras rosarinas preparan complejos pensados para personas mayores independientes, como uno en Fisherton que saldría a la venta en 2027. El Defensor de las Personas Mayores pide además vivienda pública.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/en-rosario-ya-asoman-proyectos-condominios-y-edificios-adultos-mayores-n10296614.html",
-      "fecha": "2026-12-20T06:30:00-03:00",
-      "tanda": "2026-12-20-1112",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te mudarías a un condominio pensado para mayores? ¿O lo elegirías para tus viejos?",
-        "datoLocal": "Según proyecciones municipales, en seis años los rosarinos de más de 65 serían 11% más y los menores de 14, 10,2% menos. El proyecto más avanzado está en Fisherton.",
-        "ideaNota": "Preguntar en un centro de jubilados de Fisherton o del centro si les interesa este tipo de vivienda y cuánto podrían pagar"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/64494136f2ad7058a2600363b7070b44/adjuntos/203/imagenes/103/597/0103597734/1200x675/smart/cinqueterre1.jpg",
-          "fuente": "La Capital",
-          "credito": "Render Cinque Terre / Edilizia (vía La Capital)",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/42157a619623ee4a0071830b9db1b73c/adjuntos/203/imagenes/103/597/0103597733/642x0/smart/cinqueterre2.jpg",
-          "fuente": "La Capital",
-          "credito": "Render Cinque Terre / Edilizia (vía La Capital)",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-condominios-adultos-mayores-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: geralt / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé los proyectos y dónde estarán",
-      "carrusel": [
-        {
-          "etiqueta": "Los proyectos",
-          "titular": "De Fisherton a avenida San Martín",
-          "texto": "**Cinque Terre**, de Edilizia, se lanzaría en **2027** en Fisherton, con entregas a los 30 meses. Una torre de 10 pisos en San Martín y Dean Funes terminó vendida como departamentos comunes."
-        },
-        {
-          "etiqueta": "Por qué ahora",
-          "titular": "Una ciudad que envejece",
-          "texto": "La Muni proyecta **11% más** de mayores de 65 en seis años. El Defensor de las Personas Mayores, **Luis Fernández Risso**, reclama que el Estado vuelva a tener planes de vivienda para el sector."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-navidad-cerdo-rosario",
-      "cat": "noticias",
-      "volanta": "FIESTAS",
-      "titulo": "El cerdo gana la mesa navideña: el kilo sale menos de la mitad que la vaca",
-      "resumen": "Con la pulpa de cerdo a unos $10 mil el kilo contra $23 mil o $24 mil del vacuno, los carniceros rosarinos ven que cada vez más familias lo eligen para las fiestas.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/navidad-mas-cerdo-el-bolsillo-cambia-la-mesa-las-fiestas-rosario-n10297885.html",
-      "fecha": "2026-12-20T06:25:00-03:00",
-      "tanda": "2026-12-20-1012",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué va a haber en tu mesa esta Navidad? Contanos",
-        "datoLocal": "En Rosario el cerdo ya es el 20% de la carne que se consume (era 6% en 2005), según la Sociedad de Carniceros; el vacuno y el pollo rondan el 40% cada uno.",
-        "ideaNota": "Recorrer carnicerías de barrio y armar la comparación de precios para la cena del 24"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/644a23ad21d0d670ef8f0e4f056046c2/adjuntos/203/imagenes/103/595/0103595651/1200x675/smart/80432761.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-navidad-cerdo-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: vika-imperia550 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cuánto cuesta cada corte",
-      "carrusel": [
-        {
-          "etiqueta": "Los precios",
-          "titular": "Cerdo vs. vaca en la carnicería",
-          "texto": "La pulpa de cerdo ronda los **$10 mil el kilo**, mientras el vacuno anda entre **$23 mil y $24 mil**. El pollo entero, cerca de **$5.550**."
-        },
-        {
-          "etiqueta": "El cambio",
-          "titular": "De 6% a 20% en dos décadas",
-          "texto": "Según la **Sociedad de Carniceros de Rosario**, el cerdo pasó del **6% al 20%** del consumo de carnes en la ciudad. Los mismos cortes que iban al horno con vaca hoy se usan con cerdo."
         }
       ]
     }
