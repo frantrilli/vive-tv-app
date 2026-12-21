@@ -1,7 +1,145 @@
 {
-  "actualizado": "2026-12-20T22:12:00-03:00",
-  "tanda": "2026-12-20-2212",
+  "actualizado": "2026-12-21T06:15:00-03:00",
+  "tanda": "2026-12-21-0615",
   "items": [
+    {
+      "id": "2026-12-21-alerta-naranja-lunes",
+      "cat": "alerta",
+      "volanta": "ALERTA NARANJA",
+      "titulo": "Subió a naranja la alerta por tormentas para Rosario este lunes",
+      "resumen": "El SMN elevó el aviso: entre la tarde y la noche puede haber tormentas fuertes a severas con granizo, ráfagas de más de 90 km/h y hasta 100 mm. El martes sigue en amarillo.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-lunes-alerta-naranja-y-martes-alerta-amarillo-n10298685.html",
+      "fecha": "2026-12-20T23:12:00-03:00",
+      "tanda": "2026-12-21-0615",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos foto o video si empieza a llover fuerte",
+        "datoLocal": "Lo peor llegaría de la tarde a la noche, justo después del paro de la CGT (10 a 14) y con máxima de 35°. Pueden caer entre 70 y 100 mm en pocas horas.",
+        "ideaNota": "Salir a la tarde con cámara por las calles que suelen anegarse y consultar a Protección Civil cómo se preparan"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/c259dd35021164138968e9830914e0c4/adjuntos/203/imagenes/103/603/0103603736/2026-12-20-clima-cmutti-78755839.jpg",
+          "fuente": "La Capital",
+          "credito": "Celina Mutti Lovera / La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-tormentas-lunes-severas-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Schäferle2 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Mirá qué esperar hoy y el resto de la semana",
+      "carrusel": [
+        {
+          "etiqueta": "Hoy",
+          "titular": "Tarde y noche, lo más complicado",
+          "texto": "Aviso **naranja** del SMN: tormentas fuertes a severas, **granizo**, ráfagas de más de **90 km/h** y mucha actividad eléctrica. Se esperan de 70 a 100 mm."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Martes en amarillo y Nochebuena inestable",
+          "texto": "El **martes** sigue la alerta amarilla de la madrugada a la noche. El **miércoles** hay 70% de chances de tormenta a la mañana y el **24** no se descartan chaparrones aislados."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-tevez-final-messi-hattrick",
+      "cat": "deporte",
+      "volanta": "ADIÓS APACHE",
+      "titulo": "Terminó 7-5 la fiesta de Tevez: póker del Apache y tres de Messi",
+      "resumen": "Los Amigos del Apache le ganaron 7-5 a los históricos de Boca. Tevez metió cuatro, Messi se fue con tres goles y dos asistencias, y Palermo convirtió al tercer intento ante Buffon.",
+      "fuente": "Perfil (442)",
+      "url": "https://442.perfil.com/noticias/futbol/fue-de-invitado-y-se-robo-el-show-messi-regalo-una-noche-inolvidable-en-la-despedida-de-tevez.phtml",
+      "fecha": "2026-12-20T23:05:00-03:00",
+      "tanda": "2026-12-21-0615",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cuál fue el mejor gol de Messi en la Bombonera?",
+        "datoLocal": "Dos rosarinos en la red: Messi hizo tres y le dio el pase gol al Kily González, que también marcó.",
+        "ideaNota": "Preguntar en la peatonal a hinchas de Central y Newell's qué sintieron al ver a Messi ovacionado en la cancha de Boca"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://fotos.perfil.com/2026/12/21/trim/1140/641/lionel-messi-2378718.jpg",
+          "fuente": "Perfil",
+          "credito": "Perfil / X",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://fotos.perfil.com///2026/12/21/900/0/messi-en-la-despedida-de-tevez-2378721.jpg",
+          "fuente": "Perfil",
+          "credito": "Perfil",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://fotos.perfil.com///2026/12/21/900/0/messi-en-la-despedida-de-tevez-2378720.jpg",
+          "fuente": "Perfil",
+          "credito": "Perfil",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://pxcdn.lanueva.com/122026/1797819339477.jpg?&cw=600&ch=365",
+          "fuente": "La Nueva",
+          "credito": "La Nueva",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "The White House / Dominio público",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Carlitos_Tevez_at_La_Boca%2C_Buenos_Aires_ARG.jpg/1280px-Carlitos_Tevez_at_La_Boca%2C_Buenos_Aires_ARG.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Stefano Vigorelli / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Conocé los números de la despedida",
+      "carrusel": [
+        {
+          "etiqueta": "El resultado",
+          "titular": "Los Apaches ganaron un partido de 12 goles",
+          "texto": "Final **7-5** en la Bombonera. **Tevez** hizo cuatro, uno de penal, y **Palermo** convirtió recién en el tercer intento: Buffon le atajó dos y Baldassi hizo repetir."
+        },
+        {
+          "etiqueta": "La figura",
+          "titular": "Messi, invitado y protagonista",
+          "texto": "Se fue con **tres goles y dos asistencias**, entre ellas el pase al **Kily González**. El partido se frenó en el segundo tiempo para un **video homenaje a Maradona**."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-tormentas-lunes-severas",
       "cat": "alerta",
@@ -1476,104 +1614,6 @@
           "etiqueta": "El cambio",
           "titular": "De 6% a 20% en dos décadas",
           "texto": "Según la **Sociedad de Carniceros de Rosario**, el cerdo pasó del **6% al 20%** del consumo de carnes en la ciudad. Los mismos cortes que iban al horno con vaca hoy se usan con cerdo."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-almiron-central-espera",
-      "cat": "deporte",
-      "volanta": "CENTRAL",
-      "titulo": "Central sigue esperando a Almirón: la respuesta, entre hoy y mañana",
-      "resumen": "El técnico pidió unos días para decidir si renueva. El club necesita definir el DT antes de arrancar la pretemporada.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/suspenso-gigante-almiron-dilato-demasiado-la-respuesta-y-central-necesita-rapido-un-dt-n10298581.html",
-      "fecha": "2026-12-20T06:10:00-03:00",
-      "tanda": "2026-12-20-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tiene que seguir Almirón en Central? Votá",
-        "datoLocal": "La definición impacta en la pretemporada canalla, que todavía no tiene fecha confirmada",
-        "ideaNota": "Preguntar en Arroyito qué opinan los hinchas sobre la continuidad del DT"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/f6d92ea06a8fe44aaf969ab4b75f02cc/adjuntos/203/imagenes/103/602/0103602693/rcccc.jpg",
-          "fuente": "La Capital",
-          "credito": "Virginia Benedetto / La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-almiron-central-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: KEREM_TASER / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué opciones tiene el club",
-      "carrusel": [
-        {
-          "etiqueta": "La espera",
-          "titular": "Domingo o lunes",
-          "texto": "La decisión de **Almirón** se conocería **hoy o el lunes** a más tardar. Central puede renovarle o salir a buscar otro entrenador."
-        },
-        {
-          "etiqueta": "Un dato",
-          "titular": "Una puerta que se cerró",
-          "texto": "Según la nota, **Tigres** de México ya cerró a **Tiago Nunes**, así que esa opción quedó descartada para Almirón."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-maradona-veredicto-martes",
-      "cat": "noticias",
-      "volanta": "JUICIO",
-      "titulo": "Caso Maradona: el martes al mediodía se conoce el veredicto",
-      "resumen": "El Tribunal Oral 7 de San Isidro dará su fallo el 22 a las 12. La gran duda es si condena por homicidio con dolo eventual o si lo trata como mala praxis.",
-      "fuente": "Página 12",
-      "url": "https://www.pagina12.com.ar/2026/12/20/dolo-eventual-o-mala-praxis-la-incognita-del-fallo-por-maradona/",
-      "fecha": "2026-12-20T03:01:00-03:00",
-      "tanda": "2026-12-20-0612",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué fallo esperás para los acusados por la muerte de Diego?",
-        "datoLocal": "Maradona jugó en Newell's en 1993, así que el fallo también se sigue de cerca en Rosario.",
-        "ideaNota": "Preguntar a hinchas de Newell's que lo vieron jugar en el Coloso qué esperan del fallo."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.pagina12.com.ar/resizer/v2/G5AP2EFYVZDVPLVCPAH4BYRWNI.jpg?smart=true&auth=769f3b61d431dcbf6218ee81e41916128a04c08e8f440bddec930ffeebab8be9&width=1200&height=630",
-          "fuente": "Página 12",
-          "credito": "AFP",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-maradona-veredicto-martes-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: qimono / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá quiénes llegan acusados",
-      "carrusel": [
-        {
-          "etiqueta": "Los acusados",
-          "titular": "Tres por dolo eventual, tres por culposo",
-          "texto": "**Luque, Forlini y Cosachov** enfrentan la figura más grave, con un piso de **ocho años**. Díaz, Perroni y Almirón están acusados de homicidio culposo."
-        },
-        {
-          "etiqueta": "La fecha",
-          "titular": "Martes 22, a las 12, en San Isidro",
-          "texto": "El **Tribunal Oral 7** leerá el veredicto. Lo que se discute es si hubo **dolo eventual** o si fue mala praxis."
         }
       ]
     }
