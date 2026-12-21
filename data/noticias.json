@@ -1,7 +1,129 @@
 {
-  "actualizado": "2026-12-20T21:16:00-03:00",
-  "tanda": "2026-12-20-2116",
+  "actualizado": "2026-12-20T22:12:00-03:00",
+  "tanda": "2026-12-20-2212",
   "items": [
+    {
+      "id": "2026-12-20-tormentas-lunes-severas",
+      "cat": "alerta",
+      "volanta": "CLIMA",
+      "titulo": "Lunes con tormentas severas desde el mediodía: granizo y ráfagas",
+      "resumen": "El SAT anticipa tormentas fuertes en el centro del país a partir del mediodía del lunes, con Santa Fe en la zona de impacto. No descarta algún fenómeno tornádico, pero aclara que es solo un escenario posible.",
+      "fuente": "Cadena 3 Rosario",
+      "url": "https://www.cadena3.com/noticia/clima/advierten-por-tormentas-fuertes-y-no-descartan-fenomenos-tornadicos-en-la-region_623514",
+      "fecha": "2026-12-20T18:00:00-03:00",
+      "tanda": "2026-12-20-2212",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Ya guardaste el auto bajo techo? Contanos cómo está el cielo en tu barrio",
+        "datoLocal": "Pega en pleno paro de la CGT del lunes (10 a 14): quien salga después del mediodía puede encontrarse con granizo y ráfagas. Para Navidad recomiendan reuniones bajo techo.",
+        "ideaNota": "Recorrer desagües y bocas de tormenta de barrios que suelen anegarse y preguntar a Protección Civil cómo se preparan"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/6fd14373-bec0-492c-a82a-9ad7b1024481.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-tormentas-lunes-severas-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Schäferle2 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Mirá día por día hasta Navidad",
+      "carrusel": [
+        {
+          "etiqueta": "Lunes",
+          "titular": "Desde el mediodía, lo más fuerte",
+          "texto": "Se esperan **granizo**, ráfagas muy intensas, mucha actividad eléctrica y lluvias fuertes en poco tiempo. Un **fenómeno tornádico** es posible, pero **no está confirmado**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Martes y miércoles, otra tanda más suave",
+          "texto": "Vuelve a llover de la tarde del **martes** a la madrugada del **miércoles**. El 24 a la noche no se descarta lluvia y para el **25** sugieren juntarse bajo techo."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-faravelli-vuelve-newells",
+      "cat": "deporte",
+      "volanta": "NEWELL'S",
+      "titulo": "Faravelli vuelve a la Lepra: acuerdo de palabra por dos años",
+      "resumen": "El volante rosarino de 33 años, que quedó libre de Necaxa a fines de noviembre, dio el sí para regresar a Newell's en 2027. Falta la firma del contrato.",
+      "fuente": "El Ciudadano",
+      "url": "https://elciudadanoweb.com/lorenzo-faravelli-acordo-de-palabra-su-esperado-regreso-a-newells/",
+      "fecha": "2026-12-20T20:28:00-03:00",
+      "tanda": "2026-12-20-2212",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te gusta la vuelta de Faravelli? ¿Qué le falta a Newell's para 2027?",
+        "datoLocal": "Es rosarino, hincha leproso y debutó en el club en 2011; llega con Berizzo recién asumido como DT.",
+        "ideaNota": "Armar la lista de repatriados de Newell's en los últimos años y salir a preguntar a los hinchas en el Coloso"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/FARAVELLI.webp",
+          "fuente": "El Ciudadano",
+          "credito": "El Ciudadano",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/5760dcfe06129b2be35d23c16a5854ab/adjuntos/203/imagenes/103/201/0103201169/1200x675/smart/image-89.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/5d70201688b8b7aa0f30a2acf5c98195/adjuntos/203/imagenes/103/201/0103201170/642x0/smart/image-90.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-20/2026-12-20-faravelli-vuelve-newells-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé su recorrido antes de volver",
+      "carrusel": [
+        {
+          "etiqueta": "El regreso",
+          "titular": "Dijo que sí y firmaría por dos temporadas",
+          "texto": "Tiene **33 años** y quedó libre de **Necaxa** en noviembre. Rechazó sondeos de **Gimnasia** e **Independiente del Valle** para volver a Rosario."
+        },
+        {
+          "etiqueta": "Su carrera",
+          "titular": "Copas en Ecuador y en México",
+          "texto": "Debutó en Newell's en **febrero de 2011**. En Independiente del Valle ganó cinco títulos, con la **Sudamericana 2022**, y con Cruz Azul la **Concacaf 2025**."
+        }
+      ]
+    },
     {
       "id": "2026-12-20-despedida-tevez-goles",
       "cat": "deporte",
@@ -395,55 +517,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "La evacuación, a 40 centímetros",
           "texto": "El umbral de evacuación en el puerto es **5,70 metros**. La crecida se explica por **El Niño**; la nota no detalla el pronóstico del INA para los próximos días."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-samco-arroyo-seco-intervencion",
-      "cat": "noticias",
-      "volanta": "ARROYO SECO",
-      "titulo": "Salud intervino el Samco de Arroyo Seco por 90 días",
-      "resumen": "El Ministerio de Salud de Santa Fe desplazó a la conducción del hospital y abrió un sumario por presuntas irregularidades. Una contadora queda al frente como normalizadora.",
-      "fuente": "El Ciudadano",
-      "url": "https://elciudadanoweb.com/el-ministerio-de-salud-dispuso-la-intervencion-del-samco-de-arroyo-seco-por-90-dias/",
-      "fecha": "2026-12-19T16:00:00-03:00",
-      "tanda": "2026-12-20-1612",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te atendés en el Samco de Arroyo Seco? ¿Cómo funciona?",
-        "datoLocal": "Arroyo Seco está a unos 30 km al sur de Rosario. La nota no dice si cambia algo en la atención a los pacientes.",
-        "ideaNota": "Ir al hospital y preguntar a vecinos y trabajadores cómo sigue la atención durante la intervención"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/unnamed-2.webp",
-          "fuente": "El Ciudadano",
-          "credito": "El Ciudadano",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-samco-arroyo-seco-intervencion-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Parentingupstream / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate quién queda a cargo",
-      "carrusel": [
-        {
-          "etiqueta": "La medida",
-          "titular": "Afuera el Consejo y sumario abierto",
-          "texto": "La resolución da por terminados los mandatos del **Consejo de Administración** y de la Comisión Ejecutiva, y abre un **sumario administrativo** para investigar las supuestas irregularidades."
-        },
-        {
-          "etiqueta": "Quién manda",
-          "titular": "Una normalizadora por 90 días",
-          "texto": "La contadora **Marilina Andrea Mendoza** queda como delegada normalizadora. Desde Participación Social, Lisandro Vaccaro dijo que intervenir es \"siempre el último recurso\". El plazo es de **90 días**."
         }
       ]
     },
@@ -1407,128 +1480,6 @@
       ]
     },
     {
-      "id": "2026-12-20-desocupacion-gran-rosario",
-      "cat": "noticias",
-      "volanta": "EMPLEO",
-      "titulo": "El desempleo trepó al 9,9% en el Gran Rosario: cuarto peor del país",
-      "resumen": "Según el INDEC, en el tercer trimestre hubo 71 mil desocupados en el aglomerado, 7 mil más, y se perdieron 14 mil puestos. La subocupación saltó al 12,9%.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/economia/las-ciudades-la-region-pampeana-encabezan-el-ranking-desocupacion-n10298565.html",
-      "fecha": "2026-12-19T19:37:00-03:00",
-      "tanda": "2026-12-20-1012",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te costó conseguir trabajo este año? Contanos tu experiencia",
-        "datoLocal": "El Gran Rosario (9,9%) quedó muy por encima de la ciudad de Santa Fe (4,5%) y de la media nacional (8,3%); solo lo superan Santa Rosa-Toay, Gran Córdoba y el Conurbano.",
-        "ideaNota": "Hablar con una consultora de empleo rosarina y con gente que busca trabajo en el centro"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/49ec4727fcbb12f1af3eceaaf0a6bd82/adjuntos/203/imagenes/024/528/0024528421/1200x675/smart/desocupacion.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital (archivo)",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/busqueda-laboral-curriculum-trabajo5.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-desocupacion-gran-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: kalhh / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé el ranking de ciudades",
-      "carrusel": [
-        {
-          "etiqueta": "Los números",
-          "titular": "71 mil rosarinos sin trabajo",
-          "texto": "La desocupación llegó al **9,9%** en el tercer trimestre. Hay **7 mil desocupados más** y se perdieron **14 mil puestos**, según la EPH del INDEC."
-        },
-        {
-          "etiqueta": "El ranking",
-          "titular": "Solo tres aglomerados están peor",
-          "texto": "Encabeza **Santa Rosa-Toay (13,1%)**, sigue **Gran Córdoba (10,9%)** y el **Conurbano (10,2%)**. La media nacional quedó en **8,3%** y la ciudad de Santa Fe, en 4,5%."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-sampaoli-demanda-lequipe",
-      "cat": "deporte",
-      "volanta": "SAMPAOLI",
-      "titulo": "Sampaoli va a la Justicia contra L'Equipe por la nota de la marihuana",
-      "resumen": "El DT de Casilda negó la versión del diario francés, que lo vinculó con el consumo junto al presidente del Olympique de Marsella, y anunció acciones legales.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/jorge-sampaoli-demandara-al-prestigioso-diario-frances-lequipe-publicar-que-fumaba-marihuana-n10298547.html",
-      "fecha": "2026-12-19T17:08:00-03:00",
-      "tanda": "2026-12-20-0912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Hace bien en ir a la Justicia? Opiná",
-        "datoLocal": "Sampaoli es de Casilda, sur santafesino, y tiene un largo historial con el fútbol rosarino",
-        "ideaNota": "Hablar con un abogado rosarino sobre qué puede pasar con una demanda a un medio extranjero"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/29df77d54ff09c34cfe6e8d26a30abd4/adjuntos/203/imagenes/029/643/0029643627/1200x675/smart/sampaolijpg.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/f2/03/f2038e9176f408a0814c291f796ffaf074e7a8e3.jpg",
-          "fuente": "El Gráfico",
-          "credito": "AFP",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/12b7b40c19ec4efa1a154d094815d106/adjuntos/203/imagenes/101/039/0101039654/2023-09-28-sampaolijpg.jpg?2023-09-28-22-14-36",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-sampaoli-lequipe-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: 652234 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué dijo el DT",
-      "carrusel": [
-        {
-          "etiqueta": "La acusación",
-          "titular": "Lo que publicó el diario",
-          "texto": "Según L'Equipe, Sampaoli fumaba **marihuana** en Marsella con **Pablo Longoria**, cuando dirigía al Olympique. La nota no fue confirmada por otras fuentes."
-        },
-        {
-          "etiqueta": "La respuesta",
-          "titular": "\"No es mi caso\"",
-          "texto": "El entrenador dijo que es **falso**, que nadie lo consultó y que ya instruyó a sus **abogados** para demandar al diario."
-        }
-      ]
-    },
-    {
       "id": "2026-12-20-almiron-central-espera",
       "cat": "deporte",
       "volanta": "CENTRAL",
@@ -1578,281 +1529,6 @@
       ]
     },
     {
-      "id": "2026-12-20-detenido-ataque-pj",
-      "cat": "noticias",
-      "volanta": "ROSARIO",
-      "titulo": "Cayó un vecino de 56 años por el fuego en la sede del PJ",
-      "resumen": "La PDI detuvo el viernes a C. R., que vive a media cuadra de la Departamental de Sarmiento 1735, por el incendio de la puerta del 8 de diciembre. Lo marcaron las cámaras y el sistema Lince; el móvil todavía no está claro.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/policiales/atentado-politico-vive-a-menos-de-media-cuadra-de-la-departamental-del-pj-y-lo-identificaron-por-las-camaras-20261219-0020.html",
-      "fecha": "2026-12-19T18:00:00-03:00",
-      "tanda": "2026-12-20-0712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te sentís más seguro con tantas cámaras en el centro?",
-        "datoLocal": "Pasó en pleno centro, en Sarmiento al 1700; el sospechoso vive en Pellegrini y Sarmiento. Lo ubicaron revisando unas 50 cámaras de la zona.",
-        "ideaNota": "Ir a la sede del PJ de Sarmiento 1735 a ver cómo quedó la puerta y hablar con vecinos de la cuadra; consultar a la Muni cómo funciona el sistema Lince."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797703735043/sites/rosario3/img/2026/12/19/detenido_pj_incendio.jpg_672794304.jpg",
-          "fuente": "Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797634962588/sites/rosario3/img/2026/12/18/detenidos_1.jpg_674070907.jpg",
-          "fuente": "Rosario3",
-          "credito": "PDI Santa Fe (vía Rosario3)",
-          "licencia": "oficial",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797702666790/sites/rosario3/img/2026/12/09/sede_pj_2.jpg_674070907.jpg",
-          "fuente": "Rosario3",
-          "credito": "Alan Monzón / Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1796832203634/sites/rosario3/img/2026/12/09/sede_pj_1.jpg_928314581.jpg",
-          "fuente": "Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-detenido-ataque-pj-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: SatyaPrem / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo llegaron hasta él",
-      "carrusel": [
-        {
-          "etiqueta": "El hecho",
-          "titular": "Nafta y fuego en la puerta del PJ",
-          "texto": "En la madrugada del **8 de diciembre** alguien roció con un líquido inflamable la base de las puertas de madera de **Sarmiento 1735** y las prendió fuego. Las cámaras lo tomaron a las 2.08 y a las 2.24."
-        },
-        {
-          "etiqueta": "La investigación",
-          "titular": "Las cámaras lo llevaron a su casa",
-          "texto": "Revisaron unas **50 cámaras** y el sistema **Lince**. En su departamento hallaron la ropa de las imágenes. Lo imputarían por **intimidación pública y daños**; peritan su celular y su notebook."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-coudet-elche",
-      "cat": "deporte",
-      "volanta": "EX CENTRAL",
-      "titulo": "El Chacho Coudet vuelve a España: es el nuevo DT del Elche",
-      "resumen": "El ex técnico de Central firmó hasta junio de 2028 y reemplaza a Martín Anselmi. Asume después del partido ante el Alavés, que dirige como interino Pepe Contreras.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/deportes/el-chacho-coudet-vuelve-a-espana-fue-anunciado-como-nuevo-entrenador-del-elche-tras-su-paso-por-river-20261219-0031.html",
-      "fecha": "2026-12-19T20:00:00-03:00",
-      "tanda": "2026-12-20-0712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué recordás del Central del Chacho? ¿Te gustaría que vuelva algún día?",
-        "datoLocal": "Coudet dirigió a Central entre 2015 y 2016 y lo llevó a la final de la Copa Argentina 2015. Ahora suma su cuarto club en Europa después de Celta y Alavés.",
-        "ideaNota": "Armar un repaso con hinchas de Central en el Gigante sobre el ciclo del Chacho y su paso por River."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797720178741/sites/rosario3/img/2026/12/19/chachismo.jpg_1559198253.jpg",
-          "fuente": "Rosario3",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.elgoldigital.com/wp-content/uploads/2026/12/Chacho-coudet-candidato-tecnico-elche.jpg",
-          "fuente": "El Gol Digital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Exterior_del_estadio_Mart%C3%ADnez_Valero.jpg/1280px-Exterior_del_estadio_Mart%C3%ADnez_Valero.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Magicloren / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        }
-      ],
-      "video": {
-        "url": "https://x.com/elchecf/status/2134385818324066753",
-        "plataforma": "X",
-        "autor": "@elchecf",
-        "credito": "Video: @elchecf en X",
-        "nota": "Anuncio oficial del Elche, insertado en la nota de Rosario3; chequear si el post trae video o solo imagen"
-      },
-      "carruselBajada": "Conocé su contrato y su recorrido",
-      "carrusel": [
-        {
-          "etiqueta": "El contrato",
-          "titular": "Firmó hasta junio de 2028",
-          "texto": "Llega por lo que queda de la **temporada 2026/27** y hasta **junio de 2028**, con un año más opcional si cumple objetivos. Reemplaza a **Martín Anselmi**, que se fue por malos resultados."
-        },
-        {
-          "etiqueta": "Su camino",
-          "titular": "De Arroyito a la Liga española",
-          "texto": "Dirigió a **Central** en 2015 y 2016, después Racing, Celta y **Alavés**. En marzo de 2026 tomó River y se fue en agosto tras quedar afuera de la **Sudamericana**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-despedida-tevez-messi",
-      "cat": "deporte",
-      "volanta": "CON MESSI",
-      "titulo": "Messi, en la lista: hoy a las 19 Tevez se despide en la Bombonera",
-      "resumen": "El rosarino juega con los Amigos de Tevez ante un equipo de históricos de Boca, en una fiesta con shows desde las 16. Se ve por ESPN y Disney+ desde las 18:45.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/leo-messi-engalanara-este-domingo-la-despedida-carlos-tevez-la-bombonera-n10298554.html",
-      "fecha": "2026-12-19T18:21:00-03:00",
-      "tanda": "2026-12-20-0612",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Lo vas a mirar? ¿Qué jugada de Tevez no te olvidás?",
-        "datoLocal": "Messi se quedó en el país después de la boda de De Paul y Tini y suma un partido más en Argentina. Arranca a las 19 y se puede ver por ESPN.",
-        "ideaNota": "Buscar hinchas de Boca en Rosario que viajen a la Bombonera o armar una juntada para verlo y grabar sus reacciones con Messi en cancha."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/65b208a8984a9c4d24edcf66caccba7a/adjuntos/203/imagenes/103/602/0103602202/tev-0000000-930.jpg",
-          "fuente": "La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "The White House / Dominio público",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-despedida-tevez-messi-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: GRAPHICALBRAIN / Pixabay",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.bloomberglinea.com/resizer/v2/LEEJ57FPI5C2BNIA5HXITSJ7ZU.jpg?auth=6db0b46ad92ed56e7e118e1b1c1a89c54c5b22299c6c203714a77cd91cdd4c88&width=1200&height=630&quality=80&smart=true",
-          "fuente": "Bloomberg Línea",
-          "credito": "Instagram @adiosapacheoficial",
-          "licencia": "oficial",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/carlos-tevez-jugara-su-ultimo-partido-este-LIO2WPF2YZH5PAFR3SBBU44R44.jpg?auth=0fd38bfbdec3c32c89c08ac5fdb1ea848cb8ac2d8f9d831ab546e0144e39304f&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Instagram",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        }
-      ],
-      "video": {
-        "url": "https://www.instagram.com/reel/DhGRujcRngS/",
-        "plataforma": "Instagram",
-        "autor": "(chequear cuenta)",
-        "credito": "Video: Instagram",
-        "nota": "Insertado en la nota de Bloomberg Línea sobre la despedida; confirmar que sea de la cuenta oficial del evento antes de usar"
-      },
-      "carruselBajada": "Conocé los equipos y el horario",
-      "carrusel": [
-        {
-          "etiqueta": "Los equipos",
-          "titular": "Amigos de Tevez contra los históricos",
-          "texto": "Con **Messi**, Buffon, Chiellini, Giggs y Sorín de un lado; del otro, ex Boca como Palermo y Batistuta. **Riquelme** va como invitado de honor pero no juega. Cristiano Ronaldo no viene."
-        },
-        {
-          "etiqueta": "La agenda",
-          "titular": "Shows a las 16 y pelota a las 19",
-          "texto": "Tocan **Damas Gratis**, los Manseros Santiagueños y **la Mona Jiménez**. El partido arranca a las 19 y la transmisión de **ESPN y Disney+** empieza a las 18:45."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-alerta-tormentas-domingo",
-      "cat": "alerta",
-      "volanta": "ALERTA",
-      "titulo": "Domingo bajo alerta amarilla: tormentas fuertes y después calor",
-      "resumen": "El SMN puso en alerta amarilla a Rosario, San Lorenzo, Constitución e Iriondo por tormentas con granizo y ráfagas para la madrugada. A la tarde se espera hasta 33 grados y las lluvias vuelven desde el lunes a la noche.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-domingo-alerta-amarilla-tormentas-y-calor-n10298566.html",
-      "fecha": "2026-12-19T19:29:00-03:00",
-      "tanda": "2026-12-20-0612",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo pasó la tormenta por tu barrio? Mandanos fotos",
-        "datoLocal": "Para emergencias está la línea gratuita 103 de Protección Civil y el MuniBot por WhatsApp al 341 544 0147. Piden no dejar el auto debajo de árboles.",
-        "ideaNota": "Recorrer a la mañana los barrios con más reclamos (árboles caídos, calles anegadas) y hablar con vecinos y cuadrillas."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-alerta-tormentas-domingo-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: WikimediaImages / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infocielo.com/wp-content/uploads/2026/12/Rosario-lluvia.jpeg",
-          "fuente": "Infocielo",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.versionrosario.com.ar/wp-content/uploads/2024/10/clima-rosario-lluvias-tormentas-2024-1-e1731281733213-1024x576.jpg",
-          "fuente": "Versión Rosario",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
-          "fuente": "La Capital",
-          "credito": "Virginia Benedetto / La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Enterate qué puede pasar y hasta cuándo",
-      "carrusel": [
-        {
-          "etiqueta": "El aviso",
-          "titular": "Granizo y viento de hasta 90 km/h",
-          "texto": "Rige para la **madrugada del domingo** en Rosario, San Lorenzo, Constitución e Iriondo. Puede llover entre **30 y 60 mm** en poco tiempo, con mucha actividad eléctrica."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Tarde pesada y más agua en la semana",
-          "texto": "Hacia la mañana quedan tormentas aisladas y a la tarde la máxima llega a **33 grados**. Las lluvias vuelven desde el **lunes a la noche** y siguen hasta el jueves."
-        }
-      ]
-    },
-    {
       "id": "2026-12-20-maradona-veredicto-martes",
       "cat": "noticias",
       "volanta": "JUICIO",
@@ -1898,139 +1574,6 @@
           "etiqueta": "La fecha",
           "titular": "Martes 22, a las 12, en San Isidro",
           "texto": "El **Tribunal Oral 7** leerá el veredicto. Lo que se discute es si hubo **dolo eventual** o si fue mala praxis."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-pablo-vi-campeon-ivancich",
-      "cat": "deporte",
-      "volanta": "ROSARINA",
-      "titulo": "Pablo VI levantó por primera vez la Copa Ivancich: 5-3 por penales",
-      "resumen": "Pablo VI y Provincial empataron 1 a 1 en la final del torneo Hermenegildo Ivancich de la Asociación Rosarina, y el Papal se quedó con la copa en los penales. Es su primer título en este torneo, que volvió después de ocho años.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/rosarina-futbol-pablo-vi-grito-campeon-primera-vez-el-torneo-hermenegildo-ivancich-n10298586.html",
-      "fecha": "2026-12-19T21:33:00-03:00",
-      "tanda": "2026-12-20-0012",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Sos de Pablo VI o de Provincial? Contanos cómo viviste la final",
-        "datoLocal": "Fútbol de la Rosarina: el Papal le ganó a Provincial en la final de un torneo que no se jugaba desde hacía ocho años.",
-        "ideaNota": "Ir al club Pablo VI a charlar con el capitán Claudio Escobar y los hinchas sobre el primer título en el Ivancich."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/0f45178f84b166bf9c5b4ee10bac0c5e/adjuntos/203/imagenes/103/602/0103602776/642x0/smart/papales-2026.jpg",
-          "fuente": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/caf2f5142f384efe56b807c358ee9c45/adjuntos/203/imagenes/103/602/0103602774/1200x675/smart/image-2026-12-19t215257498.png",
-          "fuente": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://elmonterizo.com/storage/articles/260456.webp",
-          "fuente": "El Monterizo",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-pablo-vi-campeon-ivancich-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: AllgyerDaniel / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo se definió la final",
-      "carrusel": [
-        {
-          "etiqueta": "La final",
-          "titular": "Empate agónico y a los penales",
-          "texto": "**Nahuel Fernández** puso arriba a Pablo VI antes del descanso. Provincial lo igualó con un penal de **Valentino Carelli** en el tercer minuto de descuento. Pablo VI terminó con diez por la roja a Luciano Bargas."
-        },
-        {
-          "etiqueta": "La definición",
-          "titular": "Monzón atajó y Escobar la cerró",
-          "texto": "El arquero **Lucas Monzón** tapó un remate y el capitán **Claudio Escobar** metió el penal del **5 a 3**. Primer título del Papal en el Ivancich, que volvió tras ocho años."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-tini-de-paul-se-casaron",
-      "cat": "noticias-am",
-      "volanta": "BODA",
-      "titulo": "Ya son marido y mujer: Tini y De Paul se casaron en Exaltación",
-      "resumen": "La cantante y el volante de la Selección dieron el sí en una ceremonia reservada en El Dok Haras, con Messi y Antonela entre los invitados. Después arrancó la fiesta para unas 300 personas, con los celulares prohibidos.",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/entretenimiento/tini-stoessel-y-rodrigo-de-paul-se-casaron-en-una-ceremonia-intima-en-exaltacion-de-la-cruz-aiHan5k40Fzr",
-      "fecha": "2026-12-19T21:23:00-03:00",
-      "tanda": "2026-12-19-2312",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué famoso te sorprendió ver en la boda? ¿La seguiste por redes?",
-        "datoLocal": "El rosarino Messi llegó con Antonela Roccuzzo en una camioneta escoltada por la policía.",
-        "ideaNota": "Preguntar en el Monumento o la peatonal si siguieron la boda y qué casamiento famoso recuerdan."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.perfil.com/prod/images/hero/7b8e008faecf-foto-apertura-notas-2026-12-19t135030245.jpg",
-          "fuente": "Perfil",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.ciudad.com.ar/resizer/v2/tini-stoessel-y-rodrigo-de-paul-fotos-instagram-tinistoessel-y-rodridepaul-4YJLEHVSIZHPDEO5QLEBZ5IZBU.jpg?auth=fed83a26fd996ca4d688508d65dfe7549fba8a945210c6d8b176ea4d3da94d92&width=1023",
-          "fuente": "Ciudad Magazine",
-          "credito": "Instagram @tinistoessel y @rodridepaul",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/AETFJIPMEFG2HJEN5CP2JIKLFU.png?auth=4a830359960e09d9622c4d687c5b57e38a25697108fa627c74452a846191d5c3&smart=true&width=1200&height=630&quality=85",
-          "fuente": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg/1280px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Bryan Berlin / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "The White House / Dominio público",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        }
-      ],
-      "carruselBajada": "Mirá quiénes llegaron y cómo fue",
-      "carrusel": [
-        {
-          "etiqueta": "El sí",
-          "titular": "Ceremonia chica y fiesta grande",
-          "texto": "Primero un festejo reservado para entre **60 y 75 personas** en El Dok Haras. A las **21** arrancaba la fiesta para unos **300 invitados**, con estética inspirada en Enredados."
-        },
-        {
-          "etiqueta": "Invitados",
-          "titular": "Messi, Lele Pons y Ricky Montaner",
-          "texto": "**Messi y Antonela** llegaron escoltados por la policía. También se vio a **Lele Pons**, Greeicy, Stefi Roitman y Ángela Torres. Según trascendió, ofició **Guido, hermano de De Paul**."
         }
       ]
     }
