@@ -1,7 +1,129 @@
 {
-  "actualizado": "2026-12-21T14:12:00-03:00",
-  "tanda": "2026-12-21-1412",
+  "actualizado": "2026-12-21T15:12:00-03:00",
+  "tanda": "2026-12-21-1512",
   "items": [
+    {
+      "id": "2026-12-21-circunvalacion-venado-tuerto",
+      "cat": "noticias",
+      "volanta": "VENADO TUERTO",
+      "titulo": "Venado Tuerto estrena su Circunvalación: 12 km entre las rutas 8 y 33",
+      "resumen": "Pullaro, Enrico y el intendente Chiarella habilitaron la nueva avenida que rodea la ciudad para sacar a los camiones del casco urbano. La obra arrancó en enero de 2025 y se adjudicó por 15 mil millones de pesos.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-region/inauguraron-la-circunvalacion-venado-tuerto-como-es-la-nueva-traza-que-une-las-rutas-8-y-33-n10298787.html",
+      "fecha": "2026-12-21T14:16:00-03:00",
+      "tanda": "2026-12-21-1512",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Pasás seguido por Venado Tuerto? ¿Te va a ahorrar tiempo la nueva traza?",
+        "datoLocal": "Para quien viaja desde Rosario por la ruta 33 hacia el oeste o empalma con la ruta 8, el tránsito pesado ya no tiene que cruzar el ejido de Venado Tuerto.",
+        "ideaNota": "Hablar con camioneros y transportistas rosarinos que hacen la ruta 33 sobre cómo cambia el paso por Venado Tuerto."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/af889f69604604a5e0322033f056addb/adjuntos/203/imagenes/103/604/0103604983/1200x675/smart/venado-tuerto-circunvalacion-2.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/0c4e1fc57f4b423d304cfd25b5de3afd/adjuntos/203/imagenes/103/604/0103604986/642x0/smart/venado-tuerto-circunvalacion-11.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/8d778756dd1de7fbf448a9bc5298a1f5/adjuntos/203/imagenes/103/604/0103604987/642x0/smart/venado-tuerto-circunvalacion-1.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-circunvalacion-venado-tuerto-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: StockSnap / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé cómo es la nueva traza",
+      "carrusel": [
+        {
+          "etiqueta": "La obra",
+          "titular": "Un anillo de casi 12 km",
+          "texto": "La avenida conecta las rutas nacionales **8 y 33** usando las provinciales 4-S y 7-S. Tiene **dos carriles por mano**, cuatro rotondas y unas **530 luces LED**."
+        },
+        {
+          "etiqueta": "Para qué sirve",
+          "titular": "Menos camiones en el centro",
+          "texto": "La idea es sacar el **tránsito pesado** del casco urbano y mejorar el acceso al **Hospital Regional**. Suma una **ciclovía separada** de la calzada."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-martin-pagani-bici",
+      "cat": "viral",
+      "volanta": "HISTORIA",
+      "titulo": "Martín, el joven ciego que recuperó su bici y emocionó a las redes",
+      "resumen": "Martín Pagani, estudiante de Comunicación de 22 años nacido en Casilda, contó cómo vivió el robo de su bicicleta de doble comando y el llamado anónimo que se la devolvió. El video de su reacción, grabado por su hermano, se volvió viral.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-capital/martin-pagani-el-joven-que-se-hizo-viral-su-bicicleta-cuenta-su-historia-n10297673.html",
+      "fecha": "2026-12-21T11:46:00-03:00",
+      "tanda": "2026-12-21-1512",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te acordás del video de Martín? ¿Qué te pasó cuando lo viste?",
+        "datoLocal": "Martín vive solo en Rosario y la bici estaba guardada en una cochera; la recuperó después de la denuncia y de que el caso saliera en los medios.",
+        "ideaNota": "Entrevistar a Martín sobre la movilidad de las personas ciegas en Rosario y salir a pedalear con él en la bici de doble comando."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/1135529237ae574d1f3c7678b5f79458/adjuntos/203/imagenes/103/593/0103593604/1200x675/smart/imagen-l.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-martin-pagani-bici-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: MallorcaSpanien / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Tandem_-_4607696861.jpg/1280px-Tandem_-_4607696861.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Britta Frahm / CC BY 2.0",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate cómo volvió a sus manos",
+      "carrusel": [
+        {
+          "etiqueta": "Quién es",
+          "titular": "Estudiante, periodista y emprendedor",
+          "texto": "Tiene **22 años**, es ciego de nacimiento y cursa **cuarto año de Comunicación Social**. Trabaja en Radio Liberada y LT23 San Genaro, y vende perfumes."
+        },
+        {
+          "etiqueta": "El robo",
+          "titular": "La bici volvió tras un llamado",
+          "texto": "Se la robaron el **viernes 13 de noviembre** de la cochera. Hizo la denuncia, el caso se difundió y una **llamada anónima** le permitió recuperarla."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-corte-luz-centro-rosario",
       "cat": "alerta",
@@ -1637,136 +1759,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "Orquestas, abril y un 2028 a pleno",
           "texto": "Quiere aprender a **componer para orquesta**. Igual sostiene **tres conciertos en abril de 2027** y avisó que en **2028** vuelve con todo. En Rosario le quedan hoy y el martes 22."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-arthur-sales-grave",
-      "cat": "deporte",
-      "volanta": "PREOCUPACIÓN",
-      "titulo": "Arthur Sales, rival del PSG en la Intercontinental, operado y grave",
-      "resumen": "El delantero brasileño del Mamelodi Sundowns, de 24 años, se golpeó la cabeza en un entrenamiento y lo operaron de urgencia en Ciudad del Cabo. Medios brasileños dicen que está en terapia intensiva, algo que el club no confirmó.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/deportes/2026/12/20/jugo-la-final-intercontinental-contra-psg-sufrio-un-accidente-en-una-practica-tuvo-que-ser-operado-y-esta-en-grave-estado/",
-      "fecha": "2026-12-20T14:16:00-03:00",
-      "tanda": "2026-12-20-1812",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué tan seguido se habla de los golpes en la cabeza en el fútbol? Contanos qué pensás",
-        "datoLocal": "Es tendencia en Google Argentina. Jugó 64 minutos en la final que el Sundowns perdió 2-0 con el PSG hace pocos días.",
-        "ideaNota": "Hablar con un médico deportológico de Newell's o Central sobre cómo se manejan los golpes en la cabeza en los entrenamientos"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/2WIGYEC5CJDDXOZV4YLZVS32OM.JPG?auth=352709f210fbd3302172c1da0bdb6bf7c9f3d6a0694338f543a117590e15fb0a&smart=true&width=1200&height=630&quality=85",
-          "fuente": "Infobae",
-          "credito": "Reuters / Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/64RGSIKREJF6NHHRFBTDWEKOSI.jpg?auth=7b03bc25701091499b92298ed9eab554dc46b95e3e6040c46f4343ad19ae8245&smart=true&width=350&height=197&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://img.mdzol.com/nesHLHO44kzMQPlfqZqblQePkPICp9NliwdyNz-v32U/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy9lZmUvNTUwMjIyOTA1ODQwMDEuanBn",
-          "fuente": "MDZ",
-          "credito": "EFE / MDZ",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-arthur-sales-grave-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: sasint / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué se sabe de su salud",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Un golpe en la práctica del sábado",
-          "texto": "El delantero de **24 años** se lesionó la cabeza entrenando con el **Mamelodi Sundowns** y fue operado de urgencia. El club no detalló la lesión ni la cirugía."
-        },
-        {
-          "etiqueta": "Cómo sigue",
-          "titular": "Internado en Ciudad del Cabo",
-          "texto": "Según **CNN Brasil**, está en terapia intensiva; el club **no lo confirmó**. Se postergó el partido ante **Stellenbosch** por la liga sudafricana."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-murio-raul-padovani",
-      "cat": "noticias-am",
-      "volanta": "ADIÓS",
-      "titulo": "Murió Raúl Padovani, el galán de Música en libertad",
-      "resumen": "El cantante y actor tenía 76 años y se hizo conocido en los 70 con el ciclo juvenil de Canal 9. La noticia se conoció este domingo; no se informó la causa.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/teleshow/2026/12/20/murio-el-cantante-raul-padovani/",
-      "fecha": "2026-12-20T15:09:00-03:00",
-      "tanda": "2026-12-20-1712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te acordás de Música en libertad? Contanos qué canción suya tarareabas",
-        "datoLocal": "Es tendencia en Google Argentina. Un dato curioso: en la película ¡Qué linda es mi familia! (1980) le puso la voz a Diego Maradona.",
-        "ideaNota": "Salir a la peatonal con su hit 'Una noche excepcional' y preguntar a los mayores de 60 si lo reconocen"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/SGP5PGRANVDUFNMXZHNSZ633YQ.jpg?auth=2981f730a250a21b66c2668b1e643120a1872a044b77aaf61c3b4aef2fb4957f&smart=true&width=1200&height=630&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://cdn1.eldia.com/122026/1797795732379.jpeg?&cw=1200&ch=630",
-          "fuente": "El Día",
-          "credito": "El Día",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/6TS6PQZB75E5XMLQQLLWDFMENY.jpg?auth=72f09b694f06042121e88d05685f6de6f3f8f4ca2bbc2eec31911df27e5e165d&smart=true&width=350&height=263&quality=85",
-          "fuente": "Infobae",
-          "credito": "Elenco de Música en libertad / Infobae",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-murio-raul-padovani-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: tookapic / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé sus hits y sus películas",
-      "carrusel": [
-        {
-          "etiqueta": "Su carrera",
-          "titular": "De Avellaneda a la TV de los 70",
-          "texto": "Nació en **1949** en Avellaneda y debutó en **1970** en Música en libertad, por Canal 9, donde integró el grupo **Los Cactus**."
-        },
-        {
-          "etiqueta": "El recuerdo",
-          "titular": "Un hit de Palito y la voz de Diego",
-          "texto": "Su gran éxito fue **Una noche excepcional**, tema de Palito Ortega. En el cine actuó con **Luis Sandrini** y dobló la voz de **Maradona** en 1980."
         }
       ]
     }
