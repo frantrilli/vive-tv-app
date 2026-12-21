@@ -1,7 +1,414 @@
 {
-  "actualizado": "2026-12-21T19:18:00-03:00",
-  "tanda": "2026-12-21-1918",
+  "actualizado": "2026-12-21T20:24:00-03:00",
+  "tanda": "2026-12-21-2024",
   "items": [
+    {
+      "id": "2026-12-21-allanamientos-causa-gazzani",
+      "cat": "noticias",
+      "volanta": "LOS MENORES",
+      "titulo": "Causa Gazzani: tres aprehendidos en dos allanamientos en Rosario",
+      "resumen": "La PDI entró a dos casas de Génova al 8600 y José Ingenieros al 8300. Encontró droga, una pistola calibre .22 y más de 800 mil pesos.",
+      "fuente": "RedBoing",
+      "url": "https://redboing.com/allanamientos-por-la-causa-gazzani-en-rosario-tres-aprehendidos-secuestro-de-drogas-y-un-arma/",
+      "fecha": "2026-12-21T20:08:00-03:00",
+      "tanda": "2026-12-21-2024",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cambió algo en tu barrio desde la caída de Gazzani?",
+        "datoLocal": "Los operativos fueron en Génova al 8600 y José Ingenieros al 8300.",
+        "ideaNota": "Hablar con vecinos de la zona de los allanamientos y con la fiscalía sobre cómo sigue la causa."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-19.18.43-1024x768-jpeg.webp",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-19.18.40-jpeg.webp",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/7517b35d119bf1ccb4425e44725d75d7/adjuntos/203/imagenes/103/603/0103603003/1200x675/smart/gazzani-ezeiza2.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-allanamientos-causa-gazzani-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: qimono / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué encontró la policía",
+      "carrusel": [
+        {
+          "etiqueta": "Qué secuestraron",
+          "titular": "Droga, un arma y plata en efectivo",
+          "texto": "Había **$818.000**, una pistola **calibre .22**, tres celulares, una moto, una balanza y **43 envoltorios** con cocaína y anfetaminas."
+        },
+        {
+          "etiqueta": "Los aprehendidos",
+          "titular": "Dos hombres y una mujer",
+          "texto": "Tienen **41, 24 y 22 años**. Interviene el fiscal **Ignacio Hueso**. Gazzani, señalado como jefe de Los Menores, sigue detenido en **Ezeiza**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-supercelda-sur-cordoba",
+      "cat": "alerta",
+      "volanta": "TEMPORAL",
+      "titulo": "Una supercelda causó destrozos en pueblos del sudeste cordobés",
+      "resumen": "Volaron techos y cayeron árboles en Isla Verde y Monte Maíz, con ráfagas que habrían superado los 120 km/h. Las notas consultadas no mencionan heridos.",
+      "fuente": "El Doce",
+      "url": "https://eldoce.tv/actualidad/2026/12/21/vientos-de-mas-de-120-kmh-y-lluvias-intensas-el-paso-de-una-supercelda-destructiva-por-cordoba/",
+      "fecha": "2026-12-21T18:58:00-03:00",
+      "tanda": "2026-12-21-2024",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
+        "datoLocal": "Rosario también tenía alerta naranja para la noche del lunes, con posible granizo y ráfagas de más de 90 km/h.",
+        "ideaNota": "Consultar a Protección Civil cómo se prepara Rosario y juntar videos de vecinos si llega la tormenta."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://static.wixstatic.com/media/c8b972_c5bb14c4543e4c698522a8f056f5dcdc~mv2.png",
+          "fuente": "Telediario Digital",
+          "credito": "Telediario Digital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://static.wixstatic.com/media/c8b972_6728905b15bc4896a79220fb1baa6f17~mv2.png",
+          "fuente": "Telediario Digital",
+          "credito": "Telediario Digital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-supercelda-sur-cordoba-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: DerTobiSturmjagd / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo quedaron los pueblos",
+      "carrusel": [
+        {
+          "etiqueta": "Los daños",
+          "titular": "Techos volados y árboles caídos",
+          "texto": "En **Monte Maíz** midieron ráfagas de más de **100 km/h**. En **Isla Verde** estiman más de **120 km/h**, un dato que no es oficial."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Inestable hasta Nochebuena",
+          "texto": "En Córdoba el mal tiempo podría seguir **hasta el jueves 24**. Para Rosario, el martes hay **alerta amarilla**, con entre **40 y 70 mm** de lluvia."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-milei-cadena-nacional-martes",
+      "cat": "ahora",
+      "volanta": "CADENA NACIONAL",
+      "titulo": "Milei hablará este martes a las 20.30 por cadena nacional",
+      "resumen": "El Presidente hará un balance de 2026 y adelantará planes para 2027. Lo graba a la tarde en la Casa Rosada, rodeado por el Gabinete.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/21/milei-prepara-la-cadena-nacional-balance-de-gestion-explicacion-del-rumbo-a-la-sociedad-y-cierre-de-ano/",
+      "fecha": "2026-12-21T19:18:00-03:00",
+      "tanda": "2026-12-21-2024",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué tema no puede faltar en el mensaje?",
+        "datoLocal": "Se emite el martes 22 a las 20.30 y duraría unos 20 minutos.",
+        "ideaNota": "Preguntar en la peatonal qué balance hacen los rosarinos de su 2026."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/7ZBQ64NBQNHOVOK63FKBWFUXXI.png?auth=b9ec285c55cff7ec7c6223d219bc503ae9988ab185356f92cbf6e0ba98016931&smart=true&width=350&height=197&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/X4HXLAB4VZAOBBOOD2MHSEVTJI.jpg?auth=55c2656f334e6612ab89456a5f7a5607bf7201e2a4d1dbc2272f43724908954d&smart=true&width=350&height=197&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Elekes Andor / CC BY 4.0",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg/1280px-P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Cámara de Diputados de la Nación / Dominio público",
+          "licencia": "libre",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Enterate de qué va a hablar",
+      "carrusel": [
+        {
+          "etiqueta": "El mensaje",
+          "titular": "Balance y planes para el año que viene",
+          "texto": "Se graba a las **16** en el **Salón Blanco** y sale a las **20.30**. También buscaría explicar los indicadores que **empeoraron**."
+        },
+        {
+          "etiqueta": "La jornada",
+          "titular": "El mismo día sesiona el Congreso",
+          "texto": "El martes hay sesión en el **Senado** y en **Diputados**. Por eso podrían faltar **Patricia Bullrich** y **Martín Menem**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-oca-paro-santa-fe-sueldos",
+      "cat": "noticias",
+      "volanta": "OCA",
+      "titulo": "Sin el sueldo de noviembre: paro en OCA en toda Santa Fe",
+      "resumen": "Camioneros paró 24 horas este lunes en la provincia por los salarios impagos. El gremio pide que la protesta se extienda a todo el país.",
+      "fuente": "Conclusión",
+      "url": "https://www.conclusion.com.ar/gremiales/se-agrava-la-crisis-de-oca-no-pago-los-sueldos-de-noviembre-en-santa-fe-y-camioneros-reclama-un-paro-nacional/12/2026/",
+      "fecha": "2026-12-21T12:00:00-03:00",
+      "tanda": "2026-12-21-2024",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Estás esperando un envío por OCA? Contanos",
+        "datoLocal": "El paro alcanzó a todas las operaciones de OCA en la provincia, en plena semana de envíos navideños.",
+        "ideaNota": "Ir a una sucursal rosarina de OCA y hablar con trabajadores y clientes con envíos demorados."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/2-12.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infogremiales.com.ar/wp-content/uploads/2026/12/1488477259641.jpg",
+          "fuente": "InfoGremiales",
+          "credito": "InfoGremiales",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-oca-paro-santa-fe-sueldos-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Sohidullah007 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué reclaman los trabajadores",
+      "carrusel": [
+        {
+          "etiqueta": "El reclamo",
+          "titular": "Sueldos, aguinaldo y premio",
+          "texto": "El gremio que conduce **Sergio Aladio** exige cobrar ya **noviembre** y garantías sobre el **aguinaldo** y el premio de fin de año."
+        },
+        {
+          "etiqueta": "La empresa",
+          "titular": "Más de 4.000 empleos en juego",
+          "texto": "En Buenos Aires pagaron **la mitad** del sueldo y el resto llegaría el **30 de diciembre**. Hay versiones de cierre, **sin confirmar**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-cientina-premio-braun-menendez",
+      "cat": "noticias",
+      "volanta": "ORGULLO ROSARINO",
+      "titulo": "Cientina, el proyecto rosarino premiado por contar la ciencia",
+      "resumen": "Lo forman estudiantes y profesionales vinculados a la UNR. Ganó el Braun Menéndez, un premio nacional a la comunicación científica.",
+      "fuente": "Conclusión",
+      "url": "https://www.conclusion.com.ar/la-ciudad/orgullo-local-una-iniciativa-rosarina-gano-el-premio-nacional-a-la-divulgacion-cientifica/12/2026/",
+      "fecha": "2026-12-21T12:00:00-03:00",
+      "tanda": "2026-12-21-2024",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué tema de ciencia te gustaría que te expliquen fácil?",
+        "datoLocal": "El grupo nació en Rosario y lleva sus actividades a escuelas, centros culturales y espacios públicos.",
+        "ideaNota": "Invitar a Cientina al piso para que haga un experimento en vivo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Ciencia-Rosario-dos.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Ciencia-Rosario.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-cientina-premio-braun-menendez-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé quiénes están detrás",
+      "carrusel": [
+        {
+          "etiqueta": "Quiénes son",
+          "titular": "Casi ocho años de divulgación",
+          "texto": "Hay **biotecnólogos, químicos, físicos**, comunicadores y diseñadores. Hacen contenido para redes y también van a **escuelas y centros culturales**."
+        },
+        {
+          "etiqueta": "El premio",
+          "titular": "Lo da una asociación histórica",
+          "texto": "Lo entrega la **Asociación Argentina para el Progreso de las Ciencias**. La biotecnóloga **Sol Figueroa** también alertó por la falta de fondos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-poletti-reeleccion-santa-fe",
+      "cat": "noticias",
+      "volanta": "ELECCIONES 2027",
+      "titulo": "Poletti quiere cuatro años más como intendente de Santa Fe",
+      "resumen": "El jefe municipal de la capital provincial avisó en X que será candidato en 2027. Competirá dentro del frente Unidos.",
+      "fuente": "Aire de Santa Fe",
+      "url": "https://www.airedesantafe.com.ar/santa-fe/elecciones-santa-fe-juan-pablo-poletti-confirmo-que-buscara-un-segundo-mandato-n680851",
+      "fecha": "2026-12-21T10:25:00-03:00",
+      "tanda": "2026-12-21-2024",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué le pedirías a quien gobierne tu ciudad desde 2027?",
+        "datoLocal": "El calendario electoral ya tiene fechas: PASO el 18 de abril y generales el 13 de junio de 2027.",
+        "ideaNota": "Armar un mapa de quiénes ya se anotan para las intendencias de Rosario y la región."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/a915cb3363f9757dcf7841403785a836/adjuntos/268/imagenes/003/913/0003913390/1200x675/smart/av-juan-pablo-poletti_dsc06841_mth_1200.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Maiquel Torcatt / Aire Digital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/570906ab7ea3de1bbb381169e26afc55/adjuntos/204/imagenes/102/073/0102073713/polettijpg.jpg",
+          "fuente": "UNO Santa Fe",
+          "credito": "UNO Santa Fe",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-poletti-reeleccion-santa-fe-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: planet_fox / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate cuándo se vota",
+      "carrusel": [
+        {
+          "etiqueta": "El anuncio",
+          "titular": "Lo definió con su familia",
+          "texto": "Contó que lo conversó en su casa el **fin de semana**. Ató la decisión a la **emergencia hídrica** y a las **obras pendientes** en la ciudad."
+        },
+        {
+          "etiqueta": "Las fechas",
+          "titular": "Dos citas con las urnas en 2027",
+          "texto": "Las **PASO** serán el **18 de abril** y las generales, el **13 de junio**. Falta saber si tendrá **rivales internos** en Unidos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-choripandulce-viral",
+      "cat": "viral",
+      "volanta": "VIRAL",
+      "titulo": "Choripandulce: la mezcla navideña viral en TikTok",
+      "resumen": "La usuaria @florlalocketta metió un chorizo entre dos porciones de pan dulce y lo probó en cámara. El video de 15 segundos se hizo viral.",
+      "fuente": "Radio Sudamericana",
+      "url": "https://www.radiosudamericana.com/nota/sociedad/354293-Una-tiktoker-invento-el-choripandulce-y-revoluciono-las-redes.htm",
+      "fecha": "2026-12-21T16:13:00-03:00",
+      "tanda": "2026-12-21-2024",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Lo probarías o es un sacrilegio?",
+        "datoLocal": "Se arma con dos clásicos de la mesa de las fiestas: chorizo asado y pan dulce con frutas y chips.",
+        "ideaNota": "Preparar un choripandulce y hacerlo probar a la gente en la peatonal Córdoba."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.radiosudamericana.com/notix/multimedia/imagenes/fotos/2026-12-21/311605.png",
+          "fuente": "Radio Sudamericana",
+          "credito": "Radio Sudamericana",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-choripandulce-viral-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: guanabarino / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Descubrí qué lleva este invento",
+      "carrusel": [
+        {
+          "etiqueta": "La receta",
+          "titular": "Chorizo asado entre pan dulce",
+          "texto": "Usa **pan dulce o budín** con frutas y chips en lugar del pan. La autora lo presentó como **el nuevo manjar navideño**."
+        },
+        {
+          "etiqueta": "Tu voto",
+          "titular": "¿Va a la mesa de Nochebuena?",
+          "texto": "El clip dura **15 segundos** y circuló entre las **pruebas de cocina** típicas de fin de año. Falta tu voto: **¿sí o no?**"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-berizzo-presentacion-newells",
       "cat": "deporte",
@@ -487,128 +894,6 @@
           "etiqueta": "El contexto",
           "titular": "Cada vez menos bebés",
           "texto": "Se anotaron unos **30.000** en el año. En **2023** habían sido **38.468** en toda la provincia."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-avengers-doomsday-taquilla",
-      "cat": "noticias-am",
-      "volanta": "CINE",
-      "titulo": "Avengers ya vendió más de un millón de entradas en Argentina",
-      "resumen": "Doomsday fue la película de 2026 que más rápido pasó el millón de entradas. Se quedó con casi nueve de cada diez tickets del fin de semana.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/ocio/el-estreno-de-avengers-doomsday-sacudio-la-taquilla-en-los-cines-argentinos-que-crecio-casi-el-600-20261221-0026.html",
-      "fecha": "2026-12-21T11:30:00-03:00",
-      "tanda": "2026-12-21-1918",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Ya la viste? Puntuala del 1 al 10, sin spoilers",
-        "datoLocal": "La película también está en los cines de Rosario, igual que la tercera parte de Duna.",
-        "ideaNota": "Esperar a la salida de una función en Rosario y pedirles a los fans su veredicto sin spoilers."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797865100432/sites/rosario3/img/2026/12/21/avengers.jpg_54252853.jpg",
-          "fuente": "Rosario3",
-          "credito": "Disney",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://statics.forbesargentina.com/2026/12/6b259eac3ef72.jpg",
-          "fuente": "Forbes Argentina",
-          "credito": "Disney",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-avengers-doomsday-taquilla-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: mermyhh / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá los números del estreno",
-      "carrusel": [
-        {
-          "etiqueta": "El estreno",
-          "titular": "1.044.313 entradas con la preventa",
-          "texto": "De jueves a domingo vendió **734.472** entradas en **733 pantallas**. La preventa del miércoles había sumado otras 305.278, según Ultracine."
-        },
-        {
-          "etiqueta": "El resto",
-          "titular": "Duna quedó segunda, muy lejos",
-          "texto": "**Duna: parte tres** vendió **57.252** entradas. En total, la venta de entradas creció **575%** en el fin de semana, según Ultracine."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-gustavo-alvarez-independiente",
-      "cat": "deporte",
-      "volanta": "INDEPENDIENTE",
-      "titulo": "Gustavo Álvarez es el nuevo técnico de Independiente",
-      "resumen": "Es la primera gran decisión de la dirigencia de Luciano Nakis. Reemplaza a Jadson Viera y firmaría el contrato en los próximos días.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/deportes/la-nueva-dirigencia-de-independiente-confirmo-a-gustavo-alvarez-como-tecnico-20261221-0010.html",
-      "fecha": "2026-12-21T09:00:00-03:00",
-      "tanda": "2026-12-21-1918",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Es el técnico que necesita el Rojo?",
-        "datoLocal": "Será uno de los rivales de Newell's y Central en Primera. La pretemporada del Rojo arranca el 26, el mismo día que la de Berizzo.",
-        "ideaNota": "Armar un repaso de los técnicos que cambian de club para 2027 y consultar a hinchas rosarinos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.minutouno.com/p/bb911f27465bb5688a4c8bb648242e96/adjuntos/150/imagenes/043/386/0043386209/1200x675/smart/gustavo-alvarez.jpg",
-          "fuente": "Minuto Uno",
-          "credito": "Minuto Uno",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797857048076/sites/rosario3/img/2026/12/21/gustavo_alvarez_tecnico.jpg_506286608.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://fotos.perfil.com/2026/03/23/trim/1140/641/gustavo-alvarez-2207904.jpg",
-          "fuente": "442 / Perfil",
-          "credito": "San Lorenzo Prensa",
-          "licencia": "oficial",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-gustavo-alvarez-independiente-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: KEREM_TASER / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé su recorrido",
-      "carrusel": [
-        {
-          "etiqueta": "El elegido",
-          "titular": "Antes sonaron otros nombres",
-          "texto": "La dirigencia había evaluado a **Milito**, **Holan** y Nicolás Diez. Viera se fue tras el **6-1** en la semifinal del Clausura."
-        },
-        {
-          "etiqueta": "Su carrera",
-          "titular": "Campeón en Chile con Huachipato",
-          "texto": "Ganó la liga chilena en **2023** y llegó a semifinales de la **Sudamericana 2025** con la U. de Chile. Este año pasó por San Lorenzo y Liga de Quito."
         }
       ]
     },
@@ -1305,55 +1590,6 @@
       ]
     },
     {
-      "id": "2026-12-21-boxeo-parense-de-manos",
-      "cat": "viral",
-      "volanta": "PÁRENSE DE MANOS",
-      "titulo": "La Federación de Box se despega de Párense de Manos",
-      "resumen": "La entidad aclaró que no autorizó ni controló la velada de streamers del viernes y alertó por la salud de quienes suben al ring sin la preparación ni los estudios necesarios.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/educacion/el-duro-comunicado-de-la-federacion-argentina-de-boxeo-sobre-parense-de-manos-ponen-seriamente-en-riesgo-la-salud-de-todos-los-participantes-20261221-0034.html",
-      "fecha": "2026-12-21T12:42:00-03:00",
-      "tanda": "2026-12-21-1721",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Show divertido o riesgo innecesario? ¿Qué pensás de estas peleas?",
-        "datoLocal": "La cuarta edición tuvo su duelo rosarino: Emiliano Vecchio le ganó a Brian Sarmiento.",
-        "ideaNota": "Ir a un gimnasio de boxeo de Rosario y preguntar qué estudios y cuánto entrenamiento hacen falta para una primera pelea."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797867770046/sites/rosario3/img/2026/12/21/parense-de-manos2.jpg_928314580.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-boxeo-parense-de-manos-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: harutmovsisyan / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué cuestiona la Federación",
-      "carrusel": [
-        {
-          "etiqueta": "El comunicado",
-          "titular": "\"Espectáculos mediáticos\"",
-          "texto": "La Federación dice que **no es boxeo** amateur ni profesional, que **no envió** árbitros, jueces ni fiscales, y que **no se hará cargo** de lo que pase en estos eventos."
-        },
-        {
-          "etiqueta": "Qué pasó en el ring",
-          "titular": "Peleas sin cabezal y un KO relámpago",
-          "texto": "En la velada del **18 de diciembre** se rompió un cabezal y dos boxeadores siguieron sin protección. Andoni noqueó a Shelao en **24 segundos** y la imagen se hizo viral."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-colecta-sangre",
       "cat": "ahora",
       "volanta": "ROSARIO",
@@ -1696,128 +1932,6 @@
       ]
     },
     {
-      "id": "2026-12-21-martin-pagani-bici",
-      "cat": "viral",
-      "volanta": "HISTORIA",
-      "titulo": "Martín, el joven ciego que recuperó su bici y emocionó a las redes",
-      "resumen": "Martín Pagani, estudiante de Comunicación de 22 años nacido en Casilda, contó cómo vivió el robo de su bicicleta de doble comando y el llamado anónimo que se la devolvió. El video de su reacción, grabado por su hermano, se volvió viral.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-capital/martin-pagani-el-joven-que-se-hizo-viral-su-bicicleta-cuenta-su-historia-n10297673.html",
-      "fecha": "2026-12-21T11:46:00-03:00",
-      "tanda": "2026-12-21-1512",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te acordás del video de Martín? ¿Qué te pasó cuando lo viste?",
-        "datoLocal": "Martín vive solo en Rosario y la bici estaba guardada en una cochera; la recuperó después de la denuncia y de que el caso saliera en los medios.",
-        "ideaNota": "Entrevistar a Martín sobre la movilidad de las personas ciegas en Rosario y salir a pedalear con él en la bici de doble comando."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/1135529237ae574d1f3c7678b5f79458/adjuntos/203/imagenes/103/593/0103593604/1200x675/smart/imagen-l.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-martin-pagani-bici-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: MallorcaSpanien / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Tandem_-_4607696861.jpg/1280px-Tandem_-_4607696861.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Britta Frahm / CC BY 2.0",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate cómo volvió a sus manos",
-      "carrusel": [
-        {
-          "etiqueta": "Quién es",
-          "titular": "Estudiante, periodista y emprendedor",
-          "texto": "Tiene **22 años**, es ciego de nacimiento y cursa **cuarto año de Comunicación Social**. Trabaja en Radio Liberada y LT23 San Genaro, y vende perfumes."
-        },
-        {
-          "etiqueta": "El robo",
-          "titular": "La bici volvió tras un llamado",
-          "texto": "Se la robaron el **viernes 13 de noviembre** de la cochera. Hizo la denuncia, el caso se difundió y una **llamada anónima** le permitió recuperarla."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-corte-luz-centro-rosario",
-      "cat": "alerta",
-      "volanta": "APAGÓN",
-      "titulo": "Apagón al mediodía: el centro y la peatonal Córdoba quedaron sin luz",
-      "resumen": "Cerca de las 12 se cortó la luz en el centro, barrio Martin, República de la Sexta y parte de zona norte. En la mayoría de los casos volvió entre media hora y una hora después; la EPE no confirmó la causa.",
-      "fuente": "Radiofónica",
-      "url": "https://radiofonica.com/apagon-en-plena-previa-navidena-el-centro-de-rosario-se-quedo-sin-luz/",
-      "fecha": "2026-12-21T14:05:00-03:00",
-      "tanda": "2026-12-21-1412",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te agarró el corte en el centro? ¿Cuánto tardó en volver en tu cuadra?",
-        "datoLocal": "Afectó la peatonal Córdoba y el microcentro, barrio Martin, República de la Sexta y puntos de zona norte, en plena semana de compras navideñas.",
-        "ideaNota": "Recorrer la peatonal Córdoba y preguntar a los comerciantes cuánto les costó el corte en la previa de Navidad."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/38c87775e68c75f4ccd54067eeb2b261/adjuntos/203/imagenes/103/604/0103604646/1200x675/smart/corte-luz.jpg",
-          "fuente": "La Capital",
-          "credito": "Sebastián Suárez Meccia / La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://radiofonica.com/wp-content/uploads/2026/03/epe-santa-fe.jpg",
-          "fuente": "Radiofónica",
-          "credito": "Radiofónica (archivo)",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://rosariolaciudad.com.ar/assets/Corte-de-luz-en-Rosario-el-centro-y-varios-barrios-quedaron-sin-suministro-electrico.webp",
-          "fuente": "Rosario la Ciudad",
-          "credito": "Rosario la Ciudad",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-corte-luz-centro-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Couleur / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué zonas y cuánto duró",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Sin luz en pleno microcentro",
-          "texto": "El corte arrancó **cerca de las 12** y pegó fuerte en la **peatonal Córdoba**, además de barrio Martin, República de la Sexta y parte de **zona norte**."
-        },
-        {
-          "etiqueta": "Qué dijo la EPE",
-          "titular": "Volvió, pero sin causa confirmada",
-          "texto": "El servicio regresó en general **entre 30 minutos y una hora**. La EPE mencionó **ensayos** por la nueva estación de Mendoza y Buenos Aires, pero no aclaró si tuvieron que ver."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-google-alerta-inundacion-rosario",
       "cat": "noticias",
       "volanta": "OJO AL AVISO",
@@ -1943,127 +2057,6 @@
           "etiqueta": "El legado",
           "titular": "Oro olímpico y cuatro anillos",
           "texto": "Lideró el **oro en Atenas 2004**, sumó el bronce en Beijing 2008 y **cuatro títulos NBA** con San Antonio. Jugó **104 partidos** con la Selección y su 5 está retirada."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-illya-kuryaki-rosario-lunario",
-      "cat": "noticias-am",
-      "volanta": "RECITAL",
-      "titulo": "Illya Kuryaki vuelve a tocar en Rosario después de 11 años",
-      "resumen": "Dante Spinetta y Emmanuel Horvilleur abren las Noches del Lunario 2027: tocan el sábado 13 de febrero en el Anfiteatro Municipal. Las entradas ya están a la venta.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/zoom/illya-kuryaki-the-valderramas-vuelve-rosario-despues-once-anos-n10298778.html",
-      "fecha": "2026-12-21T13:01:00-03:00",
-      "tanda": "2026-12-21-1412",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Fuiste a verlos hace 11 años? ¿Qué tema no puede faltar?",
-        "datoLocal": "Es el primer show confirmado de Noches del Lunario 2027, el sábado 13 de febrero en el Anfiteatro Municipal. Entradas por EntradaPlay; la nota no informa precios.",
-        "ideaNota": "Preguntar en la Costanera qué banda quieren ver en el próximo Lunario y armar un ranking con los fans."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/63d42a700c40b655444eefa80e7b08b7/adjuntos/203/imagenes/005/867/0005867735/1200x675/smart/illya-kuryaki-la-jornada-cierre-del-cosquin-rock.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital (Cosquín Rock, archivo)",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://es.rollingstone.com/wp-content/uploads/2025/01/VVXNYLY7FRECXMHDVO6CHGKIVY.jpg",
-          "fuente": "Rolling Stone",
-          "credito": "Marcelo Gómez / Archivo LN",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-illya-kuryaki-rosario-lunario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Activedia / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cuándo tocan y dónde sacar entradas",
-      "carrusel": [
-        {
-          "etiqueta": "El show",
-          "titular": "Sábado 13 de febrero, Anfiteatro",
-          "texto": "El dúo de **Dante Spinetta** y **Emmanuel Horvilleur** inaugura la grilla de **Noches del Lunario 2027** en el Anfiteatro Municipal."
-        },
-        {
-          "etiqueta": "Entradas",
-          "titular": "Ya están a la venta",
-          "texto": "Se consiguen por **EntradaPlay**. La nota no detalla precios. Es su regreso a Rosario después de **11 años**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-berizzo-dt-newells",
-      "cat": "deporte",
-      "volanta": "NEWELL'S",
-      "titulo": "Es oficial: el Toto Berizzo toma el mando de Newell's",
-      "resumen": "La Lepra confirmó a Eduardo Berizzo como reemplazo de Kudelka, con contrato por una temporada. Arranca el sábado con la pretemporada y lo presentan en conferencia.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/newells-confirmo-eduardo-berizzo-como-dt-que-comenzara-trabajar-este-sabado-n10298736.html",
-      "fecha": "2026-12-21T11:08:00-03:00",
-      "tanda": "2026-12-21-1212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te ilusiona el Toto Berizzo en el banco leproso?",
-        "datoLocal": "Berizzo es hombre de la casa: salió campeón tres veces con Newell's como jugador, con Bielsa como DT",
-        "ideaNota": "Ir al Coloso el sábado a la primera práctica y hablar con hinchas sobre la llegada del Toto"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/a38ce2849152304e4f43c5cbcad68818/adjuntos/203/imagenes/103/604/0103604240/1200x675/smart/toto-berizzo-newells.png",
-          "fuente": "La Capital",
-          "credito": "Marcelo Bustamante / La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.ellitoral.com/images/2026/12/17/KgndCRj-J_870x580__1.jpg",
-          "fuente": "El Litoral",
-          "credito": "El Litoral",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-berizzo-dt-newells-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jarmoluk / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "video": {
-        "url": "https://x.com/Newells/status/2134997717076021496",
-        "plataforma": "X",
-        "autor": "@Newells",
-        "credito": "Video: @Newells en X",
-        "nota": "Insertado en la nota de La Capital; es el anuncio oficial del club"
-      },
-      "carruselBajada": "Conocé su cuerpo técnico y su recorrido",
-      "carrusel": [
-        {
-          "etiqueta": "El acuerdo",
-          "titular": "Un año de contrato y vuelta al Parque",
-          "texto": "Berizzo, de **57 años**, firma por **una temporada** y llega en lugar de Kudelka. Empieza a trabajar el **sábado** a la mañana con la pretemporada."
-        },
-        {
-          "etiqueta": "Quién es",
-          "titular": "Tricampeón como jugador con Bielsa",
-          "texto": "Ganó el **Apertura 90**, el **90/91** y el **Clausura 92**. Dirigió a Celta, Sevilla, Athletic y las selecciones de **Paraguay y Chile**. Lo acompañan Marcucci, Rambert y Morelli."
         }
       ]
     },
