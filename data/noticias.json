@@ -1,7 +1,490 @@
 {
-  "actualizado": "2026-12-21T16:12:00-03:00",
-  "tanda": "2026-12-21-1612",
+  "actualizado": "2026-12-21T17:21:00-03:00",
+  "tanda": "2026-12-21-1721",
   "items": [
+    {
+      "id": "2026-12-21-pirotecnia-aberturas",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "Fachada de aberturas, fondo de pirotecnia: clausuran un local",
+      "resumen": "Inspectores municipales se hicieron pasar por clientes y descubrieron un depósito clandestino en zona oeste. Se llevaron más de 9.300 artefactos y el comercio quedó clausurado.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/vendian-pirotecnia-camuflada-en-una-fabrica-de-aberturas-de-zona-oeste-y-fueron-descubiertos-20261221-0052.html",
+      "fecha": "2026-12-21T14:45:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿En tu barrio se siguen tirando bombas de estruendo en las fiestas?",
+        "datoLocal": "La venta, la tenencia y el uso de pirotecnia en la vía pública están prohibidos por ordenanza. El Municipio anunció más operativos en la calle antes de fin de año.",
+        "ideaNota": "Hablar con familias de chicos con autismo y con veterinarias del oeste sobre cómo se preparan para los ruidos de Nochebuena."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-pirotecnia-aberturas-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Till_Frers_Photography / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo los descubrieron",
+      "carrusel": [
+        {
+          "etiqueta": "El operativo",
+          "titular": "Una compra simulada destapó todo",
+          "texto": "Hubo **denuncias de vecinos** y avisos en redes. Mientras unos inspectores hacían de clientes, otros entraron por atrás. Secuestraron más de **9.300 artefactos** y **70 cajas** de fuegos."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Multa y destrucción de la mercadería",
+          "texto": "El responsable tendrá que ir al **tribunal de faltas** y todo lo incautado se destruirá. Todavía **no se identificó** al mayorista que abastecía el lugar, contó Diego Herrera, de Control."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-ferrari-deja-central",
+      "cat": "deporte",
+      "volanta": "CENTRAL",
+      "titulo": "Paulo Ferrari deja las inferiores de Central y apunta a River",
+      "resumen": "El Loncho dejará de coordinar la cantera canalla, que terminó el año al tope de la tabla general de AFA. Se sumaría al cuerpo técnico de Ponzio en River, aunque falta la confirmación.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/deportes/sorpresa-en-central-paulo-ferrari-deja-la-coordinacion-de-inferiores-y-suena-en-otro-club-20261221-0030.html",
+      "fecha": "2026-12-21T12:03:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "Hincha de Central: ¿entendés la decisión de Ferrari o te duele?",
+        "datoLocal": "Ferrari es el quinto jugador con más presencias en la Primera canalla, y su salida cayó mal entre los dirigentes. Central deberá buscarle reemplazo en la cantera.",
+        "ideaNota": "Consultar en la puerta del Gigante a los hinchas y repasar qué juveniles subieron a Primera este año."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Pablo D. Flores / CC BY-SA 3.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-ferrari-deja-central-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: derJani / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué deja en Arroyito",
+      "carrusel": [
+        {
+          "etiqueta": "La salida",
+          "titular": "Un referente que se va",
+          "texto": "Coordinaba las **inferiores**, que cerraron el año **primeras** en la general de AFA. También fue ayudante de **Matías Lequi** y ocupó de forma transitoria la dirección deportiva."
+        },
+        {
+          "etiqueta": "El destino",
+          "titular": "River, con Ponzio como DT",
+          "texto": "Según varios medios, **Leonardo Ponzio** lo llamó para su cuerpo técnico de **2027**. El rol **no está confirmado** y tampoco trascendieron los motivos de la salida."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-kudelka-talleres",
+      "cat": "deporte",
+      "volanta": "EX NEWELL'S",
+      "titulo": "Kudelka, a un paso de Talleres: falta cerrar su salida de la Lepra",
+      "resumen": "El técnico negocia su tercer ciclo en el club cordobés, que ya despidió a De Felippe. Lo que lo demora es la desvinculación de Newell's, que le debe varios meses.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/deportes/kudelka-se-acerca-a-talleres-tras-su-salida-de-newells-y-de-felippe-dejo-una-frase-picante-20261221-0025.html",
+      "fecha": "2026-12-21T11:29:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "Leproso, ¿qué balance hacés del paso de Kudelka por el Parque?",
+        "datoLocal": "Newell's tiene que resolver la deuda con el entrenador saliente justo cuando arranca el ciclo de Eduardo Berizzo.",
+        "ideaNota": "Preguntar a hinchas de Newell's qué nota le ponen a Kudelka y qué le piden a Berizzo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-kudelka-talleres-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué traba el pase",
+      "carrusel": [
+        {
+          "etiqueta": "La negociación",
+          "titular": "Mano a mano con Andrés Fassi",
+          "texto": "Kudelka se despidió de Newell's el **16 de diciembre**. Con Talleres ya logró **dos ascensos**. Según La Voz, resta el acuerdo por los **varios meses** que le debe el club rosarino."
+        },
+        {
+          "etiqueta": "El cruce",
+          "titular": "El dardo que dejó De Felippe",
+          "texto": "Sin nombrarlo, el DT saliente dijo que él **no acepta** el llamado de un club que **ya tiene entrenador**. Fassi había admitido **contactos previos** con Kudelka."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-boxeo-parense-de-manos",
+      "cat": "viral",
+      "volanta": "PÁRENSE DE MANOS",
+      "titulo": "La Federación de Box se despega de Párense de Manos",
+      "resumen": "La entidad aclaró que no autorizó ni controló la velada de streamers del viernes y alertó por la salud de quienes suben al ring sin la preparación ni los estudios necesarios.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/educacion/el-duro-comunicado-de-la-federacion-argentina-de-boxeo-sobre-parense-de-manos-ponen-seriamente-en-riesgo-la-salud-de-todos-los-participantes-20261221-0034.html",
+      "fecha": "2026-12-21T12:42:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Show divertido o riesgo innecesario? ¿Qué pensás de estas peleas?",
+        "datoLocal": "La cuarta edición tuvo su duelo rosarino: Emiliano Vecchio le ganó a Brian Sarmiento.",
+        "ideaNota": "Ir a un gimnasio de boxeo de Rosario y preguntar qué estudios y cuánto entrenamiento hacen falta para una primera pelea."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-boxeo-parense-de-manos-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: harutmovsisyan / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué cuestiona la Federación",
+      "carrusel": [
+        {
+          "etiqueta": "El comunicado",
+          "titular": "\"Espectáculos mediáticos\"",
+          "texto": "La Federación dice que **no es boxeo** amateur ni profesional, que **no envió** árbitros, jueces ni fiscales, y que **no se hará cargo** de lo que pase en estos eventos."
+        },
+        {
+          "etiqueta": "Qué pasó en el ring",
+          "titular": "Peleas sin cabezal y un KO relámpago",
+          "texto": "En la velada del **18 de diciembre** se rompió un cabezal y dos boxeadores siguieron sin protección. Andoni noqueó a Shelao en **24 segundos** y la imagen se hizo viral."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-look-messi-boda-tini",
+      "cat": "viral",
+      "volanta": "MESSI",
+      "titulo": "El traje de Messi en la boda de Tini que dio que hablar",
+      "resumen": "El rosarino fue al casamiento con un conjunto satinado color chocolate, camisa y corbata negras. El look llegó hasta el programa de Moria Casán.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/ocio/que-dijo-moria-casan-sobre-el-look-de-lionel-messi-en-la-boda-de-tini-stoessel-y-rodrigo-de-paul-20261221-0021.html",
+      "fecha": "2026-12-21T11:28:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "Del 1 al 10, ¿qué puntaje le ponés al look de Leo?",
+        "datoLocal": "Los rosarinos Lionel Messi y Antonela Roccuzzo estuvieron entre los invitados. Ella eligió un vestido violeta de Claudio Cosano.",
+        "ideaNota": "Mostrarle la foto del traje a la gente en la peatonal Córdoba y pedirle un puntaje."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg/1280px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Bryan Berlin / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        }
+      ],
+      "carruselBajada": "Conocé los detalles del look",
+      "carrusel": [
+        {
+          "etiqueta": "El look",
+          "titular": "Seda satinada color chocolate",
+          "texto": "El diseñador **Claudio Cosano**, invitado a la fiesta, contó en la tele que el traje era de **seda satinada** con matices **borgoña**, combinado con negro."
+        },
+        {
+          "etiqueta": "El detalle",
+          "titular": "Combinó con la mamá de De Paul",
+          "texto": "Según Cosano, el tono coincidió con el de la **madre del novio**. **Antonela** fue de violeta, con escote profundo y un collar de **perlas** de varias vueltas."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-colecta-sangre",
+      "cat": "ahora",
+      "volanta": "ROSARIO",
+      "titulo": "Este martes se puede donar sangre en la sede de Gobierno",
+      "resumen": "En verano bajan los donantes y el Cudaio sale a sostener el abastecimiento. La próxima posta en Rosario es en Santa Fe y Dorrego.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/colectas-de-sangre-en-rosario-nuestros-donantes-se-toman-vacaciones-los-pacientes-no-20261221-0046.html",
+      "fecha": "2026-12-21T14:02:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Donaste sangre alguna vez? Contanos tu experiencia",
+        "datoLocal": "La posta del martes 22 es en Santa Fe y Dorrego. La nota no indica el horario, así que conviene consultarlo en los canales oficiales antes de ir.",
+        "ideaNota": "Acompañar a un donante durante la colecta en la sede de Gobierno y mostrar el paso a paso."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-colecta-sangre-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: rdelarosa0 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué necesitás para donar",
+      "carrusel": [
+        {
+          "etiqueta": "Dónde",
+          "titular": "Postas en Rosario y la provincia",
+          "texto": "Este lunes donaron policías en la **Jefatura** de Ovidio Lagos 5250. El **martes 22** sigue en la **sede de Gobierno**, que volverá a recibir donantes la semana próxima."
+        },
+        {
+          "etiqueta": "Requisitos",
+          "titular": "DNI y más de 16 años",
+          "texto": "Hay que tener **más de 16 años** y llevar el **DNI**. Antes de la extracción se hace una **entrevista** con un control de salud, explicó Andrea Acosta, del Cudaio."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-vandalismo-rural",
+      "cat": "noticias",
+      "volanta": "CAMPO",
+      "titulo": "Entrar a un campo sin permiso ya es delito: las nuevas penas",
+      "resumen": "Se promulgó la ley 27.837, que suma dos artículos al Código Penal. Dañar silobolsas, cultivos o ganado puede costar hasta 10 años de cárcel en los casos más graves.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/-economia-negocios-agro-/el-gobierno-endurecio-las-penas-por-danos-a-la-produccion-agropecuaria-y-penalizo-el-ingreso-a-campos-20261221-0044.html",
+      "fecha": "2026-12-21T08:05:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te parecen justas las nuevas penas para quien entra a un campo ajeno?",
+        "datoLocal": "Alcanza a cualquiera que pase un alambrado o un cartel de prohibición. No hay delito si se entra por una necesidad justificada o para auxiliar a alguien.",
+        "ideaNota": "Consultar a productores del sur santafesino cuántas veces les rompieron silobolsas y si creen que la ley alcanza."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Silo_bolsas_-_Prov_Buenos_Aires_-2008.jpg/1280px-Silo_bolsas_-_Prov_Buenos_Aires_-2008.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Roblespepe / CC BY-SA 3.0",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Ruta_Fort%C3%ADn_Olavarr%C3%ADa_-_Trenque_Lauquen_69_silobolsas.JPG/1280px-Ruta_Fort%C3%ADn_Olavarr%C3%ADa_-_Trenque_Lauquen_69_silobolsas.JPG",
+          "fuente": "Wikimedia Commons",
+          "credito": "RoRo / CC0",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-vandalismo-rural-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: lucasgeorgewendt / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué se castiga y cuánto",
+      "carrusel": [
+        {
+          "etiqueta": "Ingresar",
+          "titular": "De un mes a un año de prisión",
+          "texto": "Pasar sin permiso tiene pena de **1 mes a 1 año**. Sube a **2 años** si frena la producción o pone en peligro a **personas, animales o cultivos**."
+        },
+        {
+          "etiqueta": "Dañar",
+          "titular": "De 2 a 8 años, con multa",
+          "texto": "Romper producción o instalaciones se castiga con **2 a 8 años** y multa de **3 a 12 veces** el daño. El máximo es de **10 años** si actúan tres o más, o si hay violencia."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-belgrano-cargas-ofertas",
+      "cat": "noticias",
+      "volanta": "TRENES",
+      "titulo": "Belgrano Cargas: una firma con sede en Rosario va por las vías",
+      "resumen": "Cuatro grupos se presentaron para manejar por 50 años unos 7.594 km de vías en 16 provincias. Pose SA compite, entre otros, con una empresa ligada a Manzano y Vila.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/-economia-negocios-agro-/la-licitacion-del-ferrocarril-belgrano-tuvo-cuatro-oferentes-uno-de-ellos-manzano-20261221-0028.html",
+      "fecha": "2026-12-21T11:37:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Privatizar los trenes de carga va a mejorar el servicio?",
+        "datoLocal": "Pose SA tiene su sede central en Rosario. Las grandes cerealeras, con fuerte presencia en la región, no se presentaron.",
+        "ideaNota": "Entrevistar a Pose SA y a la Bolsa de Comercio sobre qué cambiaría para los puertos del Gran Rosario."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Belgrano_cargas_tren_delviso.jpg/1280px-Belgrano_cargas_tren_delviso.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Jose Carrizo / CC BY 2.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-belgrano-cargas-ofertas-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: fancycrave1 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé quiénes se presentaron",
+      "carrusel": [
+        {
+          "etiqueta": "Los oferentes",
+          "titular": "Cuatro grupos en carrera",
+          "texto": "Son **Pose SA**, **Andina Electricidad** (vinculada a Manzano y Vila), la mendocina **CEOSA** y **TBSA**, con proyectos en Añelo. Las ofertas todavía deben evaluarse."
+        },
+        {
+          "etiqueta": "Las reglas",
+          "titular": "El Estado conserva las vías",
+          "texto": "La concesión dura **50 años** y abarca las líneas **Belgrano, San Martín y Urquiza**. Quien gane mantiene la red y deja pasar a otros operadores a cambio de un **peaje**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-swap-china-riesgo-pais",
+      "cat": "noticias",
+      "volanta": "ECONOMÍA",
+      "titulo": "El Central usó US$1.788 millones del swap con China",
+      "resumen": "La plata apunta a cubrir los vencimientos de deuda de enero. Tras el anuncio, el riesgo país bajó de 805 a 793 puntos durante la jornada.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/-economia-negocios-agro-/el-gobierno-de-milei-activo-el-swap-con-china-y-el-riesgo-pais-vuelve-a-bajar-20261221-0039.html",
+      "fecha": "2026-12-21T12:30:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Seguís el dólar todos los días o ya no le prestás atención?",
+        "datoLocal": "Al mediodía de este lunes el dólar se vendía a $1.655 en el Banco Nación y a $1.690 en el mercado blue.",
+        "ideaNota": "Explicar en un minuto qué es un swap y preguntar en la peatonal quién sabe cómo funciona."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-swap-china-riesgo-pais-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: PublicDomainPictures / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números del día",
+      "carrusel": [
+        {
+          "etiqueta": "La operación",
+          "titular": "Yuanes para pagar deuda",
+          "texto": "El Banco Central ejecutó **12.000 millones de yuanes**. Del tramo activado quedan **US$3.428 millones** disponibles. Caputo prevé sumar otros **US$1.800 millones** en junio."
+        },
+        {
+          "etiqueta": "El mercado",
+          "titular": "El riesgo país, abajo de 800",
+          "texto": "El índice tocó **788 puntos** y luego marcó **793**. El Merval arrancó con una suba de **2,2%** y el dólar abrió sin cambios. Son datos **parciales**, previos al cierre."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-puente-santa-fe-santo-tome",
+      "cat": "noticias",
+      "volanta": "SANTA FE",
+      "titulo": "El nuevo puente a Santo Tomé ya tiene fecha: 20 de marzo",
+      "resumen": "Pullaro ratificó cuándo se habilitará el cruce sobre el río Salado. La obra está hecha en un 80% y falta terminar la parte superior y los accesos.",
+      "fuente": "Aire de Santa Fe",
+      "url": "https://www.airedesantafe.com.ar/santa-fe/nuevo-puente-santa-fe-santo-tome-el-gobernador-maximiliano-pullaro-ratifico-la-fecha-exacta-inauguracion-n680847",
+      "fecha": "2026-12-21T09:53:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cruzás seguido entre Santa Fe y Santo Tomé? ¿Cuánto tardás?",
+        "datoLocal": "Le va a sacar tránsito al viejo Puente Carretero, un paso habitual para quienes se mueven entre la capital provincial y Santo Tomé.",
+        "ideaNota": "Hacer el cruce actual en hora pico y medir cuánto se demora antes de que abra el puente nuevo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-puente-santa-fe-santo-tome-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: hpgruesen / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué falta para abrirlo",
+      "carrusel": [
+        {
+          "etiqueta": "La obra",
+          "titular": "Lo más difícil ya pasó",
+          "texto": "El avance llega al **80%**, según Pablo Seghezzo, de Vialidad Provincial. El trabajo **sobre el río Salado** está terminado y en **enero** se unirían las dos cabeceras."
+        },
+        {
+          "etiqueta": "Lo que falta",
+          "titular": "Accesos, veredas y semáforos",
+          "texto": "Restan la **estructura superior**, los **accesos** y obras urbanas en Santo Tomé. La Provincia tomó a su cargo un proyecto que originalmente era de la **Nación**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-conicet-glioblastoma",
+      "cat": "noticias",
+      "volanta": "CIENCIA",
+      "titulo": "Un remedio digestivo debilitó en laboratorio un tumor cerebral",
+      "resumen": "Un equipo del Conicet y la UBA probó en células un fármaco que ya se usa en Europa y Asia. Es un avance inicial: todavía no se ensayó en pacientes.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/investigadores-argentinos-descubrieron-que-un-medicamento-digestivo-debilita-celulas-de-un-agresivo-tumor-cerebral-20261221-0032.html",
+      "fecha": "2026-12-21T12:28:00-03:00",
+      "tanda": "2026-12-21-1721",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Conocías el trabajo de los científicos argentinos contra el cáncer?",
+        "datoLocal": "Es una investigación de laboratorio, no un tratamiento disponible. Nadie debería tomar el fármaco ni cambiar su medicación por esta noticia.",
+        "ideaNota": "Hablar con investigadores del Conicet Rosario que trabajan en cáncer y mostrar su laboratorio."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-conicet-glioblastoma-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Kost9n4 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué lograron y qué falta",
+      "carrusel": [
+        {
+          "etiqueta": "El hallazgo",
+          "titular": "Atacó el tumor sin dañar células sanas",
+          "texto": "La droga, llamada **4MU**, le quitó energía a células de **glioblastoma** y potenció la quimioterapia habitual. En cultivos no afectó a **células sanas** de ratón."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Falta probarlo en animales",
+          "texto": "Los próximos pasos son los **modelos animales** y las **biopsias** de pacientes. Resta resolver cómo llegar al **cerebro** en dosis suficientes. Salió en Scientific Reports."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-coto-ventas-online",
       "cat": "ahora",
@@ -1359,71 +1842,6 @@
       ]
     },
     {
-      "id": "2026-12-20-homicidios-santa-fe-minimo",
-      "cat": "noticias",
-      "volanta": "SEGURIDAD",
-      "titulo": "Santa Fe suma 166 homicidios en 2026, la cifra más baja desde 2014",
-      "resumen": "Según el Ministerio Público de la Acusación, entre enero y el 14 de diciembre hubo 166 crímenes en la provincia. En Rosario, ya se identifica a los autores en 2 de cada 3 casos.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/santa-fe-registra-su-menor-cantidad-de-homicidios-desde-2014-y-en-rosario-se-incremento-la-identificacion-de-autores-20261220-0019.html",
-      "fecha": "2026-12-20T16:52:00-03:00",
-      "tanda": "2026-12-21-0712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Sentís que tu barrio está más tranquilo que hace tres años?",
-        "datoLocal": "En Rosario la identificación formal de autores de homicidios subió del 38% en 2023 al 67% en 2026",
-        "ideaNota": "Recorrer un barrio que fue zona caliente en 2023 y preguntar a los vecinos si notan el cambio"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1795973575446/sites/rosario3/img/2026/11/29/justicia_penal.jpg_1797588605.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/d9ea35de749e72f6de9f81d29dae4d1a/adjuntos/268/imagenes/003/954/0003954902/1200x675/smart/homicidio-santo-tome-primero-mayo-frutos-1.jpg",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Aire de Santa Fe",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-20-homicidios-santa-fe-minimo-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: qimono / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797803187524/sites/rosario3/img/2026/12/04/delincuencia-juvenil.jpg_928314581.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá los números del año",
-      "carrusel": [
-        {
-          "etiqueta": "Los números",
-          "titular": "Menos de la mitad que en 2023",
-          "texto": "Del 1 de enero al 14 de diciembre hubo **166 homicidios** en toda la provincia: **58% menos** que los 399 de 2023 y **21% menos** que los 211 de 2025."
-        },
-        {
-          "etiqueta": "En Rosario",
-          "titular": "Dos de cada tres casos, con autor",
-          "texto": "La identificación formal de autores pasó del **38%** en 2023 al **67%** este año. La fiscal general **María Cecilia Vranicich** lo atribuye a las unidades especiales contra la violencia (UVAL)."
-        }
-      ]
-    },
-    {
       "id": "2026-12-20-messi-miami-planes",
       "cat": "deporte",
       "volanta": "MESSI",
@@ -1809,78 +2227,6 @@
           "etiqueta": "Los momentos",
           "titular": "La 10 de Diego y el llanto del Titán",
           "texto": "Tevez hizo **dos goles** y pidió una camiseta de Boca con el **10 de 1981** en homenaje a Maradona. **Palermo** entró de la mano de un nene, lloró con la ovación y también convirtió."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-fito-paez-deja-escenarios-2027",
-      "cat": "noticias-am",
-      "volanta": "FITO PÁEZ",
-      "titulo": "Fito Páez se baja de los escenarios en 2027 para estudiar música",
-      "resumen": "Lo contó en pleno show en el Anfiteatro de Rosario: el año que viene se dedica a formarse para componer y dirigir para orquestas. Igual mantiene tres conciertos en abril y promete volver fuerte en 2028.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/zoom/fito-paez-anuncio-que-2027-dejara-los-escenarios-estudiar-musica-n10298642.html",
-      "fecha": "2026-12-20T17:16:00-03:00",
-      "tanda": "2026-12-20-1912",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué canción de Fito querés que toque antes de su año sabático?",
-        "datoLocal": "El anuncio fue en el Anfiteatro Humberto de Nito del Parque Urquiza, en la primera de tres fechas de La rueda mágica: quedan la de este domingo y la del martes 22.",
-        "ideaNota": "Ir a la puerta del Anfiteatro antes del show y preguntarle a los fans qué les genera que Fito se tome 2027 para estudiar."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/9173170f87b89330e71350bd191ef444/adjuntos/203/imagenes/103/603/0103603288/1200x675/smart/fito.jpg",
-          "fuente": "La Capital",
-          "credito": "Foto: @maximilianoconforti / La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/P4DTMT7UVZC7TC2VK754WUI3DA.jpg?auth=73f6e3f34d1574467a4e6307635fd447a5713454f2b5a998de640dd166cd8f4a&smart=true&width=1200&height=630&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/QLDKE7SQ4JECFE6XDNMDFPW4XA.jpg?auth=b3bff73a8c5c24c87a13948e514931cfda9e75ccfe0ed3b8779e8c58f4a2ad67&smart=true&width=1200&height=800&quality=85",
-          "fuente": "Infobae",
-          "credito": "Fito Páez en una masterclass en Berklee / Infobae",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-20/2026-12-20-fito-paez-deja-escenarios-2027-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: takazart / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "video": {
-        "url": "https://www.instagram.com/reel/DhJyEeMNmtD/",
-        "plataforma": "Instagram",
-        "autor": "Comunidad AsfaltoAllpress",
-        "credito": "Video: Comunidad AsfaltoAllpress en Instagram",
-        "nota": "Insertado en la nota de La Capital; chequear que no tenga zócalos antes de usarlo"
-      },
-      "carruselBajada": "Enterate qué planea y cuándo vuelve",
-      "carrusel": [
-        {
-          "etiqueta": "El anuncio",
-          "titular": "Un 2027 lejos del show en vivo",
-          "texto": "Fito lo dijo arriba del escenario del **Anfiteatro de Rosario**, en la primera de **tres fechas** de La rueda mágica: el año próximo lo dedica a **estudiar música**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Orquestas, abril y un 2028 a pleno",
-          "texto": "Quiere aprender a **componer para orquesta**. Igual sostiene **tres conciertos en abril de 2027** y avisó que en **2028** vuelve con todo. En Rosario le quedan hoy y el martes 22."
         }
       ]
     }
