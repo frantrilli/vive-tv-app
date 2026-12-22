@@ -1,7 +1,601 @@
 {
-  "actualizado": "2026-12-22T06:26:00-03:00",
-  "tanda": "2026-12-22-0626",
+  "actualizado": "2026-12-22T07:23:00-03:00",
+  "tanda": "2026-12-22-0723",
   "items": [
+    {
+      "id": "2026-12-22-choque-moto-combi-francia",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "Choque en avenida Francia: dos jóvenes de 25 y 26, graves",
+      "resumen": "Iban en moto y chocaron con una combi en Francia y 24 de Septiembre. Los dos sufrieron traumatismo de cráneo y corren riesgo de vida.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/sociedad/dos-jovenes-en-grave-estado-tras-un-choque-entre-una-moto-y-una-combi-en-rosario_623856",
+      "fecha": "2026-12-22T06:58:00-03:00",
+      "tanda": "2026-12-22-0723",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué le falta a esa esquina para ser más segura?",
+        "datoLocal": "Fue en la zona sur, en avenida Francia y 24 de Septiembre, el lunes cerca de las 20:50.",
+        "ideaNota": "Ir a la esquina y preguntarles a los vecinos si hay choques seguido y qué piden."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/c2737a94-80df-44c1-a265-331cc7dc01c6.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-choque-moto-combi-francia-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: StockSnap / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué se sabe del choque",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Una Honda 150 y una combi Hyundai",
+          "texto": "Fue el lunes a las **20:50**. El conductor de la moto, de **26 años**, está en el **Heca**; su acompañante, de 25, fue llevado al Hospital Provincial."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "El chofer de la combi quedó aprehendido",
+          "texto": "Tiene **60 años** y la causa se investiga como **lesiones graves**. Todavía **no está claro** cómo se produjo el choque."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-bar-al-paso-concejo",
+      "cat": "noticias",
+      "volanta": "CONCEJO",
+      "titulo": "Café al paso en cualquier local: el proyecto que llegó al Concejo",
+      "resumen": "La idea es habilitar barras de hasta 10 m² dentro o en la vidriera de otros comercios, solo para llevar. Todavía falta que se trate.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/concejo-buscan-habilitar-puntos-venta-cafe-locales-otros-rubros-n10298794.html",
+      "fecha": "2026-12-22T06:30:00-03:00",
+      "tanda": "2026-12-22-0723",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Comprarías un café en una librería o en una tienda de ropa?",
+        "datoLocal": "Si se aprueba, un comercio rosarino ya habilitado podría sumar una barra propia o cederle el espacio a un tercero.",
+        "ideaNota": "Preguntarles a comerciantes del centro si sumarían una barra de café y qué opinan los bares."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/9df85b9d3a5f1a0646f55c680f860973/adjuntos/203/imagenes/103/605/0103605726/1200x675/smart/image-2026-12-21t190310727.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-bar-al-paso-concejo-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: bbom100892 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué se podría vender",
+      "carrusel": [
+        {
+          "etiqueta": "La propuesta",
+          "titular": "Se llamaría “bar al paso”",
+          "texto": "El proyecto es de la concejala **Carolina Labayru**. Permite café, té, panificados y helado soft en hasta **10 m²**, **sin alcohol** ni elaboración en el lugar."
+        },
+        {
+          "etiqueta": "Las condiciones",
+          "titular": "Sin mesas, sillas ni baño para clientes",
+          "texto": "Sería **solo para llevar** y con equipos **eléctricos**. Hace falta bacha con agua potable y cadena de frío. Si lo explota un tercero, **responden los dos** ante la Muni."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-veredicto-maradona-hoy",
+      "cat": "ahora",
+      "volanta": "HOY",
+      "titulo": "Caso Maradona: hoy al mediodía se conoce el veredicto",
+      "resumen": "A las 12, un tribunal de San Isidro define si hay culpables por la muerte de Diego. La fiscalía pidió de 8 a 12 años para los tres más comprometidos.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/sociedad/expectativas-altas-en-el-juicio-por-la-muerte-de-maradona-aseguran-fiscales_623849",
+      "fecha": "2026-12-22T06:00:00-03:00",
+      "tanda": "2026-12-22-0723",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué esperás del fallo por la muerte de Diego?",
+        "datoLocal": "La lectura está prevista para las 12 y se puede seguir en vivo por el canal de YouTube de la Suprema Corte bonaerense.",
+        "ideaNota": "Salir a la calle a la hora del fallo y registrar la reacción de los rosarinos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://static.eldiario.es/clip/d6c50c3b-fac9-4367-9290-3f342d2f0221_16-9-discover-aspect-ratio_default_0.jpg",
+          "fuente": "elDiarioAR",
+          "credito": "elDiarioAR",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.ellitoral.com/images/2026/12/20/Rq-hZEfhJ_870x580__1.jpg",
+          "fuente": "El Litoral",
+          "credito": "Foto: Reuters",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.ellitoral.com/images/2026/12/20/seioC1KIF_870x580__1.jpg",
+          "fuente": "El Litoral",
+          "credito": "Foto: Reuters",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-veredicto-maradona-hoy-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: succo / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé quiénes son los acusados",
+      "carrusel": [
+        {
+          "etiqueta": "Los acusados",
+          "titular": "Seis profesionales de la salud",
+          "texto": "Son **Leopoldo Luque**, **Agustina Cosachov**, **Nancy Forlini**, el psicólogo Carlos Díaz, Mariano Perroni y Ricardo Almirón. Pedro Di Spagna ya fue **absuelto**."
+        },
+        {
+          "etiqueta": "Las penas",
+          "titular": "Qué pidió la fiscalía",
+          "texto": "De **8 a 12 años** para Luque, Cosachov y Forlini, por homicidio con **dolo eventual**. Son pedidos, no condenas: la decisión es del **Tribunal N°7**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-tormenta-santa-fe-capital",
+      "cat": "alerta",
+      "volanta": "TEMPORAL",
+      "titulo": "Santa Fe: techos volados, árboles caídos y 54 mm de lluvia",
+      "resumen": "La tormenta pegó en la capital provincial el lunes a la noche. Hubo ramas y cables cortados, y sectores que quedaron sin luz.",
+      "fuente": "Uno Santa Fe",
+      "url": "https://www.unosantafe.com.ar/santa-fe/la-tormenta-golpeo-santa-fe-volaron-techos-cayeron-arboles-y-hay-barrios-luz-n10298898.html",
+      "fecha": "2026-12-22T06:57:00-03:00",
+      "tanda": "2026-12-22-0723",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tenés familia en Santa Fe? Contanos cómo la pasaron",
+        "datoLocal": "Si viajás hoy a la capital provincial, el municipio pidió circular con precaución por ramas y cables caídos.",
+        "ideaNota": "Hablar con rosarinos que viven o estudian en Santa Fe y pedirles videos de la noche."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/dc3ba4cbba048651813e666e71068398/adjuntos/204/imagenes/103/606/0103606215/voladura-techo-rivadavia-eva-peron-tormenta.jpg",
+          "fuente": "Uno Santa Fe",
+          "credito": "Gentileza / Uno Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.unosantafe.com.ar/p/3d8f02bc8a471b9db9c0cb88ecad9e25/adjuntos/204/imagenes/103/606/0103606178/fonavi-san-jeronimo.jpg?2026-12-22-06-52-19",
+          "fuente": "Uno Santa Fe",
+          "credito": "Gentileza / Uno Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.unosantafe.com.ar/p/a5456332a9424dee622f0af08f8bad26/adjuntos/204/imagenes/103/606/0103606199/trabajo-cuadrillas-municiaples-lluvia.jpg?2026-12-22-06-52-51",
+          "fuente": "Uno Santa Fe",
+          "credito": "Gentileza / Uno Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-tormenta-santa-fe-capital-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Jan-Mallander / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números de la tormenta",
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "Lo peor llegó a las 21",
+          "texto": "La estación del CIC Zuviría midió **54,75 mm** hasta las 6:30 y una ráfaga de **58,6 km/h**. Otros medios locales hablaron de vientos de **hasta 82 km/h**."
+        },
+        {
+          "etiqueta": "Los daños",
+          "titular": "52 reclamos en pocas horas",
+          "texto": "Fueron por **árboles, cables y anegamientos**, hasta las 22. En **Rivadavia y Eva Perón** se desprendió un techo. La nota no menciona heridos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-escrituras-arroyo-seco",
+      "cat": "noticias",
+      "volanta": "ARROYO SECO",
+      "titulo": "Doce familias de Arroyo Seco ya tienen la escritura de su casa",
+      "resumen": "Son vecinos del barrio Asunción. La firma fue en el complejo Los Tiburones y también se rubricó un boleto de compraventa.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-region/arroyo-seco-se-firmaron-las-escrituras-12-nuevas-viviendas-familias-del-barrio-asuncion-n10298810.html",
+      "fecha": "2026-12-22T07:00:00-03:00",
+      "tanda": "2026-12-22-0723",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cuánto esperaste o esperás para tener tu escritura?",
+        "datoLocal": "Es en Arroyo Seco, al sur de Rosario: las 12 familias pasan a ser dueñas de manera oficial.",
+        "ideaNota": "Visitar a una de las familias en su primera Navidad con la escritura en la mano."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/0f4344199104f9c4ed4ef2e66710c881/adjuntos/203/imagenes/103/605/0103605104/1200x675/smart/arroyo-seco-escrituras-3.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/7095f534eb3e2ec4da268af1c32203a5/adjuntos/203/imagenes/103/605/0103605105/642x0/smart/arroyo-seco-escrituras-2.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/c04d7b3ed213728e526fa73ca2e16a70/adjuntos/203/imagenes/103/605/0103605106/642x0/smart/arroyo-seco-escrituras-4.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-escrituras-arroyo-seco-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: mastersenaiper / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé cómo fue la firma",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "El último paso de un largo trámite",
+          "texto": "Se firmaron **12 escrituras** y **un boleto de compraventa** del **barrio Asunción**, con autoridades municipales y provinciales."
+        },
+        {
+          "etiqueta": "Además",
+          "titular": "80 vecinos terminaron un curso",
+          "texto": "La ciudad también cerró un curso **gratuito** de **promotores gerontológicos**, con **80 participantes** certificados."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-balaceras-fin-de-semana",
+      "cat": "noticias",
+      "volanta": "INSEGURIDAD",
+      "titulo": "Cerca de diez balaceras en un fin de semana en Rosario y la zona",
+      "resumen": "Hubo ataques a casas, comercios y un auto en Rosario, Funes y Villa Gobernador Gálvez. Dos chicos de 16 y 18 años terminaron heridos.",
+      "fuente": "Versión Rosario",
+      "url": "https://www.versionrosario.com.ar/casi-10-balaceras-se-registraron-durante-el-fin-de-semana/",
+      "fecha": "2026-12-21T15:20:00-03:00",
+      "tanda": "2026-12-22-0723",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo está la seguridad en tu barrio? Contanos",
+        "datoLocal": "Entre los puntos atacados figuran Cagancha al 3500, Barra al 3000 y Felipe Moré al 4100.",
+        "ideaNota": "Armar un mapa con los ataques del fin de semana y hablar con los vecinos de cada cuadra."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/11/Movil-policia-crimen-robo-1024x576.jpg",
+          "fuente": "Versión Rosario",
+          "credito": "Versión Rosario",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2025/09/patrullero.webp",
+          "fuente": "El Ciudadano",
+          "credito": "El Ciudadano",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-balaceras-fin-de-semana-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: diegoparra / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá dónde fueron los ataques",
+      "carrusel": [
+        {
+          "etiqueta": "Los ataques",
+          "titular": "Catorce tiros contra una sola casa",
+          "texto": "Pasó en **Cagancha al 3500**. En **Barra al 3000** dispararon **ocho veces** contra una agencia de autos, y en Funes balearon una camioneta estacionada."
+        },
+        {
+          "etiqueta": "Los heridos",
+          "titular": "Dos baleados en una pierna",
+          "texto": "Uno tiene **16 años** y fue atacado en **Villa Gobernador Gálvez**: por ese caso hay dos adolescentes detenidos. El otro, de **18**, fue herido en Manantiales al 3700."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-premios-asociacion-rosarina",
+      "cat": "deporte",
+      "volanta": "ROSARINA",
+      "titulo": "Los campeones del fútbol local cerraron juntos el año",
+      "resumen": "Jugadores y técnicos de los equipos que ganaron en 2026 en la Asociación Rosarina se encontraron en el diario La Capital.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/asociacion-rosarina-los-mejores-del-futbol-local-cerraron-el-ano-la-capital-n10298883.html",
+      "fecha": "2026-12-22T06:10:00-03:00",
+      "tanda": "2026-12-22-0723",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿De qué club de barrio sos? Etiquetalo",
+        "datoLocal": "Estuvieron clubes de la ciudad como Pablo VI, Banco, Arijón, Defensores Unidos y Provincial, además de Central.",
+        "ideaNota": "Recorrer los clubes ascendidos y contar qué cambió en el barrio con el título."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/97fbcdd3fd95068e7cf9f1c973100d8a/adjuntos/203/imagenes/103/605/0103605793/1200x675/smart/image-2026-12-21t200522319.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/957fb9b5e660897001f523a36cf1d2a4/adjuntos/203/imagenes/103/605/0103605796/642x0/smart/image-2026-12-21t200833231.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/c74e3624db8fe3ef39f2dd5e7199c2b3/adjuntos/203/imagenes/103/605/0103605813/642x0/smart/image-2026-12-21t201014880.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/3bb90d6ce89c0d36989f9ad3ecb8791f/adjuntos/203/imagenes/103/605/0103605797/642x0/smart/image-2026-12-21t200924161.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-premios-asociacion-rosarina-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: planet_fox / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé a todos los ganadores",
+      "carrusel": [
+        {
+          "etiqueta": "Primera A",
+          "titular": "Central, campeón del año",
+          "texto": "**Pablo VI** se quedó con el torneo Ivancich y **Banco** ganó la zona Permanencia. **Rosario Central** fue el mejor de la temporada."
+        },
+        {
+          "etiqueta": "Primera B y C",
+          "titular": "Los otros que festejaron",
+          "texto": "**Club del Gran Rosario** ganó la B, **Defensores Unidos** ascendió y Arijón ganó la Permanencia. En la C, el campeón fue **Provincial B**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-suar-ausencia-mirtha",
+      "cat": "noticias-am",
+      "volanta": "ESPECTÁCULOS",
+      "titulo": "Suar explicó por qué faltó a la despedida de Mirtha",
+      "resumen": "El director de programación de eltrece dijo que tenía un viaje de trabajo a Miami ya armado y negó estar peleado con la familia Legrand.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/teleshow/2026/12/22/adrian-suar-hablo-de-la-polemica-por-su-ausencia-en-la-despedida-de-mirtha-legrand-y-si-eltrece-celebrara-los-100-de-la-diva/",
+      "fecha": "2026-12-21T22:03:00-03:00",
+      "tanda": "2026-12-22-0723",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Le creés a Suar o tendría que haber estado?",
+        "datoLocal": "Mirtha cumple 100 años el 23 de febrero de 2027, y Suar propone que la celebren todos los canales juntos.",
+        "ideaNota": "Preguntar en la peatonal cuál fue la mesa de Mirtha que más recuerdan los rosarinos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/adrian-suar-explico-por-que-no-estuvo-en-el-OP4ZNEPQ7BD4BFZ7FLZ6FJGXJI.jpg?auth=1d86c36dbf1510f782294f94ab7c1783f7c2b9f09137ec694afc13698e0d278b&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "La Nación",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/IOQ5EIZHZBE55DDGAUQKJOGB7I.png?auth=0dea54896a44b080409f3ffd9a4e235053feecc0f2b55c109af93fc2a920b456&smart=true&width=350&height=263&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg/1280px-Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Ministerio de Cultura de la Nación / CC BY-SA 2.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-suar-ausencia-mirtha-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: This_is_Engineering / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué dijo el productor",
+      "carrusel": [
+        {
+          "etiqueta": "Su versión",
+          "titular": "La fecha se definió tarde",
+          "texto": "Contó en **LAM** que el canal tardó en saber cuándo volvía Mirtha y que él ya tenía una **reunión en Miami** por una posible ficción. Dijo que **lamentó** no estar."
+        },
+        {
+          "etiqueta": "Lo que viene",
+          "titular": "Los 100 años de la diva",
+          "texto": "Será el **23 de febrero**. A Suar le gustaría festejarlo en eltrece, pero aclaró que **decide la familia**. Con Nacho Viale, aseguró, la relación es **muy buena**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-dibu-silbado-villa",
+      "cat": "deporte",
+      "volanta": "PREMIER",
+      "titulo": "Noche amarga del Dibu: silbidos de su ex y otra derrota",
+      "resumen": "Chelsea perdió 2-0 como local con Aston Villa y los hinchas visitantes insultaron a Emiliano Martínez cada vez que tocó la pelota.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/22/la-fuerte-cancion-que-le-dedicaron-los-fanaticos-del-aston-villa-a-dibu-martinez-y-el-duro-puntaje-que-recibio-en-la-caida-del-chelsea/",
+      "fecha": "2026-12-21T21:31:00-03:00",
+      "tanda": "2026-12-22-0723",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Fue injusto el trato de los hinchas del Villa con el Dibu?",
+        "datoLocal": "El arquero de la Selección suma 24 goles recibidos en 12 partidos con Chelsea.",
+        "ideaNota": "Consultar a arqueros de Newell’s y Central sobre cómo se juega con toda una tribuna en contra."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/TOT6U5P6HBBULGFT4TCC3LQ54E.JPG?auth=59b077e3296ea575e12807592748e342084741173c980f5a5546c305c2f2f7d5&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "REUTERS / Andrew Couldridge",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://fotos.perfil.com/2026/12/21/trim/1140/641/dibu-martinez-2379129.png",
+          "fuente": "442 / Perfil",
+          "credito": "Getty Images",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-dibu-silbado-villa-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: phillipkofler / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá por qué lo silbaron",
+      "carrusel": [
+        {
+          "etiqueta": "El enojo",
+          "titular": "La frase que no le perdonan",
+          "texto": "En un video había comparado a **Birmingham** con un **cementerio**. La hinchada visitante le respondió con **cantos sobre su dinero** en Stamford Bridge."
+        },
+        {
+          "etiqueta": "Los números",
+          "titular": "Un 2 en la prensa inglesa",
+          "texto": "Ese puntaje le puso **The Sun**. Alysson hizo **los dos goles** y Chelsea quedó con **23 puntos**, a cuatro de la zona de copas."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-colombiano-moto-la-plata",
+      "cat": "viral",
+      "volanta": "VIRAL",
+      "titulo": "Cruzó cinco países en moto y se la robaron en La Plata",
+      "resumen": "David Saavedra salió de Colombia hace tres meses con destino a Ushuaia. Ofrece una recompensa a quien ayude a encontrar la moto.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/seguridad/viajo-tres-meses-desde-colombia-en-moto-sonaba-con-llegar-a-ushuaia-y-un-robo-en-la-plata-freno-su-nid21122026/",
+      "fecha": "2026-12-21T17:51:00-03:00",
+      "tanda": "2026-12-22-0723",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te robaron la moto alguna vez? ¿La recuperaste?",
+        "datoLocal": "La moto es una Honda XRE 300 con patente extranjera ZKD-16F: si la ves publicada o en la calle, avisá a la policía.",
+        "ideaNota": "Buscar a motoviajeros rosarinos y pedirles consejos para cuidar la moto en la ruta."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/viajo-tres-meses-desde-colombia-en-moto-sonaba-EC6USXD4MJBF3CLSZW6I3QYJ74.jpg?auth=f3b9629998c2a3b08d65a2d9cfe0d7868764d01922da05c8fc6fca551ba2db55&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Instagram @davidsaavedra.m / La Nación",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-colombiano-moto-la-plata-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: NanduVasudevan / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo fue el robo",
+      "carrusel": [
+        {
+          "etiqueta": "El robo",
+          "titular": "Tardaron unos 30 segundos",
+          "texto": "La había dejado en una **estación de servicio** de diagonal 74. Las cámaras grabaron a **una pareja** en otra moto que violó la seguridad y se la llevó **hacia Los Hornos**."
+        },
+        {
+          "etiqueta": "La búsqueda",
+          "titular": "El viaje quedó frenado",
+          "texto": "Saavedra, de **34 años**, hizo la denuncia y entregó el video a la fiscalía, pero **no tuvo novedades**. La difunde en su Instagram, **@davidsaavedra.m**."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-temporal-region-el-trebol",
       "cat": "alerta",
@@ -27,6 +621,14 @@
           "credito": "Foto: Hans / Pixabay",
           "licencia": "libre",
           "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797898065430/sites/rosario3/img/2026/12/21/tormenta.jpg_1825222445.jpg",
+          "fuente": "Rosario3",
+          "credito": "Captura El Tres / Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
         }
       ],
       "carruselBajada": "Mirá qué pasó en cada localidad",
@@ -41,7 +643,14 @@
           "titular": "Más tormentas hasta el miércoles",
           "texto": "Se esperan de **40 a 70 mm** y ráfagas de hasta **90 km/h**, con mejoras de a ratos. Protección Civil pide **no tapar las bocas de tormenta** y asegurar objetos sueltos."
         }
-      ]
+      ],
+      "video": {
+        "url": "https://x.com/TornadosARG/status/2135146513508827545",
+        "plataforma": "X",
+        "autor": "@TornadosARG",
+        "credito": "Video: @TornadosARG en X",
+        "nota": "Insertado en la nota de Rosario3. Revisar en el posteo quién lo grabó antes de usarlo."
+      }
     },
     {
       "id": "2026-12-22-balacera-los-menores",
@@ -68,6 +677,22 @@
           "credito": "Foto: Military_Material / Pixabay",
           "licencia": "libre",
           "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1793543400506/sites/rosario3/img/2026/11/01/policia.jpg_1825222445.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2025/09/patrullero.webp",
+          "fuente": "El Ciudadano",
+          "credito": "El Ciudadano",
+          "licencia": "medio",
+          "relacion": "archivo"
         }
       ],
       "carruselBajada": "Enterate de qué se investiga",
@@ -109,6 +734,22 @@
           "credito": "Foto: Didgeman / Pixabay",
           "licencia": "libre",
           "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/CATTRosario.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/SBCYWZLGKBDIZFDKM6A7JORR4M.jpeg?auth=dce7e4f11728c83907d8f6f64d759ac3aaf2a66ff9301488991f527a3091289a&smart=true&width=350&height=263&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
         }
       ],
       "carruselBajada": "Conocé qué cambia y quién se opone",
@@ -191,6 +832,22 @@
           "credito": "Foto: sergeitokmakov / Pixabay",
           "licencia": "libre",
           "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/57GHLLZHYZATJM7BFIWZ55UNFQ.png?auth=0eeb66822df0779b6d5d79d3f02c981cdda9d1eaeb2cf344a5d561c5a1a59619&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/EKZ6CEWVFVBHRDVRTCH25AYTFU.jpeg?auth=dc5df10f1183f560105c54ac621ec48681331b45470f9de56c8d9f6d646c1059&smart=true&width=350&height=262&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
         }
       ],
       "carruselBajada": "Enterate de qué contó el juez",
@@ -232,6 +889,14 @@
           "credito": "Foto: suju-foto / Pixabay",
           "licencia": "libre",
           "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/b10d03e2-21c7-4a1a-85b0-7bef86e8687e.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
         }
       ],
       "carruselBajada": "Conocé cómo fue la visita",
@@ -281,6 +946,14 @@
           "credito": "Todo Noticias / CC BY 3.0",
           "licencia": "libre",
           "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/IRTB2KNU4NB2PAGDZTCSTCQHQA.jpg?auth=39522f8f2208d7e10d4470ad0954ad7087a1870c57dc9524f70687f37d325d95&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "Foto: Jaime Olivos / Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
         }
       ],
       "carruselBajada": "Mirá quiénes ganaron en cada deporte",
@@ -330,6 +1003,14 @@
           "credito": "Foto: Skratos1983 / Pixabay",
           "licencia": "libre",
           "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/IOQ5EIZHZBE55DDGAUQKJOGB7I.png?auth=0dea54896a44b080409f3ffd9a4e235053feecc0f2b55c109af93fc2a920b456&smart=true&width=350&height=263&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
         }
       ],
       "carruselBajada": "Mirá los números de la noche",
@@ -343,145 +1024,6 @@
           "etiqueta": "El momento",
           "titular": "Lágrimas con Honrar la vida",
           "texto": "**Abel Pintos y Elena Roger** cantaron el clásico de Eladia Blázquez y la emocionaron. También la visitó **Susana Giménez**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-river-monumental-aranceles",
-      "cat": "deporte",
-      "volanta": "RIVER",
-      "titulo": "River no pagará aranceles por lo que importe para el Monumental",
-      "resumen": "Un decreto publicado este martes libera al club de derechos de importación para las obras del estadio, que apunta a tener techo y 101 mil lugares.",
-      "fuente": "Sumario",
-      "url": "https://www.sumario.com.ar/deportes/2026/12/22/beneficio-fiscal-para-river-el-gobierno-eximio-de-impuestos-la-importacion-para-/",
-      "fecha": "2026-12-22T02:31:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te parece bien que los clubes tengan este beneficio?",
-        "datoLocal": "La exención se apoya en una norma del Código Aduanero para promover el deporte.",
-        "ideaNota": "Consultar a Newell's y Central si pidieron alguna vez un beneficio así para sus obras."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-river-monumental-aranceles-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Pexels / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo sería el nuevo estadio",
-      "carrusel": [
-        {
-          "etiqueta": "El beneficio",
-          "titular": "Qué dice el decreto 1518",
-          "texto": "Alcanza a **luces, climatización, sensores** y tecnología para el césped. Lo que entre al país solo se puede usar **en esas obras**."
-        },
-        {
-          "etiqueta": "La obra",
-          "titular": "Techo y 17.000 lugares más",
-          "texto": "La cubierta tendría **35.000 m²** y dejaría descubierto solo el campo de juego. El proyecto mira al **Mundial 2030**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-indiana-fernandez-seleccion",
-      "cat": "deporte",
-      "volanta": "SELECCIÓN FEMENINA",
-      "titulo": "Indiana Fernández se suma a la Selección femenina para el Mundial",
-      "resumen": "Dirigió siete años a Banfield, donde una cancha lleva su nombre. Ahora será ayudante de campo de Germán Portanova.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/deportes/2026/12/22/dirigio-siete-anos-a-un-mismo-club-y-tiene-una-cancha-con-su-nombre-la-seleccion-argentina-definio-a-su-nueva-ayudante-de-cara-al-mundial/",
-      "fecha": "2026-12-21T22:54:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Vas a seguir a la Selección femenina en el Mundial?",
-        "datoLocal": "El Mundial se juega del 24 de junio al 25 de julio de 2027.",
-        "ideaNota": "Hablar con jugadoras de Newell's y Central sobre el lugar de las entrenadoras."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-indiana-fernandez-seleccion-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: planet_fox / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé el camino hacia el Mundial",
-      "carrusel": [
-        {
-          "etiqueta": "Quién es",
-          "titular": "Siete años en el mismo club",
-          "texto": "Cerró su ciclo en **Banfield** con un homenaje en el estadio. La reemplaza **Josefina Duffo** y ella se integra al equipo de **Portanova**."
-        },
-        {
-          "etiqueta": "Lo que viene",
-          "titular": "Las rivales del grupo C",
-          "texto": "Argentina enfrentará a **España, Australia y Malaui**. El torneo empieza el **24 de junio de 2027** y termina el **25 de julio**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-milei-santilli-gobernador",
-      "cat": "noticias",
-      "volanta": "ELECCIONES 2027",
-      "titulo": "Milei lanzó a Santilli como candidato a gobernador bonaerense",
-      "resumen": "El Presidente lo confirmó el lunes en una entrevista. Sobre Patricia Bullrich como posible compañera de fórmula, dijo que lo definirá la mesa política.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/21/javier-milei-confirmo-que-santilli-sera-candidato-a-gobernador-bonaerense-y-reconocio-es-cierto-que-este-ano-crecimos-menos-de-lo-esperado/",
-      "fecha": "2026-12-21T09:52:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Ya estás pensando en las elecciones de 2027?",
-        "datoLocal": "Esta noche a las 20.30 Milei habla por cadena nacional con su balance del año.",
-        "ideaNota": "Preguntar a referentes santafesinos de La Libertad Avanza quién será su candidato en la provincia."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Elekes Andor / CC BY 4.0",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg/1280px-P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Cámara de Diputados de la Nación / Dominio público",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-milei-santilli-gobernador-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: planet_fox / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de qué dijo el Presidente",
-      "carrusel": [
-        {
-          "etiqueta": "El anuncio",
-          "titular": "Santilli va por la provincia",
-          "texto": "Hoy es **jefe de Gabinete** y competiría en **2027**. El Presidente aseguró que no tiene dudas de que va a **ganar**."
-        },
-        {
-          "etiqueta": "El balance",
-          "titular": "Reconoció un año muy duro",
-          "texto": "Admitió que el país **creció menos** de lo esperado y que hubo **más inflación** que la prevista. Esta noche dará su informe por **cadena nacional**."
         }
       ]
     },
@@ -543,63 +1085,6 @@
       ]
     },
     {
-      "id": "2026-12-22-icardi-ofrecido-independiente",
-      "cat": "deporte",
-      "volanta": "MERCADO DE PASES",
-      "titulo": "Icardi está libre y lo ofrecieron a Independiente",
-      "resumen": "El delantero rosarino terminó su contrato con Galatasaray y querría jugar en el país, según periodistas deportivos. El club no confirmó contactos.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/",
-      "fecha": "2026-12-21T22:07:00-03:00",
-      "tanda": "2026-12-22-0023",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te gustaría ver a Icardi en el fútbol argentino?",
-        "datoLocal": "Es rosarino y su nombre también había sonado para Newell's, pero no hubo acuerdo.",
-        "ideaNota": "Preguntarles a hinchas de la Lepra si lo hubieran querido en el Parque."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/GNGO7CS7IRH73KYAEXR5XDN7JA.JPG?auth=97de45d0647ba98e4d60cf8ea20722d7c44c5195f1798765220f571372ae31ef&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "REUTERS / Dilara Senkaya",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/YHA3JUMJY5CAJBYJ3375BJVJPM.JPG?auth=24dd1a97f52e3387883cc6535db423f088dc4b9e40064ec884bdef0931b31c73&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "REUTERS / Dilara Senkaya",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-icardi-ofrecido-independiente-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jarmoluk / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé qué hay de cierto y qué falta",
-      "carrusel": [
-        {
-          "etiqueta": "La versión",
-          "titular": "Quedó sin club y con ganas de volver",
-          "texto": "Tiene **33 años** y suma **251 goles** en su carrera. Su último partido en la liga turca fue el **17 de mayo** y rechazó una oferta del Lokomotiv de Moscú."
-        },
-        {
-          "etiqueta": "Lo que falta",
-          "titular": "Por ahora, nada confirmado",
-          "texto": "Independiente **no confirmó** charlas con su entorno y arrastra una **deuda** que limita las compras. **Gustavo Álvarez** acaba de asumir como técnico."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-boda-tini-nicki-nicole-show",
       "cat": "noticias-am",
       "volanta": "ESPECTÁCULOS",
@@ -653,79 +1138,6 @@
           "etiqueta": "La fiesta",
           "titular": "Karaoke, vals moderno y baile",
           "texto": "**Tini** cantó sus propios temas, **Pampita** desfiló y **Messi y Antonela** salieron a bailar. El festejo siguió hasta la madrugada."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-riquelme-video-vestuario-tevez",
-      "cat": "deporte",
-      "volanta": "DETRÁS DE ESCENA",
-      "titulo": "Riquelme, Messi y Tevez: el video del vestuario que mostró Boca",
-      "resumen": "El club difundió imágenes inéditas de la despedida del Apache. Román pasó por los dos vestuarios antes del partido y charló con las figuras.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
-      "fecha": "2026-12-21T21:45:00-03:00",
-      "tanda": "2026-12-22-0023",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué charla de ese vestuario te hubiera gustado escuchar?",
-        "datoLocal": "Entre los protagonistas del video está el rosarino Lionel Messi, que conversó con Riquelme antes de salir a la cancha.",
-        "ideaNota": "Juntar a hinchas rosarinos de Boca para que cuenten cómo vivieron la despedida."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/KKVCWBUTKZGLTBVEYASQV7VQ2I.png?auth=199fec0d8b9669c9959228fe3795d7cdfab694757ed2b265f4ec288649870a3b&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Capturas del video de Boca Juniors / Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/QJMQ25S2XNHPPHK7WMGN52YK3Y.JPG?auth=0fcd94f9077e4a6eff2ec2bb91799b13af90287fd96160406d0a9dde08c672de&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797814179592/sites/rosario3/img/2026/12/20/00025038-03.jpg_674994428.jpg",
-          "fuente": "Rosario3",
-          "credito": "FotoBaires",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Juan_Rom%C3%A1n_Riquelme_-_2019.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Todo Noticias / CC BY 3.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg/1280px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "ProtoplasmaKid / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Mirá a quiénes saludó Román",
-      "carrusel": [
-        {
-          "etiqueta": "El video",
-          "titular": "Abrazos con leyendas del fútbol",
-          "texto": "Aparecen **Bianchi**, **Agüero**, **Caniggia** y **Buffon**, a quien Riquelme le agradeció el viaje. **Bonucci** le pidió que le firmara una camiseta de Boca."
-        },
-        {
-          "etiqueta": "El detalle",
-          "titular": "Por qué Román no jugó",
-          "texto": "Arrastra molestias en la **rodilla** después de una operación. Tevez lo quería en la cancha con **Palermo**, pero siguió todo desde su **palco**, con el mate."
         }
       ]
     },
@@ -791,144 +1203,6 @@
           "etiqueta": "Lo que suena",
           "titular": "Los nombres para acompañar a Ponzio",
           "texto": "**Ariel Rojas** es candidato a sumarse al cuerpo técnico. También se menciona a **Maidana** y **Enzo Pérez**. Ninguno está **confirmado**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-condores-tafi-carbofurano",
-      "cat": "noticias",
-      "volanta": "AMBIENTE",
-      "titulo": "Un plaguicida mató a los cinco cóndores hallados en Tucumán",
-      "resumen": "El análisis detectó carbofurano, un veneno letal para las aves aun en dosis mínimas. Falta saber si alguien lo puso a propósito.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/sociedad/2026/12/21/tucuman-confirmaron-que-un-plaguicida-fue-lo-que-mato-a-los-cinco-condores-andinos-en-tafi-del-valle/",
-      "fecha": "2026-12-21T20:45:00-03:00",
-      "tanda": "2026-12-22-0023",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué pena debería tener quien envenena fauna silvestre?",
-        "datoLocal": "El cóndor andino está catalogado como especie amenazada en la Argentina.",
-        "ideaNota": "Consultar a especialistas de Rosario qué riesgos tiene este plaguicida y cómo se controla."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/FJSXDREQP5BP3KJ6XMBI3COOPU.webp?auth=bdb92d164555107a357cf0a1fc50cbdd459fa6493ca8719ae35e82364da5ec27&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/GSOGL3JDIFCGJJZSGKSDFEMDUA.jpg?auth=96a8fd3ad649cc8c89bd0b421fb024785b0d8bd8c754333035d9ca81b3fc5194&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Parques Nacionales Naturales",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/HVH4R6IKUZTCWQY6XKSTOWXPAQ.jpg?auth=c69aa86be4dc542a47bc528c0e350c1936e41b29001f26e24c39d34a4f8ab9d5&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "REUTERS / Iván Alvarado",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-condores-tafi-carbofurano-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jmarti20 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué se sabe del caso",
-      "carrusel": [
-        {
-          "etiqueta": "El hallazgo",
-          "titular": "Estaban cerca del cerro El Pelao",
-          "texto": "Los **cinco cóndores** aparecieron muertos en **Tafí del Valle**. Un laboratorio porteño estudió el contenido de sus buches y encontró **carbofurano**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "El caso va camino a la Justicia",
-          "texto": "La Dirección de Fauna de Tucumán avanzará con una **denuncia penal**. Hay que determinar cómo llegó el veneno y si afectó a **otros animales**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-mirtha-ultimo-programa-emision",
-      "cat": "noticias-am",
-      "volanta": "TELEVISIÓN",
-      "titulo": "Mirtha salió al aire por última vez: así arrancó su adiós",
-      "resumen": "La conductora abrió su especial en El Trece con un repaso de casi seis décadas de tele y habló de su salud ante su hija Marcela y su nieta Juana.",
-      "fuente": "La Gaceta",
-      "url": "https://www.lagaceta.com.ar/nota/1167978/espectaculos/en-vivo-mirtha-legrand-se-despide-television-mesaza-historica.html",
-      "fecha": "2026-12-21T23:10:00-03:00",
-      "tanda": "2026-12-21-2320",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué mesa de Mirtha te quedó grabada?",
-        "datoLocal": "En Rosario se pudo ver por El Tres. Muchas familias de la ciudad crecieron con sus almuerzos.",
-        "ideaNota": "Salir a preguntar a los rosarinos qué recuerdo tienen de los almuerzos de Mirtha."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/IOQ5EIZHZBE55DDGAUQKJOGB7I.png?auth=0dea54896a44b080409f3ffd9a4e235053feecc0f2b55c109af93fc2a920b456&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/J6QTV3O7Z5D3HKGF7H6OIM6LGQ.png?auth=8219b7ce730fa1210cb6f6af2a7da4d3038f0534de6afed3aa1c213da6aa8a8d&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/DV5JHVBCGNH7RF56EFJX73YI3A.JPG?auth=9df67dfccbb0f41b17b88be883a9ce3578cad8333f0b325e905690af033a6f0a&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "RS Fotos / Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Foto-8.jpg?w=920&h=520&crop=1",
-          "fuente": "Río Negro",
-          "credito": "Diario Río Negro",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg/1280px-Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Ministerio de Cultura de la Nación / CC BY-SA 2.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Mirá cómo fue el comienzo",
-      "carrusel": [
-        {
-          "etiqueta": "El arranque",
-          "titular": "Vestido blanco y un video de su historia",
-          "texto": "El especial empezó a las **22.30**. Mirtha apareció con un vestido de **seda blanca** bordado con perlas y avisó: \"Este, señores, es mi **último programa**\"."
-        },
-        {
-          "etiqueta": "La charla",
-          "titular": "Habló de su salud y de las ganas de volver",
-          "texto": "Con **Marcela Tinayre** y **Juana Viale** contó que pasó por una **bronquitis** fuerte, aseguró que está muy bien y admitió que le gustaría regresar a la tele."
         }
       ]
     },
@@ -1055,63 +1329,6 @@
       ]
     },
     {
-      "id": "2026-12-21-murio-juan-pablo-baylac",
-      "cat": "noticias",
-      "volanta": "POLÍTICA",
-      "titulo": "Murió Juan Pablo Baylac, la voz de De la Rúa en 2001",
-      "resumen": "El dirigente radical tenía 76 años y fue encontrado sin vida en su casa de Bahía Blanca. No había signos de violencia.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/murio-juan-pablo-baylac-el-vocero-oficial-de-la-presidencia-de-de-la-rua-nid21122026/",
-      "fecha": "2026-12-21T10:53:00-03:00",
-      "tanda": "2026-12-21-2320",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Dónde estabas en diciembre de 2001?",
-        "datoLocal": "Su muerte se conoció un día después de cumplirse 25 años de la renuncia de De la Rúa.",
-        "ideaNota": "Juntar testimonios de rosarinos sobre diciembre de 2001, a 25 años de la crisis."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/dyn13-buenos-aires-110601-el-presidente-fernando-IQEXALEFFVEVTHV7LIADXFJCVQ.jpg?auth=3a3b5b9539d75760528a2afd99dda6836103571d87ec5fc8dd27cb302e433dc0&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "DYN / Aníbal Greco",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.pagina12.com.ar/resizer/v2/XQ4N4WYUKFBGHLHHZBUUT6LHQE.jpg?quality=75&auth=9d9d686cd6ef7332d6aca4fdd69125e852917e8c585060832a329aee5346cbfd&width=1200",
-          "fuente": "Página 12",
-          "credito": "Redes sociales / Página 12",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/baylac-mestre-y-mathov-en-la-casa-de-KGOFQO6KHFD3PK3VIPPKGIJFYM.jpg?auth=42a156455b708bb190ad69738740b60c06951610e7d0e4c7ae68a318d0a87caf&width=420&height=288&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "La Nación",
-          "licencia": "medio",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Conocé quién fue",
-      "carrusel": [
-        {
-          "etiqueta": "Qué se sabe",
-          "titular": "Lo hallaron en su casa",
-          "texto": "Vivía en el barrio privado **Pago Chico**. Fuentes citadas por La Nación hablan de un posible **accidente doméstico**; la causa **no está confirmada**."
-        },
-        {
-          "etiqueta": "Su historia",
-          "titular": "Vocero en los meses de la crisis",
-          "texto": "Nacido en Bahía Blanca, fue concejal y **diputado nacional** por la UCR. Asumió como vocero en **junio de 2001** y se fue con el gobierno, el **20 de diciembre**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-incendio-gas-italia-9-de-julio",
       "cat": "alerta",
       "volanta": "CENTRO",
@@ -1181,71 +1398,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "Falta terminar de cortar el gas",
           "texto": "Pasadas las **22** el fuego estaba más controlado. Litoral Gas estimó **un par de horas** para obturar los caños. La Capital habla de una pérdida; Cadena 3, de causa sin determinar."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-libra-pia-recurso-queja",
-      "cat": "noticias",
-      "volanta": "$LIBRA",
-      "titulo": "$LIBRA: una fiscalía insiste para que se reabra la causa",
-      "resumen": "La Procuraduría de Investigaciones Administrativas fue en queja a la Cámara Federal. Quiere apelar los sobreseimientos de Javier y Karina Milei.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/21/la-pia-insiste-con-un-nuevo-recurso-de-queja-para-reclamar-la-reapertura-de-la-causa-libra/",
-      "fecha": "2026-12-21T20:38:00-03:00",
-      "tanda": "2026-12-21-2217",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Creés que la causa se tiene que reabrir?",
-        "datoLocal": "El expediente está sobreseído desde el 23 de octubre: la Cámara Federal porteña debe resolver esta queja.",
-        "ideaNota": "Explicar en un video corto, con un abogado rosarino, qué es un recurso de queja."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/AZ6HWYIUTVGVBIZPT3SVYNH4QY.jpeg?auth=4561e9545b8c6e29a9f87a5fcd9343d62284e5afdadfcdeec16d54233b98824c&smart=true&width=1200&height=800&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Elekes Andor / CC BY 4.0",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://img.mdzol.com/qGKicamkZ65mG1MZsbBRSi_pziqFfVNEMUeUma9LrNg/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvMjYyLzAwMDEyNjIzMDkuanBn",
-          "fuente": "MDZ",
-          "credito": "X / MDZ",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-libra-pia-recurso-queja-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: MichaelWuensch / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de qué pide la fiscalía",
-      "carrusel": [
-        {
-          "etiqueta": "El planteo",
-          "titular": "Dice que falta investigar",
-          "texto": "El fiscal **Sergio Rodríguez** sostiene que quedan pruebas pendientes. El juez **Martínez de Giorgi** le había negado el 14 de diciembre la posibilidad de apelar."
-        },
-        {
-          "etiqueta": "El origen",
-          "titular": "Un posteo de febrero de 2025",
-          "texto": "Milei difundió el token en X el **14 de febrero de 2025**. El precio subió y se derrumbó. El **23 de octubre** pasado la Justicia sobreseyó al Presidente, a su hermana y a otros nueve."
         }
       ]
     },
@@ -1392,71 +1544,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "Preso hasta diciembre de 2027",
           "texto": "La preventiva corre hasta el **20 de diciembre de 2027**. Él niega los cargos y pidió que se **periten los teléfonos** de otros acusados."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-reclutados-guerra-rusia",
-      "cat": "noticias",
-      "volanta": "TRATA",
-      "titulo": "Buscaban jóvenes en paradores porteños para la guerra en Ucrania",
-      "resumen": "Cuatro extranjeros quedaron con prisión preventiva por 90 días. La fiscalía cuenta al menos siete víctimas y no se sabe dónde están cinco.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/caba-imputados-captar-jovenes-situacion-calle-la-guerra-rusia-ucrania-n10298886.html",
-      "fecha": "2026-12-21T20:35:00-03:00",
-      "tanda": "2026-12-21-2118",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo se puede proteger a los pibes que están en la calle?",
-        "datoLocal": "Las víctimas dormían en paradores de Buenos Aires. La nota no menciona casos en Rosario.",
-        "ideaNota": "Consultar a organizaciones que asisten a personas en situación de calle en Rosario si conocen ofertas de este tipo."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/la-mujer-quedo-detenida-e-WIPOIZEP6NGIVAKWZ6QGHZKN6A.jpeg?auth=d276fe951991f2e050510815ca1f42c132accf62c88b5747d9daff8730cdfc88&width=420&height=280&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Prensa Policía Federal Argentina / La Nación",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/60e79201919a5a71c3c57be960f78d35/adjuntos/203/imagenes/103/605/0103605831/2026-12-21-balvanera.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/recorrida-por-aeropuerto-de-ezeiza-control-covid-BJKTKRLOQBCYPG3KUETF6N6IBM.JPG?auth=14e5a25fae919c3309367dd5cc4d26921d6009650c2f6900b1de99040d34d68f&width=420&height=280&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Gerardo Viercovich / La Nación",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-reclutados-guerra-rusia-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: ClickerHappy / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé cómo operaba el grupo",
-      "carrusel": [
-        {
-          "etiqueta": "La oferta",
-          "titular": "US$25.000 por firmar un contrato",
-          "texto": "Según la causa, prometían ese pago más **US$3.000 a 3.500 por mes** en las fuerzas rusas. Los acusados son **dos rusos**, un canadiense y un letón."
-        },
-        {
-          "etiqueta": "Las víctimas",
-          "titular": "Dos pudieron volver al país",
-          "texto": "A uno lo rescataron en un **hotel de Moscú**; otro desistió en una escala. También hay **una argentina detenida**. La causa empezó en Ezeiza."
         }
       ]
     },
