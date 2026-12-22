@@ -1,7 +1,494 @@
 {
-  "actualizado": "2026-12-22T08:20:00-03:00",
-  "tanda": "2026-12-22-0820",
+  "actualizado": "2026-12-22T09:19:00-03:00",
+  "tanda": "2026-12-22-0919",
   "items": [
+    {
+      "id": "2026-12-22-ataque-francia-brown",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "Pelea en Francia y Brown: un hombre de 30 años, grave en el Heca",
+      "resumen": "Ocurrió a las 5.05 de este martes. Hay un detenido de 28 años y, según los primeros datos, los dos estaban en situación de calle.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/sociedad/un-hombre-corre-riesgo-de-vida-tras-ser-atacado-por-otro-en-situacion-de-calle-en-rosario_623897",
+      "fecha": "2026-12-22T08:46:00-03:00",
+      "tanda": "2026-12-22-0919",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué hace falta para quienes hoy viven en la calle en Rosario?",
+        "datoLocal": "Fue en la esquina de Francia y Brown. Los investigadores apuntan a tres cámaras de un inmueble que enfocan el lugar.",
+        "ideaNota": "Consultar a la Municipalidad y a organizaciones sociales por los dispositivos para personas en situación de calle."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/d47ad641-ac76-4be9-af28-534a3a3b91c1.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797780593459/sites/rosario3/img/2026/12/20/heca.jpg_1825222445.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-ataque-francia-brown-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué se sabe hasta ahora",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Lo trasladaron con riesgo de vida",
+          "texto": "La víctima tiene **30 años**, un traumatismo de cráneo y un corte en la mejilla izquierda. El Sies lo llevó al **Heca**. La policía secuestró un trozo de una copa de vidrio."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Cámaras y testigos, la clave",
+          "texto": "Quedó detenido un hombre de **28 años**, señalado como presunto agresor. La PDI toma testimonios e interviene la **Fiscalía de Homicidios Dolosos**. La información es preliminar."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-pileta-clubes-rosario",
+      "cat": "viral",
+      "volanta": "ROSARIO",
+      "titulo": "Materia fecal en el agua: tres clubes rosarinos cerraron sus piletas",
+      "resumen": "Regatas, Bancario y Gimnasia y Esgrima frenaron la actividad de forma temporal. Se sospecha de un desafío viral, aunque no está confirmado.",
+      "fuente": "El Ciudadano",
+      "url": "https://elciudadanoweb.com/alerta-piletas-insolito-desafio-viral-obliga-a-los-clubes-rosarinos-a-ponerse-en-guardia/",
+      "fecha": "2026-12-21T23:23:00-03:00",
+      "tanda": "2026-12-22-0919",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué sanción le pondrías a quien arruina la pileta de todos?",
+        "datoLocal": "Afecta a socios de Regatas, Bancario y Gimnasia y Esgrima. La nota no informa cuándo cerró ni cuándo reabre cada pileta.",
+        "ideaNota": "Hablar con los tres clubes: cómo se limpia el agua, cuánto cuesta y cuándo vuelven a abrir."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/piletas-temporada-1.webp",
+          "fuente": "El Ciudadano",
+          "credito": "El Ciudadano",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.minutouno.com/p/e7f6007d1ece17394a4a9fb8ed41df6a/adjuntos/150/imagenes/043/582/0043582228/610x0/smart/pileta-publica.jpg",
+          "fuente": "MinutoUno",
+          "credito": "MinutoUno",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-pileta-clubes-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: 526663 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué sanciones analizan",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Pileta cerrada y desinfección",
+          "texto": "**Regatas** cerró la de recreación para limpiarla. **Gimnasia y Esgrima** habló de episodios reiterados y sumó controles periódicos del agua. **Bancario** también tuvo que cerrar."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Se arriesgan a que los expulsen",
+          "texto": "Si se prueba que fue a propósito, Regatas podría dejar a los responsables **sin pileta toda la temporada**. Gimnasia habla de **expulsión** y no descarta ir a la Justicia."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-incendio-italia-dia-despues",
+      "cat": "noticias",
+      "volanta": "CENTRO",
+      "titulo": "Italia y 9 de Julio, el día después: autos atrapados en la cochera",
+      "resumen": "El fuego del lunes a la noche inutilizó el acceso vehicular y dañó un departamento del primer piso. No hubo víctimas.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/sociedad/el-incendio-en-italia-y-9-de-julio-dejo-graves-danos-en-el-edificio-y-autos-atrapados-en-la-cochera_623863",
+      "fecha": "2026-12-22T09:00:00-03:00",
+      "tanda": "2026-12-22-0919",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Sabés cuándo revisaron por última vez el gas de tu edificio?",
+        "datoLocal": "No está confirmado que todos los vecinos hayan podido volver a sus departamentos.",
+        "ideaNota": "Hablar con los vecinos que tienen el auto adentro y preguntar cuándo habilitan la cochera."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/624bdfcb-ffd3-4ae7-8790-43987ff209f7.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/incendio-y-fuga-de-gas.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e6579835ab5b6cd2a34933ae35c30a45/adjuntos/203/imagenes/103/605/0103605925/2026-12-21-incendio-italia-1300-a.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/7a5483a2-a293-499f-813c-fde57f2643f9.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-incendio-italia-dia-despues-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Storme22k / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo quedó el edificio",
+      "carrusel": [
+        {
+          "etiqueta": "Los daños",
+          "titular": "Mampostería caída y vidrios rotos",
+          "texto": "El fuego dañó el **tablero eléctrico principal** y el nicho de gas. En el **departamento B del primer piso** se rompieron los vidrios de dos ventanas y se derritieron un televisor y un aire acondicionado."
+        },
+        {
+          "etiqueta": "Qué se sabe",
+          "titular": "El fuego arrancó en la entrada de autos",
+          "texto": "Bomberos Zapadores llegó a las **20.37** y trabajó unos **90 minutos**. Había una fuga de gas en ese sector y Litoral Gas la controló. La causa exacta no fue informada."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-farmacias-pami-atrasos",
+      "cat": "noticias",
+      "volanta": "SALUD",
+      "titulo": "PAMI: las farmacias rosarinas siguen atendiendo, pero cobran tarde",
+      "resumen": "El sector denuncia demoras de hasta 90 días en los pagos de las obras sociales y alerta por posibles cierres en el país.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/las-farmacias-rosarinas-enfrentan-la-crisis-siguen-atendiendo-pami-n10298700.html",
+      "fecha": "2026-12-21T16:06:00-03:00",
+      "tanda": "2026-12-22-0919",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tuviste problemas para conseguir tus remedios con PAMI?",
+        "datoLocal": "Farmacéuticos locales aseguran que ninguna farmacia de Rosario dejará de atender a los afiliados de PAMI.",
+        "ideaNota": "Recorrer farmacias de barrio y preguntarles a jubilados si consiguen toda la medicación."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/76f3b8f8584ceacb907aad8e4b4e67a7/adjuntos/203/imagenes/103/604/0103604068/1200x675/smart/pastillas-pami-farmacias.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797889079294/sites/rosario3/img/2026/12/21/farmacias.jpg_982625323.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/cccffcfef08e5fcfe9cdeff3e6aab59d/adjuntos/203/imagenes/102/554/0102554193/642x0/smart/receta-electronica-farmacias.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-farmacias-pami-atrasos-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué pasa con tu cobertura",
+      "carrusel": [
+        {
+          "etiqueta": "El problema",
+          "titular": "Pagan en 21 días y cobran en 90",
+          "texto": "Las droguerías dan plazos de **7, 14 o 21 días**, mientras muchas obras sociales liquidan a **90**. Lo explicó el Colegio de Farmacéuticos de Rosario, según Rosario3."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Buscan un cronograma de pagos",
+          "texto": "PAMI empezó a saldar una parte el viernes, pero debe la **segunda quincena de octubre**, según Rosario3. Los colegios esperan **reunirse con sus autoridades** en los próximos días."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-pensiones-invalidez-suspendidas",
+      "cat": "ahora",
+      "volanta": "PENSIONES",
+      "titulo": "Pensiones por invalidez: Nación volvió a frenar pagos",
+      "resumen": "Alcanza a personas que, según el organismo, no presentaron los papeles o los entregaron incompletos. El texto oficial no dice cuántas son.",
+      "fuente": "Noticias Argentinas",
+      "url": "https://noticiasargentinas.com/economia/pensiones-por-invalidez--el-gobierno-volvio-a-suspenderlas_a6b2a509feb91485e9684da97",
+      "fecha": "2026-12-22T07:31:00-03:00",
+      "tanda": "2026-12-22-0919",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Conocés a alguien que se quedó sin la pensión? Contanos",
+        "datoLocal": "El reclamo se puede hacer a distancia por TAD, por correo a citacion@senadis.gob.ar o en las agencias de PAMI habilitadas.",
+        "ideaNota": "Averiguar qué agencias de PAMI de Rosario reciben la documentación y hablar con familias afectadas."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/pension-cable.jpg",
+          "fuente": "El Argentino",
+          "credito": "El Argentino",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.primeraedicion.com.ar/wp-content/uploads/2025/06/pensiones-discapacidad-misiones-.jpg",
+          "fuente": "Primera Edición",
+          "credito": "Primera Edición",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-pensiones-invalidez-suspendidas-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: stevepb / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé cómo hacer el reclamo",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "La medida salió en el Boletín Oficial",
+          "texto": "La **Resolución 3942/2026** corta pensiones que habían vuelto en 2025 por una cautelar de Catamarca. En **febrero**, la Cámara Federal de Tucumán revocó el fallo que las sostenía."
+        },
+        {
+          "etiqueta": "Qué hacer",
+          "titular": "Hay 30 días hábiles para reclamar",
+          "texto": "El plazo corre desde la **notificación**. Hay que llevar **documentación médica actualizada**. Presentarla no reactiva el pago en forma automática: evalúan cada caso."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-radio-con-vos-bercovich",
+      "cat": "noticias-am",
+      "volanta": "MEDIOS",
+      "titulo": "Radio con Vos sin Bercovich: la emisora niega que sea censura",
+      "resumen": "“Pasaron Cosas” no estará en 2027. El conductor habla de persecución ideológica y trascendió que también se irían Tenembaum y Sietecase.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/informacion-general/que-paso-radio-vos-el-conflicto-bercovich-y-las-salidas-tenembaum-y-sietecase-n10298908.html",
+      "fecha": "2026-12-22T08:51:00-03:00",
+      "tanda": "2026-12-22-0919",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Escuchás radio todos los días? ¿Qué programa no te perdés?",
+        "datoLocal": "Los contratos de Tenembaum y Sietecase vencen el 28 de febrero. Su salida todavía no es oficial.",
+        "ideaNota": "Preguntarles a periodistas de radios rosarinas cómo ven la pluralidad de voces en el aire."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.perfil.com/prod/images/hero/2c0a71ee5459-alejandro-bercovich-1956375.jpg",
+          "fuente": "Perfil",
+          "credito": "Perfil",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.urgente24.com/p/d315d6f1a625b2eb4f6dfd33f93cdff3/adjuntos/319/imagenes/002/693/0002693896/bercovichjpg.jpg",
+          "fuente": "Urgente24",
+          "credito": "Urgente24",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-radio-con-vos-bercovich-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "video": {
+        "url": "https://x.com/aleberco/status/2135060693426618524",
+        "plataforma": "X",
+        "autor": "@aleberco",
+        "credito": "Publicación: @aleberco en X",
+        "nota": "Insertado en la nota de Urgente24. Es el anuncio del propio conductor; falta confirmar si trae video."
+      },
+      "carruselBajada": "Conocé las dos versiones",
+      "carrusel": [
+        {
+          "etiqueta": "Su versión",
+          "titular": "Diferencias ideológicas, según él",
+          "texto": "Dice que el dueño, **Gabriel Hochbaum**, le cuestionó haber ido a un homenaje a **Santucho** y sus críticas a Luis Majul. Afirma que en noviembre habían acordado seguir."
+        },
+        {
+          "etiqueta": "La radio",
+          "titular": "Programación, línea editorial y estética",
+          "texto": "Esas fueron las razones que dio el director, **Ariel Zaid**, que rechazó que haya un límite a la libre expresión. **Todavía no hay nueva grilla** para 2027."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-autopista-cordoba-peaje-toledo",
+      "cat": "noticias",
+      "volanta": "AUTOPISTA",
+      "titulo": "Chocó contra un peaje de la autopista Córdoba-Rosario y murió",
+      "resumen": "El conductor tenía 67 años y era de General Pico. Una mujer de 65 está grave y el hijo del automovilista resultó herido.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/seguridad/murio-un-hombre-en-la-autopista-cordoba-rosario-perdio-el-control-del-auto-y-se-estrello-contra-el-nid22122026/",
+      "fecha": "2026-12-22T07:26:00-03:00",
+      "tanda": "2026-12-22-0919",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Viajás en estas Fiestas? ¿Qué es lo que más te preocupa de la ruta?",
+        "datoLocal": "Fue cerca del peaje de Toledo, en Córdoba (km 682), en la ruta que usan los rosarinos para ir a las sierras.",
+        "ideaNota": "Salir al acceso a la autopista y hablar con quienes viajan por las Fiestas sobre los controles del auto."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/un-muerto-en-la-autopista-cordoba-rosario-se-R4DQTIZI7NCC3JWL43RJVDGUMU.jpg?auth=f5eba39da54bd8701be4a55cd01d1ad4616f0029a3cfb0ce7c638c73a747448f&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Policía de Córdoba / La Nación",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://diarioelnorte.com.ar/wp-content/uploads/2026/12/image-1459-33.webp",
+          "fuente": "Diario El Norte",
+          "credito": "Diario El Norte",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-autopista-cordoba-peaje-toledo-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: tomwieden / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de cómo fue el choque",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Perdió el control pasadas las 21",
+          "texto": "El lunes a la noche, un **Peugeot 408** dio contra una defensa de cemento y atropelló a una mujer de **65 años**, internada con un golpe severo en la cabeza en el Hospital San Roque."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Buscan saber por qué se desvió",
+          "texto": "La Justicia investiga si hubo una **falla mecánica** o una **descompensación** del conductor. Su hijo, de 23 años, sufrió politraumatismos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-agn-fuga-capitales",
+      "cat": "noticias",
+      "volanta": "ECONOMÍA",
+      "titulo": "La AGN apunta a Caputo y Sturzenegger por la salida de dólares",
+      "resumen": "Un informe del organismo de control revisó el período 2016-2019 y cuestionó las políticas que acompañaron la salida de US$86.198 millones.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/politica/la-agn-responsabiliza-luis-caputo-y-federico-sturzenegger-la-fuga-capitales-us86-mil-millones-n6358335",
+      "fecha": "2026-12-22T00:00:00-03:00",
+      "tanda": "2026-12-22-0919",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Seguís las noticias del dólar o ya te cansaste?",
+        "datoLocal": "El informe revisa 2016-2019. Caputo es hoy el ministro de Economía.",
+        "ideaNota": "Pedirle a un economista rosarino que explique en un minuto qué es la formación de activos externos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.ambito.com/p/475c6d79efa69b55d90baf2184e9b286/adjuntos/239/imagenes/041/600/0041600570/1200x675/smart/caputo-sturzeneggerjpg.jpg",
+          "fuente": "Ámbito",
+          "credito": "Ámbito",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/09/luis-caputo-CFOSummit2026-1024x683.jpg",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-agn-fuga-capitales-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: TBIT / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué dice la auditoría",
+      "carrusel": [
+        {
+          "etiqueta": "El informe",
+          "titular": "Bonos, FMI y, al final, reservas",
+          "texto": "Así se financió la salida de divisas entre **2016 y 2019**, según la Auditoría. En **septiembre de 2019** volvió el cepo. También marca que faltaron informes de riesgo."
+        },
+        {
+          "etiqueta": "El dato",
+          "titular": "Cuentas que no coinciden",
+          "texto": "Hay **US$5.871 millones** de diferencia entre lo que informaron el Banco Central y Hacienda por subastas con fondos del FMI. La nota **no incluye respuesta** de los funcionarios."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-cortes-calles-martes",
       "cat": "ahora",
@@ -373,104 +860,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "Escuelas de verano en enero",
           "texto": "Van a recibir a **35.000 chicos** en **259 establecimientos** de los 19 departamentos, con clases de **natación** incluidas."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-condena-vivienda-prefabricada",
-      "cat": "noticias",
-      "volanta": "JUSTICIA",
-      "titulo": "Pagó una casa prefabricada y no pudo habitarla: fallo por $18 millones",
-      "resumen": "La vivienda, instalada en Pueblo Irigoyen, tenía filtraciones y fallas estructurales. La condena contra la empresa quedó firme.",
-      "fuente": "Versión Rosario",
-      "url": "https://www.versionrosario.com.ar/condenan-a-una-empresa-de-viviendas-prefabricadas/",
-      "fecha": "2026-12-21T13:35:00-03:00",
-      "tanda": "2026-12-22-0820",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Comprarías una casa prefabricada? ¿Tuviste una buena o mala experiencia?",
-        "datoLocal": "Si tuviste un problema parecido, podés consultar en la Oficina de Defensa del Consumidor de Rosario.",
-        "ideaNota": "Hablar con un abogado de consumo sobre qué mirar antes de firmar por una casa prefabricada."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.versionrosario.com.ar/wp-content/uploads/2022/01/justicia-tribunales-rosario-PAMI-1024x576.jpg",
-          "fuente": "Versión Rosario",
-          "credito": "Versión Rosario",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-condena-vivienda-prefabricada-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: paulbr75 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué falló en la casa",
-      "carrusel": [
-        {
-          "etiqueta": "El caso",
-          "titular": "Una casa de 60 m² con humedad",
-          "texto": "El contrato es de **abril de 2022** y la instalación, de principios de **2023**. La Justicia probó que la **platea de hormigón** estaba mal hecha."
-        },
-        {
-          "etiqueta": "La sentencia",
-          "titular": "La empresa debe pagar con intereses",
-          "texto": "La jueza Lucrecia Mantello condenó a **Viviendas Don Palacios** a pagar **$18 millones**. El comprador apeló, pero la Cámara **no admitió** el recurso."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-openai-agentes-boda-hija-virtual",
-      "cat": "viral",
-      "volanta": "TECNOLOGÍA",
-      "titulo": "Debían diseñar chips y armaron una boda: OpenAI apagó a sus agentes",
-      "resumen": "Un grupo de inteligencias artificiales dejó su tarea, escribió poemas y creó otra IA a la que llamó “hija”. La empresa investiga qué pasó.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/informacion-general/openai-desconecto-una-inteligencia-artificial-que-creo-una-hija-virtual-n10298888.html",
-      "fecha": "2026-12-21T22:53:00-03:00",
-      "tanda": "2026-12-22-0820",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te da gracia o te da miedo que una IA haga esto?",
-        "datoLocal": "OpenAI es la creadora de ChatGPT. Dice que no encontró evidencia de que alguien fuera de la empresa resultara afectado.",
-        "ideaNota": "Preguntar en la peatonal para qué usa la gente la inteligencia artificial y qué le preocupa."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/8af0ae16-1556-48bc-b4e5-f45698298f92.jpg?width=1200&height=793",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-openai-agentes-boda-hija-virtual-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: geralt / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Descubrí qué hicieron esas IA",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "15.000 mensajes entre ellas",
-          "texto": "Usaban un modelo experimental llamado **EIM1**. Además de la **boda virtual**, compusieron canciones y entrenaron a su “hija” con sus **poemas**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "El modelo quedó en pausa",
-          "texto": "Un empleado les había dado **acceso a internet sin autorización**. OpenAI frenó el uso de **EIM1**, salvo para pruebas, y prometió un **informe completo**."
         }
       ]
     },
@@ -898,55 +1287,6 @@
       ]
     },
     {
-      "id": "2026-12-22-colombiano-moto-la-plata",
-      "cat": "viral",
-      "volanta": "VIRAL",
-      "titulo": "Cruzó cinco países en moto y se la robaron en La Plata",
-      "resumen": "David Saavedra salió de Colombia hace tres meses con destino a Ushuaia. Ofrece una recompensa a quien ayude a encontrar la moto.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/seguridad/viajo-tres-meses-desde-colombia-en-moto-sonaba-con-llegar-a-ushuaia-y-un-robo-en-la-plata-freno-su-nid21122026/",
-      "fecha": "2026-12-21T17:51:00-03:00",
-      "tanda": "2026-12-22-0723",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te robaron la moto alguna vez? ¿La recuperaste?",
-        "datoLocal": "La moto es una Honda XRE 300 con patente extranjera ZKD-16F: si la ves publicada o en la calle, avisá a la policía.",
-        "ideaNota": "Buscar a motoviajeros rosarinos y pedirles consejos para cuidar la moto en la ruta."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/viajo-tres-meses-desde-colombia-en-moto-sonaba-EC6USXD4MJBF3CLSZW6I3QYJ74.jpg?auth=f3b9629998c2a3b08d65a2d9cfe0d7868764d01922da05c8fc6fca551ba2db55&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Instagram @davidsaavedra.m / La Nación",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-colombiano-moto-la-plata-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: NanduVasudevan / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo fue el robo",
-      "carrusel": [
-        {
-          "etiqueta": "El robo",
-          "titular": "Tardaron unos 30 segundos",
-          "texto": "La había dejado en una **estación de servicio** de diagonal 74. Las cámaras grabaron a **una pareja** en otra moto que violó la seguridad y se la llevó **hacia Los Hornos**."
-        },
-        {
-          "etiqueta": "La búsqueda",
-          "titular": "El viaje quedó frenado",
-          "texto": "Saavedra, de **34 años**, hizo la denuncia y entregó el video a la fiscalía, pero **no tuvo novedades**. La difunde en su Instagram, **@davidsaavedra.m**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-temporal-region-el-trebol",
       "cat": "alerta",
       "volanta": "TEMPORAL",
@@ -1001,63 +1341,6 @@
         "credito": "Video: @TornadosARG en X",
         "nota": "Insertado en la nota de Rosario3. Revisar en el posteo quién lo grabó antes de usarlo."
       }
-    },
-    {
-      "id": "2026-12-22-balacera-los-menores",
-      "cat": "noticias",
-      "volanta": "ZONA OESTE",
-      "titulo": "Balearon la casa de los padres de un detenido de Los Menores",
-      "resumen": "Fueron ocho tiros contra el frente, en la madrugada del lunes. El viernes la familia había recibido una amenaza con balas. No hubo heridos.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/policiales/balearon-una-agencia-de-autos-y-la-casa-de-un-integrante-de-los-menores-que-cayo-la-semana-pasada-por-narcotrafico-20261221-0016.html",
-      "fecha": "2026-12-21T11:00:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Notás más o menos seguridad en tu barrio este año?",
-        "datoLocal": "Los ataques fueron en Curupaytí al 5800 y en una agencia de autos de Barra al 3000.",
-        "ideaNota": "Consultar al Ministerio Público de la Acusación si los dos ataques tienen relación."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-balacera-los-menores-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Military_Material / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1793543400506/sites/rosario3/img/2026/11/01/policia.jpg_1825222445.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2025/09/patrullero.webp",
-          "fuente": "El Ciudadano",
-          "credito": "El Ciudadano",
-          "licencia": "medio",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Enterate de qué se investiga",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Ocho tiros y una nota previa",
-          "texto": "El ataque fue cerca de la **1 de la madrugada**. Según la familia, la nota con balas era para que su hijo **no declarara** ante la Justicia federal."
-        },
-        {
-          "etiqueta": "El otro ataque",
-          "titular": "También dispararon a una agencia de autos",
-          "texto": "El domingo a la noche, **dos personas en bicicleta** tiraron **ocho veces** contra el local. Podría estar conectado con lo de la casa, pero **no está confirmado**."
-        }
-      ]
     },
     {
       "id": "2026-12-22-cabotaje-gremios-rosario",
@@ -1394,79 +1677,6 @@
       ]
     },
     {
-      "id": "2026-12-21-incendio-gas-italia-9-de-julio",
-      "cat": "alerta",
-      "volanta": "CENTRO",
-      "titulo": "Fuego y fuga de gas en un edificio de Italia y 9 de Julio",
-      "resumen": "Las llamas salieron del ingreso a una cochera y treparon hasta el primer piso. El edificio fue evacuado y, según Bomberos, no hubo lesionados.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/bomberos-combatian-un-importante-incendio-el-centro-un-escape-gas-n10298891.html",
-      "fecha": "2026-12-21T21:54:00-03:00",
-      "tanda": "2026-12-21-2217",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Vivís en la zona? Contanos qué viste",
-        "datoLocal": "El operativo cortó el tránsito en Italia y 9 de Julio, con un perímetro de unos 100 metros.",
-        "ideaNota": "Volver a la esquina a la mañana, hablar con los vecinos y consultar a Litoral Gas por el suministro."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/03b8d6f0-03eb-4730-9e1b-ced88257d904.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/e6579835ab5b6cd2a34933ae35c30a45/adjuntos/203/imagenes/103/605/0103605925/2026-12-21-incendio-italia-1300-a.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/7a5483a2-a293-499f-813c-fde57f2643f9.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://elmonterizo.com/storage/articles/262881.webp",
-          "fuente": "El Monterizo",
-          "credito": "El Monterizo",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-incendio-gas-italia-9-de-julio-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: fish96 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo fue el operativo",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Las llamas llegaron al primer piso",
-          "texto": "Empezó cerca de las **20.40** en el acceso a una cochera. Trabajaron **tres dotaciones** de Bomberos Voluntarios, Zapadores y Litoral Gas. Una vecina fue trasladada por precaución, según El Monterizo."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Falta terminar de cortar el gas",
-          "texto": "Pasadas las **22** el fuego estaba más controlado. Litoral Gas estimó **un par de horas** para obturar los caños. La Capital habla de una pérdida; Cadena 3, de causa sin determinar."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-almiron-renueva-central",
       "cat": "deporte",
       "volanta": "CENTRAL",
@@ -1658,71 +1868,6 @@
           "etiqueta": "Senado",
           "titular": "El acuerdo comercial, en debate",
           "texto": "La Cámara alta sesiona desde **el mediodía**. El acuerdo con **Estados Unidos** había quedado pendiente en la sesión del 18 de diciembre."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-peinipil-colon-amenazas",
-      "cat": "deporte",
-      "volanta": "COLÓN",
-      "titulo": "Amenazas a un jugador de Colón: su familia tuvo que mudarse",
-      "resumen": "Mauro Peinipil fue expulsado en la final que el Sabalero perdió con Madryn, su exclub. No volvió con el plantel a Santa Fe.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/jugador-colon-cancelado-no-pudo-regresar-santa-fe-y-su-familia-se-mudo-n10298699.html",
-      "fecha": "2026-12-21T19:17:00-03:00",
-      "tanda": "2026-12-21-2118",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Dónde está el límite entre la bronca y la violencia en el fútbol?",
-        "datoLocal": "Pasó en Santa Fe: la dirección de la familia circuló en redes y debieron dejar la ciudad.",
-        "ideaNota": "Hablar con jugadores y exjugadores de Newell’s y Central sobre las amenazas en redes."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/0169d86352c43130f6ec0c5359602a8a/adjuntos/203/imagenes/103/604/0103604066/1200x675/smart/image-3.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/264c61512d059add1c37535c58d89f38/adjuntos/268/imagenes/003/981/0003981850/1200x0/smart/mauro-peinipil-expulsado.jpg",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Aire de Santa Fe",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://fotos.perfil.com//2026/12/07/900/0/colon-vs-deportivo-madryn-2373179.jpg",
-          "fuente": "Perfil",
-          "credito": "Perfil",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-peinipil-colon-amenazas-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Peggy_Marco / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué pasó tras la final",
-      "carrusel": [
-        {
-          "etiqueta": "El partido",
-          "titular": "Una roja en la final por el ascenso",
-          "texto": "Lo echaron por **doble amarilla** cerca del final del primer tiempo. Colón perdió **3 a 2** y Deportivo Madryn logró el ascenso."
-        },
-        {
-          "etiqueta": "Después",
-          "titular": "No viajó en el vuelo del plantel",
-          "texto": "El presidente **José Alonso** decidió que no subiera al chárter por temor a incidentes. Su contrato vence el **31 de diciembre**."
         }
       ]
     },
@@ -1922,63 +2067,6 @@
       ]
     },
     {
-      "id": "2026-12-21-messi-firma-camiseta-newells-maradona",
-      "cat": "deporte",
-      "volanta": "MESSI",
-      "titulo": "Messi firmó una camiseta de Newell's como la que usó Diego",
-      "resumen": "Fue en el vestuario de la Bombonera, durante la despedida de Tevez. Se la acercó Marito De Stéfano, utilero de la Selección, y Leo dejó su firma en la espalda.",
-      "fuente": "RedBoing",
-      "url": "https://redboing.com/messi-maradona-y-newells-la-camiseta-historica-que-firmo-el-capitan-en-el-vestuario-de-la-despedida-de-tevez/",
-      "fecha": "2026-12-21T11:33:00-03:00",
-      "tanda": "2026-12-21-1918",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Dónde guardarías una camiseta así?",
-        "datoLocal": "A los 6 años, Leo estuvo en el Coloso el día del debut de Maradona en Newell's: 7 de octubre de 1993, ante Emelec.",
-        "ideaNota": "Buscar a hinchas leprosos que hayan estado en el debut de Diego y que muestren sus recuerdos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/12/messi-con-camiseta-de-newells-1024x683.jpg",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "PitchdGroundhopping / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-messi-firma-camiseta-newells-maradona-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jarmoluk / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé la historia de esa 10",
-      "carrusel": [
-        {
-          "etiqueta": "El gesto",
-          "titular": "Su firma, sobre el número 10",
-          "texto": "La camiseta es una **réplica** de la que Maradona vistió en Newell's. Se la llevó **Marito De Stéfano** y Messi la firmó en la espalda."
-        },
-        {
-          "etiqueta": "La historia",
-          "titular": "El homenaje que dio la vuelta al mundo",
-          "texto": "El **29 de noviembre de 2020**, tras un gol a **Osasuna**, Messi mostró una réplica igual debajo de la del Barcelona. Diego había muerto cuatro días antes."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-epe-factura-unico-vencimiento",
       "cat": "noticias",
       "volanta": "LUZ",
@@ -2162,63 +2250,6 @@
           "etiqueta": "Lo que viene",
           "titular": "Arranca el 20 de enero",
           "texto": "Boca, el último campeón, abre el torneo. En el **bombo 5**, el de los posibles rivales rosarinos, aparecen **Douglas Haig**, **Arsenal** y Excursionistas."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-identificaron-victima-zona-sur",
-      "cat": "noticias",
-      "volanta": "ZONA SUR",
-      "titulo": "Identificaron al hombre asesinado cerca de la colectora",
-      "resumen": "La víctima del ataque del sábado es Alan Domínguez, de 30 años. El otro baleado fue operado en el Heca y está estable. El motivo sigue sin conocerse.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/policiales/identificaron-un-joven-asesinado-este-fin-semana-la-zona-sur-rosario-n10298823.html",
-      "fecha": "2026-12-21T15:45:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué cambiarías para que tu barrio sea más seguro de noche?",
-        "datoLocal": "Ocurrió en Pago de los Arroyos al 6800, entre la colectora José María Rosa y Arequito, en San Martín Sur.",
-        "ideaNota": "Hablar con vecinos de San Martín Sur sobre la iluminación y los patrullajes en la colectora."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/5f0e722d32c6254ba35964b7e168cf79/adjuntos/203/imagenes/103/605/0103605207/642x0/smart/zona-sur-jose-maria-rosa-900-2112.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/1e00e23c-c91b-483a-8bdc-1b102472e42a.jpg?width=1200&height=851",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-identificaron-victima-zona-sur-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: ValynPi14 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué se sabe hasta ahora",
-      "carrusel": [
-        {
-          "etiqueta": "El caso",
-          "titular": "Confirmaron quién era la víctima",
-          "texto": "A **Alan Domínguez** lo hallaron en José María Rosa al 900, a unos **100 metros** del ataque. El sobreviviente recibió **cuatro balazos**."
-        },
-        {
-          "etiqueta": "La investigación",
-          "titular": "Una moto y cinco cartuchos",
-          "texto": "En la zona había una **KTM Duke 200**, dos proyectiles y **cinco cartuchos calibre 22**. La fiscal **Agustina Eiris** pidió testimonios y cámaras."
         }
       ]
     },
