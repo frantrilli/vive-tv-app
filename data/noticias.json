@@ -1,7 +1,381 @@
 {
-  "actualizado": "2026-12-21T23:20:00-03:00",
-  "tanda": "2026-12-21-2320",
+  "actualizado": "2026-12-22T00:23:00-03:00",
+  "tanda": "2026-12-22-0023",
   "items": [
+    {
+      "id": "2026-12-22-alerta-amarilla-martes",
+      "cat": "alerta",
+      "volanta": "CLIMA",
+      "titulo": "Martes con alerta amarilla en Rosario: ráfagas de hasta 90 km/h",
+      "resumen": "Se esperan tormentas durante todo el martes y el aviso del Servicio Meteorológico llegaría hasta la mañana del miércoles. También puede caer granizo.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-martes-alerta-amarillo-que-seguiria-el-miercoles-n10298892.html",
+      "fecha": "2026-12-21T23:39:00-03:00",
+      "tanda": "2026-12-22-0023",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
+        "datoLocal": "Para el 24 a la mañana hay hasta 70% de probabilidad de tormentas fuertes. A la tarde quedarían algunas aisladas.",
+        "ideaNota": "Consultar a Protección Civil qué zonas de la ciudad miran con más atención por las lluvias."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/087ace7e1054574a033c6eac6fc3dc82/adjuntos/203/imagenes/103/606/0103606057/2026-12-21-clima-by_smeccia-80794281.jpg",
+          "fuente": "La Capital",
+          "credito": "S. Meccia / La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-alerta-amarilla-martes-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: StockSnap / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá el pronóstico hasta Navidad",
+      "carrusel": [
+        {
+          "etiqueta": "Este martes",
+          "titular": "Tormentas a lo largo de todo el día",
+          "texto": "La temperatura irá de **22 a 32 grados**. Puede haber mucha agua en poco tiempo, granizo, actividad eléctrica y ráfagas de hasta **90 km/h**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Así vienen Nochebuena y Navidad",
+          "texto": "Miércoles: alerta hasta la **mañana**. Jueves 24: hasta **70%** de chance de tormentas fuertes temprano. Viernes 25: baja probabilidad de lluvia y **30 grados** de máxima."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-icardi-ofrecido-independiente",
+      "cat": "deporte",
+      "volanta": "MERCADO DE PASES",
+      "titulo": "Icardi está libre y lo ofrecieron a Independiente",
+      "resumen": "El delantero rosarino terminó su contrato con Galatasaray y querría jugar en el país, según periodistas deportivos. El club no confirmó contactos.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/",
+      "fecha": "2026-12-21T22:07:00-03:00",
+      "tanda": "2026-12-22-0023",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te gustaría ver a Icardi en el fútbol argentino?",
+        "datoLocal": "Es rosarino y su nombre también había sonado para Newell's, pero no hubo acuerdo.",
+        "ideaNota": "Preguntarles a hinchas de la Lepra si lo hubieran querido en el Parque."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/GNGO7CS7IRH73KYAEXR5XDN7JA.JPG?auth=97de45d0647ba98e4d60cf8ea20722d7c44c5195f1798765220f571372ae31ef&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "REUTERS / Dilara Senkaya",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/YHA3JUMJY5CAJBYJ3375BJVJPM.JPG?auth=24dd1a97f52e3387883cc6535db423f088dc4b9e40064ec884bdef0931b31c73&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "REUTERS / Dilara Senkaya",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-icardi-ofrecido-independiente-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué hay de cierto y qué falta",
+      "carrusel": [
+        {
+          "etiqueta": "La versión",
+          "titular": "Quedó sin club y con ganas de volver",
+          "texto": "Tiene **33 años** y suma **251 goles** en su carrera. Su último partido en la liga turca fue el **17 de mayo** y rechazó una oferta del Lokomotiv de Moscú."
+        },
+        {
+          "etiqueta": "Lo que falta",
+          "titular": "Por ahora, nada confirmado",
+          "texto": "Independiente **no confirmó** charlas con su entorno y arrastra una **deuda** que limita las compras. **Gustavo Álvarez** acaba de asumir como técnico."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-boda-tini-nicki-nicole-show",
+      "cat": "noticias-am",
+      "volanta": "ESPECTÁCULOS",
+      "titulo": "Nicki Nicole también cantó en la boda de Tini y De Paul",
+      "resumen": "La rosarina subió al escenario junto a otras artistas invitadas en el show de La T y La M, según contó Yanina Latorre en América TV.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/teleshow/2026/12/22/los-artistas-que-se-subieron-al-escenario-en-la-boda-de-tini-stoessel-y-rodrigo-de-paul-de-la-t-y-la-m-a-maria-becerra-y-nicki-nicole/",
+      "fecha": "2026-12-21T21:23:00-03:00",
+      "tanda": "2026-12-22-0023",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿A qué artista llevarías a cantar a tu casamiento?",
+        "datoLocal": "Hubo varios rosarinos en la fiesta: además de Nicki Nicole estuvieron Messi y Antonela, que bailaron.",
+        "ideaNota": "Hablar con bandas y DJ de Rosario sobre qué temas piden hoy en los casamientos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/WNZU2O4MZNFKBBVZNYGGOU4ENY.PNG?auth=536a8685e87ce4d0ad03393299dc92f3e93365c045a596c3a93cdf7d81070cac&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/VEMGCFEUSNCGJMRGYNJAQ67DEI.png?auth=795c38471b4f7e189b106243cf5d9d37ce0e81eb926f15ddecdb6fd38c188acf&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-boda-tini-nicki-nicole-show-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: ClickerHappy / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate quiénes se animaron a cantar",
+      "carrusel": [
+        {
+          "etiqueta": "El show",
+          "titular": "La T y La M tocaron más de una hora",
+          "texto": "De Paul cantó un tema con la banda. También se sumaron **María Becerra**, **Nicki Nicole**, **Ángela Torres** y **Jimena Barón**."
+        },
+        {
+          "etiqueta": "La fiesta",
+          "titular": "Karaoke, vals moderno y baile",
+          "texto": "**Tini** cantó sus propios temas, **Pampita** desfiló y **Messi y Antonela** salieron a bailar. El festejo siguió hasta la madrugada."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-riquelme-video-vestuario-tevez",
+      "cat": "deporte",
+      "volanta": "DETRÁS DE ESCENA",
+      "titulo": "Riquelme, Messi y Tevez: el video del vestuario que mostró Boca",
+      "resumen": "El club difundió imágenes inéditas de la despedida del Apache. Román pasó por los dos vestuarios antes del partido y charló con las figuras.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
+      "fecha": "2026-12-21T21:45:00-03:00",
+      "tanda": "2026-12-22-0023",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué charla de ese vestuario te hubiera gustado escuchar?",
+        "datoLocal": "Entre los protagonistas del video está el rosarino Lionel Messi, que conversó con Riquelme antes de salir a la cancha.",
+        "ideaNota": "Juntar a hinchas rosarinos de Boca para que cuenten cómo vivieron la despedida."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/KKVCWBUTKZGLTBVEYASQV7VQ2I.png?auth=199fec0d8b9669c9959228fe3795d7cdfab694757ed2b265f4ec288649870a3b&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Capturas del video de Boca Juniors / Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/QJMQ25S2XNHPPHK7WMGN52YK3Y.JPG?auth=0fcd94f9077e4a6eff2ec2bb91799b13af90287fd96160406d0a9dde08c672de&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797814179592/sites/rosario3/img/2026/12/20/00025038-03.jpg_674994428.jpg",
+          "fuente": "Rosario3",
+          "credito": "FotoBaires",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Juan_Rom%C3%A1n_Riquelme_-_2019.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Todo Noticias / CC BY 3.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg/1280px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "ProtoplasmaKid / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Mirá a quiénes saludó Román",
+      "carrusel": [
+        {
+          "etiqueta": "El video",
+          "titular": "Abrazos con leyendas del fútbol",
+          "texto": "Aparecen **Bianchi**, **Agüero**, **Caniggia** y **Buffon**, a quien Riquelme le agradeció el viaje. **Bonucci** le pidió que le firmara una camiseta de Boca."
+        },
+        {
+          "etiqueta": "El detalle",
+          "titular": "Por qué Román no jugó",
+          "texto": "Arrastra molestias en la **rodilla** después de una operación. Tevez lo quería en la cancha con **Palermo**, pero siguió todo desde su **palco**, con el mate."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-river-conferencia-cantilo",
+      "cat": "deporte",
+      "volanta": "RIVER",
+      "titulo": "River convocó a una conferencia: qué podría anunciar este martes",
+      "resumen": "Será a las 18 en el predio de Cantilo, con Di Carlo, Francescoli y Ponzio. Se espera que hablen de la continuidad del técnico.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/22/river-plate-anuncio-una-conferencia-para-este-martes-los-tres-anuncios-que-se-esperan/",
+      "fecha": "2026-12-21T22:38:00-03:00",
+      "tanda": "2026-12-22-0023",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Ponzio es el técnico ideal para River en 2027?",
+        "datoLocal": "Paulo Ferrari dejó las inferiores de Central y suena para trabajar con Ponzio. La nota sobre la conferencia no lo menciona.",
+        "ideaNota": "Preguntar en Arroyito cómo cayó la salida de Ferrari."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/AFB2FTFIDVA4DHRCXXTCVR6HVY.JPG?auth=984a44533d505057b66cae4d7a2c91d10839d3102b38a66814d274df25c400ef&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Fotobaires",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/F5UMURUJXBHB5MQH4HYZTULTXE.jpg?auth=c2e33e666ff0320fc76ad0a28b6156e37edb5717f8a61e066512da845d3ce9a6&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Adrián Escandar / Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/NC7LUAWIK5ACLDZRHXGVBD6LOQ.jpg?auth=8460eda2e93d417ec0ed61002a051bb3606fbf584381beb46494ea76956de4d2&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-river-conferencia-cantilo-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: derJani / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé los temas que se esperan",
+      "carrusel": [
+        {
+          "etiqueta": "La cita",
+          "titular": "A las 18 y con predio nuevo",
+          "texto": "El club inaugura **Cantilo**, a **1 km** del Monumental: tiene **seis canchas** y un edificio de 5.000 m². Ahí hará la pretemporada."
+        },
+        {
+          "etiqueta": "Lo que suena",
+          "titular": "Los nombres para acompañar a Ponzio",
+          "texto": "**Ariel Rojas** es candidato a sumarse al cuerpo técnico. También se menciona a **Maidana** y **Enzo Pérez**. Ninguno está **confirmado**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-condores-tafi-carbofurano",
+      "cat": "noticias",
+      "volanta": "AMBIENTE",
+      "titulo": "Un plaguicida mató a los cinco cóndores hallados en Tucumán",
+      "resumen": "El análisis detectó carbofurano, un veneno letal para las aves aun en dosis mínimas. Falta saber si alguien lo puso a propósito.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/sociedad/2026/12/21/tucuman-confirmaron-que-un-plaguicida-fue-lo-que-mato-a-los-cinco-condores-andinos-en-tafi-del-valle/",
+      "fecha": "2026-12-21T20:45:00-03:00",
+      "tanda": "2026-12-22-0023",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué pena debería tener quien envenena fauna silvestre?",
+        "datoLocal": "El cóndor andino está catalogado como especie amenazada en la Argentina.",
+        "ideaNota": "Consultar a especialistas de Rosario qué riesgos tiene este plaguicida y cómo se controla."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/FJSXDREQP5BP3KJ6XMBI3COOPU.webp?auth=bdb92d164555107a357cf0a1fc50cbdd459fa6493ca8719ae35e82364da5ec27&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/GSOGL3JDIFCGJJZSGKSDFEMDUA.jpg?auth=96a8fd3ad649cc8c89bd0b421fb024785b0d8bd8c754333035d9ca81b3fc5194&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Parques Nacionales Naturales",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/HVH4R6IKUZTCWQY6XKSTOWXPAQ.jpg?auth=c69aa86be4dc542a47bc528c0e350c1936e41b29001f26e24c39d34a4f8ab9d5&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "REUTERS / Iván Alvarado",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-condores-tafi-carbofurano-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jmarti20 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué se sabe del caso",
+      "carrusel": [
+        {
+          "etiqueta": "El hallazgo",
+          "titular": "Estaban cerca del cerro El Pelao",
+          "texto": "Los **cinco cóndores** aparecieron muertos en **Tafí del Valle**. Un laboratorio porteño estudió el contenido de sus buches y encontró **carbofurano**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "El caso va camino a la Justicia",
+          "texto": "La Dirección de Fauna de Tucumán avanzará con una **denuncia penal**. Hay que determinar cómo llegó el veneno y si afectó a **otros animales**."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-mirtha-ultimo-programa-emision",
       "cat": "noticias-am",
@@ -194,128 +568,6 @@
           "etiqueta": "La letra chica",
           "titular": "No toda la plata está disponible ya",
           "texto": "Unos **$82.000 millones** están en una cuenta; el resto, en **instrumentos financieros**. Se libera **por etapas** y la norma no fija cuánto recibe cada obra social."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-onu-interina-grossi",
-      "cat": "noticias",
-      "volanta": "ONU",
-      "titulo": "La ONU tendrá jefa interina y Grossi sigue sin los votos",
-      "resumen": "Sin acuerdo para reemplazar a Guterres, el Consejo de Seguridad propuso a la guyanesa Catherine Pollard. El candidato argentino arrastra tres vetos, según Infobae.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/america/2026/12/21/crisis-inedita-en-la-onu-ante-la-ausencia-de-un-acuerdo-politico-el-consejo-de-seguridad-nombro-a-una-secretaria-general-interina/",
-      "fecha": "2026-12-21T17:59:00-03:00",
-      "tanda": "2026-12-21-2320",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Creés que un argentino puede llegar a conducir la ONU?",
-        "datoLocal": "El reclamo argentino por Malvinas pesa en contra: es el motivo del veto británico a Grossi, según la nota.",
-        "ideaNota": "Hablar con docentes de Relaciones Internacionales de la UNR sobre las chances de Grossi."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797885728116/sites/rosario3/img/2026/12/21/grossi.jpg_191268270.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797889474556/sites/rosario3/img/2026/12/21/onu_1.jpg_726409099.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/ISZLWMRMURDVTKDAZIYY6WNTG4.jpg?auth=75a5fe2244111d781c155d8058d99ba59a5241a7dd984f6cf804e2418339846c&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-onu-interina-grossi-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Anfaenger / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo quedó el argentino",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Pollard, por dos meses",
-          "texto": "Ocuparía el cargo del **1 de enero al 28 de febrero**. Falta que la **Asamblea General** lo ratifique. El mandato de **Guterres** termina el 31 de diciembre."
-        },
-        {
-          "etiqueta": "El argentino",
-          "titular": "Ocho apoyos, pero tres vetos",
-          "texto": "**Grossi** sumó **8 votos** a favor en la última ronda. Para ganar hacen falta **9** y ningún veto, y lo frenan **Reino Unido, Francia y China**, según Infobae."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-la-campora-navidad-cristina-falso",
-      "cat": "noticias",
-      "volanta": "POLÍTICA",
-      "titulo": "Era falsa la invitación a pasar las Fiestas con Cristina",
-      "resumen": "Circuló un volante que convocaba a San José 1111. Mayra Mendoza, de La Cámpora, negó que fuera de la agrupación.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/21/la-campora-desmintio-haber-convocado-a-pasar-la-navidad-afuera-de-la-casa-de-cristina-kirchner/",
-      "fecha": "2026-12-21T20:02:00-03:00",
-      "tanda": "2026-12-21-2320",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te llegó el volante? ¿Chequeás antes de compartir?",
-        "datoLocal": "La agrupación anunció encuentros solidarios en unidades básicas de todo el país; la nota no precisa si habrá en Rosario.",
-        "ideaNota": "Hacer una pieza corta con consejos para reconocer un volante falso antes de reenviarlo."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/5YQYRPSOOJERJN27G45RHGQ3AQ.jpg?auth=de2e21995c4c127d15857b7e7f58615f5e58f484c7e73d233b185e5d3ee18258&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/CFK_2024.jpg/1280px-CFK_2024.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "EneasMx / CC BY 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-la-campora-navidad-cristina-falso-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Andypoland / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué decía el volante",
-      "carrusel": [
-        {
-          "etiqueta": "El volante",
-          "titular": "Citaba a llevar silla y mesa",
-          "texto": "La imagen invitaba a reunirse el **24 y el 31** frente a la casa de la expresidenta. **Mayra Mendoza** aclaró en X que era **falsa**."
-        },
-        {
-          "etiqueta": "El contexto",
-          "titular": "Sigue presa en su domicilio",
-          "texto": "La Justicia le sacó la **tobillera** y ya no necesita permiso para recibir **visitas**. Continúa con **prisión domiciliaria** por la causa Vialidad."
         }
       ]
     },
@@ -515,71 +767,6 @@
       ]
     },
     {
-      "id": "2026-12-21-lula-invito-villarruel",
-      "cat": "noticias",
-      "volanta": "BRASIL",
-      "titulo": "Lula invitó a Villarruel a su asunción, pero no a Milei",
-      "resumen": "La vice recibió la invitación para el acto del 5 de enero en Brasilia, según UOL y Ámbito. Milei, por ahora, no fue invitado.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/lula-invito-a-villarruel-a-su-asuncion-pero-todavia-no-a-milei-nid21122026/",
-      "fecha": "2026-12-21T19:03:00-03:00",
-      "tanda": "2026-12-21-2217",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Villarruel tendría que ir a la asunción de Lula?",
-        "datoLocal": "Argentina y Brasil retiraron a sus embajadores por tiempo indeterminado, según Ámbito.",
-        "ideaNota": "Consultar a exportadores de la región qué esperan de la relación con Brasil en 2027."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/la-vicepresidenta-victoria-3R4ISJTAP5DSBF7SC6QHC4GQJQ.JPG?auth=b90bbc5e8bacd0209474d5cde3ae37723fb9ff2aa065210bebe0e970442006a7&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Hernán Zenteno / La Nación",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Mikhail_Mishustin_and_Luiz_In%C3%A1cio_Lula_da_Silva_%282026-02-05%29.jpg/1280px-Mikhail_Mishustin_and_Luiz_In%C3%A1cio_Lula_da_Silva_%282026-02-05%29.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "government.ru / CC BY 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.ambito.com/p/0119d1e643870a1c8f334dabb3eb5fe1/adjuntos/239/imagenes/043/643/0043643513/730x0/smart/victoria-villarruel.jpg",
-          "fuente": "Ámbito",
-          "credito": "Ámbito",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-lula-invito-villarruel-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: renatolaky / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de quiénes están invitados",
-      "carrusel": [
-        {
-          "etiqueta": "Los invitados",
-          "titular": "Una lista con varios opositores",
-          "texto": "También fueron convocados **Cristina Kirchner**, Kicillof, Massa, Macri, Duhalde y Alberto Fernández. **Massa** ya confirmó que va, según La Nación."
-        },
-        {
-          "etiqueta": "El acto",
-          "titular": "El 5 de enero, en Brasilia",
-          "texto": "Lula empezará su **cuarto mandato**. Se esperan al menos **26 mandatarios** y 100 delegaciones. La invitación llega en plena crisis diplomática con la Casa Rosada."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-libra-pia-recurso-queja",
       "cat": "noticias",
       "volanta": "$LIBRA",
@@ -641,63 +828,6 @@
           "etiqueta": "El origen",
           "titular": "Un posteo de febrero de 2025",
           "texto": "Milei difundió el token en X el **14 de febrero de 2025**. El precio subió y se derrumbó. El **23 de octubre** pasado la Justicia sobreseyó al Presidente, a su hermana y a otros nueve."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-tolosa-paz-candidata-gobernadora",
-      "cat": "noticias",
-      "volanta": "ELECCIONES 2027",
-      "titulo": "Tolosa Paz se lanzó: quiere ser gobernadora bonaerense",
-      "resumen": "La diputada lo confirmó en Radio 10. Es la segunda figura del peronismo que se anota para suceder a Kicillof, después de Juan Grabois.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/victoria-tolosa-paz-lanzo-su-candidatura-a-gobernadora-por-la-provincia-de-buenos-aires-nid21122026/",
-      "fecha": "2026-12-21T17:30:00-03:00",
-      "tanda": "2026-12-21-2217",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Las PASO tienen que volver en 2027?",
-        "datoLocal": "Tolosa Paz pide una primaria abierta nacional, que también definiría candidaturas en el resto del país.",
-        "ideaNota": "Preguntar a dirigentes del peronismo rosarino si apoyan una PASO nacional."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/la-diputada-de-union-por-la-patria-uxp-victoria-CXXL5VVFXVCILNHASGLEKMLI74.jpeg?auth=bdc5197e194bade844aaf2341ae0dcaa16b8c73d9db6171f88587f0e57ba0665&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "La Nación",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/la-diputada-de-union-por-la-patria-uxp-victoria-JT2TCEZVSZBSTOFGYHHOIQUDKM.jpg?auth=6f2d672ec8c927b8df43a0dd088fcaead3b25d8387918d2a3167e5c36f2a9dd7&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Hernán Zenteno / La Nación",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-tolosa-paz-candidata-gobernadora-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: planet_fox / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé qué propone para la interna",
-      "carrusel": [
-        {
-          "etiqueta": "Qué propone",
-          "titular": "Que la interna se vote",
-          "texto": "Pide una **PASO bonaerense** para ordenar al peronismo y otra **nacional**. Su idea es que quien salga segundo complete la fórmula como **vice**."
-        },
-        {
-          "etiqueta": "El contexto",
-          "titular": "Kicillof deja el cargo en 2027",
-          "texto": "**Grabois** se había anotado una semana antes. Tolosa Paz sumó a su programa cuentas públicas, impuestos, educación y **seguridad**."
         }
       ]
     },
@@ -1621,63 +1751,6 @@
       ]
     },
     {
-      "id": "2026-12-21-ciberataque-coto-la-anonima",
-      "cat": "ahora",
-      "volanta": "COMPRAS",
-      "titulo": "También La Anónima: ya son dos los súper con ciberataques",
-      "resumen": "Coto y La Anónima activaron sus protocolos de seguridad a días de Navidad. No está confirmado que se hayan filtrado datos de clientes.",
-      "fuente": "RedBoing",
-      "url": "https://redboing.com/alerta-en-los-supermercados-dos-grandes-cadenas-sufrieron-ciberataques-antes-de-navidad/",
-      "fecha": "2026-12-21T15:21:00-03:00",
-      "tanda": "2026-12-21-1918",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Comprás en el súper por internet o preferís ir en persona?",
-        "datoLocal": "La tienda online de Coto está fuera de servicio desde el sábado 19. Si esperabas un pedido navideño, conviene consultar con la empresa.",
-        "ideaNota": "Consultar a un especialista en ciberseguridad de Rosario qué hacer si tenés la tarjeta cargada en una tienda online."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/08/ventas-supermercados-1024x576.jpg",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Supermercado_Coto_en_Flores%2C_Ciudad_de_Buenos_Aires.jpg/1280px-Supermercado_Coto_en_Flores%2C_Ciudad_de_Buenos_Aires.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Just a Man / CC BY 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-ciberataque-coto-la-anonima-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Innovalabs / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué se sabe hasta ahora",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Dos cadenas, el mismo problema",
-          "texto": "Los ataques alcanzaron los sistemas de **Coto** y **La Anónima**. Coto frenó de forma preventiva su **venta online**, caída desde el sábado."
-        },
-        {
-          "etiqueta": "Tus datos",
-          "titular": "Sin filtración confirmada",
-          "texto": "No se confirmó que haya **tarjetas expuestas** ni compras anteriores comprometidas. El **alcance** de los ataques todavía no se conoce."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-inundaciones-corrientes-chaco",
       "cat": "alerta",
       "volanta": "LITORAL",
@@ -2397,63 +2470,6 @@
           "etiqueta": "En Santa Fe",
           "titular": "Provincia y Muni, en la misma línea",
           "texto": "Pullaro firmó el asueto provincial el **17 de diciembre**: el 24 **desde las 12** y el 31 todo el día. Rosario también lo dispuso. **Bancos y privados**, afuera."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-alerta-naranja-nochebuena",
-      "cat": "alerta",
-      "volanta": "ALERTA NARANJA",
-      "titulo": "Renuevan el alerta naranja y Nochebuena tendría tregua",
-      "resumen": "El SMN actualizó esta mañana el alerta naranja por tormentas fuertes para Rosario y el sur santafesino, con hasta 100 mm y ráfagas de más de 90 km/h. El martes sigue en amarillo y el jueves a la noche aflojaría.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/se-renovo-el-alerta-naranja-fuertes-tormentas-como-estara-el-tiempo-nochebuena-n10298734.html",
-      "fecha": "2026-12-21T11:08:00-03:00",
-      "tanda": "2026-12-21-1212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Armás la mesa de Nochebuena afuera o adentro? Contanos",
-        "datoLocal": "Rige para los departamentos Rosario, San Lorenzo, Constitución, Iriondo y General López",
-        "ideaNota": "Recorrer zonas de Rosario que se suelen anegar y ver cómo se preparan los vecinos"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/f8acdf7e2b2a54ef0765c038411c6a00/adjuntos/203/imagenes/100/049/0100049222/1200x675/smart/2022-02-27-tormenta-rosariojpg.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital / Archivo",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/c259dd35021164138968e9830914e0c4/adjuntos/203/imagenes/103/603/0103603736/2026-12-20-clima-cmutti-78755839.jpg",
-          "fuente": "La Capital",
-          "credito": "Celina Mutti Lovera / La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-alerta-naranja-nochebuena-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: ELG21 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá el pronóstico día por día",
-      "carrusel": [
-        {
-          "etiqueta": "Hoy",
-          "titular": "Tormentas fuertes y granizo",
-          "texto": "Se esperan entre **70 y 100 mm**, ráfagas que pueden pasar los **90 km/h** y granizo. La máxima de hoy ronda los **34 grados**."
-        },
-        {
-          "etiqueta": "La semana",
-          "titular": "Martes amarillo y respiro en Nochebuena",
-          "texto": "El martes rige **alerta amarilla** todo el día, el miércoles sigue inestable y el **jueves a la noche** habría tregua. En **Navidad** volverían tormentas aisladas."
         }
       ]
     }
