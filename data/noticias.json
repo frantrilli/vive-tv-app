@@ -1,7 +1,422 @@
 {
-  "actualizado": "2026-12-22T09:19:00-03:00",
-  "tanda": "2026-12-22-0919",
+  "actualizado": "2026-12-22T10:19:00-03:00",
+  "tanda": "2026-12-22-1019",
   "items": [
+    {
+      "id": "2026-12-22-barrios-sin-luz-rosario",
+      "cat": "ahora",
+      "volanta": "ROSARIO",
+      "titulo": "Casi un día sin luz: el reclamo de vecinos del barrio Matheu",
+      "resumen": "La zona sur es la más afectada por los cortes que siguieron al apagón del lunes. La EPE admite que todavía hay usuarios con problemas.",
+      "fuente": "Radiofónica",
+      "url": "https://radiofonica.com/rosario-no-da-mas-del-calor-barrios-sin-luz-y-una-ola-de-reclamos-por-baja-tension/",
+      "fecha": "2026-12-22T10:09:00-03:00",
+      "tanda": "2026-12-22-1019",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tenés luz en tu barrio? Contanos desde dónde y hace cuánto",
+        "datoLocal": "Los problemas se concentran en la zona sur. También hubo complicaciones en Casiano Casas y muchos reclamos por baja tensión.",
+        "ideaNota": "Ir a barrio Matheu, hablar con los vecinos y preguntarle a la EPE cuándo normaliza el servicio."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/38c87775e68c75f4ccd54067eeb2b261/adjuntos/203/imagenes/103/604/0103604646/1200x675/smart/corte-luz.jpg",
+          "fuente": "La Capital",
+          "credito": "Sebastián Suárez Meccia / La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://radiofonica.com/wp-content/uploads/2026/03/epe-santa-fe.jpg",
+          "fuente": "Radiofónica",
+          "credito": "Radiofónica",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://elmonterizo.com/storage/articles/263312.webp",
+          "fuente": "El Monterizo",
+          "credito": "El Monterizo",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-barrios-sin-luz-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: geralt / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué zonas siguen con problemas",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasa",
+          "titular": "Matheu, el caso más crítico",
+          "texto": "Según los vecinos, hay cuadras que acumulan **casi un día entero** sin electricidad. En el centro, el corte del lunes al mediodía había durado cerca de **una hora**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Generadores para sostener la red",
+          "texto": "La EPE usó **equipos de generación** en la zona sur para no extender los cortes. Atribuye la **baja tensión** a la seguidilla de días de mucho calor."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-audiencia-assa-rosario",
+      "cat": "noticias",
+      "volanta": "TARIFAS",
+      "titulo": "Agua: mañana se debate en Rosario cómo se calcula la boleta",
+      "resumen": "La audiencia pública de Aguas Santafesinas es este miércoles a las 9 en la Estación Fluvial. Hay 34 inscriptos y 14 van a hablar.",
+      "fuente": "El Litoral",
+      "url": "https://www.ellitoral.com/politica/assa-audienciapublica-rosario-lisandroenrico-aguassantafesinas-regimentarifario-tarifas-estacionfluvial-entereguladordeserviciossanitarios-aguapotable-tarifasocial_0_OomlAJYs05.html",
+      "fecha": "2026-12-22T07:00:00-03:00",
+      "tanda": "2026-12-22-1019",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cuánto te vino la última boleta del agua?",
+        "datoLocal": "Es en el Salón Amarras de la Estación Fluvial, con modalidad presencial y virtual. Iba a ser hoy y se pasó un día.",
+        "ideaNota": "Cubrir la audiencia y comparar con vecinos las boletas de agua de principio y de fin de año."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.ellitoral.com/images/2026/12/21/kDcN1C532_1300x655__1.jpg",
+          "fuente": "El Litoral",
+          "credito": "El Litoral",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.cfin.com.ar/wp-content/uploads/2026/05/aguas-santafesinas.jpg",
+          "fuente": "CFIN",
+          "credito": "CFIN",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.ellitoral.com/images/2026/12/21/e-msFAXuL_450x680__2.jpg",
+          "fuente": "El Litoral",
+          "credito": "El Litoral",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-audiencia-assa-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: com77380 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué se va a discutir",
+      "carrusel": [
+        {
+          "etiqueta": "Qué se discute",
+          "titular": "Una tarifa que se actualiza sola",
+          "texto": "El nuevo régimen ajusta por salarios, inflación e insumos. En los últimos meses el servicio subió cerca de un **25% promedio**. No se trata un pedido puntual de aumento."
+        },
+        {
+          "etiqueta": "Mañana",
+          "titular": "Quiénes van a exponer",
+          "texto": "Abren el ministro **Lisandro Enrico** y las autoridades de la empresa. Entre los inscriptos están la **Defensoría del Pueblo** y entidades de consumidores. Se hablará de la **Tarifa Social**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-parana-santa-fe-640",
+      "cat": "alerta",
+      "volanta": "PARANÁ",
+      "titulo": "El Paraná pasaría los 6 metros en Santa Fe antes de fin de año",
+      "resumen": "El INA corrigió hacia arriba su pronóstico: más de 6,20 metros a comienzos de enero. El intendente Poletti habla de unos 6,40.",
+      "fuente": "RosarioPlus / Aire de Santa Fe",
+      "url": "https://www.rosarioplus.com/en-otros-temas/ambiente/el-parana-sigue-creciendo-y-podria-superar-ampliamente-los-6-metros-en-santa-fe_a6b29795b1aa56c5981385f65",
+      "fecha": "2026-12-22T09:46:00-03:00",
+      "tanda": "2026-12-22-1019",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Vivís cerca del río? Mandanos cómo está hoy la costa",
+        "datoLocal": "Para Rosario, el INA proyectaba 5,35 metros cerca del 10 de enero, por encima del nivel de evacuación (5,25), según Cadena 3 el 20 de diciembre.",
+        "ideaNota": "Recorrer la costa rosarina y consultar a Protección Civil qué plan hay si el río pasa los 5,25 metros."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/87b2619db53daff20db4902bcee31aff/adjuntos/268/imagenes/003/973/0003973878/1200x0/smart/laguna-setubal-vegetacion-embalsado-crecida-el-rio-parana-santa-fe-el-nino-1.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Nico Ferrero / AIRE Digital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/b00fc758-2033-4e21-a593-70f6559e24e8.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-parana-santa-fe-640-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Peggychoucair / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números de la crecida",
+      "carrusel": [
+        {
+          "etiqueta": "Hoy",
+          "titular": "A 39 centímetros de la evacuación",
+          "texto": "El lunes al mediodía el río midió **5,31 metros** en el puerto de Santa Fe. La cota de evacuación es **5,70**. Hay **330 personas** alojadas en centros de asistencia."
+        },
+        {
+          "etiqueta": "Lo que viene",
+          "titular": "Superaría el pico de noviembre",
+          "texto": "El máximo de este año fue de **5,88 metros**. La suba llega por las lluvias en la cuenca del río Paraguay. La ciudad prepara un **tercer centro** para evacuados."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-pj-rosario-defensa",
+      "cat": "noticias",
+      "volanta": "JUSTICIA",
+      "titulo": "Ataque al PJ de Rosario: la defensa no va a negar la autoría",
+      "resumen": "El abogado del hombre de 56 años discute el delito: dice que fue daño y no intimidación pública. La imputativa estaba prevista para esta mañana.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/el-abogado-del-acusado-por-el-ataque-al-pj-no-vamos-a-discutir-la-autoria_623911",
+      "fecha": "2026-12-22T09:44:00-03:00",
+      "tanda": "2026-12-22-1019",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo debería responder la Justicia ante un ataque a una sede partidaria?",
+        "datoLocal": "El fuego fue el 8 de diciembre a la madrugada en la puerta de la sede de Sarmiento al 1700.",
+        "ideaNota": "Seguir la audiencia y explicar con un penalista qué diferencia hay entre daño e intimidación pública."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/dbca319d-7f0f-41fb-9cae-e952060cd41a.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/f9a1ad998b545335c3ee53ee8eda35df/adjuntos/203/imagenes/103/600/0103600804/642x0/smart/elementos-secuestrados-la-pdi-al-presunto-autor-del-ataque-incendiario-contra-la-sede-del-pj-rosario.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-pj-rosario-defensa-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: qimono / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué plantea cada parte",
+      "carrusel": [
+        {
+          "etiqueta": "La defensa",
+          "titular": "Niega un motivo político",
+          "texto": "El abogado **Carlos Varela** sostiene que el acusado no tiene vínculo partidario. También descarta relación con la **visita de Milei** a Rosario."
+        },
+        {
+          "etiqueta": "La acusación",
+          "titular": "Qué busca la Fiscalía",
+          "texto": "Apunta a **daños e intimidación pública**. El hombre, de **56 años**, fue detenido por la PDI diez días después del ataque. No hubo heridos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-el-nino-pico-enero",
+      "cat": "noticias",
+      "volanta": "CLIMA",
+      "titulo": "El Niño llega a su pico en enero y seguiría fuerte hasta marzo",
+      "resumen": "Lo prevé la Organización Meteorológica Mundial. Para el Litoral argentino el pronóstico estacional marca más lluvias que lo normal.",
+      "fuente": "Cadena 3 / Infobae",
+      "url": "https://www.cadena3.com/noticia/super-nino-en-argentina-en-vivo/la-omm-alerta-que-el-nino-alcanzara-su-pico-en-enero-con-80--de-probabilidad-de-seguir-hasta-mayo_623910",
+      "fecha": "2026-12-22T09:42:00-03:00",
+      "tanda": "2026-12-22-1019",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo te está pegando este verano de tormentas y calor?",
+        "datoLocal": "El Litoral aparece entre las zonas con más lluvias previstas. Son proyecciones de la temporada, no el pronóstico de cada día.",
+        "ideaNota": "Consultar a un meteorólogo de la región qué puede esperar Rosario en enero y febrero."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/de6fdd19-8576-453b-aed8-32f885c9cf0d.jpg?width=1200&height=900",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797937648446/sites/rosario3/img/2026/12/22/720_-_2026-12-06t113545_861_crop1797937647801.jpg_673822677.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-el-nino-pico-enero-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de cuánto podría durar",
+      "carrusel": [
+        {
+          "etiqueta": "El dato",
+          "titular": "El Pacífico, 3,2 grados más caliente",
+          "texto": "Esa fue la diferencia con lo normal en **noviembre** en la zona que se usa como referencia. Para **enero** se proyecta que llegue a **3,7 grados**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Bajaría de a poco en 2027",
+          "texto": "Hay un **80% de probabilidad** de que siga activo entre **marzo y mayo**, ya más débil. El **14 de enero** se publican los datos finales de temperatura de 2026."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-trump-invita-milei",
+      "cat": "noticias",
+      "volanta": "PAÍS",
+      "titulo": "Trump invitó a Milei a cenar en Mar-a-Lago el 29 de diciembre",
+      "resumen": "Es una cena con presidentes de la región que integran el Escudo de las Américas. La asistencia de Milei no está confirmada.",
+      "fuente": "Radiofónica",
+      "url": "https://radiofonica.com/milei-podria-despedir-el-ano-con-trump-lo-esperan-en-mar-a-lago-el-29-de-diciembre/",
+      "fecha": "2026-12-22T09:05:00-03:00",
+      "tanda": "2026-12-22-1019",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué tema debería llevar Argentina a esa mesa?",
+        "datoLocal": "El eje del bloque es el narcotráfico y el crimen organizado, un tema de peso en Rosario. Todavía no se conoce el temario.",
+        "ideaNota": "Preguntarle a un especialista en relaciones internacionales qué puede cambiar para la región."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://radiofonica.com/wp-content/uploads/2026/09/MileiTrump03.webp",
+          "fuente": "Radiofónica",
+          "credito": "Radiofónica",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://img.mdzol.com/kfWQG8cF_9_BMx1-IZNNlLXoRFYUvV0a6A3uRtvyrhM/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvNjAyLzAwMDE2MDI5NDIuanBn",
+          "fuente": "MDZ",
+          "credito": "Getty Images / MDZ",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-trump-invita-milei-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: 12019 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá quiénes están en la lista",
+      "carrusel": [
+        {
+          "etiqueta": "La invitación",
+          "titular": "La contó el presidente de Ecuador",
+          "texto": "**Daniel Noboa** difundió la convocatoria: es a las **18** y de traje. En la lista figuran también Kast, **Bukele**, Rodrigo Paz y Keiko Fujimori."
+        },
+        {
+          "etiqueta": "El contexto",
+          "titular": "Sería la segunda en dos semanas",
+          "texto": "Milei ya estuvo en esa residencia de Florida el **15 de diciembre**, en una cena del **G20**. El bloque se puso en marcha en **marzo**, en Miami."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-informalidad-laboral-44",
+      "cat": "noticias",
+      "volanta": "TRABAJO",
+      "titulo": "El 44% de los trabajadores está en la informalidad, según la UBA",
+      "resumen": "Es el dato del tercer trimestre, casi un punto más que hace un año. Entre los jóvenes el número trepa al 69,3%.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
+      "fecha": "2026-12-21T20:30:00-03:00",
+      "tanda": "2026-12-22-1019",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Trabajás en blanco, en negro o por tu cuenta?",
+        "datoLocal": "El informe es nacional y la nota no trae datos de Rosario. Entre los cuentapropistas, la informalidad llega al 65%.",
+        "ideaNota": "Salir a la peatonal a preguntarles a jóvenes cómo consiguieron su primer trabajo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.ambito.com/p/0123cbb1a48722fb4bbc13c3304df656/adjuntos/239/imagenes/029/751/0029751535/1200x675/smart/estudio-la-uca-revelo-que-la-informalidad-laboral-sigue-alta-pero-ingresos-mas-bajos.jpg",
+          "fuente": "Ámbito",
+          "credito": "Ámbito",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.ambito.com/p/0d5e63ccce6495b21cc348383046398e/adjuntos/239/imagenes/042/033/0042033926/jovenes-trabajopng.png?2024-12-11-16-11-05",
+          "fuente": "Ámbito",
+          "credito": "Freepik / Ámbito",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-informalidad-laboral-44-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jannonivergall / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá a quiénes les pega más",
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "Los cuentapropistas, los más expuestos",
+          "texto": "La informalidad alcanza al **65%** de los cuentapropistas y al **37,3%** de los asalariados. En total son **51.500 personas** más que hace un año."
+        },
+        {
+          "etiqueta": "El otro dato",
+          "titular": "Trabajar y no salir de la pobreza",
+          "texto": "En el segundo trimestre, el **23,5%** de los ocupados vivía en un hogar pobre. Entre los informales era el **37%** y entre los formales, el **13,1%**."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-ataque-francia-brown",
       "cat": "noticias",
@@ -815,55 +1230,6 @@
       ]
     },
     {
-      "id": "2026-12-22-asistencia-alimentaria-360-mil",
-      "cat": "noticias",
-      "volanta": "PROVINCIA",
-      "titulo": "Ya son 360.000 los santafesinos que reciben ayuda alimentaria",
-      "resumen": "La Provincia dice que la demanda sigue en alza, sobre todo en Rosario y Santa Fe. Ahora también piden comida clubes y centros de jubilados.",
-      "fuente": "UNO Santa Fe",
-      "url": "https://www.unosantafe.com.ar/santa-fe/asistencia-alimentaria-santa-fe-ya-alcanza-360000-personas-y-crece-la-demanda-clubes-y-centros-jubilados-n10298767.html",
-      "fecha": "2026-12-21T16:50:00-03:00",
-      "tanda": "2026-12-22-0820",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Conocés un club o comedor de tu barrio que necesite una mano?",
-        "datoLocal": "Rosario es una de las dos ciudades donde más se siente el aumento de los pedidos, según la ministra Victoria Tejeda.",
-        "ideaNota": "Pasar una tarde en un club de barrio que da la copa de leche y contar cómo se sostiene."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/0c495da20fe0433988de541b47b0577b/adjuntos/204/imagenes/101/458/0101458452/comedor-escolarjpg.jpg",
-          "fuente": "UNO Santa Fe",
-          "credito": "UNO Santa Fe",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-asistencia-alimentaria-360-mil-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: SwastikArora / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate quiénes piden ayuda ahora",
-      "carrusel": [
-        {
-          "etiqueta": "Qué cambió",
-          "titular": "De pelotas y materiales a copas de leche",
-          "texto": "Los **clubes** antes pedían obras o material deportivo y hoy suman la **merienda**. Algunos **centros de jubilados** abrieron comedores."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Escuelas de verano en enero",
-          "texto": "Van a recibir a **35.000 chicos** en **259 establecimientos** de los 19 departamentos, con clases de **natación** incluidas."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-choque-moto-combi-francia",
       "cat": "noticias",
       "volanta": "ROSARIO",
@@ -1092,128 +1458,6 @@
       ]
     },
     {
-      "id": "2026-12-22-escrituras-arroyo-seco",
-      "cat": "noticias",
-      "volanta": "ARROYO SECO",
-      "titulo": "Doce familias de Arroyo Seco ya tienen la escritura de su casa",
-      "resumen": "Son vecinos del barrio Asunción. La firma fue en el complejo Los Tiburones y también se rubricó un boleto de compraventa.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-region/arroyo-seco-se-firmaron-las-escrituras-12-nuevas-viviendas-familias-del-barrio-asuncion-n10298810.html",
-      "fecha": "2026-12-22T07:00:00-03:00",
-      "tanda": "2026-12-22-0723",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cuánto esperaste o esperás para tener tu escritura?",
-        "datoLocal": "Es en Arroyo Seco, al sur de Rosario: las 12 familias pasan a ser dueñas de manera oficial.",
-        "ideaNota": "Visitar a una de las familias en su primera Navidad con la escritura en la mano."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/0f4344199104f9c4ed4ef2e66710c881/adjuntos/203/imagenes/103/605/0103605104/1200x675/smart/arroyo-seco-escrituras-3.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/7095f534eb3e2ec4da268af1c32203a5/adjuntos/203/imagenes/103/605/0103605105/642x0/smart/arroyo-seco-escrituras-2.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/c04d7b3ed213728e526fa73ca2e16a70/adjuntos/203/imagenes/103/605/0103605106/642x0/smart/arroyo-seco-escrituras-4.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-escrituras-arroyo-seco-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: mastersenaiper / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé cómo fue la firma",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "El último paso de un largo trámite",
-          "texto": "Se firmaron **12 escrituras** y **un boleto de compraventa** del **barrio Asunción**, con autoridades municipales y provinciales."
-        },
-        {
-          "etiqueta": "Además",
-          "titular": "80 vecinos terminaron un curso",
-          "texto": "La ciudad también cerró un curso **gratuito** de **promotores gerontológicos**, con **80 participantes** certificados."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-balaceras-fin-de-semana",
-      "cat": "noticias",
-      "volanta": "INSEGURIDAD",
-      "titulo": "Cerca de diez balaceras en un fin de semana en Rosario y la zona",
-      "resumen": "Hubo ataques a casas, comercios y un auto en Rosario, Funes y Villa Gobernador Gálvez. Dos chicos de 16 y 18 años terminaron heridos.",
-      "fuente": "Versión Rosario",
-      "url": "https://www.versionrosario.com.ar/casi-10-balaceras-se-registraron-durante-el-fin-de-semana/",
-      "fecha": "2026-12-21T15:20:00-03:00",
-      "tanda": "2026-12-22-0723",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo está la seguridad en tu barrio? Contanos",
-        "datoLocal": "Entre los puntos atacados figuran Cagancha al 3500, Barra al 3000 y Felipe Moré al 4100.",
-        "ideaNota": "Armar un mapa con los ataques del fin de semana y hablar con los vecinos de cada cuadra."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/11/Movil-policia-crimen-robo-1024x576.jpg",
-          "fuente": "Versión Rosario",
-          "credito": "Versión Rosario",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2025/09/patrullero.webp",
-          "fuente": "El Ciudadano",
-          "credito": "El Ciudadano",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-balaceras-fin-de-semana-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: diegoparra / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá dónde fueron los ataques",
-      "carrusel": [
-        {
-          "etiqueta": "Los ataques",
-          "titular": "Catorce tiros contra una sola casa",
-          "texto": "Pasó en **Cagancha al 3500**. En **Barra al 3000** dispararon **ocho veces** contra una agencia de autos, y en Funes balearon una camioneta estacionada."
-        },
-        {
-          "etiqueta": "Los heridos",
-          "titular": "Dos baleados en una pierna",
-          "texto": "Uno tiene **16 años** y fue atacado en **Villa Gobernador Gálvez**: por ese caso hay dos adolescentes detenidos. El otro, de **18**, fue herido en Manantiales al 3700."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-premios-asociacion-rosarina",
       "cat": "deporte",
       "volanta": "ROSARINA",
@@ -1341,104 +1585,6 @@
         "credito": "Video: @TornadosARG en X",
         "nota": "Insertado en la nota de Rosario3. Revisar en el posteo quién lo grabó antes de usarlo."
       }
-    },
-    {
-      "id": "2026-12-22-cabotaje-gremios-rosario",
-      "cat": "noticias",
-      "volanta": "PUERTOS",
-      "titulo": "Gremios del río rechazan en Rosario la reforma del cabotaje",
-      "resumen": "Se juntaron en la Estación Fluvial y hoy a las 14 marchan al Congreso. El proyecto permite que barcos extranjeros lleven carga entre puertos argentinos.",
-      "fuente": "Conclusión",
-      "url": "https://www.conclusion.com.ar/gremiales/en-pleno-paro-de-la-cgt-los-gremios-del-transporte-reclaman-sobre-el-parana-que-se-frene-la-reforma-del-cabotaje/12/2026/",
-      "fecha": "2026-12-21T16:00:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tenés familia que trabaja en el río o en el puerto? Contanos",
-        "datoLocal": "Afecta a quienes trabajan en la navegación por el Paraná. El reclamo local lo encabeza la delegación Rosario de la CATT.",
-        "ideaNota": "Hablar con tripulantes en la Estación Fluvial sobre qué cambiaría en su trabajo."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-cabotaje-gremios-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Didgeman / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/CATTRosario.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/SBCYWZLGKBDIZFDKM6A7JORR4M.jpeg?auth=dce7e4f11728c83907d8f6f64d759ac3aaf2a66ff9301488991f527a3091289a&smart=true&width=350&height=263&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        }
-      ],
-      "carruselBajada": "Conocé qué cambia y quién se opone",
-      "carrusel": [
-        {
-          "etiqueta": "El proyecto",
-          "titular": "Qué propone la reforma",
-          "texto": "Abre a **buques extranjeros** un transporte que desde **1944** se reserva a la bandera argentina. Quedan afuera, entre otros, la **pesca** y los hidrocarburos."
-        },
-        {
-          "etiqueta": "El reclamo",
-          "titular": "Los gremios temen por los puestos",
-          "texto": "Calculan que más de **20.000 personas** podrían quedar sin trabajo. El texto tiene **media sanción** del Senado y se trata este martes en **Diputados**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-caso-casco-fiscal-arrigo",
-      "cat": "noticias",
-      "volanta": "CASO CASCO",
-      "titulo": "Siete policías piden que destituyan al fiscal del caso Casco",
-      "resumen": "Tres efectivos santafesinos se sumaron a la denuncia contra Fernando Arrigo ante la Procuración. Lo acusan de mal desempeño; es la postura de los imputados.",
-      "fuente": "Noticias Argentinas",
-      "url": "https://noticiasargentinas.com/sociedad/caso-casco--ya-son-siete-los-policias-que-denunciaron-al-fiscal-fernando-arrigo-por-mal-desempeno-y-piden-su-destitucion_a6b29d93bf79f1f4c01cdfb0f",
-      "fecha": "2026-12-22T04:00:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Recordás el caso de Franco Casco?",
-        "datoLocal": "Franco Casco desapareció en Rosario y su cuerpo apareció en el Paraná el 30 de octubre de 2014.",
-        "ideaNota": "Buscar la palabra de la familia Casco y de la fiscalía sobre esta denuncia."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-caso-casco-fiscal-arrigo-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: succo / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Repasá cómo llegó la causa hasta acá",
-      "carrusel": [
-        {
-          "etiqueta": "La denuncia",
-          "titular": "Qué le reprochan al fiscal",
-          "texto": "Dicen que valoró la prueba de forma **parcial** y que demoró la entrega de **fotos y videos**. Son acusaciones de los denunciantes, **no hechos probados**."
-        },
-        {
-          "etiqueta": "La causa",
-          "titular": "Absueltos primero, anulados después",
-          "texto": "En **julio de 2023** un tribunal de Rosario absolvió a **19 policías**. En **diciembre de 2024** Casación anuló ese fallo, que según los denunciantes no está firme."
-        }
-      ]
     },
     {
       "id": "2026-12-22-rosatti-auto-rosario",
@@ -1872,71 +2018,6 @@
       ]
     },
     {
-      "id": "2026-12-21-allanamientos-causa-gazzani",
-      "cat": "noticias",
-      "volanta": "LOS MENORES",
-      "titulo": "Causa Gazzani: tres aprehendidos en dos allanamientos en Rosario",
-      "resumen": "La PDI entró a dos casas de Génova al 8600 y José Ingenieros al 8300. Encontró droga, una pistola calibre .22 y más de 800 mil pesos.",
-      "fuente": "RedBoing",
-      "url": "https://redboing.com/allanamientos-por-la-causa-gazzani-en-rosario-tres-aprehendidos-secuestro-de-drogas-y-un-arma/",
-      "fecha": "2026-12-21T20:08:00-03:00",
-      "tanda": "2026-12-21-2024",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cambió algo en tu barrio desde la caída de Gazzani?",
-        "datoLocal": "Los operativos fueron en Génova al 8600 y José Ingenieros al 8300.",
-        "ideaNota": "Hablar con vecinos de la zona de los allanamientos y con la fiscalía sobre cómo sigue la causa."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-19.18.43-1024x768-jpeg.webp",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-19.18.40-jpeg.webp",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/7517b35d119bf1ccb4425e44725d75d7/adjuntos/203/imagenes/103/603/0103603003/1200x675/smart/gazzani-ezeiza2.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-allanamientos-causa-gazzani-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: qimono / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué encontró la policía",
-      "carrusel": [
-        {
-          "etiqueta": "Qué secuestraron",
-          "titular": "Droga, un arma y plata en efectivo",
-          "texto": "Había **$818.000**, una pistola **calibre .22**, tres celulares, una moto, una balanza y **43 envoltorios** con cocaína y anfetaminas."
-        },
-        {
-          "etiqueta": "Los aprehendidos",
-          "titular": "Dos hombres y una mujer",
-          "texto": "Tienen **41, 24 y 22 años**. Interviene el fiscal **Ignacio Hueso**. Gazzani, señalado como jefe de Los Menores, sigue detenido en **Ezeiza**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-milei-cadena-nacional-martes",
       "cat": "ahora",
       "volanta": "CADENA NACIONAL",
@@ -2128,71 +2209,6 @@
           "etiqueta": "Si te atrasás",
           "titular": "El recargo llega en la próxima",
           "texto": "El extra se carga **solo** en la **boleta siguiente**, sin pasar por la oficina comercial. La factura estrena diseño y **código de barras**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-conciliacion-ate-anac",
-      "cat": "ahora",
-      "volanta": "FIESTAS",
-      "titulo": "Conciliación obligatoria: ATE frena las protestas en aeropuertos",
-      "resumen": "Trabajo intervino por 15 días en el conflicto entre ATE y la ANAC. El gremio dijo que acatará, así que quedan en pausa las medidas previstas del 22 al 31.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/21/paro-aeronautico-el-gobierno-dicto-la-conciliacion-obligatoria-para-garantizar-vuelos-en-las-fiestas/",
-      "fecha": "2026-12-21T17:23:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Volás en estas fiestas? Contanos si te tocaron la reserva",
-        "datoLocal": "En la lista de ATE había seis vuelos de Rosario. Figurar ahí no significaba estar cancelado: conviene confirmar el estado con la aerolínea.",
-        "ideaNota": "Ir al aeropuerto de Fisherton y consultar a pasajeros que viajan antes de Nochebuena."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/IXHE5H75KRA5DPNN4ZQSASNIL4.jpg?auth=679736d25a07402d757b352755e68ef64e8b240a288bd7a73a65488440c10621&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Jaime Olivos / Infobae",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2025/12/IMG_0286-1024x683.jpg",
-          "fuente": "RedBoing",
-          "credito": "Farid Dumat Kelzi / RedBoing",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/ff47b048e4f00f6f5a981ce9818c1362/adjuntos/203/imagenes/103/466/0103466357/1200x675/smart/a7117d82-0f74-4df4-acfa-dc4a095d975a.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-conciliacion-ate-anac-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: ClickerHappy / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué pasa con los vuelos",
-      "carrusel": [
-        {
-          "etiqueta": "La medida",
-          "titular": "Quince días sin protestas",
-          "texto": "La audiencia terminó **sin acuerdo** y el Gobierno dictó la conciliación por **15 días**. ATE debe levantar las medidas y la ANAC no puede tomar represalias."
-        },
-        {
-          "etiqueta": "Lo que estaba en juego",
-          "titular": "Eran 101 vuelos en nueve aeropuertos",
-          "texto": "El plan del gremio alcanzaba **85 vuelos de Aerolíneas**, 13 de JetSMART y 3 de American Jet. En la lista aparecían **seis de Rosario**."
         }
       ]
     },
