@@ -1,7 +1,316 @@
 {
-  "actualizado": "2026-12-22T15:19:47-03:00",
-  "tanda": "2026-12-22-1519",
+  "actualizado": "2026-12-22T16:20:52-03:00",
+  "tanda": "2026-12-22-1620",
   "items": [
+    {
+      "id": "2026-12-22-video-supercelda-rosario",
+      "cat": "viral",
+      "volanta": "ROSARIO",
+      "titulo": "La mancha roja sobre Rosario: qué muestra el video viral",
+      "resumen": "Circula en redes como una “supercelda colosal”. Una meteoróloga explicó que la imagen satelital, sola, no dice si la tormenta será severa en tu zona.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/lluvias-e-imagenes-satelitales-catastroficas-que-un-video-no-vale-si-solo-n10298956.html",
+      "fecha": "2026-12-22T13:20:00-03:00",
+      "tanda": "2026-12-22-1620",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te llegó el video de la mancha roja? ¿Te asustó?",
+        "datoLocal": "Rosario está en un corredor de tornados que va de Mendoza a Misiones. Para saber qué pasa en la ciudad hay que mirar las alertas del Servicio Meteorológico.",
+        "ideaNota": "Pedirle a un meteorólogo que explique en cámara cómo se lee una imagen satelital."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/d72e8d61070857fb9c2c82f37c36de25/adjuntos/203/imagenes/103/607/0103607327/1200x675/smart/image-2026-12-22t123925922.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/8bfa1fc1aa0abf65b6131fd5a9664de6/adjuntos/203/imagenes/103/606/0103606447/642x0/smart/tormenta-santa-fe.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://elonce-media.elonce.com/fotos/2026/12/22/e_1797945512_52400.webp",
+          "fuente": "Elonce",
+          "credito": "Elonce",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-video-supercelda-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Felix-Mittermeier / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué significan esos colores",
+      "carrusel": [
+        {
+          "etiqueta": "Qué se ve",
+          "titular": "Un grupo de tormentas, no una sola",
+          "texto": "Es un **sistema de mesoescala**: varias tormentas juntas que ocupan **cientos de kilómetros**. Que la mancha cubra una ciudad no implica que ahí llueva o caiga granizo igual."
+        },
+        {
+          "etiqueta": "El riesgo",
+          "titular": "Puede llevar a malas decisiones",
+          "texto": "La meteoróloga **Vanessa Balchunas** advierte que estas imágenes confunden a quien tiene que salir. El sistema sí fue fuerte: hubo **nueve provincias** en alerta naranja a la vez."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-carrizo-clasico-sancion",
+      "cat": "deporte",
+      "volanta": "NEWELL’S",
+      "titulo": "Newell’s quiere que le bajen la sanción a Carrizo para el clásico",
+      "resumen": "El defensor tiene cuatro fechas de suspensión y se perdería el partido con Central del 14 de febrero. El club busca que queden en tres.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/newells-central-la-4-fecha-del-apertura-el-parque-quieren-reducir-la-sancion-lucas-carrizo-n10299021.html",
+      "fecha": "2026-12-22T15:16:00-03:00",
+      "tanda": "2026-12-22-1620",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te parece justa la sanción de cuatro fechas a Carrizo?",
+        "datoLocal": "El clásico se juega en el Coloso por la cuarta fecha: con una menos de castigo, Carrizo llegaría justo.",
+        "ideaNota": "Salir por el Parque a preguntar quién debería reemplazar a Carrizo si no llega."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/ede3456bc8b1dd5874e5a756dd617eb1/adjuntos/203/imagenes/103/513/0103513263/lucas-carrizo-newells-union.jpeg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/a276425ab20d880fd0cf84f5608436fb/adjuntos/203/imagenes/103/555/0103555934/1200x675/smart/image-67.png",
+          "fuente": "La Capital",
+          "credito": "Marcelo Bustamante / La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/bc6ac17b20e6f32581038b66c59116e0/adjuntos/203/imagenes/103/605/0103605605/toto.jpg?2026-12-21-18-13-03",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-carrizo-clasico-sancion-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: planet_fox / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué partidos se perdería",
+      "carrusel": [
+        {
+          "etiqueta": "Por qué lo castigaron",
+          "titular": "La roja en La Plata",
+          "texto": "Lo expulsaron al final del partido con **Gimnasia**, por agredir a un rival. El Tribunal de Disciplina de la AFA le dio **cuatro fechas**, que corren desde el inicio del Apertura 2027."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "El pedido ya está en marcha",
+          "texto": "El club inició gestiones para que sean **tres fechas** y **Berizzo** lo tenga ante Central. La rebaja **no está confirmada**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-super-rigi-ley",
+      "cat": "ahora",
+      "volanta": "CONGRESO",
+      "titulo": "El Súper RIGI ya es ley: qué beneficios da a las grandes inversiones",
+      "resumen": "Diputados lo sancionó con 134 votos a favor, 96 en contra y 5 abstenciones. Es para proyectos nuevos de al menos US$ 1.000 millones.",
+      "fuente": "El Litoral",
+      "url": "https://www.ellitoral.com/politica/camaradediputados-superrigi-grandesinversiones-rigi-senado-lalibertadavanza-ahora-hoy_0_LB5Sqcy81C.html",
+      "fecha": "2026-12-22T16:04:00-03:00",
+      "tanda": "2026-12-22-1620",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Estás de acuerdo con bajarles impuestos a las grandes inversiones?",
+        "datoLocal": "El tope a Ingresos Brutos corre solo en las provincias que adhieran. La nota no dice qué hará Santa Fe.",
+        "ideaNota": "Preguntarles a legisladores santafesinos si la provincia debería adherir y a industriales qué esperan."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/7I4Y7HE5HFF53EQOWG2Q2LVIKY.JPG?auth=34576c5874ea9508d4cd6505d797e14fde2a522c2f8bae8da9e7c1a54f869197&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "RS Fotos",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.ellitoral.com/images/2026/12/22/10lR0tK3D_1300x655__1.jpg",
+          "fuente": "El Litoral",
+          "credito": "El Litoral",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-super-rigi-ley-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: dlohner / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué sectores entran y qué pagan",
+      "carrusel": [
+        {
+          "etiqueta": "Los beneficios",
+          "titular": "Ganancias baja del 25% al 15%",
+          "texto": "Suma **30 años** de reglas estables, arancel cero para importar y exportaciones sin retenciones. En las provincias adheridas, Ingresos Brutos tiene un tope del **0,5%**."
+        },
+        {
+          "etiqueta": "Las condiciones",
+          "titular": "Un 20% para proveedores locales",
+          "texto": "Apunta a **inteligencia artificial**, chips, centros de datos, baterías y energías renovables. Hay que desembolsar el **20%** de la inversión en los primeros **dos años**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-entre-rios-sin-luz",
+      "cat": "alerta",
+      "volanta": "ENTRE RÍOS",
+      "titulo": "Entre Ríos: el temporal llegó a dejar 200.000 usuarios sin luz",
+      "resumen": "Paraná y Gualeguay fueron las ciudades más golpeadas. A la mañana seguían cortados unos 100.000 y el servicio volvía de a poco.",
+      "fuente": "Elonce",
+      "url": "https://www.elonce.com/politica/temporal-en-entre-rios-100-000-usuarios-siguen-sin-luz.htm",
+      "fecha": "2026-12-22T10:24:00-03:00",
+      "tanda": "2026-12-22-1620",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tenés familia en Entre Ríos? ¿Cómo la pasaron?",
+        "datoLocal": "Es la misma tormenta que el lunes castigó a localidades de Santa Fe y esquivó a Rosario. Si viajás a Entre Ríos, consultá antes el estado de las rutas.",
+        "ideaNota": "Hablar con entrerrianos que viven en Rosario y tienen a su familia sin luz."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elonce-media.elonce.com/fotos/2026/12/22/e_1797947459_81804.webp",
+          "fuente": "Elonce",
+          "credito": "Elonce",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://elonce-media.elonce.com/fotos/2026/12/22/e_1797944528_35176.webp",
+          "fuente": "Elonce",
+          "credito": "Elonce",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.miradorprovincial.com/wp-content/uploads/2026/12/Martina-mp-15-2.jpg",
+          "fuente": "Mirador Provincial",
+          "credito": "GER / Mirador Provincial",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-entre-rios-sin-luz-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: PhoenixArt43 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo quedaron las calles",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Salieron de servicio varias líneas",
+          "texto": "Lo peor fue el lunes entre las **20.50 y las 22.30**, según **Enersa**. Cayeron líneas de alta y media tensión, pero las torres no tuvieron daños estructurales."
+        },
+        {
+          "etiqueta": "Cómo sigue",
+          "titular": "Podría haber más tormentas",
+          "texto": "Los números cambian según el parte: El Diario de Paraná habla de unos **7.000** usuarios todavía sin luz. El gobierno entrerriano avisó que será una **semana dura**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-murio-alberto-poletti",
+      "cat": "deporte",
+      "volanta": "FÚTBOL",
+      "titulo": "Murió Alberto Poletti, arquero del Estudiantes campeón del mundo",
+      "resumen": "Tenía 80 años. Atajó en Old Trafford en 1968, cuando el Pincha le ganó la Copa Intercontinental a Manchester United.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/22/dolor-por-la-muerte-del-legendario-flaco-poletti-el-arquero-que-gano-la-copa-intercontinental-con-estudiantes-de-la-plata/",
+      "fecha": "2026-12-22T14:31:00-03:00",
+      "tanda": "2026-12-22-1620",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Quién es para vos el mejor arquero de la historia argentina?",
+        "datoLocal": "Fue parte del Estudiantes de Zubeldía, campeón del Metropolitano 1967 y de las Libertadores de 1968 y 1969.",
+        "ideaNota": "Buscar hinchas rosarinos que hayan visto en la cancha a aquel Estudiantes."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.0221.com.ar/p/a0b72f41eb4d9a15514114767dcdf269/adjuntos/357/imagenes/100/309/0100309345/1400x0/407x260:427x280/alberto-poletti-juan-ramon-veron-estudiantes.jpg",
+          "fuente": "0221",
+          "credito": "0221",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.0221.com.ar/p/a41acc627f72d0f6e4842697a0f3f6f9/adjuntos/357/imagenes/100/241/0100241449/1400x0/smart/poletti-veron-noche-copas.jpeg",
+          "fuente": "0221",
+          "credito": "0221",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-murio-alberto-poletti-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé la historia del Flaco",
+      "carrusel": [
+        {
+          "etiqueta": "Su carrera",
+          "titular": "186 partidos en el arco del Pincha",
+          "texto": "Debutó en Primera en **1965** y se quedó hasta **1970**. Después pasó por Huracán y por **Olympiacos** de Grecia, donde fue campeón."
+        },
+        {
+          "etiqueta": "La otra final",
+          "titular": "Del título a la cárcel de Devoto",
+          "texto": "Tras los incidentes de la final de **1969** contra Milan estuvo **30 días** detenido. Se retiró a los **27 años** por problemas de cadera y columna."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-copa-argentina-rivales",
       "cat": "deporte",
@@ -1033,7 +1342,7 @@
         {
           "etiqueta": "El arranque",
           "titular": "Debut el fin de semana del 24 de enero",
-          "texto": "**Newell’s** recibe a Barracas Central, juega con Unión y recibe a Central Córdoba. **Central** visita a Riestra, recibe a Sarmiento y visita a Atlético Tucumán."
+          "texto": "**Newell’s** recibe a Barracas Central, visita a Defensa y Justicia y recibe a Central Córdoba. **Central** visita a Riestra, recibe a Sarmiento y visita a Atlético Tucumán."
         },
         {
           "etiqueta": "El formato",
@@ -1604,63 +1913,6 @@
       ]
     },
     {
-      "id": "2026-12-22-gomez-mattar-ingleses",
-      "cat": "deporte",
-      "volanta": "NEWELL'S",
-      "titulo": "Gómez Mattar, en la mira de Brighton y Liverpool",
-      "resumen": "El volante de 18 años surgido en Newell's interesa en Inglaterra, según La Capital y medios británicos. No hay una oferta confirmada.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/cual-es-la-joya-newells-que-es-seguida-cerca-varios-equipos-ingleses-n10298946.html",
-      "fecha": "2026-12-22T11:04:00-03:00",
-      "tanda": "2026-12-22-1222",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Lo venderías ahora o esperarías un año más?",
-        "datoLocal": "El contrato vence el 31 de diciembre de 2027. La deuda total del club rondaría los 40 millones de dólares.",
-        "ideaNota": "Recorrer el Parque y preguntarles a los hinchas si aceptarían una venta en este mercado."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/166d6eae2141aca4d744421ff6b0a4c1/adjuntos/203/imagenes/103/479/0103479721/1200x675/smart/image-3.jpg",
-          "fuente": "La Capital",
-          "credito": "Sebastián Suárez Meccia / La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.thehardtackle.com/uploads/2026/12/imago1068883120h-1200x853.jpg",
-          "fuente": "The Hard Tackle",
-          "credito": "Imago / The Hard Tackle",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "PitchdGroundhopping / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Mirá los números del pibe",
-      "carrusel": [
-        {
-          "etiqueta": "Su año",
-          "titular": "29 partidos con la Lepra en 2026",
-          "texto": "Sumó **1.297 minutos** entre el torneo y la Copa Argentina, con dos asistencias. Su primer gol fue el **19 de octubre**, contra Central Córdoba."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Por ahora, seguimiento y sondeos",
-          "texto": "También hubo consultas desde **España e Italia**. Ni el club ni el jugador hablaron del tema, y **no trascendió un monto** oficial."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-brian-fernandez-chivilcoy",
       "cat": "deporte",
       "volanta": "FEDERAL A",
@@ -1855,71 +2107,6 @@
       ]
     },
     {
-      "id": "2026-12-22-infierno-estaciones-policiales",
-      "cat": "noticias",
-      "volanta": "SEGURIDAD",
-      "titulo": "“El Infierno” estaría listo entre marzo y abril, según Cococcioni",
-      "resumen": "El ministro dijo que a la cárcel de alto perfil de Piñero le falta parte del equipamiento. También habló de nuevas estaciones policiales en Rosario.",
-      "fuente": "Cadena 3 Rosario",
-      "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/pablo-cococcioni-en-cadena-3-rosario-dejamos-de-ser-la-ciudad-del-bano-de-sangre_623891",
-      "fecha": "2026-12-22T08:24:00-03:00",
-      "tanda": "2026-12-22-1124",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Notás un cambio en la seguridad de tu barrio?",
-        "datoLocal": "Las estaciones policiales de las zonas centro y norte serían las primeras, a comienzos de 2027. La de Pellegrini y Pueyrredón quedaría para más adelante.",
-        "ideaNota": "Recorrer las futuras estaciones policiales y preguntarles a los vecinos qué esperan."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/6e77e4b9-08bd-45c5-974b-df2b04b23cda.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3 Rosario",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/125a864c8a76ce978d307688109125ef/adjuntos/203/imagenes/103/159/0103159789/1200x675/smart/image-73.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/f392e84bd777e2209b456c43b27d8acf/adjuntos/203/imagenes/103/159/0103159791/642x0/smart/whatsapp-image-2026-05-17-at-085605.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-infierno-estaciones-policiales-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: 2427999 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé qué viene para Rosario en 2027",
-      "carrusel": [
-        {
-          "etiqueta": "La cárcel",
-          "titular": "Qué falta para abrirla",
-          "texto": "Resta instalar **cámaras con inteligencia artificial**, inhibidores de señal y escáneres. El ministro calcula que podría funcionar entre **marzo y abril de 2027**."
-        },
-        {
-          "etiqueta": "En la calle",
-          "titular": "Controles por celulares robados",
-          "texto": "La Provincia prepara una **prueba piloto** en la vía pública para rastrear teléfonos y ventas. Además, hay **200 tobilleras duales** para agresores en casos de violencia de género."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-ferias-navidad-ultimos-dias",
       "cat": "noticias-am",
       "volanta": "NAVIDAD",
@@ -2107,120 +2294,6 @@
       ]
     },
     {
-      "id": "2026-12-22-parana-santa-fe-640",
-      "cat": "alerta",
-      "volanta": "PARANÁ",
-      "titulo": "El Paraná pasaría los 6 metros en Santa Fe antes de fin de año",
-      "resumen": "El INA corrigió hacia arriba su pronóstico: más de 6,20 metros a comienzos de enero. El intendente Poletti habla de unos 6,40.",
-      "fuente": "RosarioPlus / Aire de Santa Fe",
-      "url": "https://www.rosarioplus.com/en-otros-temas/ambiente/el-parana-sigue-creciendo-y-podria-superar-ampliamente-los-6-metros-en-santa-fe_a6b29795b1aa56c5981385f65",
-      "fecha": "2026-12-22T09:46:00-03:00",
-      "tanda": "2026-12-22-1019",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Vivís cerca del río? Mandanos cómo está hoy la costa",
-        "datoLocal": "Para Rosario, el INA proyectaba 5,35 metros cerca del 10 de enero, por encima del nivel de evacuación (5,25), según Cadena 3 el 20 de diciembre.",
-        "ideaNota": "Recorrer la costa rosarina y consultar a Protección Civil qué plan hay si el río pasa los 5,25 metros."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/87b2619db53daff20db4902bcee31aff/adjuntos/268/imagenes/003/973/0003973878/1200x0/smart/laguna-setubal-vegetacion-embalsado-crecida-el-rio-parana-santa-fe-el-nino-1.jpg",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Nico Ferrero / AIRE Digital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/b00fc758-2033-4e21-a593-70f6559e24e8.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-parana-santa-fe-640-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Peggychoucair / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá los números de la crecida",
-      "carrusel": [
-        {
-          "etiqueta": "Hoy",
-          "titular": "A 39 centímetros de la evacuación",
-          "texto": "El lunes al mediodía el río midió **5,31 metros** en el puerto de Santa Fe. La cota de evacuación es **5,70**. Hay **330 personas** alojadas en centros de asistencia."
-        },
-        {
-          "etiqueta": "Lo que viene",
-          "titular": "Superaría el pico de noviembre",
-          "texto": "El máximo de este año fue de **5,88 metros**. La suba llega por las lluvias en la cuenca del río Paraguay. La ciudad prepara un **tercer centro** para evacuados."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-ataque-francia-brown",
-      "cat": "noticias",
-      "volanta": "ROSARIO",
-      "titulo": "Pelea en Francia y Brown: un hombre de 30 años, grave en el Heca",
-      "resumen": "Ocurrió a las 5.05 de este martes. Hay un detenido de 28 años y, según los primeros datos, los dos estaban en situación de calle.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/sociedad/un-hombre-corre-riesgo-de-vida-tras-ser-atacado-por-otro-en-situacion-de-calle-en-rosario_623897",
-      "fecha": "2026-12-22T08:46:00-03:00",
-      "tanda": "2026-12-22-0919",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué hace falta para quienes hoy viven en la calle en Rosario?",
-        "datoLocal": "Fue en la esquina de Francia y Brown. Los investigadores apuntan a tres cámaras de un inmueble que enfocan el lugar.",
-        "ideaNota": "Consultar a la Municipalidad y a organizaciones sociales por los dispositivos para personas en situación de calle."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/d47ad641-ac76-4be9-af28-534a3a3b91c1.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797780593459/sites/rosario3/img/2026/12/20/heca.jpg_1825222445.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-ataque-francia-brown-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Pexels / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de qué se sabe hasta ahora",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Lo trasladaron con riesgo de vida",
-          "texto": "La víctima tiene **30 años**, un traumatismo de cráneo y un corte en la mejilla izquierda. El Sies lo llevó al **Heca**. La policía secuestró un trozo de una copa de vidrio."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Cámaras y testigos, la clave",
-          "texto": "Quedó detenido un hombre de **28 años**, señalado como presunto agresor. La PDI toma testimonios e interviene la **Fiscalía de Homicidios Dolosos**. La información es preliminar."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-pileta-clubes-rosario",
       "cat": "viral",
       "volanta": "ROSARIO",
@@ -2274,79 +2347,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "Se arriesgan a que los expulsen",
           "texto": "Si se prueba que fue a propósito, Regatas podría dejar a los responsables **sin pileta toda la temporada**. Gimnasia habla de **expulsión** y no descarta ir a la Justicia."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-incendio-italia-dia-despues",
-      "cat": "noticias",
-      "volanta": "CENTRO",
-      "titulo": "Italia y 9 de Julio, el día después: autos atrapados en la cochera",
-      "resumen": "El fuego del lunes a la noche inutilizó el acceso vehicular y dañó un departamento del primer piso. No hubo víctimas.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/sociedad/el-incendio-en-italia-y-9-de-julio-dejo-graves-danos-en-el-edificio-y-autos-atrapados-en-la-cochera_623863",
-      "fecha": "2026-12-22T09:00:00-03:00",
-      "tanda": "2026-12-22-0919",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Sabés cuándo revisaron por última vez el gas de tu edificio?",
-        "datoLocal": "No está confirmado que todos los vecinos hayan podido volver a sus departamentos.",
-        "ideaNota": "Hablar con los vecinos que tienen el auto adentro y preguntar cuándo habilitan la cochera."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/624bdfcb-ffd3-4ae7-8790-43987ff209f7.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/incendio-y-fuga-de-gas.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/e6579835ab5b6cd2a34933ae35c30a45/adjuntos/203/imagenes/103/605/0103605925/2026-12-21-incendio-italia-1300-a.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/7a5483a2-a293-499f-813c-fde57f2643f9.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-incendio-italia-dia-despues-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Storme22k / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo quedó el edificio",
-      "carrusel": [
-        {
-          "etiqueta": "Los daños",
-          "titular": "Mampostería caída y vidrios rotos",
-          "texto": "El fuego dañó el **tablero eléctrico principal** y el nicho de gas. En el **departamento B del primer piso** se rompieron los vidrios de dos ventanas y se derritieron un televisor y un aire acondicionado."
-        },
-        {
-          "etiqueta": "Qué se sabe",
-          "titular": "El fuego arrancó en la entrada de autos",
-          "texto": "Bomberos Zapadores llegó a las **20.37** y trabajó unos **90 minutos**. Había una fuga de gas en ese sector y Litoral Gas la controló. La causa exacta no fue informada."
         }
       ]
     },
