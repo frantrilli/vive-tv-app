@@ -1,7 +1,389 @@
 {
-  "actualizado": "2026-12-22T13:21:00-03:00",
-  "tanda": "2026-12-22-1321",
+  "actualizado": "2026-12-22T14:19:35-03:00",
+  "tanda": "2026-12-22-1419",
   "items": [
+    {
+      "id": "2026-12-22-alerta-naranja-martes-tarde",
+      "cat": "alerta",
+      "volanta": "ALERTA",
+      "titulo": "Rosario pasa a alerta naranja por tormentas para esta tarde",
+      "resumen": "El Servicio Meteorológico subió el nivel a las 10.55, según informó la Municipalidad. Podría haber granizo y ráfagas de más de 100 km/h.",
+      "fuente": "Municipalidad de Rosario",
+      "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/760581/title/El-SMN-elev%C3%B3-a-nivel-naranja-el-alerta-por-tormentas-para-la-tarde-de-este-martes",
+      "fecha": "2026-12-22T10:55:00-03:00",
+      "tanda": "2026-12-22-1419",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
+        "datoLocal": "Alcanza a los departamentos Rosario, San Lorenzo, Iriondo y Constitución. Emergencias: 103. Reclamos: MuniBot, 341-5440147.",
+        "ideaNota": "Salir a registrar la llegada de la tormenta desde la costanera y consultar a Protección Civil por los reclamos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1hm703npb1o6188e1jhnqholv612.jpg",
+          "fuente": "Municipalidad de Rosario",
+          "credito": "Municipalidad de Rosario",
+          "licencia": "oficial",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/lluvia-6b298d62ceb0f.jpg",
+          "fuente": "Telefe Rosario",
+          "credito": "Telefe Rosario",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/rayos-tormentas-2.jpg",
+          "fuente": "Conclusión",
+          "credito": "Darío Soldani / Conclusión",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-alerta-naranja-martes-tarde-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Schäferle2 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué se espera y cómo cuidarte",
+      "carrusel": [
+        {
+          "etiqueta": "Esta tarde",
+          "titular": "Hasta 180 mm de lluvia",
+          "texto": "El cálculo oficial va de **70 a 180 mm**, con marcas mayores en algunos puntos. Puede sumar **ráfagas de más de 100 km/h**, granizo y muchos rayos."
+        },
+        {
+          "etiqueta": "A la noche",
+          "titular": "Baja a amarillo hasta el miércoles",
+          "texto": "Desde la noche y hasta la mañana del **miércoles 23** se prevén de **40 a 70 mm**. Evitá salir si no hace falta y no toques columnas ni cables. Emergencias: **103**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-pj-rosario-preventiva",
+      "cat": "noticias",
+      "volanta": "JUSTICIA",
+      "titulo": "Ataque al PJ de Rosario: 90 días de prisión para el acusado",
+      "resumen": "La jueza Luciana Vallarella dictó la preventiva para un hombre de 56 años. Le imputan intimidación pública y daño, ambos agravados.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/policiales/quedo-preso-el-hombre-acusado-incendiar-la-sede-del-partido-justicialista-rosario-n10298999.html",
+      "fecha": "2026-12-22T13:37:00-03:00",
+      "tanda": "2026-12-22-1419",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te parece bien que espere preso el avance de la causa?",
+        "datoLocal": "El fuego dañó la vereda y las puertas de la sede de Sarmiento al 1700, en la madrugada del 8 de diciembre.",
+        "ideaNota": "Recorrer la sede para mostrar cómo quedó y preguntar cuándo se repara."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/bccd2d5c2edfb91bd70a59548e9fba21/adjuntos/203/imagenes/103/578/0103578994/incendio-pj-sarmiento-1700-3.jpeg",
+          "fuente": "La Capital",
+          "credito": "Sebastián Suárez Meccia / La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261222-WA0015-1067x600.jpg",
+          "fuente": "Infocielo",
+          "credito": "Infocielo",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infocielo.com/wp-content/uploads/2026/12/55985-1024x768.jpg",
+          "fuente": "Infocielo",
+          "credito": "Infocielo",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-pj-rosario-preventiva-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: kummod / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué lo acusan",
+      "carrusel": [
+        {
+          "etiqueta": "La acusación",
+          "titular": "Nafta en la puerta, a las 2.30",
+          "texto": "Para la fiscal **Noelia Riccardi**, compró combustible en una estación cercana y lo arrojó en el ingreso. Sostiene que buscaba **generar temor público**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "La causa continúa abierta",
+          "texto": "La medida rige por **90 días** y la Fiscalía puede pedir una **prórroga**. Es una imputación: **todavía no hay condena**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-policia-arma-plantada",
+      "cat": "noticias",
+      "volanta": "POLICIALES",
+      "titulo": "Un policía quedó preso: lo acusan de plantarle un arma a un joven",
+      "resumen": "Es un suboficial de 24 años de Rosario. La Fiscalía dice que inventó un hallazgo en Urquiza y Corrientes y que un chico de 18 terminó detenido.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/policiales/policia-mentiroso-preso-plantar-un-arma-detener-un-joven-el-microcentro-n10298968.html",
+      "fecha": "2026-12-22T13:16:00-03:00",
+      "tanda": "2026-12-22-1419",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué controles hacen falta para que esto no pase?",
+        "datoLocal": "El operativo fue en pleno microcentro, el sábado 3 de octubre cerca de las 13.30.",
+        "ideaNota": "Consultar a un abogado penalista qué puede hacer una persona si denuncia una prueba falsa."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/6fcf6ed58f2b0166761caeba20ba3a72/adjuntos/203/imagenes/102/108/0102108940/1200x675/smart/motos-y-patrullerosjpg.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/315514c94dbe96c170677eb4d378a0eb/adjuntos/203/imagenes/103/553/0103553440/2026-11-25-centro-justicia-penal-by_vbenedetto-82379642.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1793543400506/sites/rosario3/img/2026/11/01/policia.jpg_1825222445.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-policia-arma-plantada-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: saurabhsinha / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué reconstruyó la Fiscalía",
+      "carrusel": [
+        {
+          "etiqueta": "El caso",
+          "titular": "Un revólver con el número limado",
+          "texto": "El agente dijo que el sospechoso de un robo descartó un **calibre 32**. Para la fiscal **Marisol Fabbro**, lo puso él. El joven quedó libre **dos días después** de su detención."
+        },
+        {
+          "etiqueta": "La causa",
+          "titular": "Preventiva por 90 días",
+          "texto": "La ordenó el juez **Aldo Bilbao Benítez**. Le imputan, entre otros delitos, **falso testimonio** y **privación ilegítima de la libertad**. Aún no hay condena."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-jadar-junior-100-dias",
+      "cat": "deporte",
+      "volanta": "ROSARIO 2027",
+      "titulo": "Faltan 100 días: 10.000 jóvenes atletas vendrán a competir a Rosario",
+      "resumen": "La ciudad recibirá del 1 al 10 de abril la primera edición junior de los Juegos Argentinos de Alto Rendimiento.",
+      "fuente": "Municipalidad de Rosario",
+      "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/760609/title/Rosario-2027-en-cuenta-regresiva%3A-a-100-d%C3%ADas-de-los-Juegos-Argentinos-de-Alto-rendimiento-Junior",
+      "fecha": "2026-12-22T11:41:00-03:00",
+      "tanda": "2026-12-22-1419",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué deporte irías a ver a la tribuna?",
+        "datoLocal": "Rosario ya fue sede de los primeros Jadar de mayores, en 2025. Las sedes y el programa todavía no fueron detallados.",
+        "ideaNota": "Buscar a deportistas rosarinos sub 21 que sueñen con competir de locales."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kaeqt2id1cv97ukdg11stffdi7.jpg",
+          "fuente": "Municipalidad de Rosario",
+          "credito": "Municipalidad de Rosario",
+          "licencia": "oficial",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1j56kb7ijrmrdl3msa1dh1ae39.jpg",
+          "fuente": "Municipalidad de Rosario",
+          "credito": "Municipalidad de Rosario",
+          "licencia": "oficial",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://pxcdn.lanueva.com/122026/1797950563116.jpg",
+          "fuente": "La Nueva",
+          "credito": "Archivo La Nueva",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-jadar-junior-100-dias-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: anncapictures / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Descubrí cómo van a ser los Juegos",
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "Las 24 jurisdicciones, en una ciudad",
+          "texto": "Participarán deportistas **menores de 21 años** en **más de 50 disciplinas**, con deporte olímpico y paralímpico en el mismo evento."
+        },
+        {
+          "etiqueta": "La organización",
+          "titular": "Del 1 al 10 de abril de 2027",
+          "texto": "Están a cargo los comités **Olímpico (COA)** y **Paralímpico (Copar)**. La versión de mayores se estrenó en Rosario en **2025**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-los-menores-doble-l",
+      "cat": "noticias",
+      "volanta": "JUSTICIA",
+      "titulo": "Los Menores: dicen que dos presos manejaban la banda desde la cárcel",
+      "resumen": "La Fiscalía federal apunta a Lisandro Contreras y Claudio Lobos, socios de Matías Gazzani. La acusación los llama “Doble L”.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/policiales/la-doble-l-denuncian-que-dos-socios-clave-matias-gazzani-seguian-activos-prision-n10298491.html",
+      "fecha": "2026-12-22T09:27:00-03:00",
+      "tanda": "2026-12-22-1419",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo se corta el delito que se organiza desde la cárcel?",
+        "datoLocal": "Los dos compartieron un pabellón de alto perfil en la cárcel de Piñero, a pocos kilómetros de Rosario.",
+        "ideaNota": "Pedirle al Servicio Penitenciario datos sobre celulares secuestrados en Piñero durante 2026."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/f45cb2f45ac2d5e47c64200034d5170c/adjuntos/203/imagenes/103/606/0103606286/matias-gazzani.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/matias-gazzani.webp",
+          "fuente": "El Ciudadano",
+          "credito": "El Ciudadano",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.argentina.gob.ar/sites/default/files/2025/07/matias-i_gazzani.jpg",
+          "fuente": "Ministerio de Seguridad de la Nación",
+          "credito": "Programa Nacional de Recompensas",
+          "licencia": "oficial",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-los-menores-doble-l-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: 2427999 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué sostiene la acusación",
+      "carrusel": [
+        {
+          "etiqueta": "Los señalados",
+          "titular": "Piñero, Ezeiza y un mando compartido",
+          "texto": "**Contreras** fue detenido en diciembre de 2024. **Lobos** pasó a **Ezeiza** en junio. Según los fiscales, los dos siguieron dando órdenes desde sus celdas."
+        },
+        {
+          "etiqueta": "La causa",
+          "titular": "Una avioneta con 321 kilos de cocaína",
+          "texto": "Fue interceptada el **12 de mayo** en **Villa Eloísa**. También investigan lavado de dinero desde 2020. Son imputaciones, **sin condena** por ahora."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-medina-inter-miami",
+      "cat": "deporte",
+      "volanta": "FÚTBOL",
+      "titulo": "Cristian Medina, a un paso de jugar con Messi en Inter Miami",
+      "resumen": "El ex-Boca quedó libre de Botafogo y River también lo seguía. El pase está avanzado, pero no se anunció oficialmente.",
+      "fuente": "ESPN",
+      "url": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17668178/cristian-medina-se-aleja-de-river-se-acerca-inter-miami",
+      "fecha": "2026-12-22T13:10:00-03:00",
+      "tanda": "2026-12-22-1419",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Hizo bien en elegir Miami antes que River?",
+        "datoLocal": "Sería compañero del rosarino Lionel Messi. Inter Miami jugará un amistoso con River el 19 de enero en el Monumental.",
+        "ideaNota": "Preguntar en la calle qué otro futbolista argentino llevarían a jugar con Messi."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0521%2Fr1661342_1280x720_16%2D9.jpg",
+          "fuente": "ESPN",
+          "credito": "ESPN",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.urgente24.com/p/8eed213cf31e6245934013661034694b/adjuntos/319/imagenes/003/526/0003526621/1200x0/smart/image.png",
+          "fuente": "Urgente24",
+          "credito": "Urgente24",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-medina-inter-miami-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo llega el mediocampista",
+      "carrusel": [
+        {
+          "etiqueta": "Su año",
+          "titular": "39 partidos en Brasil",
+          "texto": "Con **24 años**, jugó toda la temporada en **Botafogo**, que descendió. Hizo **2 goles** y dio 2 asistencias, y después quedó libre."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Podría cruzarse con River en enero",
+          "texto": "Si firma, tendría enfrente al club que lo buscaba: el **19 de enero** hay amistoso en el **Monumental**. Falta la confirmación del pase."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-maradona-condenas",
       "cat": "ahora",
@@ -896,55 +1278,6 @@
       ]
     },
     {
-      "id": "2026-12-22-rigi-vista",
-      "cat": "noticias",
-      "volanta": "ECONOMÍA",
-      "titulo": "Vaca Muerta: aprobaron una inversión de US$5.800 millones de Vista",
-      "resumen": "El proyecto entró al RIGI junto con una ampliación de Trafigura en Bahía Blanca. Suman US$6.019 millones, según anunció Caputo.",
-      "fuente": "Rosario3 / Ecos365",
-      "url": "https://www.rosario3.com/ecos365/noticias/dos-gigantes-energeticos-rompen-el-tablero-argentino-con-una-apuesta-historica-de-us6.019-millones-20261222-0009.html",
-      "fecha": "2026-12-22T11:33:00-03:00",
-      "tanda": "2026-12-22-1222",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te irías a trabajar a Vaca Muerta?",
-        "datoLocal": "Las metalúrgicas santafesinas que hacen válvulas, estructuras y bienes de capital podrían ser proveedoras.",
-        "ideaNota": "Visitar una pyme de la región que ya le venda a Vaca Muerta."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://mejorenergia-s3.cdn.net.ar/s3i233/2026/12/mejorenergia/images/02/91/18/2911832_19cada0defef564fc3d4f6852b9559218c5f942161db4edd3c980910f26750f4/lg.webp?_v=v3-57",
-          "fuente": "Mejor Energía",
-          "credito": "Mejor Energía",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-rigi-vista-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jplenio / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá los números de cada proyecto",
-      "carrusel": [
-        {
-          "etiqueta": "Vista",
-          "titular": "Más de 300 pozos en Bandurria Norte",
-          "texto": "La empresa prevé **más de 600 empleos** y exportaciones por más de **US$1.000 millones al año**. Hoy produce 170.000 barriles diarios."
-        },
-        {
-          "etiqueta": "Trafigura",
-          "titular": "Una torre nueva para la refinería",
-          "texto": "Pondrá **US$219 millones** en Bahía Blanca para procesar unos **17.600 barriles** más por día y hacer más gasoil y combustible para aviones y barcos."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-incendio-barrio-toba",
       "cat": "noticias",
       "volanta": "ROSARIO",
@@ -1185,63 +1518,6 @@
           "etiqueta": "Miércoles y jueves",
           "titular": "Las últimas antes de Nochebuena",
           "texto": "**Miércoles:** plaza San Martín, de 9 a 13 y de 15 a 19, y plaza Sarmiento, de 15 a 19. **Jueves 24:** plaza López y plaza Sarmiento, de 9 a 13."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-asistencia-perfecta-pago-noviembre",
-      "cat": "ahora",
-      "volanta": "DOCENTES",
-      "titulo": "Asistencia Perfecta: hoy cobran casi 66.000 docentes santafesinos",
-      "resumen": "La Provincia deposita este martes el incentivo de noviembre. Alcanza a quienes no faltaron o tuvieron una sola inasistencia.",
-      "fuente": "Radiofónica",
-      "url": "https://radiofonica.com/asistencia-perfecta-casi-66-000-docentes-santafesinos-cobran-este-martes-el-incentivo-de-noviembre/",
-      "fecha": "2026-12-21T14:24:00-03:00",
-      "tanda": "2026-12-22-1124",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te parece bien premiar a los docentes que no faltan?",
-        "datoLocal": "Cobra personal de escuelas públicas y privadas de toda la provincia. Con cero faltas, un cargo docente de hasta 352 puntos recibe $120.839.",
-        "ideaNota": "Hablar con docentes rosarinos: qué opinan del incentivo y en qué lo usan."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://radiofonica.com/wp-content/uploads/2026/12/Profesores-dando-clases.jpg",
-          "fuente": "Radiofónica",
-          "credito": "Radiofónica",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/db6782f28a4d53a7c850233285f04526/adjuntos/204/imagenes/102/489/0102489408/docentes-censo-aulas-asistencia-perfecta-jpg.jpg",
-          "fuente": "UNO Santa Fe",
-          "credito": "Gentileza / UNO Santa Fe",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-asistencia-perfecta-pago-noviembre-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: congerdesign / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cuánto se cobra en cada caso",
-      "carrusel": [
-        {
-          "etiqueta": "Los montos",
-          "titular": "Cuánto cobra cada uno",
-          "texto": "Sin faltas: **$241.679** para cargos directivos y **$120.839** para un cargo docente de hasta 352 puntos. Con una inasistencia, el monto es la mitad."
-        },
-        {
-          "etiqueta": "Lo que viene",
-          "titular": "Se suman licencias especiales",
-          "texto": "Desde diciembre, con pago en **enero de 2027**, habrá una suma equivalente para licencias por **maternidad**, enfermedad grave y muerte de un familiar directo."
         }
       ]
     },
@@ -1547,63 +1823,6 @@
       ]
     },
     {
-      "id": "2026-12-22-pj-rosario-defensa",
-      "cat": "noticias",
-      "volanta": "JUSTICIA",
-      "titulo": "Ataque al PJ de Rosario: la defensa no va a negar la autoría",
-      "resumen": "El abogado del hombre de 56 años discute el delito: dice que fue daño y no intimidación pública. La imputativa estaba prevista para esta mañana.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/el-abogado-del-acusado-por-el-ataque-al-pj-no-vamos-a-discutir-la-autoria_623911",
-      "fecha": "2026-12-22T09:44:00-03:00",
-      "tanda": "2026-12-22-1019",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo debería responder la Justicia ante un ataque a una sede partidaria?",
-        "datoLocal": "El fuego fue el 8 de diciembre a la madrugada en la puerta de la sede de Sarmiento al 1700.",
-        "ideaNota": "Seguir la audiencia y explicar con un penalista qué diferencia hay entre daño e intimidación pública."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/dbca319d-7f0f-41fb-9cae-e952060cd41a.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/f9a1ad998b545335c3ee53ee8eda35df/adjuntos/203/imagenes/103/600/0103600804/642x0/smart/elementos-secuestrados-la-pdi-al-presunto-autor-del-ataque-incendiario-contra-la-sede-del-pj-rosario.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-pj-rosario-defensa-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: qimono / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé qué plantea cada parte",
-      "carrusel": [
-        {
-          "etiqueta": "La defensa",
-          "titular": "Niega un motivo político",
-          "texto": "El abogado **Carlos Varela** sostiene que el acusado no tiene vínculo partidario. También descarta relación con la **visita de Milei** a Rosario."
-        },
-        {
-          "etiqueta": "La acusación",
-          "titular": "Qué busca la Fiscalía",
-          "texto": "Apunta a **daños e intimidación pública**. El hombre, de **56 años**, fue detenido por la PDI diez días después del ataque. No hubo heridos."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-ataque-francia-brown",
       "cat": "noticias",
       "volanta": "ROSARIO",
@@ -1897,128 +2116,6 @@
       ]
     },
     {
-      "id": "2026-12-22-litoral-parana-ocho-metros",
-      "cat": "alerta",
-      "volanta": "LITORAL",
-      "titulo": "El Paraná se acerca a los 8 metros en Chaco y hay 2.010 evacuados",
-      "resumen": "En Barranqueras el río llegó a 7,82 metros, bien por encima del nivel de evacuación. El pronóstico oficial prevé que siga creciendo hasta fin de año.",
-      "fuente": "Infobae y Conclusión",
-      "url": "https://www.infobae.com/sociedad/2026/12/22/se-agrava-la-emergencia-en-el-litoral-el-agua-avanza-en-chaco-y-el-rio-parana-podria-superar-los-8-metros-antes-de-fin-de-ano/",
-      "fecha": "2026-12-22T01:20:00-03:00",
-      "tanda": "2026-12-22-0820",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tenés familia o amigos en la zona inundada? Contanos cómo están",
-        "datoLocal": "Es el mismo río que pasa por Rosario, aunque las notas no dan un pronóstico de altura para nuestra ciudad.",
-        "ideaNota": "Ir a la costa rosarina con un especialista y explicar cómo y cuándo puede llegar la crecida."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/ADGQTSMJQNCXVKL3WBBSL6VAEI.jpg?auth=1a919ecbfa3594ba38e1fbb29d8ad088bc223357108aac3d04573f2537c6fec6&smart=true&width=1200&height=675&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/bf8e1aaf-b220-4f72-8a9d-569cb046766d.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-153047.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-litoral-parana-ocho-metros-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: ziggy_306 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo está cada provincia",
-      "carrusel": [
-        {
-          "etiqueta": "Chaco",
-          "titular": "Nueve localidades en alerta roja",
-          "texto": "El nivel de evacuación en Barranqueras es de **6,50 metros**. El INA calcula una media de **8,40 metros** para el **29 de diciembre**."
-        },
-        {
-          "etiqueta": "La región",
-          "titular": "También crecen Formosa y Corrientes",
-          "texto": "En Clorinda salieron de sus casas más de **2.000 familias**. En Itatí hay **642 afectados** y en Paso de la Patria pidieron la **autoevacuación**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-choque-moto-combi-francia",
-      "cat": "noticias",
-      "volanta": "ROSARIO",
-      "titulo": "Choque en avenida Francia: dos jóvenes de 25 y 26, graves",
-      "resumen": "Iban en moto y chocaron con una combi en Francia y 24 de Septiembre. Los dos sufrieron traumatismo de cráneo y corren riesgo de vida.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/sociedad/dos-jovenes-en-grave-estado-tras-un-choque-entre-una-moto-y-una-combi-en-rosario_623856",
-      "fecha": "2026-12-22T06:58:00-03:00",
-      "tanda": "2026-12-22-0723",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué le falta a esa esquina para ser más segura?",
-        "datoLocal": "Fue en la zona sur, en avenida Francia y 24 de Septiembre, el lunes cerca de las 20:50.",
-        "ideaNota": "Ir a la esquina y preguntarles a los vecinos si hay choques seguido y qué piden."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/c2737a94-80df-44c1-a265-331cc7dc01c6.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-22-093658-6b2a706480431.png",
-          "fuente": "Telefe Rosario",
-          "credito": "Telefe Rosario",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-choque-moto-combi-francia-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: StockSnap / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué se sabe del choque",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Una Honda 150 y una combi Hyundai",
-          "texto": "Fue el lunes a las **20:50**. El conductor de la moto, de **26 años**, está en el **Heca**; su acompañante, de 25, fue llevado al Hospital Provincial."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "El chofer de la combi quedó aprehendido",
-          "texto": "Tiene **60 años** y la causa se investiga como **lesiones graves**. Todavía **no está claro** cómo se produjo el choque."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-bar-al-paso-concejo",
       "cat": "noticias",
       "volanta": "CONCEJO",
@@ -2064,71 +2161,6 @@
           "etiqueta": "Las condiciones",
           "titular": "Sin mesas, sillas ni baño para clientes",
           "texto": "Sería **solo para llevar** y con equipos **eléctricos**. Hace falta bacha con agua potable y cadena de frío. Si lo explota un tercero, **responden los dos** ante la Muni."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-tormenta-santa-fe-capital",
-      "cat": "alerta",
-      "volanta": "TEMPORAL",
-      "titulo": "Santa Fe: techos volados, árboles caídos y 54 mm de lluvia",
-      "resumen": "La tormenta pegó en la capital provincial el lunes a la noche. Hubo ramas y cables cortados, y sectores que quedaron sin luz.",
-      "fuente": "Uno Santa Fe",
-      "url": "https://www.unosantafe.com.ar/santa-fe/la-tormenta-golpeo-santa-fe-volaron-techos-cayeron-arboles-y-hay-barrios-luz-n10298898.html",
-      "fecha": "2026-12-22T06:57:00-03:00",
-      "tanda": "2026-12-22-0723",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tenés familia en Santa Fe? Contanos cómo la pasaron",
-        "datoLocal": "Si viajás hoy a la capital provincial, el municipio pidió circular con precaución por ramas y cables caídos.",
-        "ideaNota": "Hablar con rosarinos que viven o estudian en Santa Fe y pedirles videos de la noche."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/dc3ba4cbba048651813e666e71068398/adjuntos/204/imagenes/103/606/0103606215/voladura-techo-rivadavia-eva-peron-tormenta.jpg",
-          "fuente": "Uno Santa Fe",
-          "credito": "Gentileza / Uno Santa Fe",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.unosantafe.com.ar/p/3d8f02bc8a471b9db9c0cb88ecad9e25/adjuntos/204/imagenes/103/606/0103606178/fonavi-san-jeronimo.jpg?2026-12-22-06-52-19",
-          "fuente": "Uno Santa Fe",
-          "credito": "Gentileza / Uno Santa Fe",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.unosantafe.com.ar/p/a5456332a9424dee622f0af08f8bad26/adjuntos/204/imagenes/103/606/0103606199/trabajo-cuadrillas-municiaples-lluvia.jpg?2026-12-22-06-52-51",
-          "fuente": "Uno Santa Fe",
-          "credito": "Gentileza / Uno Santa Fe",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-tormenta-santa-fe-capital-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Jan-Mallander / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá los números de la tormenta",
-      "carrusel": [
-        {
-          "etiqueta": "Los números",
-          "titular": "Lo peor llegó a las 21",
-          "texto": "La estación del CIC Zuviría midió **54,75 mm** hasta las 6:30 y una ráfaga de **58,6 km/h**. Otros medios locales hablaron de vientos de **hasta 82 km/h**."
-        },
-        {
-          "etiqueta": "Los daños",
-          "titular": "52 reclamos en pocas horas",
-          "texto": "Fueron por **árboles, cables y anegamientos**, hasta las 22. En **Rivadavia y Eva Perón** se desprendió un techo. La nota no menciona heridos."
         }
       ]
     },
