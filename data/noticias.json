@@ -1,7 +1,381 @@
 {
-  "actualizado": "2026-12-21T22:17:51-03:00",
-  "tanda": "2026-12-21-2217",
+  "actualizado": "2026-12-21T23:20:00-03:00",
+  "tanda": "2026-12-21-2320",
   "items": [
+    {
+      "id": "2026-12-21-mirtha-ultimo-programa-emision",
+      "cat": "noticias-am",
+      "volanta": "TELEVISIÓN",
+      "titulo": "Mirtha salió al aire por última vez: así arrancó su adiós",
+      "resumen": "La conductora abrió su especial en El Trece con un repaso de casi seis décadas de tele y habló de su salud ante su hija Marcela y su nieta Juana.",
+      "fuente": "La Gaceta",
+      "url": "https://www.lagaceta.com.ar/nota/1167978/espectaculos/en-vivo-mirtha-legrand-se-despide-television-mesaza-historica.html",
+      "fecha": "2026-12-21T23:10:00-03:00",
+      "tanda": "2026-12-21-2320",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué mesa de Mirtha te quedó grabada?",
+        "datoLocal": "En Rosario se pudo ver por El Tres. Muchas familias de la ciudad crecieron con sus almuerzos.",
+        "ideaNota": "Salir a preguntar a los rosarinos qué recuerdo tienen de los almuerzos de Mirtha."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/IOQ5EIZHZBE55DDGAUQKJOGB7I.png?auth=0dea54896a44b080409f3ffd9a4e235053feecc0f2b55c109af93fc2a920b456&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/J6QTV3O7Z5D3HKGF7H6OIM6LGQ.png?auth=8219b7ce730fa1210cb6f6af2a7da4d3038f0534de6afed3aa1c213da6aa8a8d&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/DV5JHVBCGNH7RF56EFJX73YI3A.JPG?auth=9df67dfccbb0f41b17b88be883a9ce3578cad8333f0b325e905690af033a6f0a&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "RS Fotos / Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Foto-8.jpg?w=920&h=520&crop=1",
+          "fuente": "Río Negro",
+          "credito": "Diario Río Negro",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg/1280px-Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Ministerio de Cultura de la Nación / CC BY-SA 2.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Mirá cómo fue el comienzo",
+      "carrusel": [
+        {
+          "etiqueta": "El arranque",
+          "titular": "Vestido blanco y un video de su historia",
+          "texto": "El especial empezó a las **22.30**. Mirtha apareció con un vestido de **seda blanca** bordado con perlas y avisó: \"Este, señores, es mi **último programa**\"."
+        },
+        {
+          "etiqueta": "La charla",
+          "titular": "Habló de su salud y de las ganas de volver",
+          "texto": "Con **Marcela Tinayre** y **Juana Viale** contó que pasó por una **bronquitis** fuerte, aseguró que está muy bien y admitió que le gustaría regresar a la tele."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-fixture-2027-newells-central",
+      "cat": "deporte",
+      "volanta": "FIXTURE 2027",
+      "titulo": "Newell’s y Central conocen este martes su fixture 2027",
+      "resumen": "AFA sortea a las 11 las 30 fechas de la Liga. Se terminan las zonas: vuelve la tabla única, con todos contra todos.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/deportes/newells-y-central-conoceran-este-martes-el-fixture-para-2027-como-sera-el-nuevo-formato-del-futbol-argentino-20261221-0053.html",
+      "fecha": "2026-12-21T15:00:00-03:00",
+      "tanda": "2026-12-21-2320",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te gusta más la tabla única o las dos zonas?",
+        "datoLocal": "El clásico rosarino se jugará con la localía invertida respecto de este año.",
+        "ideaNota": "Esperar el sorteo con hinchas de los dos clubes y grabar su reacción cuando salga la fecha del clásico."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1788804857572/sites/rosario3/img/2026/09/07/clasico_rosarino.jpg_2045344936.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "PitchdGroundhopping / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-fixture-2027-newells-central-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé cómo se va a jugar",
+      "carrusel": [
+        {
+          "etiqueta": "El formato",
+          "titular": "Treinta equipos en una sola tabla",
+          "texto": "El **Apertura** va del 24 de enero al 6 de junio y el **Clausura**, del 4 de julio al 12 de diciembre. En cada uno, los **16 mejores** pasan a playoffs."
+        },
+        {
+          "etiqueta": "Lo que se define",
+          "titular": "Título anual y dos descensos",
+          "texto": "La tabla de las **30 fechas** consagra al campeón de Liga. Bajan **dos equipos**: uno por promedios y otro por la tabla anual. A las **14** se sortea la Copa Argentina."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-fondos-obras-sociales-426-mil-millones",
+      "cat": "noticias",
+      "volanta": "SALUD",
+      "titulo": "Obras sociales: Nación habilita una reserva de $426.000 millones",
+      "resumen": "El dinero servirá para tapar el rojo del fondo solidario que sostiene tratamientos caros. Se conoció el mismo día del paro de la CGT.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/politica/el-gobierno-habilito-426-mil-millones-cubrir-el-rojo-las-obras-sociales-n10298861.html",
+      "fecha": "2026-12-21T22:36:00-03:00",
+      "tanda": "2026-12-21-2320",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo te está respondiendo tu obra social?",
+        "datoLocal": "El fondo ayuda a pagar tratamientos de alta complejidad, remedios costosos y prestaciones por discapacidad de los afiliados.",
+        "ideaNota": "Consultar a obras sociales sindicales de Rosario qué demoras tienen y si esperan parte de estos fondos."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/KROCG3RHFRB7BKEDPSKP3KOBSA.jpg?auth=259831e644d12205e4ffd999b81e398275ca68066c24450c8a96feb181d1a005&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/UHWY2LNLBNFCPFBF4MVLEVCFQI.jpg?auth=196efbe95e62986cf90a797360d14439460f96a15594079b8026ae5a88529c51&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/6178716162d0097190a81653f15c7e90/adjuntos/203/imagenes/102/624/0102624077/1200x675/smart/mario-lugones-218.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-fondos-obras-sociales-426-mil-millones-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Bru-nO / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate para qué se usará la plata",
+      "carrusel": [
+        {
+          "etiqueta": "Qué cubre",
+          "titular": "Un fondo que viene en rojo",
+          "texto": "Se proyecta un faltante de unos **$48.000 millones** en diciembre y de casi **$327.000 millones** en 2027. La reserva se usará para cubrir esos **déficits mensuales**."
+        },
+        {
+          "etiqueta": "La letra chica",
+          "titular": "No toda la plata está disponible ya",
+          "texto": "Unos **$82.000 millones** están en una cuenta; el resto, en **instrumentos financieros**. Se libera **por etapas** y la norma no fija cuánto recibe cada obra social."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-onu-interina-grossi",
+      "cat": "noticias",
+      "volanta": "ONU",
+      "titulo": "La ONU tendrá jefa interina y Grossi sigue sin los votos",
+      "resumen": "Sin acuerdo para reemplazar a Guterres, el Consejo de Seguridad propuso a la guyanesa Catherine Pollard. El candidato argentino arrastra tres vetos, según Infobae.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/america/2026/12/21/crisis-inedita-en-la-onu-ante-la-ausencia-de-un-acuerdo-politico-el-consejo-de-seguridad-nombro-a-una-secretaria-general-interina/",
+      "fecha": "2026-12-21T17:59:00-03:00",
+      "tanda": "2026-12-21-2320",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Creés que un argentino puede llegar a conducir la ONU?",
+        "datoLocal": "El reclamo argentino por Malvinas pesa en contra: es el motivo del veto británico a Grossi, según la nota.",
+        "ideaNota": "Hablar con docentes de Relaciones Internacionales de la UNR sobre las chances de Grossi."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797885728116/sites/rosario3/img/2026/12/21/grossi.jpg_191268270.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797889474556/sites/rosario3/img/2026/12/21/onu_1.jpg_726409099.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/ISZLWMRMURDVTKDAZIYY6WNTG4.jpg?auth=75a5fe2244111d781c155d8058d99ba59a5241a7dd984f6cf804e2418339846c&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-onu-interina-grossi-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Anfaenger / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo quedó el argentino",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Pollard, por dos meses",
+          "texto": "Ocuparía el cargo del **1 de enero al 28 de febrero**. Falta que la **Asamblea General** lo ratifique. El mandato de **Guterres** termina el 31 de diciembre."
+        },
+        {
+          "etiqueta": "El argentino",
+          "titular": "Ocho apoyos, pero tres vetos",
+          "texto": "**Grossi** sumó **8 votos** a favor en la última ronda. Para ganar hacen falta **9** y ningún veto, y lo frenan **Reino Unido, Francia y China**, según Infobae."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-la-campora-navidad-cristina-falso",
+      "cat": "noticias",
+      "volanta": "POLÍTICA",
+      "titulo": "Era falsa la invitación a pasar las Fiestas con Cristina",
+      "resumen": "Circuló un volante que convocaba a San José 1111. Mayra Mendoza, de La Cámpora, negó que fuera de la agrupación.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/21/la-campora-desmintio-haber-convocado-a-pasar-la-navidad-afuera-de-la-casa-de-cristina-kirchner/",
+      "fecha": "2026-12-21T20:02:00-03:00",
+      "tanda": "2026-12-21-2320",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te llegó el volante? ¿Chequeás antes de compartir?",
+        "datoLocal": "La agrupación anunció encuentros solidarios en unidades básicas de todo el país; la nota no precisa si habrá en Rosario.",
+        "ideaNota": "Hacer una pieza corta con consejos para reconocer un volante falso antes de reenviarlo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/5YQYRPSOOJERJN27G45RHGQ3AQ.jpg?auth=de2e21995c4c127d15857b7e7f58615f5e58f484c7e73d233b185e5d3ee18258&smart=true&width=1200&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/CFK_2024.jpg/1280px-CFK_2024.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "EneasMx / CC BY 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-21/2026-12-21-la-campora-navidad-cristina-falso-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Andypoland / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué decía el volante",
+      "carrusel": [
+        {
+          "etiqueta": "El volante",
+          "titular": "Citaba a llevar silla y mesa",
+          "texto": "La imagen invitaba a reunirse el **24 y el 31** frente a la casa de la expresidenta. **Mayra Mendoza** aclaró en X que era **falsa**."
+        },
+        {
+          "etiqueta": "El contexto",
+          "titular": "Sigue presa en su domicilio",
+          "texto": "La Justicia le sacó la **tobillera** y ya no necesita permiso para recibir **visitas**. Continúa con **prisión domiciliaria** por la causa Vialidad."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-murio-juan-pablo-baylac",
+      "cat": "noticias",
+      "volanta": "POLÍTICA",
+      "titulo": "Murió Juan Pablo Baylac, la voz de De la Rúa en 2001",
+      "resumen": "El dirigente radical tenía 76 años y fue encontrado sin vida en su casa de Bahía Blanca. No había signos de violencia.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/murio-juan-pablo-baylac-el-vocero-oficial-de-la-presidencia-de-de-la-rua-nid21122026/",
+      "fecha": "2026-12-21T10:53:00-03:00",
+      "tanda": "2026-12-21-2320",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Dónde estabas en diciembre de 2001?",
+        "datoLocal": "Su muerte se conoció un día después de cumplirse 25 años de la renuncia de De la Rúa.",
+        "ideaNota": "Juntar testimonios de rosarinos sobre diciembre de 2001, a 25 años de la crisis."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/dyn13-buenos-aires-110601-el-presidente-fernando-IQEXALEFFVEVTHV7LIADXFJCVQ.jpg?auth=3a3b5b9539d75760528a2afd99dda6836103571d87ec5fc8dd27cb302e433dc0&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "DYN / Aníbal Greco",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.pagina12.com.ar/resizer/v2/XQ4N4WYUKFBGHLHHZBUUT6LHQE.jpg?quality=75&auth=9d9d686cd6ef7332d6aca4fdd69125e852917e8c585060832a329aee5346cbfd&width=1200",
+          "fuente": "Página 12",
+          "credito": "Redes sociales / Página 12",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/baylac-mestre-y-mathov-en-la-casa-de-KGOFQO6KHFD3PK3VIPPKGIJFYM.jpg?auth=42a156455b708bb190ad69738740b60c06951610e7d0e4c7ae68a318d0a87caf&width=420&height=288&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "La Nación",
+          "licencia": "medio",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Conocé quién fue",
+      "carrusel": [
+        {
+          "etiqueta": "Qué se sabe",
+          "titular": "Lo hallaron en su casa",
+          "texto": "Vivía en el barrio privado **Pago Chico**. Fuentes citadas por La Nación hablan de un posible **accidente doméstico**; la causa **no está confirmada**."
+        },
+        {
+          "etiqueta": "Su historia",
+          "titular": "Vocero en los meses de la crisis",
+          "texto": "Nacido en Bahía Blanca, fue concejal y **diputado nacional** por la UCR. Asumió como vocero en **junio de 2001** y se fue con el gobierno, el **20 de diciembre**."
+        }
+      ]
+    },
     {
       "id": "2026-12-21-incendio-gas-italia-9-de-julio",
       "cat": "alerta",
@@ -653,71 +1027,6 @@
       ]
     },
     {
-      "id": "2026-12-21-adorni-juez-evasion",
-      "cat": "noticias",
-      "volanta": "JUSTICIA",
-      "titulo": "Adorni ya tiene nuevo juez en la causa por presunta evasión",
-      "resumen": "Salió sorteado Javier López Biscayart. El exjefe de Gabinete dejó de ser investigado por enriquecimiento ilícito, pero sigue la pista impositiva.",
-      "fuente": "Conclusión",
-      "url": "https://www.conclusion.com.ar/politica/causa-adorni-se-definio-el-nuevo-juez-que-quedo-a-cargo-de-la-investigacion-por-presunta-evasion-impositiva/12/2026/",
-      "fecha": "2026-12-21T18:00:00-03:00",
-      "tanda": "2026-12-21-2118",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Seguís esta causa? ¿Qué te gustaría que se aclare?",
-        "datoLocal": "El expediente tramita en Buenos Aires, en el fuero Penal Económico. No hay condena.",
-        "ideaNota": "Explicar con un tributarista rosarino la diferencia entre enriquecimiento ilícito y evasión."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Causa-Adorni.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.contextotucuman.com/uploads/2026/12/19/3407_100.jpg",
-          "fuente": "Contexto Tucumán",
-          "credito": "Contexto Tucumán",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.clarin.com/img/2026/06/30/bTKJ6eH32_720x0__1.jpg",
-          "fuente": "Clarín",
-          "credito": "Clarín",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-adorni-juez-evasion-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: stevepb / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé cómo sigue la causa",
-      "carrusel": [
-        {
-          "etiqueta": "Qué cambió",
-          "titular": "De Lijo a Penal Económico",
-          "texto": "El juez **Ariel Lijo** cerró la pista del enriquecimiento ilícito, en línea con el fiscal **Pollicita**, y derivó la parte tributaria a otro fuero."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "La defensa habla de bitcoin",
-          "texto": "Atribuye el patrimonio a ahorros e inversiones en **bitcoin** no declaradas ante **ARCA**. La causa por vuelos privados sigue por separado."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-allanamientos-causa-gazzani",
       "cat": "noticias",
       "volanta": "LOS MENORES",
@@ -779,63 +1088,6 @@
           "etiqueta": "Los aprehendidos",
           "titular": "Dos hombres y una mujer",
           "texto": "Tienen **41, 24 y 22 años**. Interviene el fiscal **Ignacio Hueso**. Gazzani, señalado como jefe de Los Menores, sigue detenido en **Ezeiza**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-supercelda-sur-cordoba",
-      "cat": "alerta",
-      "volanta": "TEMPORAL",
-      "titulo": "Una supercelda causó destrozos en pueblos del sudeste cordobés",
-      "resumen": "Volaron techos y cayeron árboles en Isla Verde y Monte Maíz, con ráfagas que habrían superado los 120 km/h. Las notas consultadas no mencionan heridos.",
-      "fuente": "El Doce",
-      "url": "https://eldoce.tv/actualidad/2026/12/21/vientos-de-mas-de-120-kmh-y-lluvias-intensas-el-paso-de-una-supercelda-destructiva-por-cordoba/",
-      "fecha": "2026-12-21T18:58:00-03:00",
-      "tanda": "2026-12-21-2024",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
-        "datoLocal": "Rosario también tenía alerta naranja para la noche del lunes, con posible granizo y ráfagas de más de 90 km/h.",
-        "ideaNota": "Consultar a Protección Civil cómo se prepara Rosario y juntar videos de vecinos si llega la tormenta."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://static.wixstatic.com/media/c8b972_c5bb14c4543e4c698522a8f056f5dcdc~mv2.png",
-          "fuente": "Telediario Digital",
-          "credito": "Telediario Digital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://static.wixstatic.com/media/c8b972_6728905b15bc4896a79220fb1baa6f17~mv2.png",
-          "fuente": "Telediario Digital",
-          "credito": "Telediario Digital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-supercelda-sur-cordoba-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: DerTobiSturmjagd / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo quedaron los pueblos",
-      "carrusel": [
-        {
-          "etiqueta": "Los daños",
-          "titular": "Techos volados y árboles caídos",
-          "texto": "En **Monte Maíz** midieron ráfagas de más de **100 km/h**. En **Isla Verde** estiman más de **120 km/h**, un dato que no es oficial."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Inestable hasta Nochebuena",
-          "texto": "En Córdoba el mal tiempo podría seguir **hasta el jueves 24**. Para Rosario, el martes hay **alerta amarilla**, con entre **40 y 70 mm** de lluvia."
         }
       ]
     },
@@ -1629,79 +1881,6 @@
       ]
     },
     {
-      "id": "2026-12-21-mirtha-despedida-esta-noche",
-      "cat": "noticias-am",
-      "volanta": "ESTA NOCHE",
-      "titulo": "Mirtha se despide de la tele: a qué hora ver su último programa",
-      "resumen": "A los 99 años, la conductora cierra su ciclo con un especial grabado el viernes, con cena junto a Susana Giménez y más de cien invitados. Va a las 22.30 por El Trece.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/zoom/mirtha-legrand-se-despide-la-television-este-lunes-se-emite-su-ultimo-programa-n10298824.html",
-      "fecha": "2026-12-21T16:16:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué recuerdo te queda de los almuerzos de Mirtha?",
-        "datoLocal": "Se ve hoy, lunes 21, a las 22.30 por El Trece.",
-        "ideaNota": "Preguntar en la peatonal a distintas generaciones con quién miraban los almuerzos de Mirtha."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/IOQ5EIZHZBE55DDGAUQKJOGB7I.png?auth=0dea54896a44b080409f3ffd9a4e235053feecc0f2b55c109af93fc2a920b456&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/J6QTV3O7Z5D3HKGF7H6OIM6LGQ.png?auth=8219b7ce730fa1210cb6f6af2a7da4d3038f0534de6afed3aa1c213da6aa8a8d&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/e5feaa5597f1b82775e428782c20ec8c/adjuntos/203/imagenes/101/453/0101453015/1200x675/smart/mirtha-legrandpng.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/DV5JHVBCGNH7RF56EFJX73YI3A.JPG?auth=9df67dfccbb0f41b17b88be883a9ce3578cad8333f0b325e905690af033a6f0a&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "RS Fotos / Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-mirtha-despedida-esta-noche-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: This_is_Engineering / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá quiénes estuvieron con ella",
-      "carrusel": [
-        {
-          "etiqueta": "La despedida",
-          "titular": "Una cena con Susana y un brindis",
-          "texto": "El especial se grabó en **Villa Ortúzar**. Hubo una cena con **Susana Giménez** y un brindis final. También fueron **Juana Viale** y Nacha Guevara, entre otros."
-        },
-        {
-          "etiqueta": "La historia",
-          "titular": "Un ciclo que nació en 1968",
-          "texto": "Arrancó el **3 de junio de 1968** como Almorzando con las estrellas. En cine había debutado mucho antes: fue en **1940**, a los **13 años**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-sorteo-copa-argentina",
       "cat": "deporte",
       "volanta": "COPA ARGENTINA",
@@ -1869,63 +2048,6 @@
           "etiqueta": "La investigación",
           "titular": "Una moto y cinco cartuchos",
           "texto": "En la zona había una **KTM Duke 200**, dos proyectiles y **cinco cartuchos calibre 22**. La fiscal **Agustina Eiris** pidió testimonios y cámaras."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-general-lagos-ciudad",
-      "cat": "noticias",
-      "volanta": "LA REGIÓN",
-      "titulo": "General Lagos se prepara para ser ciudad y estrenó identidad",
-      "resumen": "La comuna presentó “Lagos Ciudad” en el Parque Central. El paso a municipio es posible por la reforma de la Constitución santafesina y será gradual.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-region/general-lagos-presento-su-nueva-identidad-institucional-y-comenzo-transitar-el-camino-ser-ciudad-n10298770.html",
-      "fecha": "2026-12-21T12:16:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Vivís en Lagos? ¿Qué esperás que cambie cuando sea ciudad?",
-        "datoLocal": "Es un cambio en una localidad vecina, al sur de Rosario. La transición se hará en los próximos meses.",
-        "ideaNota": "Recorrer General Lagos y preguntar a los vecinos qué le falta para sentirse ciudad."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/322993f08e6f5ff539e7f9abdf648492/adjuntos/203/imagenes/103/604/0103604587/642x0/smart/grallagos-lafosciudad-1.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/d4da3ef0f008506a4e86816c65892144/adjuntos/203/imagenes/103/604/0103604589/642x0/smart/grallagos-lafosciudad-3.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/83528ec6c78cbb2d18e97439977bf928/adjuntos/203/imagenes/103/604/0103604588/642x0/smart/grallagos-lafosciudad-2.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        }
-      ],
-      "carruselBajada": "Conocé qué cambia en el pueblo",
-      "carrusel": [
-        {
-          "etiqueta": "El anuncio",
-          "titular": "De comuna a municipio",
-          "texto": "La nueva imagen se mostró en el **Parque Central** ante vecinos, instituciones y empresas. Acompaña el cambio que habilitó la **reforma constitucional**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Una transición por etapas",
-          "texto": "El presidente comunal, **Esteban Ferri**, destacó las políticas de educación, vivienda y salud, y una nueva **escuela preuniversitaria**."
         }
       ]
     },
@@ -2166,71 +2288,6 @@
       ]
     },
     {
-      "id": "2026-12-21-google-alerta-inundacion-rosario",
-      "cat": "noticias",
-      "volanta": "OJO AL AVISO",
-      "titulo": "La alerta de Google por inundación en Rosario: qué significa",
-      "resumen": "Muchos rosarinos recibieron en el celular un aviso de Google de riesgo de inundación repentina. Es una predicción hecha con inteligencia artificial, no una orden de evacuación, y el Paraná sigue debajo del nivel de alerta.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/riesgo-inundacion-rosario-que-hay-detras-la-notificacion-que-envio-google-n10298753.html",
-      "fecha": "2026-12-21T12:32:00-03:00",
-      "tanda": "2026-12-21-1412",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te llegó el aviso de Google? ¿Te asustaste o lo ignoraste?",
-        "datoLocal": "El río marcaba 4,87 m en el puerto de Rosario: 13 cm por debajo del alerta (5 m) y 43 cm del nivel de evacuación (5,30 m). Protección Civil no reportaba evacuados en el departamento.",
-        "ideaNota": "Mostrar en cámara cómo llega la notificación y consultar a Protección Civil qué hacer cuando aparece un aviso así."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/4a149ddf329f5e7381ea50ab16751443/adjuntos/203/imagenes/103/604/0103604558/642x0/smart/riesgo-inundacion-repentina.png",
-          "fuente": "La Capital",
-          "credito": "La Capital (captura de la notificación)",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/26229bbdc21b5bc23e5c3eb369f17f51/adjuntos/203/imagenes/103/604/0103604556/1200x675/smart/crecida-parana.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Screenshot_2023-05-30_2.53.01_PM.width-1300.png",
-          "fuente": "Google",
-          "credito": "Google Flood Hub (blog oficial de Google)",
-          "licencia": "oficial",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-google-alerta-inundacion-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: PublicDomainPictures / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué dice el río de verdad",
-      "carrusel": [
-        {
-          "etiqueta": "El aviso",
-          "titular": "Una predicción, no una evacuación",
-          "texto": "Google estima con **inteligencia artificial** la chance de una crecida en las **próximas 24 horas**, cruzando lluvias, ríos, satélite y terreno, en zonas de **20 x 20 km**."
-        },
-        {
-          "etiqueta": "El río hoy",
-          "titular": "El Paraná, debajo del alerta",
-          "texto": "El parte provincial marcaba **4,87 m** en el puerto de Rosario, sin cambios en 24 horas. El alerta es a los **5 m** y la evacuación a los **5,30 m**. No había evacuados."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-ginobili-salon-fama-fiba",
       "cat": "deporte",
       "volanta": "BÁSQUET",
@@ -2397,63 +2454,6 @@
           "etiqueta": "La semana",
           "titular": "Martes amarillo y respiro en Nochebuena",
           "texto": "El martes rige **alerta amarilla** todo el día, el miércoles sigue inestable y el **jueves a la noche** habría tregua. En **Navidad** volverían tormentas aisladas."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-ley-ludopatia-vigente",
-      "cat": "ahora",
-      "volanta": "APUESTAS",
-      "titulo": "Desde mañana rige la ley contra la ludopatía: qué prohíbe",
-      "resumen": "La norma 27.834 salió hoy en el Boletín Oficial y empieza a regir el martes 22. Cierra las apuestas online a menores y pone límites a la publicidad y los patrocinios.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/la-ley-contra-la-ludopatia-fue-promulgada-que-cambia-20261221-0001.html",
-      "fecha": "2026-12-21T00:00:00-03:00",
-      "tanda": "2026-12-21-0712",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Conocés a algún pibe que apueste online? ¿Alcanza con esta ley?",
-        "datoLocal": "Pega de lleno en el fútbol: limita los patrocinios de apuestas en deportes y fija incompatibilidades para las comisiones directivas de los clubes, como Newell's y Central",
-        "ideaNota": "Ir a una escuela secundaria o a un club de barrio y preguntar a chicos y padres cuánto se apuesta online y si notan el cambio"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1786129472170/sites/rosario3/img/2026/08/07/apuestas.jpg_1768679258.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-ley-ludopatia-vigente-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Erik_Lucatero / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/micaela-moran-edito.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Mirá qué cambia desde el martes",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Ley publicada y vigente desde el martes",
-          "texto": "La **Ley 27.834** apareció este lunes en el Boletín Oficial y rige desde el **martes 22**. El Congreso la había sancionado el **26 de noviembre**; quedó promulgada de hecho el 18."
-        },
-        {
-          "etiqueta": "Qué cambia",
-          "titular": "Menores afuera y menos publicidad",
-          "texto": "Exige controles de **identidad y edad** para cerrar las apuestas online a **menores de 18**, recorta publicidad, bonos y patrocinios, y crea un **Registro Nacional de Autoexclusión**."
         }
       ]
     }
