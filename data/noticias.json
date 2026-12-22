@@ -1,7 +1,381 @@
 {
-  "actualizado": "2026-12-22T12:22:00-03:00",
-  "tanda": "2026-12-22-1222",
+  "actualizado": "2026-12-22T13:21:00-03:00",
+  "tanda": "2026-12-22-1321",
   "items": [
+    {
+      "id": "2026-12-22-maradona-condenas",
+      "cat": "ahora",
+      "volanta": "MARADONA",
+      "titulo": "Caso Maradona: seis condenas y 10 años de prisión para Luque",
+      "resumen": "El tribunal de San Isidro falló por unanimidad contra todos los acusados. Ninguno queda detenido hasta que la sentencia esté firme.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/",
+      "fecha": "2026-12-22T12:29:00-03:00",
+      "tanda": "2026-12-22-1321",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué te pareció el fallo por la muerte de Diego?",
+        "datoLocal": "Diego jugó en Newell’s en 1993. Las defensas ya avisaron que van a apelar, así que la causa sigue abierta.",
+        "ideaNota": "Buscar en Rosario a hinchas que lo vieron con la camiseta de Newell’s y pedirles su opinión del fallo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://eldoce.tv/resizer/v2/condenaron-a-los-seis-acusados-por-la-muerte-de-maradona-10-anos-a-luque-y-nueve-a-cosachov-YL3XZPBZ6NCIVLMXPP5MFLFUBM.jpg?auth=df48b86c36780e1528d44884c3661d52c7bbd32657a9ea69d5732f82e1c214ea&width=767",
+          "fuente": "El Doce",
+          "credito": "El Doce",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://eldoce.tv/resizer/v2/el-neurocirujano-luque-fue-condenado-a-10-anos-de-carcel-NBKZJ7ENLREDFL6EJNCQ2FBW54.jpg?auth=81466d8b35609c385a067a7342d62298a1c6b38a9feb8b0bb7a0e027ce13f104&width=767",
+          "fuente": "El Doce",
+          "credito": "El Doce",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://eldoce.tv/resizer/v2/condenaron-a-los-seis-acusados-por-la-muerte-de-maradona-10-anos-a-luque-y-nueve-a-cosachov-QPEWQSQLDBBTVFVOJY5IKC6YZU.jpg?auth=7afacd936426b6ffe3512a0b5b537e6c9c42b3bbd90ed1961b20d00b5c4546f9&width=767",
+          "fuente": "El Doce",
+          "credito": "El Doce",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/36WUYIVMXVFUTGWQH5O4LEJOHU.jpeg?auth=2f7b0244d116275b044b85f18f11e402b0e241e03db50f26d5a1ae7f7e852c96&smart=true&width=1200&height=675&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-maradona-condenas-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: succo / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá la pena que recibió cada uno",
+      "carrusel": [
+        {
+          "etiqueta": "Las penas",
+          "titular": "De 10 años a tres en suspenso",
+          "texto": "**Luque: 10 años**, Cosachov: 9 y Forlini: 8, por homicidio con dolo eventual. **Díaz: 4**. Perroni y Almirón: **3 en suspenso**. Estos tres, por homicidio culposo."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Vienen las apelaciones",
+          "texto": "Las defensas van a **apelar**. Mientras tanto, Luque, Cosachov y Forlini **entregan sus documentos** y no pueden salir del país sin permiso judicial."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-clasico-fixture-2027",
+      "cat": "deporte",
+      "volanta": "CLÁSICO",
+      "titulo": "El clásico rosarino ya tiene fecha: 14 de febrero en el Coloso",
+      "resumen": "Se sorteó la Liga 2027. Newell’s recibe a Central en la cuarta fecha del Apertura y la revancha será en julio en Arroyito.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/clasicos-confirmados-newells-y-central-ya-conocen-el-fixture-la-liga-profesional-2027-n10298987.html",
+      "fecha": "2026-12-22T13:04:00-03:00",
+      "tanda": "2026-12-22-1321",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo llega tu equipo al primer clásico de 2027?",
+        "datoLocal": "El Coloso recibe el partido el fin de semana del 14 de febrero y el Gigante, el del 25 de julio. Falta confirmar día y hora.",
+        "ideaNota": "Juntar a un hincha de cada club para que analicen el arranque del campeonato."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/303042060787706218cb1062094e1fa8/adjuntos/203/imagenes/103/522/0103522364/ibarra-central-guch-newells-clasico-rosarino.jpeg",
+          "fuente": "La Capital",
+          "credito": "Marcelo Bustamante / La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/f20c4b6c-8559-4deb-8fc9-6d5aa02c0472.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1788804857572/sites/rosario3/img/2026/09/07/clasico_rosarino.jpg_2045344936.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "PitchdGroundhopping / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Conocé los primeros rivales de los dos",
+      "carrusel": [
+        {
+          "etiqueta": "El arranque",
+          "titular": "Debut el fin de semana del 24 de enero",
+          "texto": "**Newell’s** recibe a Barracas Central, juega con Unión y recibe a Central Córdoba. **Central** visita a Riestra, recibe a Sarmiento y visita a Atlético Tucumán."
+        },
+        {
+          "etiqueta": "El formato",
+          "titular": "Todos contra todos, con 30 equipos",
+          "texto": "El **Apertura** termina el 6 de junio y clasifica a **16 equipos** a octavos. Siguen los **dos descensos**: uno por promedios y otro por tabla anual."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-senado-sin-quorum",
+      "cat": "ahora",
+      "volanta": "CONGRESO",
+      "titulo": "Se cayó la sesión del Senado por el acuerdo con Estados Unidos",
+      "resumen": "El oficialismo no juntó los 37 senadores que necesitaba. El tratado comercial queda para el año que viene.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/22/los-libertarios-no-consiguieron-quorum-y-el-acuerdo-comercial-entre-argentina-y-eeuu-debera-esperar-al-ano-que-viene/",
+      "fecha": "2026-12-22T12:45:00-03:00",
+      "tanda": "2026-12-22-1321",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué producto argentino creés que ganaría o perdería con este acuerdo?",
+        "datoLocal": "El texto incluye rebajas de aranceles para comprar y vender con Estados Unidos: 1.675 posiciones de un lado y 221 sin arancel del otro.",
+        "ideaNota": "Consultar a exportadores e industriales de la región cómo los afecta la demora."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/1da087f7-3da9-42f9-97d6-f614c25bc4ba.jpg?width=1200&height=738",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/HG35LJEB4VDH3NOS3WSYU3AGLQ.jpg?auth=5a0560fb8e601034b8eaf96a86591b6f0175ea9772b0d1368aa58fce7f516ca5&smart=true&width=1200&height=800&quality=85",
+          "fuente": "Infobae",
+          "credito": "Prensa Senado",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://pxcdn2.laarena.com.ar/122026/1797954485947.jpg?&cw=1200&ch=730",
+          "fuente": "La Arena",
+          "credito": "La Arena",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-senado-sin-quorum-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: 139904 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de por qué no hubo sesión",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Faltaron aliados en el recinto",
+          "texto": "Entre los ausentes estuvieron **Royón, Fama, Vigo y Abad**. La Libertad Avanza habló de poco margen de debate y de **tormentas** que impidieron viajes."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Todavía no hay fecha nueva",
+          "texto": "El oficialismo dice que va a **seguir negociando** con los bloques y con los sectores productivos antes de llevar otra vez el convenio **al recinto**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-parana-rosario-evacuacion",
+      "cat": "alerta",
+      "volanta": "PARANÁ",
+      "titulo": "El Paraná rozaría el nivel de evacuación en Rosario en enero",
+      "resumen": "El Instituto Nacional del Agua calcula que puede llegar a 5,30 metros alrededor del 6 o 7 de enero. Pide guiarse por los avisos oficiales.",
+      "fuente": "Cadena 3 Rosario",
+      "url": "https://www.cadena3.com/noticia/juntos-rosario/google-envio-alertas-por-inundaciones-en-rosario-hay-que-seguir-la-informacion-oficial_623940",
+      "fecha": "2026-12-22T11:51:00-03:00",
+      "tanda": "2026-12-22-1321",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Vivís cerca del río? Contanos cómo está la costa",
+        "datoLocal": "El último dato difundido el lunes era de 4,87 metros en el puerto. La alerta es a los 5 y la evacuación, a los 5,30.",
+        "ideaNota": "Recorrer la costa y hablar con pescadores y vecinos sobre cómo se preparan."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/aa1df15d-c72a-4c06-8cad-7232f14d1bf2.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://rosariolaciudad.com.ar/assets/El-rio-Parana-sostendra-su-crecida-durante-el-verano-y-podria-alcanzar-niveles-de-evacuacion-en-Rosario-en-enero-1.webp",
+          "fuente": "Rosario la Ciudad",
+          "credito": "Rosario la Ciudad",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-parana-rosario-evacuacion-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: AlarconAudiovisual / Pixabay",
+          "licencia": "libre",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Mirá los niveles y las fechas clave",
+      "carrusel": [
+        {
+          "etiqueta": "El pronóstico",
+          "titular": "Pasaría los 5 metros en los próximos días",
+          "texto": "Lo dijo **Juan Borus**, especialista del INA. El organismo propone bajar los límites: **4,50 metros** para la alerta y **5 metros** para evacuar."
+        },
+        {
+          "etiqueta": "A tener en cuenta",
+          "titular": "También preocupan los arroyos",
+          "texto": "Con lluvias intensas podrían desbordar el **Ludueña** y el **Saladillo**. Para Borus conviene seguir al **INA y al Servicio Meteorológico**, no los avisos de Google."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-gabinetes-gas-litoral",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "Incendio en Italia y 9 de Julio: piden no usar gabinetes de gas",
+      "resumen": "Las primeras pericias apuntan a objetos guardados dentro del gabinete. Litoral Gas pidió avisar si se ven casos parecidos.",
+      "fuente": "Cadena 3 Rosario",
+      "url": "https://www.cadena3.com/noticia/sociedad/litoral-gas-pidio-denunciar-objetos-acumulados-en-gabinetes-pueden-tener-consecuencias-graves_623947",
+      "fecha": "2026-12-22T12:12:00-03:00",
+      "tanda": "2026-12-22-1321",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Revisaste cómo está el gabinete de gas de tu edificio?",
+        "datoLocal": "Si hay baldes, colchones u otras cosas en un gabinete, o alguien ajeno lo manipula, se puede denunciar al 911 o a Control Urbano.",
+        "ideaNota": "Mostrar con un gasista matriculado cómo debe estar un gabinete seguro y consultar a la Municipalidad por las familias en la calle."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/c69f2f1c-6585-43b3-ad25-3c7e467d729a.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e6579835ab5b6cd2a34933ae35c30a45/adjuntos/203/imagenes/103/605/0103605925/2026-12-21-incendio-italia-1300-a.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/incendio-y-fuga-de-gas.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-gabinetes-gas-litoral-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Life-Of-Pix / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué pudo iniciar el fuego",
+      "carrusel": [
+        {
+          "etiqueta": "Qué se investiga",
+          "titular": "Había pertenencias en el gabinete",
+          "texto": "Según Rosario Plus, **una familia** habría vivido ahí unos **dos meses**. El origen del fuego **todavía no está confirmado**."
+        },
+        {
+          "etiqueta": "El saldo",
+          "titular": "Sin heridos, pero con daños",
+          "texto": "El fuego afectó la **entrada a la cochera** y un departamento del primer piso. Los vecinos volvieron después de las **22**, sin gas ni luz."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-vigil-fiesta-calle",
+      "cat": "noticias-am",
+      "volanta": "AGENDA",
+      "titulo": "La Vigil despide el año con una fiesta gratis en la calle",
+      "resumen": "Es este sábado 26 desde las 19 en Alem y Gaboto, con circo, candombe y bandas en vivo.",
+      "fuente": "Rosario Plus",
+      "url": "https://www.rosarioplus.com/en-la-reposera/cultura/la-vigil-despide-el-ano-con-una-fiesta-en-la-calle_a6b2a92ead6d74242f23f996e",
+      "fecha": "2026-12-22T12:16:00-03:00",
+      "tanda": "2026-12-22-1321",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Con quién irías a bailar a Tablada?",
+        "datoLocal": "Barrio Tablada, esquina de Alem y Gaboto, sábado 26 a las 19. La entrada es libre y hay buffet.",
+        "ideaNota": "Cubrir los preparativos en la biblioteca y entrevistar a sus integrantes."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b2a92ead6d74242f23f996e/facebook?v=cfb215c0e1c25049dad44311d2fd1ba0&s=7f46bb2b85a163741e5eeb18cdabea6e",
+          "fuente": "Rosario Plus",
+          "credito": "Rosario Plus",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-vigil-fiesta-calle-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: alejandrocuadro / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé quiénes van a tocar",
+      "carrusel": [
+        {
+          "etiqueta": "La grilla",
+          "titular": "Circo, tambores y música en vivo",
+          "texto": "Abre la **Compañía Oniria** con circo. Siguen **Madrugada Candombe**, Secuenciados y Una Cimarrona. El cierre es de **Girda y los del Alba**."
+        },
+        {
+          "etiqueta": "Para ir",
+          "titular": "Sábado 26, desde las 19",
+          "texto": "La cita es en **Alem y Gaboto**, con **entrada gratuita** y buffet toda la noche. Organiza la Biblioteca Popular **Constancio C. Vigil**."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-alerta-hasta-nochebuena",
       "cat": "alerta",
@@ -815,63 +1189,6 @@
       ]
     },
     {
-      "id": "2026-12-22-senado-acuerdo-eeuu-quorum",
-      "cat": "ahora",
-      "volanta": "CONGRESO",
-      "titulo": "Acuerdo con Estados Unidos: el Senado sesiona con dudas de quórum",
-      "resumen": "La sesión está citada para el mediodía y el oficialismo necesita 37 senadores para empezar. Es el único tema del día en esa Cámara.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/22/senado-en-vivo-las-ultimas-noticias-sobre-el-debate-del-acuerdo-comercial-entre-argentina-y-estados-unidos/",
-      "fecha": "2026-12-22T11:00:00-03:00",
-      "tanda": "2026-12-22-1124",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué producto te gustaría que entre más barato al país?",
-        "datoLocal": "El texto abre cupos para vehículos, carne y productos agrícolas, y baja aranceles de autopartes: rubros con peso en la región.",
-        "ideaNota": "Preguntarles a autopartistas y a productores de la zona qué ganan y qué pierden con el acuerdo."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/HG35LJEB4VDH3NOS3WSYU3AGLQ.jpg?auth=5a0560fb8e601034b8eaf96a86591b6f0175ea9772b0d1368aa58fce7f516ca5&smart=true&width=1200&height=800&quality=85",
-          "fuente": "Infobae",
-          "credito": "Prensa Senado",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://n2.cdnartic.ar/gCGKSg1FCW5UyJc1fEN3K7KU05I=/1200x630/smart/filters:format(jpeg):quality(70)/https://elmarplatense.cdnartic.ar/media/2026/02/senado.jpg",
-          "fuente": "El Marplatense",
-          "credito": "El Marplatense",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-senado-acuerdo-eeuu-quorum-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: yaninaamira / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de qué cambia si se aprueba",
-      "carrusel": [
-        {
-          "etiqueta": "El número",
-          "titular": "Hacen falta 37 en las bancas",
-          "texto": "**La Libertad Avanza** asegura que llega, aunque hubo avisos de ausencias. El **kirchnerismo** solo se sentaría si el oficialismo consigue el número por su cuenta."
-        },
-        {
-          "etiqueta": "El acuerdo",
-          "titular": "Aranceles que bajan de los dos lados",
-          "texto": "Argentina quitaría aranceles a **221 productos** y Estados Unidos mejoraría el trato a **1.675 posiciones**. La UCR lo ve desequilibrado. Si se aprueba, pasa a Diputados."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-asistencia-perfecta-pago-noviembre",
       "cat": "ahora",
       "volanta": "DOCENTES",
@@ -986,71 +1303,6 @@
       ]
     },
     {
-      "id": "2026-12-22-susana-sin-contrato-telefe",
-      "cat": "noticias-am",
-      "volanta": "TELE",
-      "titulo": "Susana contó en la mesa de Mirtha que ya no es de Telefe",
-      "resumen": "La conductora dijo que no tiene contrato y lo atribuyó a la falta de plata en la tele. Volvería, pero solo con algo que le guste.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/espectaculos/personajes/susana-gimenez-revelo-que-no-tiene-contrato-con-telefe-y-explico-por-que-no-vuelve-a-la-television-nid22122026/",
-      "fecha": "2026-12-22T03:12:00-03:00",
-      "tanda": "2026-12-22-1124",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Querés que Susana vuelva a la tele? ¿Con qué programa?",
-        "datoLocal": "Su último ciclo semanal fue entre septiembre y diciembre de 2024. Hoy vive en Uruguay.",
-        "ideaNota": "Preguntar en la peatonal qué programa de Susana recuerdan y quién podría ocupar su lugar."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/susana-gimenez-revelo-que-no-tiene-contrato-con-FV73YFNNTNFAPH5CQH52ENJ6BM.jpg?auth=6ea5641d938fd05267d79a7583943e914a77823c5a8cbc4b33356cbbb0776acc&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "La Nación",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.urgente24.com/p/068d43743a89a31784bade8c30bdce9a/adjuntos/319/imagenes/003/526/0003526574/1200x0/smart/image.png",
-          "fuente": "Urgente24",
-          "credito": "Captura El Trece / Urgente24",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.canaldelasnoticias.com/media/ext/9f24c3aaf210a8b43585.jpg@1200.webp",
-          "fuente": "Canal de las Noticias",
-          "credito": "Prime Video Argentina",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-susana-sin-contrato-telefe-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Skratos1983 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé qué proyectos tiene en marcha",
-      "carrusel": [
-        {
-          "etiqueta": "Qué dijo",
-          "titular": "“¡No soy de Telefe!”",
-          "texto": "Lo reveló en el **programa despedida** de Mirtha Legrand, emitido el lunes por El Trece. No hay ningún regreso a la conducción confirmado."
-        },
-        {
-          "etiqueta": "Lo que viene",
-          "titular": "Una serie y un documental",
-          "texto": "Prepara una ficción de **ocho capítulos** para Prime Video y un documental sobre su vida para **Disney+**, que empezaría a producirse en marzo de 2027."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-giuliani-carta-venezuela",
       "cat": "noticias",
       "volanta": "PAÍS",
@@ -1104,71 +1356,6 @@
           "etiqueta": "El caso",
           "titular": "Una condena a 30 años",
           "texto": "Lo arrestaron el **22 de mayo de 2025** y lo condenaron por narcotráfico y asociación. La familia niega que hubiera droga a bordo y la defensa anunció que va a **apelar**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-faustino-oro-invicto-magistral",
-      "cat": "deporte",
-      "volanta": "AJEDREZ",
-      "titulo": "Faustino Oro, a cinco puntos de un récord mundial de ajedrez",
-      "resumen": "El argentino de 13 años fue segundo en el Magistral Szmetan-Giardelli y cerró su gira por el país sin perder una partida.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/deportes/ajedrez/faustino-oro-fue-segundo-en-el-magistral-szmetan-giardelli-y-termino-invicto-la-gira-por-la-nid21122026/",
-      "fecha": "2026-12-21T18:55:00-03:00",
-      "tanda": "2026-12-22-1124",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Jugás al ajedrez? ¿Quién te enseñó?",
-        "datoLocal": "La nota no tiene vínculo con Rosario. El dato útil: puede ser el más joven de la historia en llegar a los 2.600 puntos.",
-        "ideaNota": "Visitar un club de ajedrez rosarino y mostrar a los chicos que empezaron a jugar por Faustino."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://hoydia.com.ar/wp-content/uploads/2026/12/Faustino-Oro-el-chico-que-juega-como-un-grande-fue-escolta-e-invicto-en-el-Magistral-1024x768-optimized.jpg",
-          "fuente": "Hoy Día Córdoba",
-          "credito": "Hoy Día Córdoba",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/n%C2%B0-101-final-campeonato-argentino-superior-de-VFIZ3LXCFVCPFKEIGK6OYJY4PU.jpg?auth=65af29ea05d86b7fd9699a26451154c36ea29614e347fc9e2b848f42c5f8aafa&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Nacho Amiconi / La Nación",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/faustino-oro-ya-les-hace-frente-a-los-maximos-Y6DEQ5QCDFAL7NN6T3T2VPEYBM.JPG?auth=aa4287d8efdbe0c66171fa2edaf707e61ba09007c6ff9f1eb0c4b699bedb3a47&width=420&height=280&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Prensa / La Nación",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-faustino-oro-invicto-magistral-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: stevepb / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá los números de su gira",
-      "carrusel": [
-        {
-          "etiqueta": "La gira",
-          "titular": "Veinte partidas, ninguna derrota",
-          "texto": "Ganó **11** y empató **9**. En ese recorrido también se quedó con el **Campeonato Argentino**. El Magistral fue para el noruego Aryan Tari."
-        },
-        {
-          "etiqueta": "El récord",
-          "titular": "Le falta muy poco para los 2.600",
-          "texto": "Suma **2.595 puntos**, su mejor marca. El más joven en llegar a 2.600 es hoy Yagiz Erdogmus. En enero, Oro juega en **Calcuta**, India."
         }
       ]
     },
@@ -1881,71 +2068,6 @@
       ]
     },
     {
-      "id": "2026-12-22-veredicto-maradona-hoy",
-      "cat": "ahora",
-      "volanta": "HOY",
-      "titulo": "Caso Maradona: hoy al mediodía se conoce el veredicto",
-      "resumen": "A las 12, un tribunal de San Isidro define si hay culpables por la muerte de Diego. La fiscalía pidió de 8 a 12 años para los tres más comprometidos.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/sociedad/expectativas-altas-en-el-juicio-por-la-muerte-de-maradona-aseguran-fiscales_623849",
-      "fecha": "2026-12-22T06:00:00-03:00",
-      "tanda": "2026-12-22-0723",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué esperás del fallo por la muerte de Diego?",
-        "datoLocal": "La lectura está prevista para las 12 y se puede seguir en vivo por el canal de YouTube de la Suprema Corte bonaerense.",
-        "ideaNota": "Salir a la calle a la hora del fallo y registrar la reacción de los rosarinos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://static.eldiario.es/clip/d6c50c3b-fac9-4367-9290-3f342d2f0221_16-9-discover-aspect-ratio_default_0.jpg",
-          "fuente": "elDiarioAR",
-          "credito": "elDiarioAR",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.ellitoral.com/images/2026/12/20/Rq-hZEfhJ_870x580__1.jpg",
-          "fuente": "El Litoral",
-          "credito": "Foto: Reuters",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.ellitoral.com/images/2026/12/20/seioC1KIF_870x580__1.jpg",
-          "fuente": "El Litoral",
-          "credito": "Foto: Reuters",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-veredicto-maradona-hoy-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: succo / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé quiénes son los acusados",
-      "carrusel": [
-        {
-          "etiqueta": "Los acusados",
-          "titular": "Seis profesionales de la salud",
-          "texto": "Son **Leopoldo Luque**, **Agustina Cosachov**, **Nancy Forlini**, el psicólogo Carlos Díaz, Mariano Perroni y Ricardo Almirón. Pedro Di Spagna ya fue **absuelto**."
-        },
-        {
-          "etiqueta": "Las penas",
-          "titular": "Qué pidió la fiscalía",
-          "texto": "De **8 a 12 años** para Luque, Cosachov y Forlini, por homicidio con **dolo eventual**. Son pedidos, no condenas: la decisión es del **Tribunal N°7**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-tormenta-santa-fe-capital",
       "cat": "alerta",
       "volanta": "TEMPORAL",
@@ -2133,63 +2255,6 @@
       ]
     },
     {
-      "id": "2026-12-21-fixture-2027-newells-central",
-      "cat": "deporte",
-      "volanta": "FIXTURE 2027",
-      "titulo": "Newell’s y Central conocen este martes su fixture 2027",
-      "resumen": "AFA sortea a las 11 las 30 fechas de la Liga. Se terminan las zonas: vuelve la tabla única, con todos contra todos.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/deportes/newells-y-central-conoceran-este-martes-el-fixture-para-2027-como-sera-el-nuevo-formato-del-futbol-argentino-20261221-0053.html",
-      "fecha": "2026-12-21T15:00:00-03:00",
-      "tanda": "2026-12-21-2320",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te gusta más la tabla única o las dos zonas?",
-        "datoLocal": "El clásico rosarino se jugará con la localía invertida respecto de este año.",
-        "ideaNota": "Esperar el sorteo con hinchas de los dos clubes y grabar su reacción cuando salga la fecha del clásico."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1788804857572/sites/rosario3/img/2026/09/07/clasico_rosarino.jpg_2045344936.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "PitchdGroundhopping / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-fixture-2027-newells-central-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jarmoluk / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé cómo se va a jugar",
-      "carrusel": [
-        {
-          "etiqueta": "El formato",
-          "titular": "Treinta equipos en una sola tabla",
-          "texto": "El **Apertura** va del 24 de enero al 6 de junio y el **Clausura**, del 4 de julio al 12 de diciembre. En cada uno, los **16 mejores** pasan a playoffs."
-        },
-        {
-          "etiqueta": "Lo que se define",
-          "titular": "Título anual y dos descensos",
-          "texto": "La tabla de las **30 fechas** consagra al campeón de Liga. Bajan **dos equipos**: uno por promedios y otro por la tabla anual. A las **14** se sortea la Copa Argentina."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-almiron-renueva-central",
       "cat": "deporte",
       "volanta": "CENTRAL",
@@ -2332,63 +2397,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "Preso hasta diciembre de 2027",
           "texto": "La preventiva corre hasta el **20 de diciembre de 2027**. Él niega los cargos y pidió que se **periten los teléfonos** de otros acusados."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-congreso-sesion-presupuesto",
-      "cat": "ahora",
-      "volanta": "CONGRESO",
-      "titulo": "Presupuesto, Súper RIGI y EE.UU.: el martes cargado del Congreso",
-      "resumen": "Diputados sesiona este martes desde las 14 y sumó a último momento cinco tratados. El Senado debate el acuerdo comercial con Estados Unidos.",
-      "fuente": "El Destape",
-      "url": "http://www.eldestapeweb.com/politica/jugada-ultimo-momento-diputados-mete-cinco-tratados-ee-uu-mismo-debate-presupuesto-20261221174507",
-      "fecha": "2026-12-21T17:45:00-03:00",
-      "tanda": "2026-12-21-2118",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué debería ser prioridad en el Presupuesto 2027?",
-        "datoLocal": "El Presupuesto volvió del Senado con casi $2 billones más para universidades nacionales.",
-        "ideaNota": "Preguntar en la UNR y a los diputados santafesinos qué cambia con la versión que se vota."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://assets.iprofesional.com/assets/jpg/2026/02/611631.jpg",
-          "fuente": "iProfesional",
-          "credito": "iProfesional",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-congreso-sesion-presupuesto-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: GabrielGC / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://n2.cdnartic.ar/gCGKSg1FCW5UyJc1fEN3K7KU05I=/1200x630/smart/filters:format(jpeg):quality(70)/https://elmarplatense.cdnartic.ar/media/2026/02/senado.jpg",
-          "fuente": "El Marplatense",
-          "credito": "El Marplatense",
-          "licencia": "medio",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Mirá qué se vota en cada cámara",
-      "carrusel": [
-        {
-          "etiqueta": "Diputados",
-          "titular": "El Presupuesto vuelve con cambios",
-          "texto": "También tratan el **Súper RIGI**, el cabotaje, el juego ilegal y el mercado de carbono. Se agregaron **cinco tratados** de marcas, patentes y señales."
-        },
-        {
-          "etiqueta": "Senado",
-          "titular": "El acuerdo comercial, en debate",
-          "texto": "La Cámara alta sesiona desde **el mediodía**. El acuerdo con **Estados Unidos** había quedado pendiente en la sesión del 18 de diciembre."
         }
       ]
     },
