@@ -1,7 +1,779 @@
 {
- "actualizado": "2026-12-22T18:20:43-03:00",
- "tanda": "2026-12-22-1820",
+ "actualizado": "2026-12-22T19:20:33-03:00",
+ "tanda": "2026-12-22-1920",
  "items": [
+  {
+   "id": "2026-12-22-fito-anfiteatro-reprogramado",
+   "cat": "ahora",
+   "volanta": "ROSARIO",
+   "titulo": "Fito Páez toca esta noche en el Anfiteatro: es a las 21",
+   "resumen": "Recupera la función que la tormenta del jueves 17 obligó a pasar de fecha. Es el último de sus tres shows de fin de año en la ciudad.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/espectaculos/fito-paez-toca-esta-noche-en-la-funcion-reprogramada-tras-la-tormenta-pid2575310",
+   "fecha": "2026-12-22T12:24:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué tema de Fito no puede faltar esta noche?",
+    "datoLocal": "Es al aire libre, en el Humberto de Nito, y Rosario sigue con alerta por tormentas: antes de salir conviene mirar los canales oficiales del show.",
+    "ideaNota": "Ir a la previa del Anfiteatro y preguntarle al público qué canción espera"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/WhatsApp-Image-2026-12-22-at-09-17-32-6b2a96308298d.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/IMG_7803-copia.jpg",
+     "fuente": "Conclusión",
+     "credito": "Sebastián Moreno / Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/cf4e701099f4d77bf02f9a5424d5ecd7/adjuntos/268/imagenes/003/971/0003971261/1200x0/smart/fito-paez.png",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-fito-anfiteatro-reprogramado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: hulkiokantabak / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué es un show especial",
+   "carrusel": [
+    {
+     "etiqueta": "Esta noche",
+     "titular": "Tercera función en Rosario",
+     "texto": "Arranca a las **21** en el Anfiteatro **Humberto de Nito**. Las otras dos fueron el sábado **19** y el domingo **20**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Después, una pausa",
+     "texto": "Fito contó en Rosario que en **2027** se aleja de los escenarios para estudiar **composición y dirección orquestal**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-club-fortin-carrasco-techo",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Se cayó el techo de un club de zona oeste y piden ayuda",
+   "resumen": "Fortín Carrasco, en Pellegrini al 4300, perdió todo el frente de su sede cuando cedió una viga. No hubo heridos, pero el club dice que no puede pagar ni el retiro de los escombros.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/se-derrumbo-el-techo-de-un-club-de-zona-oeste-y-sus-directivos-piden-donaciones-esto-nos-partio-al-medio-20261222-0062.html",
+   "fecha": "2026-12-22T18:12:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Fuiste alguna vez a Fortín Carrasco? Contanos tu recuerdo",
+    "datoLocal": "Para colaborar: Alberto, presidente del club, 341 284 7145, o Darío, 341 334 0119. Lo usan unos 80 socios, en su mayoría adultos mayores del barrio.",
+    "ideaNota": "Visitar el club con los socios y mostrar qué materiales necesitan para reconstruir"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1797973269579/sites/rosario3/img/2026/12/22/escombros.jpg_672223865.jpg",
+     "fuente": "Rosario3",
+     "credito": "Radio 2 / Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1797973930801/sites/rosario3/img/2026/12/22/club_1.jpg_760710429.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-22-133115-6b2aa62f0a56b.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-club-fortin-carrasco-techo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pixel2013 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó y cómo podés ayudar",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Alcanzaron a salir a tiempo",
+     "texto": "Fue el **lunes** a la tarde-noche. Los que estaban adentro notaron que la estructura se movía. Quedó destruido el **salón del buffet**; las **canchas de bochas** siguen en pie."
+    },
+    {
+     "etiqueta": "Cómo ayudar",
+     "titular": "Quieren empezar de cero",
+     "texto": "Necesitan **sacar escombros**, cerrar el frente y conseguir **materiales**. Hacen guardia de noche porque la sede quedó abierta. **Defensa Civil** la revisa el miércoles."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-caida-obra-juan-b-justo",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Un joven de 26 años cayó en una obra y lo rescataron con escalera",
+   "resumen": "Fue este martes en Juan B. Justo al 1500. Bomberos Zapadores y el SIES lo bajaron desde el primer piso y lo llevaron al hospital Centenario. No se informó cómo está.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/rescate-en-una-obra-joven-de-26-anos-cayo-de-altura-y-fue-trasladado-al-centenario_624056",
+   "fecha": "2026-12-22T16:27:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se controla lo suficiente la seguridad en las obras?",
+    "datoLocal": "El operativo fue en Juan B. Justo al 1500 y duró casi dos horas, entre las 13.19 y las 15.10.",
+    "ideaNota": "Consultar al gremio de la construcción cuántos accidentes hubo este año en obras de Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/a09d4163-531e-4685-9173-9da54e5fd9f2.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/9189b0e8-baf9-441f-9a59-9c0154ccdb5b.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-caida-obra-juan-b-justo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 652234 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue el operativo",
+   "carrusel": [
+    {
+     "etiqueta": "El rescate",
+     "titular": "Lo bajaron desde el primer piso",
+     "texto": "El pedido de auxilio entró a las **13.19**. **Zapadores** y el **SIES** usaron una escalera para sacarlo y la tarea terminó a las **15.10**."
+    },
+    {
+     "etiqueta": "Lo que falta saber",
+     "titular": "Cómo está y cómo cayó",
+     "texto": "Quedó internado en el **Centenario**. No se precisó su **estado de salud**, desde qué altura cayó ni si **trabajaba** en esa obra."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-milei-gesto-diputados",
+   "cat": "ahora",
+   "volanta": "PAÍS",
+   "titulo": "Milei fue a Diputados, hizo gestos de llanto y se armó el cruce",
+   "resumen": "El Presidente apareció en un palco en plena sesión. Hubo aplausos del oficialismo y abucheos de la oposición; él se llevó las manos a los ojos como si llorara y el peronismo dejó sus bancas.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/politica/escandalo-diputados-javier-milei-hizo-gestos-llorones-opositores-que-abandonaron-el-recinto-n257829",
+   "fecha": "2026-12-22T18:53:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo viste lo que pasó hoy en Diputados?",
+    "datoLocal": "Hoy a las 20.30 se emite por cadena nacional el mensaje de fin de año que el Presidente dejó grabado.",
+    "ideaNota": "Preguntar en la peatonal qué le pide la gente a la política para 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/6253bb1eb7edd92ec29483171410ed1f/adjuntos/326/imagenes/000/417/0000417550/milei-burlas.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.newsdigitales.com/uploads/noticias/2/2026/12/20261222190635_javier-milei-karina-milei-palco-diputados.webp",
+     "fuente": "NewsDigitales",
+     "credito": "Captura Diputados TV / NewsDigitales",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/tension-en-RIYB3I5OGFFFVGE4Z4SDR4ZCYE.jpeg?auth=7076c7681d73eecec5adeb64b250389f15e5861b87d24bff6057b7d7ecdfa331&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Santiago Filipuzzi / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-milei-gesto-diputados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: GabrielGC / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fue la tarde en el recinto",
+   "carrusel": [
+    {
+     "etiqueta": "El cruce",
+     "titular": "Unos diez minutos en el palco",
+     "texto": "Llegó cerca de las **18.40** con **Karina Milei** y se fue a las **18.52**, según NewsDigitales. Diputados opositores protestaron y salieron del recinto."
+    },
+    {
+     "etiqueta": "El otro choque",
+     "titular": "Sacaron a dos militantes",
+     "texto": "Antes, **Unión por la Patria** reclamó que echaran a **dos libertarios** por reírse mientras hablaba **Jimena López**. Los retiraron del palco. Uno negó la acusación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-corte-creditos-uva",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Créditos UVA: la Corte dejó firmes fallos que bajan las cuotas",
+   "resumen": "Rechazó los planteos del Banco Nación en unas 20 causas de Mendoza por préstamos de 2017. No es una rebaja automática para todos: vale para esos casos.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/politica/la-corte-suprema-fallo-a-favor-de-bajar-las-cuotas-de-los-creditos-hipotecarios-uva-tomados-en-2017-nid22122026/",
+   "fecha": "2026-12-22T16:03:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés un crédito UVA? ¿Cuánto de tu sueldo se va en la cuota?",
+    "datoLocal": "No se mencionan casos de Rosario. Si tenés un UVA, tu cuota no cambia por este fallo: el alcance depende de cada juicio.",
+    "ideaNota": "Hablar con rosarinos que sacaron un UVA en 2017 y con un abogado que explique qué pueden hacer"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/ricardo-lorenzetti-carlos-rosenkrantz-y-horacio-EIQYSQJMRBBZJDBQMXVPQ6BUZI.JPG?auth=05a42f68b5fd6168111df0c99429b465dd3ea98835d2cf9b0c62c2f9e5cc2b66&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Marcelo Manera / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.pagina12.com.ar/resizer/v2/MM2TMOJUHA4WGNRWGA2TAZJSGM.jpg?smart=true&auth=4abf5cb4368cd89b2739d67fef7de8ded57995e7b6aff623a16a79c8f0a60cac&width=1200&height=630",
+     "fuente": "Página 12",
+     "credito": "Página 12",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.puntobiz.com.ar/puntobiz/122026/1797968925066.jpg?&cw=600&ch=365",
+     "fuente": "Punto Biz",
+     "credito": "Punto Biz",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-corte-creditos-uva-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: OleksandrPidvalnyi / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé a quiénes alcanza el fallo",
+   "carrusel": [
+    {
+     "etiqueta": "Los casos",
+     "titular": "La cuota se comía medio sueldo",
+     "texto": "En dos de las causas, el pago llegó a llevarse más del **54%** de los ingresos. La Justicia puso un tope del **30%** y recalculó teniendo en cuenta los **salarios**."
+    },
+    {
+     "etiqueta": "El alcance",
+     "titular": "Qué no dijo la Corte",
+     "texto": "No opinó sobre si los **UVA** son válidos: rechazó los recursos por **falta de fundamentos**. Un economista advirtió que suma riesgos al **crédito hipotecario**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-ovando-central-boca-river",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Ovando, el más buscado: Central no lo vende al fútbol argentino",
+   "resumen": "Boca consultó por el defensor y recibió un no, según Crónica. River también lo quiere y prepararía una oferta de 10 millones de dólares, pero en Arroyito pretenden 15.",
+   "fuente": "Crónica",
+   "url": "https://www.cronica.com.ar/depo/actualidad/boca-pregunto-por-ignacio-ovando-y-rosario-central-le-dio-una-demoledora-respuesta/",
+   "fecha": "2026-12-22T06:31:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Canalla, ¿lo venderías a River o a Boca por 15 millones?",
+    "datoLocal": "Ignacio Ovando tiene 19 años y es una de las figuras del equipo que Almirón va a dirigir en 2027.",
+    "ideaNota": "Preguntar a hinchas en Arroyito por cuánto dejarían ir a Ovando"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://i1.cronica.com.ar/files/image/1749/1749737/6b2a494617eb1_1011_568!.jpg?s=5e6f35a3b40e9ed80bebc15d0296a2a0&d=1797908400",
+     "fuente": "Crónica",
+     "credito": "Crónica",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/547f67ae2f67af47a69ae4af8c87f9a7/adjuntos/203/imagenes/103/435/0103435052/1200x675/smart/almiron-jorge-299-lv.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-ovando-central-boca-river-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números del pibe de Central",
+   "carrusel": [
+    {
+     "etiqueta": "El jugador",
+     "titular": "Debutó hace poco más de un año",
+     "texto": "Jugó por primera vez el **5 de octubre de 2025**, justo ante **River**. Suma **43 partidos** oficiales y ya fue citado por la **Selección**."
+    },
+    {
+     "etiqueta": "La pulseada",
+     "titular": "Entre 10 y 15 millones",
+     "texto": "Ponzio lo pidió para River, según el periodista **Fernando Carrafiello**. Central pide **US$15 millones** y habría interés de **Europa**. No hay nada cerrado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-sorteo-afa-microfonos",
+   "cat": "viral",
+   "volanta": "FÚTBOL",
+   "titulo": "“Estamos al horno”: lo que se escuchó en el sorteo de la AFA",
+   "resumen": "Quedaron micrófonos abiertos en la presentación del fixture 2027 y se escuchó de todo: dirigentes perdidos, un equipo que faltaba en las placas y un comentario sobre Madryn.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/futbol/el-insolito-sorteo-del-futbol-argentino-microfonos-abiertos-dirigentes-confundidos-y-una-frase-nid22122026/",
+   "fecha": "2026-12-22T18:36:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué fue lo más insólito del sorteo?",
+    "datoLocal": "Es el mismo sorteo que fijó el clásico rosarino: 14 de febrero, en el Coloso.",
+    "ideaNota": "Armar un video corto con hinchas de Newell’s y Central intentando leer el fixture"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.afa.com.ar/upload/2026/IMAGENES-LS/Diciembre/DSC_9331.jpg.jpeg",
+     "fuente": "AFA",
+     "credito": "AFA",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.afa.com.ar/es/media/manager/1000/750/c/aHR0cHM6Ly93d3cuYWZhLmNvbS5hci91cGxvYWQvMjAyNi9JTUFHRU5FUy1MUy9EaWNpZW1icmUvc29ydC5qcGc_",
+     "fuente": "AFA",
+     "credito": "AFA",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.afa.com.ar/upload/2026/IMAGENES-LS/Diciembre/DSC_9413.jpg.jpeg",
+     "fuente": "AFA",
+     "credito": "AFA",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/claudio-tapia-encabezo-el-desprolijo-sorteo-de-la-ISUEVO6PVRHN3MGX2HXI7ZZGLM.jpg?auth=c20a3b349e7841dda71572653477611434ba4ec5e22cc5257e19888dbf2aae54&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "LPF / La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    }
+   ],
+   "carruselBajada": "Enterate de qué se escuchó al aire",
+   "carrusel": [
+    {
+     "etiqueta": "Al aire",
+     "titular": "La frase que se filtró",
+     "texto": "“Si Madryn se queda en Primera, estamos al horno”, le dijo **Luis Silva**, de la AFA, a **Cristian Malaspina**, de Argentinos. La Nación lo vincula con los **viajes**."
+    },
+    {
+     "etiqueta": "Los errores",
+     "titular": "Faltaba un equipo",
+     "texto": "El sistema arma el calendario con una planilla de **Excel**. En las placas no estaba **Barracas Central** y una fecha decía **2024** en lugar de 2027."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-tini-de-paul-fotos-boda",
+   "cat": "viral",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "El álbum de Tini y De Paul: salieron las fotos de la boda",
+   "resumen": "La pareja mostró en Instagram las primeras imágenes oficiales del casamiento del sábado: los looks, los anillos y la ceremonia. Antonela Roccuzzo fue una de las que reaccionó.",
+   "fuente": "Vía País",
+   "url": "https://viapais.com.ar/urbano/tini-stoessel-rodrigo-paul-compartieron-primeras-fotos-casamiento-vestido-traje-anillos_0_LvmONS8khL.html",
+   "fecha": "2026-12-22T13:42:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué te pareció el look de los novios?",
+    "datoLocal": "Hubo rosarinos en la fiesta: Messi, Antonela Roccuzzo y Nicki Nicole.",
+    "ideaNota": "Consultar a diseñadoras rosarinas qué tendencias de novia deja esta boda"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/b8f75f0b-738c-4908-93bd-525f2194a0c5.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Instagram Tini Stoessel y Rodrigo De Paul",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/2eb5d3db-a1bf-408e-aaa3-6e25113f856d.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Instagram Tini Stoessel y Rodrigo De Paul",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/34df7a65-7e25-4ca2-a939-511735818fa8.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Instagram Tini Stoessel y Rodrigo De Paul",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/22/ycIo7YTCtJ_0x1000__detail.jpg",
+     "fuente": "Vía País",
+     "credito": "Instagram Tini Stoessel y Rodrigo De Paul",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg/1280px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Bryan Berlin / CC BY-SA 4.0",
+     "licencia": "libre",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-tini-de-paul-fotos-boda-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá las fotos que eligieron",
+   "carrusel": [
+    {
+     "etiqueta": "El posteo",
+     "titular": "“T&R. 19/12/26”",
+     "texto": "Con esa frase presentaron el carrusel. Fue una ceremonia simbólica en **El Dok Haras**, en Exaltación de la Cruz, con **300 invitados**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Podría haber documental",
+     "texto": "Según Vía País, la boda podría llegar en **2027** a una plataforma de **streaming**. Por ahora no hay confirmación oficial."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-murio-galazzi-belgrano",
+   "cat": "noticias",
+   "volanta": "MALVINAS",
+   "titulo": "Murió Galazzi, el marino que ordenó evacuar el Belgrano",
+   "resumen": "Pedro Luis Galazzi tenía 88 años y era el segundo comandante del crucero hundido en 1982. Con un megáfono y sin electricidad a bordo, dirigió el abandono del barco.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/murio-pedro-luis-galazzi-el-capitan-que-condujo-la-evacuacion-del-crucero-general-belgrano_624065",
+   "fecha": "2026-12-22T17:10:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a algún veterano de Malvinas? Contanos su historia",
+    "datoLocal": "El ataque al Belgrano fue el 2 de mayo de 1982 y murieron 323 argentinos, de los 1.093 que iban a bordo.",
+    "ideaNota": "Entrevistar a excombatientes rosarinos que hayan estado en el Belgrano"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/87daf89c-3e91-4571-b5b9-61df21e7294f.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/MQBTPQ2Y2VG3HNA23IBAPD7XT4.jpg?auth=d86e308cc26ea3723d66eb9c71373b607c572f930a68c03ad580a376dbb5abdc&smart=true&width=1200&height=570&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/XSQOWWVDXBD5LG67BEVY54JSEQ.jpeg?auth=dd456d7dedfd49b413f16ab3557734ab7263a7ff882ea030ff83a0d81dc93000&smart=true&width=1200&height=675&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Argentina.gob.ar",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/BKCE75GGKJDUTLAUG2UVPLWIKA.jpg?auth=ac093dd58c22defd10c8fc2d10a43669829d2327641e2b8161d183b8a483d2d4&smart=true&width=1200&height=800&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Concejo Deliberante de Vicente López",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    }
+   ],
+   "carruselBajada": "Conocé la historia de aquel día",
+   "carrusel": [
+    {
+     "etiqueta": "2 de mayo de 1982",
+     "titular": "La orden fue a viva voz",
+     "texto": "Dos **torpedos** británicos alcanzaron el crucero y se cortó la luz. Galazzi salió de su camarote, tomó un **megáfono** y mandó a todos a las **balsas**."
+    },
+    {
+     "etiqueta": "Después",
+     "titular": "Cuatro décadas junto a los suyos",
+     "texto": "Acompañó más de **40 años** a excombatientes y familias de los caídos. En **2024** lo distinguieron en **Vicente López**, y siguió yendo a actos hasta mayo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-pergamino-emergencia",
+   "cat": "alerta",
+   "volanta": "LA REGIÓN",
+   "titulo": "Pergamino, en emergencia: 117 mm y árboles sobre autos",
+   "resumen": "El temporal del lunes a la tarde dejó casas y vehículos dañados, cortes de luz y problemas con el agua. El municipio puso cuadrillas a despejar las calles.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/temporal-en-pergamino-cayeron-mas-de-100-milimetros-de-lluvia-hubo-destrozos-y-trabajan-para-recuperar-la-ciudad-20261222-0059.html",
+   "fecha": "2026-12-22T17:49:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia en Pergamino? ¿Cómo la pasaron?",
+    "datoLocal": "Pergamino está cerca del límite con Santa Fe, y en Rosario la alerta por tormentas sigue hasta el jueves.",
+    "ideaNota": "Viajar a Pergamino o hablar con rosarinos que tienen familia allá para contar cómo sigue la ciudad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.laopinionline.ar/tenants/cmoskd0fb0000x6gpoo4p2tue/2026/12/la-tormenta-dejo-mas-de-117-milimetros-de-lluvia-y-provoco-i-e754516b.jpg",
+     "fuente": "La Opinión de Pergamino",
+     "credito": "La Opinión",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1797972563928/sites/rosario3/img/2026/12/22/pergamino.jpg_815021171.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.laopinionline.ar/tenants/cmoskd0fb0000x6gpoo4p2tue/2026/12/plaza-merced-tormenta-005-1d2f9418_large.webp",
+     "fuente": "La Opinión de Pergamino",
+     "credito": "La Opinión",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-pergamino-emergencia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: maraisea / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los daños que dejó la tormenta",
+   "carrusel": [
+    {
+     "etiqueta": "Los daños",
+     "titular": "Un árbol aplastó un auto",
+     "texto": "Pasó en **avenida Rocha y Dorrego**. También cayeron postes y carteles, y se rompió una **antena** de la Cooperativa Eléctrica. Las notas no hablan de **heridos**."
+    },
+    {
+     "etiqueta": "La zona",
+     "titular": "También golpeó cerca",
+     "texto": "En **Rojas** y **Arroyo Dulce** hubo más de **100 milímetros** y granizo. En Pergamino la tormenta empezó poco después de las **18** del lunes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-granizo-campos-24000",
+   "cat": "noticias",
+   "volanta": "EL CAMPO",
+   "titulo": "El granizo ya golpeó hasta 24.000 hectáreas: Las Rosas, afectada",
+   "resumen": "Es el primer cálculo de Agricultores Federados Argentinos tras la tormenta del lunes, entre el sur santafesino y el norte bonaerense. Hay soja, maíz y trigo con daños.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/relevamiento-el-temporal-con-granizo-ya-dejo-hasta-24000-hectareas-afectadas-en-la-principal-zona-nid22122026/",
+   "fecha": "2026-12-22T18:31:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cayó granizo en tu pueblo? Mandanos tu foto",
+    "datoLocal": "Al sur de Las Rosas se estiman 4.000 hectáreas afectadas. En Rosario casi no llovió.",
+    "ideaNota": "Recorrer campos de Las Rosas y Cañada de Gómez con productores que perdieron lotes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/un-maiz-en-el-suelo-en-un-campo-en-TGPQHLNQL5BG7LIZAMF4F55F54.jpeg?auth=d6cfb968e2687af70ee2542bffc16cf7ae2881e2ff5870f6a342512fbbe3ce41&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/un-maiz-afectado-por-el-VHVZHGCCSNAAZAJABQGVEI4A6M.jpeg?auth=5e20e2e9752a4ac1953400a838fc2bd9ecd218d3ed5efb61aababd7467095cf4&width=420&height=315&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-campo-de-luis-ortiz-DKIRY5LI5VBMJNSZLCF6M2IIMM.jpeg?auth=96ad0467fd0be06bf401f5500ae8db4ee36e7f5125141aa2543211a608d5a7f8&width=420&height=315&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-granizo-campos-24000-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ClickerHappy / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué zonas perdieron más",
+   "carrusel": [
+    {
+     "etiqueta": "El cálculo",
+     "titular": "Todavía es preliminar",
+     "texto": "Son entre **19.000 y 24.000** hectáreas. En algunos lotes de **soja** la pérdida es total y en ciertos casos habrá que volver a **sembrar**."
+    },
+    {
+     "etiqueta": "Llueve sobre mojado",
+     "titular": "Venían de otra tormenta",
+     "texto": "La del **17 y 18** había dejado más de **30.000 hectáreas** dañadas, sobre todo entre **Cañada de Gómez**, Bustinza, Correa y Villa Eloísa."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-confianza-consumidor-diciembre",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "Sube la confianza para comprar, pero no en el interior",
+   "resumen": "El índice de la Universidad Di Tella mejoró 4,79% en diciembre por el empuje de Buenos Aires. En el interior, que incluye a Rosario, bajó 1,93%.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/economia/la-confianza-del-consumidor-crecio-un-479-diciembre-n10298983.html",
+   "fecha": "2026-12-22T13:03:00-03:00",
+   "tanda": "2026-12-22-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vas a gastar más o menos que el año pasado en estas Fiestas?",
+    "datoLocal": "La encuesta incluye a Rosario dentro del interior. Aun con la baja, el interior tiene el nivel más alto del país: 46,60 puntos.",
+    "ideaNota": "Recorrer comercios del centro y preguntar cómo vienen las ventas navideñas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1797956506897/sites/rosario3/img/2026/11/17/inflacixn.jpg_1768679257.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c8c58d43e0af12b6f622b632892d406c/adjuntos/203/imagenes/103/574/0103574707/1200x675/smart/milei-rosario.jpeg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-confianza-consumidor-diciembre-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ElasticComputeFarm / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes mejoraron y quiénes no",
+   "carrusel": [
+    {
+     "etiqueta": "La brecha",
+     "titular": "Depende del bolsillo",
+     "texto": "En hogares de ingresos altos subió **10,46%**. En los de ingresos bajos cayó **2,62%**. El promedio del país quedó en **42,95 puntos**."
+    },
+    {
+     "etiqueta": "La película",
+     "titular": "Mejor que en 2024, peor que en 2025",
+     "texto": "Está **20,66%** arriba del piso de enero de 2024, pero **5,70%** abajo de diciembre del año pasado. Se encuestó a **1.000 personas**."
+    }
+   ]
+  },
   {
    "id": "2026-12-22-tercer-mono-titi",
    "cat": "viral",
@@ -385,71 +1157,6 @@
    ]
   },
   {
-   "id": "2026-12-22-ponzio-river-2028",
-   "cat": "deporte",
-   "volanta": "RIVER",
-   "titulo": "Ponzio renovó y será el técnico de River hasta fines de 2028",
-   "resumen": "Había asumido como interino a fines de agosto, después de la salida de Coudet. Ganó el Clausura y el Trofeo de Campeones en una semana.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/22/leonardo-ponzio-renovo-contrato-con-river-plate-y-hablara-en-conferencia-con-stefano-di-carlo-y-enzo-francescoli/",
-   "fecha": "2026-12-22T17:52:00-03:00",
-   "tanda": "2026-12-22-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le ves futuro como técnico?",
-    "datoLocal": "Paulo Ferrari, que dejó las inferiores de Central, sonaba para sumarse a su equipo: su nombre no aparece entre los ayudantes que mencionó Infobae.",
-    "ideaNota": "Buscar a excompañeros rosarinos de Ponzio para que cuenten cómo era en el vestuario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ETFYL4V25RFP3LMPHJX5VLI6QA.jfif?auth=864b16e7738122074162e5ffdc3386bfbba730763aa5671fd8b8a27f56728f87&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Prensa River",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://617.news/wp-content/uploads/2026/12/617N-81BE38F7.jpg",
-     "fuente": "617 News",
-     "credito": "617 News",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://617.news/wp-content/uploads/2026/12/617N-C0E2CB51.jpeg",
-     "fuente": "617 News",
-     "credito": "617 News",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/d8c378be-43e8-49f9-a87d-e2eedf7558ff.jpg?width=1200&height=799",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá los números que lo sostienen",
-   "carrusel": [
-    {
-     "etiqueta": "Sus números",
-     "titular": "Once triunfos en 15 partidos",
-     "texto": "También tuvo **2 empates y 2 derrotas**. Sumando su etapa de jugador, ya tiene **19 títulos** con River, que jugará la **Libertadores 2027**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Pretemporada desde enero",
-     "texto": "El equipo se prepara en el predio de **Cantilo**. En la Liga debuta con **Gimnasia** de La Plata y en la Copa Argentina va contra **Sol de América**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-pirotecnia-cabina-sensorial",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -481,6 +1188,14 @@
      "fuente": "Pixabay",
      "credito": "Foto: pixel2013 / Pixabay",
      "licencia": "libre",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/luces-6b2a83e7e97c7.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
      "relacion": "ilustrativa"
     }
    ],
@@ -686,71 +1401,6 @@
    ]
   },
   {
-   "id": "2026-12-22-video-inundacion-paraguay-falso",
-   "cat": "viral",
-   "volanta": "CHEQUEADO",
-   "titulo": "El video de la inundación “en el Litoral” se filmó en Paraguay",
-   "resumen": "Muestra desde un helicóptero una zona bajo el agua y circula como si fuera el Litoral. Una verificación de AFP confirmó que se grabó en Paraguay.",
-   "fuente": "AFP Factual (vía Yahoo Noticias)",
-   "url": "https://es-us.noticias.yahoo.com/video-inundaciones-paraguay-ni%C3%B1o-circula-195517151.html",
-   "fecha": "2026-12-22T16:55:00-03:00",
-   "tanda": "2026-12-22-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te llegó este video? ¿Chequeás antes de compartir?",
-    "datoLocal": "La crecida en el Litoral argentino existe y golpea sobre todo a Chaco, Corrientes y Formosa, pero esas imágenes no son de ahí.",
-    "ideaNota": "Mostrar en un reel cómo hacer una búsqueda inversa para saber de dónde sale un video."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://s.yimg.com/lo/mysterio/api/159b31dbe78c42aa7c043f736dc3cdd194c3c5f6e0650f313dd9993be5157dfb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fafp_factcheck_latam_380%2F50ba43f18be4e5f8388f021f48970cd9.jpg",
-     "fuente": "AFP",
-     "credito": "Daniel Duarte / AFP",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ADGQTSMJQNCXVKL3WBBSL6VAEI.jpg?auth=1a919ecbfa3594ba38e1fbb29d8ad088bc223357108aac3d04573f2537c6fec6&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/bf8e1aaf-b220-4f72-8a9d-569cb046766d.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-video-inundacion-paraguay-falso-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ziggy_306 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo se descubrió el origen",
-   "carrusel": [
-    {
-     "etiqueta": "El origen",
-     "titular": "Lo filmó un creador paraguayo",
-     "texto": "**César Martínez** lo grabó el **18 de diciembre** sobre el sur de **Asunción**, en un vuelo de instrucción, y lo subió a Instagram dos días después. Él mismo lo confirmó."
-    },
-    {
-     "etiqueta": "El alcance",
-     "titular": "Más de 165.000 reproducciones",
-     "texto": "Se compartió más de **4.200 veces** en redes. En Asunción el río llegó a **8,50 metros** y más de **10.000 familias** tuvieron que dejar sus casas."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-asado-nochebuena-buen-pastor",
    "cat": "ahora",
    "volanta": "ROSARIO",
@@ -945,71 +1595,6 @@
    ]
   },
   {
-   "id": "2026-12-22-pity-alvarez-fundamentos",
-   "cat": "noticias",
-   "volanta": "JUSTICIA",
-   "titulo": "Pity Álvarez: por qué los jueces dicen que podía ser juzgado",
-   "resumen": "El tribunal publicó los argumentos de la condena a 12 años por el crimen de Cristian Díaz, en 2018. Descartó la legítima defensa y la inimputabilidad.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/caso-pity-alvarez-la-justicia-explico-por-que-descarto-su-inimputabilidad-y-confirmo-los-fundamentos-de-la-condena-20261222-0057.html",
-   "fecha": "2026-12-22T16:58:04-03:00",
-   "tanda": "2026-12-22-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece justa la condena de 12 años?",
-    "datoLocal": "El músico sigue internado en una clínica de Castelar. Los jueces evalúan un eventual arresto domiciliario para cuando termine esa internación.",
-    "ideaNota": "Consultar a un penalista rosarino qué significa ser inimputable y cómo se determina."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797969484315/sites/rosario3/img/2026/12/22/pity_alvarez.png_957223930.png",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.todojujuy.com/p/583d28a29bbd551f8986c74dd11c28a0/adjuntos/227/imagenes/003/484/0003484869/790x0/smart/internaron-pity-alvarez-sufrir-una-crisis-hipertensiva.jpg",
-     "fuente": "Todo Jujuy",
-     "credito": "Todo Jujuy",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/11/Pity-1.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-pity-alvarez-fundamentos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué pesó a favor y en contra",
-   "carrusel": [
-    {
-     "etiqueta": "Lo que agravó",
-     "titular": "Un fallo de 126 páginas",
-     "texto": "El tribunal dio por probado que **Álvarez** disparó. Le pesaron la **indefensión de la víctima**, la intensidad del ataque y el daño que sufrió la familia."
-    },
-    {
-     "etiqueta": "Lo que atenuó",
-     "titular": "La adicción sí se tuvo en cuenta",
-     "texto": "Los jueces reconocieron su **adicción grave** y su fragilidad psíquica, que redujeron la culpabilidad. También contó que **no tenía condenas** previas."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-video-supercelda-rosario",
    "cat": "viral",
    "volanta": "ROSARIO",
@@ -1136,185 +1721,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "El pedido ya está en marcha",
      "texto": "El club inició gestiones para que sean **tres fechas** y **Berizzo** lo tenga ante Central. La rebaja **no está confirmada**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-super-rigi-ley",
-   "cat": "ahora",
-   "volanta": "CONGRESO",
-   "titulo": "El Súper RIGI ya es ley: qué beneficios da a las grandes inversiones",
-   "resumen": "Diputados lo sancionó con 134 votos a favor, 96 en contra y 5 abstenciones. Es para proyectos nuevos de al menos US$ 1.000 millones.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/politica/camaradediputados-superrigi-grandesinversiones-rigi-senado-lalibertadavanza-ahora-hoy_0_LB5Sqcy81C.html",
-   "fecha": "2026-12-22T16:04:00-03:00",
-   "tanda": "2026-12-22-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Estás de acuerdo con bajarles impuestos a las grandes inversiones?",
-    "datoLocal": "El tope a Ingresos Brutos corre solo en las provincias que adhieran. La nota no dice qué hará Santa Fe.",
-    "ideaNota": "Preguntarles a legisladores santafesinos si la provincia debería adherir y a industriales qué esperan."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/7I4Y7HE5HFF53EQOWG2Q2LVIKY.JPG?auth=34576c5874ea9508d4cd6505d797e14fde2a522c2f8bae8da9e7c1a54f869197&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "RS Fotos",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/22/10lR0tK3D_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-super-rigi-ley-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: dlohner / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué sectores entran y qué pagan",
-   "carrusel": [
-    {
-     "etiqueta": "Los beneficios",
-     "titular": "Ganancias baja del 25% al 15%",
-     "texto": "Suma **30 años** de reglas estables, arancel cero para importar y exportaciones sin retenciones. En las provincias adheridas, Ingresos Brutos tiene un tope del **0,5%**."
-    },
-    {
-     "etiqueta": "Las condiciones",
-     "titular": "Un 20% para proveedores locales",
-     "texto": "Apunta a **inteligencia artificial**, chips, centros de datos, baterías y energías renovables. Hay que desembolsar el **20%** de la inversión en los primeros **dos años**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-entre-rios-sin-luz",
-   "cat": "alerta",
-   "volanta": "ENTRE RÍOS",
-   "titulo": "Entre Ríos: el temporal llegó a dejar 200.000 usuarios sin luz",
-   "resumen": "Paraná y Gualeguay fueron las ciudades más golpeadas. A la mañana seguían cortados unos 100.000 y el servicio volvía de a poco.",
-   "fuente": "Elonce",
-   "url": "https://www.elonce.com/politica/temporal-en-entre-rios-100-000-usuarios-siguen-sin-luz.htm",
-   "fecha": "2026-12-22T10:24:00-03:00",
-   "tanda": "2026-12-22-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia en Entre Ríos? ¿Cómo la pasaron?",
-    "datoLocal": "Es la misma tormenta que el lunes castigó a localidades de Santa Fe y esquivó a Rosario. Si viajás a Entre Ríos, consultá antes el estado de las rutas.",
-    "ideaNota": "Hablar con entrerrianos que viven en Rosario y tienen a su familia sin luz."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/22/e_1797947459_81804.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/22/e_1797944528_35176.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.miradorprovincial.com/wp-content/uploads/2026/12/Martina-mp-15-2.jpg",
-     "fuente": "Mirador Provincial",
-     "credito": "GER / Mirador Provincial",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-entre-rios-sin-luz-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: PhoenixArt43 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedaron las calles",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Salieron de servicio varias líneas",
-     "texto": "Lo peor fue el lunes entre las **20.50 y las 22.30**, según **Enersa**. Cayeron líneas de alta y media tensión, pero las torres no tuvieron daños estructurales."
-    },
-    {
-     "etiqueta": "Cómo sigue",
-     "titular": "Podría haber más tormentas",
-     "texto": "Los números cambian según el parte: El Diario de Paraná habla de unos **7.000** usuarios todavía sin luz. El gobierno entrerriano avisó que será una **semana dura**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-murio-alberto-poletti",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Murió Alberto Poletti, arquero del Estudiantes campeón del mundo",
-   "resumen": "Tenía 80 años. Atajó en Old Trafford en 1968, cuando el Pincha le ganó la Copa Intercontinental a Manchester United.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/22/dolor-por-la-muerte-del-legendario-flaco-poletti-el-arquero-que-gano-la-copa-intercontinental-con-estudiantes-de-la-plata/",
-   "fecha": "2026-12-22T14:31:00-03:00",
-   "tanda": "2026-12-22-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién es para vos el mejor arquero de la historia argentina?",
-    "datoLocal": "Fue parte del Estudiantes de Zubeldía, campeón del Metropolitano 1967 y de las Libertadores de 1968 y 1969.",
-    "ideaNota": "Buscar hinchas rosarinos que hayan visto en la cancha a aquel Estudiantes."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.0221.com.ar/p/a0b72f41eb4d9a15514114767dcdf269/adjuntos/357/imagenes/100/309/0100309345/1400x0/407x260:427x280/alberto-poletti-juan-ramon-veron-estudiantes.jpg",
-     "fuente": "0221",
-     "credito": "0221",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.0221.com.ar/p/a41acc627f72d0f6e4842697a0f3f6f9/adjuntos/357/imagenes/100/241/0100241449/1400x0/smart/poletti-veron-noche-copas.jpeg",
-     "fuente": "0221",
-     "credito": "0221",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-murio-alberto-poletti-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la historia del Flaco",
-   "carrusel": [
-    {
-     "etiqueta": "Su carrera",
-     "titular": "186 partidos en el arco del Pincha",
-     "texto": "Debutó en Primera en **1965** y se quedó hasta **1970**. Después pasó por Huracán y por **Olympiacos** de Grecia, donde fue campeón."
-    },
-    {
-     "etiqueta": "La otra final",
-     "titular": "Del título a la cárcel de Devoto",
-     "texto": "Tras los incidentes de la final de **1969** contra Milan estuvo **30 días** detenido. Se retiró a los **27 años** por problemas de cadera y columna."
     }
    ]
   },
@@ -1522,258 +1928,6 @@
    ]
   },
   {
-   "id": "2026-12-22-murio-luis-cuello",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Murió Luis Cuello, exconcejal rosarino y testigo de la causa Feced",
-   "resumen": "Llegó al Concejo en 1989 por el MAS. Antes había sobrevivido al centro clandestino que funcionó en el Servicio de Informaciones.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/murio-luis-cuello-el-concejal-trosko-que-sobrevivio-a-la-dictadura-y-represento-a-la-izquierda-en-el-palacio-vasallo-20261222-0027.html",
-   "fecha": "2026-12-22T11:35:00-03:00",
-   "tanda": "2026-12-22-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo conociste? Dejá tu recuerdo en los comentarios",
-    "datoLocal": "Ocupó una banca del Palacio Vasallo desde 1989 y declaró por los crímenes de la dictadura en Rosario.",
-    "ideaNota": "Entrevistar a compañeros de militancia y a organismos de derechos humanos de la ciudad."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797950085093/sites/rosario3/img/2026/12/22/luis_cuello_-2-.jpeg_726409099.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797950071649/sites/rosario3/img/2026/12/22/luis_cuello.jpeg_674994428.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-murio-luis-cuello-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: JACLOU-DL / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la historia de su militancia",
-   "carrusel": [
-    {
-     "etiqueta": "Su historia",
-     "titular": "Detenido durante la dictadura",
-     "texto": "Militó en el **PST** en los años 70 y estuvo preso en el **ex Servicio de Informaciones**. Años después **declaró como testigo** en la causa Feced."
-    },
-    {
-     "etiqueta": "El Concejo y después",
-     "titular": "De la banca a la albañilería",
-     "texto": "Fue concejal por el **Movimiento al Socialismo** desde **1989**. Luego trabajó como **albañil y pintor**, cercano a los organismos de derechos humanos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-seguros-destruccion-total",
-   "cat": "noticias",
-   "volanta": "SEGUROS",
-   "titulo": "Seguro del auto: cambia cuándo se considera destrucción total",
-   "resumen": "Una resolución nacional fija un tope del 80% del valor del vehículo, que tiene que figurar en la póliza. También incluye a las motos.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/seguros-de-autos-y-motos-cambian-las-reglas-sobre-destruccion-total-20261222-0021.html",
-   "fecha": "2026-12-22T10:44:00-03:00",
-   "tanda": "2026-12-22-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tuviste problemas para cobrar el seguro después de un choque?",
-    "datoLocal": "Si tenés auto o moto asegurados, revisá qué porcentaje dice tu póliza. La responsabilidad civil no cambia.",
-    "ideaNota": "Consultar a un productor de seguros rosarino qué conviene mirar en la póliza."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797947052331/sites/rosario3/img/2026/12/22/accidente_auto_destruido_totalmente_destruccion_total.jpg_1221028662.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/-cxcH4avk8LirrCFWhcyEeROxaiwghtn-9q5IgsUQ8Y/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDAvMTI3LzAwMDAxMjcwMDAuanBn",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/22/m_1797926015_3216.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-seguros-destruccion-total-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: PublicDomainPictures / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué mirar en tu póliza",
-   "carrusel": [
-    {
-     "etiqueta": "Qué cambia",
-     "titular": "Total es solo si no tiene arreglo",
-     "texto": "La **destrucción total** queda para vehículos **irreparables**, que se dan de baja. Si supera el porcentaje pero se puede reparar, es **pérdida total económica**."
-    },
-    {
-     "etiqueta": "Ojo con esto",
-     "titular": "Esa cobertura es opcional",
-     "texto": "Con la **pérdida total económica**, la aseguradora puede **indemnizar** o reparar en hasta **30 días corridos**. Es la resolución **542/2026**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-clubes-barrio-subsidios",
-   "cat": "noticias",
-   "volanta": "CLUBES",
-   "titulo": "Clubes de barrio: hay tiempo hasta marzo para no perder subsidios",
-   "resumen": "Nación corrió tres meses el reempadronamiento para conservar la ayuda en luz y gas. Vencía el 31 de diciembre.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/clubes-de-barrio-el-gobierno-extendio-tres-meses-el-plazo-para-no-perder-los-subsidios-de-luz-y-gas-20261222-0026.html",
-   "fecha": "2026-12-22T11:21:00-03:00",
-   "tanda": "2026-12-22-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué club de tu barrio necesita una mano? Etiquetalo",
-    "datoLocal": "Vale para los clubes de barrio de Rosario que tienen el subsidio: el trámite se hace por internet, en Trámites a Distancia (TAD).",
-    "ideaNota": "Visitar un club rosarino y mostrar cuánto paga de luz y qué pasaría sin el subsidio."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797949253758/sites/rosario3/img/2026/12/22/20240925-_dsc1068_version1797949252514.jpg_1096344066.jpg",
-     "fuente": "Rosario3",
-     "credito": "Alan Monzón / Rosario3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/e06b3d7a916fe9fda9b81c44f8b1cb16/adjuntos/239/imagenes/043/719/0043719769/1200x675/smart/clubes-barrio-3.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/22/m_1797928118_72727.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-clubes-barrio-subsidios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: derJani / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo hacer el trámite",
-   "carrusel": [
-    {
-     "etiqueta": "La nueva fecha",
-     "titular": "Hasta el 31 de marzo de 2027",
-     "texto": "El trámite va por **TAD**. El Ministerio de Economía admitió que **el plazo original no alcanzó** y que hay pedidos sin evaluar."
-    },
-    {
-     "etiqueta": "Si no se hace",
-     "titular": "Hay que empezar de cero",
-     "texto": "El club que no complete el reempadronamiento **pierde el beneficio** y debe pedirlo de nuevo. **Los requisitos no cambian** y nadie entra de forma automática."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-techo-volo-santa-fe",
-   "cat": "noticias",
-   "volanta": "TEMPORAL",
-   "titulo": "Santa Fe: el viento arrancó un techo y lo tiró sobre otra casa",
-   "resumen": "Pasó el lunes a la noche en Alberti al 3200, barrio San José. La estructura cruzó la calle y golpeó vehículos. No hubo heridos.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/temporal-santa-fe-volo-el-techo-una-casa-y-termino-las-viviendas-enfrente-n680979",
-   "fecha": "2026-12-22T10:49:00-03:00",
-   "tanda": "2026-12-22-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hizo el viento en tu barrio? Mandanos tu foto",
-    "datoLocal": "En Rosario sigue el alerta por tormentas: conviene revisar chapas, macetas y objetos sueltos en techos y balcones.",
-    "ideaNota": "Preguntarle a un techista rosarino cómo saber si un techo de chapa está bien sujeto."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/49bfef660d1394dd1af34cace353c73c/adjuntos/268/imagenes/003/982/0003982031/1200x0/smart/voladura-techo-metros-facundo-zuviria.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/b0164b3582b6b134ebaf38112bd0c813/adjuntos/268/imagenes/003/981/0003981993/1200x0/smart/tormenta-santa-fe-2.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/3d552f5644d2e295b7f32fd38a7e6bf1/adjuntos/268/imagenes/003/981/0003981995/1200x0/smart/tormenta-santa-fe-2.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-techo-volo-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Jan-Mallander / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá dónde terminó la estructura",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Voló cerca de las 21.30",
-     "texto": "La estructura medía unos **130 m²**, según Radio EME. La dueña de la casa de enfrente quedó **cerca de una hora encerrada** porque los restos tapaban la puerta."
-    },
-    {
-     "etiqueta": "La tormenta",
-     "titular": "Casi 55 mm de lluvia",
-     "texto": "La red municipal midió **54,75 mm** hasta las 6.30 y ráfagas de **58,6 km/h**. Hasta las 22 del lunes hubo **52 reclamos** de vecinos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-alerta-naranja-martes-tarde",
    "cat": "alerta",
    "volanta": "ALERTA",
@@ -1965,71 +2119,6 @@
      "etiqueta": "La causa",
      "titular": "Preventiva por 90 días",
      "texto": "La ordenó el juez **Aldo Bilbao Benítez**. Le imputan, entre otros delitos, **falso testimonio** y **privación ilegítima de la libertad**. Aún no hay condena."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-jadar-junior-100-dias",
-   "cat": "deporte",
-   "volanta": "ROSARIO 2027",
-   "titulo": "Faltan 100 días: 10.000 jóvenes atletas vendrán a competir a Rosario",
-   "resumen": "La ciudad recibirá del 1 al 10 de abril la primera edición junior de los Juegos Argentinos de Alto Rendimiento.",
-   "fuente": "Municipalidad de Rosario",
-   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/760609/title/Rosario-2027-en-cuenta-regresiva%3A-a-100-d%C3%ADas-de-los-Juegos-Argentinos-de-Alto-rendimiento-Junior",
-   "fecha": "2026-12-22T11:41:00-03:00",
-   "tanda": "2026-12-22-1419",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué deporte irías a ver a la tribuna?",
-    "datoLocal": "Rosario ya fue sede de los primeros Jadar de mayores, en 2025. Las sedes y el programa todavía no fueron detallados.",
-    "ideaNota": "Buscar a deportistas rosarinos sub 21 que sueñen con competir de locales."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kaeqt2id1cv97ukdg11stffdi7.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1j56kb7ijrmrdl3msa1dh1ae39.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxcdn.lanueva.com/122026/1797950563116.jpg",
-     "fuente": "La Nueva",
-     "credito": "Archivo La Nueva",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-jadar-junior-100-dias-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: anncapictures / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí cómo van a ser los Juegos",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Las 24 jurisdicciones, en una ciudad",
-     "texto": "Participarán deportistas **menores de 21 años** en **más de 50 disciplinas**, con deporte olímpico y paralímpico en el mismo evento."
-    },
-    {
-     "etiqueta": "La organización",
-     "titular": "Del 1 al 10 de abril de 2027",
-     "texto": "Están a cargo los comités **Olímpico (COA)** y **Paralímpico (Copar)**. La versión de mayores se estrenó en Rosario en **2025**."
     }
    ]
   },
@@ -2453,71 +2542,6 @@
      "etiqueta": "Mañana",
      "titular": "Quiénes van a exponer",
      "texto": "Abren el ministro **Lisandro Enrico** y las autoridades de la empresa. Entre los inscriptos están la **Defensoría del Pueblo** y entidades de consumidores. Se hablará de la **Tarifa Social**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-21-milei-cadena-nacional-martes",
-   "cat": "ahora",
-   "volanta": "CADENA NACIONAL",
-   "titulo": "Milei hablará este martes a las 20.30 por cadena nacional",
-   "resumen": "El Presidente hará un balance de 2026 y adelantará planes para 2027. Lo graba a la tarde en la Casa Rosada, rodeado por el Gabinete.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/21/milei-prepara-la-cadena-nacional-balance-de-gestion-explicacion-del-rumbo-a-la-sociedad-y-cierre-de-ano/",
-   "fecha": "2026-12-21T19:18:00-03:00",
-   "tanda": "2026-12-21-2024",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema no puede faltar en el mensaje?",
-    "datoLocal": "Se emite el martes 22 a las 20.30 y duraría unos 20 minutos.",
-    "ideaNota": "Preguntar en la peatonal qué balance hacen los rosarinos de su 2026."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/7ZBQ64NBQNHOVOK63FKBWFUXXI.png?auth=b9ec285c55cff7ec7c6223d219bc503ae9988ab185356f92cbf6e0ba98016931&smart=true&width=350&height=197&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/X4HXLAB4VZAOBBOOD2MHSEVTJI.jpg?auth=55c2656f334e6612ab89456a5f7a5607bf7201e2a4d1dbc2272f43724908954d&smart=true&width=350&height=197&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Elekes Andor / CC BY 4.0",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg/1280px-P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Cámara de Diputados de la Nación / Dominio público",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Enterate de qué va a hablar",
-   "carrusel": [
-    {
-     "etiqueta": "El mensaje",
-     "titular": "Balance y planes para el año que viene",
-     "texto": "Se graba a las **16** en el **Salón Blanco** y sale a las **20.30**. También buscaría explicar los indicadores que **empeoraron**."
-    },
-    {
-     "etiqueta": "La jornada",
-     "titular": "El mismo día sesiona el Congreso",
-     "texto": "El martes hay sesión en el **Senado** y en **Diputados**. Por eso podrían faltar **Patricia Bullrich** y **Martín Menem**."
     }
    ]
   }
