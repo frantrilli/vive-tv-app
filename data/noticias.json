@@ -1,7 +1,609 @@
 {
-  "actualizado": "2026-12-22T10:19:00-03:00",
-  "tanda": "2026-12-22-1019",
+  "actualizado": "2026-12-22T11:24:00-03:00",
+  "tanda": "2026-12-22-1124",
   "items": [
+    {
+      "id": "2026-12-22-incendio-barrio-toba",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "Tres familias perdieron sus casas en un incendio en barrio Toba",
+      "resumen": "El fuego arrancó pasadas las 4 de este martes en Pasaje 1905 y Qom, zona oeste. No hubo heridos, pero las viviendas quedaron destruidas.",
+      "fuente": "RedBoing",
+      "url": "https://redboing.com/un-incendio-destruyo-tres-casas-durante-la-madrugada-en-barrio-toba-no-hubo-heridos/",
+      "fecha": "2026-12-22T09:30:00-03:00",
+      "tanda": "2026-12-22-1124",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Conocés a las familias o sabés cómo ayudarlas? Contanos",
+        "datoLocal": "Fue en Pasaje 1905 y Qom. En una de las casas vivía una nena de 6 años. Las notas no informan todavía un canal de ayuda.",
+        "ideaNota": "Ir a barrio Toba, hablar con las familias y difundir qué necesitan antes de Nochebuena."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/incendio-bomberos-barrio-toba-intervencion.jpg",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-22-092031-6b2a6d5ab1150.png",
+          "fuente": "Telefe Rosario",
+          "credito": "Telefe Rosario",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/incendio-bomberos-barrio-toba-intervencion2-461x1024-jpg.webp",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-incendio-barrio-toba-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: 12019 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo fue el operativo",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "De una casilla a las otras dos",
+          "texto": "Según el parte policial, el fuego empezó en una vivienda y se propagó. Eran **tres casas** de madera y chapa, de unos **6 por 10 metros**. No se informó qué lo originó."
+        },
+        {
+          "etiqueta": "El operativo",
+          "titular": "Más de una hora y media de trabajo",
+          "texto": "Fueron **dos autobombas** del Cuartel Sur y un móvil de apoyo. El primer aviso, a las **4:11**, había llegado con una dirección equivocada."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-los-menores-entradas-central",
+      "cat": "noticias",
+      "volanta": "JUSTICIA",
+      "titulo": "Entradas de Central: acusan a una facción de Los Menores de revender",
+      "resumen": "La Fiscalía sostiene que el grupo tenía asegurados unos veinte lugares de protocolo por partido. Hay doce imputados por asociación ilícita.",
+      "fuente": "Cadena 3 Rosario",
+      "url": "https://www.cadena3.com/noticia/sociedad/central-como-objetivo-estrategico-y-veinte-entradas-por-partido-otra-audiencia-con-los-menores_623885",
+      "fecha": "2026-12-22T08:06:00-03:00",
+      "tanda": "2026-12-22-1124",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué cambiarías en la forma de repartir entradas en las canchas?",
+        "datoLocal": "Es una causa provincial, paralela a la federal contra Matías Gazzani. Las notas no incluyen una respuesta del club.",
+        "ideaNota": "Consultar a Rosario Central cómo se asignan las entradas de protocolo y qué controles hay."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/2cb0e99d-eb0e-401d-aac0-f60a5acad1e9.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3 Rosario",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Pablo D. Flores / CC BY-SA 3.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-los-menores-entradas-central-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: KEREM_TASER / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué dice la acusación",
+      "carrusel": [
+        {
+          "etiqueta": "La acusación",
+          "titular": "Un cupo fijo en cada partido",
+          "texto": "El fiscal **Sebastián Narvaja** apunta a la facción de Luis \"Lolo\" Lobos. Parte de las entradas iba a allegados y otra parte se revendía, según un documento de **552 páginas**."
+        },
+        {
+          "etiqueta": "Las pruebas",
+          "titular": "Chats, audios y una transferencia",
+          "texto": "La Fiscalía suma un pago de **$375.000** de marzo de 2025. El señalado como administrador, Joaquín Ruiz, sigue **prófugo**. Son imputaciones: todavía no hay condena."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-infierno-estaciones-policiales",
+      "cat": "noticias",
+      "volanta": "SEGURIDAD",
+      "titulo": "“El Infierno” estaría listo entre marzo y abril, según Cococcioni",
+      "resumen": "El ministro dijo que a la cárcel de alto perfil de Piñero le falta parte del equipamiento. También habló de nuevas estaciones policiales en Rosario.",
+      "fuente": "Cadena 3 Rosario",
+      "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/pablo-cococcioni-en-cadena-3-rosario-dejamos-de-ser-la-ciudad-del-bano-de-sangre_623891",
+      "fecha": "2026-12-22T08:24:00-03:00",
+      "tanda": "2026-12-22-1124",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Notás un cambio en la seguridad de tu barrio?",
+        "datoLocal": "Las estaciones policiales de las zonas centro y norte serían las primeras, a comienzos de 2027. La de Pellegrini y Pueyrredón quedaría para más adelante.",
+        "ideaNota": "Recorrer las futuras estaciones policiales y preguntarles a los vecinos qué esperan."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/6e77e4b9-08bd-45c5-974b-df2b04b23cda.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3 Rosario",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/125a864c8a76ce978d307688109125ef/adjuntos/203/imagenes/103/159/0103159789/1200x675/smart/image-73.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/f392e84bd777e2209b456c43b27d8acf/adjuntos/203/imagenes/103/159/0103159791/642x0/smart/whatsapp-image-2026-05-17-at-085605.jpeg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-infierno-estaciones-policiales-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: 2427999 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué viene para Rosario en 2027",
+      "carrusel": [
+        {
+          "etiqueta": "La cárcel",
+          "titular": "Qué falta para abrirla",
+          "texto": "Resta instalar **cámaras con inteligencia artificial**, inhibidores de señal y escáneres. El ministro calcula que podría funcionar entre **marzo y abril de 2027**."
+        },
+        {
+          "etiqueta": "En la calle",
+          "titular": "Controles por celulares robados",
+          "texto": "La Provincia prepara una **prueba piloto** en la vía pública para rastrear teléfonos y ventas. Además, hay **200 tobilleras duales** para agresores en casos de violencia de género."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-ferias-navidad-ultimos-dias",
+      "cat": "noticias-am",
+      "volanta": "NAVIDAD",
+      "titulo": "Regalos de último momento: dónde hay ferias hasta el jueves",
+      "resumen": "Quedan tres días de ferias navideñas en Rosario. Hoy hay seis, con opciones en el centro, la zona sur y el oeste.",
+      "fuente": "Radiofónica",
+      "url": "https://radiofonica.com/cuenta-regresiva-para-navidad-las-ferias-de-hoy-manana-y-el-24-para-comprar-los-ultimos-regalos/",
+      "fecha": "2026-12-22T09:11:00-03:00",
+      "tanda": "2026-12-22-1124",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Ya compraste todo o sos de los que salen el 24?",
+        "datoLocal": "Hoy a la tarde: plaza San Martín hasta las 18:30, Las 4 Plazas de 16 a 19:30, San Martín y Ayolas de 16 a 21, y plaza Libertad de 17 a 21.",
+        "ideaNota": "Recorrer una feria y armar un ranking de regalos por precio con los emprendedores."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1k9ggat0a1q1o1qe916kcvf1epb7.png",
+          "fuente": "Municipalidad de Rosario",
+          "credito": "Municipalidad de Rosario",
+          "licencia": "oficial",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/71924463-06b8-4570-8dec-8dea856952d5.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://radiofonica.com/wp-content/uploads/2026/12/ferias-de-fin-de-ano-como-prepararte.jpg",
+          "fuente": "Radiofónica",
+          "credito": "Radiofónica",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los lugares y los horarios",
+      "carrusel": [
+        {
+          "etiqueta": "Hoy",
+          "titular": "Martes: centro, sur y oeste",
+          "texto": "**Plaza San Martín** hasta las 18:30. **Las 4 Plazas** de 16 a 19:30. **San Martín y Ayolas** de 16 a 21. Plaza Libertad de 17 a 21. Plaza del Foro hasta las 14."
+        },
+        {
+          "etiqueta": "Miércoles y jueves",
+          "titular": "Las últimas antes de Nochebuena",
+          "texto": "**Miércoles:** plaza San Martín, de 9 a 13 y de 15 a 19, y plaza Sarmiento, de 15 a 19. **Jueves 24:** plaza López y plaza Sarmiento, de 9 a 13."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-senado-acuerdo-eeuu-quorum",
+      "cat": "ahora",
+      "volanta": "CONGRESO",
+      "titulo": "Acuerdo con Estados Unidos: el Senado sesiona con dudas de quórum",
+      "resumen": "La sesión está citada para el mediodía y el oficialismo necesita 37 senadores para empezar. Es el único tema del día en esa Cámara.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/22/senado-en-vivo-las-ultimas-noticias-sobre-el-debate-del-acuerdo-comercial-entre-argentina-y-estados-unidos/",
+      "fecha": "2026-12-22T11:00:00-03:00",
+      "tanda": "2026-12-22-1124",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué producto te gustaría que entre más barato al país?",
+        "datoLocal": "El texto abre cupos para vehículos, carne y productos agrícolas, y baja aranceles de autopartes: rubros con peso en la región.",
+        "ideaNota": "Preguntarles a autopartistas y a productores de la zona qué ganan y qué pierden con el acuerdo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/HG35LJEB4VDH3NOS3WSYU3AGLQ.jpg?auth=5a0560fb8e601034b8eaf96a86591b6f0175ea9772b0d1368aa58fce7f516ca5&smart=true&width=1200&height=800&quality=85",
+          "fuente": "Infobae",
+          "credito": "Prensa Senado",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://n2.cdnartic.ar/gCGKSg1FCW5UyJc1fEN3K7KU05I=/1200x630/smart/filters:format(jpeg):quality(70)/https://elmarplatense.cdnartic.ar/media/2026/02/senado.jpg",
+          "fuente": "El Marplatense",
+          "credito": "El Marplatense",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-senado-acuerdo-eeuu-quorum-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: yaninaamira / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué cambia si se aprueba",
+      "carrusel": [
+        {
+          "etiqueta": "El número",
+          "titular": "Hacen falta 37 en las bancas",
+          "texto": "**La Libertad Avanza** asegura que llega, aunque hubo avisos de ausencias. El **kirchnerismo** solo se sentaría si el oficialismo consigue el número por su cuenta."
+        },
+        {
+          "etiqueta": "El acuerdo",
+          "titular": "Aranceles que bajan de los dos lados",
+          "texto": "Argentina quitaría aranceles a **221 productos** y Estados Unidos mejoraría el trato a **1.675 posiciones**. La UCR lo ve desequilibrado. Si se aprueba, pasa a Diputados."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-asistencia-perfecta-pago-noviembre",
+      "cat": "ahora",
+      "volanta": "DOCENTES",
+      "titulo": "Asistencia Perfecta: hoy cobran casi 66.000 docentes santafesinos",
+      "resumen": "La Provincia deposita este martes el incentivo de noviembre. Alcanza a quienes no faltaron o tuvieron una sola inasistencia.",
+      "fuente": "Radiofónica",
+      "url": "https://radiofonica.com/asistencia-perfecta-casi-66-000-docentes-santafesinos-cobran-este-martes-el-incentivo-de-noviembre/",
+      "fecha": "2026-12-21T14:24:00-03:00",
+      "tanda": "2026-12-22-1124",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te parece bien premiar a los docentes que no faltan?",
+        "datoLocal": "Cobra personal de escuelas públicas y privadas de toda la provincia. Con cero faltas, un cargo docente de hasta 352 puntos recibe $120.839.",
+        "ideaNota": "Hablar con docentes rosarinos: qué opinan del incentivo y en qué lo usan."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://radiofonica.com/wp-content/uploads/2026/12/Profesores-dando-clases.jpg",
+          "fuente": "Radiofónica",
+          "credito": "Radiofónica",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/db6782f28a4d53a7c850233285f04526/adjuntos/204/imagenes/102/489/0102489408/docentes-censo-aulas-asistencia-perfecta-jpg.jpg",
+          "fuente": "UNO Santa Fe",
+          "credito": "Gentileza / UNO Santa Fe",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-asistencia-perfecta-pago-noviembre-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: congerdesign / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cuánto se cobra en cada caso",
+      "carrusel": [
+        {
+          "etiqueta": "Los montos",
+          "titular": "Cuánto cobra cada uno",
+          "texto": "Sin faltas: **$241.679** para cargos directivos y **$120.839** para un cargo docente de hasta 352 puntos. Con una inasistencia, el monto es la mitad."
+        },
+        {
+          "etiqueta": "Lo que viene",
+          "titular": "Se suman licencias especiales",
+          "texto": "Desde diciembre, con pago en **enero de 2027**, habrá una suma equivalente para licencias por **maternidad**, enfermedad grave y muerte de un familiar directo."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-yamal-camiseta-boca",
+      "cat": "viral",
+      "volanta": "VIRAL",
+      "titulo": "Lamine Yamal se puso la de Boca y su foto se volvió viral",
+      "resumen": "El delantero del Barcelona, de 19 años, está de vacaciones en Dubai y subió la imagen a sus historias de Instagram.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/boca-juniors/lamine-yamal-poso-con-la-camiseta-de-boca-y-revoluciono-las-redes_623914",
+      "fecha": "2026-12-22T10:15:00-03:00",
+      "tanda": "2026-12-22-1124",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué figura mundial te gustaría ver con la de Central o la de Newell’s?",
+        "datoLocal": "Para la discusión rosarina: pedile a la audiencia qué crack se tendría que sacar la foto con la camiseta de su club.",
+        "ideaNota": "Salir a la peatonal con una camiseta de Central y otra de Newell’s y preguntar a qué crack se la regalarían."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/3cfb1eb6-9415-4cd1-8068-fd7bc8a77e19.jpg?width=1200&height=723",
+          "fuente": "Cadena 3",
+          "credito": "Instagram @lamineyamal, vía Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://assets.goal.com/images/v3/imago-sport-1087360564/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+          "fuente": "Goal",
+          "credito": "IMAGO / Goal",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-yamal-camiseta-boca-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá con quién estaba en la foto",
+      "carrusel": [
+        {
+          "etiqueta": "La foto",
+          "titular": "En una cancha y con un amigo",
+          "texto": "Yamal posó con la **camiseta de Boca** junto a un amigo que llevaba la de **Al Nassr**. La imagen explotó entre los hinchas argentinos."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Un premio y la vuelta a jugar",
+          "texto": "Se recupera de una **lesión muscular**. El **28 de diciembre** recibe en Dubai el premio al mejor de la Liga 2025-26. El torneo español vuelve el 2 de enero."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-susana-sin-contrato-telefe",
+      "cat": "noticias-am",
+      "volanta": "TELE",
+      "titulo": "Susana contó en la mesa de Mirtha que ya no es de Telefe",
+      "resumen": "La conductora dijo que no tiene contrato y lo atribuyó a la falta de plata en la tele. Volvería, pero solo con algo que le guste.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/espectaculos/personajes/susana-gimenez-revelo-que-no-tiene-contrato-con-telefe-y-explico-por-que-no-vuelve-a-la-television-nid22122026/",
+      "fecha": "2026-12-22T03:12:00-03:00",
+      "tanda": "2026-12-22-1124",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Querés que Susana vuelva a la tele? ¿Con qué programa?",
+        "datoLocal": "Su último ciclo semanal fue entre septiembre y diciembre de 2024. Hoy vive en Uruguay.",
+        "ideaNota": "Preguntar en la peatonal qué programa de Susana recuerdan y quién podría ocupar su lugar."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/susana-gimenez-revelo-que-no-tiene-contrato-con-FV73YFNNTNFAPH5CQH52ENJ6BM.jpg?auth=6ea5641d938fd05267d79a7583943e914a77823c5a8cbc4b33356cbbb0776acc&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "La Nación",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.urgente24.com/p/068d43743a89a31784bade8c30bdce9a/adjuntos/319/imagenes/003/526/0003526574/1200x0/smart/image.png",
+          "fuente": "Urgente24",
+          "credito": "Captura El Trece / Urgente24",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.canaldelasnoticias.com/media/ext/9f24c3aaf210a8b43585.jpg@1200.webp",
+          "fuente": "Canal de las Noticias",
+          "credito": "Prime Video Argentina",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-susana-sin-contrato-telefe-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Skratos1983 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué proyectos tiene en marcha",
+      "carrusel": [
+        {
+          "etiqueta": "Qué dijo",
+          "titular": "“¡No soy de Telefe!”",
+          "texto": "Lo reveló en el **programa despedida** de Mirtha Legrand, emitido el lunes por El Trece. No hay ningún regreso a la conducción confirmado."
+        },
+        {
+          "etiqueta": "Lo que viene",
+          "titular": "Una serie y un documental",
+          "texto": "Prepara una ficción de **ocho capítulos** para Prime Video y un documental sobre su vida para **Disney+**, que empezaría a producirse en marzo de 2027."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-giuliani-carta-venezuela",
+      "cat": "noticias",
+      "volanta": "PAÍS",
+      "titulo": "Germán Giuliani, preso en Venezuela, pidió su libertad en una carta",
+      "resumen": "El abogado argentino firmó el reclamo junto con otros detenidos de la cárcel Yare II. Hoy se cumplen 19 meses de su arresto.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/22/nos-disponemos-a-recibir-la-navidad-dentro-de-esta-infame-prision-la-dramatica-carta-del-argentino-german-giuliani-desde-venezuela/",
+      "fecha": "2026-12-22T10:31:00-03:00",
+      "tanda": "2026-12-22-1124",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué mensaje le mandarías a su familia en estas Fiestas?",
+        "datoLocal": "No hay vínculo con Rosario en la nota. El dato útil: Cancillería dice que negocia con Venezuela para que vuelva al país.",
+        "ideaNota": "Consultar a un especialista en derecho internacional qué opciones tiene un argentino condenado en el exterior."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://static.eldiario.es/clip/c202b2ad-2557-4725-855e-ab760f151acf_16-9-discover-aspect-ratio_default_0.jpg",
+          "fuente": "elDiarioAR",
+          "credito": "elDiarioAR",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/7WIUZ5XPZZHGZENMSITTDZ334Y.jpeg?auth=8ef6bdc6098a15e93256c8c928fa401ccee90c7228eccf8045b9d8d3fdab76f8&smart=true&width=1200&height=675&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-giuliani-carta-venezuela-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: manseok_Kim / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de cómo sigue su caso",
+      "carrusel": [
+        {
+          "etiqueta": "La carta",
+          "titular": "Qué reclaman desde Yare II",
+          "texto": "La firman **31 detenidos** y tiene fecha del **21 de diciembre**. Denuncian malas condiciones y falta de atención médica."
+        },
+        {
+          "etiqueta": "El caso",
+          "titular": "Una condena a 30 años",
+          "texto": "Lo arrestaron el **22 de mayo de 2025** y lo condenaron por narcotráfico y asociación. La familia niega que hubiera droga a bordo y la defensa anunció que va a **apelar**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-faustino-oro-invicto-magistral",
+      "cat": "deporte",
+      "volanta": "AJEDREZ",
+      "titulo": "Faustino Oro, a cinco puntos de un récord mundial de ajedrez",
+      "resumen": "El argentino de 13 años fue segundo en el Magistral Szmetan-Giardelli y cerró su gira por el país sin perder una partida.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/deportes/ajedrez/faustino-oro-fue-segundo-en-el-magistral-szmetan-giardelli-y-termino-invicto-la-gira-por-la-nid21122026/",
+      "fecha": "2026-12-21T18:55:00-03:00",
+      "tanda": "2026-12-22-1124",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Jugás al ajedrez? ¿Quién te enseñó?",
+        "datoLocal": "La nota no tiene vínculo con Rosario. El dato útil: puede ser el más joven de la historia en llegar a los 2.600 puntos.",
+        "ideaNota": "Visitar un club de ajedrez rosarino y mostrar a los chicos que empezaron a jugar por Faustino."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://hoydia.com.ar/wp-content/uploads/2026/12/Faustino-Oro-el-chico-que-juega-como-un-grande-fue-escolta-e-invicto-en-el-Magistral-1024x768-optimized.jpg",
+          "fuente": "Hoy Día Córdoba",
+          "credito": "Hoy Día Córdoba",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/n%C2%B0-101-final-campeonato-argentino-superior-de-VFIZ3LXCFVCPFKEIGK6OYJY4PU.jpg?auth=65af29ea05d86b7fd9699a26451154c36ea29614e347fc9e2b848f42c5f8aafa&width=1200&height=800&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Nacho Amiconi / La Nación",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.lanacion.com.ar/resizer/v2/faustino-oro-ya-les-hace-frente-a-los-maximos-Y6DEQ5QCDFAL7NN6T3T2VPEYBM.JPG?auth=aa4287d8efdbe0c66171fa2edaf707e61ba09007c6ff9f1eb0c4b699bedb3a47&width=420&height=280&quality=70&smart=true",
+          "fuente": "La Nación",
+          "credito": "Prensa / La Nación",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-faustino-oro-invicto-magistral-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: stevepb / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números de su gira",
+      "carrusel": [
+        {
+          "etiqueta": "La gira",
+          "titular": "Veinte partidas, ninguna derrota",
+          "texto": "Ganó **11** y empató **9**. En ese recorrido también se quedó con el **Campeonato Argentino**. El Magistral fue para el noruego Aryan Tari."
+        },
+        {
+          "etiqueta": "El récord",
+          "titular": "Le falta muy poco para los 2.600",
+          "texto": "Suma **2.595 puntos**, su mejor marca. El más joven en llegar a 2.600 es hoy Yagiz Erdogmus. En enero, Oro juega en **Calcuta**, India."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-barrios-sin-luz-rosario",
       "cat": "ahora",
@@ -361,63 +963,6 @@
       ]
     },
     {
-      "id": "2026-12-22-informalidad-laboral-44",
-      "cat": "noticias",
-      "volanta": "TRABAJO",
-      "titulo": "El 44% de los trabajadores está en la informalidad, según la UBA",
-      "resumen": "Es el dato del tercer trimestre, casi un punto más que hace un año. Entre los jóvenes el número trepa al 69,3%.",
-      "fuente": "Ámbito",
-      "url": "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
-      "fecha": "2026-12-21T20:30:00-03:00",
-      "tanda": "2026-12-22-1019",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Trabajás en blanco, en negro o por tu cuenta?",
-        "datoLocal": "El informe es nacional y la nota no trae datos de Rosario. Entre los cuentapropistas, la informalidad llega al 65%.",
-        "ideaNota": "Salir a la peatonal a preguntarles a jóvenes cómo consiguieron su primer trabajo."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.ambito.com/p/0123cbb1a48722fb4bbc13c3304df656/adjuntos/239/imagenes/029/751/0029751535/1200x675/smart/estudio-la-uca-revelo-que-la-informalidad-laboral-sigue-alta-pero-ingresos-mas-bajos.jpg",
-          "fuente": "Ámbito",
-          "credito": "Ámbito",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.ambito.com/p/0d5e63ccce6495b21cc348383046398e/adjuntos/239/imagenes/042/033/0042033926/jovenes-trabajopng.png?2024-12-11-16-11-05",
-          "fuente": "Ámbito",
-          "credito": "Freepik / Ámbito",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-informalidad-laboral-44-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jannonivergall / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá a quiénes les pega más",
-      "carrusel": [
-        {
-          "etiqueta": "Los números",
-          "titular": "Los cuentapropistas, los más expuestos",
-          "texto": "La informalidad alcanza al **65%** de los cuentapropistas y al **37,3%** de los asalariados. En total son **51.500 personas** más que hace un año."
-        },
-        {
-          "etiqueta": "El otro dato",
-          "titular": "Trabajar y no salir de la pobreza",
-          "texto": "En el segundo trimestre, el **23,5%** de los ocupados vivía en un hogar pobre. Entre los informales era el **37%** y entre los formales, el **13,1%**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-ataque-francia-brown",
       "cat": "noticias",
       "volanta": "ROSARIO",
@@ -605,71 +1150,6 @@
       ]
     },
     {
-      "id": "2026-12-22-farmacias-pami-atrasos",
-      "cat": "noticias",
-      "volanta": "SALUD",
-      "titulo": "PAMI: las farmacias rosarinas siguen atendiendo, pero cobran tarde",
-      "resumen": "El sector denuncia demoras de hasta 90 días en los pagos de las obras sociales y alerta por posibles cierres en el país.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/las-farmacias-rosarinas-enfrentan-la-crisis-siguen-atendiendo-pami-n10298700.html",
-      "fecha": "2026-12-21T16:06:00-03:00",
-      "tanda": "2026-12-22-0919",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tuviste problemas para conseguir tus remedios con PAMI?",
-        "datoLocal": "Farmacéuticos locales aseguran que ninguna farmacia de Rosario dejará de atender a los afiliados de PAMI.",
-        "ideaNota": "Recorrer farmacias de barrio y preguntarles a jubilados si consiguen toda la medicación."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/76f3b8f8584ceacb907aad8e4b4e67a7/adjuntos/203/imagenes/103/604/0103604068/1200x675/smart/pastillas-pami-farmacias.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797889079294/sites/rosario3/img/2026/12/21/farmacias.jpg_982625323.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/cccffcfef08e5fcfe9cdeff3e6aab59d/adjuntos/203/imagenes/102/554/0102554193/642x0/smart/receta-electronica-farmacias.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-farmacias-pami-atrasos-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Pexels / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de qué pasa con tu cobertura",
-      "carrusel": [
-        {
-          "etiqueta": "El problema",
-          "titular": "Pagan en 21 días y cobran en 90",
-          "texto": "Las droguerías dan plazos de **7, 14 o 21 días**, mientras muchas obras sociales liquidan a **90**. Lo explicó el Colegio de Farmacéuticos de Rosario, según Rosario3."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Buscan un cronograma de pagos",
-          "texto": "PAMI empezó a saldar una parte el viernes, pero debe la **segunda quincena de octubre**, según Rosario3. Los colegios esperan **reunirse con sus autoridades** en los próximos días."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-pensiones-invalidez-suspendidas",
       "cat": "ahora",
       "volanta": "PENSIONES",
@@ -848,63 +1328,6 @@
       ]
     },
     {
-      "id": "2026-12-22-agn-fuga-capitales",
-      "cat": "noticias",
-      "volanta": "ECONOMÍA",
-      "titulo": "La AGN apunta a Caputo y Sturzenegger por la salida de dólares",
-      "resumen": "Un informe del organismo de control revisó el período 2016-2019 y cuestionó las políticas que acompañaron la salida de US$86.198 millones.",
-      "fuente": "Ámbito",
-      "url": "https://www.ambito.com/politica/la-agn-responsabiliza-luis-caputo-y-federico-sturzenegger-la-fuga-capitales-us86-mil-millones-n6358335",
-      "fecha": "2026-12-22T00:00:00-03:00",
-      "tanda": "2026-12-22-0919",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Seguís las noticias del dólar o ya te cansaste?",
-        "datoLocal": "El informe revisa 2016-2019. Caputo es hoy el ministro de Economía.",
-        "ideaNota": "Pedirle a un economista rosarino que explique en un minuto qué es la formación de activos externos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.ambito.com/p/475c6d79efa69b55d90baf2184e9b286/adjuntos/239/imagenes/041/600/0041600570/1200x675/smart/caputo-sturzeneggerjpg.jpg",
-          "fuente": "Ámbito",
-          "credito": "Ámbito",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/09/luis-caputo-CFOSummit2026-1024x683.jpg",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-agn-fuga-capitales-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: TBIT / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué dice la auditoría",
-      "carrusel": [
-        {
-          "etiqueta": "El informe",
-          "titular": "Bonos, FMI y, al final, reservas",
-          "texto": "Así se financió la salida de divisas entre **2016 y 2019**, según la Auditoría. En **septiembre de 2019** volvió el cepo. También marca que faltaron informes de riesgo."
-        },
-        {
-          "etiqueta": "El dato",
-          "titular": "Cuentas que no coinciden",
-          "texto": "Hay **US$5.871 millones** de diferencia entre lo que informaron el Banco Central y Hacienda por subastas con fondos del FMI. La nota **no incluye respuesta** de los funcionarios."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-cortes-calles-martes",
       "cat": "ahora",
       "volanta": "TRÁNSITO",
@@ -999,63 +1422,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "Cuándo se empieza a devolver",
           "texto": "Los pagos arrancan en **junio de 2027** y terminan en **diciembre de 2029**. La garantía es la **coparticipación** que la ciudad recibe de la Provincia."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-jeremias-monzon-un-ano",
-      "cat": "noticias",
-      "volanta": "SANTA FE",
-      "titulo": "A un año del crimen de Jeremías Monzón, los juicios siguen sin fecha",
-      "resumen": "El adolescente de 15 años fue encontrado sin vida el 22 de diciembre de 2025. El caso impulsó la ley que bajó a 14 años la edad de imputabilidad.",
-      "fuente": "UNO Santa Fe",
-      "url": "https://www.unosantafe.com.ar/santa-fe/se-cumple-un-ano-del-hallazgo-del-cuerpo-jeremias-monzon-el-crimen-que-estremecio-santa-fe-y-cambio-la-ley-penal-juvenil-argentina-n10298832.html",
-      "fecha": "2026-12-22T06:34:00-03:00",
-      "tanda": "2026-12-22-0820",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué cambió para vos con la nueva ley penal juvenil?",
-        "datoLocal": "La ley 27.801 rige desde el 5 de septiembre también en Rosario, pero no se aplica a este caso porque no es retroactiva.",
-        "ideaNota": "Consultar a especialistas rosarinos cómo se está aplicando el nuevo régimen penal juvenil."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/41f7c393d77546d579508ac30058e60e/adjuntos/268/imagenes/003/981/0003981532/1200x675/smart/caso-jeremias-monzon-fabrica-abandonada-dsc03564_mth-1200.jpg",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Maiquel Torcatt / Aire Digital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/ddbde7b7560e51b7ca61c161ab0a44fd/adjuntos/268/imagenes/003/932/0003932143/1200x0/smart/madre-tia-jeremias-monzon-diputados-congreso-ley-penal-juvenil-1.jpg",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Aire de Santa Fe",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-jeremias-monzon-un-ano-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: pixel2013 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate cómo sigue la causa",
-      "carrusel": [
-        {
-          "etiqueta": "La causa",
-          "titular": "Dos acusadas, dos juicios distintos",
-          "texto": "Una joven de **16 años** y su madre están detenidas e imputadas. La Fiscalía pide **15 años** para cada una. Los otros dos adolescentes, de 14, fueron **sobreseídos**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Los debates serían en 2027",
-          "texto": "Todavía **no hay fecha**. A la joven la juzgaría un **tribunal técnico** y a su madre un **jurado popular**, aunque la Fiscalía apeló esa decisión."
         }
       ]
     },
@@ -1181,55 +1547,6 @@
       ]
     },
     {
-      "id": "2026-12-22-concejo-rosario-costo-concejales",
-      "cat": "noticias",
-      "volanta": "CONCEJO",
-      "titulo": "Cada concejal rosarino cuesta $1.047 millones al año, según un informe",
-      "resumen": "Fundación Libertad comparó 73 ciudades: Rosario quedó séptima en gasto por concejal, muy arriba del promedio nacional de $358,9 millones.",
-      "fuente": "UNO Santa Fe",
-      "url": "https://www.unosantafe.com.ar/santa-fe/un-informe-revelo-cuanto-gastan-los-concejos-santa-fe-y-rosario-el-presupuesto-supera-los-44600-millones-y-sobrepasa-la-media-nacional-n10298841.html",
-      "fecha": "2026-12-21T16:53:00-03:00",
-      "tanda": "2026-12-22-0820",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te parece mucho, poco o razonable lo que cuesta el Concejo?",
-        "datoLocal": "Equivale a $28.262 por año por cada habitante de Rosario. En la ciudad de Santa Fe son $37.532.",
-        "ideaNota": "Pedirles a los bloques del Concejo que expliquen en qué se usa el presupuesto."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.cfin.com.ar/wp-content/uploads/2026/12/concejo-municipal-santa-fe.jpg",
-          "fuente": "CFIN",
-          "credito": "CFIN (Concejo de la ciudad de Santa Fe)",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-concejo-rosario-costo-concejales-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: stevepb / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo se reparte ese gasto",
-      "carrusel": [
-        {
-          "etiqueta": "Rosario",
-          "titular": "$29.328 millones para 28 concejales",
-          "texto": "El total incluye personal, que se lleva el **71,6%**, y el resto del funcionamiento. Representa el **2,4%** del presupuesto municipal."
-        },
-        {
-          "etiqueta": "La comparación",
-          "titular": "Santa Fe gasta más por vecino",
-          "texto": "Allá el Concejo pesa **5,2%** del presupuesto, contra un promedio nacional de **3,16%**. El costo por concejal más alto es el de **Río Gallegos**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-choque-moto-combi-francia",
       "cat": "noticias",
       "volanta": "ROSARIO",
@@ -1254,6 +1571,14 @@
           "credito": "Cadena 3",
           "licencia": "medio",
           "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-22-093658-6b2a706480431.png",
+          "fuente": "Telefe Rosario",
+          "credito": "Telefe Rosario",
+          "licencia": "medio",
+          "relacion": "archivo"
         },
         {
           "kind": "image",
@@ -1529,62 +1854,6 @@
           "texto": "**Club del Gran Rosario** ganó la B, **Defensores Unidos** ascendió y Arijón ganó la Permanencia. En la C, el campeón fue **Provincial B**."
         }
       ]
-    },
-    {
-      "id": "2026-12-22-temporal-region-el-trebol",
-      "cat": "alerta",
-      "volanta": "TEMPORAL",
-      "titulo": "Granizo, techos volados y un posible tornado cerca de Rosario",
-      "resumen": "La tormenta del lunes esquivó a la ciudad pero castigó a la región. En El Trébol se vio un embudo en zona rural y en Centeno volaron techos.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/rosario-bajo-alerta-por-tormentas-el-temporal-golpeo-a-la-region-y-seguira-lloviendo-los-proximos-dias-20261221-0074.html",
-      "fecha": "2026-12-21T21:45:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo te agarró la tormenta? Mandanos tu foto o video",
-        "datoLocal": "En Rosario hubo apenas gotas hasta cerca de las 20 y no se informaron daños graves. La alerta amarilla sigue hasta el miércoles a la mañana.",
-        "ideaNota": "Hablar con vecinos de Centeno y El Trébol sobre los destrozos y lo que filmaron."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-temporal-region-el-trebol-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Hans / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797898065430/sites/rosario3/img/2026/12/21/tormenta.jpg_1825222445.jpg",
-          "fuente": "Rosario3",
-          "credito": "Captura El Tres / Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        }
-      ],
-      "carruselBajada": "Mirá qué pasó en cada localidad",
-      "carrusel": [
-        {
-          "etiqueta": "En la región",
-          "titular": "Dos frentes rodearon a la ciudad",
-          "texto": "Hubo **granizo grande** en Centeno y Las Rosas, y complicaciones en **Cañada de Gómez**. En los puntos más castigados cayeron hasta **62 mm**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Más tormentas hasta el miércoles",
-          "texto": "Se esperan de **40 a 70 mm** y ráfagas de hasta **90 km/h**, con mejoras de a ratos. Protección Civil pide **no tapar las bocas de tormenta** y asegurar objetos sueltos."
-        }
-      ],
-      "video": {
-        "url": "https://x.com/TornadosARG/status/2135146513508827545",
-        "plataforma": "X",
-        "autor": "@TornadosARG",
-        "credito": "Video: @TornadosARG en X",
-        "nota": "Insertado en la nota de Rosario3. Revisar en el posteo quién lo grabó antes de usarlo."
-      }
     },
     {
       "id": "2026-12-22-rosatti-auto-rosario",
@@ -2001,6 +2270,14 @@
           "credito": "Foto: GabrielGC / Pixabay",
           "licencia": "libre",
           "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://n2.cdnartic.ar/gCGKSg1FCW5UyJc1fEN3K7KU05I=/1200x630/smart/filters:format(jpeg):quality(70)/https://elmarplatense.cdnartic.ar/media/2026/02/senado.jpg",
+          "fuente": "El Marplatense",
+          "credito": "El Marplatense",
+          "licencia": "medio",
+          "relacion": "archivo"
         }
       ],
       "carruselBajada": "Mirá qué se vota en cada cámara",
@@ -2083,193 +2360,6 @@
       ]
     },
     {
-      "id": "2026-12-21-berizzo-presentacion-newells",
-      "cat": "deporte",
-      "volanta": "NEWELL'S",
-      "titulo": "Berizzo ya habló como DT: quiere una Lepra valiente y protagonista",
-      "resumen": "El Toto fue presentado en Bella Vista junto al presidente Ignacio Boero. Prometió un equipo que maneje la pelota y dijo que todavía no definió qué jugadores siguen.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/eduardo-berizzo-queria-volver-y-regrese-devolver-algo-todo-lo-que-me-dieron-n10298855.html",
-      "fecha": "2026-12-21T17:33:00-03:00",
-      "tanda": "2026-12-21-1918",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué le pedís al Newell's de Berizzo para 2027?",
-        "datoLocal": "El plantel arranca el sábado 26 en una pretemporada corta, con el torneo encima en enero.",
-        "ideaNota": "Preguntarles a hinchas en el Parque Independencia qué refuerzo le pedirían al Toto."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/bc6ac17b20e6f32581038b66c59116e0/adjuntos/203/imagenes/103/605/0103605605/toto.jpg",
-          "fuente": "La Capital",
-          "credito": "Virginia Benedetto / La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/12/IMG_7356.JPG-1024x684.jpeg",
-          "fuente": "RedBoing",
-          "credito": "Farid Dumat Kelzi / RedBoing",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/12/IMG_7354.JPG-1024x684-jpeg.webp",
-          "fuente": "RedBoing",
-          "credito": "Farid Dumat Kelzi / RedBoing",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "PitchdGroundhopping / CC BY-SA 4.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Conocé el plan del Toto",
-      "carrusel": [
-        {
-          "etiqueta": "La idea",
-          "titular": "Pelota al piso y defensa firme",
-          "texto": "Busca **dominar con el balón** y salir jugando desde el fondo, sin descuidar la defensa. Valoró que Kudelka **estabilizó** al equipo en un año complejo."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Arranca el 26 de diciembre",
-          "texto": "Firmó por **una temporada**. El **sábado 26** dirige su primera práctica y ahí evaluará al plantel. También quiere potenciar a los **juveniles**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-epe-factura-unico-vencimiento",
-      "cat": "noticias",
-      "volanta": "LUZ",
-      "titulo": "La boleta de la EPE pasa a tener un solo vencimiento",
-      "resumen": "Se termina el segundo vencimiento con recargo en la factura de luz. Quien pague tarde verá ese extra sumado en la boleta siguiente, sin hacer trámites.",
-      "fuente": "Aire de Santa Fe",
-      "url": "https://www.airedesantafe.com.ar/santa-fe/la-epe-modifica-las-facturas-luz-que-cambia-los-vencimientos-y-como-se-aplicaran-los-recargos-n680861",
-      "fecha": "2026-12-21T11:39:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te sirve el vencimiento único o preferías tener una segunda fecha?",
-        "datoLocal": "Vale para los usuarios de la EPE en toda la provincia, Rosario incluida. Las notas no precisan desde qué factura se aplica.",
-        "ideaNota": "Explicar con una boleta nueva en la mano dónde figuran la fecha límite y los recargos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/514b5aba2c0ae1cbfbe097ea9ea1b7e7/adjuntos/204/imagenes/103/605/0103605182/1200x675/smart/epe-factura.jpg",
-          "fuente": "UNO Santa Fe",
-          "credito": "UNO Santa Fe",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/cc18306dccaa48067e2ba0d10ba6dafb/adjuntos/268/imagenes/002/073/0002073394/1200x675/smart/epe-factura.png",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Aire de Santa Fe",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.airedesantafe.com.ar/p/f538c7ac20fdbf878b23beecde62b366/adjuntos/268/imagenes/003/801/0003801921/1156x0/smart/epe-conexiones-irregulares-energia-luz-puerto-santa-fe.jpeg",
-          "fuente": "Aire de Santa Fe",
-          "credito": "Aire de Santa Fe",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-epe-factura-unico-vencimiento-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: stevepb / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué pasa si pagás tarde",
-      "carrusel": [
-        {
-          "etiqueta": "Qué cambia",
-          "titular": "Una fecha límite por cuota",
-          "texto": "Cada cuota tendrá **un único vencimiento**. Desaparecen las fechas posteriores con recargo y también la **última fecha de pago en bancos**."
-        },
-        {
-          "etiqueta": "Si te atrasás",
-          "titular": "El recargo llega en la próxima",
-          "texto": "El extra se carga **solo** en la **boleta siguiente**, sin pasar por la oficina comercial. La factura estrena diseño y **código de barras**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-sorteo-copa-argentina",
-      "cat": "deporte",
-      "volanta": "COPA ARGENTINA",
-      "titulo": "Central y Newell’s conocen mañana su camino en la Copa Argentina",
-      "resumen": "El martes a las 14 se sortean en el predio de AFA los cruces de los 32avos de final de la edición 2027. Los dos rosarinos están en el bombo 2.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/sorteo-la-copa-argentina-central-y-newells-conoceran-sus-rivales-el-certamen-federal-n10298821.html",
-      "fecha": "2026-12-21T15:53:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué rival querés para tu equipo en el debut?",
-        "datoLocal": "El bombo 2 se cruza con el 5, según C5N. Ahí están Douglas Haig, Arsenal, Talleres de Escalada y Defensores de Villa Ramallo, entre otros.",
-        "ideaNota": "Hacer un sorteo casero con hinchas de los dos clubes antes del oficial."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/16f807443d08b85ed37436126158a86a/adjuntos/203/imagenes/103/605/0103605233/trofeo-copa-argentina-495066-131657.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.c5n.com/p/564843dad4591086a8c75bdf02f6bfb5/adjuntos/326/imagenes/000/413/0000413847/790x0/smart/copa-argentina.png",
-          "fuente": "C5N",
-          "credito": "C5N",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-sorteo-copa-argentina-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: planet_fox / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Descubrí los rivales posibles",
-      "carrusel": [
-        {
-          "etiqueta": "El sorteo",
-          "titular": "Mañana a las 14 en el predio de AFA",
-          "texto": "Participan **64 equipos**, repartidos en **seis bombos**. Todo se juega a partido único en cancha neutral y, si hay empate, se define por **penales**."
-        },
-        {
-          "etiqueta": "Lo que viene",
-          "titular": "Arranca el 20 de enero",
-          "texto": "Boca, el último campeón, abre el torneo. En el **bombo 5**, el de los posibles rivales rosarinos, aparecen **Douglas Haig**, **Arsenal** y Excursionistas."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-colecta-sangre",
       "cat": "ahora",
       "volanta": "ROSARIO",
@@ -2323,55 +2413,6 @@
           "etiqueta": "Requisitos",
           "titular": "DNI y más de 16 años",
           "texto": "Hay que tener **más de 16 años** y llevar el **DNI**. Antes de la extracción se hace una **entrevista** con un control de salud, explicó Andrea Acosta, del Cudaio."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-asueto-24-31-rosario",
-      "cat": "ahora",
-      "volanta": "FIESTAS",
-      "titulo": "Asueto el 24 y el 31: Nación, Provincia y Muni cierran sus oficinas",
-      "resumen": "Un decreto nacional publicado hoy da asueto a los estatales nacionales el 24 y el 31 de diciembre. Santa Fe ya lo había dispuesto para la administración provincial y Rosario también; bancos y privados quedan afuera.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/informacion-general/el-gobierno-nacional-decreto-asueto-el-24-y-31-diciembre-como-sera-la-situacion-rosario-n10298737.html",
-      "fecha": "2026-12-21T11:19:00-03:00",
-      "tanda": "2026-12-21-1212",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Te toca trabajar el 24 y el 31? Contanos",
-        "datoLocal": "En Santa Fe el 24 el asueto corre desde las 12 y el 31 es todo el día; los bancos y el sector privado no están incluidos",
-        "ideaNota": "Consultar en el Palacio Municipal y en bancos del centro cómo atienden el 24 y el 31"
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/da89d7104f77d9e3f6972f4f91cf7be9/adjuntos/203/imagenes/005/201/0005201852/1200x675/smart/el-asueto-es-a-fin-facilitar-las-clasicas-reuniones-familiares.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital / Archivo",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-asueto-24-31-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jplenio / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate a quién alcanza y a quién no",
-      "carrusel": [
-        {
-          "etiqueta": "El decreto",
-          "titular": "Nación oficializó los dos días",
-          "texto": "El **Decreto 1512/2026** salió hoy en el Boletín Oficial: asueto para la **administración pública nacional** el 24 y el 31, con los servicios esenciales funcionando."
-        },
-        {
-          "etiqueta": "En Santa Fe",
-          "titular": "Provincia y Muni, en la misma línea",
-          "texto": "Pullaro firmó el asueto provincial el **17 de diciembre**: el 24 **desde las 12** y el 31 todo el día. Rosario también lo dispuso. **Bancos y privados**, afuera."
         }
       ]
     }
