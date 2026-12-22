@@ -1,7 +1,527 @@
 {
-  "actualizado": "2026-12-22T14:19:35-03:00",
-  "tanda": "2026-12-22-1419",
+  "actualizado": "2026-12-22T15:19:47-03:00",
+  "tanda": "2026-12-22-1519",
   "items": [
+    {
+      "id": "2026-12-22-copa-argentina-rivales",
+      "cat": "deporte",
+      "volanta": "COPA ARGENTINA",
+      "titulo": "Central va con Douglas Haig y Newell’s con Cañuelas en la Copa",
+      "resumen": "El sorteo de esta tarde en Ezeiza definió los cruces de la primera fase de la Copa Argentina 2027. Faltan confirmar fechas y sedes.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/22/se-realiza-el-sorteo-de-los-cruces-de-la-copa-argentina-2027/",
+      "fecha": "2026-12-22T15:14:00-03:00",
+      "tanda": "2026-12-22-1519",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Hasta dónde llega tu equipo en la Copa Argentina?",
+        "datoLocal": "Los dos rosarinos arrancan contra equipos del ascenso: Douglas Haig es de Pergamino y juega el Federal; Cañuelas, la Primera C.",
+        "ideaNota": "Viajar a Pergamino y contar cómo se prepara Douglas Haig para enfrentar a Central."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://img.mdzol.com/2VnrkAwa7GWFpi8bEK0HZ7Ol3_AoZI0VBUHGp8Do7ug/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvODEzLzAwMDE4MTM3NDAuanBn",
+          "fuente": "MDZ",
+          "credito": "MDZ",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/547f67ae2f67af47a69ae4af8c87f9a7/adjuntos/203/imagenes/103/435/0103435052/1200x675/smart/almiron-jorge-299-lv.jpg",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/408cb5a2d07866b45f8a23cb518a1650/adjuntos/203/imagenes/103/607/0103607517/1200x675/smart/berizzo-newells-boero.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-copa-argentina-rivales-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá contra quién juegan los grandes",
+      "carrusel": [
+        {
+          "etiqueta": "Los rosarinos",
+          "titular": "Dos rivales del ascenso",
+          "texto": "**Central** enfrentará a **Douglas Haig**, de Pergamino. A **Newell’s** le tocó **Cañuelas**. Todavía no se informaron los días ni los estadios."
+        },
+        {
+          "etiqueta": "Los otros cruces",
+          "titular": "Boca, River y el resto",
+          "texto": "**Boca**, el último campeón, va con Atenas de Río Cuarto. **River**, con Sol de América de Formosa. Racing juega con Cipolletti e Independiente con Defensores de Villa Ramallo."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-presupuesto-2027-ley",
+      "cat": "ahora",
+      "volanta": "CONGRESO",
+      "titulo": "Ya es ley el Presupuesto 2027: tuvo 144 votos en Diputados",
+      "resumen": "La Cámara aceptó los cambios que había hecho el Senado, sobre todo en los fondos para universidades. Hubo 6 votos en contra y 85 abstenciones.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/22/diputados-en-vivo-el-oficialismo-logro-el-quorum-y-se-debate-para-aprobar-el-presupuesto-2027-y-el-super-rigi/",
+      "fecha": "2026-12-22T14:57:00-03:00",
+      "tanda": "2026-12-22-1519",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿En qué debería gastar más el Estado el año que viene?",
+        "datoLocal": "Las universidades nacionales, entre ellas la UNR, se reparten $9,3 billones. Diputados había votado antes $11 billones.",
+        "ideaNota": "Consultar en la UNR cómo queda su presupuesto con el monto aprobado."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/U5XMCBI7MFDLVHTQL7PC53QP6A.JPG?auth=2ec57f9d94f0c8822d595ece7053949fde378788d81e407c8db338cfb897be4e&smart=true&width=1200&height=630&quality=85",
+          "fuente": "Infobae",
+          "credito": "Agustín Marcarian / Reuters",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Diputados-en-vivo_11zon.jpg",
+          "fuente": "Diario Río Negro",
+          "credito": "Diario Río Negro",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg/1280px-P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Cámara de Diputados de la Nación / Dominio público",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-presupuesto-2027-ley-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números que prevé el Gobierno",
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "Dólar a $1.847 e inflación del 18%",
+          "texto": "Son las proyecciones oficiales para **fin de 2027**, con un crecimiento del **4%**. El gasto total llega a **$216 billones**, un 25,3% más."
+        },
+        {
+          "etiqueta": "La sesión",
+          "titular": "El peronismo se abstuvo",
+          "texto": "Las **85 abstenciones** fueron del bloque peronista y la izquierda votó en contra. Después seguía el debate del **Súper RIGI**, para inversiones de más de **US$ 1.000 millones**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-trueno-rosario-lunario",
+      "cat": "noticias-am",
+      "volanta": "MÚSICA",
+      "titulo": "Trueno toca en Rosario el 27 de febrero: ya se venden entradas",
+      "resumen": "El rapero de La Boca se suma a las Noches del Lunario 2027. Será un sábado, en La Segunda Seguros Arena.",
+      "fuente": "Conclusión",
+      "url": "https://www.conclusion.com.ar/espectaculos/trueno-anuncio-una-fecha-en-rosario-en-el-marco-de-las-noches-del-lunario/12/2026/",
+      "fecha": "2026-12-22T12:28:00-03:00",
+      "tanda": "2026-12-22-1519",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué tema de Trueno no puede faltar en el show?",
+        "datoLocal": "El campo general cuesta $50.000 en preventa. Las entradas se consiguen en entradaplay.com.",
+        "ideaNota": "Buscar raperos de las plazas rosarinas y preguntarles qué significa Trueno para la escena local."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Trueno-2.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://rosariolaciudad.com.ar/assets/Trueno-sera-uno-de-los-artistas-que-formaran-parte-de-las-Noches-del-Lunario-2027-1.webp",
+          "fuente": "Rosario la Ciudad",
+          "credito": "Rosario la Ciudad",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://eldiario.com/wp-content/uploads/2026/11/DSC07675-scaled.jpg",
+          "fuente": "El Diario (Venezuela)",
+          "credito": "El Diario (Venezuela)",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://eldiario.com/wp-content/uploads/2026/11/DSC07483-1200x800.jpg",
+          "fuente": "El Diario (Venezuela)",
+          "credito": "Aldenix David Ocanto / El Diario",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-trueno-rosario-lunario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de precios y fechas del ciclo",
+      "carrusel": [
+        {
+          "etiqueta": "El show",
+          "titular": "Sábado 27 de febrero de 2027",
+          "texto": "Es en **La Segunda Seguros Arena**. La preventa del campo general está a **$50.000**. El horario todavía no se informó."
+        },
+        {
+          "etiqueta": "El ciclo",
+          "titular": "Antes llegan los Kuryaki",
+          "texto": "Las Noches del Lunario abren el **13 de febrero** con **Illya Kuryaki and The Valderramas** en el Anfiteatro Municipal."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-murio-luis-cuello",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "Murió Luis Cuello, exconcejal rosarino y testigo de la causa Feced",
+      "resumen": "Llegó al Concejo en 1989 por el MAS. Antes había sobrevivido al centro clandestino que funcionó en el Servicio de Informaciones.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/murio-luis-cuello-el-concejal-trosko-que-sobrevivio-a-la-dictadura-y-represento-a-la-izquierda-en-el-palacio-vasallo-20261222-0027.html",
+      "fecha": "2026-12-22T11:35:00-03:00",
+      "tanda": "2026-12-22-1519",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Lo conociste? Dejá tu recuerdo en los comentarios",
+        "datoLocal": "Ocupó una banca del Palacio Vasallo desde 1989 y declaró por los crímenes de la dictadura en Rosario.",
+        "ideaNota": "Entrevistar a compañeros de militancia y a organismos de derechos humanos de la ciudad."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797950085093/sites/rosario3/img/2026/12/22/luis_cuello_-2-.jpeg_726409099.jpeg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797950071649/sites/rosario3/img/2026/12/22/luis_cuello.jpeg_674994428.jpeg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-murio-luis-cuello-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: JACLOU-DL / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé la historia de su militancia",
+      "carrusel": [
+        {
+          "etiqueta": "Su historia",
+          "titular": "Detenido durante la dictadura",
+          "texto": "Militó en el **PST** en los años 70 y estuvo preso en el **ex Servicio de Informaciones**. Años después **declaró como testigo** en la causa Feced."
+        },
+        {
+          "etiqueta": "El Concejo y después",
+          "titular": "De la banca a la albañilería",
+          "texto": "Fue concejal por el **Movimiento al Socialismo** desde **1989**. Luego trabajó como **albañil y pintor**, cercano a los organismos de derechos humanos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-seguros-destruccion-total",
+      "cat": "noticias",
+      "volanta": "SEGUROS",
+      "titulo": "Seguro del auto: cambia cuándo se considera destrucción total",
+      "resumen": "Una resolución nacional fija un tope del 80% del valor del vehículo, que tiene que figurar en la póliza. También incluye a las motos.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/seguros-de-autos-y-motos-cambian-las-reglas-sobre-destruccion-total-20261222-0021.html",
+      "fecha": "2026-12-22T10:44:00-03:00",
+      "tanda": "2026-12-22-1519",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tuviste problemas para cobrar el seguro después de un choque?",
+        "datoLocal": "Si tenés auto o moto asegurados, revisá qué porcentaje dice tu póliza. La responsabilidad civil no cambia.",
+        "ideaNota": "Consultar a un productor de seguros rosarino qué conviene mirar en la póliza."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797947052331/sites/rosario3/img/2026/12/22/accidente_auto_destruido_totalmente_destruccion_total.jpg_1221028662.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://img.mdzol.com/-cxcH4avk8LirrCFWhcyEeROxaiwghtn-9q5IgsUQ8Y/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDAvMTI3LzAwMDAxMjcwMDAuanBn",
+          "fuente": "MDZ",
+          "credito": "MDZ",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://elonce-media.elonce.com/fotos/2026/12/22/m_1797926015_3216.webp",
+          "fuente": "Elonce",
+          "credito": "Elonce",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-seguros-destruccion-total-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: PublicDomainPictures / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué mirar en tu póliza",
+      "carrusel": [
+        {
+          "etiqueta": "Qué cambia",
+          "titular": "Total es solo si no tiene arreglo",
+          "texto": "La **destrucción total** queda para vehículos **irreparables**, que se dan de baja. Si supera el porcentaje pero se puede reparar, es **pérdida total económica**."
+        },
+        {
+          "etiqueta": "Ojo con esto",
+          "titular": "Esa cobertura es opcional",
+          "texto": "Con la **pérdida total económica**, la aseguradora puede **indemnizar** o reparar en hasta **30 días corridos**. Es la resolución **542/2026**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-clubes-barrio-subsidios",
+      "cat": "noticias",
+      "volanta": "CLUBES",
+      "titulo": "Clubes de barrio: hay tiempo hasta marzo para no perder subsidios",
+      "resumen": "Nación corrió tres meses el reempadronamiento para conservar la ayuda en luz y gas. Vencía el 31 de diciembre.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/clubes-de-barrio-el-gobierno-extendio-tres-meses-el-plazo-para-no-perder-los-subsidios-de-luz-y-gas-20261222-0026.html",
+      "fecha": "2026-12-22T11:21:00-03:00",
+      "tanda": "2026-12-22-1519",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué club de tu barrio necesita una mano? Etiquetalo",
+        "datoLocal": "Vale para los clubes de barrio de Rosario que tienen el subsidio: el trámite se hace por internet, en Trámites a Distancia (TAD).",
+        "ideaNota": "Visitar un club rosarino y mostrar cuánto paga de luz y qué pasaría sin el subsidio."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797949253758/sites/rosario3/img/2026/12/22/20240925-_dsc1068_version1797949252514.jpg_1096344066.jpg",
+          "fuente": "Rosario3",
+          "credito": "Alan Monzón / Rosario3",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.ambito.com/p/e06b3d7a916fe9fda9b81c44f8b1cb16/adjuntos/239/imagenes/043/719/0043719769/1200x675/smart/clubes-barrio-3.jpg",
+          "fuente": "Ámbito",
+          "credito": "Ámbito",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "https://elonce-media.elonce.com/fotos/2026/12/22/m_1797928118_72727.webp",
+          "fuente": "Elonce",
+          "credito": "Elonce",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-clubes-barrio-subsidios-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: derJani / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de cómo hacer el trámite",
+      "carrusel": [
+        {
+          "etiqueta": "La nueva fecha",
+          "titular": "Hasta el 31 de marzo de 2027",
+          "texto": "El trámite va por **TAD**. El Ministerio de Economía admitió que **el plazo original no alcanzó** y que hay pedidos sin evaluar."
+        },
+        {
+          "etiqueta": "Si no se hace",
+          "titular": "Hay que empezar de cero",
+          "texto": "El club que no complete el reempadronamiento **pierde el beneficio** y debe pedirlo de nuevo. **Los requisitos no cambian** y nadie entra de forma automática."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-spaggiari-rafaela-pedido-pena",
+      "cat": "noticias",
+      "volanta": "RAFAELA",
+      "titulo": "Megaestafa en Rafaela: piden casi 25 años para los Spaggiari",
+      "resumen": "La Fiscalía los acusa de más de 500 estafas con un esquema ponzi. El tribunal dará su veredicto el lunes 28 de diciembre.",
+      "fuente": "Aire de Santa Fe",
+      "url": "https://www.airedesantafe.com.ar/policiales/el-juicio-del-siglo-rafaela-fiscalia-pidio-mas-24-anos-prision-los-responsables-del-grupo-spaggiari-n680973",
+      "fecha": "2026-12-22T10:13:00-03:00",
+      "tanda": "2026-12-22-1519",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Alguna vez te ofrecieron una inversión demasiado buena?",
+        "datoLocal": "Según la acusación, captaban ahorros con la promesa de rentas mensuales por inversiones inmobiliarias.",
+        "ideaNota": "Armar una guía con un especialista para detectar un esquema ponzi."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/b3bbbbb4469ae0e530ee36b04509783f/adjuntos/268/imagenes/003/971/0003971772/1200x675/smart/juicio-al-grupo-spaggiari-5.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/5a0d46ef875ab558c56dc76a5a57e0cd/adjuntos/268/imagenes/003/971/0003971776/1200x0/smart/juicio-al-grupo-spaggiari.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Maiquel Torcatt / Aire Digital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/388a03514dc94ccb98b5a7c6a5438eaf/adjuntos/268/imagenes/003/960/0003960168/1200x0/smart/matias-y-fernando-spaggiari-los-directivos-la-firma-investigada-multiples-estafas.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-spaggiari-rafaela-pedido-pena-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: succo / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cuánta plata está en juego",
+      "carrusel": [
+        {
+          "etiqueta": "El pedido",
+          "titular": "24 años y 11 meses de prisión",
+          "texto": "Es lo que reclamó el fiscal para **Matías y Fernando Spaggiari**. Para la madre pidió **8 años y 4 meses**, y para una sobrina, **4 años y 9 meses**."
+        },
+        {
+          "etiqueta": "Lo que se investiga",
+          "titular": "Más de US$ 10 millones",
+          "texto": "La acusación suma **235 millones de pesos** y miles de euros. Este martes era el turno de la **defensa**. Todavía **no hay condena**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-techo-volo-santa-fe",
+      "cat": "noticias",
+      "volanta": "TEMPORAL",
+      "titulo": "Santa Fe: el viento arrancó un techo y lo tiró sobre otra casa",
+      "resumen": "Pasó el lunes a la noche en Alberti al 3200, barrio San José. La estructura cruzó la calle y golpeó vehículos. No hubo heridos.",
+      "fuente": "Aire de Santa Fe",
+      "url": "https://www.airedesantafe.com.ar/santa-fe/temporal-santa-fe-volo-el-techo-una-casa-y-termino-las-viviendas-enfrente-n680979",
+      "fecha": "2026-12-22T10:49:00-03:00",
+      "tanda": "2026-12-22-1519",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué hizo el viento en tu barrio? Mandanos tu foto",
+        "datoLocal": "En Rosario sigue el alerta por tormentas: conviene revisar chapas, macetas y objetos sueltos en techos y balcones.",
+        "ideaNota": "Preguntarle a un techista rosarino cómo saber si un techo de chapa está bien sujeto."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/49bfef660d1394dd1af34cace353c73c/adjuntos/268/imagenes/003/982/0003982031/1200x0/smart/voladura-techo-metros-facundo-zuviria.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/b0164b3582b6b134ebaf38112bd0c813/adjuntos/268/imagenes/003/981/0003981993/1200x0/smart/tormenta-santa-fe-2.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/3d552f5644d2e295b7f32fd38a7e6bf1/adjuntos/268/imagenes/003/981/0003981995/1200x0/smart/tormenta-santa-fe-2.png",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-techo-volo-santa-fe-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Jan-Mallander / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá dónde terminó la estructura",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Voló cerca de las 21.30",
+          "texto": "La estructura medía unos **130 m²**, según Radio EME. La dueña de la casa de enfrente quedó **cerca de una hora encerrada** porque los restos tapaban la puerta."
+        },
+        {
+          "etiqueta": "La tormenta",
+          "titular": "Casi 55 mm de lluvia",
+          "texto": "La red municipal midió **54,75 mm** hasta las 6.30 y ráfagas de **58,6 km/h**. Hasta las 22 del lunes hubo **52 reclamos** de vecinos."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-alerta-naranja-martes-tarde",
       "cat": "alerta",
@@ -1213,71 +1733,6 @@
       ]
     },
     {
-      "id": "2026-12-22-radio-con-vos-sietecase",
-      "cat": "noticias-am",
-      "volanta": "MEDIOS",
-      "titulo": "El rosarino Sietecase y Tenembaum también dejan Radio con Vos",
-      "resumen": "Seguirán hasta el 28 de febrero, cuando vencen sus contratos. La decisión se conoció un día después del anuncio de Bercovich.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/politica/efecto-domino-tras-el-despido-de-alejandro-bercovich-ernesto-tenembaum-y-reynaldo-sietecase-se-van-de-radio-con-vos-20261222-0009.html",
-      "fecha": "2026-12-22T09:00:00-03:00",
-      "tanda": "2026-12-22-1222",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Escuchabas el pase entre Tenembaum y Sietecase?",
-        "datoLocal": "Reynaldo Sietecase es rosarino y conduce “La inmensa minoría”, de 12 a 14.",
-        "ideaNota": "Invitar a Sietecase a contar qué viene después de la radio."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797936493887/sites/rosario3/img/2026/12/22/bercox_tenex_siete.jpg_760710451.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797941331345/sites/rosario3/img/2026/12/22/tenembnaum.png_760710429.png",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.perfil.com/prod/images/hero/2c0a71ee5459-alejandro-bercovich-1956375.jpg",
-          "fuente": "Perfil",
-          "credito": "Perfil",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-radio-con-vos-sietecase-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Studio_Iris / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de quiénes más se van",
-      "carrusel": [
-        {
-          "etiqueta": "Qué dijo",
-          "titular": "Una salida en mejores términos",
-          "texto": "Tenembaum contó al aire que su partida es **más armónica** que la de Bercovich y que tiene motivos **profesionales y personales** que explicará más adelante."
-        },
-        {
-          "etiqueta": "El efecto",
-          "titular": "La radio pierde a otro conductor",
-          "texto": "**Diego Iglesias**, de “Vamo a calmarnos”, avisó que tampoco sigue. La emisora había negado que la salida de Bercovich fuera **censura**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-incendio-barrio-toba",
       "cat": "noticias",
       "volanta": "ROSARIO",
@@ -1518,120 +1973,6 @@
           "etiqueta": "Miércoles y jueves",
           "titular": "Las últimas antes de Nochebuena",
           "texto": "**Miércoles:** plaza San Martín, de 9 a 13 y de 15 a 19, y plaza Sarmiento, de 15 a 19. **Jueves 24:** plaza López y plaza Sarmiento, de 9 a 13."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-yamal-camiseta-boca",
-      "cat": "viral",
-      "volanta": "VIRAL",
-      "titulo": "Lamine Yamal se puso la de Boca y su foto se volvió viral",
-      "resumen": "El delantero del Barcelona, de 19 años, está de vacaciones en Dubai y subió la imagen a sus historias de Instagram.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/boca-juniors/lamine-yamal-poso-con-la-camiseta-de-boca-y-revoluciono-las-redes_623914",
-      "fecha": "2026-12-22T10:15:00-03:00",
-      "tanda": "2026-12-22-1124",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué figura mundial te gustaría ver con la de Central o la de Newell’s?",
-        "datoLocal": "Para la discusión rosarina: pedile a la audiencia qué crack se tendría que sacar la foto con la camiseta de su club.",
-        "ideaNota": "Salir a la peatonal con una camiseta de Central y otra de Newell’s y preguntar a qué crack se la regalarían."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/3cfb1eb6-9415-4cd1-8068-fd7bc8a77e19.jpg?width=1200&height=723",
-          "fuente": "Cadena 3",
-          "credito": "Instagram @lamineyamal, vía Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://assets.goal.com/images/v3/imago-sport-1087360564/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-          "fuente": "Goal",
-          "credito": "IMAGO / Goal",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-yamal-camiseta-boca-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Pexels / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá con quién estaba en la foto",
-      "carrusel": [
-        {
-          "etiqueta": "La foto",
-          "titular": "En una cancha y con un amigo",
-          "texto": "Yamal posó con la **camiseta de Boca** junto a un amigo que llevaba la de **Al Nassr**. La imagen explotó entre los hinchas argentinos."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Un premio y la vuelta a jugar",
-          "texto": "Se recupera de una **lesión muscular**. El **28 de diciembre** recibe en Dubai el premio al mejor de la Liga 2025-26. El torneo español vuelve el 2 de enero."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-giuliani-carta-venezuela",
-      "cat": "noticias",
-      "volanta": "PAÍS",
-      "titulo": "Germán Giuliani, preso en Venezuela, pidió su libertad en una carta",
-      "resumen": "El abogado argentino firmó el reclamo junto con otros detenidos de la cárcel Yare II. Hoy se cumplen 19 meses de su arresto.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/22/nos-disponemos-a-recibir-la-navidad-dentro-de-esta-infame-prision-la-dramatica-carta-del-argentino-german-giuliani-desde-venezuela/",
-      "fecha": "2026-12-22T10:31:00-03:00",
-      "tanda": "2026-12-22-1124",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué mensaje le mandarías a su familia en estas Fiestas?",
-        "datoLocal": "No hay vínculo con Rosario en la nota. El dato útil: Cancillería dice que negocia con Venezuela para que vuelva al país.",
-        "ideaNota": "Consultar a un especialista en derecho internacional qué opciones tiene un argentino condenado en el exterior."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://static.eldiario.es/clip/c202b2ad-2557-4725-855e-ab760f151acf_16-9-discover-aspect-ratio_default_0.jpg",
-          "fuente": "elDiarioAR",
-          "credito": "elDiarioAR",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/7WIUZ5XPZZHGZENMSITTDZ334Y.jpeg?auth=8ef6bdc6098a15e93256c8c928fa401ccee90c7228eccf8045b9d8d3fdab76f8&smart=true&width=1200&height=675&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-giuliani-carta-venezuela-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: manseok_Kim / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de cómo sigue su caso",
-      "carrusel": [
-        {
-          "etiqueta": "La carta",
-          "titular": "Qué reclaman desde Yare II",
-          "texto": "La firman **31 detenidos** y tiene fecha del **21 de diciembre**. Denuncian malas condiciones y falta de atención médica."
-        },
-        {
-          "etiqueta": "El caso",
-          "titular": "Una condena a 30 años",
-          "texto": "Lo arrestaron el **22 de mayo de 2025** y lo condenaron por narcotráfico y asociación. La familia niega que hubiera droga a bordo y la defensa anunció que va a **apelar**."
         }
       ]
     },
@@ -2010,218 +2351,6 @@
       ]
     },
     {
-      "id": "2026-12-22-pensiones-invalidez-suspendidas",
-      "cat": "ahora",
-      "volanta": "PENSIONES",
-      "titulo": "Pensiones por invalidez: Nación volvió a frenar pagos",
-      "resumen": "Alcanza a personas que, según el organismo, no presentaron los papeles o los entregaron incompletos. El texto oficial no dice cuántas son.",
-      "fuente": "Noticias Argentinas",
-      "url": "https://noticiasargentinas.com/economia/pensiones-por-invalidez--el-gobierno-volvio-a-suspenderlas_a6b2a509feb91485e9684da97",
-      "fecha": "2026-12-22T07:31:00-03:00",
-      "tanda": "2026-12-22-0919",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Conocés a alguien que se quedó sin la pensión? Contanos",
-        "datoLocal": "El reclamo se puede hacer a distancia por TAD, por correo a citacion@senadis.gob.ar o en las agencias de PAMI habilitadas.",
-        "ideaNota": "Averiguar qué agencias de PAMI de Rosario reciben la documentación y hablar con familias afectadas."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/pension-cable.jpg",
-          "fuente": "El Argentino",
-          "credito": "El Argentino",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.primeraedicion.com.ar/wp-content/uploads/2025/06/pensiones-discapacidad-misiones-.jpg",
-          "fuente": "Primera Edición",
-          "credito": "Primera Edición",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-pensiones-invalidez-suspendidas-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: stevepb / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé cómo hacer el reclamo",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "La medida salió en el Boletín Oficial",
-          "texto": "La **Resolución 3942/2026** corta pensiones que habían vuelto en 2025 por una cautelar de Catamarca. En **febrero**, la Cámara Federal de Tucumán revocó el fallo que las sostenía."
-        },
-        {
-          "etiqueta": "Qué hacer",
-          "titular": "Hay 30 días hábiles para reclamar",
-          "texto": "El plazo corre desde la **notificación**. Hay que llevar **documentación médica actualizada**. Presentarla no reactiva el pago en forma automática: evalúan cada caso."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-cortes-calles-martes",
-      "cat": "ahora",
-      "volanta": "TRÁNSITO",
-      "titulo": "Cortes de hoy: Seguí, Rondeau y Casiano Casas, las más complicadas",
-      "resumen": "La Municipalidad avisó que este martes hay calzadas cerradas o reducidas por obras. Algunas líneas de colectivo podrían desviarse.",
-      "fuente": "Municipalidad de Rosario",
-      "url": "https://rosarionoticias.gob.ar/page/noticias/id/421072/title/La-Municipalidad-anuncia-los-cortes-de-calle-por-obras-en-el-centro-para-hoy",
-      "fecha": "2026-12-22T07:00:00-03:00",
-      "tanda": "2026-12-22-0820",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué calle te complica más el viaje de todos los días?",
-        "datoLocal": "Los desvíos de colectivos se consultan en la app Movi Rosario o en la Línea 147.",
-        "ideaNota": "Recorrer Casiano Casas y preguntarles a comerciantes y vecinos cómo los afecta la obra."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://rosarionoticias.gob.ar/uploads/fotos/p1h0frsan812vv1qpc10hc1vdp1f0j6.jpg",
-          "fuente": "Municipalidad de Rosario",
-          "credito": "Municipalidad de Rosario",
-          "licencia": "oficial",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-cortes-calles-martes-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: stux / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué calles conviene evitar",
-      "carrusel": [
-        {
-          "etiqueta": "Cortes",
-          "titular": "Dónde no se puede pasar",
-          "texto": "**Bv. Seguí** en tres tramos entre Moreno y Entre Ríos, **Rondeau** entre Irigoyen y Matheu (colectora oeste) y **Casiano Casas** en varios sectores."
-        },
-        {
-          "etiqueta": "Reducciones",
-          "titular": "Dónde se pasa, pero más lento",
-          "texto": "**Laprida** a la altura de Pellegrini y de 9 de Julio, **Oroño** entre Canals y Flammarión hacia el sur, y **Montevideo** entre Francia y Suipacha."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-bar-al-paso-concejo",
-      "cat": "noticias",
-      "volanta": "CONCEJO",
-      "titulo": "Café al paso en cualquier local: el proyecto que llegó al Concejo",
-      "resumen": "La idea es habilitar barras de hasta 10 m² dentro o en la vidriera de otros comercios, solo para llevar. Todavía falta que se trate.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/concejo-buscan-habilitar-puntos-venta-cafe-locales-otros-rubros-n10298794.html",
-      "fecha": "2026-12-22T06:30:00-03:00",
-      "tanda": "2026-12-22-0723",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Comprarías un café en una librería o en una tienda de ropa?",
-        "datoLocal": "Si se aprueba, un comercio rosarino ya habilitado podría sumar una barra propia o cederle el espacio a un tercero.",
-        "ideaNota": "Preguntarles a comerciantes del centro si sumarían una barra de café y qué opinan los bares."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/9df85b9d3a5f1a0646f55c680f860973/adjuntos/203/imagenes/103/605/0103605726/1200x675/smart/image-2026-12-21t190310727.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-bar-al-paso-concejo-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: bbom100892 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué se podría vender",
-      "carrusel": [
-        {
-          "etiqueta": "La propuesta",
-          "titular": "Se llamaría “bar al paso”",
-          "texto": "El proyecto es de la concejala **Carolina Labayru**. Permite café, té, panificados y helado soft en hasta **10 m²**, **sin alcohol** ni elaboración en el lugar."
-        },
-        {
-          "etiqueta": "Las condiciones",
-          "titular": "Sin mesas, sillas ni baño para clientes",
-          "texto": "Sería **solo para llevar** y con equipos **eléctricos**. Hace falta bacha con agua potable y cadena de frío. Si lo explota un tercero, **responden los dos** ante la Muni."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-rosatti-auto-rosario",
-      "cat": "noticias",
-      "volanta": "CORTE SUPREMA",
-      "titulo": "Rosatti: los ataques empezaron tras un viaje a Rosario por el narco",
-      "resumen": "El presidente de la Corte habló del intento de robo de su camioneta oficial, el tercer episodio. Dijo que no puede probar un vínculo, pero pidió que se investigue.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/22/horacio-rosatti-hablo-del-ultimo-robo-que-sufrio-en-su-auto-oficial-y-acompano-la-reforma-en-el-proceso-de-seleccion-de-jueces/",
-      "fecha": "2026-12-22T02:00:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Creés que fue casualidad o un mensaje?",
-        "datoLocal": "Rosatti es santafesino y sitúa el inicio de estos hechos después de la visita de la Corte a Rosario por el narcotráfico.",
-        "ideaNota": "Repasar qué pasó con los pedidos que la Corte recibió en aquella visita a Rosario."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-rosatti-auto-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: sergeitokmakov / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/57GHLLZHYZATJM7BFIWZ55UNFQ.png?auth=0eeb66822df0779b6d5d79d3f02c981cdda9d1eaeb2cf344a5d561c5a1a59619&smart=true&width=1200&height=630&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/EKZ6CEWVFVBHRDVRTCH25AYTFU.jpeg?auth=dc5df10f1183f560105c54ac621ec48681331b45470f9de56c8d9f6d646c1059&smart=true&width=350&height=262&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Enterate de qué contó el juez",
-      "carrusel": [
-        {
-          "etiqueta": "El hecho",
-          "titular": "Dos jóvenes detenidos en Tribunales",
-          "texto": "Fue el **17 de diciembre** cerca de las 12.30. Los dos acusados tienen **18 años**, siguen en **prisión preventiva** y la causa ya fue elevada a juicio."
-        },
-        {
-          "etiqueta": "Lo que dijo",
-          "titular": "Seguir la ruta del dinero",
-          "texto": "También mencionó hackeos y vigilancias cerca de su casa en **Santa Fe**. Para él, contra el narco hay que mirar **cómo se blanquean** las ganancias."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-river-conferencia-cantilo",
       "cat": "deporte",
       "volanta": "RIVER",
@@ -2356,79 +2485,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "La Libertadores, en el horizonte",
           "texto": "Central jugará la **fase de grupos** de la Copa 2027. **Tigres de México** se había interesado en Almirón, pero eligió a Tiago Nunes."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-gazzani-prision-preventiva",
-      "cat": "noticias",
-      "volanta": "LOS MENORES",
-      "titulo": "Gazzani seguirá preso: un año de preventiva para el acusado",
-      "resumen": "La Justicia federal lo imputó como jefe de Los Menores. Desde Ezeiza y por Zoom, negó tener relación con las avionetas cargadas de cocaína.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/policiales/quedo-preso-matias-gazzani-jefe-de-los-menores-no-tengo-nada-que-ver-con-la-bajada-de-avionetas-20261221-0072.html",
-      "fecha": "2026-12-21T20:15:00-03:00",
-      "tanda": "2026-12-21-2118",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Creés que esta causa va a cambiar algo en los barrios?",
-        "datoLocal": "La acusación ubica a la banda en Rosario, Funes y Roldán, con base en el barrio 7 de Septiembre.",
-        "ideaNota": "Armar una línea de tiempo de la causa y hablar con vecinos de 7 de Septiembre."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797894465929/sites/rosario3/img/2026/12/21/gazzani_matias_zoom.jpg_674994428.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797895103707/sites/rosario3/img/2026/12/21/matias_gazzani_detenido_2026.jpg_1070541448.jpg",
-          "fuente": "Rosario3",
-          "credito": "Ciope / Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/12/matias-Gazzani-lider-los-menores-1024x683-jpeg.webp",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/05/dc1a7ed9-acba-4185-a829-87fa6ea0916a-1024x768.jpg",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-gazzani-prision-preventiva-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: succo / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de qué lo acusan",
-      "carrusel": [
-        {
-          "etiqueta": "La acusación",
-          "titular": "Drogas, avionetas y lavado",
-          "texto": "Le atribuyen dirigir la banda, traer cocaína de **Bolivia** en vuelos clandestinos y lavar dinero con **dos autos** y una lavandería en barrio Martin."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Preso hasta diciembre de 2027",
-          "texto": "La preventiva corre hasta el **20 de diciembre de 2027**. Él niega los cargos y pidió que se **periten los teléfonos** de otros acusados."
         }
       ]
     },
