@@ -1,7 +1,575 @@
 {
-  "actualizado": "2026-12-22T11:24:00-03:00",
-  "tanda": "2026-12-22-1124",
+  "actualizado": "2026-12-22T12:22:00-03:00",
+  "tanda": "2026-12-22-1222",
   "items": [
+    {
+      "id": "2026-12-22-alerta-hasta-nochebuena",
+      "cat": "alerta",
+      "volanta": "CLIMA",
+      "titulo": "La alerta por tormentas en Rosario se estira hasta el jueves 24",
+      "resumen": "El Servicio Meteorológico amplió el aviso amarillo. Lo más fuerte puede llegar entre el miércoles a la tarde y la mañana de Nochebuena.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/extendieron-el-alerta-tormentas-rosario-el-jueves-nochebuena-n10298953.html",
+      "fecha": "2026-12-22T11:22:00-03:00",
+      "tanda": "2026-12-22-1222",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Festejás al aire libre o ya armaste el plan B?",
+        "datoLocal": "Abarca Rosario y los departamentos San Lorenzo, Iriondo y Constitución. Reclamos: 103 de Protección Civil o MuniBot, 341-5-440147.",
+        "ideaNota": "Preguntar en la calle quiénes cambiaron el patio por el comedor para la cena del 24."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/f76521cefe2f091b0d27094430ed9e89/adjuntos/203/imagenes/103/045/0103045875/lluvia-1.jpg",
+          "fuente": "La Capital",
+          "credito": "Héctor Rio / La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
+          "fuente": "La Capital",
+          "credito": "Virginia Benedetto / La Capital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-alerta-hasta-nochebuena-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Felix-Mittermeier / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo viene el tiempo hasta Navidad",
+      "carrusel": [
+        {
+          "etiqueta": "Qué se espera",
+          "titular": "Granizo y ráfagas de hasta 90 km/h",
+          "texto": "El cálculo oficial es de **40 a 70 mm** de lluvia, con marcas más altas en algunas localidades. También puede haber **granizo** y mucha actividad eléctrica."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "El viernes afloja, el sábado mejora",
+          "texto": "Para el **25** quedarían chaparrones aislados y el sábado se afirma la mejora. Consejo: **retirar objetos** de balcones y no tocar columnas ni cables."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-mujer-electrocutada-chalet",
+      "cat": "noticias",
+      "volanta": "SANTA FE",
+      "titulo": "Una mujer murió electrocutada en Santa Fe durante el temporal",
+      "resumen": "Tenía 60 años. La encontró un trabajador de la EPE que había ido a barrio Chalet por el reclamo de un cable cortado.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-region/una-mujer-murio-electrocutada-el-temporal-la-ciudad-santa-fe-n10298963.html",
+      "fecha": "2026-12-22T11:22:00-03:00",
+      "tanda": "2026-12-22-1222",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Hay cables caídos o sueltos en tu cuadra? Contanos dónde",
+        "datoLocal": "Con alerta en Rosario hasta el jueves, sirve recordarlo: no tocar cables ni columnas. EPE: 0800-777-4444, las 24 horas.",
+        "ideaNota": "Consultar a la EPE y a Protección Civil qué hacer si aparece un cable cortado en la vereda."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e7098801945f455751e26543a8533b07/adjuntos/203/imagenes/103/606/0103606915/1200x675/smart/mujer-santa-fe.png",
+          "fuente": "La Capital",
+          "credito": "La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/ffb39059e901da7a45fd37d9c62cdfa0/adjuntos/268/imagenes/003/982/0003982007/1200x675/492x346:512x366/mujer-electrocutada.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/2112e5b4a81ad77d6ee4fc43af3f2526/adjuntos/268/imagenes/003/982/0003982004/1200x0/877x458:897x478/mujer-electrocutada-2.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-mujer-electrocutada-chalet-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Couleur / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué se sabe hasta ahora",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "El aviso quedó registrado a las 2:43",
+          "texto": "Fue en una casa de **pasaje Dante Alighieri al 3700**. La primera reconstrucción indica que habría tocado un **cable desprendido** por la tormenta."
+        },
+        {
+          "etiqueta": "Lo que falta",
+          "titular": "La mecánica todavía se investiga",
+          "texto": "Las circunstancias exactas **no están confirmadas**. Esa noche hubo árboles caídos, **cables cortados** y varios barrios sin energía en la capital provincial."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-san-cristobal-evacuados",
+      "cat": "alerta",
+      "volanta": "TEMPORAL",
+      "titulo": "San Cristóbal: más de 180 mm de lluvia y 20 familias evacuadas",
+      "resumen": "El agua entró al centro y a otros sectores de la ciudad del norte santafesino. La Provincia armó un comando de emergencia.",
+      "fuente": "Cadena 3 Rosario",
+      "url": "https://www.cadena3.com/noticia/sociedad/mas-de-20-familias-fueron-evacuadas-en-san-cristobal-por-el-temporal_623932",
+      "fecha": "2026-12-22T11:18:00-03:00",
+      "tanda": "2026-12-22-1222",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Viajás por la provincia en estas Fiestas? ¿Cómo está tu ruta?",
+        "datoLocal": "Un pórtico cayó sobre la autopista Rosario-Santa Fe, a la altura de Arocena, y cortó la mano hacia Rosario hasta que lo retiraron.",
+        "ideaNota": "Hablar con familias evacuadas y averiguar si en Rosario hay colectas para el norte provincial."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/temporal-san-cristobal-anegamientos-evacuados-santa-fe-5-1024x576-jpeg.webp",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/temporal-san-cristobal-anegamientos-evacuados-santa-fe-2.jpeg",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/temporal-san-cristobal-anegamientos-evacuados-santa-fe-4-1024x576-jpeg.webp",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/temporal-san-cristobal-anegamientos-evacuados-santa-fe-3-1024x576-jpeg.webp",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://redboing.com/wp-content/uploads/2026/12/temporal-san-cristobal-anegamientos-evacuados-santa-fe-1-1024x576.jpeg",
+          "fuente": "RedBoing",
+          "credito": "RedBoing",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-san-cristobal-evacuados-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: j_lloa / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los daños que dejó la tormenta",
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "Ráfagas de más de 100 km/h",
+          "texto": "En San Cristóbal cayeron **más de 180 mm** y Protección Civil no descartaba llegar a 200. Hay **más de 20 familias** fuera de sus casas."
+        },
+        {
+          "etiqueta": "Los daños",
+          "titular": "Una escuela se quedó sin techo",
+          "texto": "Pasó en **Ingeniero Chanourdie**, en el norte. También hubo árboles caídos y cortes de luz. Para San Cristóbal gestionan una **bomba extractora**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-epe-plan-contingencia",
+      "cat": "ahora",
+      "volanta": "ROSARIO",
+      "titulo": "Cortes de luz: la EPE sumó empresas privadas para reparar la red",
+      "resumen": "La compañía explicó que el apagón del centro se originó en una prueba en la estación transformadora de Mendoza y Buenos Aires.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/la-ciudad/cortes-luz-rosario-la-epe-activo-un-plan-contingencia-otras-empresas-n10298919.html",
+      "fecha": "2026-12-22T10:23:00-03:00",
+      "tanda": "2026-12-22-1222",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Se te arruinó algo por el corte? Contanos tu caso",
+        "datoLocal": "Centro, zona sur, Parque Casas y Casiano Casas, las áreas con fallas. Reclamos por WhatsApp: 342-5-101000, con número de cliente o DNI del titular.",
+        "ideaNota": "Pedirle a la EPE una recorrida por la nueva estación y preguntar cuándo se habilita."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/8827d5c2c6607a050565d2157bdce0ce/adjuntos/203/imagenes/102/173/0102173931/1200x675/smart/grupo-electrogenojpg.jpg",
+          "fuente": "La Capital",
+          "credito": "X / @epeoficial",
+          "licencia": "oficial",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/7f075b44a22d6cf9a601abe6a42b12d2/adjuntos/203/imagenes/103/604/0103604646/642x0/smart/un-corte-luz-afecta-vecinos-del-centro-y-varios-barrios.jpg",
+          "fuente": "La Capital",
+          "credito": "Sebastián Suárez Meccia / La Capital",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-epe-plan-contingencia-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Photomat / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué falló en cada zona",
+      "carrusel": [
+        {
+          "etiqueta": "Qué falló",
+          "titular": "Un transformador salió de servicio",
+          "texto": "Es uno de los dos equipos de **40 MW** de una estación que aún no se inauguró. Saltó una protección y el centro recuperó la luz en unos **40 minutos**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Quedaba una subestación por arreglar",
+          "texto": "La empresa esperaba normalizar la **media tensión** para el mediodía del martes. En Casiano Casas el problema fue un **cable subterráneo**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-de-lima-seguridad",
+      "cat": "noticias",
+      "volanta": "SEGURIDAD",
+      "titulo": "Roque De Lima manejará la seguridad santafesina desde el 1° de enero",
+      "resumen": "Pullaro firmó el decreto que formaliza la salida de Omar Pereira. El reemplazante es un comandante retirado de Gendarmería.",
+      "fuente": "Aire de Santa Fe",
+      "url": "https://www.airedesantafe.com.ar/santa-fe/cambios-seguridad-santa-fe-maximiliano-pullaro-oficializo-la-salida-omar-pereira-y-designo-su-reemplazante-n680980",
+      "fecha": "2026-12-22T11:06:00-03:00",
+      "tanda": "2026-12-22-1222",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué le pedirías al nuevo secretario para tu barrio?",
+        "datoLocal": "El cargo tiene a su cuidado la conducción operativa de la Policía provincial, también en Rosario.",
+        "ideaNota": "Pedir una entrevista con De Lima sobre sus prioridades para Rosario en 2027."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/758ca15a25d5c0456530c8cbc7a53d70/adjuntos/268/imagenes/003/982/0003982032/1200x0/smart/pullaro-omar-pereira.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/e505881375a3d88ef9b91b3ea1fddafb/adjuntos/203/imagenes/101/442/0101442770/1200x675/smart/omar-pereirapng.png",
+          "fuente": "La Capital",
+          "credito": "Archivo / La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/35ac11f7c33c4893ccc97a2211e5df4d/adjuntos/268/imagenes/003/974/0003974728/1200x0/smart/pullaro-seguridad-28-10-26.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-de-lima-seguridad-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: diegoparra / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé cómo queda el equipo",
+      "carrusel": [
+        {
+          "etiqueta": "El cambio",
+          "titular": "Pereira se va, pero no del todo",
+          "texto": "Estaba en el puesto desde el **10 de diciembre de 2023**. Deja la secretaría por motivos personales, según la nota, y seguirá como **asistente técnico**."
+        },
+        {
+          "etiqueta": "Los nombres",
+          "titular": "Otro movimiento en la zona norte",
+          "texto": "De Lima era subsecretario de Seguridad Pública en la **Zona Norte**. Ese lugar lo ocupará **Claudio Blaser**, hasta ahora director general de Policía."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-gomez-mattar-ingleses",
+      "cat": "deporte",
+      "volanta": "NEWELL'S",
+      "titulo": "Gómez Mattar, en la mira de Brighton y Liverpool",
+      "resumen": "El volante de 18 años surgido en Newell's interesa en Inglaterra, según La Capital y medios británicos. No hay una oferta confirmada.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/ovacion/cual-es-la-joya-newells-que-es-seguida-cerca-varios-equipos-ingleses-n10298946.html",
+      "fecha": "2026-12-22T11:04:00-03:00",
+      "tanda": "2026-12-22-1222",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Lo venderías ahora o esperarías un año más?",
+        "datoLocal": "El contrato vence el 31 de diciembre de 2027. La deuda total del club rondaría los 40 millones de dólares.",
+        "ideaNota": "Recorrer el Parque y preguntarles a los hinchas si aceptarían una venta en este mercado."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/166d6eae2141aca4d744421ff6b0a4c1/adjuntos/203/imagenes/103/479/0103479721/1200x675/smart/image-3.jpg",
+          "fuente": "La Capital",
+          "credito": "Sebastián Suárez Meccia / La Capital",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.thehardtackle.com/uploads/2026/12/imago1068883120h-1200x853.jpg",
+          "fuente": "The Hard Tackle",
+          "credito": "Imago / The Hard Tackle",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "PitchdGroundhopping / CC BY-SA 4.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Mirá los números del pibe",
+      "carrusel": [
+        {
+          "etiqueta": "Su año",
+          "titular": "29 partidos con la Lepra en 2026",
+          "texto": "Sumó **1.297 minutos** entre el torneo y la Copa Argentina, con dos asistencias. Su primer gol fue el **19 de octubre**, contra Central Córdoba."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Por ahora, seguimiento y sondeos",
+          "texto": "También hubo consultas desde **España e Italia**. Ni el club ni el jugador hablaron del tema, y **no trascendió un monto** oficial."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-brian-fernandez-chivilcoy",
+      "cat": "deporte",
+      "volanta": "FEDERAL A",
+      "titulo": "Brian Fernández vuelve: jugará en Gimnasia de Chivilcoy",
+      "resumen": "El delantero, ex Racing y Colón, tiene 32 años y estaba sin club desde marzo. Buscará el ascenso a la Primera Nacional.",
+      "fuente": "A24",
+      "url": "https://www.a24.com/deportes/brian-fernandez-vuelve-jugar-un-club-argentno-lo-presento-como-refuerzo-estrella-buscar-el-ascenso-n1628340",
+      "fecha": "2026-12-22T11:37:00-03:00",
+      "tanda": "2026-12-22-1222",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué recuerdo tenés de Brian Fernández en la cancha?",
+        "datoLocal": "Pasó por Colón, el Sabalero. Ahora se sumará a la pretemporada de verano que dirige Alberto Salvaggio.",
+        "ideaNota": "Buscar a ex compañeros o entrenadores de la región que cuenten cómo lo vieron en esta vuelta."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/d1c487aa6b123a426cfb9d281c74eaf1/adjuntos/268/imagenes/003/982/0003982025/1200x675/smart/brian-fernandez.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Gimnasia de Chivilcoy / Aire de Santa Fe",
+          "licencia": "oficial",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.a24.com/p/8a21e1b041d5ae1e42bef2a10b50ef33/adjuntos/296/imagenes/009/851/0009851228/1200x675/smart/image.png",
+          "fuente": "A24",
+          "credito": "A24",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/cb/e1/cbe1b0495ee699414347d87a71ea2e0ee9ce8d20.png",
+          "fuente": "El Gráfico",
+          "credito": "El Gráfico",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-brian-fernandez-chivilcoy-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jarmoluk / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "video": {
+        "url": "https://www.instagram.com/reel/DhPEFLgx2bb/",
+        "plataforma": "Instagram",
+        "autor": "@clubgimnasiach",
+        "credito": "Video: @clubgimnasiach en Instagram",
+        "nota": "Reel de presentación del propio club, insertado en la nota de Aire de Santa Fe. Revisar si usa imágenes de partidos o música."
+      },
+      "carruselBajada": "Conocé el camino que lo trajo acá",
+      "carrusel": [
+        {
+          "etiqueta": "La carrera",
+          "titular": "El club número 15 de su recorrido",
+          "texto": "Debutó en **Defensa y Justicia** y tuvo su mejor racha goleadora en Morelia, de México. También jugó en Metz, de Francia, y en **Portland Timbers**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Pretemporada y pelea por subir",
+          "texto": "Su último equipo fue **Fénix**, de Uruguay. Gimnasia viene de quedar afuera en los **cuartos de final** de la Reválida y apunta al ascenso en 2027."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-radio-con-vos-sietecase",
+      "cat": "noticias-am",
+      "volanta": "MEDIOS",
+      "titulo": "El rosarino Sietecase y Tenembaum también dejan Radio con Vos",
+      "resumen": "Seguirán hasta el 28 de febrero, cuando vencen sus contratos. La decisión se conoció un día después del anuncio de Bercovich.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/politica/efecto-domino-tras-el-despido-de-alejandro-bercovich-ernesto-tenembaum-y-reynaldo-sietecase-se-van-de-radio-con-vos-20261222-0009.html",
+      "fecha": "2026-12-22T09:00:00-03:00",
+      "tanda": "2026-12-22-1222",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Escuchabas el pase entre Tenembaum y Sietecase?",
+        "datoLocal": "Reynaldo Sietecase es rosarino y conduce “La inmensa minoría”, de 12 a 14.",
+        "ideaNota": "Invitar a Sietecase a contar qué viene después de la radio."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797936493887/sites/rosario3/img/2026/12/22/bercox_tenex_siete.jpg_760710451.jpg",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.rosario3.com/__export/1797941331345/sites/rosario3/img/2026/12/22/tenembnaum.png_760710429.png",
+          "fuente": "Rosario3",
+          "credito": "Rosario3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.perfil.com/prod/images/hero/2c0a71ee5459-alejandro-bercovich-1956375.jpg",
+          "fuente": "Perfil",
+          "credito": "Perfil",
+          "licencia": "medio",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-radio-con-vos-sietecase-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Studio_Iris / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de quiénes más se van",
+      "carrusel": [
+        {
+          "etiqueta": "Qué dijo",
+          "titular": "Una salida en mejores términos",
+          "texto": "Tenembaum contó al aire que su partida es **más armónica** que la de Bercovich y que tiene motivos **profesionales y personales** que explicará más adelante."
+        },
+        {
+          "etiqueta": "El efecto",
+          "titular": "La radio pierde a otro conductor",
+          "texto": "**Diego Iglesias**, de “Vamo a calmarnos”, avisó que tampoco sigue. La emisora había negado que la salida de Bercovich fuera **censura**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-rigi-vista",
+      "cat": "noticias",
+      "volanta": "ECONOMÍA",
+      "titulo": "Vaca Muerta: aprobaron una inversión de US$5.800 millones de Vista",
+      "resumen": "El proyecto entró al RIGI junto con una ampliación de Trafigura en Bahía Blanca. Suman US$6.019 millones, según anunció Caputo.",
+      "fuente": "Rosario3 / Ecos365",
+      "url": "https://www.rosario3.com/ecos365/noticias/dos-gigantes-energeticos-rompen-el-tablero-argentino-con-una-apuesta-historica-de-us6.019-millones-20261222-0009.html",
+      "fecha": "2026-12-22T11:33:00-03:00",
+      "tanda": "2026-12-22-1222",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te irías a trabajar a Vaca Muerta?",
+        "datoLocal": "Las metalúrgicas santafesinas que hacen válvulas, estructuras y bienes de capital podrían ser proveedoras.",
+        "ideaNota": "Visitar una pyme de la región que ya le venda a Vaca Muerta."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://mejorenergia-s3.cdn.net.ar/s3i233/2026/12/mejorenergia/images/02/91/18/2911832_19cada0defef564fc3d4f6852b9559218c5f942161db4edd3c980910f26750f4/lg.webp?_v=v3-57",
+          "fuente": "Mejor Energía",
+          "credito": "Mejor Energía",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-rigi-vista-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: jplenio / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números de cada proyecto",
+      "carrusel": [
+        {
+          "etiqueta": "Vista",
+          "titular": "Más de 300 pozos en Bandurria Norte",
+          "texto": "La empresa prevé **más de 600 empleos** y exportaciones por más de **US$1.000 millones al año**. Hoy produce 170.000 barriles diarios."
+        },
+        {
+          "etiqueta": "Trafigura",
+          "titular": "Una torre nueva para la refinería",
+          "texto": "Pondrá **US$219 millones** en Bahía Blanca para procesar unos **17.600 barriles** más por día y hacer más gasoil y combustible para aviones y barcos."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-incendio-barrio-toba",
       "cat": "noticias",
@@ -849,120 +1417,6 @@
       ]
     },
     {
-      "id": "2026-12-22-el-nino-pico-enero",
-      "cat": "noticias",
-      "volanta": "CLIMA",
-      "titulo": "El Niño llega a su pico en enero y seguiría fuerte hasta marzo",
-      "resumen": "Lo prevé la Organización Meteorológica Mundial. Para el Litoral argentino el pronóstico estacional marca más lluvias que lo normal.",
-      "fuente": "Cadena 3 / Infobae",
-      "url": "https://www.cadena3.com/noticia/super-nino-en-argentina-en-vivo/la-omm-alerta-que-el-nino-alcanzara-su-pico-en-enero-con-80--de-probabilidad-de-seguir-hasta-mayo_623910",
-      "fecha": "2026-12-22T09:42:00-03:00",
-      "tanda": "2026-12-22-1019",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo te está pegando este verano de tormentas y calor?",
-        "datoLocal": "El Litoral aparece entre las zonas con más lluvias previstas. Son proyecciones de la temporada, no el pronóstico de cada día.",
-        "ideaNota": "Consultar a un meteorólogo de la región qué puede esperar Rosario en enero y febrero."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/de6fdd19-8576-453b-aed8-32f885c9cf0d.jpg?width=1200&height=900",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797937648446/sites/rosario3/img/2026/12/22/720_-_2026-12-06t113545_861_crop1797937647801.jpg_673822677.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-el-nino-pico-enero-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Pexels / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de cuánto podría durar",
-      "carrusel": [
-        {
-          "etiqueta": "El dato",
-          "titular": "El Pacífico, 3,2 grados más caliente",
-          "texto": "Esa fue la diferencia con lo normal en **noviembre** en la zona que se usa como referencia. Para **enero** se proyecta que llegue a **3,7 grados**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Bajaría de a poco en 2027",
-          "texto": "Hay un **80% de probabilidad** de que siga activo entre **marzo y mayo**, ya más débil. El **14 de enero** se publican los datos finales de temperatura de 2026."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-trump-invita-milei",
-      "cat": "noticias",
-      "volanta": "PAÍS",
-      "titulo": "Trump invitó a Milei a cenar en Mar-a-Lago el 29 de diciembre",
-      "resumen": "Es una cena con presidentes de la región que integran el Escudo de las Américas. La asistencia de Milei no está confirmada.",
-      "fuente": "Radiofónica",
-      "url": "https://radiofonica.com/milei-podria-despedir-el-ano-con-trump-lo-esperan-en-mar-a-lago-el-29-de-diciembre/",
-      "fecha": "2026-12-22T09:05:00-03:00",
-      "tanda": "2026-12-22-1019",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué tema debería llevar Argentina a esa mesa?",
-        "datoLocal": "El eje del bloque es el narcotráfico y el crimen organizado, un tema de peso en Rosario. Todavía no se conoce el temario.",
-        "ideaNota": "Preguntarle a un especialista en relaciones internacionales qué puede cambiar para la región."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://radiofonica.com/wp-content/uploads/2026/09/MileiTrump03.webp",
-          "fuente": "Radiofónica",
-          "credito": "Radiofónica",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://img.mdzol.com/kfWQG8cF_9_BMx1-IZNNlLXoRFYUvV0a6A3uRtvyrhM/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvNjAyLzAwMDE2MDI5NDIuanBn",
-          "fuente": "MDZ",
-          "credito": "Getty Images / MDZ",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-trump-invita-milei-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: 12019 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá quiénes están en la lista",
-      "carrusel": [
-        {
-          "etiqueta": "La invitación",
-          "titular": "La contó el presidente de Ecuador",
-          "texto": "**Daniel Noboa** difundió la convocatoria: es a las **18** y de traje. En la lista figuran también Kast, **Bukele**, Rodrigo Paz y Keiko Fujimori."
-        },
-        {
-          "etiqueta": "El contexto",
-          "titular": "Sería la segunda en dos semanas",
-          "texto": "Milei ya estuvo en esa residencia de Florida el **15 de diciembre**, en una cena del **G20**. El bloque se puso en marcha en **marzo**, en Miami."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-ataque-francia-brown",
       "cat": "noticias",
       "volanta": "ROSARIO",
@@ -1207,127 +1661,6 @@
       ]
     },
     {
-      "id": "2026-12-22-radio-con-vos-bercovich",
-      "cat": "noticias-am",
-      "volanta": "MEDIOS",
-      "titulo": "Radio con Vos sin Bercovich: la emisora niega que sea censura",
-      "resumen": "“Pasaron Cosas” no estará en 2027. El conductor habla de persecución ideológica y trascendió que también se irían Tenembaum y Sietecase.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/informacion-general/que-paso-radio-vos-el-conflicto-bercovich-y-las-salidas-tenembaum-y-sietecase-n10298908.html",
-      "fecha": "2026-12-22T08:51:00-03:00",
-      "tanda": "2026-12-22-0919",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Escuchás radio todos los días? ¿Qué programa no te perdés?",
-        "datoLocal": "Los contratos de Tenembaum y Sietecase vencen el 28 de febrero. Su salida todavía no es oficial.",
-        "ideaNota": "Preguntarles a periodistas de radios rosarinas cómo ven la pluralidad de voces en el aire."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.perfil.com/prod/images/hero/2c0a71ee5459-alejandro-bercovich-1956375.jpg",
-          "fuente": "Perfil",
-          "credito": "Perfil",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.urgente24.com/p/d315d6f1a625b2eb4f6dfd33f93cdff3/adjuntos/319/imagenes/002/693/0002693896/bercovichjpg.jpg",
-          "fuente": "Urgente24",
-          "credito": "Urgente24",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-radio-con-vos-bercovich-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Pexels / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "video": {
-        "url": "https://x.com/aleberco/status/2135060693426618524",
-        "plataforma": "X",
-        "autor": "@aleberco",
-        "credito": "Publicación: @aleberco en X",
-        "nota": "Insertado en la nota de Urgente24. Es el anuncio del propio conductor; falta confirmar si trae video."
-      },
-      "carruselBajada": "Conocé las dos versiones",
-      "carrusel": [
-        {
-          "etiqueta": "Su versión",
-          "titular": "Diferencias ideológicas, según él",
-          "texto": "Dice que el dueño, **Gabriel Hochbaum**, le cuestionó haber ido a un homenaje a **Santucho** y sus críticas a Luis Majul. Afirma que en noviembre habían acordado seguir."
-        },
-        {
-          "etiqueta": "La radio",
-          "titular": "Programación, línea editorial y estética",
-          "texto": "Esas fueron las razones que dio el director, **Ariel Zaid**, que rechazó que haya un límite a la libre expresión. **Todavía no hay nueva grilla** para 2027."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-autopista-cordoba-peaje-toledo",
-      "cat": "noticias",
-      "volanta": "AUTOPISTA",
-      "titulo": "Chocó contra un peaje de la autopista Córdoba-Rosario y murió",
-      "resumen": "El conductor tenía 67 años y era de General Pico. Una mujer de 65 está grave y el hijo del automovilista resultó herido.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/seguridad/murio-un-hombre-en-la-autopista-cordoba-rosario-perdio-el-control-del-auto-y-se-estrello-contra-el-nid22122026/",
-      "fecha": "2026-12-22T07:26:00-03:00",
-      "tanda": "2026-12-22-0919",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Viajás en estas Fiestas? ¿Qué es lo que más te preocupa de la ruta?",
-        "datoLocal": "Fue cerca del peaje de Toledo, en Córdoba (km 682), en la ruta que usan los rosarinos para ir a las sierras.",
-        "ideaNota": "Salir al acceso a la autopista y hablar con quienes viajan por las Fiestas sobre los controles del auto."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/un-muerto-en-la-autopista-cordoba-rosario-se-R4DQTIZI7NCC3JWL43RJVDGUMU.jpg?auth=f5eba39da54bd8701be4a55cd01d1ad4616f0029a3cfb0ce7c638c73a747448f&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "Policía de Córdoba / La Nación",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://diarioelnorte.com.ar/wp-content/uploads/2026/12/image-1459-33.webp",
-          "fuente": "Diario El Norte",
-          "credito": "Diario El Norte",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-autopista-cordoba-peaje-toledo-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: tomwieden / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate de cómo fue el choque",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasó",
-          "titular": "Perdió el control pasadas las 21",
-          "texto": "El lunes a la noche, un **Peugeot 408** dio contra una defensa de cemento y atropelló a una mujer de **65 años**, internada con un golpe severo en la cabeza en el Hospital San Roque."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Buscan saber por qué se desvió",
-          "texto": "La Justicia investiga si hubo una **falla mecánica** o una **descompensación** del conductor. Su hijo, de 23 años, sufrió politraumatismos."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-cortes-calles-martes",
       "cat": "ahora",
       "volanta": "TRÁNSITO",
@@ -1373,55 +1706,6 @@
           "etiqueta": "Reducciones",
           "titular": "Dónde se pasa, pero más lento",
           "texto": "**Laprida** a la altura de Pellegrini y de 9 de Julio, **Oroño** entre Canals y Flammarión hacia el sur, y **Montevideo** entre Francia y Suipacha."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-rosario-bonos-pavimento-cordoba",
-      "cat": "noticias",
-      "volanta": "ROSARIO",
-      "titulo": "Rosario pagará menos interés que Córdoba por su deuda para pavimento",
-      "resumen": "La ciudad colocó bonos por $53.597 millones, con un margen de tasa de 3 a 3,75 puntos menos que el que aceptó Córdoba este mes.",
-      "fuente": "Ecos365 / Rosario3",
-      "url": "https://www.rosario3.com/ecos365/noticias/javkin-consiguio-deuda-mas-barata-que-cordoba-que-vio-el-mercado-en-las-cuentas-de-los-dos-municipios-20261222-0002.html",
-      "fecha": "2026-12-22T07:25:00-03:00",
-      "tanda": "2026-12-22-0820",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué calle de tu barrio necesita pavimento ya?",
-        "datoLocal": "La plata es para obras en Las Delicias, Uriburu y La Guardia, Lomas de Alberdi, Vecinal Yrigoyen, Triángulo y Casiano Casas.",
-        "ideaNota": "Visitar uno de los barrios de la lista y mostrar cómo están hoy las calles."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/unnamed-1-1.webp",
-          "fuente": "El Ciudadano",
-          "credito": "El Ciudadano",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-rosario-bonos-pavimento-cordoba-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: OlinEJ / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué barrios tendrán obras",
-      "carrusel": [
-        {
-          "etiqueta": "Los números",
-          "titular": "Dos bonos, a 18 y a 36 meses",
-          "texto": "Se buscaban **$40.000 millones** y llegaron ofertas por casi **$70.000 millones**. La ciudad tomó **$53.597 millones**, a tasa TAMAR más 8,25 y 9 puntos."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Cuándo se empieza a devolver",
-          "texto": "Los pagos arrancan en **junio de 2027** y terminan en **diciembre de 2029**. La garantía es la **coparticipación** que la ciudad recibe de la Provincia."
         }
       ]
     },
@@ -1487,62 +1771,6 @@
           "etiqueta": "La región",
           "titular": "También crecen Formosa y Corrientes",
           "texto": "En Clorinda salieron de sus casas más de **2.000 familias**. En Itatí hay **642 afectados** y en Paso de la Patria pidieron la **autoevacuación**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-temporal-centro-pais-granizo",
-      "cat": "alerta",
-      "volanta": "TEMPORAL",
-      "titulo": "Granizo y apagones: el temporal golpeó a cinco provincias",
-      "resumen": "Hubo techos volados, árboles y postes caídos y autos dañados en Buenos Aires, Entre Ríos, Córdoba, Santa Fe y La Pampa.",
-      "fuente": "A24",
-      "url": "https://www.a24.com/actualidad/granizo-fuertes-rafagas-y-destrozos-las-impactantes-imagenes-del-temporal-el-centro-del-pais-n1628212",
-      "fecha": "2026-12-22T07:42:00-03:00",
-      "tanda": "2026-12-22-0820",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo pasaste la tormenta? Mandanos tu video",
-        "datoLocal": "En la ciudad de Santa Fe las ráfagas llegaron a 82 km/h. En Rosario sigue la alerta amarilla para este martes.",
-        "ideaNota": "Pedirles a los seguidores de la región sus videos y armar un mapa de los daños."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.a24.com/p/5fbdb96b62298796ca6ea76e424dc514/adjuntos/296/imagenes/009/866/0009866809/1200x675/smart/granizo-argentina.jpg",
-          "fuente": "A24",
-          "credito": "Foto: X, difundida por A24",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-temporal-centro-pais-granizo-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: maraisea / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "video": {
-        "url": "https://x.com/sergiopeinador/status/2135148126436519976",
-        "plataforma": "X",
-        "autor": "@sergiopeinador",
-        "credito": "Video: @sergiopeinador en X",
-        "nota": "Granizo en Rojas. Insertado en la nota de A24; falta confirmar que lo haya grabado él y si es video o foto."
-      },
-      "carruselBajada": "Mirá dónde pegó más fuerte",
-      "carrusel": [
-        {
-          "etiqueta": "Los daños",
-          "titular": "50 milímetros en diez minutos",
-          "texto": "Pasó en **Florentino Ameghino**, Buenos Aires. En **Caleufú**, La Pampa, cayeron entre **40 y 50 árboles** y se dañó el estadio del club local."
-        },
-        {
-          "etiqueta": "Entre Ríos",
-          "titular": "Paraná se quedó a oscuras",
-          "texto": "A las **21:23** del lunes hubo un **corte general de luz** en Paraná, Oro Verde, San Benito y Colonia Avellaneda."
         }
       ]
     },
@@ -1783,79 +2011,6 @@
       ]
     },
     {
-      "id": "2026-12-22-premios-asociacion-rosarina",
-      "cat": "deporte",
-      "volanta": "ROSARINA",
-      "titulo": "Los campeones del fútbol local cerraron juntos el año",
-      "resumen": "Jugadores y técnicos de los equipos que ganaron en 2026 en la Asociación Rosarina se encontraron en el diario La Capital.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/asociacion-rosarina-los-mejores-del-futbol-local-cerraron-el-ano-la-capital-n10298883.html",
-      "fecha": "2026-12-22T06:10:00-03:00",
-      "tanda": "2026-12-22-0723",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿De qué club de barrio sos? Etiquetalo",
-        "datoLocal": "Estuvieron clubes de la ciudad como Pablo VI, Banco, Arijón, Defensores Unidos y Provincial, además de Central.",
-        "ideaNota": "Recorrer los clubes ascendidos y contar qué cambió en el barrio con el título."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/97fbcdd3fd95068e7cf9f1c973100d8a/adjuntos/203/imagenes/103/605/0103605793/1200x675/smart/image-2026-12-21t200522319.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/957fb9b5e660897001f523a36cf1d2a4/adjuntos/203/imagenes/103/605/0103605796/642x0/smart/image-2026-12-21t200833231.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/c74e3624db8fe3ef39f2dd5e7199c2b3/adjuntos/203/imagenes/103/605/0103605813/642x0/smart/image-2026-12-21t201014880.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/3bb90d6ce89c0d36989f9ad3ecb8791f/adjuntos/203/imagenes/103/605/0103605797/642x0/smart/image-2026-12-21t200924161.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-premios-asociacion-rosarina-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: planet_fox / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé a todos los ganadores",
-      "carrusel": [
-        {
-          "etiqueta": "Primera A",
-          "titular": "Central, campeón del año",
-          "texto": "**Pablo VI** se quedó con el torneo Ivancich y **Banco** ganó la zona Permanencia. **Rosario Central** fue el mejor de la temporada."
-        },
-        {
-          "etiqueta": "Primera B y C",
-          "titular": "Los otros que festejaron",
-          "texto": "**Club del Gran Rosario** ganó la B, **Defensores Unidos** ascendió y Arijón ganó la Permanencia. En la C, el campeón fue **Provincial B**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-rosatti-auto-rosario",
       "cat": "noticias",
       "volanta": "CORTE SUPREMA",
@@ -1909,63 +2064,6 @@
           "etiqueta": "Lo que dijo",
           "titular": "Seguir la ruta del dinero",
           "texto": "También mencionó hackeos y vigilancias cerca de su casa en **Santa Fe**. Para él, contra el narco hay que mirar **cómo se blanquean** las ganancias."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-alerta-amarilla-martes",
-      "cat": "alerta",
-      "volanta": "CLIMA",
-      "titulo": "Martes con alerta amarilla en Rosario: ráfagas de hasta 90 km/h",
-      "resumen": "Se esperan tormentas durante todo el martes y el aviso del Servicio Meteorológico llegaría hasta la mañana del miércoles. También puede caer granizo.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-martes-alerta-amarillo-que-seguiria-el-miercoles-n10298892.html",
-      "fecha": "2026-12-21T23:39:00-03:00",
-      "tanda": "2026-12-22-0023",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
-        "datoLocal": "Para el 24 a la mañana hay hasta 70% de probabilidad de tormentas fuertes. A la tarde quedarían algunas aisladas.",
-        "ideaNota": "Consultar a Protección Civil qué zonas de la ciudad miran con más atención por las lluvias."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/087ace7e1054574a033c6eac6fc3dc82/adjuntos/203/imagenes/103/606/0103606057/2026-12-21-clima-by_smeccia-80794281.jpg",
-          "fuente": "La Capital",
-          "credito": "S. Meccia / La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
-          "fuente": "La Capital",
-          "credito": "Virginia Benedetto / La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-alerta-amarilla-martes-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: StockSnap / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá el pronóstico hasta Navidad",
-      "carrusel": [
-        {
-          "etiqueta": "Este martes",
-          "titular": "Tormentas a lo largo de todo el día",
-          "texto": "La temperatura irá de **22 a 32 grados**. Puede haber mucha agua en poco tiempo, granizo, actividad eléctrica y ráfagas de hasta **90 km/h**."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Así vienen Nochebuena y Navidad",
-          "texto": "Miércoles: alerta hasta la **mañana**. Jueves 24: hasta **70%** de chance de tormentas fuertes temprano. Viernes 25: baja probabilidad de lluvia y **30 grados** de máxima."
         }
       ]
     },
@@ -2356,63 +2454,6 @@
           "etiqueta": "La jornada",
           "titular": "El mismo día sesiona el Congreso",
           "texto": "El martes hay sesión en el **Senado** y en **Diputados**. Por eso podrían faltar **Patricia Bullrich** y **Martín Menem**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-colecta-sangre",
-      "cat": "ahora",
-      "volanta": "ROSARIO",
-      "titulo": "Este martes se puede donar sangre en la sede de Gobierno",
-      "resumen": "En verano bajan los donantes y el Cudaio sale a sostener el abastecimiento. La próxima posta en Rosario es en Santa Fe y Dorrego.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/colectas-de-sangre-en-rosario-nuestros-donantes-se-toman-vacaciones-los-pacientes-no-20261221-0046.html",
-      "fecha": "2026-12-21T14:02:00-03:00",
-      "tanda": "2026-12-21-1721",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Donaste sangre alguna vez? Contanos tu experiencia",
-        "datoLocal": "La posta del martes 22 es en Santa Fe y Dorrego. La nota no indica el horario, así que conviene consultarlo en los canales oficiales antes de ir.",
-        "ideaNota": "Acompañar a un donante durante la colecta en la sede de Gobierno y mostrar el paso a paso."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797872571628/sites/rosario3/img/2026/12/21/sangre.jpg_928314581.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/d9954e077f52d492217ed504aad0f657/adjuntos/203/imagenes/100/169/0100169029/1200x675/smart/imagen-donacion-funesjpg.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-colecta-sangre-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: rdelarosa0 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué necesitás para donar",
-      "carrusel": [
-        {
-          "etiqueta": "Dónde",
-          "titular": "Postas en Rosario y la provincia",
-          "texto": "Este lunes donaron policías en la **Jefatura** de Ovidio Lagos 5250. El **martes 22** sigue en la **sede de Gobierno**, que volverá a recibir donantes la semana próxima."
-        },
-        {
-          "etiqueta": "Requisitos",
-          "titular": "DNI y más de 16 años",
-          "texto": "Hay que tener **más de 16 años** y llevar el **DNI**. Antes de la extracción se hace una **entrevista** con un control de salud, explicó Andrea Acosta, del Cudaio."
         }
       ]
     }
