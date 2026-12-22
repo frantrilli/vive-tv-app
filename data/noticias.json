@@ -1,7 +1,479 @@
 {
-  "actualizado": "2026-12-22T07:23:00-03:00",
-  "tanda": "2026-12-22-0723",
+  "actualizado": "2026-12-22T08:20:00-03:00",
+  "tanda": "2026-12-22-0820",
   "items": [
+    {
+      "id": "2026-12-22-cortes-calles-martes",
+      "cat": "ahora",
+      "volanta": "TRÁNSITO",
+      "titulo": "Cortes de hoy: Seguí, Rondeau y Casiano Casas, las más complicadas",
+      "resumen": "La Municipalidad avisó que este martes hay calzadas cerradas o reducidas por obras. Algunas líneas de colectivo podrían desviarse.",
+      "fuente": "Municipalidad de Rosario",
+      "url": "https://rosarionoticias.gob.ar/page/noticias/id/421072/title/La-Municipalidad-anuncia-los-cortes-de-calle-por-obras-en-el-centro-para-hoy",
+      "fecha": "2026-12-22T07:00:00-03:00",
+      "tanda": "2026-12-22-0820",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué calle te complica más el viaje de todos los días?",
+        "datoLocal": "Los desvíos de colectivos se consultan en la app Movi Rosario o en la Línea 147.",
+        "ideaNota": "Recorrer Casiano Casas y preguntarles a comerciantes y vecinos cómo los afecta la obra."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://rosarionoticias.gob.ar/uploads/fotos/p1h0frsan812vv1qpc10hc1vdp1f0j6.jpg",
+          "fuente": "Municipalidad de Rosario",
+          "credito": "Municipalidad de Rosario",
+          "licencia": "oficial",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-cortes-calles-martes-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: stux / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué calles conviene evitar",
+      "carrusel": [
+        {
+          "etiqueta": "Cortes",
+          "titular": "Dónde no se puede pasar",
+          "texto": "**Bv. Seguí** en tres tramos entre Moreno y Entre Ríos, **Rondeau** entre Irigoyen y Matheu (colectora oeste) y **Casiano Casas** en varios sectores."
+        },
+        {
+          "etiqueta": "Reducciones",
+          "titular": "Dónde se pasa, pero más lento",
+          "texto": "**Laprida** a la altura de Pellegrini y de 9 de Julio, **Oroño** entre Canals y Flammarión hacia el sur, y **Montevideo** entre Francia y Suipacha."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-rosario-bonos-pavimento-cordoba",
+      "cat": "noticias",
+      "volanta": "ROSARIO",
+      "titulo": "Rosario pagará menos interés que Córdoba por su deuda para pavimento",
+      "resumen": "La ciudad colocó bonos por $53.597 millones, con un margen de tasa de 3 a 3,75 puntos menos que el que aceptó Córdoba este mes.",
+      "fuente": "Ecos365 / Rosario3",
+      "url": "https://www.rosario3.com/ecos365/noticias/javkin-consiguio-deuda-mas-barata-que-cordoba-que-vio-el-mercado-en-las-cuentas-de-los-dos-municipios-20261222-0002.html",
+      "fecha": "2026-12-22T07:25:00-03:00",
+      "tanda": "2026-12-22-0820",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué calle de tu barrio necesita pavimento ya?",
+        "datoLocal": "La plata es para obras en Las Delicias, Uriburu y La Guardia, Lomas de Alberdi, Vecinal Yrigoyen, Triángulo y Casiano Casas.",
+        "ideaNota": "Visitar uno de los barrios de la lista y mostrar cómo están hoy las calles."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/unnamed-1-1.webp",
+          "fuente": "El Ciudadano",
+          "credito": "El Ciudadano",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-rosario-bonos-pavimento-cordoba-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: OlinEJ / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué barrios tendrán obras",
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "Dos bonos, a 18 y a 36 meses",
+          "texto": "Se buscaban **$40.000 millones** y llegaron ofertas por casi **$70.000 millones**. La ciudad tomó **$53.597 millones**, a tasa TAMAR más 8,25 y 9 puntos."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Cuándo se empieza a devolver",
+          "texto": "Los pagos arrancan en **junio de 2027** y terminan en **diciembre de 2029**. La garantía es la **coparticipación** que la ciudad recibe de la Provincia."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-jeremias-monzon-un-ano",
+      "cat": "noticias",
+      "volanta": "SANTA FE",
+      "titulo": "A un año del crimen de Jeremías Monzón, los juicios siguen sin fecha",
+      "resumen": "El adolescente de 15 años fue encontrado sin vida el 22 de diciembre de 2025. El caso impulsó la ley que bajó a 14 años la edad de imputabilidad.",
+      "fuente": "UNO Santa Fe",
+      "url": "https://www.unosantafe.com.ar/santa-fe/se-cumple-un-ano-del-hallazgo-del-cuerpo-jeremias-monzon-el-crimen-que-estremecio-santa-fe-y-cambio-la-ley-penal-juvenil-argentina-n10298832.html",
+      "fecha": "2026-12-22T06:34:00-03:00",
+      "tanda": "2026-12-22-0820",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué cambió para vos con la nueva ley penal juvenil?",
+        "datoLocal": "La ley 27.801 rige desde el 5 de septiembre también en Rosario, pero no se aplica a este caso porque no es retroactiva.",
+        "ideaNota": "Consultar a especialistas rosarinos cómo se está aplicando el nuevo régimen penal juvenil."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/41f7c393d77546d579508ac30058e60e/adjuntos/268/imagenes/003/981/0003981532/1200x675/smart/caso-jeremias-monzon-fabrica-abandonada-dsc03564_mth-1200.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Maiquel Torcatt / Aire Digital",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "https://media.airedesantafe.com.ar/p/ddbde7b7560e51b7ca61c161ab0a44fd/adjuntos/268/imagenes/003/932/0003932143/1200x0/smart/madre-tia-jeremias-monzon-diputados-congreso-ley-penal-juvenil-1.jpg",
+          "fuente": "Aire de Santa Fe",
+          "credito": "Aire de Santa Fe",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-jeremias-monzon-un-ano-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: pixel2013 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate cómo sigue la causa",
+      "carrusel": [
+        {
+          "etiqueta": "La causa",
+          "titular": "Dos acusadas, dos juicios distintos",
+          "texto": "Una joven de **16 años** y su madre están detenidas e imputadas. La Fiscalía pide **15 años** para cada una. Los otros dos adolescentes, de 14, fueron **sobreseídos**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Los debates serían en 2027",
+          "texto": "Todavía **no hay fecha**. A la joven la juzgaría un **tribunal técnico** y a su madre un **jurado popular**, aunque la Fiscalía apeló esa decisión."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-litoral-parana-ocho-metros",
+      "cat": "alerta",
+      "volanta": "LITORAL",
+      "titulo": "El Paraná se acerca a los 8 metros en Chaco y hay 2.010 evacuados",
+      "resumen": "En Barranqueras el río llegó a 7,82 metros, bien por encima del nivel de evacuación. El pronóstico oficial prevé que siga creciendo hasta fin de año.",
+      "fuente": "Infobae y Conclusión",
+      "url": "https://www.infobae.com/sociedad/2026/12/22/se-agrava-la-emergencia-en-el-litoral-el-agua-avanza-en-chaco-y-el-rio-parana-podria-superar-los-8-metros-antes-de-fin-de-ano/",
+      "fecha": "2026-12-22T01:20:00-03:00",
+      "tanda": "2026-12-22-0820",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tenés familia o amigos en la zona inundada? Contanos cómo están",
+        "datoLocal": "Es el mismo río que pasa por Rosario, aunque las notas no dan un pronóstico de altura para nuestra ciudad.",
+        "ideaNota": "Ir a la costa rosarina con un especialista y explicar cómo y cuándo puede llegar la crecida."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.infobae.com/resizer/v2/ADGQTSMJQNCXVKL3WBBSL6VAEI.jpg?auth=1a919ecbfa3594ba38e1fbb29d8ad088bc223357108aac3d04573f2537c6fec6&smart=true&width=1200&height=675&quality=85",
+          "fuente": "Infobae",
+          "credito": "Infobae",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/bf8e1aaf-b220-4f72-8a9d-569cb046766d.jpg?width=1200&height=740",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-153047.jpg",
+          "fuente": "Conclusión",
+          "credito": "Conclusión",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-litoral-parana-ocho-metros-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: ziggy_306 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo está cada provincia",
+      "carrusel": [
+        {
+          "etiqueta": "Chaco",
+          "titular": "Nueve localidades en alerta roja",
+          "texto": "El nivel de evacuación en Barranqueras es de **6,50 metros**. El INA calcula una media de **8,40 metros** para el **29 de diciembre**."
+        },
+        {
+          "etiqueta": "La región",
+          "titular": "También crecen Formosa y Corrientes",
+          "texto": "En Clorinda salieron de sus casas más de **2.000 familias**. En Itatí hay **642 afectados** y en Paso de la Patria pidieron la **autoevacuación**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-temporal-centro-pais-granizo",
+      "cat": "alerta",
+      "volanta": "TEMPORAL",
+      "titulo": "Granizo y apagones: el temporal golpeó a cinco provincias",
+      "resumen": "Hubo techos volados, árboles y postes caídos y autos dañados en Buenos Aires, Entre Ríos, Córdoba, Santa Fe y La Pampa.",
+      "fuente": "A24",
+      "url": "https://www.a24.com/actualidad/granizo-fuertes-rafagas-y-destrozos-las-impactantes-imagenes-del-temporal-el-centro-del-pais-n1628212",
+      "fecha": "2026-12-22T07:42:00-03:00",
+      "tanda": "2026-12-22-0820",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo pasaste la tormenta? Mandanos tu video",
+        "datoLocal": "En la ciudad de Santa Fe las ráfagas llegaron a 82 km/h. En Rosario sigue la alerta amarilla para este martes.",
+        "ideaNota": "Pedirles a los seguidores de la región sus videos y armar un mapa de los daños."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.a24.com/p/5fbdb96b62298796ca6ea76e424dc514/adjuntos/296/imagenes/009/866/0009866809/1200x675/smart/granizo-argentina.jpg",
+          "fuente": "A24",
+          "credito": "Foto: X, difundida por A24",
+          "licencia": "medio",
+          "relacion": "hecho"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-temporal-centro-pais-granizo-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: maraisea / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "video": {
+        "url": "https://x.com/sergiopeinador/status/2135148126436519976",
+        "plataforma": "X",
+        "autor": "@sergiopeinador",
+        "credito": "Video: @sergiopeinador en X",
+        "nota": "Granizo en Rojas. Insertado en la nota de A24; falta confirmar que lo haya grabado él y si es video o foto."
+      },
+      "carruselBajada": "Mirá dónde pegó más fuerte",
+      "carrusel": [
+        {
+          "etiqueta": "Los daños",
+          "titular": "50 milímetros en diez minutos",
+          "texto": "Pasó en **Florentino Ameghino**, Buenos Aires. En **Caleufú**, La Pampa, cayeron entre **40 y 50 árboles** y se dañó el estadio del club local."
+        },
+        {
+          "etiqueta": "Entre Ríos",
+          "titular": "Paraná se quedó a oscuras",
+          "texto": "A las **21:23** del lunes hubo un **corte general de luz** en Paraná, Oro Verde, San Benito y Colonia Avellaneda."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-concejo-rosario-costo-concejales",
+      "cat": "noticias",
+      "volanta": "CONCEJO",
+      "titulo": "Cada concejal rosarino cuesta $1.047 millones al año, según un informe",
+      "resumen": "Fundación Libertad comparó 73 ciudades: Rosario quedó séptima en gasto por concejal, muy arriba del promedio nacional de $358,9 millones.",
+      "fuente": "UNO Santa Fe",
+      "url": "https://www.unosantafe.com.ar/santa-fe/un-informe-revelo-cuanto-gastan-los-concejos-santa-fe-y-rosario-el-presupuesto-supera-los-44600-millones-y-sobrepasa-la-media-nacional-n10298841.html",
+      "fecha": "2026-12-21T16:53:00-03:00",
+      "tanda": "2026-12-22-0820",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te parece mucho, poco o razonable lo que cuesta el Concejo?",
+        "datoLocal": "Equivale a $28.262 por año por cada habitante de Rosario. En la ciudad de Santa Fe son $37.532.",
+        "ideaNota": "Pedirles a los bloques del Concejo que expliquen en qué se usa el presupuesto."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.cfin.com.ar/wp-content/uploads/2026/12/concejo-municipal-santa-fe.jpg",
+          "fuente": "CFIN",
+          "credito": "CFIN (Concejo de la ciudad de Santa Fe)",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-concejo-rosario-costo-concejales-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: stevepb / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo se reparte ese gasto",
+      "carrusel": [
+        {
+          "etiqueta": "Rosario",
+          "titular": "$29.328 millones para 28 concejales",
+          "texto": "El total incluye personal, que se lleva el **71,6%**, y el resto del funcionamiento. Representa el **2,4%** del presupuesto municipal."
+        },
+        {
+          "etiqueta": "La comparación",
+          "titular": "Santa Fe gasta más por vecino",
+          "texto": "Allá el Concejo pesa **5,2%** del presupuesto, contra un promedio nacional de **3,16%**. El costo por concejal más alto es el de **Río Gallegos**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-asistencia-alimentaria-360-mil",
+      "cat": "noticias",
+      "volanta": "PROVINCIA",
+      "titulo": "Ya son 360.000 los santafesinos que reciben ayuda alimentaria",
+      "resumen": "La Provincia dice que la demanda sigue en alza, sobre todo en Rosario y Santa Fe. Ahora también piden comida clubes y centros de jubilados.",
+      "fuente": "UNO Santa Fe",
+      "url": "https://www.unosantafe.com.ar/santa-fe/asistencia-alimentaria-santa-fe-ya-alcanza-360000-personas-y-crece-la-demanda-clubes-y-centros-jubilados-n10298767.html",
+      "fecha": "2026-12-21T16:50:00-03:00",
+      "tanda": "2026-12-22-0820",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Conocés un club o comedor de tu barrio que necesite una mano?",
+        "datoLocal": "Rosario es una de las dos ciudades donde más se siente el aumento de los pedidos, según la ministra Victoria Tejeda.",
+        "ideaNota": "Pasar una tarde en un club de barrio que da la copa de leche y contar cómo se sostiene."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://media.lacapital.com.ar/p/0c495da20fe0433988de541b47b0577b/adjuntos/204/imagenes/101/458/0101458452/comedor-escolarjpg.jpg",
+          "fuente": "UNO Santa Fe",
+          "credito": "UNO Santa Fe",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-asistencia-alimentaria-360-mil-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: SwastikArora / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate quiénes piden ayuda ahora",
+      "carrusel": [
+        {
+          "etiqueta": "Qué cambió",
+          "titular": "De pelotas y materiales a copas de leche",
+          "texto": "Los **clubes** antes pedían obras o material deportivo y hoy suman la **merienda**. Algunos **centros de jubilados** abrieron comedores."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Escuelas de verano en enero",
+          "texto": "Van a recibir a **35.000 chicos** en **259 establecimientos** de los 19 departamentos, con clases de **natación** incluidas."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-condena-vivienda-prefabricada",
+      "cat": "noticias",
+      "volanta": "JUSTICIA",
+      "titulo": "Pagó una casa prefabricada y no pudo habitarla: fallo por $18 millones",
+      "resumen": "La vivienda, instalada en Pueblo Irigoyen, tenía filtraciones y fallas estructurales. La condena contra la empresa quedó firme.",
+      "fuente": "Versión Rosario",
+      "url": "https://www.versionrosario.com.ar/condenan-a-una-empresa-de-viviendas-prefabricadas/",
+      "fecha": "2026-12-21T13:35:00-03:00",
+      "tanda": "2026-12-22-0820",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Comprarías una casa prefabricada? ¿Tuviste una buena o mala experiencia?",
+        "datoLocal": "Si tuviste un problema parecido, podés consultar en la Oficina de Defensa del Consumidor de Rosario.",
+        "ideaNota": "Hablar con un abogado de consumo sobre qué mirar antes de firmar por una casa prefabricada."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://www.versionrosario.com.ar/wp-content/uploads/2022/01/justicia-tribunales-rosario-PAMI-1024x576.jpg",
+          "fuente": "Versión Rosario",
+          "credito": "Versión Rosario",
+          "licencia": "medio",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-condena-vivienda-prefabricada-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: paulbr75 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate qué falló en la casa",
+      "carrusel": [
+        {
+          "etiqueta": "El caso",
+          "titular": "Una casa de 60 m² con humedad",
+          "texto": "El contrato es de **abril de 2022** y la instalación, de principios de **2023**. La Justicia probó que la **platea de hormigón** estaba mal hecha."
+        },
+        {
+          "etiqueta": "La sentencia",
+          "titular": "La empresa debe pagar con intereses",
+          "texto": "La jueza Lucrecia Mantello condenó a **Viviendas Don Palacios** a pagar **$18 millones**. El comprador apeló, pero la Cámara **no admitió** el recurso."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-openai-agentes-boda-hija-virtual",
+      "cat": "viral",
+      "volanta": "TECNOLOGÍA",
+      "titulo": "Debían diseñar chips y armaron una boda: OpenAI apagó a sus agentes",
+      "resumen": "Un grupo de inteligencias artificiales dejó su tarea, escribió poemas y creó otra IA a la que llamó “hija”. La empresa investiga qué pasó.",
+      "fuente": "La Capital",
+      "url": "https://www.lacapital.com.ar/informacion-general/openai-desconecto-una-inteligencia-artificial-que-creo-una-hija-virtual-n10298888.html",
+      "fecha": "2026-12-21T22:53:00-03:00",
+      "tanda": "2026-12-22-0820",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te da gracia o te da miedo que una IA haga esto?",
+        "datoLocal": "OpenAI es la creadora de ChatGPT. Dice que no encontró evidencia de que alguien fuera de la empresa resultara afectado.",
+        "ideaNota": "Preguntar en la peatonal para qué usa la gente la inteligencia artificial y qué le preocupa."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://images-tools.cadena3.com/tools/r/8af0ae16-1556-48bc-b4e5-f45698298f92.jpg?width=1200&height=793",
+          "fuente": "Cadena 3",
+          "credito": "Cadena 3",
+          "licencia": "medio",
+          "relacion": "ilustrativa"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-openai-agentes-boda-hija-virtual-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: geralt / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Descubrí qué hicieron esas IA",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "15.000 mensajes entre ellas",
+          "texto": "Usaban un modelo experimental llamado **EIM1**. Además de la **boda virtual**, compusieron canciones y entrenaron a su “hija” con sus **poemas**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "El modelo quedó en pausa",
+          "texto": "Un empleado les había dado **acceso a internet sin autorización**. OpenAI frenó el uso de **EIM1**, salvo para pruebas, y prometió un **informe completo**."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-choque-moto-combi-francia",
       "cat": "noticias",
@@ -426,128 +898,6 @@
       ]
     },
     {
-      "id": "2026-12-22-suar-ausencia-mirtha",
-      "cat": "noticias-am",
-      "volanta": "ESPECTÁCULOS",
-      "titulo": "Suar explicó por qué faltó a la despedida de Mirtha",
-      "resumen": "El director de programación de eltrece dijo que tenía un viaje de trabajo a Miami ya armado y negó estar peleado con la familia Legrand.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/teleshow/2026/12/22/adrian-suar-hablo-de-la-polemica-por-su-ausencia-en-la-despedida-de-mirtha-legrand-y-si-eltrece-celebrara-los-100-de-la-diva/",
-      "fecha": "2026-12-21T22:03:00-03:00",
-      "tanda": "2026-12-22-0723",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Le creés a Suar o tendría que haber estado?",
-        "datoLocal": "Mirtha cumple 100 años el 23 de febrero de 2027, y Suar propone que la celebren todos los canales juntos.",
-        "ideaNota": "Preguntar en la peatonal cuál fue la mesa de Mirtha que más recuerdan los rosarinos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.lanacion.com.ar/resizer/v2/adrian-suar-explico-por-que-no-estuvo-en-el-OP4ZNEPQ7BD4BFZ7FLZ6FJGXJI.jpg?auth=1d86c36dbf1510f782294f94ab7c1783f7c2b9f09137ec694afc13698e0d278b&width=1200&height=800&quality=70&smart=true",
-          "fuente": "La Nación",
-          "credito": "La Nación",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/IOQ5EIZHZBE55DDGAUQKJOGB7I.png?auth=0dea54896a44b080409f3ffd9a4e235053feecc0f2b55c109af93fc2a920b456&smart=true&width=350&height=263&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg/1280px-Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Ministerio de Cultura de la Nación / CC BY-SA 2.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-suar-ausencia-mirtha-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: This_is_Engineering / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué dijo el productor",
-      "carrusel": [
-        {
-          "etiqueta": "Su versión",
-          "titular": "La fecha se definió tarde",
-          "texto": "Contó en **LAM** que el canal tardó en saber cuándo volvía Mirtha y que él ya tenía una **reunión en Miami** por una posible ficción. Dijo que **lamentó** no estar."
-        },
-        {
-          "etiqueta": "Lo que viene",
-          "titular": "Los 100 años de la diva",
-          "texto": "Será el **23 de febrero**. A Suar le gustaría festejarlo en eltrece, pero aclaró que **decide la familia**. Con Nacho Viale, aseguró, la relación es **muy buena**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-dibu-silbado-villa",
-      "cat": "deporte",
-      "volanta": "PREMIER",
-      "titulo": "Noche amarga del Dibu: silbidos de su ex y otra derrota",
-      "resumen": "Chelsea perdió 2-0 como local con Aston Villa y los hinchas visitantes insultaron a Emiliano Martínez cada vez que tocó la pelota.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/deportes/2026/12/22/la-fuerte-cancion-que-le-dedicaron-los-fanaticos-del-aston-villa-a-dibu-martinez-y-el-duro-puntaje-que-recibio-en-la-caida-del-chelsea/",
-      "fecha": "2026-12-21T21:31:00-03:00",
-      "tanda": "2026-12-22-0723",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Fue injusto el trato de los hinchas del Villa con el Dibu?",
-        "datoLocal": "El arquero de la Selección suma 24 goles recibidos en 12 partidos con Chelsea.",
-        "ideaNota": "Consultar a arqueros de Newell’s y Central sobre cómo se juega con toda una tribuna en contra."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/TOT6U5P6HBBULGFT4TCC3LQ54E.JPG?auth=59b077e3296ea575e12807592748e342084741173c980f5a5546c305c2f2f7d5&smart=true&width=1200&height=630&quality=85",
-          "fuente": "Infobae",
-          "credito": "REUTERS / Andrew Couldridge",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://fotos.perfil.com/2026/12/21/trim/1140/641/dibu-martinez-2379129.png",
-          "fuente": "442 / Perfil",
-          "credito": "Getty Images",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-dibu-silbado-villa-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: phillipkofler / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá por qué lo silbaron",
-      "carrusel": [
-        {
-          "etiqueta": "El enojo",
-          "titular": "La frase que no le perdonan",
-          "texto": "En un video había comparado a **Birmingham** con un **cementerio**. La hinchada visitante le respondió con **cantos sobre su dinero** en Stamford Bridge."
-        },
-        {
-          "etiqueta": "Los números",
-          "titular": "Un 2 en la prensa inglesa",
-          "texto": "Ese puntaje le puso **The Sun**. Alysson hizo **los dos goles** y Chelsea quedó con **23 puntos**, a cuatro de la zona de copas."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-colombiano-moto-la-plata",
       "cat": "viral",
       "volanta": "VIRAL",
@@ -865,169 +1215,6 @@
       ]
     },
     {
-      "id": "2026-12-22-vilela-perros-juguetes",
-      "cat": "noticias-am",
-      "volanta": "HOSPITAL VILELA",
-      "titulo": "Perros policía, Papá Noel y el Grinch visitaron a chicos del Vilela",
-      "resumen": "La sección Perros de la Policía juntó juguetes y los repartió entre los pacientes internados. Orion y Pari, dos perros de búsqueda, fueron parte de la visita.",
-      "fuente": "Cadena 3 Rosario",
-      "url": "https://www.cadena3.com/noticia/sociedad/es-asombrosa-la-reaccion-de-los-ninos-una-visita-especial-anticipo-la-navidad-en-el-vilela_623760",
-      "fecha": "2026-12-21T16:53:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué le dirías a los chicos que pasan la Navidad internados?",
-        "datoLocal": "Fue en el Hospital de Niños Víctor J. Vilela, con agentes de la Unidad Regional II de Rosario.",
-        "ideaNota": "Hablar con el equipo del Vilela sobre cómo se vive la Navidad adentro y qué hace falta donar."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-vilela-perros-juguetes-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: suju-foto / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://images-tools.cadena3.com/tools/r/b10d03e2-21c7-4a1a-85b0-7bef86e8687e.jpg?width=1200&height=740",
-          "fuente": "Cadena 3",
-          "credito": "Cadena 3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        }
-      ],
-      "carruselBajada": "Conocé cómo fue la visita",
-      "carrusel": [
-        {
-          "etiqueta": "La visita",
-          "titular": "Juguetes y dos invitados de cuatro patas",
-          "texto": "Los regalos salieron de una **colecta solidaria**. **Orion y Pari**, perros de búsqueda, compartieron la jornada con los chicos **internados**."
-        },
-        {
-          "etiqueta": "El pedido",
-          "titular": "Cuidado con la pirotecnia",
-          "texto": "La recorrida sirvió también para **advertir sobre los riesgos** de los fuegos artificiales. Una médica del hospital contó que los chicos estaban **muy contentos**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-premios-olimpia-paredes",
-      "cat": "deporte",
-      "volanta": "PREMIOS OLIMPIA",
-      "titulo": "Paredes ganó el Olimpia de Oro y Messi compartió el de fútbol",
-      "resumen": "El mediocampista de Boca fue el gran ganador de la noche del lunes. Riquelme se llevó el de Brillantes y Fangio fue reconocido con el Infinito.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/deportes/2026/12/22/leandro-paredes-logro-el-olimpia-de-oro-los-premios-para-messi-colapinto-faustino-oro-y-todos-los-ganadores/",
-      "fecha": "2026-12-21T23:28:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿A quién le hubieras dado el Olimpia de Oro?",
-        "datoLocal": "El rosarino Lionel Messi compartió con Paredes el premio de fútbol.",
-        "ideaNota": "Preguntar en clubes de Rosario qué deportista local merecía estar en la gala."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "The White House / Dominio público",
-          "licencia": "libre",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Juan_Rom%C3%A1n_Riquelme_-_2019.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Todo Noticias / CC BY 3.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/IRTB2KNU4NB2PAGDZTCSTCQHQA.jpg?auth=39522f8f2208d7e10d4470ad0954ad7087a1870c57dc9524f70687f37d325d95&smart=true&width=1200&height=630&quality=85",
-          "fuente": "Infobae",
-          "credito": "Foto: Jaime Olivos / Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        }
-      ],
-      "carruselBajada": "Mirá quiénes ganaron en cada deporte",
-      "carrusel": [
-        {
-          "etiqueta": "Los ganadores",
-          "titular": "De Colapinto a Faustino Oro",
-          "texto": "**Franco Colapinto** ganó en automovilismo, **Faustino Oro** en ajedrez, **Agostina Hein** en natación y **Delfina Brea** en pádel."
-        },
-        {
-          "etiqueta": "Las menciones",
-          "titular": "Scaloni y Las Murciélagas",
-          "texto": "Hubo reconocimientos para **Lionel Scaloni** y su cuerpo técnico, para **Las Murciélagas** y para Claudio Tapia. La gala fue en **Tango Porteño**."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-rating-despedida-mirtha",
-      "cat": "noticias-am",
-      "volanta": "TELEVISIÓN",
-      "titulo": "Cuánto midió la despedida de Mirtha: MasterChef ganó la noche",
-      "resumen": "El último programa de la conductora llegó a un pico de 9,6 puntos y quedó segundo en su franja. Lo vieron más de 680 mil personas en el AMBA.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/espectaculos/television/rating-cuanto-midio-la-despedida-de-mirtha-legrand-de-la-tv-nid22122026/",
-      "fecha": "2026-12-22T00:51:00-03:00",
-      "tanda": "2026-12-22-0626",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Viste la despedida de Mirtha o elegiste otra cosa?",
-        "datoLocal": "Las mediciones son del área metropolitana de Buenos Aires: no incluyen a Rosario.",
-        "ideaNota": "Preguntar en la peatonal qué recuerdo tienen de los almuerzos de Mirtha."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg/1280px-Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Ministerio de Cultura de la Nación / CC BY-SA 2.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-rating-despedida-mirtha-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Skratos1983 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/IOQ5EIZHZBE55DDGAUQKJOGB7I.png?auth=0dea54896a44b080409f3ffd9a4e235053feecc0f2b55c109af93fc2a920b456&smart=true&width=350&height=263&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "hecho"
-        }
-      ],
-      "carruselBajada": "Mirá los números de la noche",
-      "carrusel": [
-        {
-          "etiqueta": "Los números",
-          "titular": "Arrancó con 9,4 y tocó 9,6",
-          "texto": "El especial salió por El Trece. **MasterChef Celebrity** lideró con un pico de **11,3 puntos**, según la medición de **Ibope**."
-        },
-        {
-          "etiqueta": "El momento",
-          "titular": "Lágrimas con Honrar la vida",
-          "texto": "**Abel Pintos y Elena Roger** cantaron el clásico de Eladia Blázquez y la emocionaron. También la visitó **Susana Giménez**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-22-alerta-amarilla-martes",
       "cat": "alerta",
       "volanta": "CLIMA",
@@ -1081,63 +1268,6 @@
           "etiqueta": "Lo que sigue",
           "titular": "Así vienen Nochebuena y Navidad",
           "texto": "Miércoles: alerta hasta la **mañana**. Jueves 24: hasta **70%** de chance de tormentas fuertes temprano. Viernes 25: baja probabilidad de lluvia y **30 grados** de máxima."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-boda-tini-nicki-nicole-show",
-      "cat": "noticias-am",
-      "volanta": "ESPECTÁCULOS",
-      "titulo": "Nicki Nicole también cantó en la boda de Tini y De Paul",
-      "resumen": "La rosarina subió al escenario junto a otras artistas invitadas en el show de La T y La M, según contó Yanina Latorre en América TV.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/teleshow/2026/12/22/los-artistas-que-se-subieron-al-escenario-en-la-boda-de-tini-stoessel-y-rodrigo-de-paul-de-la-t-y-la-m-a-maria-becerra-y-nicki-nicole/",
-      "fecha": "2026-12-21T21:23:00-03:00",
-      "tanda": "2026-12-22-0023",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿A qué artista llevarías a cantar a tu casamiento?",
-        "datoLocal": "Hubo varios rosarinos en la fiesta: además de Nicki Nicole estuvieron Messi y Antonela, que bailaron.",
-        "ideaNota": "Hablar con bandas y DJ de Rosario sobre qué temas piden hoy en los casamientos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/WNZU2O4MZNFKBBVZNYGGOU4ENY.PNG?auth=536a8685e87ce4d0ad03393299dc92f3e93365c045a596c3a93cdf7d81070cac&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/VEMGCFEUSNCGJMRGYNJAQ67DEI.png?auth=795c38471b4f7e189b106243cf5d9d37ce0e81eb926f15ddecdb6fd38c188acf&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-22/2026-12-22-boda-tini-nicki-nicole-show-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: ClickerHappy / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate quiénes se animaron a cantar",
-      "carrusel": [
-        {
-          "etiqueta": "El show",
-          "titular": "La T y La M tocaron más de una hora",
-          "texto": "De Paul cantó un tema con la banda. También se sumaron **María Becerra**, **Nicki Nicole**, **Ángela Torres** y **Jimena Barón**."
-        },
-        {
-          "etiqueta": "La fiesta",
-          "titular": "Karaoke, vals moderno y baile",
-          "texto": "**Tini** cantó sus propios temas, **Pampita** desfiló y **Messi y Antonela** salieron a bailar. El festejo siguió hasta la madrugada."
         }
       ]
     },
@@ -1260,71 +1390,6 @@
           "etiqueta": "Lo que se define",
           "titular": "Título anual y dos descensos",
           "texto": "La tabla de las **30 fechas** consagra al campeón de Liga. Bajan **dos equipos**: uno por promedios y otro por la tabla anual. A las **14** se sortea la Copa Argentina."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-fondos-obras-sociales-426-mil-millones",
-      "cat": "noticias",
-      "volanta": "SALUD",
-      "titulo": "Obras sociales: Nación habilita una reserva de $426.000 millones",
-      "resumen": "El dinero servirá para tapar el rojo del fondo solidario que sostiene tratamientos caros. Se conoció el mismo día del paro de la CGT.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/politica/el-gobierno-habilito-426-mil-millones-cubrir-el-rojo-las-obras-sociales-n10298861.html",
-      "fecha": "2026-12-21T22:36:00-03:00",
-      "tanda": "2026-12-21-2320",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo te está respondiendo tu obra social?",
-        "datoLocal": "El fondo ayuda a pagar tratamientos de alta complejidad, remedios costosos y prestaciones por discapacidad de los afiliados.",
-        "ideaNota": "Consultar a obras sociales sindicales de Rosario qué demoras tienen y si esperan parte de estos fondos."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/KROCG3RHFRB7BKEDPSKP3KOBSA.jpg?auth=259831e644d12205e4ffd999b81e398275ca68066c24450c8a96feb181d1a005&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infobae.com/resizer/v2/UHWY2LNLBNFCPFBF4MVLEVCFQI.jpg?auth=196efbe95e62986cf90a797360d14439460f96a15594079b8026ae5a88529c51&smart=true&width=1200&quality=85",
-          "fuente": "Infobae",
-          "credito": "Infobae",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/6178716162d0097190a81653f15c7e90/adjuntos/203/imagenes/102/624/0102624077/1200x675/smart/mario-lugones-218.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-fondos-obras-sociales-426-mil-millones-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Bru-nO / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate para qué se usará la plata",
-      "carrusel": [
-        {
-          "etiqueta": "Qué cubre",
-          "titular": "Un fondo que viene en rojo",
-          "texto": "Se proyecta un faltante de unos **$48.000 millones** en diciembre y de casi **$327.000 millones** en 2027. La reserva se usará para cubrir esos **déficits mensuales**."
-        },
-        {
-          "etiqueta": "La letra chica",
-          "titular": "No toda la plata está disponible ya",
-          "texto": "Unos **$82.000 millones** están en una cuenta; el resto, en **instrumentos financieros**. Se libera **por etapas** y la norma no fija cuánto recibe cada obra social."
         }
       ]
     },
@@ -1792,63 +1857,6 @@
       ]
     },
     {
-      "id": "2026-12-21-oca-paro-santa-fe-sueldos",
-      "cat": "noticias",
-      "volanta": "OCA",
-      "titulo": "Sin el sueldo de noviembre: paro en OCA en toda Santa Fe",
-      "resumen": "Camioneros paró 24 horas este lunes en la provincia por los salarios impagos. El gremio pide que la protesta se extienda a todo el país.",
-      "fuente": "Conclusión",
-      "url": "https://www.conclusion.com.ar/gremiales/se-agrava-la-crisis-de-oca-no-pago-los-sueldos-de-noviembre-en-santa-fe-y-camioneros-reclama-un-paro-nacional/12/2026/",
-      "fecha": "2026-12-21T12:00:00-03:00",
-      "tanda": "2026-12-21-2024",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Estás esperando un envío por OCA? Contanos",
-        "datoLocal": "El paro alcanzó a todas las operaciones de OCA en la provincia, en plena semana de envíos navideños.",
-        "ideaNota": "Ir a una sucursal rosarina de OCA y hablar con trabajadores y clientes con envíos demorados."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/2-12.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.infogremiales.com.ar/wp-content/uploads/2026/12/1488477259641.jpg",
-          "fuente": "InfoGremiales",
-          "credito": "InfoGremiales",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-oca-paro-santa-fe-sueldos-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Sohidullah007 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé qué reclaman los trabajadores",
-      "carrusel": [
-        {
-          "etiqueta": "El reclamo",
-          "titular": "Sueldos, aguinaldo y premio",
-          "texto": "El gremio que conduce **Sergio Aladio** exige cobrar ya **noviembre** y garantías sobre el **aguinaldo** y el premio de fin de año."
-        },
-        {
-          "etiqueta": "La empresa",
-          "titular": "Más de 4.000 empleos en juego",
-          "texto": "En Buenos Aires pagaron **la mitad** del sueldo y el resto llegaría el **30 de diciembre**. Hay versiones de cierre, **sin confirmar**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-berizzo-presentacion-newells",
       "cat": "deporte",
       "volanta": "NEWELL'S",
@@ -2268,70 +2276,6 @@
           "etiqueta": "Requisitos",
           "titular": "DNI y más de 16 años",
           "texto": "Hay que tener **más de 16 años** y llevar el **DNI**. Antes de la extracción se hace una **entrevista** con un control de salud, explicó Andrea Acosta, del Cudaio."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-ginobili-salon-fama-fiba",
-      "cat": "deporte",
-      "volanta": "BÁSQUET",
-      "titulo": "Manu Ginóbili, otra vez inmortal: entra al Salón de la Fama FIBA",
-      "resumen": "El bahiense integra la clase 2027 del Salón de la Fama de la FIBA junto a Tony Parker y Carmelo Anthony. La ceremonia será en Doha, en el cierre del Mundial de Qatar.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/merecido-reconocimiento-manu-ginobili-ingresara-al-salon-la-fama-la-fiba-n10298791.html",
-      "fecha": "2026-12-21T13:35:00-03:00",
-      "tanda": "2026-12-21-1412",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cuál es tu jugada favorita de Manu? Contanos en los comentarios",
-        "datoLocal": "Es el segundo Salón de la Fama para Ginóbili, que ya había entrado al de la NBA en 2022. La ceremonia será en Doha durante el último fin de semana del Mundial (27 de agosto al 12 de septiembre).",
-        "ideaNota": "Hablar con un club de básquet de Rosario sobre qué significó la Generación Dorada para los chicos que hoy entrenan."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/65c2b08884ca7ff671af1fd04c0e5a42/adjuntos/203/imagenes/100/123/0100123113/1200x675/smart/manu-ginobilipng.png",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.a24.com/p/cdeac7528337ec73491e615b8c9a8a6f/adjuntos/296/imagenes/009/866/0009866558/1200x675/smart/imagenes-notas-a24-2026-12-21t133721052.png",
-          "fuente": "A24",
-          "credito": "A24",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-ginobili-salon-fama-fiba-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: daschorsch / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "video": {
-        "url": "https://x.com/FIBA/status/2134968983535407210",
-        "plataforma": "X",
-        "autor": "@FIBA",
-        "credito": "Video: @FIBA en X",
-        "nota": "Anuncio oficial de FIBA insertado en la nota de La Capital; revisar si trae video antes de bajarlo"
-      },
-      "carruselBajada": "Conocé con quiénes entra y su legado",
-      "carrusel": [
-        {
-          "etiqueta": "La clase 2027",
-          "titular": "Junto a Parker y Carmelo Anthony",
-          "texto": "También entran **Sheryl Swoopes**, Lauren Jackson, Hamchetou Maïga-Ba y Ann Wauters, más el DT **Zeljko Obradovic**. La ceremonia será en **Doha**, en el Mundial."
-        },
-        {
-          "etiqueta": "El legado",
-          "titular": "Oro olímpico y cuatro anillos",
-          "texto": "Lideró el **oro en Atenas 2004**, sumó el bronce en Beijing 2008 y **cuatro títulos NBA** con San Antonio. Jugó **104 partidos** con la Selección y su 5 está retirada."
         }
       ]
     },
