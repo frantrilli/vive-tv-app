@@ -1,7 +1,490 @@
 {
-  "actualizado": "2026-12-22T00:23:00-03:00",
-  "tanda": "2026-12-22-0023",
+  "actualizado": "2026-12-22T06:26:00-03:00",
+  "tanda": "2026-12-22-0626",
   "items": [
+    {
+      "id": "2026-12-22-temporal-region-el-trebol",
+      "cat": "alerta",
+      "volanta": "TEMPORAL",
+      "titulo": "Granizo, techos volados y un posible tornado cerca de Rosario",
+      "resumen": "La tormenta del lunes esquivó a la ciudad pero castigó a la región. En El Trébol se vio un embudo en zona rural y en Centeno volaron techos.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/informaciongeneral/rosario-bajo-alerta-por-tormentas-el-temporal-golpeo-a-la-region-y-seguira-lloviendo-los-proximos-dias-20261221-0074.html",
+      "fecha": "2026-12-21T21:45:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Cómo te agarró la tormenta? Mandanos tu foto o video",
+        "datoLocal": "En Rosario hubo apenas gotas hasta cerca de las 20 y no se informaron daños graves. La alerta amarilla sigue hasta el miércoles a la mañana.",
+        "ideaNota": "Hablar con vecinos de Centeno y El Trébol sobre los destrozos y lo que filmaron."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-temporal-region-el-trebol-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Hans / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá qué pasó en cada localidad",
+      "carrusel": [
+        {
+          "etiqueta": "En la región",
+          "titular": "Dos frentes rodearon a la ciudad",
+          "texto": "Hubo **granizo grande** en Centeno y Las Rosas, y complicaciones en **Cañada de Gómez**. En los puntos más castigados cayeron hasta **62 mm**."
+        },
+        {
+          "etiqueta": "Lo que sigue",
+          "titular": "Más tormentas hasta el miércoles",
+          "texto": "Se esperan de **40 a 70 mm** y ráfagas de hasta **90 km/h**, con mejoras de a ratos. Protección Civil pide **no tapar las bocas de tormenta** y asegurar objetos sueltos."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-balacera-los-menores",
+      "cat": "noticias",
+      "volanta": "ZONA OESTE",
+      "titulo": "Balearon la casa de los padres de un detenido de Los Menores",
+      "resumen": "Fueron ocho tiros contra el frente, en la madrugada del lunes. El viernes la familia había recibido una amenaza con balas. No hubo heridos.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/policiales/balearon-una-agencia-de-autos-y-la-casa-de-un-integrante-de-los-menores-que-cayo-la-semana-pasada-por-narcotrafico-20261221-0016.html",
+      "fecha": "2026-12-21T11:00:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Notás más o menos seguridad en tu barrio este año?",
+        "datoLocal": "Los ataques fueron en Curupaytí al 5800 y en una agencia de autos de Barra al 3000.",
+        "ideaNota": "Consultar al Ministerio Público de la Acusación si los dos ataques tienen relación."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-balacera-los-menores-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Military_Material / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué se investiga",
+      "carrusel": [
+        {
+          "etiqueta": "Qué pasó",
+          "titular": "Ocho tiros y una nota previa",
+          "texto": "El ataque fue cerca de la **1 de la madrugada**. Según la familia, la nota con balas era para que su hijo **no declarara** ante la Justicia federal."
+        },
+        {
+          "etiqueta": "El otro ataque",
+          "titular": "También dispararon a una agencia de autos",
+          "texto": "El domingo a la noche, **dos personas en bicicleta** tiraron **ocho veces** contra el local. Podría estar conectado con lo de la casa, pero **no está confirmado**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-cabotaje-gremios-rosario",
+      "cat": "noticias",
+      "volanta": "PUERTOS",
+      "titulo": "Gremios del río rechazan en Rosario la reforma del cabotaje",
+      "resumen": "Se juntaron en la Estación Fluvial y hoy a las 14 marchan al Congreso. El proyecto permite que barcos extranjeros lleven carga entre puertos argentinos.",
+      "fuente": "Conclusión",
+      "url": "https://www.conclusion.com.ar/gremiales/en-pleno-paro-de-la-cgt-los-gremios-del-transporte-reclaman-sobre-el-parana-que-se-frene-la-reforma-del-cabotaje/12/2026/",
+      "fecha": "2026-12-21T16:00:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Tenés familia que trabaja en el río o en el puerto? Contanos",
+        "datoLocal": "Afecta a quienes trabajan en la navegación por el Paraná. El reclamo local lo encabeza la delegación Rosario de la CATT.",
+        "ideaNota": "Hablar con tripulantes en la Estación Fluvial sobre qué cambiaría en su trabajo."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-cabotaje-gremios-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Didgeman / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé qué cambia y quién se opone",
+      "carrusel": [
+        {
+          "etiqueta": "El proyecto",
+          "titular": "Qué propone la reforma",
+          "texto": "Abre a **buques extranjeros** un transporte que desde **1944** se reserva a la bandera argentina. Quedan afuera, entre otros, la **pesca** y los hidrocarburos."
+        },
+        {
+          "etiqueta": "El reclamo",
+          "titular": "Los gremios temen por los puestos",
+          "texto": "Calculan que más de **20.000 personas** podrían quedar sin trabajo. El texto tiene **media sanción** del Senado y se trata este martes en **Diputados**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-caso-casco-fiscal-arrigo",
+      "cat": "noticias",
+      "volanta": "CASO CASCO",
+      "titulo": "Siete policías piden que destituyan al fiscal del caso Casco",
+      "resumen": "Tres efectivos santafesinos se sumaron a la denuncia contra Fernando Arrigo ante la Procuración. Lo acusan de mal desempeño; es la postura de los imputados.",
+      "fuente": "Noticias Argentinas",
+      "url": "https://noticiasargentinas.com/sociedad/caso-casco--ya-son-siete-los-policias-que-denunciaron-al-fiscal-fernando-arrigo-por-mal-desempeno-y-piden-su-destitucion_a6b29d93bf79f1f4c01cdfb0f",
+      "fecha": "2026-12-22T04:00:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Recordás el caso de Franco Casco?",
+        "datoLocal": "Franco Casco desapareció en Rosario y su cuerpo apareció en el Paraná el 30 de octubre de 2014.",
+        "ideaNota": "Buscar la palabra de la familia Casco y de la fiscalía sobre esta denuncia."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-caso-casco-fiscal-arrigo-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: succo / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Repasá cómo llegó la causa hasta acá",
+      "carrusel": [
+        {
+          "etiqueta": "La denuncia",
+          "titular": "Qué le reprochan al fiscal",
+          "texto": "Dicen que valoró la prueba de forma **parcial** y que demoró la entrega de **fotos y videos**. Son acusaciones de los denunciantes, **no hechos probados**."
+        },
+        {
+          "etiqueta": "La causa",
+          "titular": "Absueltos primero, anulados después",
+          "texto": "En **julio de 2023** un tribunal de Rosario absolvió a **19 policías**. En **diciembre de 2024** Casación anuló ese fallo, que según los denunciantes no está firme."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-rosatti-auto-rosario",
+      "cat": "noticias",
+      "volanta": "CORTE SUPREMA",
+      "titulo": "Rosatti: los ataques empezaron tras un viaje a Rosario por el narco",
+      "resumen": "El presidente de la Corte habló del intento de robo de su camioneta oficial, el tercer episodio. Dijo que no puede probar un vínculo, pero pidió que se investigue.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/22/horacio-rosatti-hablo-del-ultimo-robo-que-sufrio-en-su-auto-oficial-y-acompano-la-reforma-en-el-proceso-de-seleccion-de-jueces/",
+      "fecha": "2026-12-22T02:00:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Creés que fue casualidad o un mensaje?",
+        "datoLocal": "Rosatti es santafesino y sitúa el inicio de estos hechos después de la visita de la Corte a Rosario por el narcotráfico.",
+        "ideaNota": "Repasar qué pasó con los pedidos que la Corte recibió en aquella visita a Rosario."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-rosatti-auto-rosario-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: sergeitokmakov / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué contó el juez",
+      "carrusel": [
+        {
+          "etiqueta": "El hecho",
+          "titular": "Dos jóvenes detenidos en Tribunales",
+          "texto": "Fue el **17 de diciembre** cerca de las 12.30. Los dos acusados tienen **18 años**, siguen en **prisión preventiva** y la causa ya fue elevada a juicio."
+        },
+        {
+          "etiqueta": "Lo que dijo",
+          "titular": "Seguir la ruta del dinero",
+          "texto": "También mencionó hackeos y vigilancias cerca de su casa en **Santa Fe**. Para él, contra el narco hay que mirar **cómo se blanquean** las ganancias."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-vilela-perros-juguetes",
+      "cat": "noticias-am",
+      "volanta": "HOSPITAL VILELA",
+      "titulo": "Perros policía, Papá Noel y el Grinch visitaron a chicos del Vilela",
+      "resumen": "La sección Perros de la Policía juntó juguetes y los repartió entre los pacientes internados. Orion y Pari, dos perros de búsqueda, fueron parte de la visita.",
+      "fuente": "Cadena 3 Rosario",
+      "url": "https://www.cadena3.com/noticia/sociedad/es-asombrosa-la-reaccion-de-los-ninos-una-visita-especial-anticipo-la-navidad-en-el-vilela_623760",
+      "fecha": "2026-12-21T16:53:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Qué le dirías a los chicos que pasan la Navidad internados?",
+        "datoLocal": "Fue en el Hospital de Niños Víctor J. Vilela, con agentes de la Unidad Regional II de Rosario.",
+        "ideaNota": "Hablar con el equipo del Vilela sobre cómo se vive la Navidad adentro y qué hace falta donar."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-vilela-perros-juguetes-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: suju-foto / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé cómo fue la visita",
+      "carrusel": [
+        {
+          "etiqueta": "La visita",
+          "titular": "Juguetes y dos invitados de cuatro patas",
+          "texto": "Los regalos salieron de una **colecta solidaria**. **Orion y Pari**, perros de búsqueda, compartieron la jornada con los chicos **internados**."
+        },
+        {
+          "etiqueta": "El pedido",
+          "titular": "Cuidado con la pirotecnia",
+          "texto": "La recorrida sirvió también para **advertir sobre los riesgos** de los fuegos artificiales. Una médica del hospital contó que los chicos estaban **muy contentos**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-premios-olimpia-paredes",
+      "cat": "deporte",
+      "volanta": "PREMIOS OLIMPIA",
+      "titulo": "Paredes ganó el Olimpia de Oro y Messi compartió el de fútbol",
+      "resumen": "El mediocampista de Boca fue el gran ganador de la noche del lunes. Riquelme se llevó el de Brillantes y Fangio fue reconocido con el Infinito.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/22/leandro-paredes-logro-el-olimpia-de-oro-los-premios-para-messi-colapinto-faustino-oro-y-todos-los-ganadores/",
+      "fecha": "2026-12-21T23:28:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿A quién le hubieras dado el Olimpia de Oro?",
+        "datoLocal": "El rosarino Lionel Messi compartió con Paredes el premio de fútbol.",
+        "ideaNota": "Preguntar en clubes de Rosario qué deportista local merecía estar en la gala."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "The White House / Dominio público",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Juan_Rom%C3%A1n_Riquelme_-_2019.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Todo Noticias / CC BY 3.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        }
+      ],
+      "carruselBajada": "Mirá quiénes ganaron en cada deporte",
+      "carrusel": [
+        {
+          "etiqueta": "Los ganadores",
+          "titular": "De Colapinto a Faustino Oro",
+          "texto": "**Franco Colapinto** ganó en automovilismo, **Faustino Oro** en ajedrez, **Agostina Hein** en natación y **Delfina Brea** en pádel."
+        },
+        {
+          "etiqueta": "Las menciones",
+          "titular": "Scaloni y Las Murciélagas",
+          "texto": "Hubo reconocimientos para **Lionel Scaloni** y su cuerpo técnico, para **Las Murciélagas** y para Claudio Tapia. La gala fue en **Tango Porteño**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-rating-despedida-mirtha",
+      "cat": "noticias-am",
+      "volanta": "TELEVISIÓN",
+      "titulo": "Cuánto midió la despedida de Mirtha: MasterChef ganó la noche",
+      "resumen": "El último programa de la conductora llegó a un pico de 9,6 puntos y quedó segundo en su franja. Lo vieron más de 680 mil personas en el AMBA.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/espectaculos/television/rating-cuanto-midio-la-despedida-de-mirtha-legrand-de-la-tv-nid22122026/",
+      "fecha": "2026-12-22T00:51:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Viste la despedida de Mirtha o elegiste otra cosa?",
+        "datoLocal": "Las mediciones son del área metropolitana de Buenos Aires: no incluyen a Rosario.",
+        "ideaNota": "Preguntar en la peatonal qué recuerdo tienen de los almuerzos de Mirtha."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg/1280px-Mirtha_Legrand_en_el_Fondo_Nacional_de_las_Artes%2C_2017.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Ministerio de Cultura de la Nación / CC BY-SA 2.0",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-rating-despedida-mirtha-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Skratos1983 / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá los números de la noche",
+      "carrusel": [
+        {
+          "etiqueta": "Los números",
+          "titular": "Arrancó con 9,4 y tocó 9,6",
+          "texto": "El especial salió por El Trece. **MasterChef Celebrity** lideró con un pico de **11,3 puntos**, según la medición de **Ibope**."
+        },
+        {
+          "etiqueta": "El momento",
+          "titular": "Lágrimas con Honrar la vida",
+          "texto": "**Abel Pintos y Elena Roger** cantaron el clásico de Eladia Blázquez y la emocionaron. También la visitó **Susana Giménez**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-river-monumental-aranceles",
+      "cat": "deporte",
+      "volanta": "RIVER",
+      "titulo": "River no pagará aranceles por lo que importe para el Monumental",
+      "resumen": "Un decreto publicado este martes libera al club de derechos de importación para las obras del estadio, que apunta a tener techo y 101 mil lugares.",
+      "fuente": "Sumario",
+      "url": "https://www.sumario.com.ar/deportes/2026/12/22/beneficio-fiscal-para-river-el-gobierno-eximio-de-impuestos-la-importacion-para-/",
+      "fecha": "2026-12-22T02:31:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Te parece bien que los clubes tengan este beneficio?",
+        "datoLocal": "La exención se apoya en una norma del Código Aduanero para promover el deporte.",
+        "ideaNota": "Consultar a Newell's y Central si pidieron alguna vez un beneficio así para sus obras."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-river-monumental-aranceles-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: Pexels / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Mirá cómo sería el nuevo estadio",
+      "carrusel": [
+        {
+          "etiqueta": "El beneficio",
+          "titular": "Qué dice el decreto 1518",
+          "texto": "Alcanza a **luces, climatización, sensores** y tecnología para el césped. Lo que entre al país solo se puede usar **en esas obras**."
+        },
+        {
+          "etiqueta": "La obra",
+          "titular": "Techo y 17.000 lugares más",
+          "texto": "La cubierta tendría **35.000 m²** y dejaría descubierto solo el campo de juego. El proyecto mira al **Mundial 2030**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-indiana-fernandez-seleccion",
+      "cat": "deporte",
+      "volanta": "SELECCIÓN FEMENINA",
+      "titulo": "Indiana Fernández se suma a la Selección femenina para el Mundial",
+      "resumen": "Dirigió siete años a Banfield, donde una cancha lleva su nombre. Ahora será ayudante de campo de Germán Portanova.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/22/dirigio-siete-anos-a-un-mismo-club-y-tiene-una-cancha-con-su-nombre-la-seleccion-argentina-definio-a-su-nueva-ayudante-de-cara-al-mundial/",
+      "fecha": "2026-12-21T22:54:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Vas a seguir a la Selección femenina en el Mundial?",
+        "datoLocal": "El Mundial se juega del 24 de junio al 25 de julio de 2027.",
+        "ideaNota": "Hablar con jugadoras de Newell's y Central sobre el lugar de las entrenadoras."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-indiana-fernandez-seleccion-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: planet_fox / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Conocé el camino hacia el Mundial",
+      "carrusel": [
+        {
+          "etiqueta": "Quién es",
+          "titular": "Siete años en el mismo club",
+          "texto": "Cerró su ciclo en **Banfield** con un homenaje en el estadio. La reemplaza **Josefina Duffo** y ella se integra al equipo de **Portanova**."
+        },
+        {
+          "etiqueta": "Lo que viene",
+          "titular": "Las rivales del grupo C",
+          "texto": "Argentina enfrentará a **España, Australia y Malaui**. El torneo empieza el **24 de junio de 2027** y termina el **25 de julio**."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-milei-santilli-gobernador",
+      "cat": "noticias",
+      "volanta": "ELECCIONES 2027",
+      "titulo": "Milei lanzó a Santilli como candidato a gobernador bonaerense",
+      "resumen": "El Presidente lo confirmó el lunes en una entrevista. Sobre Patricia Bullrich como posible compañera de fórmula, dijo que lo definirá la mesa política.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/21/javier-milei-confirmo-que-santilli-sera-candidato-a-gobernador-bonaerense-y-reconocio-es-cierto-que-este-ano-crecimos-menos-de-lo-esperado/",
+      "fecha": "2026-12-21T09:52:00-03:00",
+      "tanda": "2026-12-22-0626",
+      "soloRedes": false,
+      "primicia": false,
+      "angulo": {
+        "pregunta": "¿Ya estás pensando en las elecciones de 2027?",
+        "datoLocal": "Esta noche a las 20.30 Milei habla por cadena nacional con su balance del año.",
+        "ideaNota": "Preguntar a referentes santafesinos de La Libertad Avanza quién será su candidato en la provincia."
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Elekes Andor / CC BY 4.0",
+          "licencia": "libre",
+          "relacion": "protagonista"
+        },
+        {
+          "kind": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg/1280px-P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg",
+          "fuente": "Wikimedia Commons",
+          "credito": "Cámara de Diputados de la Nación / Dominio público",
+          "licencia": "libre",
+          "relacion": "archivo"
+        },
+        {
+          "kind": "image",
+          "src": "data/media/2026-12-22/2026-12-22-milei-santilli-gobernador-1.jpg",
+          "fuente": "Pixabay",
+          "credito": "Foto: planet_fox / Pixabay",
+          "licencia": "libre",
+          "relacion": "ilustrativa"
+        }
+      ],
+      "carruselBajada": "Enterate de qué dijo el Presidente",
+      "carrusel": [
+        {
+          "etiqueta": "El anuncio",
+          "titular": "Santilli va por la provincia",
+          "texto": "Hoy es **jefe de Gabinete** y competiría en **2027**. El Presidente aseguró que no tiene dudas de que va a **ganar**."
+        },
+        {
+          "etiqueta": "El balance",
+          "titular": "Reconoció un año muy duro",
+          "texto": "Admitió que el país **creció menos** de lo esperado y que hubo **más inflación** que la prevista. Esta noche dará su informe por **cadena nacional**."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-alerta-amarilla-martes",
       "cat": "alerta",
@@ -702,71 +1185,6 @@
       ]
     },
     {
-      "id": "2026-12-21-prestamos-regresan-central",
-      "cat": "deporte",
-      "volanta": "CENTRAL",
-      "titulo": "Doce jugadores vuelven a Central y Almirón debe definir",
-      "resumen": "Se terminan sus préstamos a fin de año. Entre ellos están Lovera, campeón en Colombia, Tomás O'Connor y el Coyote Rodríguez.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/ovacion/central-la-espera-del-si-almiron-los-que-vuelven-sus-prestamos-n10298673.html",
-      "fecha": "2026-12-21T06:10:00-03:00",
-      "tanda": "2026-12-21-2217",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿A cuál de los que vuelven le darías una chance?",
-        "datoLocal": "Con la renovación de Almirón confirmada, el DT tiene que resolver quiénes se quedan en Arroyito.",
-        "ideaNota": "Hacer una encuesta con hinchas de Central: quién se queda y quién vuelve a salir."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2024/03/GIRgfE0WUAAF5F5-1024x683.jpg",
-          "fuente": "RedBoing",
-          "credito": "RedBoing",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/5beb3d599259938058fed36df6427774/adjuntos/203/imagenes/103/597/0103597768/642x0/smart/maxi-lovera-cuyo-pase-pertenece-central-se-consagro-campeon-colombia-independiente-santa-fe.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/88e07ba8dab26a0619d88709edf23704/adjuntos/203/imagenes/103/597/0103597783/inde.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Pablo D. Flores / CC BY-SA 3.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        }
-      ],
-      "carruselBajada": "Conocé la lista completa",
-      "carrusel": [
-        {
-          "etiqueta": "Los más conocidos",
-          "titular": "Lovera, O'Connor y el Coyote",
-          "texto": "**Lovera** jugó 37 partidos en Independiente Santa Fe. **O'Connor** viene de Gimnasia de Mendoza y le interesa a Godoy Cruz. También regresan Alan Rodríguez, Bogado, Bravo y Frías."
-        },
-        {
-          "etiqueta": "El resto",
-          "titular": "Seis más y dos para mitad de año",
-          "texto": "Completan la lista **Ferreyra, Ocampo, Moscoloni, Serra, Zanotti y Cerrudo**. Oviedo y Cervera recién vuelven a **mitad de 2027**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-libra-pia-recurso-queja",
       "cat": "noticias",
       "volanta": "$LIBRA",
@@ -1344,112 +1762,6 @@
       ]
     },
     {
-      "id": "2026-12-21-cientina-premio-braun-menendez",
-      "cat": "noticias",
-      "volanta": "ORGULLO ROSARINO",
-      "titulo": "Cientina, el proyecto rosarino premiado por contar la ciencia",
-      "resumen": "Lo forman estudiantes y profesionales vinculados a la UNR. Ganó el Braun Menéndez, un premio nacional a la comunicación científica.",
-      "fuente": "Conclusión",
-      "url": "https://www.conclusion.com.ar/la-ciudad/orgullo-local-una-iniciativa-rosarina-gano-el-premio-nacional-a-la-divulgacion-cientifica/12/2026/",
-      "fecha": "2026-12-21T12:00:00-03:00",
-      "tanda": "2026-12-21-2024",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Qué tema de ciencia te gustaría que te expliquen fácil?",
-        "datoLocal": "El grupo nació en Rosario y lleva sus actividades a escuelas, centros culturales y espacios públicos.",
-        "ideaNota": "Invitar a Cientina al piso para que haga un experimento en vivo."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Ciencia-Rosario-dos.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Ciencia-Rosario.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-cientina-premio-braun-menendez-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jarmoluk / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé quiénes están detrás",
-      "carrusel": [
-        {
-          "etiqueta": "Quiénes son",
-          "titular": "Casi ocho años de divulgación",
-          "texto": "Hay **biotecnólogos, químicos, físicos**, comunicadores y diseñadores. Hacen contenido para redes y también van a **escuelas y centros culturales**."
-        },
-        {
-          "etiqueta": "El premio",
-          "titular": "Lo da una asociación histórica",
-          "texto": "Lo entrega la **Asociación Argentina para el Progreso de las Ciencias**. La biotecnóloga **Sol Figueroa** también alertó por la falta de fondos."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-choripandulce-viral",
-      "cat": "viral",
-      "volanta": "VIRAL",
-      "titulo": "Choripandulce: la mezcla navideña viral en TikTok",
-      "resumen": "La usuaria @florlalocketta metió un chorizo entre dos porciones de pan dulce y lo probó en cámara. El video de 15 segundos se hizo viral.",
-      "fuente": "Radio Sudamericana",
-      "url": "https://www.radiosudamericana.com/nota/sociedad/354293-Una-tiktoker-invento-el-choripandulce-y-revoluciono-las-redes.htm",
-      "fecha": "2026-12-21T16:13:00-03:00",
-      "tanda": "2026-12-21-2024",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Lo probarías o es un sacrilegio?",
-        "datoLocal": "Se arma con dos clásicos de la mesa de las fiestas: chorizo asado y pan dulce con frutas y chips.",
-        "ideaNota": "Preparar un choripandulce y hacerlo probar a la gente en la peatonal Córdoba."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.radiosudamericana.com/notix/multimedia/imagenes/fotos/2026-12-21/311605.png",
-          "fuente": "Radio Sudamericana",
-          "credito": "Radio Sudamericana",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-choripandulce-viral-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: guanabarino / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Descubrí qué lleva este invento",
-      "carrusel": [
-        {
-          "etiqueta": "La receta",
-          "titular": "Chorizo asado entre pan dulce",
-          "texto": "Usa **pan dulce o budín** con frutas y chips en lugar del pan. La autora lo presentó como **el nuevo manjar navideño**."
-        },
-        {
-          "etiqueta": "Tu voto",
-          "titular": "¿Va a la mesa de Nochebuena?",
-          "texto": "El clip dura **15 segundos** y circuló entre las **pruebas de cocina** típicas de fin de año. Falta tu voto: **¿sí o no?**"
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-berizzo-presentacion-newells",
       "cat": "deporte",
       "volanta": "NEWELL'S",
@@ -1515,185 +1827,6 @@
       ]
     },
     {
-      "id": "2026-12-21-celulares-ilegales-allanamientos",
-      "cat": "noticias",
-      "volanta": "ROSARIO",
-      "titulo": "Celulares sin papeles: secuestran mercadería por $230 millones",
-      "resumen": "La Policía Federal allanó locales y otros puntos de Rosario por la venta de teléfonos y accesorios que habrían entrado al país sin control aduanero. Hay 30 personas identificadas.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/policiales/desbaratan-una-banda-que-vendia-ilegalmente-telefonos-celulares-n10298776.html",
-      "fecha": "2026-12-21T15:36:00-03:00",
-      "tanda": "2026-12-21-1918",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Pedís factura y garantía cuando comprás un celular?",
-        "datoLocal": "Los procedimientos fueron en distintos puntos de Rosario. Varios comercios tampoco tenían habilitación fiscal, según la investigación.",
-        "ideaNota": "Consultar a un especialista cómo chequear que un celular sea legal antes de comprarlo."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/825088ebc6aee05d11eebf756db973f8/adjuntos/203/imagenes/103/604/0103604716/642x0/smart/allanamientos-celulares-ilegales.jpg",
-          "fuente": "La Capital",
-          "credito": "PFA",
-          "licencia": "oficial",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/bab3e1ae4ac4b8faa690b065c2037ebb/adjuntos/203/imagenes/103/604/0103604693/1200x675/smart/telefonia-celular-allanamientos.png",
-          "fuente": "La Capital",
-          "credito": "PFA",
-          "licencia": "oficial",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/21e7fbec8e949d9680dfda844647eeee/adjuntos/203/imagenes/103/604/0103604711/642x0/smart/telefonia-celular-allanamientos-3.jpg",
-          "fuente": "La Capital",
-          "credito": "PFA",
-          "licencia": "oficial",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/bbf173171eb05afb62d56fbac25b012a/adjuntos/203/imagenes/103/604/0103604694/642x0/smart/telefonia-celular-procedimiento.jpg",
-          "fuente": "La Capital",
-          "credito": "PFA",
-          "licencia": "oficial",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-celulares-ilegales-allanamientos-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: JESHOOTS-com / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá todo lo que secuestraron",
-      "carrusel": [
-        {
-          "etiqueta": "El operativo",
-          "titular": "Más de siete meses de seguimiento",
-          "texto": "La causa empezó en **mayo** y reunió nueve expedientes por infracciones aduaneras. La Justicia federal ordenó **16 allanamientos** y contó con apoyo de ARCA."
-        },
-        {
-          "etiqueta": "Lo incautado",
-          "titular": "110 teléfonos y plata en efectivo",
-          "texto": "Se llevaron unos **110 celulares**, 2.400 baterías, 6.500 fundas y más de **$50 millones** en efectivo. También había dólares, algunos falsos."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-banco-nacion-drei-rosario",
-      "cat": "noticias",
-      "volanta": "ROSARIO",
-      "titulo": "El Banco Nación y la Muni cierran su pelea judicial por el DReI",
-      "resumen": "El acuerdo baja la alícuota que paga el banco y le asegura a Rosario un mínimo mensual, más un aporte de $3.600 millones. Falta que lo apruebe el Concejo.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/-economia-negocios-agro-/el-banco-nacion-y-la-municipalidad-de-rosario-sellaron-la-paz-por-el-cobro-del-drei-20261221-0061.html",
-      "fecha": "2026-12-21T16:30:00-03:00",
-      "tanda": "2026-12-21-1918",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿En qué obra pondrías los $3.600 millones?",
-        "datoLocal": "El aporte es para gastos de capital de la ciudad. Además habría créditos por hasta $220.000 millones, sujetos a evaluación del banco.",
-        "ideaNota": "Consultar a concejales de distintos bloques si van a acompañar el convenio y a qué obras iría la plata."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797881623439/sites/rosario3/img/2026/12/21/dsc03794_version1797881622421.jpg_1096344066.jpg",
-          "fuente": "Rosario3",
-          "credito": "Alan Monzón / Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/3ed6e023b39b061c0aecfec30bf2fe4a/adjuntos/203/imagenes/028/453/0028453211/1200x675/smart/12_lc_75998155__30-06-2020__300x1100jpg.jpg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-banco-nacion-drei-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: TheDigitalArtist / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá los números del acuerdo",
-      "carrusel": [
-        {
-          "etiqueta": "El acuerdo",
-          "titular": "La alícuota baja al 30 por mil",
-          "texto": "En 2023 la tasa para bancos había subido del 39 al **50 por mil**. El Nación pagará el **30 por mil**, con un piso de **$350 millones** por mes que se ajusta por inflación."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "La última palabra es del Concejo",
-          "texto": "Si lo ratifica, el banco deposita **$3.600 millones** en **tres días hábiles**. Las dos partes renuncian a nuevos reclamos por los períodos incluidos."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-sobreendeudamiento-rosario",
-      "cat": "noticias",
-      "volanta": "BOLSILLO",
-      "titulo": "Rosarinos endeudados: suben más del 50% las consultas",
-      "resumen": "La Oficina Municipal del Consumidor recibe cada vez más vecinos que sacan un crédito para tapar otro. Muchos no llegan a denunciar: buscan orientación.",
-      "fuente": "Conclusión",
-      "url": "https://www.conclusion.com.ar/la-ciudad/crecimiento-del-sobreendeudamiento-en-rosario-el-credito-paso-a-ser-un-medio-de-subsistencia/12/2026/",
-      "fecha": "2026-12-21T16:00:00-03:00",
-      "tanda": "2026-12-21-1918",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tuviste que pedir plata para pagar otra deuda este año?",
-        "datoLocal": "La oficina municipal atiende en persona de lunes a viernes de 8 a 16 durante el verano. También tiene una línea gratuita 0800.",
-        "ideaNota": "Hablar con la titular de la oficina, Nadia Amalevi, y armar una guía de qué mirar antes de firmar un crédito."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Diseno-sin-titulo-4-1.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-sobreendeudamiento-rosario-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: jarmoluk / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate dónde pedir ayuda",
-      "carrusel": [
-        {
-          "etiqueta": "Qué pasa",
-          "titular": "Un crédito para pagar otro",
-          "texto": "Los reclamos por temas financieros van **primeros**. Se repite el **endeudamiento circular**, agravado por **tasas altas** y cláusulas abusivas."
-        },
-        {
-          "etiqueta": "Dónde ir",
-          "titular": "Hay orientación gratuita",
-          "texto": "Ya hubo más de **3.000 consultas** por la línea 0800. En forma presencial atienden de **lunes a viernes de 8 a 16** en el horario de verano."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-messi-firma-camiseta-newells-maradona",
       "cat": "deporte",
       "volanta": "MESSI",
@@ -1747,79 +1880,6 @@
           "etiqueta": "La historia",
           "titular": "El homenaje que dio la vuelta al mundo",
           "texto": "El **29 de noviembre de 2020**, tras un gol a **Osasuna**, Messi mostró una réplica igual debajo de la del Barcelona. Diego había muerto cuatro días antes."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-inundaciones-corrientes-chaco",
-      "cat": "alerta",
-      "volanta": "LITORAL",
-      "titulo": "El Paraná tapó gran parte de Paso de la Patria y sigue subiendo",
-      "resumen": "El agua cubre entre el 70 y el 80% de la localidad correntina y superó la defensa. En Chaco ya hay 2.010 evacuados.",
-      "fuente": "Conclusión",
-      "url": "https://www.conclusion.com.ar/info-general/inundaciones-en-corrientes-el-agua-cubrio-las-viviendas-y-el-intendente-de-paso-de-la-patria-califico-la-situacion-como-catastrofica/12/2026/",
-      "fecha": "2026-12-21T17:40:00-03:00",
-      "tanda": "2026-12-21-1918",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Tenés familia o amigos en la zona inundada? Contanos cómo están",
-        "datoLocal": "Es el mismo río que pasa por Rosario, aguas abajo. La nota no da pronóstico para nuestra ciudad.",
-        "ideaNota": "Averiguar si hay colectas en Rosario para los evacuados y hablar con quienes las organizan."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/XX78ruzM.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-153047.jpg",
-          "fuente": "Conclusión",
-          "credito": "Conclusión",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.perfil.com/prod/images/embedded_image/1c96971b6020-bf97f995-a217-4310-8e24-eb89d05f142cmedio.jpg",
-          "fuente": "Perfil",
-          "credito": "Gobierno de Corrientes",
-          "licencia": "oficial",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.perfil.com/prod/images/hero/4b5ebd35dc7b-9581544601704443514468349920419591632267918n.jpg",
-          "fuente": "Perfil",
-          "credito": "Noticias Itateñas",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-inundaciones-corrientes-chaco-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: lmaresz / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá hasta dónde llegó el agua",
-      "carrusel": [
-        {
-          "etiqueta": "Corrientes",
-          "titular": "El río pasó la defensa",
-          "texto": "La contención se pensó para 8,50 metros y el Paraná llegó a **8,58**. Hay **270 evacuados** en centros y más de **400 familias** que se fueron por su cuenta."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Esperan más agua para el 29",
-          "texto": "En Paso de la Patria prevén **8,70 metros** hacia el **29 de diciembre**. En Chaco hay nueve localidades en **alerta roja** y 2.010 personas evacuadas."
         }
       ]
     },
@@ -2011,63 +2071,6 @@
       ]
     },
     {
-      "id": "2026-12-21-emae-octubre-baja",
-      "cat": "noticias",
-      "volanta": "ECONOMÍA",
-      "titulo": "Cuarto mes en baja: la actividad cayó 1,8% interanual en octubre",
-      "resumen": "Es el peor registro interanual del año. El comercio y la industria fueron los que más empujaron hacia abajo; minería y turismo quedaron entre los pocos que crecieron.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/economia/la-economia-argentina-encadeno-su-cuarto-mes-consecutivo-baja-n10298834.html",
-      "fecha": "2026-12-21T16:55:00-03:00",
-      "tanda": "2026-12-21-1821",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Cómo vienen las ventas de fin de año en tu barrio?",
-        "datoLocal": "El comercio, un sector con mucho peso en la ciudad, retrocedió 5,6% a nivel país. La nota no trae datos propios de Rosario.",
-        "ideaNota": "Recorrer San Luis y la peatonal para saber cómo comparan esta Navidad con la anterior."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/c97212d2a49f85f5fd3c39e3de2de47b/adjuntos/203/imagenes/103/269/0103269177/642x0/smart/comercios-mrb-117-1.jpg",
-          "fuente": "La Capital",
-          "credito": "Marcelo Rubén Bustamante / La Capital",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://redboing.com/wp-content/uploads/2026/12/Locales-vacios-calle-Rioja-5-1024x683-jpg.webp",
-          "fuente": "RedBoing",
-          "credito": "Farid Dumat Kelzi / RedBoing",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-emae-octubre-baja-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: nhattienle94 / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá qué sectores crecen y cuáles no",
-      "carrusel": [
-        {
-          "etiqueta": "En rojo",
-          "titular": "Comercio e industria, los más pesados",
-          "texto": "El comercio bajó **5,6%** y la industria **2,6%** frente a octubre de 2025. La pesca se desplomó **51,1%**. Contra septiembre, el nivel general no se movió."
-        },
-        {
-          "etiqueta": "En verde",
-          "titular": "Solo 4 de 15 sectores subieron",
-          "texto": "Crecieron minería (**11,5%**), hoteles y restaurantes (**8,4%**), energía y salud. En diez meses, la economía todavía acumula una suba de **0,7%**."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-identificaron-victima-zona-sur",
       "cat": "noticias",
       "volanta": "ZONA SUR",
@@ -2125,120 +2128,6 @@
       ]
     },
     {
-      "id": "2026-12-21-pirotecnia-aberturas",
-      "cat": "noticias",
-      "volanta": "ROSARIO",
-      "titulo": "Fachada de aberturas, fondo de pirotecnia: clausuran un local",
-      "resumen": "Inspectores municipales se hicieron pasar por clientes y descubrieron un depósito clandestino en zona oeste. Se llevaron más de 9.300 artefactos y el comercio quedó clausurado.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/informaciongeneral/vendian-pirotecnia-camuflada-en-una-fabrica-de-aberturas-de-zona-oeste-y-fueron-descubiertos-20261221-0052.html",
-      "fecha": "2026-12-21T14:45:00-03:00",
-      "tanda": "2026-12-21-1721",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿En tu barrio se siguen tirando bombas de estruendo en las fiestas?",
-        "datoLocal": "La venta, la tenencia y el uso de pirotecnia en la vía pública están prohibidos por ordenanza. El Municipio anunció más operativos en la calle antes de fin de año.",
-        "ideaNota": "Hablar con familias de chicos con autismo y con veterinarias del oeste sobre cómo se preparan para los ruidos de Nochebuena."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797875100355/sites/rosario3/img/2026/12/21/pirotecnia1.jpg_928314581.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-pirotecnia-aberturas-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: Till_Frers_Photography / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Mirá cómo los descubrieron",
-      "carrusel": [
-        {
-          "etiqueta": "El operativo",
-          "titular": "Una compra simulada destapó todo",
-          "texto": "Hubo **denuncias de vecinos** y avisos en redes. Mientras unos inspectores hacían de clientes, otros entraron por atrás. Secuestraron más de **9.300 artefactos** y **70 cajas** de fuegos."
-        },
-        {
-          "etiqueta": "Lo que sigue",
-          "titular": "Multa y destrucción de la mercadería",
-          "texto": "El responsable tendrá que ir al **tribunal de faltas** y todo lo incautado se destruirá. Todavía **no se identificó** al mayorista que abastecía el lugar, contó Diego Herrera, de Control."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-ferrari-deja-central",
-      "cat": "deporte",
-      "volanta": "CENTRAL",
-      "titulo": "Paulo Ferrari deja las inferiores de Central y apunta a River",
-      "resumen": "El Loncho dejará de coordinar la cantera canalla, que terminó el año al tope de la tabla general de AFA. Se sumaría al cuerpo técnico de Ponzio en River, aunque falta la confirmación.",
-      "fuente": "Rosario3",
-      "url": "https://www.rosario3.com/deportes/sorpresa-en-central-paulo-ferrari-deja-la-coordinacion-de-inferiores-y-suena-en-otro-club-20261221-0030.html",
-      "fecha": "2026-12-21T12:03:00-03:00",
-      "tanda": "2026-12-21-1721",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "Hincha de Central: ¿entendés la decisión de Ferrari o te duele?",
-        "datoLocal": "Ferrari es el quinto jugador con más presencias en la Primera canalla, y su salida cayó mal entre los dirigentes. Central deberá buscarle reemplazo en la cantera.",
-        "ideaNota": "Consultar en la puerta del Gigante a los hinchas y repasar qué juveniles subieron a Primera este año."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797865413276/sites/rosario3/img/2026/12/21/ferrari_version1797865412595.jpg_1194476301.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "protagonista"
-        },
-        {
-          "kind": "image",
-          "src": "https://www.rosario3.com/__export/1797864631410/sites/rosario3/img/2026/12/21/paulo_ferrari.jpg_674994428.jpg",
-          "fuente": "Rosario3",
-          "credito": "Rosario3",
-          "licencia": "medio",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
-          "fuente": "Wikimedia Commons",
-          "credito": "Pablo D. Flores / CC BY-SA 3.0",
-          "licencia": "libre",
-          "relacion": "archivo"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-ferrari-deja-central-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: derJani / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Enterate qué deja en Arroyito",
-      "carrusel": [
-        {
-          "etiqueta": "La salida",
-          "titular": "Un referente que se va",
-          "texto": "Coordinaba las **inferiores**, que cerraron el año **primeras** en la general de AFA. También fue ayudante de **Matías Lequi** y ocupó de forma transitoria la dirección deportiva."
-        },
-        {
-          "etiqueta": "El destino",
-          "titular": "River, con Ponzio como DT",
-          "texto": "Según varios medios, **Leonardo Ponzio** lo llamó para su cuerpo técnico de **2027**. El rol **no está confirmado** y tampoco trascendieron los motivos de la salida."
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-colecta-sangre",
       "cat": "ahora",
       "volanta": "ROSARIO",
@@ -2292,71 +2181,6 @@
           "etiqueta": "Requisitos",
           "titular": "DNI y más de 16 años",
           "texto": "Hay que tener **más de 16 años** y llevar el **DNI**. Antes de la extracción se hace una **entrevista** con un control de salud, explicó Andrea Acosta, del Cudaio."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-circunvalacion-venado-tuerto",
-      "cat": "noticias",
-      "volanta": "VENADO TUERTO",
-      "titulo": "Venado Tuerto estrena su Circunvalación: 12 km entre las rutas 8 y 33",
-      "resumen": "Pullaro, Enrico y el intendente Chiarella habilitaron la nueva avenida que rodea la ciudad para sacar a los camiones del casco urbano. La obra arrancó en enero de 2025 y se adjudicó por 15 mil millones de pesos.",
-      "fuente": "La Capital",
-      "url": "https://www.lacapital.com.ar/la-region/inauguraron-la-circunvalacion-venado-tuerto-como-es-la-nueva-traza-que-une-las-rutas-8-y-33-n10298787.html",
-      "fecha": "2026-12-21T14:16:00-03:00",
-      "tanda": "2026-12-21-1512",
-      "soloRedes": false,
-      "primicia": false,
-      "angulo": {
-        "pregunta": "¿Pasás seguido por Venado Tuerto? ¿Te va a ahorrar tiempo la nueva traza?",
-        "datoLocal": "Para quien viaja desde Rosario por la ruta 33 hacia el oeste o empalma con la ruta 8, el tránsito pesado ya no tiene que cruzar el ejido de Venado Tuerto.",
-        "ideaNota": "Hablar con camioneros y transportistas rosarinos que hacen la ruta 33 sobre cómo cambia el paso por Venado Tuerto."
-      },
-      "media": [
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/af889f69604604a5e0322033f056addb/adjuntos/203/imagenes/103/604/0103604983/1200x675/smart/venado-tuerto-circunvalacion-2.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/0c4e1fc57f4b423d304cfd25b5de3afd/adjuntos/203/imagenes/103/604/0103604986/642x0/smart/venado-tuerto-circunvalacion-11.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "https://media.lacapital.com.ar/p/8d778756dd1de7fbf448a9bc5298a1f5/adjuntos/203/imagenes/103/604/0103604987/642x0/smart/venado-tuerto-circunvalacion-1.jpeg",
-          "fuente": "La Capital",
-          "credito": "La Capital",
-          "licencia": "medio",
-          "relacion": "hecho"
-        },
-        {
-          "kind": "image",
-          "src": "data/media/2026-12-21/2026-12-21-circunvalacion-venado-tuerto-1.jpg",
-          "fuente": "Pixabay",
-          "credito": "Foto: StockSnap / Pixabay",
-          "licencia": "libre",
-          "relacion": "ilustrativa"
-        }
-      ],
-      "carruselBajada": "Conocé cómo es la nueva traza",
-      "carrusel": [
-        {
-          "etiqueta": "La obra",
-          "titular": "Un anillo de casi 12 km",
-          "texto": "La avenida conecta las rutas nacionales **8 y 33** usando las provinciales 4-S y 7-S. Tiene **dos carriles por mano**, cuatro rotondas y unas **530 luces LED**."
-        },
-        {
-          "etiqueta": "Para qué sirve",
-          "titular": "Menos camiones en el centro",
-          "texto": "La idea es sacar el **tránsito pesado** del casco urbano y mejorar el acceso al **Hospital Regional**. Suma una **ciclovía separada** de la calzada."
         }
       ]
     },
