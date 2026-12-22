@@ -1,7 +1,568 @@
 {
- "actualizado": "2026-12-22T19:20:33-03:00",
- "tanda": "2026-12-22-1920",
+ "actualizado": "2026-12-22T20:20:25-03:00",
+ "tanda": "2026-12-22-2020",
  "items": [
+  {
+   "id": "2026-12-22-los-monos-27-allanamientos",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "27 allanamientos contra Los Monos: dos detenidos y US$23.420",
+   "resumen": "La PDI entró este martes en casas de Las Flores y La Granada, en zona sur. También encontró casi 25 millones de pesos, cocaína, armas y 80 celulares.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/megaoperativo-contra-los-monos-detenidos-y-mas-de-400-gramos-de-cocaina-24-millones-de-pesos-y-23-mil-dolares-secuestrados-en-27-allanamientos-pid2575357",
+   "fecha": "2026-12-22T19:42:00-03:00",
+   "tanda": "2026-12-22-2020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Notás más operativos en tu barrio?",
+    "datoLocal": "Los procedimientos fueron en los barrios Las Flores y La Granada, en el sur de la ciudad.",
+    "ideaNota": "Recorrer Las Flores y La Granada y preguntar a los vecinos cómo vivieron el operativo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/images/whatsapp-image-2026-12-22-at-18-23-27-6b2afcab3bb47.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "PDI / Ministerio de Justicia y Seguridad de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/images/whatsapp-image-2026-12-22-at-18-23-23-6b2afcab3160b.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "PDI / Ministerio de Justicia y Seguridad de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-6.23.28-PM-e1797975511661.jpeg",
+     "fuente": "Conclusión",
+     "credito": "PDI / Ministerio de Justicia y Seguridad de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-los-monos-27-allanamientos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Horacio30 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá todo lo que secuestraron",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "Empezó de madrugada en zona sur",
+     "texto": "Fueron **27 allanamientos**. Quedaron detenidos un hombre de **25 años** y una mujer de **26**; a otras dos personas las demoraron. Investiga la fiscal **Laura Riccardo**."
+    },
+    {
+     "etiqueta": "Lo secuestrado",
+     "titular": "Plata, droga y armas",
+     "texto": "Contaron **$24.844.680** y **US$23.420**. Había **396 gramos** de cocaína, una 9 mm con la numeración adulterada, una .380, 57 cartuchos y una contadora de billetes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-milei-abrazo-palermo",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Milei frenó el auto para abrazar a Palermo y le cantó una de Boca",
+   "resumen": "Se lo cruzó este martes en Vicente López. El Presidente bajó, lo abrazó a los saltos y entonó el cántico que la hinchada le dedica al Titán. El video circula en redes.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/politica/la-euforica-reaccion-javier-milei-al-cruzarse-martin-palermo-plena-calle-vicente-lopez-n257833",
+   "fecha": "2026-12-22T19:23:00-03:00",
+   "tanda": "2026-12-22-2020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué ídolo del fútbol frenarías en la calle para abrazar?",
+    "datoLocal": "Fue dos días después de la fiesta de despedida de Carlos Tevez en la Bombonera, en la que también jugó Messi.",
+    "ideaNota": "Preguntar en la peatonal a qué ídolo de Central o Newell’s abrazarían así"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/943178b392766148d55136fa46ba91fb/adjuntos/326/imagenes/000/417/0000417580/milei-palermo.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.lanueva.com/122026/1797980314862.jpg",
+     "fuente": "La Nueva",
+     "credito": "TN / La Nueva",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/633137_landscape.jpg",
+     "fuente": "iProfesional",
+     "credito": "iProfesional",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-milei-abrazo-palermo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fue el cruce",
+   "carrusel": [
+    {
+     "etiqueta": "El cruce",
+     "titular": "Palermo salía de almorzar",
+     "texto": "Fue en **Libertador y Adolfo Alsina**. El exgoleador contó que se paró a saludar cuando vio pasar la **comitiva** y que Milei bajó a abrazarlo."
+    },
+    {
+     "etiqueta": "El vínculo",
+     "titular": "No es la primera vez que se ven",
+     "texto": "Milei ya lo había recibido en la **Casa Rosada** en diciembre de **2024**. Palermo hizo **236 goles** en 404 partidos con Boca."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-casona-orono-urquiza-edificio",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Oroño y Urquiza: harán un edificio detrás de la histórica casona",
+   "resumen": "El Concejo autorizó el convenio. La casa que fue de la familia Cullen se conserva y se restaura, y atrás se levanta una torre de hasta 40 metros.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/patrimonio-el-concejo-dio-el-ok-construir-un-edificio-detras-una-casona-bulevar-orono-n10298995.html",
+   "fecha": "2026-12-22T17:22:00-03:00",
+   "tanda": "2026-12-22-2020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gusta que convivan una casona histórica y una torre?",
+    "datoLocal": "Es en bulevar Oroño y Urquiza. El ingreso al edificio nuevo va a ser por Urquiza, y en la casona habrá comercios y oficinas.",
+    "ideaNota": "Ir a la esquina con un arquitecto y contar la historia de la casa y cómo cambiaría la cuadra"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/bb974f7bff0e0383509eec7e18f2ae17/adjuntos/203/imagenes/103/607/0103607512/1200x675/smart/casa-urquiza-y-orono.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/87a3379ce585e52857a36c534da7920a/adjuntos/203/imagenes/103/087/0103087252/1200x675/smart/whatsapp-image-2026-04-12-at-132108.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-casona-orono-urquiza-edificio-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 3844328 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se conserva y qué se construye",
+   "carrusel": [
+    {
+     "etiqueta": "El proyecto",
+     "titular": "Menos altura que la pedida",
+     "texto": "Tendrá planta baja y unos **14 pisos**, con tope de **40 metros**. La idea original llegaba a **48,45**. El plan entró al Concejo en abril y se discutió mucho en comisión."
+    },
+    {
+     "etiqueta": "La casona",
+     "titular": "De palacio familiar a casa vacía",
+     "texto": "La diseñó **José Gerbino** a principios del siglo pasado. Después fue clínica y **residencia para mayores**. Está deshabitada hace unos **tres años**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-gazzani-168-kilos-policias",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Gazzani suma otra causa: 168 kilos de marihuana y tres policías",
+   "resumen": "El acusado de liderar Los Menores fue indagado este martes por la Justicia federal. La investigación arrancó con un secuestro de droga de enero de 2024 en zona oeste.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/amplian-acusacion-matias-gazzani-exponen-sus-comienzos-y-mas-vinculos-policias-n10299057.html",
+   "fecha": "2026-12-22T18:36:00-03:00",
+   "tanda": "2026-12-22-2020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que esta causa va a llegar a fondo con los policías?",
+    "datoLocal": "La causa se centra en el barrio 7 de Septiembre. La droga apareció en una casa de Felipe Moré y Gutenberg.",
+    "ideaNota": "Armar una línea de tiempo en video con las causas abiertas contra Los Menores"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/cd5868bd49bf461a3534f4f1ad50fdd4/adjuntos/203/imagenes/103/607/0103607964/1200x675/smart/gazzanienaudiencia.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/matias-Gazzani-lider-los-menores-1024x683.jpeg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/647M3IIH6FGW5CRF23LLMOX7FM.jpg?auth=675f6e0738a6122204277c09deaab07049cb6e8ab8fda61ee98fcc6f82139343&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-gazzani-168-kilos-policias-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué acusan a los policías",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "Lo ubican como organizador",
+     "texto": "Los fiscales sostienen que manejó la venta de droga entre **noviembre de 2018** y el **28 de enero de 2024**. Tenía pedido de captura por esta causa desde **2025**."
+    },
+    {
+     "etiqueta": "Los policías",
+     "titular": "Balaceras para culpar a otros",
+     "texto": "Tres policías están imputados por encubrir al menos **seis balaceras** para incriminar a los **hermanos Tripi**. Uno ya **aceptó la acusación** en un juicio abreviado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-dalma-gianinna-tras-condenas",
+   "cat": "noticias",
+   "volanta": "MARADONA",
+   "titulo": "Dalma, tras las condenas: “Lo deja descansar en paz”",
+   "resumen": "Las hijas mayores de Diego hablaron después del veredicto. Dalma dijo que la historia no termina acá, porque hay responsables que no estuvieron en el juicio.",
+   "fuente": "MinutoUno",
+   "url": "https://www.minutouno.com/sociedad/el-alivio-dalma-y-gianinna-maradona-el-veredicto-tienen-la-pena-que-se-merecen-n6358730",
+   "fecha": "2026-12-22T15:57:00-03:00",
+   "tanda": "2026-12-22-2020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Sentís que se hizo justicia por Diego?",
+    "datoLocal": "Ninguno de los seis condenados va a prisión hasta que el fallo quede firme. Todavía falta el juicio a la enfermera Daiana Madrid.",
+    "ideaNota": "Buscar la opinión de los hinchas rosarinos que recuerdan el paso de Diego por Newell’s"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/6N6CBVWC6FE5BKTIFMWF46KCMY.jpg?auth=f01198538e84a0cb7485e577ca359a6488dd3974070e123582cab90a625260a2&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/KSHGDYSVQVAI5KSUPBP227F2T4.JPG?auth=c0d63a7ad79e6b7b5e23aad01c868af34d252c10ab46fc17f11d3bc8acffbd24&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Agustín Marcarian / Reuters",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/3d29002fb7e3b5a1b0117d5f0dd2c496/adjuntos/150/imagenes/043/849/0043849519/juzgado-dalma-y-gianinna-2.jpg",
+     "fuente": "MinutoUno",
+     "credito": "MinutoUno",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-dalma-gianinna-tras-condenas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JACLOU-DL / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo vivieron el veredicto",
+   "carrusel": [
+    {
+     "etiqueta": "Después del fallo",
+     "titular": "Paz, pero no felicidad",
+     "texto": "**Gianinna** contó que siente alivio, aunque la tristeza sigue. **Dalma** recordó **seis años** duros, en los que las acusaron de ir detrás de la plata de su papá."
+    },
+    {
+     "etiqueta": "En la sala",
+     "titular": "Abrazos entre los hermanos",
+     "texto": "Hubo más de **100 personas**. Los hijos se abrazaron al oír las condenas; **Jana** siguió la lectura aparte, con sus abogados. **Luque** recibió la pena más alta: **10 años**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-colon-primera-nacional-fixture",
+   "cat": "deporte",
+   "volanta": "COLÓN",
+   "titulo": "Colón ya tiene fixture: arranca en Salta y va por el ascenso",
+   "resumen": "El Sabalero jugará la Zona B de la Primera Nacional 2027. Debuta de visitante contra Gimnasia y Tiro el fin de semana del 6 de febrero.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/colon-ya-conoce-sus-rivales-y-contra-quien-debutara-la-primera-nacional-2027-n681027",
+   "fecha": "2026-12-22T17:13:00-03:00",
+   "tanda": "2026-12-22-2020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Colón sube en 2027 o se le complica de nuevo?",
+    "datoLocal": "Tiene dos rivales de la región: Atlético de Rafaela en su zona y Patronato de Paraná en el interzonal.",
+    "ideaNota": "Hablar con la peña de Colón en Rosario sobre cómo viven otro año en el ascenso"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/a47670821719cd2d1f073cfdde1afa60/adjuntos/268/imagenes/003/977/0003977471/1200x675/smart/colon-salida-equipo-vs-midland.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/05a1fe5b7f3e00e325af0bf231352927/adjuntos/268/imagenes/003/981/0003981801/1200x0/smart/colon-final-vuelta-vs-deportivo-madryn.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/844f89280fc1b565f147af79f5c05653/adjuntos/204/imagenes/103/502/0103502348/colon-festejo.jpg",
+     "fuente": "Uno Santa Fe",
+     "credito": "Uno Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-colon-primera-nacional-fixture-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los rivales y cómo se asciende",
+   "carrusel": [
+    {
+     "etiqueta": "El arranque",
+     "titular": "Los primeros cruces",
+     "texto": "Después de **Salta** recibe a **Chacarita**. Siguen Estudiantes de Buenos Aires, Estudiantes de Río Cuarto y Cipolletti. En la **séptima** se mide con **Patronato**."
+    },
+    {
+     "etiqueta": "El formato",
+     "titular": "Dos ascensos y cuatro descensos",
+     "texto": "Son **36 equipos** en dos zonas. Los ganadores juegan una **final en cancha neutral** y el otro ascenso sale del **Reducido**. Bajan los dos últimos de cada grupo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-economia-127-cargos",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Economía elimina 127 cargos jerárquicos y achica seis secretarías",
+   "resumen": "El cambio salió por decreto este martes. El Gobierno calcula un ahorro de más de $5.000 millones al año. No significa que haya 127 despidos.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/politica-y-economia/el-gobierno-redujo-en-127-los-cargos-ejecutivos-del-ministerio-de-economia_624076",
+   "fecha": "2026-12-22T17:53:00-03:00",
+   "tanda": "2026-12-22-2020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué área del Estado achicarías y cuál reforzarías?",
+    "datoLocal": "Entre lo que se elimina hay áreas que seguían los precios y promovían el consumo interno. También se reordena Agricultura, clave para la región.",
+    "ideaNota": "Consultar a comerciantes y productores de la región qué trámites hacen con esas áreas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/de5294f5-59a4-4c14-9c6a-a3484283d40d.jpg?width=1200&height=900",
+     "fuente": "Cadena 3",
+     "credito": "Elsapucai / Wikimedia Commons / Dominio público",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/sturzenegger-y-XRYBXDNGZBATDMJMXXZRLXF6FY.jpg?auth=4f590ddf8ab8714751a4bff6d0639fea98dbd95a63fa07181e5292861648282b&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/66ODXU23N5F3TMDX2OAOBHB2RY.jpg?auth=4cb7e56c8674cf5891e428b25abc4b8e6a9de04e0be5415aa2a8e9bdc7ce7994&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-economia-127-cargos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Maximilianovich / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué áreas se achican más",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Dónde pega el recorte",
+     "texto": "**Industria, Comercio y Pyme** baja de **80 a 44** áreas y **Agricultura**, de **62 a 33**. Obras Públicas queda en 21, Energía en 19, Minería en 7 y Política Económica en 2."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Falta la segunda etapa",
+     "texto": "El decreto **1515/2026** lleva las firmas de **Milei y Caputo**. Los niveles más bajos siguen igual hasta que termine la **reestructuración**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-reforma-laboral-cautelar-cuotas",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Reforma laboral: frenan el pago en cuotas de los juicios",
+   "resumen": "Un juez federal suspendió dos artículos por 90 días o hasta que haya sentencia. Lo pidió el Colegio de Abogados bonaerense y alcanza a unos 30 colegios del interior.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/22/la-reforma-laboral-sumo-otro-reves-judicial-dos-articulos-fueron-suspendidos-a-pedido-de-un-colegio-publico-de-abogados/",
+   "fecha": "2026-12-22T13:58:00-03:00",
+   "tanda": "2026-12-22-2020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Una indemnización se puede pagar en cuotas?",
+    "datoLocal": "La nota no detalla si el Colegio de Abogados de Rosario está entre los alcanzados. Mientras dure la medida, rigen las reglas anteriores.",
+    "ideaNota": "Preguntar en el Colegio de Abogados de Rosario si la medida corre para los juicios de acá"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/MKODQ7WKEBEGTEFLBBQ7RCDCMY.jpg?auth=e0595f9c65e937d402f85aa6dc6d035620fecb8b10783e29624a44d53ef85a0b&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/6DBYF5NEYVAZTA367IV4DMUMH4.jpg?auth=1b35ca6f7529aa8ddb712425516225bf46a3cbdb8d2d6e4a41526462bac6e7a8&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Jaime Olivos / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-reforma-laboral-cautelar-cuotas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: QuinceCreative / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué queda sin efecto",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se frena",
+     "titular": "Cuotas y costas para abogados",
+     "texto": "La ley dejaba pagar condenas laborales en hasta **6 cuotas** a las grandes empresas y **12** a las mipymes. También podía cargarle **costas** al abogado que reclamara de más."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "No es una decisión definitiva",
+     "texto": "El juez **Martín Cormick** no declaró inconstitucionales los **artículos 10 y 56**. Eso se resuelve en el **amparo colectivo** que sigue abierto."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-condena-16-anos-intento-femicidio",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "16 años de prisión por intentar matar a una mujer en Rosario",
+   "resumen": "El condenado tiene 22 años. La atacó en noviembre de 2023 porque ella no quiso tener relaciones. También lo hallaron culpable de un robo violento a un almacenero.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/intento-matar-a-una-mujer-y-protagonizo-violento-asalto-a-un-super-recibio-16-anos-de-prision_624055",
+   "fecha": "2026-12-22T16:15:00-03:00",
+   "tanda": "2026-12-22-2020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece justa la pena de 16 años?",
+    "datoLocal": "Los hechos fueron en Valle Hermoso al 1500 y Arribeños al 1200. El juicio se hizo en el Centro de Justicia Penal.",
+    "ideaNota": "Mostrar cómo funciona la red de ayuda a víctimas de violencia de género en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/dcd1d5b8-6936-4145-929f-b685ee739065.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/315514c94dbe96c170677eb4d378a0eb/adjuntos/203/imagenes/103/553/0103553440/2026-11-25-centro-justicia-penal-by_vbenedetto-82379642.jpg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-condena-16-anos-intento-femicidio-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: WilliamCho / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué probó el juicio",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "Los gritos alertaron a otra persona",
+     "texto": "La golpeó y la hirió con una **cuchilla**. Alguien oyó el pedido de auxilio e **intervino**. Lo detuvieron dos días después en **Cañada de Gómez**."
+    },
+    {
+     "etiqueta": "La condena",
+     "titular": "Fallaron tres jueces",
+     "texto": "Fue por **tentativa de homicidio calificado**, hurto y robo con lesiones graves. En el almacén se llevó unos **$123.000** tras golpear al comerciante."
+    }
+   ]
+  },
   {
    "id": "2026-12-22-fito-anfiteatro-reprogramado",
    "cat": "ahora",
@@ -523,258 +1084,6 @@
    ]
   },
   {
-   "id": "2026-12-22-murio-galazzi-belgrano",
-   "cat": "noticias",
-   "volanta": "MALVINAS",
-   "titulo": "Murió Galazzi, el marino que ordenó evacuar el Belgrano",
-   "resumen": "Pedro Luis Galazzi tenía 88 años y era el segundo comandante del crucero hundido en 1982. Con un megáfono y sin electricidad a bordo, dirigió el abandono del barco.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/murio-pedro-luis-galazzi-el-capitan-que-condujo-la-evacuacion-del-crucero-general-belgrano_624065",
-   "fecha": "2026-12-22T17:10:00-03:00",
-   "tanda": "2026-12-22-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a algún veterano de Malvinas? Contanos su historia",
-    "datoLocal": "El ataque al Belgrano fue el 2 de mayo de 1982 y murieron 323 argentinos, de los 1.093 que iban a bordo.",
-    "ideaNota": "Entrevistar a excombatientes rosarinos que hayan estado en el Belgrano"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/87daf89c-3e91-4571-b5b9-61df21e7294f.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/MQBTPQ2Y2VG3HNA23IBAPD7XT4.jpg?auth=d86e308cc26ea3723d66eb9c71373b607c572f930a68c03ad580a376dbb5abdc&smart=true&width=1200&height=570&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/XSQOWWVDXBD5LG67BEVY54JSEQ.jpeg?auth=dd456d7dedfd49b413f16ab3557734ab7263a7ff882ea030ff83a0d81dc93000&smart=true&width=1200&height=675&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Argentina.gob.ar",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/BKCE75GGKJDUTLAUG2UVPLWIKA.jpg?auth=ac093dd58c22defd10c8fc2d10a43669829d2327641e2b8161d183b8a483d2d4&smart=true&width=1200&height=800&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Concejo Deliberante de Vicente López",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    }
-   ],
-   "carruselBajada": "Conocé la historia de aquel día",
-   "carrusel": [
-    {
-     "etiqueta": "2 de mayo de 1982",
-     "titular": "La orden fue a viva voz",
-     "texto": "Dos **torpedos** británicos alcanzaron el crucero y se cortó la luz. Galazzi salió de su camarote, tomó un **megáfono** y mandó a todos a las **balsas**."
-    },
-    {
-     "etiqueta": "Después",
-     "titular": "Cuatro décadas junto a los suyos",
-     "texto": "Acompañó más de **40 años** a excombatientes y familias de los caídos. En **2024** lo distinguieron en **Vicente López**, y siguió yendo a actos hasta mayo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-pergamino-emergencia",
-   "cat": "alerta",
-   "volanta": "LA REGIÓN",
-   "titulo": "Pergamino, en emergencia: 117 mm y árboles sobre autos",
-   "resumen": "El temporal del lunes a la tarde dejó casas y vehículos dañados, cortes de luz y problemas con el agua. El municipio puso cuadrillas a despejar las calles.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/temporal-en-pergamino-cayeron-mas-de-100-milimetros-de-lluvia-hubo-destrozos-y-trabajan-para-recuperar-la-ciudad-20261222-0059.html",
-   "fecha": "2026-12-22T17:49:00-03:00",
-   "tanda": "2026-12-22-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia en Pergamino? ¿Cómo la pasaron?",
-    "datoLocal": "Pergamino está cerca del límite con Santa Fe, y en Rosario la alerta por tormentas sigue hasta el jueves.",
-    "ideaNota": "Viajar a Pergamino o hablar con rosarinos que tienen familia allá para contar cómo sigue la ciudad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.laopinionline.ar/tenants/cmoskd0fb0000x6gpoo4p2tue/2026/12/la-tormenta-dejo-mas-de-117-milimetros-de-lluvia-y-provoco-i-e754516b.jpg",
-     "fuente": "La Opinión de Pergamino",
-     "credito": "La Opinión",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797972563928/sites/rosario3/img/2026/12/22/pergamino.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.laopinionline.ar/tenants/cmoskd0fb0000x6gpoo4p2tue/2026/12/plaza-merced-tormenta-005-1d2f9418_large.webp",
-     "fuente": "La Opinión de Pergamino",
-     "credito": "La Opinión",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-pergamino-emergencia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: maraisea / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los daños que dejó la tormenta",
-   "carrusel": [
-    {
-     "etiqueta": "Los daños",
-     "titular": "Un árbol aplastó un auto",
-     "texto": "Pasó en **avenida Rocha y Dorrego**. También cayeron postes y carteles, y se rompió una **antena** de la Cooperativa Eléctrica. Las notas no hablan de **heridos**."
-    },
-    {
-     "etiqueta": "La zona",
-     "titular": "También golpeó cerca",
-     "texto": "En **Rojas** y **Arroyo Dulce** hubo más de **100 milímetros** y granizo. En Pergamino la tormenta empezó poco después de las **18** del lunes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-granizo-campos-24000",
-   "cat": "noticias",
-   "volanta": "EL CAMPO",
-   "titulo": "El granizo ya golpeó hasta 24.000 hectáreas: Las Rosas, afectada",
-   "resumen": "Es el primer cálculo de Agricultores Federados Argentinos tras la tormenta del lunes, entre el sur santafesino y el norte bonaerense. Hay soja, maíz y trigo con daños.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/relevamiento-el-temporal-con-granizo-ya-dejo-hasta-24000-hectareas-afectadas-en-la-principal-zona-nid22122026/",
-   "fecha": "2026-12-22T18:31:00-03:00",
-   "tanda": "2026-12-22-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cayó granizo en tu pueblo? Mandanos tu foto",
-    "datoLocal": "Al sur de Las Rosas se estiman 4.000 hectáreas afectadas. En Rosario casi no llovió.",
-    "ideaNota": "Recorrer campos de Las Rosas y Cañada de Gómez con productores que perdieron lotes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/un-maiz-en-el-suelo-en-un-campo-en-TGPQHLNQL5BG7LIZAMF4F55F54.jpeg?auth=d6cfb968e2687af70ee2542bffc16cf7ae2881e2ff5870f6a342512fbbe3ce41&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/un-maiz-afectado-por-el-VHVZHGCCSNAAZAJABQGVEI4A6M.jpeg?auth=5e20e2e9752a4ac1953400a838fc2bd9ecd218d3ed5efb61aababd7467095cf4&width=420&height=315&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/el-campo-de-luis-ortiz-DKIRY5LI5VBMJNSZLCF6M2IIMM.jpeg?auth=96ad0467fd0be06bf401f5500ae8db4ee36e7f5125141aa2543211a608d5a7f8&width=420&height=315&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-granizo-campos-24000-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ClickerHappy / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué zonas perdieron más",
-   "carrusel": [
-    {
-     "etiqueta": "El cálculo",
-     "titular": "Todavía es preliminar",
-     "texto": "Son entre **19.000 y 24.000** hectáreas. En algunos lotes de **soja** la pérdida es total y en ciertos casos habrá que volver a **sembrar**."
-    },
-    {
-     "etiqueta": "Llueve sobre mojado",
-     "titular": "Venían de otra tormenta",
-     "texto": "La del **17 y 18** había dejado más de **30.000 hectáreas** dañadas, sobre todo entre **Cañada de Gómez**, Bustinza, Correa y Villa Eloísa."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-confianza-consumidor-diciembre",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "Sube la confianza para comprar, pero no en el interior",
-   "resumen": "El índice de la Universidad Di Tella mejoró 4,79% en diciembre por el empuje de Buenos Aires. En el interior, que incluye a Rosario, bajó 1,93%.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/economia/la-confianza-del-consumidor-crecio-un-479-diciembre-n10298983.html",
-   "fecha": "2026-12-22T13:03:00-03:00",
-   "tanda": "2026-12-22-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vas a gastar más o menos que el año pasado en estas Fiestas?",
-    "datoLocal": "La encuesta incluye a Rosario dentro del interior. Aun con la baja, el interior tiene el nivel más alto del país: 46,60 puntos.",
-    "ideaNota": "Recorrer comercios del centro y preguntar cómo vienen las ventas navideñas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797956506897/sites/rosario3/img/2026/11/17/inflacixn.jpg_1768679257.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c8c58d43e0af12b6f622b632892d406c/adjuntos/203/imagenes/103/574/0103574707/1200x675/smart/milei-rosario.jpeg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-confianza-consumidor-diciembre-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ElasticComputeFarm / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes mejoraron y quiénes no",
-   "carrusel": [
-    {
-     "etiqueta": "La brecha",
-     "titular": "Depende del bolsillo",
-     "texto": "En hogares de ingresos altos subió **10,46%**. En los de ingresos bajos cayó **2,62%**. El promedio del país quedó en **42,95 puntos**."
-    },
-    {
-     "etiqueta": "La película",
-     "titular": "Mejor que en 2024, peor que en 2025",
-     "texto": "Está **20,66%** arriba del piso de enero de 2024, pero **5,70%** abajo de diciembre del año pasado. Se encuestó a **1.000 personas**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-tercer-mono-titi",
    "cat": "viral",
    "volanta": "ROSARIO",
@@ -840,71 +1149,6 @@
    ]
   },
   {
-   "id": "2026-12-22-insfran-corte-novena",
-   "cat": "ahora",
-   "volanta": "PAÍS",
-   "titulo": "La Corte le cerró a Insfrán la puerta a un noveno mandato",
-   "resumen": "El gobernador de Formosa no podrá ser candidato en 2027. El máximo tribunal anuló la cláusula que contaba su período actual como si fuera el primero.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/la-corte-suprema-sentencio-que-gildo-insfran-no-podra-presentarse-como-candidato-a-gobernador-de-formosa-por-novena-vez-consecutiva-20261222-0046.html",
-   "fecha": "2026-12-22T14:21:00-03:00",
-   "tanda": "2026-12-22-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tiene que haber un límite a las reelecciones?",
-    "datoLocal": "El fallo lleva la firma del santafesino Horacio Rosatti, junto con Carlos Rosenkrantz y Ricardo Lorenzetti.",
-    "ideaNota": "Consultar a un constitucionalista de la UNR cómo son los límites a la reelección en Santa Fe"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797964383584/sites/rosario3/img/2026/12/22/gildo_insfrxn.png_957223930.png",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/010a6f79-44c9-4700-81a4-6fcc41165cf5.jpg?width=1200&height=799",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/54d1ac15e3935d645f44be2e470e879a/adjuntos/203/imagenes/029/628/0029628303/1200x675/smart/formosa-gildo-insfran-g20201114-1077007jpg.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-insfran-corte-novena-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dice el fallo",
-   "carrusel": [
-    {
-     "etiqueta": "El fallo",
-     "titular": "Cayó la cláusula que lo habilitaba",
-     "texto": "Estaba en la Constitución formoseña reformada en **2025**. La Corte la declaró **inconstitucional**. También frena al vice, **Eber Solís**."
-    },
-    {
-     "etiqueta": "El recorrido",
-     "titular": "Gobierna Formosa desde 1995",
-     "texto": "Va por su **octavo mandato** seguido. En **diciembre de 2024** la Corte ya había rechazado la reelección indefinida en esa provincia."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-messi-river-inter-miami-entradas",
    "cat": "deporte",
    "volanta": "MESSI",
@@ -966,71 +1210,6 @@
      "etiqueta": "La venta",
      "titular": "Por ahora, solo abonados",
      "texto": "La preventa va por **RiverID** hasta el domingo **27 a las 20**. River anticipó más etapas para socios, sin confirmar la venta **al público general**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-cabotaje-ley-barcos-extranjeros",
-   "cat": "ahora",
-   "volanta": "CONGRESO",
-   "titulo": "Es ley: barcos extranjeros podrán llevar carga entre puertos del país",
-   "resumen": "Diputados aprobó la reforma del cabotaje con 137 votos a favor y 102 en contra. Hasta ahora ese transporte estaba reservado, en general, a buques de bandera argentina.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/",
-   "fecha": "2026-12-22T18:01:00-03:00",
-   "tanda": "2026-12-22-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Va a abaratar los fletes o a costar empleos?",
-    "datoLocal": "Barcazas que bajan vacías de Paraguay podrían traer cargas a los puertos de Rosario, según Bichos de Campo. Los gremios del río temen perder trabajo.",
-    "ideaNota": "Hablar con trabajadores del puerto y con la Bolsa de Comercio sobre qué cambia en el Paraná"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://bichosdecampo.com/wp-content/uploads/2025/10/puerto-de-barcazas-granos-Cooperativa-de-La-Paz-Rio-parana-bichos-de-campo-9-scaled.jpeg",
-     "fuente": "Bichos de Campo",
-     "credito": "Bichos de Campo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://lavozderosario.com/wp-content/uploads/2026/12/maritimos-compressed.jpg",
-     "fuente": "La Voz de Rosario",
-     "credito": "La Voz de Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/2FMKMDEKGZHS7L3BJSLCDOZH4Q.jpg?auth=ddd72edc7e2d1e30639d2bf532e86e9187bb2ffe48739a1db817f6edd3cca587&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-cabotaje-ley-barcos-extranjeros-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Bergadder / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué cambia en el Paraná",
-   "carrusel": [
-    {
-     "etiqueta": "Qué cambia",
-     "titular": "Se abre el transporte por agua",
-     "texto": "En los buques extranjeros regirán las **leyes laborales de su bandera**. Quedan afuera la **pesca**, el practicaje y el **remolque de maniobra**."
-    },
-    {
-     "etiqueta": "Las posturas",
-     "titular": "Menos costo o menos empleo",
-     "texto": "El Gobierno dice que **bajará el costo** de mover carga. Los gremios marítimos advierten por una **competencia desigual** para la flota y el **empleo** argentinos."
     }
    ]
   },
@@ -1210,120 +1389,6 @@
      "etiqueta": "Cómo ayudar",
      "titular": "Acercate despacio y con calma",
      "texto": "Si ves a alguien en crisis, ponete **a su altura** y tratá de comunicarte. En Rosario hay un proyecto para declararla **libre de pirotecnia**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-general-lagos-hallazgo-cuerpo",
-   "cat": "noticias",
-   "volanta": "REGIÓN",
-   "titulo": "General Lagos: hallaron muerto a un hombre en un descampado",
-   "resumen": "Una cuadrilla que cortaba el pasto encontró el cuerpo este martes en barrio La Rosetta. La primera hipótesis es una muerte natural, pero todavía no está confirmada.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/encontraron-muerto-a-un-hombre-en-una-zona-rural-de-general-lagos_623974",
-   "fecha": "2026-12-22T13:11:00-03:00",
-   "tanda": "2026-12-22-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sos de General Lagos? ¿Cómo está la zona?",
-    "datoLocal": "Fue en Urquiza y Los Robles, en unos lotes al final de una calle principal, cerca del río.",
-    "ideaNota": "Ir a La Rosetta y hablar con los vecinos sobre el estado de los terrenos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/1f8579c8-c25a-4721-9154-153371e14379.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797953848132/sites/rosario3/img/2026/12/22/imagen11881.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Notilagos.com / Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/gral-lagos.png",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-general-lagos-hallazgo-cuerpo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe hasta ahora",
-   "carrusel": [
-    {
-     "etiqueta": "El hallazgo",
-     "titular": "Tendría unos 50 años",
-     "texto": "Según Cadena 3, el cuerpo **no tenía golpes ni heridas** a la vista. Estaba en **descomposición**. La identidad **no se informó** oficialmente."
-    },
-    {
-     "etiqueta": "Qué se investiga",
-     "titular": "Si murió ahí o lo trasladaron",
-     "texto": "Trabajan la **PDI** y el fiscal **Ferlazzo**. Falta establecer la **causa de la muerte** y cuánto tiempo llevaba en el lugar."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-vecino-pileta-limones",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Descubrió por las cámaras al vecino en su pileta y estalló el chat",
-   "resumen": "Estaba de vacaciones, abrió las cámaras de su casa y lo vio dándose un chapuzón. El reclamo por WhatsApp se hizo viral por la excusa: los limones. No se sabe dónde pasó ni si fue armado.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/se-fue-de-vacaciones-reviso-las-camaras-y-descubrio-a-su-vecino-en-la-pileta-cuando-vuelvo-te-cago-a-trompadas-20261222-0043.html",
-   "fecha": "2026-12-22T15:01:59-03:00",
-   "tanda": "2026-12-22-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo perdonás o le cortás el saludo?",
-    "datoLocal": "No se conoce la ciudad. En las redes hubo quienes se rieron y quienes se pusieron del lado del dueño.",
-    "ideaNota": "Salir a preguntar cuál fue la peor pelea con un vecino en los barrios de Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797962519583/sites/rosario3/img/2026/12/22/pileta.png_957223930.png",
-     "fuente": "Rosario3",
-     "credito": "Captura de redes / Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-vecino-pileta-limones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá la excusa que puso el vecino",
-   "carrusel": [
-    {
-     "etiqueta": "La excusa",
-     "titular": "“Cuando vos me sacás limones…”",
-     "texto": "El vecino **no pidió disculpas**: le recordó que él **no se queja** cuando el otro le saca **limones**, y dijo que fue apenas un chapuzón."
-    },
-    {
-     "etiqueta": "En redes",
-     "titular": "Más de 240 mil me gusta",
-     "texto": "Lo compartió en Instagram **El Mensajero de la Costa** y juntó unos **11 mil comentarios**, con opiniones **divididas**."
     }
    ]
   },
@@ -1924,71 +1989,6 @@
      "etiqueta": "El ciclo",
      "titular": "Antes llegan los Kuryaki",
      "texto": "Las Noches del Lunario abren el **13 de febrero** con **Illya Kuryaki and The Valderramas** en el Anfiteatro Municipal."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-alerta-naranja-martes-tarde",
-   "cat": "alerta",
-   "volanta": "ALERTA",
-   "titulo": "Rosario pasa a alerta naranja por tormentas para esta tarde",
-   "resumen": "El Servicio Meteorológico subió el nivel a las 10.55, según informó la Municipalidad. Podría haber granizo y ráfagas de más de 100 km/h.",
-   "fuente": "Municipalidad de Rosario",
-   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/760581/title/El-SMN-elev%C3%B3-a-nivel-naranja-el-alerta-por-tormentas-para-la-tarde-de-este-martes",
-   "fecha": "2026-12-22T10:55:00-03:00",
-   "tanda": "2026-12-22-1419",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
-    "datoLocal": "Alcanza a los departamentos Rosario, San Lorenzo, Iriondo y Constitución. Emergencias: 103. Reclamos: MuniBot, 341-5440147.",
-    "ideaNota": "Salir a registrar la llegada de la tormenta desde la costanera y consultar a Protección Civil por los reclamos."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1hm703npb1o6188e1jhnqholv612.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/lluvia-6b298d62ceb0f.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/rayos-tormentas-2.jpg",
-     "fuente": "Conclusión",
-     "credito": "Darío Soldani / Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-alerta-naranja-martes-tarde-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Schäferle2 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué se espera y cómo cuidarte",
-   "carrusel": [
-    {
-     "etiqueta": "Esta tarde",
-     "titular": "Hasta 180 mm de lluvia",
-     "texto": "El cálculo oficial va de **70 a 180 mm**, con marcas mayores en algunos puntos. Puede sumar **ráfagas de más de 100 km/h**, granizo y muchos rayos."
-    },
-    {
-     "etiqueta": "A la noche",
-     "titular": "Baja a amarillo hasta el miércoles",
-     "texto": "Desde la noche y hasta la mañana del **miércoles 23** se prevén de **40 a 70 mm**. Evitá salir si no hace falta y no toques columnas ni cables. Emergencias: **103**."
     }
    ]
   },
