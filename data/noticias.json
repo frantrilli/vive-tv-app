@@ -1,7 +1,592 @@
 {
- "actualizado": "2026-12-23T00:17:00-03:00",
- "tanda": "2026-12-23-0017",
+ "actualizado": "2026-12-23T06:19:00-03:00",
+ "tanda": "2026-12-23-0619",
  "items": [
+  {
+   "id": "2026-12-23-clima-nochebuena-alerta",
+   "cat": "alerta",
+   "volanta": "CLIMA",
+   "titulo": "Alerta en Rosario hoy y mañana: así vendría la Nochebuena",
+   "resumen": "Este miércoles sigue la alerta amarilla, con ráfagas que pueden llegar a 90 km/h. El jueves 24 hay otro aviso, para la madrugada y la mañana.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-alerta-amarillo-el-miercoles-y-tambien-el-jueves-n10299100.html",
+   "fecha": "2026-12-23T00:01:00-03:00",
+   "tanda": "2026-12-23-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cenás adentro o te la jugás con el patio?",
+    "datoLocal": "Para el jueves a la tarde y a la noche la chance de tormentas aisladas baja a un 40%, con 30 grados de máxima.",
+    "ideaNota": "Preguntar en la calle quién ya tiene plan B para la mesa de Nochebuena si llueve"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/dba46aff0bf380056532ba691ddddc2f/adjuntos/203/imagenes/103/608/0103608473/2026-12-22-clima-hrio-78890402.jpg",
+     "fuente": "La Capital",
+     "credito": "Héctor Rio / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2024/01/DSC_3448-1024x684.jpg",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-clima-nochebuena-alerta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Felix-Mittermeier / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá el pronóstico hasta el domingo",
+   "carrusel": [
+    {
+     "etiqueta": "Miércoles",
+     "titular": "Puede volver a la noche",
+     "texto": "Se esperan entre **22 y 31 grados**. La alerta es para la mañana, pero a la noche la probabilidad de tormentas llega al **70%**."
+    },
+    {
+     "etiqueta": "Las fiestas",
+     "titular": "Navidad inestable, finde mejor",
+     "texto": "**Jueves 24:** hasta 40% de chances de tormenta a la noche. **Viernes 25:** chaparrones y 30 grados. **Sábado y domingo:** parcialmente nublado, sin lluvias anunciadas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-boca-hinchas-sancion-rosario",
+   "cat": "deporte",
+   "volanta": "ROSARIO",
+   "titulo": "Dos años sin cancha para siete hinchas de Boca detenidos en Rosario",
+   "resumen": "Iban en micro a la final de la Copa Argentina y el chofer denunció que lo amenazaron. El Ministerio de Seguridad nacional les prohibió entrar a eventos deportivos.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/23/sancionaron-a-siete-hinchas-de-boca-juniors-por-amenazar-a-un-chofer-de-un-micro-en-la-final-de-la-copa-argentina/",
+   "fecha": "2026-12-23T03:27:00-03:00",
+   "tanda": "2026-12-23-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece bien la sanción o tendría que ser más dura?",
+    "datoLocal": "Todo pasó acá: subieron en la Terminal Mariano Moreno y el chofer frenó en Santa Fe y bulevar Avellaneda.",
+    "ideaNota": "Hablar con choferes de larga distancia en la Terminal sobre los viajes con hinchadas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://diariopanorama.com/fotos/notas/2026/12/02/hinchas-boca-detenidos-574920-163607.jpg",
+     "fuente": "Diario Panorama",
+     "credito": "Diario Panorama",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/M4P53UQ4NRAVLBKZOHV5KZAM5E.jpg?auth=56a3c25ca47fa7b7515e4e3baaa0835928592da1fa68ec40b814c75b8789fd7f&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/KRBD6VBCHRH7XAF2YOA33LU464.jpg?auth=c5b4880cb4b3e04b11f879c428009b66c7e0e6a419437e3410a65c6aa9db201a&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-boca-hinchas-sancion-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué pasó arriba del micro",
+   "carrusel": [
+    {
+     "etiqueta": "El viaje",
+     "titular": "De la Terminal a la comisaría",
+     "texto": "Fue el **1 de diciembre**, cerca de las 22:45. Hubo disturbios, la policía les sacó **bebidas alcohólicas** y, más adelante, el chofer denunció las amenazas."
+    },
+    {
+     "etiqueta": "La sanción",
+     "titular": "Es administrativa, no una condena",
+     "texto": "Rige por **24 meses** en todo el país y la firmó la ministra **Alejandra Monteoliva**. Los detenidos habían sido **ocho**, pero uno no figura en la medida."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-cortes-luz-amba",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Buenos Aires: más de 40.000 usuarios sin luz a un día de Nochebuena",
+   "resumen": "Los cortes volvieron en la noche del martes en la zona de Edesur, después de otro día de mucho calor. La empresa no explicó las causas.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/23/antes-de-nochebuena-ascendio-a-40-mil-el-numero-de-usuarios-sin-luz-en-el-amba-tras-otra-jornada-de-calor-agobiante/",
+   "fecha": "2026-12-23T02:30:00-03:00",
+   "tanda": "2026-12-23-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tuviste cortes de luz esta semana? Contanos en qué barrio",
+    "datoLocal": "Los datos son de Capital y el conurbano. Si viajás a pasar las fiestas allá, Liniers y Mataderos eran los barrios más complicados.",
+    "ideaNota": "Relevar qué barrios de Rosario siguen con cortes o baja tensión antes de Nochebuena"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/35059f5bffdf-corte-de-luz-2170227.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/EFHXIUQW2FBIJM23FFNUB3JUVY.png?auth=b3b8e0281b641dc29cee533bb14323912e2cfd8a9a7afa6e884391fa2a33c59f&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/493b427db96a-temporal-en-el-amba-15042026-2220786.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-cortes-luz-amba-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Myriams-Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuáles son los barrios afectados",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Liniers, el más golpeado",
+     "texto": "Cerca de las 2:30 había **42.118 usuarios** sin servicio. En un relevamiento previo, Liniers sumaba **16.896**, Mataderos **5.084** y Almagro **3.902**."
+    },
+    {
+     "etiqueta": "El motivo",
+     "titular": "Fallas y también obras",
+     "texto": "La mayoría eran problemas de **media tensión**. Otros **9.858** casos figuraban como cortes programados. No hay datos oficiales que los vinculen con la tormenta."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-insfran-responde-corte",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Insfrán le contestó a la Corte: “Peligroso precedente”",
+   "resumen": "El gobernador de Formosa criticó el fallo que le impide ir por otro mandato en 2027. Dice que los argumentos son políticos.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/politica/insfran-cuestiono-a-la-corte-discutibles-argumentos-politicos-y-peligroso-precedente-para-el-federalismo-a4VmC6e7N7Eh",
+   "fecha": "2026-12-23T01:29:00-03:00",
+   "tanda": "2026-12-23-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tiene que haber un límite de mandatos para los gobernadores?",
+    "datoLocal": "La Corte anuló la cláusula transitoria de la Constitución formoseña que le permitía volver a presentarse. Ya acumula ocho mandatos.",
+    "ideaNota": "Explicar con un constitucionalista rosarino qué límites de reelección hay en Santa Fe"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/0f405c65678a-14-10-2026-gildo-insfran-gobernador-de-formosa-2348450.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://guauformosa-s3.cdn.net.ar/s3i233/2026/12/guauformosa/images/02/91/43/2914354_a2179561d7d31f7a7c5f32ad8941307f3df416f5b8103355883cfd1517442cda/lg.webp",
+     "fuente": "Guau Formosa",
+     "credito": "Guau Formosa",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/f7c7fecc2b92-gildo-insfran1.webp",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/9ef4cd34c408-hai4i73xmaae3da.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.elancasti.com.ar/p/c788286ae1d6ef220eb1694a804ba28e/adjuntos/325/imagenes/000/325/0000325431/1200x675/smart/imagepng.png",
+     "fuente": "El Ancasti",
+     "credito": "El Ancasti",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-insfran-responde-corte-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: planet_fox / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué dijo y qué puede pasar",
+   "carrusel": [
+    {
+     "etiqueta": "Su respuesta",
+     "titular": "Un posteo en X tras el fallo",
+     "texto": "Sostuvo que la decisión **condiciona las elecciones de 2027** y defendió el voto popular. Aseguró que ahora la prioridad es la **emergencia hídrica** en la provincia."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Se abre la sucesión en Formosa",
+     "texto": "El fallo también alcanza al vicegobernador **Eber Solís**. Entre los posibles nombres se menciona a su hija, **Yanina Insfrán**, aunque no hay nada confirmado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-central-pretemporada-4-enero",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Central vuelve el 4 de enero: pretemporada corta y en Arroyo Seco",
+   "resumen": "El plantel de Almirón tendrá pocas semanas para preparar un semestre con Apertura y Libertadores. No hay viajes previstos.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/central-ya-tiene-la-fecha-arrancar-la-pretemporada-cara-un-exigente-2027-n10299066.html",
+   "fecha": "2026-12-22T19:15:00-03:00",
+   "tanda": "2026-12-23-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué refuerzo le pedirías a Central para la Copa?",
+    "datoLocal": "El primer partido en Arroyito es en la segunda fecha, contra Sarmiento. El clásico es en la cuarta, de visitante.",
+    "ideaNota": "Estar en Arroyo Seco el 4 de enero para la vuelta al trabajo y armar la lista de altas y bajas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/676bf8b28d53a961d06a52d464d9bee8/adjuntos/203/imagenes/103/243/0103243984/central3vb.jpg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/23e0099087c6d3fa7d1c92d03c7e8c21/adjuntos/203/imagenes/103/243/0103243973/642x0/smart/angel-di-maria-capitan-y-referente-central-iniciara-una-nueva-pretemporada-su-larga-carrera.JPG",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e1d88cdb2285861ab11b0eea02ad9bab/adjuntos/203/imagenes/103/608/0103608025/dimar.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/8d09f24c178403a8556cf0919cb1dc95/adjuntos/203/imagenes/103/608/0103608015/642x0/smart/franco-ibarra-intenta-distribuir-el-partido-river-el-ultimo-central-este-2026.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-central-pretemporada-4-enero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: derJani / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes se van y cómo arranca",
+   "carrusel": [
+    {
+     "etiqueta": "Las bajas",
+     "titular": "Cinco nombres que no siguen",
+     "texto": "Terminan sus préstamos **Ávila, Julián Fernández, Soto y Guillermo Fernández**. A **Marco Ruben** se le vence el contrato y deja el fútbol profesional."
+    },
+    {
+     "etiqueta": "El arranque",
+     "titular": "Riestra, Sarmiento y Tucumán",
+     "texto": "Debuta **de visitante** ante Riestra. Después recibe a **Sarmiento** y a **Atlético Tucumán**, y en la cuarta fecha visita a Newell’s."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-monti-tc-mouras",
+   "cat": "deporte",
+   "volanta": "ROSARINOS",
+   "titulo": "Ignacio Monti, el rosarino de 21 años que salta al TC Mouras",
+   "resumen": "Viene de salir tercero en la Fórmula 2 Argentina y de ganar la última carrera del año. En 2027 correrá con el Rus Med Team.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/motores/un-joven-rosarino-dara-el-salto-al-tc-mouras-y-suena-llegar-al-turismo-carretera-n10298347.html",
+   "fecha": "2026-12-22T20:45:00-03:00",
+   "tanda": "2026-12-23-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo ves corriendo en el Turismo Carretera?",
+    "datoLocal": "El TC abre su temporada 2027 en Rosario el 14 de febrero, el mismo día que tiene fecha el clásico.",
+    "ideaNota": "Entrevistar a Monti y mostrar cómo entrena y cuánto cuesta correr un año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://campeones.com.ar/wp-content/uploads/2026/05/Monti-Victoria-F2Arg-2026.jpg",
+     "fuente": "Campeones",
+     "credito": "Campeones",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://campeones.com.ar/wp-content/uploads/2026/05/Monti-F2Arg-2026.jpg",
+     "fuente": "Campeones",
+     "credito": "Campeones",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/22/l4ORj3iQR_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9952c2168508d51e7682a1657aef62c4/adjuntos/203/imagenes/103/607/0103607659/642x0/smart/ignacio-monti-tc-mouras-2027.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/15993ac8056d99b6bff21c38804c50a1/adjuntos/203/imagenes/103/600/0103600121/1200x675/smart/ignacio-monti-tc-mouras-1.jpeg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-monti-tc-mouras-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mibro / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo llegó hasta acá",
+   "carrusel": [
+    {
+     "etiqueta": "Su año",
+     "titular": "De empezar mal a ganar en La Plata",
+     "texto": "Cambió de estructura después de un **arranque flojo** y tuvo que armar equipo de nuevo. Cerró con un triunfo por **512 milésimas** en La Plata."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Primera vez en un auto con techo",
+     "texto": "Correrá para un equipo con taller en **Arrecifes**. Conseguir el **financiamiento** es uno de sus desafíos y la meta es llegar algún día al **TC**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-san-lorenzo-armas-monzon",
+   "cat": "noticias",
+   "volanta": "SAN LORENZO",
+   "titulo": "San Lorenzo: preso un hombre con 13 armas a su nombre",
+   "resumen": "La Fiscalía cree que las compraba legalmente y se las pasaba a una banda. También quedó detenido un adolescente de 16 años. No hay condena.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/cordon-industrial-un-usuario-armas-y-un-adolescente-acusados-integrar-un-clan-narco-n10299043.html",
+   "fecha": "2026-12-22T17:22:00-03:00",
+   "tanda": "2026-12-23-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alcanza el control sobre quienes compran armas de forma legal?",
+    "datoLocal": "La causa se sigue en los Tribunales de San Lorenzo y apunta a la banda conocida como Los Monzón, en el Cordón Industrial.",
+    "ideaNota": "Averiguar cómo se controla en la región a los legítimos usuarios de armas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ec23196a9e986c935fcb95840e107ab4/adjuntos/203/imagenes/103/513/0103513422/1200x675/smart/images-32.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-san-lorenzo-armas-monzon-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo habría sido la maniobra",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "Denunciaba robos que serían falsos",
+     "texto": "Según los fiscales, el hombre, de **48 años**, declaraba robadas las armas para desprenderse de ellas. Le dieron **dos años** de prisión preventiva."
+    },
+    {
+     "etiqueta": "El adolescente",
+     "titular": "Lo vinculan con un ataque a tiros",
+     "texto": "Habría organizado la balacera del **18 de noviembre** contra una casa de calle Carrillo al 100. Seguirá detenido hasta el **30 de marzo**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-primera-c-2027-rosarinos",
+   "cat": "deporte",
+   "volanta": "ASCENSO",
+   "titulo": "Primera C 2027: clásico en la fecha 8 y duelo con el club de los Messi",
+   "resumen": "Argentino quedó en la Zona A. Central Córdoba y Leones FC comparten la Zona B y se cruzan en la séptima fecha.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/ascenso-central-cordoba-argentino-y-leones-fc-ya-conocen-sus-rivales-el-torneo-la-primera-c-n10299070.html",
+   "fecha": "2026-12-22T18:36:00-03:00",
+   "tanda": "2026-12-23-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién de los tres tiene más chances de ascender?",
+    "datoLocal": "El clásico entre Argentino y Central Córdoba se juega en el estadio Olaeta, en barrio Sarmiento.",
+    "ideaNota": "Visitar a los tres clubes en la vuelta al trabajo y contar con qué plantel arrancan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c3f9ad52d15e24e6e9b510f134be9549/adjuntos/203/imagenes/103/464/0103464666/1200x675/smart/image-2026-10-12t224235551.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c2e26605849f1b07cc8a2a7a79e46d33/adjuntos/203/imagenes/103/400/0103400359/642x0/smart/agradecimiento-salaito-los-jugadores-argentino-saludan-los-hinchas-que-se-instalaron-la-calle-galvez-no-le-pudieron-devolver-el-apoyo-una-actuacion-convincente.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-primera-c-2027-rosarinos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá contra quién debuta cada uno",
+   "carrusel": [
+    {
+     "etiqueta": "El debut",
+     "titular": "Uno de local y dos de visitante",
+     "texto": "**Argentino** recibe a UAI Urquiza. **Central Córdoba** va a la cancha de J.J. Urquiza y **Leones FC** visita a El Porvenir."
+    },
+    {
+     "etiqueta": "El formato",
+     "titular": "Dos zonas y dos ascensos",
+     "texto": "Son **28 equipos** en dos grupos de 14. Los ganadores juegan una **final por el primer ascenso** y el segundo sale de un reducido."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-roldan-colectivos-fiestas",
+   "cat": "ahora",
+   "volanta": "ROLDÁN",
+   "titulo": "Colectivos en Roldán: hasta qué hora hay el 24 y el 31",
+   "resumen": "El transporte urbano ya funciona con esquema de verano y un solo recorrido. El 25 de diciembre y el 1° de enero no habrá servicio.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-region/nuevo-horario-verano-y-recorrido-unico-el-transporte-publico-roldan-n10299008.html",
+   "fecha": "2026-12-22T14:17:00-03:00",
+   "tanda": "2026-12-23-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Usás el colectivo en Roldán? ¿Te sirve el horario nuevo?",
+    "datoLocal": "El 24 y el 31, el servicio B anda hasta las 14:17 y el A, hasta las 14:30.",
+    "ideaNota": "Viajar en el recorrido único y preguntar a los pasajeros qué les cambia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/622d3dda6c8a25864334d2cecccb75aa/adjuntos/203/imagenes/103/465/0103465556/1200x675/smart/roldan-colectivo2.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4f644b2edf66d43667bf6286ce6fd64f/adjuntos/203/imagenes/103/604/0103604980/642x0/smart/whatsapp-image-2026-12-21-at-115018.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-roldan-colectivos-fiestas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: wal_172619 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo queda el recorrido",
+   "carrusel": [
+    {
+     "etiqueta": "El verano",
+     "titular": "Un recorrido único para todos",
+     "texto": "Las líneas A y B suman el trayecto de la C. Pasan **cada una hora**, aproximadamente, entre las **5:25 y las 20:20**."
+    },
+    {
+     "etiqueta": "Hasta cuándo",
+     "titular": "Vuelve a cambiar con las clases",
+     "texto": "El esquema arrancó el **lunes 21** y sigue hasta que empiece el **ciclo lectivo 2027**. La grilla completa está en la web de la Municipalidad."
+    }
+   ]
+  },
   {
    "id": "2026-12-22-murio-clint-eastwood",
    "cat": "noticias-am",
@@ -571,136 +1156,6 @@
    ]
   },
   {
-   "id": "2026-12-22-flor-de-la-v-secundario",
-   "cat": "viral",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Flor de la V terminó el secundario a los 51 y mostró su diploma",
-   "resumen": "La conductora publicó la foto con el título y agradeció a su marido y a sus hijos, que la ayudaron a estudiar. “Nunca es tarde para volver a empezar”, escribió.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/ratingcero/flor-la-v-se-recibio-los-51-anos-abrazo-la-criatura-que-fui-y-celebro-hoy-n257843",
-   "fecha": "2026-12-22T20:10:00-03:00",
-   "tanda": "2026-12-22-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué te quedó pendiente y te gustaría retomar?",
-    "datoLocal": "Había dejado la escuela hace 35 años. Ahora piensa anotarse en una carrera universitaria.",
-    "ideaNota": "Contar la historia de un rosarino que haya terminado la secundaria de grande en una escuela para adultos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.revistagente.com/wp-content/uploads/2026/12/Flor-con-diploma-768x1024.png.webp",
-     "fuente": "Gente",
-     "credito": "Instagram @flordelave",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/c066f182d095347c00ef42ee66bc2200/adjuntos/326/imagenes/000/417/0000417600/1200x675/smart/flor-la-v-secundario.jpg",
-     "fuente": "C5N",
-     "credito": "Instagram @flordelave",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.revistagente.com/wp-content/uploads/2026/12/aula-768x1024-1.jpg.webp",
-     "fuente": "Gente",
-     "credito": "Instagram @flordelave",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-flor-de-la-v-secundario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WOKANDAPIX / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quiénes la ayudaron a estudiar",
-   "carrusel": [
-    {
-     "etiqueta": "El logro",
-     "titular": "Una deuda de 35 años",
-     "texto": "Retomó la secundaria con el apoyo de su marido, **Pablo Goycochea**, y de sus hijos, **Paul e Isabella**, que la acompañaron con el estudio."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Del arbolito a la facultad",
-     "texto": "El **diploma** ya tiene lugar en el **árbol de Navidad**. Se emocionó al contarlo en su programa y para 2027 quiere empezar la **universidad**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-ricky-maravilla-hija-fallo",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "La Justicia ordenó a Ricky Maravilla reconocer a su hija",
-   "resumen": "Guadalupe Oliva llevará el apellido Aguirre y deberá recibir una compensación económica, cuyo monto no se difundió. El fallo se puede apelar.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/22/la-justicia-ordeno-que-ricky-maravilla-reconozca-a-su-hija-con-mi-madre-sufrimos-desalojos-y-vivimos-al-borde-de-un-arroyo/",
-   "fecha": "2026-12-22T20:08:00-03:00",
-   "tanda": "2026-12-22-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Es importante llevar el apellido de los dos padres?",
-    "datoLocal": "El dato útil: un ADN puede ser la base de un reclamo de filiación aun en la adultez, como en este caso.",
-    "ideaNota": "Consultar a una abogada de familia rosarina cómo se inicia un reclamo de paternidad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/YHSBRLUTJRDHNPBBBDAU3LLZRI.jpg?auth=fe686e64c19b438fb11e68b253534962d568fa6696ed743a674aa903afa45275&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/1c9799b1582cdb4b62378c1ae0a240fa/adjuntos/326/imagenes/000/275/0000275879/790x0/smart/ricky-maravilla.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/NNG7GCHPUJHONPUR5HCEF7KZSQ.jpg?auth=716358c5b70e74028251d6d3954500588a895f56b55e5c7d2f6d82392472428f&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-ricky-maravilla-hija-fallo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: QuinceCreative / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la historia detrás del fallo",
-   "carrusel": [
-    {
-     "etiqueta": "El fallo",
-     "titular": "Un ADN y dos años de espera",
-     "texto": "La prueba genética de **agosto de 2024** dio **99,99%** de compatibilidad. La jueza fijó además un resarcimiento por **daño moral y patrimonial**."
-    },
-    {
-     "etiqueta": "Su historia",
-     "titular": "La pregunta que la decidió",
-     "texto": "Guadalupe contó que de chica sufrió **desalojos** y vivió junto a un **arroyo**. Inició la demanda cuando **su hijo** le preguntó por el abuelo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-rodrigo-messi-barcelona",
    "cat": "noticias",
    "volanta": "ROSARINOS",
@@ -762,63 +1217,6 @@
      "etiqueta": "Los otros citados",
      "titular": "El Barça y Bartomeu, también",
      "texto": "La querella habla de hasta **2,7 millones de euros** entre **2020 y 2021**, por varias operaciones. El club dice que ya presentó declaraciones para regularizar su situación."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-clima-miercoles-23",
-   "cat": "alerta",
-   "volanta": "CLIMA",
-   "titulo": "Rosario: tormentas de madrugada y mejora para la tarde del miércoles",
-   "resumen": "Sigue la alerta amarilla. Para este miércoles 23 se esperan entre 22 y 31 grados, con lluvia a la madrugada y otro posible desmejoramiento cerca de la medianoche.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/tormentas-en-rosario-como-evoluciona-el-clima-este-miercoles/",
-   "fecha": "2026-12-22T21:14:00-03:00",
-   "tanda": "2026-12-22-2120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
-    "datoLocal": "El mejor momento para salir sería la tarde: desde las 14 se esperan unos 30 grados y sin lluvia.",
-    "ideaNota": "Salir a la peatonal a la tarde y ver si la tregua del clima mueve las compras de Navidad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f76521cefe2f091b0d27094430ed9e89/adjuntos/203/imagenes/103/045/0103045875/lluvia-1.jpg",
-     "fuente": "La Capital",
-     "credito": "Héctor Rio / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-alerta-hasta-nochebuena-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Felix-Mittermeier / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá el miércoles hora por hora",
-   "carrusel": [
-    {
-     "etiqueta": "Hora por hora",
-     "titular": "Lluvia temprano, tregua después",
-     "texto": "Las tormentas están previstas para las **2** y las **5**, con lluvia más débil entre las 8 y las 11. A la tarde mejora, con unos **30 grados**."
-    },
-    {
-     "etiqueta": "A la noche",
-     "titular": "Puede volver la tormenta",
-     "texto": "A las 20 el cielo estaría parcialmente nublado, pero cerca de la **medianoche** podría volver la inestabilidad. El viento soplaría entre **17 y 36 km/h**."
     }
    ]
   },
@@ -953,201 +1351,6 @@
    ]
   },
   {
-   "id": "2026-12-22-fisfe-acuerdo-eeuu",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Acuerdo con EE.UU.: la industria santafesina reclama más debate",
-   "resumen": "La Federación Industrial de Santa Fe les escribió a los legisladores nacionales. Teme que el Congreso lo vote sin poder cambiarle nada y advierte por el comercio con Brasil.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/acuerdo-comercial-con-ee-uu-industriales-santafesinos-reclaman-mas-informacion-y-cuestionan-el-debate-a-libro-cerrado/",
-   "fecha": "2026-12-22T19:58:00-03:00",
-   "tanda": "2026-12-22-2120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Comprás productos nacionales o importados?",
-    "datoLocal": "Fisfe avisa que Brasil, principal destino de las exportaciones industriales, podría perder peso si se debilita ese vínculo.",
-    "ideaNota": "Visitar una pyme metalúrgica de Rosario y preguntar cómo la afectaría el acuerdo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/08/Federacion-Industrial-Santa-Fe-Mariano-Ferrazzini-1024x683.jpeg",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/industriales-santa-fe-fisfe-EE-1024x675-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-fisfe-acuerdo-eeuu-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: MustangJoe / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué les preocupa a las fábricas",
-   "carrusel": [
-    {
-     "etiqueta": "El reclamo",
-     "titular": "No quieren un voto a libro cerrado",
-     "texto": "Firman el presidente de Fisfe, **Javier Martín**, y el secretario, **Walter Andreozzi**. Piden difundir el texto y discutirlo como se hizo con el **RIGI**."
-    },
-    {
-     "etiqueta": "Los riesgos",
-     "titular": "Importaciones, patentes y Brasil",
-     "texto": "Ven un trato **desparejo**: el país cambiaría sus leyes y parte de los beneficios dependería de la **Casa Blanca**. La sesión del Senado de este martes se cayó."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-yarara-colonia-santa-fe",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Una yarará mordió a un nene de 9 años en una colonia de Santa Fe",
-   "resumen": "Pasó este martes en el club Azopardo. El chico entró en código rojo al Hospital Alassia, le aplicaron suero antiofídico y sigue internado en observación.",
-   "fuente": "UNO Santa Fe",
-   "url": "https://www.unosantafe.com.ar/santa-fe/el-nino-mordido-una-yarara-permanece-internado-el-alassia-la-importancia-saber-como-actuar-un-ataque-n10299049.html",
-   "fecha": "2026-12-22T19:00:00-03:00",
-   "tanda": "2026-12-22-2120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste víboras cerca de tu casa o del río?",
-    "datoLocal": "Los consejos valen también para Rosario: ir al centro de salud más cercano, aunque no sepas qué víbora fue.",
-    "ideaNota": "Preguntar en un hospital de Rosario cómo se actúa ante una mordedura y dónde hay suero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/d07f1714d55fb89a17b01f0c51d64cc6/adjuntos/204/imagenes/019/419/0019419087/1200x675/smart/yararajpg.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://santafe.mitelefe.com/media/cache/post16x9/2026/12/hospital-de-ninos-alassia-6b2b077bbd71d.jpg",
-     "fuente": "Telefe Santa Fe",
-     "credito": "Telefe Santa Fe (Hospital Alassia)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.agenciafe.com/data/img_cont/img_imagenes/hospital-alassia-un-nino-de-9-anos-fue-mordido-por-una-yarara-en-santa-fe-y-permanece-inte-276012.webp",
-     "fuente": "AgenciaFe",
-     "credito": "AgenciaFe (Hospital Alassia)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-yarara-colonia-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: DavidClode / Pixabay (ilustrativa: no es una yarará)",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué hacer si te muerde una",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo está",
-     "titular": "Lo controlan entre 24 y 48 horas",
-     "texto": "La mordedura fue en el dorso de la **mano derecha**. Los médicos lo vigilan entre **24 y 48 horas** por una posible reacción alérgica al suero."
-    },
-    {
-     "etiqueta": "Qué hacer",
-     "titular": "Ni torniquete ni succionar la herida",
-     "texto": "Lavá con **agua y jabón**, inmovilizá el brazo o la pierna y sacá los anillos. **No** intentes atrapar al animal y andá enseguida a un centro de salud."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-avioneta-cocaina-piquillin",
-   "cat": "noticias",
-   "volanta": "CÓRDOBA",
-   "titulo": "Bajó una avioneta con 450 kilos de cocaína: cinco detenidos",
-   "resumen": "La interceptaron en una pista clandestina de Piquillín, a unos 40 kilómetros de la capital cordobesa. Habría salido de Bolivia y hubo un herido entre los detenidos.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/una-avioneta-que-habria-partido-desde-bolivia-fue-interceptada-con-450-kilos-de-cocaina/",
-   "fecha": "2026-12-22T19:54:00-03:00",
-   "tanda": "2026-12-22-2120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alcanza con los controles para frenar los vuelos narco?",
-    "datoLocal": "Piquillín queda a unos 40 kilómetros al este de la ciudad de Córdoba, en zona rural.",
-    "ideaNota": "Consultar a un especialista en seguridad por las pistas clandestinas en la región"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/avion-bolivia-con-cocaina-cordoba.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/avion-bolivia-con-cocaina-cordoba-piquillin.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/la-avioneta-fue-interceptada-en-la-zona-rural-de-piquillin-IDTZ3MYFAVHJZN724MAOG34IAQ.jpg?auth=6c21b0f4c1b934f98d7e84f5b5c32ca894608fd90137fc5eee3f6a86474ccd5f&width=1023",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://cordoba.mitelefe.com/media/cache/post16x9/2026/12/Copia-de-PARA-COMPARTIR-PORTADA-WEB-27-6b2b09815093c.png",
-     "fuente": "Telefe Córdoba",
-     "credito": "Telefe Córdoba",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-avioneta-cocaina-piquillin-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Scottslm / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue el operativo",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "Seguían la pista desde junio",
-     "texto": "Lo llamaron **Puma Blanco**. Cayeron **tres cordobeses y dos bolivianos**; uno de los extranjeros recibió un disparo cuando intentó escapar, según la información oficial."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Falta reconstruir la ruta",
-     "texto": "Interviene el fiscal federal **Maximiliano Hairabedian**. También secuestraron **armas**, y resta saber si el avión pasó por **Salta o Jujuy**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-aysa-privatizada",
    "cat": "noticias",
    "volanta": "PAÍS",
@@ -1274,71 +1477,6 @@
      "etiqueta": "Lo secuestrado",
      "titular": "Plata, droga y armas",
      "texto": "Contaron **$24.844.680** y **US$23.420**. Había **396 gramos** de cocaína, una 9 mm con la numeración adulterada, una .380, 57 cartuchos y una contadora de billetes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-milei-abrazo-palermo",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Milei frenó el auto para abrazar a Palermo y le cantó una de Boca",
-   "resumen": "Se lo cruzó este martes en Vicente López. El Presidente bajó, lo abrazó a los saltos y entonó el cántico que la hinchada le dedica al Titán. El video circula en redes.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/politica/la-euforica-reaccion-javier-milei-al-cruzarse-martin-palermo-plena-calle-vicente-lopez-n257833",
-   "fecha": "2026-12-22T19:23:00-03:00",
-   "tanda": "2026-12-22-2020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A qué ídolo del fútbol frenarías en la calle para abrazar?",
-    "datoLocal": "Fue dos días después de la fiesta de despedida de Carlos Tevez en la Bombonera, en la que también jugó Messi.",
-    "ideaNota": "Preguntar en la peatonal a qué ídolo de Central o Newell’s abrazarían así"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/943178b392766148d55136fa46ba91fb/adjuntos/326/imagenes/000/417/0000417580/milei-palermo.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxcdn.lanueva.com/122026/1797980314862.jpg",
-     "fuente": "La Nueva",
-     "credito": "TN / La Nueva",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/633137_landscape.jpg",
-     "fuente": "iProfesional",
-     "credito": "iProfesional",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-milei-abrazo-palermo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo fue el cruce",
-   "carrusel": [
-    {
-     "etiqueta": "El cruce",
-     "titular": "Palermo salía de almorzar",
-     "texto": "Fue en **Libertador y Adolfo Alsina**. El exgoleador contó que se paró a saludar cuando vio pasar la **comitiva** y que Milei bajó a abrazarlo."
-    },
-    {
-     "etiqueta": "El vínculo",
-     "titular": "No es la primera vez que se ven",
-     "texto": "Milei ya lo había recibido en la **Casa Rosada** en diciembre de **2024**. Palermo hizo **236 goles** en 404 partidos con Boca."
     }
    ]
   },
@@ -2179,71 +2317,6 @@
    ]
   },
   {
-   "id": "2026-12-22-policia-arma-plantada",
-   "cat": "noticias",
-   "volanta": "POLICIALES",
-   "titulo": "Un policía quedó preso: lo acusan de plantarle un arma a un joven",
-   "resumen": "Es un suboficial de 24 años de Rosario. La Fiscalía dice que inventó un hallazgo en Urquiza y Corrientes y que un chico de 18 terminó detenido.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/policia-mentiroso-preso-plantar-un-arma-detener-un-joven-el-microcentro-n10298968.html",
-   "fecha": "2026-12-22T13:16:00-03:00",
-   "tanda": "2026-12-22-1419",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué controles hacen falta para que esto no pase?",
-    "datoLocal": "El operativo fue en pleno microcentro, el sábado 3 de octubre cerca de las 13.30.",
-    "ideaNota": "Consultar a un abogado penalista qué puede hacer una persona si denuncia una prueba falsa."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6fcf6ed58f2b0166761caeba20ba3a72/adjuntos/203/imagenes/102/108/0102108940/1200x675/smart/motos-y-patrullerosjpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/315514c94dbe96c170677eb4d378a0eb/adjuntos/203/imagenes/103/553/0103553440/2026-11-25-centro-justicia-penal-by_vbenedetto-82379642.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1793543400506/sites/rosario3/img/2026/11/01/policia.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-policia-arma-plantada-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: saurabhsinha / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué reconstruyó la Fiscalía",
-   "carrusel": [
-    {
-     "etiqueta": "El caso",
-     "titular": "Un revólver con el número limado",
-     "texto": "El agente dijo que el sospechoso de un robo descartó un **calibre 32**. Para la fiscal **Marisol Fabbro**, lo puso él. El joven quedó libre **dos días después** de su detención."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Preventiva por 90 días",
-     "texto": "La ordenó el juez **Aldo Bilbao Benítez**. Le imputan, entre otros delitos, **falso testimonio** y **privación ilegítima de la libertad**. Aún no hay condena."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-maradona-condenas",
    "cat": "ahora",
    "volanta": "MARADONA",
@@ -2492,63 +2565,6 @@
      "etiqueta": "Para ir",
      "titular": "Sábado 26, desde las 19",
      "texto": "La cita es en **Alem y Gaboto**, con **entrada gratuita** y buffet toda la noche. Organiza la Biblioteca Popular **Constancio C. Vigil**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-ferias-navidad-ultimos-dias",
-   "cat": "noticias-am",
-   "volanta": "NAVIDAD",
-   "titulo": "Regalos de último momento: dónde hay ferias hasta el jueves",
-   "resumen": "Quedan tres días de ferias navideñas en Rosario. Hoy hay seis, con opciones en el centro, la zona sur y el oeste.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/cuenta-regresiva-para-navidad-las-ferias-de-hoy-manana-y-el-24-para-comprar-los-ultimos-regalos/",
-   "fecha": "2026-12-22T09:11:00-03:00",
-   "tanda": "2026-12-22-1124",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ya compraste todo o sos de los que salen el 24?",
-    "datoLocal": "Hoy a la tarde: plaza San Martín hasta las 18:30, Las 4 Plazas de 16 a 19:30, San Martín y Ayolas de 16 a 21, y plaza Libertad de 17 a 21.",
-    "ideaNota": "Recorrer una feria y armar un ranking de regalos por precio con los emprendedores."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1k9ggat0a1q1o1qe916kcvf1epb7.png",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/71924463-06b8-4570-8dec-8dea856952d5.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/ferias-de-fin-de-ano-como-prepararte.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los lugares y los horarios",
-   "carrusel": [
-    {
-     "etiqueta": "Hoy",
-     "titular": "Martes: centro, sur y oeste",
-     "texto": "**Plaza San Martín** hasta las 18:30. **Las 4 Plazas** de 16 a 19:30. **San Martín y Ayolas** de 16 a 21. Plaza Libertad de 17 a 21. Plaza del Foro hasta las 14."
-    },
-    {
-     "etiqueta": "Miércoles y jueves",
-     "titular": "Las últimas antes de Nochebuena",
-     "texto": "**Miércoles:** plaza San Martín, de 9 a 13 y de 15 a 19, y plaza Sarmiento, de 15 a 19. **Jueves 24:** plaza López y plaza Sarmiento, de 9 a 13."
     }
    ]
   },
