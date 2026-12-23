@@ -1,7 +1,536 @@
 {
- "actualizado": "2026-12-23T07:19:08-03:00",
- "tanda": "2026-12-23-0719",
+ "actualizado": "2026-12-23T08:19:02-03:00",
+ "tanda": "2026-12-23-0819",
  "items": [
+  {
+   "id": "2026-12-23-incendio-velez-sarsfield",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Fuego en un departamento de Vélez Sarsfield al 500: dos asistidos",
+   "resumen": "Fue en la madrugada de este miércoles. Dos personas necesitaron atención médica porque habían inhalado humo. No se informó qué lo provocó.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/incendio-en-un-departamento-de-velez-sarsfield-al-500-dos-personas-recibieron-atencion-medica_624187",
+   "fecha": "2026-12-23T07:26:00-03:00",
+   "tanda": "2026-12-23-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés matafuegos en tu casa?",
+    "datoLocal": "Fue en Vélez Sarsfield al 500. Si vivís en la zona y viste el operativo, podés mandar tu foto o video.",
+    "ideaNota": "Ir a la cuadra, hablar con los vecinos y pedirles a los bomberos consejos para prevenir incendios en las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/9c034829-a700-483f-9276-0cbc23f1e2ab.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-incendio-velez-sarsfield-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: fish96 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fue el operativo",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "Los bomberos, desde antes de las 6",
+     "texto": "Una dotación de **Bomberos Voluntarios de Rosario** trabajó en el lugar desde las **5.55** y logró controlar las llamas."
+    },
+    {
+     "etiqueta": "Los afectados",
+     "titular": "Atendidos por el humo",
+     "texto": "Son **dos personas**. La nota no menciona quemaduras ni otras lesiones, y la **causa del fuego** todavía no se conoce."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-banco-santa-fe-fusion",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Banco Santa Fe va a absorber a los de Entre Ríos y San Juan",
+   "resumen": "El Grupo Petersen dio otro paso para unir sus bancos bajo una marca nueva, UNE. Por ahora, para los clientes no cambia nada.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/ecos365/noticias/banco-santa-fe-avanza-para-absorber-a-los-bancos-de-entre-rios-y-san-juan-20261223-0002.html",
+   "fecha": "2026-12-23T07:08:00-03:00",
+   "tanda": "2026-12-23-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cobrás por el Banco Santa Fe? ¿Qué le mejorarías?",
+    "datoLocal": "Si tenés cuenta en el Banco Santa Fe, seguís operando igual. Cualquier migración se tiene que avisar antes con un cronograma.",
+    "ideaNota": "Preguntar en la puerta de una sucursal céntrica qué saben los clientes del cambio y qué dudas tienen"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798021107155/sites/rosario3/img/2026/12/23/banco_de_santa_fe_version1798021106614.jpg_1122900036.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/632659_landscape.jpg",
+     "fuente": "iProfesional",
+     "credito": "iProfesional",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.cronista.com/resizer/v2/ZFNNLF5RUZB5JELKPAJ2ZJVD7E.jpg?auth=1fccdf771de0487ba474a209f2f42f7ccae8d569766d86b490df6e4838adf0b6&height=630&width=1200&quality=70&smart=true",
+     "fuente": "El Cronista",
+     "credito": "El Cronista",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-banco-santa-fe-fusion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mrganso / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué pasa con tu cuenta",
+   "carrusel": [
+    {
+     "etiqueta": "La fusión",
+     "titular": "Tres bancos en uno solo",
+     "texto": "Santa Fe queda como continuador y suma al **Banco de Entre Ríos** y al **Banco de San Juan**. El **Banco Santa Cruz**, del mismo grupo, no entra."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Todavía no tiene fecha",
+     "texto": "Tienen que votar los **accionistas** y dar el visto bueno final el **Banco Central**. Al principio se mantendrían los **nombres provinciales**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-superluna-esta-noche",
+   "cat": "ahora",
+   "volanta": "HOY",
+   "titulo": "Esta noche hay superluna: a qué hora mirarla",
+   "resumen": "Es la última de 2026 y llega a su punto justo a las 22:28. Se ve a simple vista, siempre que las nubes dejen.",
+   "fuente": "MDZ",
+   "url": "https://www.mdzol.com/estilo/2026/12/23/la-ultima-superluna-del-ano-a-que-hora-verla-hoy-en-argentina-2004022.html",
+   "fecha": "2026-12-23T07:06:00-03:00",
+   "tanda": "2026-12-23-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Desde qué lugar de Rosario la mirarías? Mandanos tu foto",
+    "datoLocal": "En Rosario hay pronóstico de tormentas para la noche, así que puede quedar tapada. La costanera es buena opción porque mira al este.",
+    "ideaNota": "Fotografiar la salida de la luna sobre el Paraná desde la costanera y armar un álbum con fotos de la audiencia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://assets.mdzol.com/social/2004022-7cdc71e90e.jpg",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/5d40083b50e8-luna-llena-2164616.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-superluna-esta-noche-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: alsen / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí cómo sacarle una buena foto",
+   "carrusel": [
+    {
+     "etiqueta": "Por qué",
+     "titular": "La luna, más cerca de lo habitual",
+     "texto": "Coincide la luna llena con su paso cercano a la Tierra, que será el **jueves a las 5:38**. Según la NASA puede verse hasta **14% más grande** y **30% más brillante**."
+    },
+    {
+     "etiqueta": "La foto",
+     "titular": "El mejor momento es cuando asoma",
+     "texto": "Buscá un lugar abierto con vista **al este**. Apoyá el celular en algo firme o usá **trípode**, y sumá árboles o edificios al cuadro."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-ventas-navidad-centro",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Navidad en el centro: repuntan las ventas y esperan empatar 2025",
+   "resumen": "La Asociación Empresaria notó más movimiento desde el jueves pasado. Dice que la gente elige sobre todo por precio.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/las-ventas-de-navidad-repuntan-en-el-centro-esperamos-igualar-lo-del-ano-pasado_624186",
+   "fecha": "2026-12-23T07:19:00-03:00",
+   "tanda": "2026-12-23-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto pensás gastar en regalos este año?",
+    "datoLocal": "Mañana, jueves 24, los comercios y supermercados de Rosario cierran a las 17 por un acuerdo del sector, según Ciudad de Rosario.",
+    "ideaNota": "Recorrer las peatonales el 23 a la tarde y preguntar qué se regala y cuánto se gasta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/86b13bce-7b9f-4541-8c38-7658ac354139.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://ciudadderosario.com/wp-content/uploads/2026/12/comercios-24-31-rosario-cordoba-corrientes.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Pablo D. Flores / CC BY-SA 2.5",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/Vidrieras_Navidad04-1024x684-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-ventas-navidad-centro-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá hasta qué hora podés comprar",
+   "carrusel": [
+    {
+     "etiqueta": "Las compras",
+     "titular": "El precio manda",
+     "texto": "Hay promos de bancos con hasta **30% de descuento** y **seis cuotas** sin interés. La AER todavía no dio cifras de ventas ni de ticket promedio."
+    },
+    {
+     "etiqueta": "Los horarios",
+     "titular": "El 24 y el 31, hasta las 17",
+     "texto": "Este miércoles los súper grandes estiran hasta **las 22**. El **viernes 25** no abren, y en el resto de los comercios decide cada dueño."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-pozzi-sigue-preso",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Acusado de estafas en la Bolsa, Pozzi pasará las Fiestas preso",
+   "resumen": "El contador rosarino cumplió un año detenido. La Justicia revisó su situación y resolvió que siga en prisión preventiva.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/la-justicia-determino-que-el-financista-marcelo-pozzi-pasara-las-fiestas-tras-las-rejas/",
+   "fecha": "2026-12-23T07:00:00-03:00",
+   "tanda": "2026-12-23-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alguna vez te ofrecieron una inversión que te hizo dudar?",
+    "datoLocal": "La causa se inició por la denuncia de un empresario rosarino que dijo haber perdido sus ahorros. Todavía no hay condena.",
+    "ideaNota": "Consultar a un especialista cómo chequear si un asesor financiero está habilitado por la CNV"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Proyecto-nuevo-10.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6cdefd3f6461bee2079b4f4e2fa6af1f/adjuntos/203/imagenes/103/553/0103553447/2026-11-25-centro-justicia-penal-by_vbenedetto-82379642.jpg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-pozzi-sigue-preso-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé en qué punto está la causa",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "Qué le imputa la Fiscalía",
+     "texto": "A **Marcelo Pozzi** le atribuyen **estafa y administración fraudulenta** en dos hechos. El Ministerio Público pide **cuatro años de prisión**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Falta la audiencia preliminar",
+     "texto": "No tiene **fecha confirmada**. Ahí la defensa puede volver a pedir que salga. Tampoco está definido si habrá **juicio abreviado**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-guillermo-racing",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Guillermo dejó Vélez y hoy lo presentan en Racing",
+   "resumen": "Barros Schelotto firmó la rescisión el martes. En Liniers lo reemplazaría Gustavo Quinteros, campeón con el club.",
+   "fuente": "La Nueva",
+   "url": "https://www.lanueva.com/nota/2026-12-23-7-32-0-comienza-la-era-barros-schelotto-en-racing-rescindio-con-velez-y-sera-presentado-este-miercoles",
+   "fecha": "2026-12-23T07:32:00-03:00",
+   "tanda": "2026-12-23-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién se movió mejor en el mercado de técnicos?",
+    "datoLocal": "Newell’s es otro de los clubes que cambió de DT para 2027: Berizzo tomó el lugar de Kudelka. En Central sigue Almirón.",
+    "ideaNota": "Armar una placa con los técnicos de 2027 y que los hinchas de Newell’s y Central les pongan nota"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pxcdn.lanueva.com/122026/1798022001356.jpg",
+     "fuente": "La Nueva",
+     "credito": "NA / La Nueva",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/4HD5HRV275E7FLQ3CJOJOX36HA.JPG?auth=2c10236985cde4692cc4d5271435eb0507b1ed676fb8f45c2897f8c4eece0bb3&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-guillermo-racing-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números que dejó en Vélez",
+   "carrusel": [
+    {
+     "etiqueta": "Su paso por Vélez",
+     "titular": "Dos años y 74 partidos",
+     "texto": "Ganó **31**, empató **25** y perdió **18**. “Tanto el club como nosotros necesitábamos un cambio”, dijo al despedirse, según Infobae."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Arranca el sábado en Ezeiza",
+     "texto": "El contrato sería **hasta diciembre de 2028** y su primera práctica, el **sábado 26**. Racing no juega **copas internacionales** en 2027."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-mosquitos-norte-cordoba",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Nubes de mosquitos cubren a los animales en el norte de Córdoba",
+   "resumen": "Los videos muestran caballos tapados de insectos. Un productor asegura que las crías se mueren por el ataque; no hay cifras oficiales.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/radioinforme-3/impresionante-invasion-de-mosquitos-en-el-norte-cordobes-productores-aseguran-que-matan-ganado_624192",
+   "fecha": "2026-12-23T07:41:00-03:00",
+   "tanda": "2026-12-23-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo están los mosquitos en tu barrio?",
+    "datoLocal": "Pasa en Córdoba, no en Rosario. El Doce lo vincula con las primeras lluvias fuertes del verano, que inundan los campos.",
+    "ideaNota": "Consultar a un biólogo de la UNR qué puede pasar con los mosquitos en Rosario después de tanta lluvia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/dde60179-2145-42cf-8142-d4e3b9ef2dc8.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/invasion-de-mosquitos-S5SNKGDMNNGUNJMVMGKRBBXSYE.png?auth=431b3de98be6be272976b9675b4099a8990f4d02e01bbdc3c7826c1b49b33fd1&width=1023",
+     "fuente": "El Doce",
+     "credito": "Vecinos / El Doce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F6-454-3bae30044df51797896729615-1797896874.jpg?auth=2ff424f4bd61ba4012c94f8d714fb1b16c7aba83db15201b150000d144cdd784&width=767",
+     "fuente": "El Doce",
+     "credito": "Vecinos / El Doce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-mosquitos-norte-cordoba-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ekamelev / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué no fumigan el campo",
+   "carrusel": [
+    {
+     "etiqueta": "En el campo",
+     "titular": "“Imposible trabajar”",
+     "texto": "Lo cuenta **Daniel Pérez**, de Villa Candelaria Norte. Dice que sufren más los **corderos y cabritos**. También hay reportes en **La Rinconada** y Las Arrias."
+    },
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Piden que fumiguen",
+     "texto": "Según Pérez, la Provincia solo lo haría si hay **riesgo para las personas**, como casos de dengue. Ya hubo invasiones fuertes en **2019 y 2024**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-casilda-conexiones-gas",
+   "cat": "noticias",
+   "volanta": "LA REGIÓN",
+   "titulo": "Casilda vuelve a dar conexiones de gas: habrá unas 2.000",
+   "resumen": "Hacía más de una década que no se sumaban hogares a la red. Ampliaron la planta reguladora para tener más caudal.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/casilda-anuncio-2-000-nuevas-conexiones-de-gas-martin-nicolini-destaco-el-trabajo-de-gestion-y-planificacion-detras-del-proyecto/",
+   "fecha": "2026-12-22T16:59:00-03:00",
+   "tanda": "2026-12-23-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En tu casa tenés gas natural o seguís con garrafa?",
+    "datoLocal": "Es para vecinos de Casilda. Los barrios todavía no están definidos y se va a respetar la lista de espera que ya existe.",
+    "ideaNota": "Viajar a Casilda y contar cómo vive una familia que espera el gas desde hace años"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Servcas-3.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/22/adsM1LqX4_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-casilda-conexiones-gas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Magnascan / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá a qué ritmo se van a conectar",
+   "carrusel": [
+    {
+     "etiqueta": "El plan",
+     "titular": "Unas cien casas por mes",
+     "texto": "A ese ritmo, completar las **2.000 conexiones** llevaría cerca de **20 meses**. La obra es de **Servicios Casildenses** junto con Litoral Gas."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Sin barrios ni costos todavía",
+     "texto": "No se informó **cuánto cuesta** conectarse ni qué zonas van primero. Dependerá de las **condiciones técnicas** de la red."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-jueza-de-marinis-jury",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Sigue en su cargo la jueza que falló contra la baja de imputabilidad",
+   "resumen": "El Consejo de la Magistratura porteño descartó por unanimidad enjuiciar a Laura De Marinis. El pedido era del gobierno de Jorge Macri.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/23/rechazaron-el-jury-a-laura-de-marinis-la-jueza-de-menores-portena-que-declaro-inconstitucional-la-baja-de-la-edad-de-imputabilidad/",
+   "fecha": "2026-12-23T07:19:00-03:00",
+   "tanda": "2026-12-23-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se puede sancionar a un juez por lo que dice un fallo?",
+    "datoLocal": "El caso es porteño y no modifica la ley nacional, que fija la responsabilidad penal desde los 14 años y sigue vigente.",
+    "ideaNota": "Entrevistar a un penalista rosarino sobre cómo se aplica acá el nuevo régimen penal juvenil"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/VCPCZPIDBZGXVNTCBXPAZGA6GQ.png?auth=14857d5303192f3ef22e6da0998d9cc44384578fd1617113b7ec744ff0f9990d&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/09/626106_landscape.jpg",
+     "fuente": "iProfesional",
+     "credito": "iProfesional",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-jueza-de-marinis-jury-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Daniel_B_photos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo empezó la polémica",
+   "carrusel": [
+    {
+     "etiqueta": "El caso",
+     "titular": "Un robo en Palermo",
+     "texto": "En **septiembre** sobreseyó a un chico de **14 años** detenido por un intento de robo y declaró inconstitucional la norma. La Cámara la **apartó** de la causa."
+    },
+    {
+     "etiqueta": "La decisión",
+     "titular": "No se juzga el contenido de un fallo",
+     "texto": "Para el Consejo, si alguien no está de acuerdo tiene que **apelar**. El rechazo **no cambia** la causa penal ni la ley."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-detenido-ciclista-avellaneda",
    "cat": "noticias",
@@ -2054,574 +2583,6 @@
      "etiqueta": "El que falta",
      "titular": "Solo, corre peligro",
      "texto": "En la ciudad puede **electrocutarse** o ser atacado por perros y gatos. El de Las Flores sigue en **cuarentena** en la granja **La Esmeralda**, en Santa Fe."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-messi-river-inter-miami-entradas",
-   "cat": "deporte",
-   "volanta": "MESSI",
-   "titulo": "Messi en el Monumental: cuánto sale verlo contra River",
-   "resumen": "El amistoso con Inter Miami es el 19 de enero y ya arrancó la preventa, por ahora solo para socios con abono. Las entradas van de $70.000 a $190.000.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/messi-con-inter-miami-en-argentina-ya-estan-las-entradas-pero-por-ahora-para-un-grupo-selecto-20261222-0050.html",
-   "fecha": "2026-12-22T16:10:48-03:00",
-   "tanda": "2026-12-22-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajarías a Buenos Aires para ver a Leo?",
-    "datoLocal": "Todavía no está confirmado que haya venta para el público general: quien quiera viajar desde Rosario tiene que esperar las próximas etapas.",
-    "ideaNota": "Preguntar en la peatonal cuánto pagarían los rosarinos por ver a Messi en enero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797966648165/sites/rosario3/img/2026/12/22/messi1.jpeg_1404561649.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Inter Miami",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/64675e8fddba0b31b4a56a9f24ed65cb/adjuntos/368/imagenes/100/754/0100754308/1200x675/smart/las-paredes-del-monumental-lionel-messi-emotivo-homenaje.jpeg",
-     "fuente": "Los Andes",
-     "credito": "Gentileza / Los Andes",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "The White House / Dominio público",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-messi-river-inter-miami-entradas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los precios y quién puede comprar",
-   "carrusel": [
-    {
-     "etiqueta": "Precios",
-     "titular": "De 70 mil a 190 mil pesos",
-     "texto": "Cabeceras bajas: **$70.000**. Cabeceras altas: **$120.000**. Laterales altas: **$190.000**. Se juega el martes **19 de enero**."
-    },
-    {
-     "etiqueta": "La venta",
-     "titular": "Por ahora, solo abonados",
-     "texto": "La preventa va por **RiverID** hasta el domingo **27 a las 20**. River anticipó más etapas para socios, sin confirmar la venta **al público general**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-bancos-24-31-asueto",
-   "cat": "ahora",
-   "volanta": "FIESTAS",
-   "titulo": "Bancos: el 24 y el 31 abren, pero el gremio pidió asueto",
-   "resumen": "La Bancaria le reclamó al Banco Central que los días previos a Navidad y Año Nuevo no haya atención. Todavía no hubo respuesta, así que por ahora las sucursales trabajan normalmente.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/por-ahora-hay-bancos-el-24-y-el-31-de-diciembre-el-gremio-pidio-asueto-al-banco-central-20261222-0038.html",
-   "fecha": "2026-12-22T14:25:02-03:00",
-   "tanda": "2026-12-22-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tendrían que cerrar los bancos el 24 y el 31?",
-    "datoLocal": "Si tenés un trámite de ventanilla, conviene resolverlo mañana, miércoles 23: lo del jueves 24 todavía puede cambiar.",
-    "ideaNota": "Recorrer los bancos del centro y preguntar si la gente adelantó sus trámites"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797960302496/sites/rosario3/img/2026/12/17/bmr1.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Alan Monzón / Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/2ZQMG34I4FE2JMPT44XHLQ4X7U.png?auth=fadb1a817997c04eebdec6a325aecb9071272a5f857cce5981622c5877cabd84&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://noticias.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-22-112639-6b2a88b28315d.png",
-     "fuente": "Mitelefe Noticias",
-     "credito": "Mitelefe Noticias",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-bancos-24-31-asueto-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Peggy_Marco / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué falta definir",
-   "carrusel": [
-    {
-     "etiqueta": "Por qué abren",
-     "titular": "El asueto nacional no los incluye",
-     "texto": "El **decreto 1512/2026** les dio esos días a los empleados públicos, pero **dejó afuera** a las entidades financieras. La decisión es del **Banco Central**."
-    },
-    {
-     "etiqueta": "Si cierran",
-     "titular": "Quedan los canales digitales",
-     "texto": "El gremio dice que alcanza con **cajeros**, **home banking** y **billeteras virtuales**. Pidió una definición rápida, que **aún no llegó**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-adorni-imputado-evasion",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Imputaron a Adorni y a su esposa por presunta evasión",
-   "resumen": "La fiscal Gabriela Ruiz Morales puso la lupa en las declaraciones juradas de Manuel Adorni y Bettina Angeletti. La investigación recién empieza y no hay condena ni procesamiento.",
-   "fuente": "Noticias Argentinas",
-   "url": "https://noticiasargentinas.com/politica/imputaron-a-manuel-adorni-y-a-su-esposa-por-presunta-evasion-tributaria_a6b2acd1ceb91485e9690b512",
-   "fecha": "2026-12-22T16:19:00-03:00",
-   "tanda": "2026-12-22-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se controla lo suficiente el patrimonio de los funcionarios?",
-    "datoLocal": "La causa tramita en el fuero Penal Económico, con el juez Javier López Biscayart. ARCA tendría que calcular si hay deuda y de cuánto es.",
-    "ideaNota": "Explicar con un contador rosarino qué pasa cuando alguien rectifica su declaración jurada"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/TPXOPMQCYJAX5GRQQABC2T6Y4Y.jpeg?smart=true&auth=a8d40ca0763fdfdc5f63f4c1df705a394c46257d3303b605c45fe65171267932&width=1200&height=630",
-     "fuente": "Página 12",
-     "credito": "Enrique García Medina / Página 12",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.labrujula24.com/wp-content/uploads/2026/07/adorni-1000x600.jpg",
-     "fuente": "La Brújula 24",
-     "credito": "La Brújula 24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-adorni-imputado-evasion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué investiga la fiscal",
-   "carrusel": [
-    {
-     "etiqueta": "La sospecha",
-     "titular": "Gastos en dólares y en efectivo",
-     "texto": "Se detectaron gastos por más de **US$402.500**, de los que **US$374.000** se pagaron en efectivo. Adorni **rectificó** después sus declaraciones."
-    },
-    {
-     "etiqueta": "Su versión",
-     "titular": "Ahorros y una inversión en Bitcoin",
-     "texto": "Así explicó el aumento de su patrimonio. La Justicia **descartó el enriquecimiento ilícito**, pero sigue la pista de **ingresos ocultos** al fisco."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-asado-nochebuena-buen-pastor",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "Un asado para 600 personas: así será la Nochebuena en Buen Pastor",
-   "resumen": "La iglesia de Gálvez y Laprida recibe el jueves a quienes están solos o en situación de calle. Todavía se puede ayudar con bebidas y cosas dulces.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/asado-solidario-nochebuena-estiman-una-asistencia-600-personas-recibir-la-navidad-n10299016.html",
-   "fecha": "2026-12-22T16:35:00-03:00",
-   "tanda": "2026-12-22-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien que pase solo la Nochebuena?",
-    "datoLocal": "Se reciben gaseosas y alimentos para la mesa dulce en Gálvez 771 hasta la mañana del jueves 24.",
-    "ideaNota": "Acompañar a los voluntarios mientras preparan las mesas y prenden el fuego."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f2c438874f30e55fc97296e2e7ab8455/adjuntos/203/imagenes/103/607/0103607764/1200x675/smart/monsenor-martin.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/92576e84fee771a790a71ff14722fef3/adjuntos/203/imagenes/103/607/0103607765/642x0/smart/buen-pastor.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/11/asado.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-asado-nochebuena-buen-pastor-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jwvein / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo podés dar una mano",
-   "carrusel": [
-    {
-     "etiqueta": "La cita",
-     "titular": "El 24, en zona sur",
-     "texto": "Hay misa a las **15** y el asado arranca al anochecer, entre las **19 y las 20**. Sigue hasta las **2 de la mañana**. Lo organizan curas de la Arquidiócesis desde hace **17 años**."
-    },
-    {
-     "etiqueta": "Cómo ayudar",
-     "titular": "Bebidas y algo dulce",
-     "texto": "Podés acercar gaseosas o comida para la mesa dulce a **Gálvez 771**, hasta la mañana del **24**. Trabajan unos **cien voluntarios**, junto con la ONG Rosario Solidaria."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-las-rosas-canon-feriantes",
-   "cat": "noticias",
-   "volanta": "LAS ROSAS",
-   "titulo": "Las Rosas: denuncian que el canon de feria iba a una cuenta personal",
-   "resumen": "Un concejal llevó a la Justicia los pagos que hicieron feriantes a la billetera virtual de un secretario municipal. La fiscalía investiga y no hay acusación probada.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/las-rosas-denuncian-que-un-funcionario-cobro-su-billetera-virtual-el-canon-los-feriantes-n10299029.html",
-   "fecha": "2026-12-22T16:42:00-03:00",
-   "tanda": "2026-12-22-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Pagaste alguna vez un canon para vender en una feria?",
-    "datoLocal": "Los eventos en duda son la Fiesta Provincial del Mate, en octubre, y la feria navideña. En el grupo de feriantes hay unos 57 emprendimientos.",
-    "ideaNota": "Consultar a feriantes de la región cómo se paga el canon en cada localidad."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/87c655e3d412b39625d92be9b8312edc/adjuntos/203/imagenes/103/607/0103607712/1200x675/smart/las-rosas-fiesta-mate-2212.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/6aa53608-eba7-4bec-84f3-2eb39c0b1b11.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-las-rosas-canon-feriantes-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/reel/DhESlxbhBas/",
-    "plataforma": "Instagram",
-    "autor": "@juanfrancopietracupa",
-    "credito": "Video: @juanfrancopietracupa en Instagram",
-    "nota": "Insertado en la nota de La Capital; es del concejal que hizo la denuncia. Revisalo antes de usarlo"
-   },
-   "carruselBajada": "Mirá los montos que están en duda",
-   "carrusel": [
-    {
-     "etiqueta": "La denuncia",
-     "titular": "Entre 100 y 200 mil pesos",
-     "texto": "Es lo que habría pagado cada puesto según su tamaño. Con **57 emprendimientos**, el cálculo mínimo da **$5,7 millones**. El concejal **Juan Franco Pietracupa** la presentó el **14 de diciembre**."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "El municipio no respondió",
-     "texto": "Según la nota, ni el funcionario ni el intendente dieron explicaciones. Antes de la feria navideña se pidió a los puesteros **dejar de pagar**. Interviene la fiscalía de **Cañada de Gómez**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-pj-rosario-preventiva",
-   "cat": "noticias",
-   "volanta": "JUSTICIA",
-   "titulo": "Ataque al PJ de Rosario: 90 días de prisión para el acusado",
-   "resumen": "La jueza Luciana Vallarella dictó la preventiva para un hombre de 56 años. Le imputan intimidación pública y daño, ambos agravados.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/quedo-preso-el-hombre-acusado-incendiar-la-sede-del-partido-justicialista-rosario-n10298999.html",
-   "fecha": "2026-12-22T13:37:00-03:00",
-   "tanda": "2026-12-22-1419",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece bien que espere preso el avance de la causa?",
-    "datoLocal": "El fuego dañó la vereda y las puertas de la sede de Sarmiento al 1700, en la madrugada del 8 de diciembre.",
-    "ideaNota": "Recorrer la sede para mostrar cómo quedó y preguntar cuándo se repara."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/bccd2d5c2edfb91bd70a59548e9fba21/adjuntos/203/imagenes/103/578/0103578994/incendio-pj-sarmiento-1700-3.jpeg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261222-WA0015-1067x600.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/55985-1024x768.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-pj-rosario-preventiva-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: kummod / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué lo acusan",
-   "carrusel": [
-    {
-     "etiqueta": "La acusación",
-     "titular": "Nafta en la puerta, a las 2.30",
-     "texto": "Para la fiscal **Noelia Riccardi**, compró combustible en una estación cercana y lo arrojó en el ingreso. Sostiene que buscaba **generar temor público**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "La causa continúa abierta",
-     "texto": "La medida rige por **90 días** y la Fiscalía puede pedir una **prórroga**. Es una imputación: **todavía no hay condena**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-maradona-condenas",
-   "cat": "ahora",
-   "volanta": "MARADONA",
-   "titulo": "Caso Maradona: seis condenas y 10 años de prisión para Luque",
-   "resumen": "El tribunal de San Isidro falló por unanimidad contra todos los acusados. Ninguno queda detenido hasta que la sentencia esté firme.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/",
-   "fecha": "2026-12-22T12:29:00-03:00",
-   "tanda": "2026-12-22-1321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué te pareció el fallo por la muerte de Diego?",
-    "datoLocal": "Diego jugó en Newell’s en 1993. Las defensas ya avisaron que van a apelar, así que la causa sigue abierta.",
-    "ideaNota": "Buscar en Rosario a hinchas que lo vieron con la camiseta de Newell’s y pedirles su opinión del fallo."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/condenaron-a-los-seis-acusados-por-la-muerte-de-maradona-10-anos-a-luque-y-nueve-a-cosachov-YL3XZPBZ6NCIVLMXPP5MFLFUBM.jpg?auth=df48b86c36780e1528d44884c3661d52c7bbd32657a9ea69d5732f82e1c214ea&width=767",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/el-neurocirujano-luque-fue-condenado-a-10-anos-de-carcel-NBKZJ7ENLREDFL6EJNCQ2FBW54.jpg?auth=81466d8b35609c385a067a7342d62298a1c6b38a9feb8b0bb7a0e027ce13f104&width=767",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/condenaron-a-los-seis-acusados-por-la-muerte-de-maradona-10-anos-a-luque-y-nueve-a-cosachov-QPEWQSQLDBBTVFVOJY5IKC6YZU.jpg?auth=7afacd936426b6ffe3512a0b5b537e6c9c42b3bbd90ed1961b20d00b5c4546f9&width=767",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/36WUYIVMXVFUTGWQH5O4LEJOHU.jpeg?auth=2f7b0244d116275b044b85f18f11e402b0e241e03db50f26d5a1ae7f7e852c96&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-maradona-condenas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá la pena que recibió cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "Las penas",
-     "titular": "De 10 años a tres en suspenso",
-     "texto": "**Luque: 10 años**, Cosachov: 9 y Forlini: 8, por homicidio con dolo eventual. **Díaz: 4**. Perroni y Almirón: **3 en suspenso**. Estos tres, por homicidio culposo."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Vienen las apelaciones",
-     "texto": "Las defensas van a **apelar**. Mientras tanto, Luque, Cosachov y Forlini **entregan sus documentos** y no pueden salir del país sin permiso judicial."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-parana-rosario-evacuacion",
-   "cat": "alerta",
-   "volanta": "PARANÁ",
-   "titulo": "El Paraná rozaría el nivel de evacuación en Rosario en enero",
-   "resumen": "El Instituto Nacional del Agua calcula que puede llegar a 5,30 metros alrededor del 6 o 7 de enero. Pide guiarse por los avisos oficiales.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/juntos-rosario/google-envio-alertas-por-inundaciones-en-rosario-hay-que-seguir-la-informacion-oficial_623940",
-   "fecha": "2026-12-22T11:51:00-03:00",
-   "tanda": "2026-12-22-1321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís cerca del río? Contanos cómo está la costa",
-    "datoLocal": "El último dato difundido el lunes era de 4,87 metros en el puerto. La alerta es a los 5 y la evacuación, a los 5,30.",
-    "ideaNota": "Recorrer la costa y hablar con pescadores y vecinos sobre cómo se preparan."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/aa1df15d-c72a-4c06-8cad-7232f14d1bf2.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/El-rio-Parana-sostendra-su-crecida-durante-el-verano-y-podria-alcanzar-niveles-de-evacuacion-en-Rosario-en-enero-1.webp",
-     "fuente": "Rosario la Ciudad",
-     "credito": "Rosario la Ciudad",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-parana-rosario-evacuacion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlarconAudiovisual / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá los niveles y las fechas clave",
-   "carrusel": [
-    {
-     "etiqueta": "El pronóstico",
-     "titular": "Pasaría los 5 metros en los próximos días",
-     "texto": "Lo dijo **Juan Borus**, especialista del INA. El organismo propone bajar los límites: **4,50 metros** para la alerta y **5 metros** para evacuar."
-    },
-    {
-     "etiqueta": "A tener en cuenta",
-     "titular": "También preocupan los arroyos",
-     "texto": "Con lluvias intensas podrían desbordar el **Ludueña** y el **Saladillo**. Para Borus conviene seguir al **INA y al Servicio Meteorológico**, no los avisos de Google."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-vigil-fiesta-calle",
-   "cat": "noticias-am",
-   "volanta": "AGENDA",
-   "titulo": "La Vigil despide el año con una fiesta gratis en la calle",
-   "resumen": "Es este sábado 26 desde las 19 en Alem y Gaboto, con circo, candombe y bandas en vivo.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/en-la-reposera/cultura/la-vigil-despide-el-ano-con-una-fiesta-en-la-calle_a6b2a92ead6d74242f23f996e",
-   "fecha": "2026-12-22T12:16:00-03:00",
-   "tanda": "2026-12-22-1321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Con quién irías a bailar a Tablada?",
-    "datoLocal": "Barrio Tablada, esquina de Alem y Gaboto, sábado 26 a las 19. La entrada es libre y hay buffet.",
-    "ideaNota": "Cubrir los preparativos en la biblioteca y entrevistar a sus integrantes."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b2a92ead6d74242f23f996e/facebook?v=cfb215c0e1c25049dad44311d2fd1ba0&s=7f46bb2b85a163741e5eeb18cdabea6e",
-     "fuente": "Rosario Plus",
-     "credito": "Rosario Plus",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/4efd263b4a8b73255458c8b7b95cc81c/adjuntos/203/imagenes/024/975/0024975639/1200x675/smart/vigiljpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-vigil-fiesta-calle-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: alejandrocuadro / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quiénes van a tocar",
-   "carrusel": [
-    {
-     "etiqueta": "La grilla",
-     "titular": "Circo, tambores y música en vivo",
-     "texto": "Abre la **Compañía Oniria** con circo. Siguen **Madrugada Candombe**, Secuenciados y Una Cimarrona. El cierre es de **Girda y los del Alba**."
-    },
-    {
-     "etiqueta": "Para ir",
-     "titular": "Sábado 26, desde las 19",
-     "texto": "La cita es en **Alem y Gaboto**, con **entrada gratuita** y buffet toda la noche. Organiza la Biblioteca Popular **Constancio C. Vigil**."
     }
    ]
   }
