@@ -1,7 +1,771 @@
 {
- "actualizado": "2026-12-22T20:20:25-03:00",
- "tanda": "2026-12-22-2020",
+ "actualizado": "2026-12-22T21:20:50-03:00",
+ "tanda": "2026-12-22-2120",
  "items": [
+  {
+   "id": "2026-12-22-rodrigo-messi-barcelona",
+   "cat": "noticias",
+   "volanta": "ROSARINOS",
+   "titulo": "España: citan a Rodrigo Messi en una causa por presunto fraude",
+   "resumen": "El hermano mayor de Leo tendrá que declarar como investigado en Barcelona el 22 de febrero. La Fiscalía apunta a comisiones por fichajes y renovaciones del Barça; no hay condena.",
+   "fuente": "Vía País",
+   "url": "https://viapais.com.ar/rosario/escandalo-judicial-espana-citaron-hermano-lionel-messi-presunto-fraude-millonario_0_1gfYEWAkyx.html",
+   "fecha": "2026-12-22T14:38:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué opinás de los negocios detrás de los pases del fútbol?",
+    "datoLocal": "La sociedad de Rodrigo Messi que figura en la causa se llama Amb Rosario 2016.",
+    "ideaNota": "Consultar a un abogado tributarista rosarino cómo se investigan las comisiones del fútbol"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/22/hA6WuBUFTR_924x520.jpg",
+     "fuente": "Vía País",
+     "credito": "Redes / Vía País",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/22/Ng7peqKzMt_0x1000__detail.jpg",
+     "fuente": "Vía País",
+     "credito": "Redes / Vía País",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.eldebate.com/files/article_social/files/fp/uploads/2026/12/21/6b294c272c4c5.r_d.919-447-6250.jpeg",
+     "fuente": "El Debate",
+     "credito": "Europa Press / El Debate (Josep Maria Bartomeu)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-rodrigo-messi-barcelona-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué operaciones investigan",
+   "carrusel": [
+    {
+     "etiqueta": "La causa",
+     "titular": "Una comisión por Ansu Fati",
+     "texto": "La sociedad de Rodrigo Messi habría cobrado **750.000 euros** más IVA por la renovación de **Ansu Fati**. La cuota que se sospecha impaga rondaría los **405.000 euros**."
+    },
+    {
+     "etiqueta": "Los otros citados",
+     "titular": "El Barça y Bartomeu, también",
+     "texto": "La querella habla de hasta **2,7 millones de euros** entre **2020 y 2021**, por varias operaciones. El club dice que ya presentó declaraciones para regularizar su situación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-clima-miercoles-23",
+   "cat": "alerta",
+   "volanta": "CLIMA",
+   "titulo": "Rosario: tormentas de madrugada y mejora para la tarde del miércoles",
+   "resumen": "Sigue la alerta amarilla. Para este miércoles 23 se esperan entre 22 y 31 grados, con lluvia a la madrugada y otro posible desmejoramiento cerca de la medianoche.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/tormentas-en-rosario-como-evoluciona-el-clima-este-miercoles/",
+   "fecha": "2026-12-22T21:14:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
+    "datoLocal": "El mejor momento para salir sería la tarde: desde las 14 se esperan unos 30 grados y sin lluvia.",
+    "ideaNota": "Salir a la peatonal a la tarde y ver si la tregua del clima mueve las compras de Navidad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f76521cefe2f091b0d27094430ed9e89/adjuntos/203/imagenes/103/045/0103045875/lluvia-1.jpg",
+     "fuente": "La Capital",
+     "credito": "Héctor Rio / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-alerta-hasta-nochebuena-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Felix-Mittermeier / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá el miércoles hora por hora",
+   "carrusel": [
+    {
+     "etiqueta": "Hora por hora",
+     "titular": "Lluvia temprano, tregua después",
+     "texto": "Las tormentas están previstas para las **2** y las **5**, con lluvia más débil entre las 8 y las 11. A la tarde mejora, con unos **30 grados**."
+    },
+    {
+     "etiqueta": "A la noche",
+     "titular": "Puede volver la tormenta",
+     "texto": "A las 20 el cielo estaría parcialmente nublado, pero cerca de la **medianoche** podría volver la inestabilidad. El viento soplaría entre **17 y 36 km/h**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-milei-cadena-nacional-balance",
+   "cat": "ahora",
+   "volanta": "PAÍS",
+   "titulo": "Milei en cadena: 18 meses difíciles y la promesa de un 2027 mejor",
+   "resumen": "Con todo el Gabinete al lado, el Presidente habló 16 minutos. Atribuyó la caída de la economía a un golpe político interno y a otro externo, y aseguró que el financiamiento de 2027 está cerrado.",
+   "fuente": "Ámbito",
+   "url": "https://www.ambito.com/politica/javier-milei-grabo-la-cadena-nacional-situacion-economica-y-shock-externo-los-ejes-del-mensaje-n6358854",
+   "fecha": "2026-12-22T20:30:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo fue tu 2026 en lo económico?",
+    "datoLocal": "Dijo que las jubilaciones se ajustan con la inflación de dos meses atrás y que, si baja, le ganan a los precios.",
+    "ideaNota": "Preguntar en la peatonal Córdoba cómo termina el año cada bolsillo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/22/1CbvXT5wQ_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Presidencia de la Nación",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/3053ab1152461bb2d00f3f27af27a408/adjuntos/239/imagenes/043/850/0043850464/javier-milei-cadena-nacional-fin-2026.jpeg",
+     "fuente": "Ámbito",
+     "credito": "Ámbito",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/9b5cd97e5ab417b2812c8d24eabbb036/adjuntos/326/videos/000/348/0000348261/1200x675/smart/javier-milei-cadena-nacional-presupuesto.jpeg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-milei-cadena-nacional-balance-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Mampu / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números que dio el Presidente",
+   "carrusel": [
+    {
+     "etiqueta": "Su explicación",
+     "titular": "Habló de dos golpes a la economía",
+     "texto": "Uno, según él, vino del Congreso: **40 leyes** contra el equilibrio fiscal y **7 pedidos** de juicio político. El otro, de afuera: el petróleo pasó de **60 a 120 dólares**."
+    },
+    {
+     "etiqueta": "Lo que promete",
+     "titular": "Un respaldo de US$120.000 millones",
+     "texto": "Ahí suma swaps, reservas, exportaciones e inversiones: **no es plata disponible** hoy en el Central. Dijo que **2027** “debería ser un año de crecimiento”."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-santa-fe-impuestos-2027",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Impuestos 2027 en Santa Fe: el Inmobiliario sube 14% promedio",
+   "resumen": "La Provincia promulgó la ley tributaria y el Presupuesto del año que viene. La patente mantiene sus alícuotas y tendrá un tope de aumento para los autos modelo 2022 o anteriores.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/santa-fe-presupuesto-ley-tributaria-2027-promulgacion/",
+   "fecha": "2026-12-22T14:24:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto pagás hoy de patente y de Inmobiliario?",
+    "datoLocal": "Si alquilás una vivienda única, el contrato queda exento del impuesto de Sellos.",
+    "ideaNota": "Hacer la cuenta con un contador: cuánto pagará en 2027 una casa y un auto promedio de Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/fachada-gobernacion-rosario-sede-gobierno-1024x576.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing (sede de Gobernación en Rosario)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/09/pullaro-puente-1-1024x614.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.miradorprovincial.com/wp-content/uploads/2026/12/JQ-HJnr4k_1300x655__1.jpg.jpg",
+     "fuente": "Mirador Provincial",
+     "credito": "Mirador Provincial",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-santa-fe-impuestos-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué cambia en tus boletas",
+   "carrusel": [
+    {
+     "etiqueta": "Casa y auto",
+     "titular": "Cuánto suben las boletas",
+     "texto": "El Inmobiliario urbano y rural sube **14% promedio** y se actualiza otra vez en el segundo semestre. En patente, los modelos **2022 o anteriores** tienen tope de **30%** respecto de 2025."
+    },
+    {
+     "etiqueta": "El Presupuesto",
+     "titular": "En qué se va la plata",
+     "texto": "Los gastos previstos son **$18,87 billones**. De ese total, más de **$2,45 billones** van a obra pública y gastos de capital. También se crea un fondo para caminos rurales."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-fisfe-acuerdo-eeuu",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Acuerdo con EE.UU.: la industria santafesina reclama más debate",
+   "resumen": "La Federación Industrial de Santa Fe les escribió a los legisladores nacionales. Teme que el Congreso lo vote sin poder cambiarle nada y advierte por el comercio con Brasil.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/acuerdo-comercial-con-ee-uu-industriales-santafesinos-reclaman-mas-informacion-y-cuestionan-el-debate-a-libro-cerrado/",
+   "fecha": "2026-12-22T19:58:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Comprás productos nacionales o importados?",
+    "datoLocal": "Fisfe avisa que Brasil, principal destino de las exportaciones industriales, podría perder peso si se debilita ese vínculo.",
+    "ideaNota": "Visitar una pyme metalúrgica de Rosario y preguntar cómo la afectaría el acuerdo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/08/Federacion-Industrial-Santa-Fe-Mariano-Ferrazzini-1024x683.jpeg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/industriales-santa-fe-fisfe-EE-1024x675-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-fisfe-acuerdo-eeuu-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: MustangJoe / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué les preocupa a las fábricas",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "No quieren un voto a libro cerrado",
+     "texto": "Firman el presidente de Fisfe, **Javier Martín**, y el secretario, **Walter Andreozzi**. Piden difundir el texto y discutirlo como se hizo con el **RIGI**."
+    },
+    {
+     "etiqueta": "Los riesgos",
+     "titular": "Importaciones, patentes y Brasil",
+     "texto": "Ven un trato **desparejo**: el país cambiaría sus leyes y parte de los beneficios dependería de la **Casa Blanca**. La sesión del Senado de este martes se cayó."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-yarara-colonia-santa-fe",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Una yarará mordió a un nene de 9 años en una colonia de Santa Fe",
+   "resumen": "Pasó este martes en el club Azopardo. El chico entró en código rojo al Hospital Alassia, le aplicaron suero antiofídico y sigue internado en observación.",
+   "fuente": "UNO Santa Fe",
+   "url": "https://www.unosantafe.com.ar/santa-fe/el-nino-mordido-una-yarara-permanece-internado-el-alassia-la-importancia-saber-como-actuar-un-ataque-n10299049.html",
+   "fecha": "2026-12-22T19:00:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste víboras cerca de tu casa o del río?",
+    "datoLocal": "Los consejos valen también para Rosario: ir al centro de salud más cercano, aunque no sepas qué víbora fue.",
+    "ideaNota": "Preguntar en un hospital de Rosario cómo se actúa ante una mordedura y dónde hay suero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/d07f1714d55fb89a17b01f0c51d64cc6/adjuntos/204/imagenes/019/419/0019419087/1200x675/smart/yararajpg.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://santafe.mitelefe.com/media/cache/post16x9/2026/12/hospital-de-ninos-alassia-6b2b077bbd71d.jpg",
+     "fuente": "Telefe Santa Fe",
+     "credito": "Telefe Santa Fe (Hospital Alassia)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.agenciafe.com/data/img_cont/img_imagenes/hospital-alassia-un-nino-de-9-anos-fue-mordido-por-una-yarara-en-santa-fe-y-permanece-inte-276012.webp",
+     "fuente": "AgenciaFe",
+     "credito": "AgenciaFe (Hospital Alassia)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-yarara-colonia-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: DavidClode / Pixabay (ilustrativa: no es una yarará)",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué hacer si te muerde una",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo está",
+     "titular": "Lo controlan entre 24 y 48 horas",
+     "texto": "La mordedura fue en el dorso de la **mano derecha**. Los médicos lo vigilan entre **24 y 48 horas** por una posible reacción alérgica al suero."
+    },
+    {
+     "etiqueta": "Qué hacer",
+     "titular": "Ni torniquete ni succionar la herida",
+     "texto": "Lavá con **agua y jabón**, inmovilizá el brazo o la pierna y sacá los anillos. **No** intentes atrapar al animal y andá enseguida a un centro de salud."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-avioneta-cocaina-piquillin",
+   "cat": "noticias",
+   "volanta": "CÓRDOBA",
+   "titulo": "Bajó una avioneta con 450 kilos de cocaína: cinco detenidos",
+   "resumen": "La interceptaron en una pista clandestina de Piquillín, a unos 40 kilómetros de la capital cordobesa. Habría salido de Bolivia y hubo un herido entre los detenidos.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/una-avioneta-que-habria-partido-desde-bolivia-fue-interceptada-con-450-kilos-de-cocaina/",
+   "fecha": "2026-12-22T19:54:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alcanza con los controles para frenar los vuelos narco?",
+    "datoLocal": "Piquillín queda a unos 40 kilómetros al este de la ciudad de Córdoba, en zona rural.",
+    "ideaNota": "Consultar a un especialista en seguridad por las pistas clandestinas en la región"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/avion-bolivia-con-cocaina-cordoba.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/avion-bolivia-con-cocaina-cordoba-piquillin.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/la-avioneta-fue-interceptada-en-la-zona-rural-de-piquillin-IDTZ3MYFAVHJZN724MAOG34IAQ.jpg?auth=6c21b0f4c1b934f98d7e84f5b5c32ca894608fd90137fc5eee3f6a86474ccd5f&width=1023",
+     "fuente": "El Doce",
+     "credito": "El Doce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://cordoba.mitelefe.com/media/cache/post16x9/2026/12/Copia-de-PARA-COMPARTIR-PORTADA-WEB-27-6b2b09815093c.png",
+     "fuente": "Telefe Córdoba",
+     "credito": "Telefe Córdoba",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-avioneta-cocaina-piquillin-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Scottslm / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue el operativo",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "Seguían la pista desde junio",
+     "texto": "Lo llamaron **Puma Blanco**. Cayeron **tres cordobeses y dos bolivianos**; uno de los extranjeros recibió un disparo cuando intentó escapar, según la información oficial."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Falta reconstruir la ruta",
+     "texto": "Interviene el fiscal federal **Maximiliano Hairabedian**. También secuestraron **armas**, y resta saber si el avión pasó por **Salta o Jujuy**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-aysa-privatizada",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "AySA ya es privada: el Estado recibe US$340 millones",
+   "resumen": "Un consorcio de cuatro empresas se quedó con el 90% de la compañía de agua y cloacas del área metropolitana de Buenos Aires. La plata se usará para pagar deuda en enero.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/22/el-gobierno-completo-la-privatizacion-de-aysa-y-recibio-usd-340-millones-el-plan-de-inversiones-de-los-nuevos-duenos/",
+   "fecha": "2026-12-22T20:16:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿El agua tiene que ser pública o privada?",
+    "datoLocal": "No cambia la boleta de Rosario: acá el servicio lo da Aguas Santafesinas, que este miércoles tiene audiencia pública en la ciudad.",
+    "ideaNota": "Preguntar a los vecinos cómo es el servicio de agua en su barrio, en la previa de la audiencia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/WPB56ELOPZCIZHCCVWN32O6OAA.jpg?auth=17997d577d16a297728e321ca1f92232ccd276b7f5ecb369357c28582d488efe&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/01/aysa-2--1024x576.jpg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/TBLCA5EZMFDPTE3ALGT3XKLQFQ.jpg?auth=bcec087d51d08e7910547267556178f27a6a31c706c4f532fa79dcff6a45e24d&smart=true&width=1200&height=797&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Canal 26",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-aysa-privatizada-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JonasKIM / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé a los nuevos dueños",
+   "carrusel": [
+    {
+     "etiqueta": "Quién compró",
+     "titular": "Se llamará Aguas del Plata",
+     "texto": "Entran **PHX Aqua, Rowing, Arcos y Transclor**. El otro **10%** queda para los trabajadores. La concesión es por **30 años**, con opción a 10 más."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Inversiones y cambios de tarifa",
+     "texto": "Prometieron **US$2.000 millones** entre 2027 y 2031. Desde el **1° de febrero** cambian los coeficientes por zona y cerca del **60%** de los hogares usuarios pagaría más."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-merlo-ataque-pitbulls",
+   "cat": "noticias",
+   "volanta": "BUENOS AIRES",
+   "titulo": "Guardaba su camión y lo atacaron cuatro pitbulls: murió en Merlo",
+   "resumen": "La víctima, Miguel Ángel Russo, tenía 58 años. Los perros estaban sueltos en el galpón donde dejaba el vehículo con el que trabajaba.",
+   "fuente": "Diario Popular",
+   "url": "https://www.diariopopular.com.ar/provincia/merlo-un-hombre-murio-luego-haber-sido-atacado-cuatro-pitbulls-n935244",
+   "fecha": "2026-12-22T18:12:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tendría que haber más controles sobre los perros de razas fuertes?",
+    "datoLocal": "Hubo otro caso este mes: en Chacabuco murió un jubilado atacado por tres pitbulls.",
+    "ideaNota": "Hablar con un adiestrador rosarino sobre la tenencia responsable y qué hacer ante un ataque"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/hombre-asesinado-por-cuatro-pitbulls-merlo-1024x576.avif",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariopopular.com.ar/p/d8c86044ede114ab1f2f0368e7e48335/adjuntos/143/imagenes/008/270/0008270684/1200x675/smart/17jcgt82.jpg",
+     "fuente": "Diario Popular",
+     "credito": "Diario Popular",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-merlo-ataque-pitbulls-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: susanne906 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué investiga la Justicia",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Lo mordieron en un galpón",
+     "texto": "Fue en la calle **Arenales**. Tenía heridas graves en la **axila derecha** y murió horas después en el **Hospital Eva Perón**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "La autopsia y los perros",
+     "texto": "El informe habló de un **paro cardiorrespiratorio**. Investiga la **UFI 4 de Morón** y los animales quedaron bajo control de **Zoonosis**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-river-alex-arce",
+   "cat": "deporte",
+   "volanta": "MERCADO",
+   "titulo": "River va por Álex Arce: piden 7 millones de dólares",
+   "resumen": "El delantero paraguayo de Independiente Rivadavia metió 20 goles en 2026. Los clubes ya conversan, aunque todavía no hay acuerdo.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/futbol/river-ya-negocia-con-independiente-rivadavia-para-sumar-a-alex-arce_624114",
+   "fecha": "2026-12-22T19:29:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vale 7 millones de dólares el goleador del año?",
+    "datoLocal": "Si se concreta, Central y Newell’s lo tendrían enfrente en 2027 con otra camiseta.",
+    "ideaNota": "Preguntar a hinchas de Central y Newell’s qué goleador del fútbol argentino traerían"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/2a18b08e-023d-4aed-9e9c-ca8804c483b5.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/11/24212616/Arce-Getty-1200x740.webp",
+     "fuente": "Bolavip",
+     "credito": "Getty / Bolavip",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/22173516/arce-1920x1080.webp",
+     "fuente": "Bolavip",
+     "credito": "Getty / Bolavip",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-river-alex-arce-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KEREM_TASER / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números del goleador",
+   "carrusel": [
+    {
+     "etiqueta": "El jugador",
+     "titular": "52 goles en 83 partidos",
+     "texto": "Tiene **31 años**, mide **1,88** y es una de las figuras del equipo mendocino. Su contrato va hasta **diciembre de 2028**."
+    },
+    {
+     "etiqueta": "La negociación",
+     "titular": "Dos precios muy distintos",
+     "texto": "**Daniel Vila**, presidente del club, pretende **US$7 millones**. El valor de mercado que se le calcula es de **3,5 millones de euros**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-boca-river-supercopa-internacional",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Boca y River jugarían una final en marzo, y sería fuera del país",
+   "resumen": "Es por la Supercopa Internacional. Asunción suena como sede, pero la AFA todavía no confirmó ni el lugar ni el día.",
+   "fuente": "Vía País",
+   "url": "https://viapais.com.ar/deportes/boca-river-supercopainternacional-paredes-ponzio-tapia_0_ZgWldPwWVR.html",
+   "fecha": "2026-12-22T15:17:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gusta que las finales argentinas se jueguen afuera?",
+    "datoLocal": "El primer clásico rosarino del año es antes: 14 de febrero, en el Coloso.",
+    "ideaNota": "Preguntar en la calle si harían un viaje a Asunción para ver una final"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/11/25/qEnTyECjx8_924x520.jpg",
+     "fuente": "Vía País",
+     "credito": "Vía País",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.mdzol.com/social/2003473-cd99003db0.jpg",
+     "fuente": "MDZ",
+     "credito": "Juan Mateo Aberastain / MDZ",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/19/IPVfr78jc7_0x1000__detail.jpg",
+     "fuente": "Vía País",
+     "credito": "Vía País",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-boca-river-supercopa-internacional-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate dónde se jugaría",
+   "carrusel": [
+    {
+     "etiqueta": "Por qué ellos",
+     "titular": "Los dos ganaron su lugar",
+     "texto": "Boca llega como campeón de la **Tabla Anual** y River por el **Trofeo de Campeones**. Es a partido único."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Sede y fecha, sin confirmar",
+     "texto": "Se habla de los primeros días de **marzo**, antes del **17**. Además de **Asunción**, se mencionan sedes en los **Emiratos** y Miami."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-moria-responde-susana",
+   "cat": "viral",
+   "volanta": "FARÁNDULA",
+   "titulo": "“Estás confundida”: Moria le contestó a Susana en vivo",
+   "resumen": "Susana había dicho en la despedida de Mirtha que Moria la criticó durante 20 años. Al otro día, la conductora lo negó en su programa.",
+   "fuente": "Vía País",
+   "url": "https://viapais.com.ar/entretenimiento/moriacasan-susanagimenez-mirthalegrand-televisionargentina-lanochedemirtha_0_UaKdAGeXym.html",
+   "fecha": "2026-12-22T15:00:00-03:00",
+   "tanda": "2026-12-22-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Team Moria o team Susana?",
+    "datoLocal": "El cruce nació en el último programa de la santafesina Mirtha Legrand, nacida en Villa Cañás.",
+    "ideaNota": "Encuesta en la peatonal: ¿Moria o Susana?"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/4f2c4757-3802-458e-9170-ff37c3809ba8.jpg?width=1200&height=675",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/22/cAwOf3xskl_1200x675.jpg",
+     "fuente": "Vía País",
+     "credito": "Vía País",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.pronto.com.ar/JyzoqgDOnlknf0tcXv9EMSwMHxvR2cRL1TsjResUw_Y/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMucHJvbnRvLmNvbS5hci9mb3RvZ3JhZmlhcy8yMDI1LzcvMTgvMTk5NjA1LnBuZw",
+     "fuente": "Pronto",
+     "credito": "Pronto",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-22/2026-12-22-moria-responde-susana-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Skratos1983 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se dijeron las divas",
+   "carrusel": [
+    {
+     "etiqueta": "El origen",
+     "titular": "Un palito en la mesa de Mirtha",
+     "texto": "**Marcela Tinayre** contó que Moria había hablado muy bien de **Susana**. Ella respondió que era lo justo, después de **20 años** de críticas."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "Dice que nunca quiso lastimarla",
+     "texto": "Moria admitió que usa el **humor y la ironía**, pero negó haber querido herirla. También recordó que la **cubrió en el teatro** cuando Susana se operó la nariz."
+    }
+   ]
+  },
   {
    "id": "2026-12-22-los-monos-27-allanamientos",
    "cat": "noticias",
@@ -320,71 +1084,6 @@
    ]
   },
   {
-   "id": "2026-12-22-colon-primera-nacional-fixture",
-   "cat": "deporte",
-   "volanta": "COLÓN",
-   "titulo": "Colón ya tiene fixture: arranca en Salta y va por el ascenso",
-   "resumen": "El Sabalero jugará la Zona B de la Primera Nacional 2027. Debuta de visitante contra Gimnasia y Tiro el fin de semana del 6 de febrero.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/colon-ya-conoce-sus-rivales-y-contra-quien-debutara-la-primera-nacional-2027-n681027",
-   "fecha": "2026-12-22T17:13:00-03:00",
-   "tanda": "2026-12-22-2020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Colón sube en 2027 o se le complica de nuevo?",
-    "datoLocal": "Tiene dos rivales de la región: Atlético de Rafaela en su zona y Patronato de Paraná en el interzonal.",
-    "ideaNota": "Hablar con la peña de Colón en Rosario sobre cómo viven otro año en el ascenso"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/a47670821719cd2d1f073cfdde1afa60/adjuntos/268/imagenes/003/977/0003977471/1200x675/smart/colon-salida-equipo-vs-midland.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/05a1fe5b7f3e00e325af0bf231352927/adjuntos/268/imagenes/003/981/0003981801/1200x0/smart/colon-final-vuelta-vs-deportivo-madryn.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/844f89280fc1b565f147af79f5c05653/adjuntos/204/imagenes/103/502/0103502348/colon-festejo.jpg",
-     "fuente": "Uno Santa Fe",
-     "credito": "Uno Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-colon-primera-nacional-fixture-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los rivales y cómo se asciende",
-   "carrusel": [
-    {
-     "etiqueta": "El arranque",
-     "titular": "Los primeros cruces",
-     "texto": "Después de **Salta** recibe a **Chacarita**. Siguen Estudiantes de Buenos Aires, Estudiantes de Río Cuarto y Cipolletti. En la **séptima** se mide con **Patronato**."
-    },
-    {
-     "etiqueta": "El formato",
-     "titular": "Dos ascensos y cuatro descensos",
-     "texto": "Son **36 equipos** en dos zonas. Los ganadores juegan una **final en cancha neutral** y el otro ascenso sale del **Reducido**. Bajan los dos últimos de cada grupo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-economia-127-cargos",
    "cat": "noticias",
    "volanta": "PAÍS",
@@ -507,128 +1206,6 @@
    ]
   },
   {
-   "id": "2026-12-22-condena-16-anos-intento-femicidio",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "16 años de prisión por intentar matar a una mujer en Rosario",
-   "resumen": "El condenado tiene 22 años. La atacó en noviembre de 2023 porque ella no quiso tener relaciones. También lo hallaron culpable de un robo violento a un almacenero.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/intento-matar-a-una-mujer-y-protagonizo-violento-asalto-a-un-super-recibio-16-anos-de-prision_624055",
-   "fecha": "2026-12-22T16:15:00-03:00",
-   "tanda": "2026-12-22-2020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece justa la pena de 16 años?",
-    "datoLocal": "Los hechos fueron en Valle Hermoso al 1500 y Arribeños al 1200. El juicio se hizo en el Centro de Justicia Penal.",
-    "ideaNota": "Mostrar cómo funciona la red de ayuda a víctimas de violencia de género en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/dcd1d5b8-6936-4145-929f-b685ee739065.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/315514c94dbe96c170677eb4d378a0eb/adjuntos/203/imagenes/103/553/0103553440/2026-11-25-centro-justicia-penal-by_vbenedetto-82379642.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-condena-16-anos-intento-femicidio-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WilliamCho / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué probó el juicio",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "Los gritos alertaron a otra persona",
-     "texto": "La golpeó y la hirió con una **cuchilla**. Alguien oyó el pedido de auxilio e **intervino**. Lo detuvieron dos días después en **Cañada de Gómez**."
-    },
-    {
-     "etiqueta": "La condena",
-     "titular": "Fallaron tres jueces",
-     "texto": "Fue por **tentativa de homicidio calificado**, hurto y robo con lesiones graves. En el almacén se llevó unos **$123.000** tras golpear al comerciante."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-fito-anfiteatro-reprogramado",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "Fito Páez toca esta noche en el Anfiteatro: es a las 21",
-   "resumen": "Recupera la función que la tormenta del jueves 17 obligó a pasar de fecha. Es el último de sus tres shows de fin de año en la ciudad.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/espectaculos/fito-paez-toca-esta-noche-en-la-funcion-reprogramada-tras-la-tormenta-pid2575310",
-   "fecha": "2026-12-22T12:24:00-03:00",
-   "tanda": "2026-12-22-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema de Fito no puede faltar esta noche?",
-    "datoLocal": "Es al aire libre, en el Humberto de Nito, y Rosario sigue con alerta por tormentas: antes de salir conviene mirar los canales oficiales del show.",
-    "ideaNota": "Ir a la previa del Anfiteatro y preguntarle al público qué canción espera"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/WhatsApp-Image-2026-12-22-at-09-17-32-6b2a96308298d.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/IMG_7803-copia.jpg",
-     "fuente": "Conclusión",
-     "credito": "Sebastián Moreno / Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/cf4e701099f4d77bf02f9a5424d5ecd7/adjuntos/268/imagenes/003/971/0003971261/1200x0/smart/fito-paez.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-fito-anfiteatro-reprogramado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: hulkiokantabak / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué es un show especial",
-   "carrusel": [
-    {
-     "etiqueta": "Esta noche",
-     "titular": "Tercera función en Rosario",
-     "texto": "Arranca a las **21** en el Anfiteatro **Humberto de Nito**. Las otras dos fueron el sábado **19** y el domingo **20**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Después, una pausa",
-     "texto": "Fito contó en Rosario que en **2027** se aleja de los escenarios para estudiar **composición y dirección orquestal**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-club-fortin-carrasco-techo",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -690,63 +1267,6 @@
      "etiqueta": "Cómo ayudar",
      "titular": "Quieren empezar de cero",
      "texto": "Necesitan **sacar escombros**, cerrar el frente y conseguir **materiales**. Hacen guardia de noche porque la sede quedó abierta. **Defensa Civil** la revisa el miércoles."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-caida-obra-juan-b-justo",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Un joven de 26 años cayó en una obra y lo rescataron con escalera",
-   "resumen": "Fue este martes en Juan B. Justo al 1500. Bomberos Zapadores y el SIES lo bajaron desde el primer piso y lo llevaron al hospital Centenario. No se informó cómo está.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/rescate-en-una-obra-joven-de-26-anos-cayo-de-altura-y-fue-trasladado-al-centenario_624056",
-   "fecha": "2026-12-22T16:27:00-03:00",
-   "tanda": "2026-12-22-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se controla lo suficiente la seguridad en las obras?",
-    "datoLocal": "El operativo fue en Juan B. Justo al 1500 y duró casi dos horas, entre las 13.19 y las 15.10.",
-    "ideaNota": "Consultar al gremio de la construcción cuántos accidentes hubo este año en obras de Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/a09d4163-531e-4685-9173-9da54e5fd9f2.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/9189b0e8-baf9-441f-9a59-9c0154ccdb5b.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-caida-obra-juan-b-justo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 652234 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue el operativo",
-   "carrusel": [
-    {
-     "etiqueta": "El rescate",
-     "titular": "Lo bajaron desde el primer piso",
-     "texto": "El pedido de auxilio entró a las **13.19**. **Zapadores** y el **SIES** usaron una escalera para sacarlo y la tarea terminó a las **15.10**."
-    },
-    {
-     "etiqueta": "Lo que falta saber",
-     "titular": "Cómo está y cómo cayó",
-     "texto": "Quedó internado en el **Centenario**. No se precisó su **estado de salud**, desde qué altura cayó ni si **trabajaba** en esa obra."
     }
    ]
   },
@@ -877,128 +1397,6 @@
      "etiqueta": "El alcance",
      "titular": "Qué no dijo la Corte",
      "texto": "No opinó sobre si los **UVA** son válidos: rechazó los recursos por **falta de fundamentos**. Un economista advirtió que suma riesgos al **crédito hipotecario**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-ovando-central-boca-river",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Ovando, el más buscado: Central no lo vende al fútbol argentino",
-   "resumen": "Boca consultó por el defensor y recibió un no, según Crónica. River también lo quiere y prepararía una oferta de 10 millones de dólares, pero en Arroyito pretenden 15.",
-   "fuente": "Crónica",
-   "url": "https://www.cronica.com.ar/depo/actualidad/boca-pregunto-por-ignacio-ovando-y-rosario-central-le-dio-una-demoledora-respuesta/",
-   "fecha": "2026-12-22T06:31:00-03:00",
-   "tanda": "2026-12-22-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Canalla, ¿lo venderías a River o a Boca por 15 millones?",
-    "datoLocal": "Ignacio Ovando tiene 19 años y es una de las figuras del equipo que Almirón va a dirigir en 2027.",
-    "ideaNota": "Preguntar a hinchas en Arroyito por cuánto dejarían ir a Ovando"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://i1.cronica.com.ar/files/image/1749/1749737/6b2a494617eb1_1011_568!.jpg?s=5e6f35a3b40e9ed80bebc15d0296a2a0&d=1797908400",
-     "fuente": "Crónica",
-     "credito": "Crónica",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/547f67ae2f67af47a69ae4af8c87f9a7/adjuntos/203/imagenes/103/435/0103435052/1200x675/smart/almiron-jorge-299-lv.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-ovando-central-boca-river-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números del pibe de Central",
-   "carrusel": [
-    {
-     "etiqueta": "El jugador",
-     "titular": "Debutó hace poco más de un año",
-     "texto": "Jugó por primera vez el **5 de octubre de 2025**, justo ante **River**. Suma **43 partidos** oficiales y ya fue citado por la **Selección**."
-    },
-    {
-     "etiqueta": "La pulseada",
-     "titular": "Entre 10 y 15 millones",
-     "texto": "Ponzio lo pidió para River, según el periodista **Fernando Carrafiello**. Central pide **US$15 millones** y habría interés de **Europa**. No hay nada cerrado."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-sorteo-afa-microfonos",
-   "cat": "viral",
-   "volanta": "FÚTBOL",
-   "titulo": "“Estamos al horno”: lo que se escuchó en el sorteo de la AFA",
-   "resumen": "Quedaron micrófonos abiertos en la presentación del fixture 2027 y se escuchó de todo: dirigentes perdidos, un equipo que faltaba en las placas y un comentario sobre Madryn.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/futbol/el-insolito-sorteo-del-futbol-argentino-microfonos-abiertos-dirigentes-confundidos-y-una-frase-nid22122026/",
-   "fecha": "2026-12-22T18:36:00-03:00",
-   "tanda": "2026-12-22-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué fue lo más insólito del sorteo?",
-    "datoLocal": "Es el mismo sorteo que fijó el clásico rosarino: 14 de febrero, en el Coloso.",
-    "ideaNota": "Armar un video corto con hinchas de Newell’s y Central intentando leer el fixture"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.afa.com.ar/upload/2026/IMAGENES-LS/Diciembre/DSC_9331.jpg.jpeg",
-     "fuente": "AFA",
-     "credito": "AFA",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.afa.com.ar/es/media/manager/1000/750/c/aHR0cHM6Ly93d3cuYWZhLmNvbS5hci91cGxvYWQvMjAyNi9JTUFHRU5FUy1MUy9EaWNpZW1icmUvc29ydC5qcGc_",
-     "fuente": "AFA",
-     "credito": "AFA",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.afa.com.ar/upload/2026/IMAGENES-LS/Diciembre/DSC_9413.jpg.jpeg",
-     "fuente": "AFA",
-     "credito": "AFA",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/claudio-tapia-encabezo-el-desprolijo-sorteo-de-la-ISUEVO6PVRHN3MGX2HXI7ZZGLM.jpg?auth=c20a3b349e7841dda71572653477611434ba4ec5e22cc5257e19888dbf2aae54&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "LPF / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    }
-   ],
-   "carruselBajada": "Enterate de qué se escuchó al aire",
-   "carrusel": [
-    {
-     "etiqueta": "Al aire",
-     "titular": "La frase que se filtró",
-     "texto": "“Si Madryn se queda en Primera, estamos al horno”, le dijo **Luis Silva**, de la AFA, a **Cristian Malaspina**, de Argentinos. La Nación lo vincula con los **viajes**."
-    },
-    {
-     "etiqueta": "Los errores",
-     "titular": "Faltaba un equipo",
-     "texto": "El sistema arma el calendario con una planilla de **Excel**. En las placas no estaba **Barracas Central** y una fecha decía **2024** en lugar de 2027."
     }
    ]
   },
@@ -1336,63 +1734,6 @@
    ]
   },
   {
-   "id": "2026-12-22-pirotecnia-cabina-sensorial",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "“Más luces, menos ruidos”: el pedido de familias TEA para las Fiestas",
-   "resumen": "La red TGD Padres Rosario TEA llevó una cabina sensorial al cruce de las peatonales para mostrar cómo viven los estruendos las personas con autismo. Piden cambiar la pirotecnia sonora por espectáculos de luces.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/por-unas-fiestas-mas-luces-y-menos-ruidos-campana-pirotecnia-y-poblacion-autista-n10298127.html",
-   "fecha": "2026-12-22T06:05:00-03:00",
-   "tanda": "2026-12-22-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En tu casa dejaron de tirar cohetes?",
-    "datoLocal": "La cabina estuvo en Córdoba y San Martín. Ante una crisis en la calle, la red recomienda llamar al 911, al 107 o al 147 de la Municipalidad.",
-    "ideaNota": "Pasar la Nochebuena con una familia rosarina y mostrar cómo se prepara para los ruidos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/225e8b8c238e79f4acd9b539f2023506/adjuntos/203/imagenes/103/605/0103605588/1200x675/smart/image-2026-12-21t172718810.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-pirotecnia-cabina-sensorial-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pixel2013 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/luces-6b2a83e7e97c7.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí cómo podés ayudar",
-   "carrusel": [
-    {
-     "etiqueta": "El pedido",
-     "titular": "Menos de 84 decibeles",
-     "texto": "Dicen que con cerrar ventanas o usar tapones **no alcanza**. El ruido puede causar **llanto, crisis y autolesiones**. También sufren **bebés y animales**."
-    },
-    {
-     "etiqueta": "Cómo ayudar",
-     "titular": "Acercate despacio y con calma",
-     "texto": "Si ves a alguien en crisis, ponete **a su altura** y tratá de comunicarte. En Rosario hay un proyecto para declararla **libre de pirotecnia**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-faravelli-firmo-newells",
    "cat": "deporte",
    "volanta": "NEWELL’S",
@@ -1531,71 +1872,6 @@
    ]
   },
   {
-   "id": "2026-12-22-cuidacoches-habeas-corpus",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Cuidacoches: la Justicia le rechazó un pedido para frenar controles",
-   "resumen": "Un hombre de 63 años había presentado un hábeas corpus después de que Control Urbano le sacara sus elementos de trabajo. La jueza no vio en riesgo su libertad.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/policiales/la-justicia-rechazo-un-habeas-corpus-presentado-por-un-cuidacoches-que-buscaba-evitar-los-controles-20261222-0040.html",
-   "fecha": "2026-12-22T14:43:56-03:00",
-   "tanda": "2026-12-22-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué te parece la prohibición de los cuidacoches?",
-    "datoLocal": "El fallo no frena los controles que la Municipalidad hace desde diciembre en Pichincha, Pellegrini y Oroño, pero pide que cada intervención sea razonable.",
-    "ideaNota": "Hablar con cuidacoches y con vecinos de Pichincha sobre qué cambió desde la prohibición."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/library/timthumb/timthumb.php?src=/uploads/fotos/p1k93ggbps1ha11862mis13431id47.jpg&h=634&w=950&zc=1",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Secretaría de Control y Convivencia",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/09/cuidacoches.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/library/timthumb/timthumb.php?src=/uploads/fotos/p1k93ggbps162ds51mb6qcg84c9.jpg&h=634&w=950&zc=1",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Secretaría de Control y Convivencia",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797961436274/sites/rosario3/img/2024/05/27/_dsc7950.jpg_815021172.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Enterate de qué dijo la jueza",
-   "carrusel": [
-    {
-     "etiqueta": "El caso",
-     "titular": "Un acta del 30 de septiembre",
-     "texto": "Pasó en la zona de **pasaje Corbellini al 1100**, antes de que rigiera la prohibición. El planteo lo hizo la **Defensa Pública** y se trató en una audiencia **este lunes**."
-    },
-    {
-     "etiqueta": "El fallo",
-     "titular": "No es un cheque en blanco",
-     "texto": "La jueza **Trinidad Chiabrera** aclaró que rechazar el pedido **no avala futuros operativos**. También mandó a avisar a las áreas de **inclusión social** por la situación del hombre."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-las-rosas-canon-feriantes",
    "cat": "noticias",
    "volanta": "LAS ROSAS",
@@ -1656,136 +1932,6 @@
      "etiqueta": "Lo que falta",
      "titular": "El municipio no respondió",
      "texto": "Según la nota, ni el funcionario ni el intendente dieron explicaciones. Antes de la feria navideña se pidió a los puesteros **dejar de pagar**. Interviene la fiscalía de **Cañada de Gómez**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-video-supercelda-rosario",
-   "cat": "viral",
-   "volanta": "ROSARIO",
-   "titulo": "La mancha roja sobre Rosario: qué muestra el video viral",
-   "resumen": "Circula en redes como una “supercelda colosal”. Una meteoróloga explicó que la imagen satelital, sola, no dice si la tormenta será severa en tu zona.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/lluvias-e-imagenes-satelitales-catastroficas-que-un-video-no-vale-si-solo-n10298956.html",
-   "fecha": "2026-12-22T13:20:00-03:00",
-   "tanda": "2026-12-22-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te llegó el video de la mancha roja? ¿Te asustó?",
-    "datoLocal": "Rosario está en un corredor de tornados que va de Mendoza a Misiones. Para saber qué pasa en la ciudad hay que mirar las alertas del Servicio Meteorológico.",
-    "ideaNota": "Pedirle a un meteorólogo que explique en cámara cómo se lee una imagen satelital."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/d72e8d61070857fb9c2c82f37c36de25/adjuntos/203/imagenes/103/607/0103607327/1200x675/smart/image-2026-12-22t123925922.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/8bfa1fc1aa0abf65b6131fd5a9664de6/adjuntos/203/imagenes/103/606/0103606447/642x0/smart/tormenta-santa-fe.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/22/e_1797945512_52400.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-video-supercelda-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Felix-Mittermeier / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué significan esos colores",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se ve",
-     "titular": "Un grupo de tormentas, no una sola",
-     "texto": "Es un **sistema de mesoescala**: varias tormentas juntas que ocupan **cientos de kilómetros**. Que la mancha cubra una ciudad no implica que ahí llueva o caiga granizo igual."
-    },
-    {
-     "etiqueta": "El riesgo",
-     "titular": "Puede llevar a malas decisiones",
-     "texto": "La meteoróloga **Vanessa Balchunas** advierte que estas imágenes confunden a quien tiene que salir. El sistema sí fue fuerte: hubo **nueve provincias** en alerta naranja a la vez."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-carrizo-clasico-sancion",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Newell’s quiere que le bajen la sanción a Carrizo para el clásico",
-   "resumen": "El defensor tiene cuatro fechas de suspensión y se perdería el partido con Central del 14 de febrero. El club busca que queden en tres.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/newells-central-la-4-fecha-del-apertura-el-parque-quieren-reducir-la-sancion-lucas-carrizo-n10299021.html",
-   "fecha": "2026-12-22T15:16:00-03:00",
-   "tanda": "2026-12-22-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece justa la sanción de cuatro fechas a Carrizo?",
-    "datoLocal": "El clásico se juega en el Coloso por la cuarta fecha: con una menos de castigo, Carrizo llegaría justo.",
-    "ideaNota": "Salir por el Parque a preguntar quién debería reemplazar a Carrizo si no llega."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ede3456bc8b1dd5874e5a756dd617eb1/adjuntos/203/imagenes/103/513/0103513263/lucas-carrizo-newells-union.jpeg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a276425ab20d880fd0cf84f5608436fb/adjuntos/203/imagenes/103/555/0103555934/1200x675/smart/image-67.png",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/bc6ac17b20e6f32581038b66c59116e0/adjuntos/203/imagenes/103/605/0103605605/toto.jpg?2026-12-21-18-13-03",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-carrizo-clasico-sancion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: planet_fox / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué partidos se perdería",
-   "carrusel": [
-    {
-     "etiqueta": "Por qué lo castigaron",
-     "titular": "La roja en La Plata",
-     "texto": "Lo expulsaron al final del partido con **Gimnasia**, por agredir a un rival. El Tribunal de Disciplina de la AFA le dio **cuatro fechas**, que corren desde el inicio del Apertura 2027."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El pedido ya está en marcha",
-     "texto": "El club inició gestiones para que sean **tres fechas** y **Berizzo** lo tenga ante Central. La rebaja **no está confirmada**."
     }
    ]
   },
@@ -1916,79 +2062,6 @@
      "etiqueta": "La sesión",
      "titular": "El peronismo se abstuvo",
      "texto": "Las **85 abstenciones** fueron del bloque peronista y la izquierda votó en contra. Después seguía el debate del **Súper RIGI**, para inversiones de más de **US$ 1.000 millones**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-trueno-rosario-lunario",
-   "cat": "noticias-am",
-   "volanta": "MÚSICA",
-   "titulo": "Trueno toca en Rosario el 27 de febrero: ya se venden entradas",
-   "resumen": "El rapero de La Boca se suma a las Noches del Lunario 2027. Será un sábado, en La Segunda Seguros Arena.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/espectaculos/trueno-anuncio-una-fecha-en-rosario-en-el-marco-de-las-noches-del-lunario/12/2026/",
-   "fecha": "2026-12-22T12:28:00-03:00",
-   "tanda": "2026-12-22-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema de Trueno no puede faltar en el show?",
-    "datoLocal": "El campo general cuesta $50.000 en preventa. Las entradas se consiguen en entradaplay.com.",
-    "ideaNota": "Buscar raperos de las plazas rosarinas y preguntarles qué significa Trueno para la escena local."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Trueno-2.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/Trueno-sera-uno-de-los-artistas-que-formaran-parte-de-las-Noches-del-Lunario-2027-1.webp",
-     "fuente": "Rosario la Ciudad",
-     "credito": "Rosario la Ciudad",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldiario.com/wp-content/uploads/2026/11/DSC07675-scaled.jpg",
-     "fuente": "El Diario (Venezuela)",
-     "credito": "El Diario (Venezuela)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldiario.com/wp-content/uploads/2026/11/DSC07483-1200x800.jpg",
-     "fuente": "El Diario (Venezuela)",
-     "credito": "Aldenix David Ocanto / El Diario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-trueno-rosario-lunario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de precios y fechas del ciclo",
-   "carrusel": [
-    {
-     "etiqueta": "El show",
-     "titular": "Sábado 27 de febrero de 2027",
-     "texto": "Es en **La Segunda Seguros Arena**. La preventa del campo general está a **$50.000**. El horario todavía no se informó."
-    },
-    {
-     "etiqueta": "El ciclo",
-     "titular": "Antes llegan los Kuryaki",
-     "texto": "Las Noches del Lunario abren el **13 de febrero** con **Illya Kuryaki and The Valderramas** en el Anfiteatro Municipal."
     }
    ]
   },
@@ -2363,63 +2436,6 @@
      "etiqueta": "Para ir",
      "titular": "Sábado 26, desde las 19",
      "texto": "La cita es en **Alem y Gaboto**, con **entrada gratuita** y buffet toda la noche. Organiza la Biblioteca Popular **Constancio C. Vigil**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-alerta-hasta-nochebuena",
-   "cat": "alerta",
-   "volanta": "CLIMA",
-   "titulo": "La alerta por tormentas en Rosario se estira hasta el jueves 24",
-   "resumen": "El Servicio Meteorológico amplió el aviso amarillo. Lo más fuerte puede llegar entre el miércoles a la tarde y la mañana de Nochebuena.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/extendieron-el-alerta-tormentas-rosario-el-jueves-nochebuena-n10298953.html",
-   "fecha": "2026-12-22T11:22:00-03:00",
-   "tanda": "2026-12-22-1222",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Festejás al aire libre o ya armaste el plan B?",
-    "datoLocal": "Abarca Rosario y los departamentos San Lorenzo, Iriondo y Constitución. Reclamos: 103 de Protección Civil o MuniBot, 341-5-440147.",
-    "ideaNota": "Preguntar en la calle quiénes cambiaron el patio por el comedor para la cena del 24."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f76521cefe2f091b0d27094430ed9e89/adjuntos/203/imagenes/103/045/0103045875/lluvia-1.jpg",
-     "fuente": "La Capital",
-     "credito": "Héctor Rio / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/71ead8bf318592366f58321e414de791/adjuntos/203/imagenes/102/673/0102673167/2025-09-11-clima-by_vbenedetto-81069263.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-alerta-hasta-nochebuena-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Felix-Mittermeier / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo viene el tiempo hasta Navidad",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se espera",
-     "titular": "Granizo y ráfagas de hasta 90 km/h",
-     "texto": "El cálculo oficial es de **40 a 70 mm** de lluvia, con marcas más altas en algunas localidades. También puede haber **granizo** y mucha actividad eléctrica."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El viernes afloja, el sábado mejora",
-     "texto": "Para el **25** quedarían chaparrones aislados y el sábado se afirma la mejora. Consejo: **retirar objetos** de balcones y no tocar columnas ni cables."
     }
    ]
   },
