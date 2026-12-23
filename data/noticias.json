@@ -1,7 +1,948 @@
 {
- "actualizado": "2026-12-23T11:21:02-03:00",
- "tanda": "2026-12-23-1121",
+ "actualizado": "2026-12-23T18:28:14-03:00",
+ "tanda": "2026-12-23-1828",
  "items": [
+  {
+   "id": "2026-12-23-newells-real-madrid-leyendas",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Newell’s y Real Madrid, en un partido de leyendas en el Coloso",
+   "resumen": "Sería el sábado 16 de enero a las 19, a cien años del amistoso que la Lepra ganó 4 a 0. Lo organiza una productora y falta el anuncio oficial de los clubes.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/23/newells-y-real-madrid-disputaran-un-partido-de-leyendas-en-rosario-los-detalles/",
+   "fecha": "2026-12-23T17:45:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué ídolo leproso no podés dejar afuera de este partido?",
+    "datoLocal": "Se jugaría en el Parque Independencia. Las entradas todavía no están a la venta: los detalles se darían en los próximos días.",
+    "ideaNota": "Buscar en el Parque a hinchas que cuenten qué saben del 4 a 0 de 1927"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lmneuquen.com/p/136df9fb4c2a0ea25fcb512dffa59931/adjuntos/195/imagenes/008/470/0008470458/1200x675/smart/newells-madrid.png",
+     "fuente": "LM Neuquén",
+     "credito": "LM Neuquén",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lmneuquen.com/p/fa101611fb500b690e16c238c9547dcd/adjuntos/195/imagenes/008/470/0008470456/770x0/smart/nob-rm.jpg",
+     "fuente": "LM Neuquén",
+     "credito": "LM Neuquén",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-newells-real-madrid-leyendas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué figuras vendrían",
+   "carrusel": [
+    {
+     "etiqueta": "Los nombres",
+     "titular": "De Maxi Rodríguez a Luis Figo",
+     "texto": "Por Newell’s suenan **Maxi Rodríguez**, Bernardi, Vella, Pablo Pérez y Duscher. Del lado español, **Luis Figo**, Makelele y Karembeu. Las listas no son oficiales."
+    },
+    {
+     "etiqueta": "La historia",
+     "titular": "El 4 a 0 de 1927",
+     "texto": "El **17 de julio de 1927** el Madrid pasó por el Parque en su gira americana y perdió **4 a 0**: uno de Aguirre, dos de Francia y uno de Libonatti."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-milei-rosemblat-que-dijo",
+   "cat": "ahora",
+   "volanta": "ENTREVISTA",
+   "titulo": "Milei y Rosemblat, cara a cara: jubilados, ANDIS y cruces",
+   "resumen": "El Presidente recibió al periodista en Casa Rosada y negó que se les pegue a los jubilados. El tramo más tenso fue por los audios que mencionan a su hermana Karina.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/politica/milei-nego-la-represion-a-jubilados-en-la-entrevista-con-pedro-rosemblat_a6b2c251be3dc44542e1b3205",
+   "fecha": "2026-12-23T16:53:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste la entrevista? ¿Qué momento te quedó?",
+    "datoLocal": "Uno de los temas fue la jubilación mínima, que la nota ubica en $453 mil: Milei admitió que puede ser poca plata.",
+    "ideaNota": "Preguntarles a jubilados en la peatonal qué les pareció lo que se dijo de sus haberes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Screenshot-2026-12-23-165126-6b2c262fc8d2c.webp",
+     "fuente": "Telefe Rosario",
+     "credito": "Captura Gelatina / Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/KF7NLWVI6ZHVTMCKGKPO64CHBQ.jpg?auth=7208c33028cf06ed5723340f145ef8d85c1c3ff5f750317bb7aca514d20a88fb&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Elekes Andor / CC BY 4.0",
+     "licencia": "libre",
+     "relacion": "protagonista"
+    }
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lRtb_E_ve3k",
+    "plataforma": "YouTube",
+    "autor": "Gelatina",
+    "credito": "Video: Gelatina en YouTube",
+    "nota": "Transmisión original del canal que hizo la entrevista, insertada en la nota de Rosario3"
+   },
+   "carruselBajada": "Mirá los momentos más tensos",
+   "carrusel": [
+    {
+     "etiqueta": "Jubilados",
+     "titular": "“A los jubilados no se les pega”",
+     "texto": "Milei habló de infiltrados en las marchas y pidió tiempo para reformar el sistema. La charla salió en vivo por Gelatina y pasó los **550 mil espectadores** en minutos."
+    },
+    {
+     "etiqueta": "El cruce",
+     "titular": "La causa ANDIS, el pico de tensión",
+     "texto": "Consultado por presuntos sobreprecios en remedios, dijo que **Spagnuolo** debe defenderse en la Justicia y sostuvo que los audios sobre **Karina Milei** eran falsos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-femicidio-lucia-fagunde-preventiva",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Femicidio de Lucía Fagunde: su pareja quedó en prisión preventiva",
+   "resumen": "Imputaron a un hombre de 26 años por el crimen de la joven de 23, baleada el 15 de diciembre. La familia se concentró en el Centro de Justicia Penal.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/femicidio-en-rosario-imputaron-a-joven-de-26-anos-por-el-crimen-de-su-pareja-y-quedo-preso_624379",
+   "fecha": "2026-12-23T16:43:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué falta para llegar a tiempo en los casos de violencia de género?",
+    "datoLocal": "El ataque fue en una casa de Carrasco al 2000, según la Fiscalía. Lucía murió horas después en el HECA.",
+    "ideaNota": "Hablar con la familia de Lucía y con organizaciones que acompañan a víctimas en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.pagina12.com.ar/resizer/v2/L22SIZLNMFCHDPM5OWRWYM673Q.jpeg?smart=true&auth=e38d26dd3fedcc76d3a01469d81251b115ceeec873caec41923da11c324fc73e&width=1200&height=630",
+     "fuente": "Página 12",
+     "credito": "Gentileza / Página 12",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/548ece7e-0cc4-40f9-9d4d-16d48fd7b2e4.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/315514c94dbe96c170677eb4d378a0eb/adjuntos/203/imagenes/103/553/0103553440/2026-11-25-centro-justicia-penal-by_vbenedetto-82379642.jpg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-femicidio-lucia-fagunde-preventiva-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pixel2013 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué dice la acusación",
+   "carrusel": [
+    {
+     "etiqueta": "La causa",
+     "titular": "Femicidio y arma de guerra",
+     "texto": "El juez **Alejandro Negroni** dictó la preventiva. El fiscal Urruticoechea lo acusa de **femicidio calificado** y de portar ilegalmente una pistola calibre 45."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "Un vínculo con violencia, según Fiscalía",
+     "texto": "Para la acusación hubo **violencia física y psicológica** en una relación que empezó cuando ella tenía **13 años**. Al hombre lo detuvieron en el Hospital Alberdi."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-rutas-7-8-33-camara-federal",
+   "cat": "noticias",
+   "volanta": "LA REGIÓN",
+   "titulo": "Rutas 7, 8 y 33: la Cámara Federal ratificó que hay que repararlas",
+   "resumen": "El tribunal rechazó las apelaciones de Vialidad Nacional y Corredores Viales. La orden alcanza al departamento General López, pero no tiene fecha de cierre de obra.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/la-camara-federal-confirmo-la-orden-de-reparar-las-rutas-7-8-y-33-en-el-sur-santafesino_624417",
+   "fecha": "2026-12-23T17:35:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál es el peor tramo de la 33 que te tocó manejar?",
+    "datoLocal": "La 33 es el camino de Rosario a Venado Tuerto. De esa ruta se tiene que hacer cargo Vialidad Nacional en forma directa.",
+    "ideaNota": "Recorrer la ruta 33 y registrar los baches con camioneros y vecinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1780925506359/sites/rosario3/img/2025/12/09/ruta_33_desastre_1.jpg_815021172.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/61f94666-fabf-4edc-8b97-d21102fc311b.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/0a810213174708e8b2b8f41c6a1e1a24/adjuntos/203/imagenes/103/566/0103566014/rutas-nacionales-8-y-33-2.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-rutas-7-8-33-camara-federal-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: QuinceCreative / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate quién tiene que arreglarlas",
+   "carrusel": [
+    {
+     "etiqueta": "El fallo",
+     "titular": "Quién se ocupa de cada ruta",
+     "texto": "**Vialidad Nacional** responde por la **33**. En la **7 y la 8** trabajan las concesionarias, aunque el organismo tiene que controlarlas."
+    },
+    {
+     "etiqueta": "El origen",
+     "titular": "Un amparo de Venado Tuerto",
+     "texto": "Lo presentó la senadora provincial **Leticia Di Gregorio**. Entre las pruebas hay **55 actas** de 2024 por incumplimientos de contrato."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-peaje-solis-cocaina-tiroteo",
+   "cat": "noticias",
+   "volanta": "NARCOTRÁFICO",
+   "titulo": "Tiroteo en un peaje de la ruta 8 y hasta 800 kilos de cocaína",
+   "resumen": "Gendarmería frenó dos camionetas en Solís, provincia de Buenos Aires, y detuvo a cinco personas. Investigan si hay lazos con narcos rosarinos; el pesaje es preliminar.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/policiales/tiroteo-en-un-peaje-bonaerense-cinco-detenidos-dos-heridos-800-kilos-de-cocaina-y-posibles-conexiones-con-narcos-rosarinos-20261223-0042.html",
+   "fecha": "2026-12-23T15:39:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Pasaste por ese peaje esta mañana? Contanos qué viste",
+    "datoLocal": "El operativo fue a unos 200 km de Rosario y sería parte de una causa federal con jurisdicción en la ciudad. Ese vínculo no está confirmado.",
+    "ideaNota": "Consultar en Tribunales Federales de Rosario qué causa llevó al operativo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798051143862/sites/rosario3/img/2026/12/23/peaje_de_solis_droga.jpg_1070541448.jpg",
+     "fuente": "Rosario3",
+     "credito": "FM El Mundo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.mdzol.com/social/2004247-675d1fd99d.jpg",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/edf020ba22a8-captura-1.jpg",
+     "fuente": "Perfil",
+     "credito": "Captura de video / Perfil",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-peaje-solis-cocaina-tiroteo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: diegoparra / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.facebook.com/reel/1907644450266698/",
+    "plataforma": "Facebook",
+    "autor": "Camionero, cuenta sin identificar",
+    "credito": "Video: gentileza de un camionero, vía Facebook",
+    "nota": "Grabado por un camionero en el peaje, insertado en la nota de Rosario3. Verificar la cuenta antes de acreditar"
+   },
+   "carruselBajada": "Mirá cómo fue el operativo",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "Más de 15 disparos en el peaje",
+     "texto": "Los gendarmes pararon una **Amarok** y una **Saveiro**. Una tercera camioneta apareció en Parada Robles. Un camionero filmó la escena."
+    },
+    {
+     "etiqueta": "En duda",
+     "titular": "Lo que falta confirmar",
+     "texto": "Se habla de entre **700 y 800 kilos**. También hay versiones distintas sobre los heridos. No se difundieron los nombres de los **cinco detenidos**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-perpetua-crimen-marcelo-molina",
+   "cat": "noticias",
+   "volanta": "ROLDÁN",
+   "titulo": "Perpetua para madre, hija y un cómplice por el crimen de Molina",
+   "resumen": "Un tribunal de Rosario condenó a los tres por el asesinato de Marcelo Molina, en enero de 2025. Según la acusación, quemaron el cuerpo, que nunca apareció.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/triple-perpetua-para-madre-e-hija-y-un-complice-por-el-crimen-de-marcelo-molina-en-roldan_624375",
+   "fecha": "2026-12-23T15:51:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te acordabas de este caso que sacudió a Roldán?",
+    "datoLocal": "A la víctima la mataron en su casa de Las Heras al 800, en Roldán.",
+    "ideaNota": "Entrevistar a la fiscal Carla Ranciari sobre cómo se prueba un crimen sin cuerpo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/f999b084-3a8b-44a3-957d-bf487126822d.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_540/2026/12/Captura-de-pantalla-2026-12-23-135807-6b2bfdbb9a360.webp",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/315514c94dbe96c170677eb4d378a0eb/adjuntos/203/imagenes/103/553/0103553440/2026-11-25-centro-justicia-penal-by_vbenedetto-82379642.jpg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-perpetua-crimen-marcelo-molina-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: qimono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo reconstruyeron el crimen",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "Un plan para matarlo y robarle",
+     "texto": "El **3 de enero de 2025** lo siguieron hasta su casa. Después se llevaron su camioneta **Saveiro**, herramientas y electrodomésticos."
+    },
+    {
+     "etiqueta": "Las pruebas",
+     "titular": "Qué encontraron los investigadores",
+     "texto": "El celular, los papeles y la carabina de Molina estaban cerca del **río Monje**. La camioneta apareció en un allanamiento del **4 de diciembre de 2025**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-snitch-harry-potter-monumento",
+   "cat": "viral",
+   "volanta": "ROSARIO",
+   "titulo": "Una snitch gigante de Harry Potter apareció en el Monumento",
+   "resumen": "La réplica de la pelota alada del quidditch se puede visitar hasta el 3 de enero. Es parte de la promoción de la nueva serie, que se estrena este viernes.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/zoom/rosario-se-suma-la-expectativa-la-nueva-serie-harry-potter-n10299182.html",
+   "fecha": "2026-12-23T12:37:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ya te sacaste la foto? Mandanos la tuya",
+    "datoLocal": "Está junto al Monumento a la Bandera hasta el domingo 3 de enero, con lugar para sacarse fotos.",
+    "ideaNota": "Ir al Monumento con fans disfrazados y grabar las reacciones de la gente"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c9efa440e5ec65770c16fceb3eafde2a/adjuntos/203/imagenes/103/609/0103609522/1200x675/smart/snitch.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798044368234/sites/rosario3/img/2026/12/23/harry_potter.jpg_670192535.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-snitch-harry-potter-monumento-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: _badun / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá hasta cuándo se puede visitar",
+   "carrusel": [
+    {
+     "etiqueta": "La visita",
+     "titular": "La pelota dorada, al lado del Monumento",
+     "texto": "Queda instalada **hasta el 3 de enero**. En Buenos Aires hay otra en el Obelisco y recrearon el **andén 9¾** en Retiro."
+    },
+    {
+     "etiqueta": "La serie",
+     "titular": "Estreno doble en Navidad",
+     "texto": "Arranca el **viernes 25** en HBO Max con dos capítulos. Los demás salen los lunes, del **4 de enero al 8 de febrero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-jorge-80-anos-secundario-unr",
+   "cat": "viral",
+   "volanta": "HISTORIAS",
+   "titulo": "A los 80 terminó el secundario en la UNR y fue abanderado",
+   "resumen": "Jorge es de Roldán y había dejado los estudios de joven por el trabajo y una mudanza a Misiones. Ahora quiere anotarse en Literatura.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/a-los-80-anos-completo-el-secundario-en-la-unr-y-ahora-suena-con-estudiar-literatura-pid2575465",
+   "fecha": "2026-12-23T15:50:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a alguien que volvió a estudiar de grande? Etiquetalo",
+    "datoLocal": "Cursó en la escuela secundaria de la Universidad Nacional de Rosario y vive en Roldán.",
+    "ideaNota": "Visitar a Jorge en Roldán y acompañarlo a anotarse en la facultad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/f-bartolacci-1797901382-4057410740471560853-3208673308-6b2c17f14ce96.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-jorge-80-anos-secundario-unr-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé la historia de Jorge",
+   "carrusel": [
+    {
+     "etiqueta": "El camino",
+     "titular": "Lo convenció su hija mayor",
+     "texto": "Trabajó **20 años** en construcción y la escuela quedó pendiente. Una charla con su hija lo animó a volver y terminó llevando **la bandera**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "De San Martín a la Literatura",
+     "texto": "Lee, escribe y dio conferencias sobre el general San Martín. **Química** fue lo que más le costó. El próximo paso es la carrera de **Literatura**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-arbol-auto-9-de-julio",
+   "cat": "noticias",
+   "volanta": "TEMPORAL",
+   "titulo": "Un árbol cayó de raíz y aplastó un auto en barrio Martín",
+   "resumen": "Fue en 9 de Julio al 500, tras una noche con unos 60 milímetros de lluvia en Rosario. No hubo heridos.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/un-arbol-cayo-sobre-un-auto-tras-la-tormenta-pid2575455",
+   "fecha": "2026-12-23T13:36:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hay un árbol peligroso en tu cuadra? Mandanos la foto",
+    "datoLocal": "Protección Civil recibió unos 40 reclamos por ramas y árboles. En la cuadra piden revisar ejemplares inclinados y copas pegadas a los cables.",
+    "ideaNota": "Relevar con vecinos de barrio Martín los árboles inclinados que reclamaron"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798047853993/sites/rosario3/img/2026/12/23/auto.jpg_815021172.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Captura-de-pantalla-2026-12-23-133119-6b2bf88d578cd.webp",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-arbol-auto-9-de-julio-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó el auto",
+   "carrusel": [
+    {
+     "etiqueta": "El árbol",
+     "titular": "Techo hundido y parabrisas roto",
+     "texto": "Cayó sobre un **Toyota Etios** estacionado y una rama quedó en los cables. Lo sacaron con una **grúa** y después reabrieron la calle."
+    },
+    {
+     "etiqueta": "La tormenta",
+     "titular": "Unos 60 milímetros en una noche",
+     "texto": "Se midieron **57 mm** en Protección Civil y **60 mm** en el sur. Hubo anegamientos y se cortó el show de **Fito Páez** en el Anfiteatro."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-policias-combustible-seis-condenas",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Nafta de los patrulleros: condenaron a otros seis policías",
+   "resumen": "Aceptaron tres años de prisión en un juicio abreviado por el desvío de fondos de la Unidad Regional II. Ya son 15 las condenas en la causa.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/desvio-de-fondos-para-combustible-en-la-urii-condenaron-a-otros-seis-policias/",
+   "fecha": "2026-12-23T11:45:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué control pondrías sobre la plata de los patrulleros?",
+    "datoLocal": "La maniobra se investiga en una estación de servicio de Ovidio Lagos al 3900.",
+    "ideaNota": "Reconstruir con la Fiscalía cómo funcionaba la sobrefacturación"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/jefaturaII.jpeg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1778790205530/sites/rosario3/img/2025/11/18/policias-acosta-dominguez-ur2.jpg_674994428.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1774101102621/sites/rosario3/img/2023/05/30/jefatura_policia_unidad_regional_2.jpg_815021172.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-policias-combustible-seis-condenas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: chapay / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué falta del juicio",
+   "carrusel": [
+    {
+     "etiqueta": "Las penas",
+     "titular": "Prisión, multas e inhabilitación",
+     "texto": "Además de los **3 años**, pagan multas de entre **3 y 9 millones de pesos** y no pueden ocupar cargos públicos."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El resto irá a juicio en 2027",
+     "texto": "Hay **21 policías y 4 civiles** en la causa. Fiscalía pide **12 años** para Daniel Acosta, extitular de la Unidad, y **14** para Rodrigo Domínguez."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-schmuck-intendencia-2027",
+   "cat": "noticias",
+   "volanta": "ELECCIONES 2027",
+   "titulo": "Schmuck quiere ser intendenta: “Tengo la vocación”",
+   "resumen": "La presidenta del Concejo dijo en Radio 2 que buscaría la candidatura, a 50 días del cierre de listas. Aclaró que sería una decisión colectiva.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/politica/schmuck-quiere-ser-intendenta-no-dependo-de-ningun-varon-mi-candidatura-es-una-decision-colectiva-20261223-0021.html",
+   "fecha": "2026-12-23T11:14:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué tema debería resolver primero la próxima intendencia?",
+    "datoLocal": "En 2027 se elige quién sucede a la gestión de Pablo Javkin en la Municipalidad.",
+    "ideaNota": "Armar una ronda de vecinos con el tema que le pedirían a cada precandidato"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798035294672/sites/rosario3/img/2026/12/23/schmuck1.jpg_815021171.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.letrap.com.ar/p/28c2ee2bb2480af4c6580281c56cd35e/adjuntos/349/imagenes/100/005/0100005259/1200x630/smart/maria-eugenia-schmuck.jpg",
+     "fuente": "Letra P",
+     "credito": "Letra P",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.letrap.com.ar/p/184db82b79e6ebf7ef165d9d9d3fc767/adjuntos/349/imagenes/100/158/0100158294/1260x0/smart/javkin-schmuck-concejopng.png",
+     "fuente": "Letra P",
+     "credito": "Letra P",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-schmuck-intendencia-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ClickerHappy / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué balance hizo",
+   "carrusel": [
+    {
+     "etiqueta": "Qué dijo",
+     "titular": "Balance de su paso por el Concejo",
+     "texto": "Rescató la prohibición de los **cuidacoches** y la regulación de las **apps de transporte**. Lamentó que no hubiera votos unánimes."
+    },
+    {
+     "etiqueta": "Seguridad",
+     "titular": "Los números que mostró",
+     "texto": "Afirmó que los homicidios pasaron de **252 en 2023 a 68**, una baja del **73%**, y lo atribuyó al trabajo conjunto de Municipio y Provincia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-capibaras-plantel-camisetas-2027",
+   "cat": "deporte",
+   "volanta": "RUGBY",
+   "titulo": "Capibaras XV mostró plantel y camisetas en el Hipódromo",
+   "resumen": "Son 41 jugadores para el Súper Rugby Américas 2027, 20 de ellos de Rosario. El debut será el 19 de febrero ante Peñarol, también en el Hipódromo.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/deportes/capibaras-xv-presento-su-plantel-y-nuevas-camisetas-para-el-super-rugby-americas-2027-20261223-0031.html",
+   "fecha": "2026-12-23T13:17:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Con cuál de las tres camisetas te quedás?",
+    "datoLocal": "El primer partido se juega en Rosario, el viernes 19 de febrero. El Jockey Club es el club que más jugadores aporta: siete.",
+    "ideaNota": "Llevar las camisetas a los clubes de la ciudad y que voten los pibes del rugby"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798042648137/sites/rosario3/img/2026/12/23/rugby_plantel_capiabaras_2027_crxdito_martxn_perego_prensa_capibaras_xv.jpeg_726409099.jpeg",
+     "fuente": "Rosario3",
+     "credito": "Prensa Capibaras XV / M. Perego",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798043112793/sites/rosario3/img/2026/12/23/rugby_camisetas_capiabaras_2027_crxdito_martxn_perego_prensa_capibaras_xv.jpg_1121229225.jpg",
+     "fuente": "Rosario3",
+     "credito": "Prensa Capibaras XV / M. Perego",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.unosantafe.com.ar/p/3afd1fa3faf0f7d8ed9da9e7a9211633/adjuntos/204/imagenes/103/608/0103608752/642x0/smart/image.png",
+     "fuente": "Uno Santa Fe",
+     "credito": "Prensa Capibaras XV",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-capibaras-plantel-camisetas-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: TheOtherKev / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo son las camisetas nuevas",
+   "carrusel": [
+    {
+     "etiqueta": "El equipo",
+     "titular": "Seis refuerzos de afuera",
+     "texto": "Llegan, entre otros, **Tomás Bartolini**, excapitán de Tarucas, y el hooker **Ignacio Dorronsoro**, con cinco años en Italia. La pretemporada empieza el 14 de enero."
+    },
+    {
+     "etiqueta": "La camiseta",
+     "titular": "Tres provincias en un diseño",
+     "texto": "La alternativa une el **azul de Rosario**, el **celeste de Santa Fe** y el **rojo de Entre Ríos**. En su primer año llegaron a semifinales."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-ypf-paquetes-captura-internacional",
+   "cat": "noticias",
+   "volanta": "EL PAÍS",
+   "titulo": "Paquetes explosivos a YPF: piden la captura internacional",
+   "resumen": "La Justicia busca a Tomás Schenberger, señalado como presunto autor de los envíos. Lo ubicaron por una huella en la nota que iba con el explosivo.",
+   "fuente": "Los Andes",
+   "url": "https://www.losandes.com.ar/policiales/identificaron-al-sospechoso-enviar-paquetes-bomba-ypf-emitieron-orden-captura-internacional-n6018957",
+   "fecha": "2026-12-23T14:45:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te preocupa la seguridad de los envíos por correo?",
+    "datoLocal": "No hay vínculo con Rosario en la nota. Los paquetes se despacharon en Buenos Aires el 19 de diciembre.",
+    "ideaNota": "Consultar en correos de Rosario qué controles se hacen a los envíos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/export/sites/rosario3/img/2026/12/23/explosivo.jpg_1139109862.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798052710882/sites/rosario3/img/2026/12/23/elementos.jpg_220820942.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/010a2dd874c3e79be17bdca3df4694c8/adjuntos/368/imagenes/100/778/0100778724/1000x0/smart/image.png",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-ypf-paquetes-captura-internacional-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo dieron con él",
+   "carrusel": [
+    {
+     "etiqueta": "La pista",
+     "titular": "Una huella y las cámaras",
+     "texto": "El juez **Ariel Lijo** ordenó la captura. Los envíos iban al titular de YPF, **Horacio Marín**, y a un funcionario de Parques Nacionales."
+    },
+    {
+     "etiqueta": "El operativo",
+     "titular": "Un detenido en Avellaneda",
+     "texto": "Allanaron un inmueble y detuvieron a un hombre de **43 años**. Hallaron manuales, cables y temporizadores. Los dos paquetes fueron **neutralizados**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-guillermo-presentacion-racing",
+   "cat": "deporte",
+   "volanta": "RACING",
+   "titulo": "Guillermo ya es DT de Racing y firmó hasta 2028",
+   "resumen": "El Mellizo fue presentado en Avellaneda junto a Diego Milito. Pidió confianza a los hinchas y dijo que tuvo ofertas del exterior.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/deportes/guillermo-barros-schelotto-fue-presentado-como-nuevo-entrenador-de-racing-al-hincha-le-pido-que-apoye-y-que-confie-20261223-0052.html",
+   "fecha": "2026-12-23T16:50:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le va a ir bien a Guillermo en Racing?",
+    "datoLocal": "Es uno de los cambios de banco de la Liga Profesional, la que juegan Central y Newell’s en 2027.",
+    "ideaNota": "Comparar en un informe los DT nuevos que van a enfrentar Central y Newell’s"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/3BIVRTSZ6FFZRDMQBQCJDXAKWY.png?auth=371dddb3bfafe23ff4976f2c5e64dd8c637e79d0342152699af2c2afa5febcbe&focal=281%2C184&width=1200&height=675&quality=70",
+     "fuente": "Canal 26",
+     "credito": "NA",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/OGWW4HHYTNHLRFBMD7E4CNAJCI.png?auth=24c64656204947dcb1b989c9c5c772f14f4dfe348863cc3fd7d3005b90af1335&smart=true&width=1200&height=668&quality=70",
+     "fuente": "Canal 26",
+     "credito": "NA",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.lanueva.com/122026/1798022001356.jpg",
+     "fuente": "La Nueva",
+     "credito": "NA / La Nueva",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-guillermo-presentacion-racing-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué prometió el Mellizo",
+   "carrusel": [
+    {
+     "etiqueta": "El técnico",
+     "titular": "Un interés que venía de 2015",
+     "texto": "Contó que hablaba con Racing desde que dejó Lanús, en **2015**. Primero va a **evaluar el plantel** y recién después buscará refuerzos."
+    },
+    {
+     "etiqueta": "El presidente",
+     "titular": "Milito asumió la culpa del 2026",
+     "texto": "Se definió como el **máximo responsable** del momento del club. El entrenador apunta a pelear **los primeros puestos** en 2027."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-suardi-277-milimetros",
+   "cat": "noticias",
+   "volanta": "LA REGIÓN",
+   "titulo": "Suardi: 277 milímetros en pocas horas y el agua ya baja",
+   "resumen": "La lluvia del martes anegó calles y campos en el centro-norte santafesino. Una familia dejó su casa por filtraciones y no hubo cortes de luz.",
+   "fuente": "Radio Morteros",
+   "url": "https://www.radiomorteros.com.ar/2026/12/23/suardi-bajo-bastante-el-nivel-de-agua-tras-la-gran-lluvia-del-martes/",
+   "fecha": "2026-12-23T10:03:00-03:00",
+   "tanda": "2026-12-23-1828",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo pasó la tormenta tu localidad? Contanos",
+    "datoLocal": "Para comparar: en Rosario cayeron unos 60 milímetros el martes a la noche.",
+    "ideaNota": "Hablar por videollamada con productores de Suardi sobre las pérdidas en el maíz"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.radiomorteros.com.ar/wp-content/uploads/2026/12/aguasuardiweb.jpg",
+     "fuente": "Radio Morteros",
+     "credito": "Radio Morteros",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.radioestacion.com.ar/wp-content/uploads/2026/12/suardi-inundado1.jpg.webp",
+     "fuente": "Radio Estación",
+     "credito": "Radio Estación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.radiomorteros.com.ar/wp-content/uploads/2026/12/callesuardiweb.jpg",
+     "fuente": "Radio Morteros",
+     "credito": "Radio Morteros",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-suardi-277-milimetros-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó el pueblo",
+   "carrusel": [
+    {
+     "etiqueta": "En el pueblo",
+     "titular": "Dos o tres puntos con agua",
+     "texto": "Según el gobierno local, el nivel **bajó rápido**. Hubo pedidos de bolsas de arena, pero **ni árboles caídos ni cortes de luz**."
+    },
+    {
+     "etiqueta": "En el campo",
+     "titular": "Maíz bajo agua y caminos cortados",
+     "texto": "Un puestero contó a Ecos365 que en su campo cayeron **216 mm**. Los lotes de **maíz** quedaron tapados y todavía no se sabe cuánto se perdió."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-funes-super-whisky",
    "cat": "noticias",
@@ -328,55 +1269,6 @@
    ]
   },
   {
-   "id": "2026-12-23-tren-auto-alvear",
-   "cat": "noticias",
-   "volanta": "ALVEAR",
-   "titulo": "Un auto quedó sobre las vías en Alvear y lo chocó un tren",
-   "resumen": "Dos personas sufrieron heridas leves y fueron trasladadas en ambulancia. No se informó por qué el vehículo estaba detenido en el cruce.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/un-tren-embistio-a-un-automovil-que-quedo-detenido-sobre-las-vias-en-alvear/",
-   "fecha": "2026-12-22T17:49:00-03:00",
-   "tanda": "2026-12-23-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué paso a nivel de la zona te parece más peligroso?",
-    "datoLocal": "Fue en la ruta provincial 225, cerca del ingreso a Cargill, un paso habitual de camiones y trabajadores.",
-    "ideaNota": "Recorrer los pasos a nivel del cordón sur y mostrar qué señales y barreras tienen"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/PORTADAS-WEB-5-16.png",
-     "fuente": "Radiofónica",
-     "credito": "Foto: Dia7 / Radiofónica",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-tren-auto-alvear-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mirokola / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo están los heridos",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "El tren lo embistió en la ruta 225",
-     "texto": "El choque fue el martes, cerca de la **entrada a Cargill**. Hubo **dos heridos leves**, llevados en ambulancia a un centro de salud."
-    },
-    {
-     "etiqueta": "El operativo",
-     "titular": "Llegó un helicóptero, pero no hizo falta",
-     "texto": "Se activó el **código rojo** y fue la aeroemergencia. También trabajaron **bomberos, SIES y policía**. No trascendió por qué el auto se detuvo ahí."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-bullrich-truco-2027",
    "cat": "viral",
    "volanta": "POLÍTICA",
@@ -445,63 +1337,6 @@
      "etiqueta": "El contexto",
      "titular": "Sin confirmación de candidatura",
      "texto": "El martes evitó decir si aceptaría ser **vice de Milei**. Ese día el oficialismo se quedó **sin quórum en el Senado** para el acuerdo con Estados Unidos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-red-bull-f1-buenos-aires",
-   "cat": "deporte",
-   "volanta": "FÓRMULA 1",
-   "titulo": "Red Bull quiere llevar un Fórmula 1 a las calles porteñas en 2027",
-   "resumen": "Sería en el segundo trimestre, dentro de una gira que arranca en Chile el 3 de abril. Todavía no hay fecha, lugar ni piloto confirmados.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/22/un-red-bull-de-formula-1-giraria-en-las-calles-de-buenos-aires-en-2027-detalles-exclusivos/",
-   "fecha": "2026-12-22T19:59:00-03:00",
-   "tanda": "2026-12-23-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En qué avenida de Rosario te gustaría ver un Fórmula 1?",
-    "datoLocal": "Por ahora la gira solo menciona Buenos Aires: el que quiera verlo desde Rosario tendrá que viajar.",
-    "ideaNota": "Preguntar a los fanáticos rosarinos si viajarían y qué circuito callejero armarían en la ciudad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/BFSIIYN7KRFWFAYOT5KZ7DA4A4.jpg?auth=63264db0e640a19a0a25cb59328f7e159166fda8a716f3b86a766963c1d9ced5&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Prensa Red Bull / Infobae",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.0221.com.ar/p/318c14924f1b554d74e75f060a6e21a2/adjuntos/357/imagenes/100/309/0100309510/1400x0/smart/red-bull-buenos-aires-3.png",
-     "fuente": "0221",
-     "credito": "0221",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/2a12859f-6746-4f5b-898c-45579ed43684.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá qué se sabe de la exhibición",
-   "carrusel": [
-    {
-     "etiqueta": "El plan",
-     "titular": "Chile primero, Buenos Aires después",
-     "texto": "La gira empieza el **3 de abril en Santiago** y sumaría Brasil y Guatemala. Acá suenan las calles porteñas o el **autódromo Gálvez**. Falta la confirmación."
-    },
-    {
-     "etiqueta": "Antecedentes",
-     "titular": "Coulthard y Ricciardo ya lo hicieron",
-     "texto": "En **2008**, David Coulthard manejó cerca del Obelisco. En **2012**, Daniel Ricciardo aceleró por **Avenida del Libertador**, en Palermo."
     }
    ]
   },
@@ -855,136 +1690,6 @@
    ]
   },
   {
-   "id": "2026-12-23-malcorra-se-va-de-union",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Malcorra, ex Central, se va de Unión: “Muy caro para ser suplente”",
-   "resumen": "Esa fue la explicación que le dio el club, según contó su representante. Tenía contrato hasta mediados de 2027, con una cláusula de salida en diciembre.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/actualidad-tatengue/union-malcorra-ligaprofesinal-afa-futbol_0_HyY4zXMoVP.html",
-   "fecha": "2026-12-22T21:37:00-03:00",
-   "tanda": "2026-12-23-1021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Canalla: ¿qué recuerdo te dejó Malcorra?",
-    "datoLocal": "Es un jugador muy conocido por el hincha de Central. A los 39 años tiene que definir cómo sigue su carrera.",
-    "ideaNota": "Armar un repaso de sus mejores momentos en Arroyito con hinchas en la calle"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/09/07/eMpaKxZy5_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Manuel Fabatia / El Litoral",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/08/28/WPDLkxkzk_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Manuel Fabatia / El Litoral",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/07/20/Skpxr7E8d_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Prensa Unión",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-malcorra-se-va-de-union-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué se va",
-   "carrusel": [
-    {
-     "etiqueta": "La decisión",
-     "titular": "El club no lo tendrá en cuenta para 2027",
-     "texto": "Había arrancado como titular, pero un **desgarro** le sacó lugar. Pesaron **el sueldo y la edad**, según Radio Eme."
-    },
-    {
-     "etiqueta": "Su enojo",
-     "titular": "No se lo esperaba",
-     "texto": "El mediocampista de **39 años** pensaba tomarse unos días para decidir. Su representante, **Sergio Levinton**, dijo que se va enojado."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-panamericana-dos-muertos",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Dos muertos en choques en la Panamericana en la previa de Nochebuena",
-   "resumen": "Fueron dos accidentes distintos en las primeras horas de este miércoles, en los kilómetros 32 y 46. También hubo al menos cinco heridos.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/23/dos-choques-en-el-acceso-norte-y-el-ramal-pilar-dejaron-dos-muertos-uno-de-los-autos-se-incendio/",
-   "fecha": "2026-12-23T08:26:00-03:00",
-   "tanda": "2026-12-23-1021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajás para las Fiestas? Contanos cómo está la ruta",
-    "datoLocal": "Si viajás de Rosario a Buenos Aires por la autopista, entrás a Capital por este mismo acceso.",
-    "ideaNota": "Ir al peaje de la autopista a Buenos Aires y hablar con quienes viajan para Navidad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/43XAZDMUTJHILN776ZRMSITTII.jpeg?auth=ee08758e6d0f88a5a019bcefe40ee940bdc4dcbf6df476306dd6123b343e88d8&smart=true&width=1200&height=675&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Policía Bonaerense",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.quepasaweb.com.ar/wp-content/uploads/2026/12/choque-panamericana-4.jpg.webp",
-     "fuente": "Qué Pasa",
-     "credito": "Qué Pasa",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/PCY25RESOJB53PNJSKAGR75GPM.jpeg?auth=7d320cf07fbf4ef9935a591cd9a42965edc8d710dc1181b80a6e771e702dda64&smart=true&width=1200&height=1600&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Policía Bonaerense",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-panamericana-dos-muertos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: flo222 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo fueron los choques",
-   "carrusel": [
-    {
-     "etiqueta": "Kilómetro 46",
-     "titular": "Murió una mujer de 45 años",
-     "texto": "Pasó en el **ramal Pilar**, sentido a Capital. Un vehículo se prendió fuego y hubo **cuatro heridos**. No se informó la causa."
-    },
-    {
-     "etiqueta": "Kilómetro 32",
-     "titular": "Una camioneta chocó contra un camión",
-     "texto": "Volcó y murió **el conductor**. La mujer que iba con él fue llevada al hospital de **Pablo Nogués**. El tránsito se desvió por la colectora."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-balance-consumidor-rosario",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1050,177 +1755,6 @@
    ]
   },
   {
-   "id": "2026-12-23-acueducto-fondo-opep",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Santa Fe tomará US$32,5 millones para el acueducto con Córdoba",
-   "resumen": "La Legislatura autorizó el crédito del Fondo OPEP. La plata va a un tramo que llevará agua del Paraná a seis localidades del departamento San Martín.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/politica/acueductointerprovincial-fondoopep-santafe-aguapotable-camaradediputados-acueductobiprovincial-rioparana-sanfrancisco-kuwait-cordoba_0_kvVBTHsiQI.html",
-   "fecha": "2026-12-23T06:01:00-03:00",
-   "tanda": "2026-12-23-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo es el agua que sale de la canilla en tu localidad?",
-    "datoLocal": "No pasa por Rosario: la toma está a la altura de Coronda. Beneficia a pueblos que hoy usan pozos con arsénico, flúor o mucha sal.",
-    "ideaNota": "Ir a una de las localidades del tramo y preguntar a los vecinos cómo se arreglan hoy con el agua"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2025/11/16/OFpqVJ6Lv_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Gobierno de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2025/11/16/viuzt-pTN_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Gobierno de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-acueducto-fondo-opep-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Jana / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé el recorrido de la obra",
-   "carrusel": [
-    {
-     "etiqueta": "El crédito",
-     "titular": "Las dos provincias ponen la mitad",
-     "texto": "El tramo, llamado **bloque D**, se financia con **US$65 millones** del Fondo OPEP. Santa Fe se hace cargo de **US$32,5 millones** y Córdoba del resto."
-    },
-    {
-     "etiqueta": "La obra",
-     "titular": "De Coronda a San Francisco",
-     "texto": "La primera etapa tiene un caño troncal de **144 km** y **345 km** de ramales. El bloque A está en marcha y los **bloques B y C** siguen en licitación."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-colapinto-san-nicolas",
-   "cat": "deporte",
-   "volanta": "AUTOMOVILISMO",
-   "titulo": "Colapinto cayó de sorpresa en el autódromo de San Nicolás",
-   "resumen": "Fue a bancar a su amigo Gabriel Gandulia, que probó el Ford Mustang con el que va a correr en el Turismo Carretera en 2027.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/23/franco-colapinto-sorprendio-con-una-particular-visita-en-medio-de-sus-vacaciones-de-la-formula-1/",
-   "fecha": "2026-12-23T01:15:00-03:00",
-   "tanda": "2026-12-23-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gustaría verlo alguna vez arriba de un TC?",
-    "datoLocal": "Fue acá cerca, en San Nicolás, este martes. Si estuviste en el autódromo y tenés foto o video, mandalo.",
-    "ideaNota": "Buscar a hinchas de la región que se hayan cruzado con Colapinto y reunir sus fotos y videos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.carburando.com/files/2026/12/22/4358/colapinto-estuvo-junto-a-gandulia-en-san-nicolas_1440x810.webp?v=1",
-     "fuente": "Carburando",
-     "credito": "ACTC / Carburando",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/CEIZPDJZZ5ERFPTLCWZRK7MDX4.jpg?auth=7e0f39b6184378cc131d4d9bd4eb1743d48d625fde4ec2b77d000a687525c152&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "IG @santiago.passaglia / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://diarioelnorte.com.ar/wp-content/uploads/2026/12/Santiago-passaglia-colapinto.jpg-768x1024-1.jpeg",
-     "fuente": "Diario El Norte",
-     "credito": "Diario El Norte",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-colapinto-san-nicolas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: schuger / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué hizo en los boxes",
-   "carrusel": [
-    {
-     "etiqueta": "En boxes",
-     "titular": "Miró los datos y dio consejos",
-     "texto": "Siguió la **telemetría** de Gandulia y le sugirió cómo encarar algunas curvas, según contó **Emanuel Moriatis**, responsable del equipo."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Vacaciones con mucha agenda",
-     "texto": "Un día antes había recibido el **Olimpia de Plata** en automovilismo. En San Nicolás también se sacó fotos y grabó un **saludo de Fiestas** para los vecinos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-dybala-boca",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Dybala llegó al país y le preguntaron por Boca: qué contestó",
-   "resumen": "El delantero vino a pasar la Navidad con la familia. Dijo que habla seguido con Paredes, pero que eso no significa nada sobre un pase.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/23/paulo-dybala-conto-como-son-sus-charlas-con-leandro-paredes-y-se-refirio-a-los-rumores-que-lo-vinculan-con-boca-juniors/",
-   "fecha": "2026-12-23T00:49:00-03:00",
-   "tanda": "2026-12-23-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo ves jugando en el fútbol argentino en 2027?",
-    "datoLocal": "Si volviera al país, Central y Newell’s podrían tenerlo enfrente. Por ahora no hay ninguna definición.",
-    "ideaNota": "Preguntar en la peatonal a hinchas de Central y Newell’s qué campeón del mundo les gustaría ver en su club"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/SKO6IQG2VBCXJDJIEPVYXEOR3I.JPG?auth=f7ac8c34180347ea371911388ddaf4fe4c73868cb2d3ff873af6cf1f93761041&smart=true&width=1200&height=836&quality=85",
-     "fuente": "Infobae",
-     "credito": "Matteo Ciambelli / Reuters",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-dybala-boca-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá hasta cuándo tiene contrato",
-   "carrusel": [
-    {
-     "etiqueta": "Qué dijo",
-     "titular": "“Muy bien y feliz” en la Roma",
-     "texto": "Recordó que tiene contrato en Italia y que por **respeto a su club** solo habla de la **Roma**. No descartó volver al fútbol argentino."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Se va el 27 de diciembre",
-     "texto": "Su vínculo termina el **30 de junio de 2027**. En esta temporada lleva **15 partidos** y **cuatro asistencias**, sin goles y con problemas musculares."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-veterano-malvinas-primaria",
    "cat": "viral",
    "volanta": "EMOTIVO",
@@ -1282,79 +1816,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Quiere volver a las islas",
      "texto": "Le gustaría hacer la **secundaria**. Pero su gran deseo es visitar el **cementerio de Darwin**, donde están sus compañeros. Hoy no tiene los medios para viajar."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-murio-jorge-bocacci",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Murió Jorge Bocacci, la voz de Titanes en el Ring",
-   "resumen": "Locutor y periodista, tenía 81 años. También fue una figura de la radio ligada al tango. No se informó de qué murió.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/espectaculos/murio-jorge-bocacci-reconocido-locutor-y-recordada-voz-de-titanes-en-el-ring_624217",
-   "fecha": "2026-12-23T08:25:00-03:00",
-   "tanda": "2026-12-23-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál era tu luchador favorito de Titanes?",
-    "datoLocal": "Los Titanes se vieron en la tele de todo el país. Contanos si en tu casa los miraban y con quién.",
-    "ideaNota": "Juntar recuerdos de rosarinos que miraban Titanes: muñecos, figuritas y fotos de la época"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com//2026/12/23/900/0/jorge-bocacci-2379766.jpg",
-     "fuente": "Exitoína",
-     "credito": "Exitoína",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com//2026/12/23/900/0/jorge-bocacci-2379769.jpg",
-     "fuente": "Exitoína",
-     "credito": "Exitoína",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/12/23/trim/1140/641/jorge-bocacci-2379763.jpg",
-     "fuente": "Exitoína",
-     "credito": "Exitoína",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/55de2085-2446-4ff9-ac75-1af0b690a8fa.jpg?width=1200&height=1600",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-murio-jorge-bocacci-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: paulbr75 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí su recorrido en los medios",
-   "carrusel": [
-    {
-     "etiqueta": "En la tele",
-     "titular": "El presentador de los Titanes",
-     "texto": "Estuvo en el ciclo de **1978 a 1991** y volvió entre **1997 y 2000**. Compartió la pantalla con **Martín Karadagián**."
-    },
-    {
-     "etiqueta": "En la radio",
-     "titular": "Seis Martín Fierro y mucho tango",
-     "texto": "Debutó al micrófono en **1972** y su programa de tango ganó **seis Martín Fierro**. En **2024** lo homenajearon con una placa en Corrientes y Carlos Pellegrini."
     }
    ]
   },
@@ -1599,120 +2060,6 @@
      "etiqueta": "Los horarios",
      "titular": "El 24 y el 31, hasta las 17",
      "texto": "Este miércoles los súper grandes estiran hasta **las 22**. El **viernes 25** no abren, y en el resto de los comercios decide cada dueño."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-pozzi-sigue-preso",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Acusado de estafas en la Bolsa, Pozzi pasará las Fiestas preso",
-   "resumen": "El contador rosarino cumplió un año detenido. La Justicia revisó su situación y resolvió que siga en prisión preventiva.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/la-justicia-determino-que-el-financista-marcelo-pozzi-pasara-las-fiestas-tras-las-rejas/",
-   "fecha": "2026-12-23T07:00:00-03:00",
-   "tanda": "2026-12-23-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alguna vez te ofrecieron una inversión que te hizo dudar?",
-    "datoLocal": "La causa se inició por la denuncia de un empresario rosarino que dijo haber perdido sus ahorros. Todavía no hay condena.",
-    "ideaNota": "Consultar a un especialista cómo chequear si un asesor financiero está habilitado por la CNV"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Proyecto-nuevo-10.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6cdefd3f6461bee2079b4f4e2fa6af1f/adjuntos/203/imagenes/103/553/0103553447/2026-11-25-centro-justicia-penal-by_vbenedetto-82379642.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-pozzi-sigue-preso-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé en qué punto está la causa",
-   "carrusel": [
-    {
-     "etiqueta": "La acusación",
-     "titular": "Qué le imputa la Fiscalía",
-     "texto": "A **Marcelo Pozzi** le atribuyen **estafa y administración fraudulenta** en dos hechos. El Ministerio Público pide **cuatro años de prisión**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Falta la audiencia preliminar",
-     "texto": "No tiene **fecha confirmada**. Ahí la defensa puede volver a pedir que salga. Tampoco está definido si habrá **juicio abreviado**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-guillermo-racing",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Guillermo dejó Vélez y hoy lo presentan en Racing",
-   "resumen": "Barros Schelotto firmó la rescisión el martes. En Liniers lo reemplazaría Gustavo Quinteros, campeón con el club.",
-   "fuente": "La Nueva",
-   "url": "https://www.lanueva.com/nota/2026-12-23-7-32-0-comienza-la-era-barros-schelotto-en-racing-rescindio-con-velez-y-sera-presentado-este-miercoles",
-   "fecha": "2026-12-23T07:32:00-03:00",
-   "tanda": "2026-12-23-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién se movió mejor en el mercado de técnicos?",
-    "datoLocal": "Newell’s es otro de los clubes que cambió de DT para 2027: Berizzo tomó el lugar de Kudelka. En Central sigue Almirón.",
-    "ideaNota": "Armar una placa con los técnicos de 2027 y que los hinchas de Newell’s y Central les pongan nota"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pxcdn.lanueva.com/122026/1798022001356.jpg",
-     "fuente": "La Nueva",
-     "credito": "NA / La Nueva",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/4HD5HRV275E7FLQ3CJOJOX36HA.JPG?auth=2c10236985cde4692cc4d5271435eb0507b1ed676fb8f45c2897f8c4eece0bb3&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-guillermo-racing-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números que dejó en Vélez",
-   "carrusel": [
-    {
-     "etiqueta": "Su paso por Vélez",
-     "titular": "Dos años y 74 partidos",
-     "texto": "Ganó **31**, empató **25** y perdió **18**. “Tanto el club como nosotros necesitábamos un cambio”, dijo al despedirse, según Infobae."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Arranca el sábado en Ezeiza",
-     "texto": "El contrato sería **hasta diciembre de 2028** y su primera práctica, el **sábado 26**. Racing no juega **copas internacionales** en 2027."
     }
    ]
   },
@@ -2091,136 +2438,6 @@
    ]
   },
   {
-   "id": "2026-12-23-central-pretemporada-4-enero",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Central vuelve el 4 de enero: pretemporada corta y en Arroyo Seco",
-   "resumen": "El plantel de Almirón tendrá pocas semanas para preparar un semestre con Apertura y Libertadores. No hay viajes previstos.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/central-ya-tiene-la-fecha-arrancar-la-pretemporada-cara-un-exigente-2027-n10299066.html",
-   "fecha": "2026-12-22T19:15:00-03:00",
-   "tanda": "2026-12-23-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué refuerzo le pedirías a Central para la Copa?",
-    "datoLocal": "El primer partido en Arroyito es en la segunda fecha, contra Sarmiento. El clásico es en la cuarta, de visitante.",
-    "ideaNota": "Estar en Arroyo Seco el 4 de enero para la vuelta al trabajo y armar la lista de altas y bajas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/676bf8b28d53a961d06a52d464d9bee8/adjuntos/203/imagenes/103/243/0103243984/central3vb.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/23e0099087c6d3fa7d1c92d03c7e8c21/adjuntos/203/imagenes/103/243/0103243973/642x0/smart/angel-di-maria-capitan-y-referente-central-iniciara-una-nueva-pretemporada-su-larga-carrera.JPG",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e1d88cdb2285861ab11b0eea02ad9bab/adjuntos/203/imagenes/103/608/0103608025/dimar.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/8d09f24c178403a8556cf0919cb1dc95/adjuntos/203/imagenes/103/608/0103608015/642x0/smart/franco-ibarra-intenta-distribuir-el-partido-river-el-ultimo-central-este-2026.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-central-pretemporada-4-enero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: derJani / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes se van y cómo arranca",
-   "carrusel": [
-    {
-     "etiqueta": "Las bajas",
-     "titular": "Cinco nombres que no siguen",
-     "texto": "Terminan sus préstamos **Ávila, Julián Fernández, Soto y Guillermo Fernández**. A **Marco Ruben** se le vence el contrato y deja el fútbol profesional."
-    },
-    {
-     "etiqueta": "El arranque",
-     "titular": "Riestra, Sarmiento y Tucumán",
-     "texto": "Debuta **de visitante** ante Riestra. Después recibe a **Sarmiento** y a **Atlético Tucumán**, y en la cuarta fecha visita a Newell’s."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-roldan-colectivos-fiestas",
-   "cat": "ahora",
-   "volanta": "ROLDÁN",
-   "titulo": "Colectivos en Roldán: hasta qué hora hay el 24 y el 31",
-   "resumen": "El transporte urbano ya funciona con esquema de verano y un solo recorrido. El 25 de diciembre y el 1° de enero no habrá servicio.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-region/nuevo-horario-verano-y-recorrido-unico-el-transporte-publico-roldan-n10299008.html",
-   "fecha": "2026-12-22T14:17:00-03:00",
-   "tanda": "2026-12-23-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Usás el colectivo en Roldán? ¿Te sirve el horario nuevo?",
-    "datoLocal": "El 24 y el 31, el servicio B anda hasta las 14:17 y el A, hasta las 14:30.",
-    "ideaNota": "Viajar en el recorrido único y preguntar a los pasajeros qué les cambia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/622d3dda6c8a25864334d2cecccb75aa/adjuntos/203/imagenes/103/465/0103465556/1200x675/smart/roldan-colectivo2.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/4f644b2edf66d43667bf6286ce6fd64f/adjuntos/203/imagenes/103/604/0103604980/642x0/smart/whatsapp-image-2026-12-21-at-115018.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-roldan-colectivos-fiestas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: wal_172619 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo queda el recorrido",
-   "carrusel": [
-    {
-     "etiqueta": "El verano",
-     "titular": "Un recorrido único para todos",
-     "texto": "Las líneas A y B suman el trayecto de la C. Pasan **cada una hora**, aproximadamente, entre las **5:25 y las 20:20**."
-    },
-    {
-     "etiqueta": "Hasta cuándo",
-     "titular": "Vuelve a cambiar con las clases",
-     "texto": "El esquema arrancó el **lunes 21** y sigue hasta que empiece el **ciclo lectivo 2027**. La grilla completa está en la web de la Municipalidad."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-murio-clint-eastwood",
    "cat": "noticias-am",
    "volanta": "CINE",
@@ -2298,209 +2515,6 @@
      "etiqueta": "Los premios",
      "titular": "Dos películas, cuatro Oscar",
      "texto": "Ganó mejor director y mejor película con **“Los imperdonables”** (1992) y repitió con **“Million Dollar Baby”** (2004). Sumó **11 nominaciones**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-newells-refuerzos-rios-mazzanti",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Newell’s: Gonzalo Ríos está cerca y quieren a Mazzanti",
-   "resumen": "Tras cerrar a Faravelli, la Lepra busca más refuerzos para Berizzo, que empieza a entrenar al plantel este sábado. Ninguno de los dos está confirmado.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/estadio-3/berizzo-y-el-desafio-de-construir-un-newells-competitivo-para-2027_624144",
-   "fecha": "2026-12-22T22:05:00-03:00",
-   "tanda": "2026-12-23-0017",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué puesto tiene que reforzar primero Newell’s?",
-    "datoLocal": "El plantel vuelve al trabajo este sábado temprano en Bella Vista y debuta en el Coloso el 23 de enero contra Barracas Central.",
-    "ideaNota": "Ir a Bella Vista el sábado, en la primera práctica de Berizzo, y juntar la opinión de los hinchas sobre los refuerzos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/74468063-f250-4e33-a255-e30b92408490.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/0da538bc-7a94-4333-9c1d-f652191a6ced.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.miradorprovincial.com/wp-content/uploads/2026/12/Martina-mp-16-1.jpg",
-     "fuente": "Mirador Provincial",
-     "credito": "Mirador Provincial",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://rumboalacancha.com.ar/wp-content/uploads/2026/03/mazzanti.webp",
-     "fuente": "Rumbo a la Cancha",
-     "credito": "Rumbo a la Cancha",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-22-newells-refuerzos-rios-mazzanti-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KEREM_TASER / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué busca el Toto Berizzo",
-   "carrusel": [
-    {
-     "etiqueta": "El mercado",
-     "titular": "Los nombres que suenan en el Parque",
-     "texto": "**Gonzalo Ríos** estaría cerca de sumarse. Por **Walter Mazzanti** también compite Independiente. Además, se busca un **lateral izquierdo**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Un mes para armar el equipo",
-     "texto": "Primera práctica: **este sábado** en Bella Vista. Debut: **23 de enero** ante Barracas Central, de local. El clásico con Central, el **14 de febrero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-milei-rosemblat-entrevista",
-   "cat": "ahora",
-   "volanta": "PAÍS",
-   "titulo": "Milei y Rosemblat, cara a cara: es este miércoles a las 16",
-   "resumen": "El Presidente recibe en Casa Rosada al conductor de Gelatina, un streaming crítico de su gestión. Según Ángel de Brito, puso como condición hablar solo de política y economía.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/espectaculos/se-filtraron-detalles-la-entrevista-pedro-rosemblat-javier-milei-que-pasara-lali-esposito-n681031",
-   "fecha": "2026-12-22T17:40:00-03:00",
-   "tanda": "2026-12-22-2318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le preguntarías vos al Presidente?",
-    "datoLocal": "Se puede seguir en vivo desde Rosario por el canal de streaming de Gelatina, este miércoles 23 a las 16.",
-    "ideaNota": "Salir a la peatonal y preguntar a los rosarinos qué le consultarían a Milei"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://uscdn.eltribuno.com/122026/1797884743022.jpg",
-     "fuente": "El Tribuno",
-     "credito": "El Tribuno",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.elliberal.com.ar//img/publicaciones/2026/12/22/alta/1238539.jpg",
-     "fuente": "El Liberal",
-     "credito": "La Nación / El Liberal",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/e4ff160be20ae9538e00647b6e1bbbff/adjuntos/268/imagenes/003/982/0003982070/1200x675/smart/pedro-rosemblat-javier-milei.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-milei-rosemblat-entrevista-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá dónde verla y de qué van a hablar",
-   "carrusel": [
-    {
-     "etiqueta": "Dónde verla",
-     "titular": "En vivo y por streaming",
-     "texto": "La charla arranca a las **16** en la **Casa Rosada** y sale por **Gelatina**. El propio Milei invitó a Rosemblat con un mensaje en X."
-    },
-    {
-     "etiqueta": "La condición",
-     "titular": "Lali, fuera del temario",
-     "texto": "La versión es de **Ángel de Brito**: solo **política y economía**. Rosemblat es pareja de **Lali Espósito**, a quien Milei criticó varias veces."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-los-monos-27-allanamientos",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "27 allanamientos contra Los Monos: dos detenidos y US$23.420",
-   "resumen": "La PDI entró este martes en casas de Las Flores y La Granada, en zona sur. También encontró casi 25 millones de pesos, cocaína, armas y 80 celulares.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/megaoperativo-contra-los-monos-detenidos-y-mas-de-400-gramos-de-cocaina-24-millones-de-pesos-y-23-mil-dolares-secuestrados-en-27-allanamientos-pid2575357",
-   "fecha": "2026-12-22T19:42:00-03:00",
-   "tanda": "2026-12-22-2020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Notás más operativos en tu barrio?",
-    "datoLocal": "Los procedimientos fueron en los barrios Las Flores y La Granada, en el sur de la ciudad.",
-    "ideaNota": "Recorrer Las Flores y La Granada y preguntar a los vecinos cómo vivieron el operativo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/images/whatsapp-image-2026-12-22-at-18-23-27-6b2afcab3bb47.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "PDI / Ministerio de Justicia y Seguridad de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/images/whatsapp-image-2026-12-22-at-18-23-23-6b2afcab3160b.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "PDI / Ministerio de Justicia y Seguridad de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-6.23.28-PM-e1797975511661.jpeg",
-     "fuente": "Conclusión",
-     "credito": "PDI / Ministerio de Justicia y Seguridad de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-los-monos-27-allanamientos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Horacio30 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá todo lo que secuestraron",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "Empezó de madrugada en zona sur",
-     "texto": "Fueron **27 allanamientos**. Quedaron detenidos un hombre de **25 años** y una mujer de **26**; a otras dos personas las demoraron. Investiga la fiscal **Laura Riccardo**."
-    },
-    {
-     "etiqueta": "Lo secuestrado",
-     "titular": "Plata, droga y armas",
-     "texto": "Contaron **$24.844.680** y **US$23.420**. Había **396 gramos** de cocaína, una 9 mm con la numeración adulterada, una .380, 57 cartuchos y una contadora de billetes."
     }
    ]
   }
