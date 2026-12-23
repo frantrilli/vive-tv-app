@@ -1,7 +1,625 @@
 {
- "actualizado": "2026-12-23T18:28:14-03:00",
- "tanda": "2026-12-23-1828",
+ "actualizado": "2026-12-23T19:20:17-03:00",
+ "tanda": "2026-12-23-1920",
  "items": [
+  {
+   "id": "2026-12-23-gazzani-imputado-homicidio",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Gazzani, imputado como jefe de Los Menores y por un homicidio",
+   "resumen": "La Fiscalía provincial lo acusa por un crimen y un ataque a tiros de 2022. Según el fiscal Saldutti, la pena en juego es la prisión perpetua.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/policiales/judiciales/imputan-a-matias-gazzani-como-jefe-de-una-banda-criminal-y-el-fiscal-advirtio-que-la-pena-en-expectativa-es-de-prision-perpetua/12/2026/",
+   "fecha": "2026-12-23T17:00:00-03:00",
+   "tanda": "2026-12-23-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que esta detención cambia algo en los barrios?",
+    "datoLocal": "Los fiscales ubican a la banda operando en Rosario desde 2020. Aclararon que esta acusación no incluye el crimen de Pichín Bracamonte.",
+    "ideaNota": "Armar una línea de tiempo de la causa Los Menores con un especialista en seguridad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/matias-gazzani-banda-los-menores-e1797721755444.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Diseno-sin-titulo-5-1.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/950eb6446252c9ae2824601f020c9852/adjuntos/203/imagenes/102/066/0102066485/1200x675/smart/menoresjpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-gazzani-imputado-homicidio-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué lo acusan",
+   "carrusel": [
+    {
+     "etiqueta": "Los cargos",
+     "titular": "Tres delitos, todos por hechos de 2022",
+     "texto": "Jefe de **asociación ilícita**, coautor de un **homicidio** en mayo e instigador de un ataque de noviembre que dejó **dos heridos**. Es una acusación: no hay condena."
+    },
+    {
+     "etiqueta": "La otra causa",
+     "titular": "Un año preso por el expediente federal",
+     "texto": "En los tribunales federales le dictaron **un año** de prisión preventiva por narcotráfico y lavado. Al detenerlo le secuestraron **ocho celulares**, que serán peritados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-microtrafico-ocho-allanamientos",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Investigan venta de droga en Coronda: ocho allanamientos en Rosario",
+   "resumen": "Cinco mujeres de entre 21 y 41 años fueron aprehendidas. La pista arrancó con las llamadas de un preso y los pagos por billetera virtual.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/ocho-allanamientos-y-cinco-mujeres-aprehendidas-en-una-investigacion-por-microtrafico-pid2575469",
+   "fecha": "2026-12-23T18:34:00-03:00",
+   "tanda": "2026-12-23-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué habría que cambiar en el control de celulares en las cárceles?",
+    "datoLocal": "Hubo procedimientos en Herrera al 1200, Piamonte al 3000, Casilda al 5700, Oncativo al 2300 y Casiano Casas al 1800, entre otros puntos.",
+    "ideaNota": "Consultar a la Fiscalía de Microtráfico cuántas causas arrancan en una cárcel"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/images/whatsapp-image-2026-12-23-at-18-08-22-6b2c3e510690a.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/WhatsApp-Image-2026-12-23-at-18-08-18-6b2c3e609234d.webp",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-6.08.21-PM-e1798061035459.jpeg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-microtrafico-ocho-allanamientos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Bru-nO / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué secuestraron",
+   "carrusel": [
+    {
+     "etiqueta": "Lo secuestrado",
+     "titular": "26 celulares y más de un millón de pesos",
+     "texto": "También había una **balanza** con restos de marihuana y una tarjeta de débito. En la celda del interno, en cambio, la requisa **no encontró nada**."
+    },
+    {
+     "etiqueta": "La pista",
+     "titular": "Ocho líneas de teléfono bajo análisis",
+     "texto": "La PDI investigaba desde el **5 de octubre**. Sospecha que la pareja del preso preparaba la droga y cobraba. La causa es del fiscal **César Cabrera Molino**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-angel-de-brito-deja-bondi",
+   "cat": "noticias-am",
+   "volanta": "STREAMING",
+   "titulo": "Ángel de Brito se va de Bondi después de tres años",
+   "resumen": "Horas después de brindar en el cierre de “Ángel responde”, el conductor contó que no llegó a un acuerdo para seguir en 2027.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/23/angel-de-brito-confirmo-su-salida-de-bondi-despues-de-tres-anos-no-hubo-acuerdo/",
+   "fecha": "2026-12-23T18:49:00-03:00",
+   "tanda": "2026-12-23-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué canal te gustaría que vaya Ángel de Brito?",
+    "datoLocal": "Si lo seguías por streaming, el de este miércoles fue su último programa en el canal. El futuro de LAM en 2027 tampoco está confirmado.",
+    "ideaNota": "Preguntar en la calle si los rosarinos miran más tele o más streaming"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-periodista-revelo-que-no-continuara-con-su-6OFIKVBH6RBBJCJOBJQJEKDFSA.jpg?auth=81a4f699a9638ae7b018f516e3df716979155c5249b05036c64973adc5f6a041&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Captura YouTube / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn.eldestapeweb.com/eldestape/122026/1798061343361/angel-de-brito-jpg..jpg?&cw=1600&ch=900",
+     "fuente": "El Destape",
+     "credito": "El Destape",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/E2SDZQOIPNAOFBU57TE5O4HOQQ.jpg?auth=274173c3bb8576e47f5fe957d4bbc1727f460004bd41db0eb2907322b91def9b&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-angel-de-brito-deja-bondi-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué se va",
+   "carrusel": [
+    {
+     "etiqueta": "El motivo",
+     "titular": "“No llegué a un acuerdo económico”",
+     "texto": "Eso le dijo a **La Nación**. En X avisó que este **miércoles** había sido su último día, y en Instagram contó que todavía no sabe dónde va a seguir."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "La productora cambió de dueño",
+     "texto": "**Grupo Octubre** compró Mandarina, la empresa detrás de Bondi y de **LAM**. En noviembre, De Brito había dicho que tenía ofertas de **América** y de El Nueve."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-regiardo-olympiacos",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Desde Grecia aseguran que Olympiacos quiere a Luca Regiardo",
+   "resumen": "El capitán leproso, de 20 años, está en la lista del club griego para enero. En el Parque solo aceptarían una venta, no un préstamo.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/luca-regiardo-el-capitan-newells-y-uno-sus-emblemas-la-mira-olympiakos-n10299225.html",
+   "fecha": "2026-12-23T14:28:00-03:00",
+   "tanda": "2026-12-23-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo venderías ahora o lo aguantarías un año más?",
+    "datoLocal": "Sería una baja sensible para el Newell’s que arma Berizzo. Antes ya lo habían seguido River e Independiente.",
+    "ideaNota": "Pedirle a hinchas en el Parque que le pongan precio al capitán"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/8d9b724a973feddddaf08ab3ea6279d4/adjuntos/203/imagenes/103/572/0103572907/luca.jpg?2026-12-04-20-32-42",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/64108f0cb9192bcf5093c19d11e91564/adjuntos/203/imagenes/103/441/0103441682/1200x675/smart/image-4.jpg",
+     "fuente": "La Capital",
+     "credito": "Club Newell’s Old Boys / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.sport24.gr/wp-content/uploads/2026/12/raggiardo-1-1200x800.jpg",
+     "fuente": "SPORT24",
+     "credito": "SPORT24",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-regiardo-olympiacos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate en qué está la negociación",
+   "carrusel": [
+    {
+     "etiqueta": "El interés",
+     "titular": "¿Ya hubo contacto? Hay dos versiones",
+     "texto": "Medios griegos citan al periodista **Germán García Grova** y hablan de conversaciones en marcha. **La Capital** dice que todavía no hubo contacto con el club."
+    },
+    {
+     "etiqueta": "El jugador",
+     "titular": "Contrato largo en el Parque",
+     "texto": "Según el sitio griego Gazzetta, el volante tiene vínculo hasta **diciembre de 2029**, con **52 partidos** jugados y **un gol**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-parana-santa-fe-6-metros",
+   "cat": "alerta",
+   "volanta": "CRECIDA",
+   "titulo": "El Paraná llegó a 5,49 m en Santa Fe y en enero pasaría los 6",
+   "resumen": "El Instituto Nacional del Agua calcula entre 6,01 y 6,20 metros para el 5 de enero. Ya hay 335 personas en centros municipales.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/en-otros-temas/ambiente/el-parana-no-da-tregua-y-se-acerca-a-los-6-metros-en-santa-fe_a6b2c309ce3dc44542e1ccf9d",
+   "fecha": "2026-12-23T17:48:00-03:00",
+   "tanda": "2026-12-23-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís cerca del río? Contanos cómo lo ves en tu zona",
+    "datoLocal": "Las medidas son del puerto de la ciudad de Santa Fe, no de Rosario. Allá la evacuación se marca en 5,70 metros.",
+    "ideaNota": "Ir a la costa rosarina con pescadores e isleños a ver cuánto subió el agua"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/11/25/lTQvGvhip_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Fernando Nicola / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/03/u206eGRIW_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "MCSF / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/03/-FFgtlwJy_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "MCSF / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-parana-santa-fe-6-metros-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: anvel / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá las fechas del pronóstico",
+   "carrusel": [
+    {
+     "etiqueta": "El pronóstico",
+     "titular": "Pasaría la marca de alerta con holgura",
+     "texto": "La alerta es a los **5,30 m** y ya quedó atrás. Para el **29 de diciembre** esperan **5,63 m**, y el salto mayor llegaría en los primeros días de enero."
+    },
+    {
+     "etiqueta": "Los evacuados",
+     "titular": "Alto Verde y Colastiné Sur",
+     "texto": "En Alto Verde hay **292 personas** alojadas y en Colastiné Sur, **43**. Allí la vecinal denunció que una bomba de desagote está **apagada** y otra trabaja a medias."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-audiencia-aguas-santafesinas",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Boleta del agua: qué dejó la audiencia pública en Rosario",
+   "resumen": "Aguas Santafesinas defendió su nuevo esquema de tarifas en la Estación Fluvial y aseguró que ya no necesita fondos provinciales para funcionar.",
+   "fuente": "UNO Santa Fe",
+   "url": "https://www.unosantafe.com.ar/santa-fe/aguas-santafesinas-alcanzo-el-equilibrio-financiero-y-ya-no-recibe-aportes-provinciales-cubrir-gastos-operativos-n10299271.html",
+   "fecha": "2026-12-23T16:45:00-03:00",
+   "tanda": "2026-12-23-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto pagás de agua y cómo es el servicio en tu barrio?",
+    "datoLocal": "Se habló de beneficios para jubilados, rebajas y evaluación de casos sociales. Las notas sobre la audiencia no detallan montos ni porcentajes.",
+    "ideaNota": "Comparar boletas de agua de vecinos de distintos barrios"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/23/YyMrd6lZ2_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gobierno de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/23/1MV0TFuN-_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gobierno de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-audiencia-aguas-santafesinas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: olkbp / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dijo la empresa",
+   "carrusel": [
+    {
+     "etiqueta": "Las cuentas",
+     "titular": "“Prácticamente fundida”",
+     "texto": "Así describió el ministro **Lisandro Enrico** a la empresa al inicio de la gestión. La titular, **Renata Ghilotti**, dijo que ese dinero ahora va a **obra pública**."
+    },
+    {
+     "etiqueta": "Las obras",
+     "titular": "Más de 140 en 15 ciudades",
+     "texto": "La cifra incluye trabajos **terminados y en marcha**. Sobre la tarifa se explicaron las **etapas** y cómo se actualizará, además del impacto en las facturas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-murio-georgina-melatini",
+   "cat": "deporte",
+   "volanta": "DOLOR",
+   "titulo": "Murió Georgina Melatini, medallista mundial de surf adaptado",
+   "resumen": "Tenía 27 años y dos bronces mundiales. También había creado una escuela para que personas con discapacidad pudieran meterse al mar.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/deportes/conmocion-en-el-deporte-murio-georgina-melatini-medallista-en-el-mundial-de-surf-adaptado_624351",
+   "fecha": "2026-12-23T14:37:00-03:00",
+   "tanda": "2026-12-23-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a alguien que haga deporte adaptado? Contanos su historia",
+    "datoLocal": "Santa Surf, su escuela, funciona en Santa Clara del Mar, en la costa bonaerense. Las notas consultadas no informan la causa de la muerte.",
+    "ideaNota": "Mostrar dónde se practica deporte adaptado en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/6283bd56-88b4-44f8-83f4-d89ffa16eafb.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798052696631/sites/rosario3/img/2026/12/23/surf.png_1563092755.png",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://diarioelnorte.com.ar/wp-content/uploads/2026/12/image-1459-310-1024x573.webp",
+     "fuente": "Diario El Norte",
+     "credito": "Diario El Norte",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-murio-georgina-melatini-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Kanenori / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé su historia",
+   "carrusel": [
+    {
+     "etiqueta": "La deportista",
+     "titular": "Dos medallas en California",
+     "texto": "Ganó el bronce en los mundiales de **2020 y 2024** y fue campeona **sudamericana y latinoamericana**. La noticia la dio la Asociación de Surf Argentina."
+    },
+    {
+     "etiqueta": "Su legado",
+     "titular": "Del agua a la enseñanza",
+     "texto": "Nació con **mielomeningocele**, empezó en la natación y descubrió la tabla a los **17 años**. Después fue instructora, jueza y fundadora de **Santa Surf**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-estatuto-periodista-santafesinos",
+   "cat": "noticias",
+   "volanta": "CONGRESO",
+   "titulo": "Estatuto del Periodista: así votaron los diputados santafesinos",
+   "resumen": "La prórroga no logró los dos tercios para tratarse y el régimen se cae el 1° de enero. En la provincia hubo nueve votos a favor y nueve en contra.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/diputados-rechazo-tratar-la-prorroga-del-estatuto-del-periodista-que-perdera-vigencia-en-2027-20261223-0025.html",
+   "fecha": "2026-12-23T12:10:00-03:00",
+   "tanda": "2026-12-23-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Sabías que el periodismo tiene un régimen laboral propio?",
+    "datoLocal": "Impacta en trabajadores de prensa de Rosario: regula jornada de 36 horas semanales, estabilidad e indemnización especial.",
+    "ideaNota": "Hablar con trabajadores de medios rosarinos sobre qué cambia para ellos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798039102176/sites/rosario3/img/2026/12/23/diputados1.png_815021172.png",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://static.eldiario.es/clip/f90708b4-f0fd-467d-9163-9f8bf73e3271_16-9-discover-aspect-ratio_default_0.jpg",
+     "fuente": "elDiarioAR",
+     "credito": "elDiarioAR",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-estatuto-periodista-santafesinos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Alexas_Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quién votó cada cosa",
+   "carrusel": [
+    {
+     "etiqueta": "A favor",
+     "titular": "Nueve apoyaron tratar la prórroga",
+     "texto": "**Borgatta, Carignano, Farías, Giuliano, Germán Martínez, Paulón, Rossi, Scaglia y Tepp**. En todo el recinto fueron 138 a favor, 90 en contra y una abstención."
+    },
+    {
+     "etiqueta": "En contra",
+     "titular": "Otros nueve la rechazaron",
+     "texto": "**Bonacci, Bongiovanni, Diez, Mayoraz, Montenegro, Pellegrini, Ravera, Razzini y Tomassoni**. José Núñez estuvo **ausente**. Los gremios de prensa fueron a la Justicia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-central-newells-kilometros-2027",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Central y Newell’s: cuántos kilómetros van a viajar en 2027",
+   "resumen": "El Canalla sumará 11.711 kilómetros y la Lepra, 10.579, entre ida y vuelta. Solo cuenta la fase regular del Apertura y el Clausura.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/logistica-definida-central-y-newells-ya-conocen-su-ruta-de-viaje-para-la-temporada-2027/",
+   "fecha": "2026-12-23T17:56:00-03:00",
+   "tanda": "2026-12-23-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál fue el viaje más largo que hiciste por tu club?",
+    "datoLocal": "Cada uno tiene 15 partidos afuera. Los clásicos son en casa: 14 de febrero en el Coloso y 25 de julio en el Gigante.",
+    "ideaNota": "Buscar hinchas de los dos clubes que viajen a todos lados"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/viajes.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/0ae3aa559673459b3a2ae7b17f5da381/adjuntos/203/imagenes/103/107/0103107980/avionn.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-central-newells-kilometros-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KIMDAEJEUNG / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los viajes más largos",
+   "carrusel": [
+    {
+     "etiqueta": "Central",
+     "titular": "De Puerto Madryn a Santiago del Estero",
+     "texto": "También va a **Mendoza** y tres veces a **Córdoba**: Instituto, Talleres y Belgrano. A la cuenta le falta la **Copa Libertadores**."
+    },
+    {
+     "etiqueta": "Newell’s",
+     "titular": "Tucumán y Mendoza, lo más lejos",
+     "texto": "Se ahorra Chubut, Córdoba y Santiago del Estero porque ahí es local. Viaja **1.132 km menos** que Central, que quedó **13°** entre los que más recorren."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-club-olympia-robo-chapas",
+   "cat": "noticias",
+   "volanta": "BARRIO CRISTALERÍA",
+   "titulo": "Robaron chapas del Club Olympia y un vecino avisó: dos detenidos",
+   "resumen": "Fue este miércoles a las 8.15 en Morrow al 3500. La Policía encontró a los sospechosos a pocos metros y recuperó el material.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/detuvieron-a-dos-hombres-por-robar-chapas-de-un-club-en-barrio-cristaleria_624267",
+   "fecha": "2026-12-23T11:38:00-03:00",
+   "tanda": "2026-12-23-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tu club de barrio también sufrió robos? Contanos",
+    "datoLocal": "El club es de fútbol infantil. En 2024 ya había denunciado más de 50 robos en pocos meses.",
+    "ideaNota": "Visitar el Olympia y mostrar qué necesita para seguir abierto"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/f3eba1e3-b348-4471-aea0-014bbbccf37c.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Captura-de-pantalla-2026-12-23-123245-6b2bea7232854.webp",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-club-olympia-robo-chapas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: sam_higgins_rulz / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo los encontraron",
+   "carrusel": [
+    {
+     "etiqueta": "El aviso",
+     "titular": "Una llamada al 911",
+     "texto": "El Comando Radioeléctrico los alcanzó cuando se iban **a pie** por el pasaje **13128**. Tienen **22 y 26 años** y la causa quedó en la Comisaría 10ª."
+    },
+    {
+     "etiqueta": "El club",
+     "titular": "Una historia que se repite",
+     "texto": "En marzo de **2024**, el Olympia contó que llevaba más de **50 robos** en el año. Entonces advertía que podía llegar a **cerrar** sus puertas."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-newells-real-madrid-leyendas",
    "cat": "deporte",
@@ -879,71 +1497,6 @@
    ]
   },
   {
-   "id": "2026-12-23-suardi-277-milimetros",
-   "cat": "noticias",
-   "volanta": "LA REGIÓN",
-   "titulo": "Suardi: 277 milímetros en pocas horas y el agua ya baja",
-   "resumen": "La lluvia del martes anegó calles y campos en el centro-norte santafesino. Una familia dejó su casa por filtraciones y no hubo cortes de luz.",
-   "fuente": "Radio Morteros",
-   "url": "https://www.radiomorteros.com.ar/2026/12/23/suardi-bajo-bastante-el-nivel-de-agua-tras-la-gran-lluvia-del-martes/",
-   "fecha": "2026-12-23T10:03:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo pasó la tormenta tu localidad? Contanos",
-    "datoLocal": "Para comparar: en Rosario cayeron unos 60 milímetros el martes a la noche.",
-    "ideaNota": "Hablar por videollamada con productores de Suardi sobre las pérdidas en el maíz"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.radiomorteros.com.ar/wp-content/uploads/2026/12/aguasuardiweb.jpg",
-     "fuente": "Radio Morteros",
-     "credito": "Radio Morteros",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.radioestacion.com.ar/wp-content/uploads/2026/12/suardi-inundado1.jpg.webp",
-     "fuente": "Radio Estación",
-     "credito": "Radio Estación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.radiomorteros.com.ar/wp-content/uploads/2026/12/callesuardiweb.jpg",
-     "fuente": "Radio Morteros",
-     "credito": "Radio Morteros",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-suardi-277-milimetros-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó el pueblo",
-   "carrusel": [
-    {
-     "etiqueta": "En el pueblo",
-     "titular": "Dos o tres puntos con agua",
-     "texto": "Según el gobierno local, el nivel **bajó rápido**. Hubo pedidos de bolsas de arena, pero **ni árboles caídos ni cortes de luz**."
-    },
-    {
-     "etiqueta": "En el campo",
-     "titular": "Maíz bajo agua y caminos cortados",
-     "texto": "Un puestero contó a Ecos365 que en su campo cayeron **216 mm**. Los lotes de **maíz** quedaron tapados y todavía no se sabe cuánto se perdió."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-funes-super-whisky",
    "cat": "noticias",
    "volanta": "FUNES",
@@ -1196,151 +1749,6 @@
    ]
   },
   {
-   "id": "2026-12-23-fito-muestra-balcarce-681",
-   "cat": "noticias-am",
-   "volanta": "FITO PÁEZ",
-   "titulo": "Fito se reencontró con el Fito de 1983 en la Biblioteca Argentina",
-   "resumen": "Antes del show que cortó la tormenta, el músico recorrió “Balcarce 681”, la muestra de Alejandro Lamas con fotos tomadas en su casa rosarina.",
-   "fuente": "RosarioPlus",
-   "url": "https://www.rosarioplus.com/en-la-reposera/espectaculos/fito-paez-recorrio-la-muestra-balcarce-681-antes-de-su-show-trunco-_a6b2bb8c0e3dc44542e08f883",
-   "fecha": "2026-12-23T09:10:00-03:00",
-   "tanda": "2026-12-23-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué canción de Fito te lleva a la Rosario de los 80?",
-    "datoLocal": "Se puede ver gratis en Presidente Roca 731, hasta el 5 de febrero según publicó La Capital.",
-    "ideaNota": "Recorrer la muestra con Alejandro Lamas y que cuente cómo fue aquella sesión de fotos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/Fito-en-Rosario-Fito-en-la-Biblioteca-Argentina-recorriendo-Balcarce-681-la-muestra-de-fotos-i.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/Fito-en-Rosario-Fito-en-la-Biblioteca-Argentina-recorriendo-Balcarce-681-la-muestra-de-fotos-i-1.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/cdaf6efb01226d9495ef678370839b99/adjuntos/203/imagenes/103/575/0103575532/1200x675/smart/imagefito.jpg",
-     "fuente": "La Capital",
-     "credito": "Alejandro Lamas / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/223a544a819a9bf7860146618c7f7ac2/adjuntos/203/imagenes/103/575/0103575533/642x0/smart/fito2.webp",
-     "fuente": "La Capital",
-     "credito": "Alejandro Lamas / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-fito-muestra-balcarce-681-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Engin_Akyurt / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las fotos y cuándo visitarla",
-   "carrusel": [
-    {
-     "etiqueta": "La muestra",
-     "titular": "Un Fito jovencito, en su propia casa",
-     "texto": "Son imágenes en blanco y negro de **marzo de 1983**, hechas por **Alejandro Lamas** para la revista **Risario** en la vivienda de Balcarce 681."
-    },
-    {
-     "etiqueta": "Para ir",
-     "titular": "Entrada gratis en pleno centro",
-     "texto": "Biblioteca Argentina, **Presidente Roca 731**. Según La Capital, sigue **hasta el 5 de febrero**: lunes a viernes de 8 a 19 y sábados de 9 a 13:30."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-bullrich-truco-2027",
-   "cat": "viral",
-   "volanta": "POLÍTICA",
-   "titulo": "Bullrich jugó al truco en un video y avisó: “Nos vemos en 2027”",
-   "resumen": "La senadora canta vale cuatro, gana con el ancho de espadas y entra a la Casa Rosada, todo con música de Lali y Miranda!. No confirmó ninguna candidatura.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/politica-y-economia/bullrich-volvio-a-alimentar-las-versiones-sobre-una-candidatura-nos-vemos-en-2027_624250",
-   "fecha": "2026-12-23T10:37:00-03:00",
-   "tanda": "2026-12-23-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo leés el mensaje: candidata o puro truco?",
-    "datoLocal": "El video salió un día después de que se cayera en el Senado la sesión por el acuerdo comercial con Estados Unidos.",
-    "ideaNota": "Salir con un mazo a la peatonal y preguntar qué carta jugaría cada uno en 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/e17985d9-6cd0-4e29-948c-84bb7a217a21.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Captura del video de Patricia Bullrich en X / Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/23/tgROAZJKK_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Captura del video de Patricia Bullrich en X / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/desafiante-video-de-FMLED5BRD5D6PBQOP3JWOKPBFI.jpeg?auth=77821907bb7029b0ceab4e981c5cc3a10ef255110d280a9ab0fbe70d0e817ddb&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Captura del video de Patricia Bullrich en X / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-bullrich-truco-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jackmac34 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://x.com/PatoBullrich/status/2135722724097937612",
-    "plataforma": "X",
-    "autor": "@PatoBullrich",
-    "credito": "Video: @PatoBullrich en X",
-    "nota": "Insertado en la nota de Cadena 3; es el posteo original. Ojo: tiene música de Lali y Miranda!"
-   },
-   "carruselBajada": "Mirá qué pistas dejó en el video",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Vale cuatro y ancho de espadas",
-     "texto": "Lo subió a X con el tema **“Ganar”**, de **Lali y Miranda!**. Cierra con la fecha **10 de diciembre de 2027** y ella entrando a la Casa Rosada."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Sin confirmación de candidatura",
-     "texto": "El martes evitó decir si aceptaría ser **vice de Milei**. Ese día el oficialismo se quedó **sin quórum en el Senado** para el acuerdo con Estados Unidos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-recoleccion-navidad-rosario",
    "cat": "ahora",
    "volanta": "ROSARIO",
@@ -1568,128 +1976,6 @@
    ]
   },
   {
-   "id": "2026-12-23-pobreza-di-tella-36",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "Di Tella estima que la pobreza trepó al 36,2% en octubre-noviembre",
-   "resumen": "Es una proyección privada, no el dato del INDEC. Para todo el semestre junio-noviembre calcula 33,1%, unas 9,8 millones de personas.",
-   "fuente": "MDZ",
-   "url": "https://www.mdzol.com/economia/2026/12/23/la-pobreza-subio-al-362-y-casi-10-millones-de-personas-no-cubren-la-canasta-basica-2004145.html",
-   "fecha": "2026-12-23T09:57:00-03:00",
-   "tanda": "2026-12-23-1021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te alcanza el sueldo para llegar a fin de mes?",
-    "datoLocal": "La estimación es para el total urbano y no trae un número de Rosario. La canasta citada, $522.814 por adulto, es la del Gran Buenos Aires.",
-    "ideaNota": "Armar la canasta básica en un súper de Rosario y comparar el ticket con el de un año atrás"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/25Gr2JydVZJYGm6pu1z1QaZIqiLYK3sJT992CzAy1wc/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTk2LzAwMDE5OTY4NjcuanBn",
-     "fuente": "MDZ",
-     "credito": "Rodrigo D'Angelo / MDZ",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/ZYWA2FERORDJPEOPAZHVSANGKY.avif",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://assets.mdzol.com/social/2004145-50efa12809.jpg",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-pobreza-di-tella-36-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 652234 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números del informe",
-   "carrusel": [
-    {
-     "etiqueta": "La curva",
-     "titular": "Bajó en invierno y volvió a subir",
-     "texto": "Fue de **34,7%** en junio, bajó a **30,6%** en el tercer trimestre y saltó a **36,2%** en octubre-noviembre. La indigencia semestral es de **7,3%**."
-    },
-    {
-     "etiqueta": "El motivo",
-     "titular": "La canasta le ganó a los ingresos",
-     "texto": "En el Gran Buenos Aires la canasta subió **36,8%** en un año y los ingresos familiares, **25,1%**. El último dato del INDEC, del primer semestre, fue **32,3%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-rotondi-boca-newells",
-   "cat": "deporte",
-   "volanta": "MERCADO",
-   "titulo": "Rotondi, el ex Newell’s que sondeó la Lepra, ahora suena en Boca",
-   "resumen": "El extremo de Cruz Azul aparece como alternativa si no se da lo de Tiago Palacios. Newell’s había preguntado por él, sin hacer una oferta.",
-   "fuente": "El Liberal",
-   "url": "https://www.elliberal.com.ar/nota/101994/2026/12/boca-tiene-un-plan-b-por-tiago-palacios--de-quien-se-trata",
-   "fecha": "2026-12-23T09:07:00-03:00",
-   "tanda": "2026-12-23-1021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Leproso: ¿harías el esfuerzo por Rotondi?",
-    "datoLocal": "Se formó en Newell’s y debutó en Primera con la Lepra en junio de 2017. El sondeo rojinegro fue rumbo a 2027.",
-    "ideaNota": "Preguntar en la puerta del Coloso si los hinchas quieren la vuelta de Rotondi"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.elliberal.com.ar//img/publicaciones/2026/12/23/alta/1238680.jpg",
-     "fuente": "El Liberal",
-     "credito": "El Liberal",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://sanluis24.com.ar/wp-content/uploads/2026/12/i.jpg",
-     "fuente": "SanLuis24",
-     "credito": "SanLuis24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-rotondi-boca-newells-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los números de Rotondi",
-   "carrusel": [
-    {
-     "etiqueta": "El jugador",
-     "titular": "De Newell’s a ganar todo en México",
-     "texto": "Tiene **29 años** y juega en Cruz Azul desde 2022. Suma **185 partidos, 30 goles y 30 asistencias**, según El Liberal."
-    },
-    {
-     "etiqueta": "La traba",
-     "titular": "Un pase nada barato",
-     "texto": "Tiene contrato hasta **junio de 2028** y una cláusula de **11 millones de dólares**, según medios mexicanos. En Boca la prioridad sigue siendo **Palacios**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-balance-consumidor-rosario",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1751,193 +2037,6 @@
      "etiqueta": "También suben",
      "titular": "Alquileres y consorcios, con más casos",
      "texto": "Vivienda sumó **2.033 actuaciones**, cerca de 42% más. En alquileres, el **71%** se resolvió a favor del consumidor; en telecomunicaciones, el **90%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-veterano-malvinas-primaria",
-   "cat": "viral",
-   "volanta": "EMOTIVO",
-   "titulo": "Veterano de Malvinas terminó la primaria a los 64 y fue escolta",
-   "resumen": "Luis Osvaldo Frávega, de Gualeguaychú, había dejado las aulas de chico para trabajar. En el acto de colación fue escolta de la bandera.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/radioinforme-3/un-veterano-de-malvinas-termino-la-primaria-a-los-64-anos-y-fue-escolta-de-la-bandera_624212",
-   "fecha": "2026-12-23T08:26:00-03:00",
-   "tanda": "2026-12-23-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien que haya vuelto a estudiar de grande? Etiquetalo",
-    "datoLocal": "El acto fue este mes en Gualeguaychú. Si te quedó pendiente la primaria o la secundaria, es una buena historia para animarse.",
-    "ideaNota": "Buscar en Rosario a adultos que hayan terminado la escuela este año y contar sus historias"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/8a4c29da-b53f-44d3-a43f-a5be6357a7b7.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://static.wixstatic.com/media/ca14ab_0f3ec03d60e84076b0701596e4a96a1a~mv2.jpg/v1/fill/w_528,h_348,al_c,q_80/ca14ab_0f3ec03d60e84076b0701596e4a96a1a~mv2.jpg",
-     "fuente": "Gualeguaychú Hoy",
-     "credito": "Gualeguaychú Hoy",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/14/e_1797240870_77813.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-veterano-malvinas-primaria-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: congerdesign / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué sueña hacer ahora",
-   "carrusel": [
-    {
-     "etiqueta": "Su historia",
-     "titular": "Eran 14 hermanos y salió a trabajar",
-     "texto": "A los **18 años** entró a la Armada y en **1982** estuvo en la guerra. El **Área Malvinas** de su ciudad lo animó a retomar los estudios."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Quiere volver a las islas",
-     "texto": "Le gustaría hacer la **secundaria**. Pero su gran deseo es visitar el **cementerio de Darwin**, donde están sus compañeros. Hoy no tiene los medios para viajar."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-incendio-velez-sarsfield",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Fuego en un departamento de Vélez Sarsfield al 500: dos asistidos",
-   "resumen": "Fue en la madrugada de este miércoles. Dos personas necesitaron atención médica porque habían inhalado humo. No se informó qué lo provocó.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/incendio-en-un-departamento-de-velez-sarsfield-al-500-dos-personas-recibieron-atencion-medica_624187",
-   "fecha": "2026-12-23T07:26:00-03:00",
-   "tanda": "2026-12-23-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés matafuegos en tu casa?",
-    "datoLocal": "Fue en Vélez Sarsfield al 500. Si vivís en la zona y viste el operativo, podés mandar tu foto o video.",
-    "ideaNota": "Ir a la cuadra, hablar con los vecinos y pedirles a los bomberos consejos para prevenir incendios en las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/9c034829-a700-483f-9276-0cbc23f1e2ab.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-23-093735-6b2bc0b3e4b9d.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-incendio-velez-sarsfield-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: fish96 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo fue el operativo",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "Los bomberos, desde antes de las 6",
-     "texto": "Una dotación de **Bomberos Voluntarios de Rosario** trabajó en el lugar desde las **5.55** y logró controlar las llamas."
-    },
-    {
-     "etiqueta": "Los afectados",
-     "titular": "Atendidos por el humo",
-     "texto": "Son **dos personas**. La nota no menciona quemaduras ni otras lesiones, y la **causa del fuego** todavía no se conoce."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-banco-santa-fe-fusion",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Banco Santa Fe va a absorber a los de Entre Ríos y San Juan",
-   "resumen": "El Grupo Petersen dio otro paso para unir sus bancos bajo una marca nueva, UNE. Por ahora, para los clientes no cambia nada.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/ecos365/noticias/banco-santa-fe-avanza-para-absorber-a-los-bancos-de-entre-rios-y-san-juan-20261223-0002.html",
-   "fecha": "2026-12-23T07:08:00-03:00",
-   "tanda": "2026-12-23-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cobrás por el Banco Santa Fe? ¿Qué le mejorarías?",
-    "datoLocal": "Si tenés cuenta en el Banco Santa Fe, seguís operando igual. Cualquier migración se tiene que avisar antes con un cronograma.",
-    "ideaNota": "Preguntar en la puerta de una sucursal céntrica qué saben los clientes del cambio y qué dudas tienen"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798021107155/sites/rosario3/img/2026/12/23/banco_de_santa_fe_version1798021106614.jpg_1122900036.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/632659_landscape.jpg",
-     "fuente": "iProfesional",
-     "credito": "iProfesional",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.cronista.com/resizer/v2/ZFNNLF5RUZB5JELKPAJ2ZJVD7E.jpg?auth=1fccdf771de0487ba474a209f2f42f7ccae8d569766d86b490df6e4838adf0b6&height=630&width=1200&quality=70&smart=true",
-     "fuente": "El Cronista",
-     "credito": "El Cronista",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-banco-santa-fe-fusion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mrganso / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué pasa con tu cuenta",
-   "carrusel": [
-    {
-     "etiqueta": "La fusión",
-     "titular": "Tres bancos en uno solo",
-     "texto": "Santa Fe queda como continuador y suma al **Banco de Entre Ríos** y al **Banco de San Juan**. El **Banco Santa Cruz**, del mismo grupo, no entra."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Todavía no tiene fecha",
-     "texto": "Tienen que votar los **accionistas** y dar el visto bueno final el **Banco Central**. Al principio se mantendrían los **nombres provinciales**."
     }
    ]
   },
@@ -2251,71 +2350,6 @@
    ]
   },
   {
-   "id": "2026-12-23-emergencia-islas-entre-rios",
-   "cat": "noticias",
-   "volanta": "LA REGIÓN",
-   "titulo": "Islas de Entre Ríos: Nación declaró la emergencia por la crecida",
-   "resumen": "Abarca a ganaderos y apicultores de seis departamentos, entre ellos Victoria, del otro lado del puente. Rige hasta el 31 de julio de 2027.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/declararon-la-emergencia-agropecuaria-en-entre-rios-por-las-inundaciones/",
-   "fecha": "2026-12-23T03:44:00-03:00",
-   "tanda": "2026-12-23-0719",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo ves el río en estos días? Mandanos tu foto",
-    "datoLocal": "Victoria está unida a Rosario por el puente y es uno de los seis departamentos incluidos.",
-    "ideaNota": "Cruzar a las islas frente a Rosario y mostrar cómo sacan la hacienda los productores"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.eldiario.com.ar/wp-content/uploads/2026/12/hacienda-inundaciones.jpg",
-     "fuente": "El Diario",
-     "credito": "El Diario",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.elentrerios.com/galeria/fotos/2026/08/26/l_1787734389.jpg",
-     "fuente": "El Entre Ríos",
-     "credito": "El Entre Ríos",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/BCMEISRZR5BMTLJEYE6FPU576M.JPG?auth=9dd9c328abc8b62aeed7cf33f0baf64edacaf077c7485e8c24f8bab44f2140ad&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Silas Ismael / Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-emergencia-islas-entre-rios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ArtTower / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé a quiénes alcanza la medida",
-   "carrusel": [
-    {
-     "etiqueta": "Las zonas",
-     "titular": "Seis departamentos con islas",
-     "texto": "Son **La Paz, Paraná, Diamante, Victoria, Gualeguay e Islas del Ibicuy**. Solo entran campos **ganaderos y apícolas** de islas y bajos anegadizos."
-    },
-    {
-     "etiqueta": "El trámite",
-     "titular": "No alcanza con estar en la zona",
-     "texto": "Cada productor necesita un **certificado de la Provincia**. Con eso puede pedir **alivio en impuestos y crédito**. La medida corre desde el **1° de agosto**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-clima-nochebuena-alerta",
    "cat": "alerta",
    "volanta": "CLIMA",
@@ -2369,71 +2403,6 @@
      "etiqueta": "Las fiestas",
      "titular": "Navidad inestable, finde mejor",
      "texto": "**Jueves 24:** hasta 40% de chances de tormenta a la noche. **Viernes 25:** chaparrones y 30 grados. **Sábado y domingo:** parcialmente nublado, sin lluvias anunciadas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-boca-hinchas-sancion-rosario",
-   "cat": "deporte",
-   "volanta": "ROSARIO",
-   "titulo": "Dos años sin cancha para siete hinchas de Boca detenidos en Rosario",
-   "resumen": "Iban en micro a la final de la Copa Argentina y el chofer denunció que lo amenazaron. El Ministerio de Seguridad nacional les prohibió entrar a eventos deportivos.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/23/sancionaron-a-siete-hinchas-de-boca-juniors-por-amenazar-a-un-chofer-de-un-micro-en-la-final-de-la-copa-argentina/",
-   "fecha": "2026-12-23T03:27:00-03:00",
-   "tanda": "2026-12-23-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece bien la sanción o tendría que ser más dura?",
-    "datoLocal": "Todo pasó acá: subieron en la Terminal Mariano Moreno y el chofer frenó en Santa Fe y bulevar Avellaneda.",
-    "ideaNota": "Hablar con choferes de larga distancia en la Terminal sobre los viajes con hinchadas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://diariopanorama.com/fotos/notas/2026/12/02/hinchas-boca-detenidos-574920-163607.jpg",
-     "fuente": "Diario Panorama",
-     "credito": "Diario Panorama",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/M4P53UQ4NRAVLBKZOHV5KZAM5E.jpg?auth=56a3c25ca47fa7b7515e4e3baaa0835928592da1fa68ec40b814c75b8789fd7f&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/KRBD6VBCHRH7XAF2YOA33LU464.jpg?auth=c5b4880cb4b3e04b11f879c428009b66c7e0e6a419437e3410a65c6aa9db201a&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-boca-hinchas-sancion-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué pasó arriba del micro",
-   "carrusel": [
-    {
-     "etiqueta": "El viaje",
-     "titular": "De la Terminal a la comisaría",
-     "texto": "Fue el **1 de diciembre**, cerca de las 22:45. Hubo disturbios, la policía les sacó **bebidas alcohólicas** y, más adelante, el chofer denunció las amenazas."
-    },
-    {
-     "etiqueta": "La sanción",
-     "titular": "Es administrativa, no una condena",
-     "texto": "Rige por **24 meses** en todo el país y la firmó la ministra **Alejandra Monteoliva**. Los detenidos habían sido **ocho**, pero uno no figura en la medida."
     }
    ]
   },
