@@ -1,7 +1,381 @@
 {
- "actualizado": "2026-12-23T08:19:02-03:00",
- "tanda": "2026-12-23-0819",
+ "actualizado": "2026-12-23T09:19:59-03:00",
+ "tanda": "2026-12-23-0919",
  "items": [
+  {
+   "id": "2026-12-23-balance-consumidor-rosario",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Deudas en Rosario: los reclamos subieron 68% en un año",
+   "resumen": "Es el balance 2026 de la Oficina Municipal del Consumidor. En total abrió 9.394 casos, casi 45% más que en el período anterior.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/endeudamiento-rosario-crecieron-un-68-los-reclamos-deudas-y-refinanciaciones-n10298937.html",
+   "fecha": "2026-12-23T06:30:00-03:00",
+   "tanda": "2026-12-23-0919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo venís con la tarjeta y las cuotas a fin de año?",
+    "datoLocal": "La oficina atiende en Córdoba 852, de lunes a viernes de 8.30 a 16. También podés llamar gratis al 0800-666-8845.",
+    "ideaNota": "Pasar una mañana en la oficina de Córdoba 852 y contar tres casos reales, con consejos para frenar el hostigamiento por deudas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/8bc66de153230476557796cc89ac80a6/adjuntos/203/imagenes/102/428/0102428493/1200x675/smart/mercado-pagojpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/06/30/BAV-N84Ia_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/06/30/nDnYfsdwA_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Fernando Nicola / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-balance-consumidor-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se reclama y dónde ir",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Las finanzas encabezan las quejas",
+     "texto": "Hubo **3.719 expedientes** financieros: **1.387** por deudas y refinanciaciones, **476** por estafas y delitos informáticos y **299** por hostigamiento al cobrar."
+    },
+    {
+     "etiqueta": "También suben",
+     "titular": "Alquileres y consorcios, con más casos",
+     "texto": "Vivienda sumó **2.033 actuaciones**, cerca de 42% más. En alquileres, el **71%** se resolvió a favor del consumidor; en telecomunicaciones, el **90%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-acueducto-fondo-opep",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Santa Fe tomará US$32,5 millones para el acueducto con Córdoba",
+   "resumen": "La Legislatura autorizó el crédito del Fondo OPEP. La plata va a un tramo que llevará agua del Paraná a seis localidades del departamento San Martín.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/politica/acueductointerprovincial-fondoopep-santafe-aguapotable-camaradediputados-acueductobiprovincial-rioparana-sanfrancisco-kuwait-cordoba_0_kvVBTHsiQI.html",
+   "fecha": "2026-12-23T06:01:00-03:00",
+   "tanda": "2026-12-23-0919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo es el agua que sale de la canilla en tu localidad?",
+    "datoLocal": "No pasa por Rosario: la toma está a la altura de Coronda. Beneficia a pueblos que hoy usan pozos con arsénico, flúor o mucha sal.",
+    "ideaNota": "Ir a una de las localidades del tramo y preguntar a los vecinos cómo se arreglan hoy con el agua"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2025/11/16/OFpqVJ6Lv_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gobierno de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2025/11/16/viuzt-pTN_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gobierno de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-acueducto-fondo-opep-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Jana / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé el recorrido de la obra",
+   "carrusel": [
+    {
+     "etiqueta": "El crédito",
+     "titular": "Las dos provincias ponen la mitad",
+     "texto": "El tramo, llamado **bloque D**, se financia con **US$65 millones** del Fondo OPEP. Santa Fe se hace cargo de **US$32,5 millones** y Córdoba del resto."
+    },
+    {
+     "etiqueta": "La obra",
+     "titular": "De Coronda a San Francisco",
+     "texto": "La primera etapa tiene un caño troncal de **144 km** y **345 km** de ramales. El bloque A está en marcha y los **bloques B y C** siguen en licitación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-colapinto-san-nicolas",
+   "cat": "deporte",
+   "volanta": "AUTOMOVILISMO",
+   "titulo": "Colapinto cayó de sorpresa en el autódromo de San Nicolás",
+   "resumen": "Fue a bancar a su amigo Gabriel Gandulia, que probó el Ford Mustang con el que va a correr en el Turismo Carretera en 2027.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/23/franco-colapinto-sorprendio-con-una-particular-visita-en-medio-de-sus-vacaciones-de-la-formula-1/",
+   "fecha": "2026-12-23T01:15:00-03:00",
+   "tanda": "2026-12-23-0919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gustaría verlo alguna vez arriba de un TC?",
+    "datoLocal": "Fue acá cerca, en San Nicolás, este martes. Si estuviste en el autódromo y tenés foto o video, mandalo.",
+    "ideaNota": "Buscar a hinchas de la región que se hayan cruzado con Colapinto y reunir sus fotos y videos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.carburando.com/files/2026/12/22/4358/colapinto-estuvo-junto-a-gandulia-en-san-nicolas_1440x810.webp?v=1",
+     "fuente": "Carburando",
+     "credito": "ACTC / Carburando",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/CEIZPDJZZ5ERFPTLCWZRK7MDX4.jpg?auth=7e0f39b6184378cc131d4d9bd4eb1743d48d625fde4ec2b77d000a687525c152&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "IG @santiago.passaglia / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://diarioelnorte.com.ar/wp-content/uploads/2026/12/Santiago-passaglia-colapinto.jpg-768x1024-1.jpeg",
+     "fuente": "Diario El Norte",
+     "credito": "Diario El Norte",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-colapinto-san-nicolas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: schuger / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué hizo en los boxes",
+   "carrusel": [
+    {
+     "etiqueta": "En boxes",
+     "titular": "Miró los datos y dio consejos",
+     "texto": "Siguió la **telemetría** de Gandulia y le sugirió cómo encarar algunas curvas, según contó **Emanuel Moriatis**, responsable del equipo."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "Vacaciones con mucha agenda",
+     "texto": "Un día antes había recibido el **Olimpia de Plata** en automovilismo. En San Nicolás también se sacó fotos y grabó un **saludo de Fiestas** para los vecinos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-dybala-boca",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Dybala llegó al país y le preguntaron por Boca: qué contestó",
+   "resumen": "El delantero vino a pasar la Navidad con la familia. Dijo que habla seguido con Paredes, pero que eso no significa nada sobre un pase.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/23/paulo-dybala-conto-como-son-sus-charlas-con-leandro-paredes-y-se-refirio-a-los-rumores-que-lo-vinculan-con-boca-juniors/",
+   "fecha": "2026-12-23T00:49:00-03:00",
+   "tanda": "2026-12-23-0919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo ves jugando en el fútbol argentino en 2027?",
+    "datoLocal": "Si volviera al país, Central y Newell’s podrían tenerlo enfrente. Por ahora no hay ninguna definición.",
+    "ideaNota": "Preguntar en la peatonal a hinchas de Central y Newell’s qué campeón del mundo les gustaría ver en su club"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/SKO6IQG2VBCXJDJIEPVYXEOR3I.JPG?auth=f7ac8c34180347ea371911388ddaf4fe4c73868cb2d3ff873af6cf1f93761041&smart=true&width=1200&height=836&quality=85",
+     "fuente": "Infobae",
+     "credito": "Matteo Ciambelli / Reuters",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-dybala-boca-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá hasta cuándo tiene contrato",
+   "carrusel": [
+    {
+     "etiqueta": "Qué dijo",
+     "titular": "“Muy bien y feliz” en la Roma",
+     "texto": "Recordó que tiene contrato en Italia y que por **respeto a su club** solo habla de la **Roma**. No descartó volver al fútbol argentino."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Se va el 27 de diciembre",
+     "texto": "Su vínculo termina el **30 de junio de 2027**. En esta temporada lleva **15 partidos** y **cuatro asistencias**, sin goles y con problemas musculares."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-veterano-malvinas-primaria",
+   "cat": "viral",
+   "volanta": "EMOTIVO",
+   "titulo": "Veterano de Malvinas terminó la primaria a los 64 y fue escolta",
+   "resumen": "Luis Osvaldo Frávega, de Gualeguaychú, había dejado las aulas de chico para trabajar. En el acto de colación fue escolta de la bandera.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/radioinforme-3/un-veterano-de-malvinas-termino-la-primaria-a-los-64-anos-y-fue-escolta-de-la-bandera_624212",
+   "fecha": "2026-12-23T08:26:00-03:00",
+   "tanda": "2026-12-23-0919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a alguien que haya vuelto a estudiar de grande? Etiquetalo",
+    "datoLocal": "El acto fue este mes en Gualeguaychú. Si te quedó pendiente la primaria o la secundaria, es una buena historia para animarse.",
+    "ideaNota": "Buscar en Rosario a adultos que hayan terminado la escuela este año y contar sus historias"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/8a4c29da-b53f-44d3-a43f-a5be6357a7b7.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://static.wixstatic.com/media/ca14ab_0f3ec03d60e84076b0701596e4a96a1a~mv2.jpg/v1/fill/w_528,h_348,al_c,q_80/ca14ab_0f3ec03d60e84076b0701596e4a96a1a~mv2.jpg",
+     "fuente": "Gualeguaychú Hoy",
+     "credito": "Gualeguaychú Hoy",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/14/e_1797240870_77813.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-veterano-malvinas-primaria-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: congerdesign / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué sueña hacer ahora",
+   "carrusel": [
+    {
+     "etiqueta": "Su historia",
+     "titular": "Eran 14 hermanos y salió a trabajar",
+     "texto": "A los **18 años** entró a la Armada y en **1982** estuvo en la guerra. El **Área Malvinas** de su ciudad lo animó a retomar los estudios."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Quiere volver a las islas",
+     "texto": "Le gustaría hacer la **secundaria**. Pero su gran deseo es visitar el **cementerio de Darwin**, donde están sus compañeros. Hoy no tiene los medios para viajar."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-murio-jorge-bocacci",
+   "cat": "noticias-am",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "Murió Jorge Bocacci, la voz de Titanes en el Ring",
+   "resumen": "Locutor y periodista, tenía 81 años. También fue una figura de la radio ligada al tango. No se informó de qué murió.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/espectaculos/murio-jorge-bocacci-reconocido-locutor-y-recordada-voz-de-titanes-en-el-ring_624217",
+   "fecha": "2026-12-23T08:25:00-03:00",
+   "tanda": "2026-12-23-0919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál era tu luchador favorito de Titanes?",
+    "datoLocal": "Los Titanes se vieron en la tele de todo el país. Contanos si en tu casa los miraban y con quién.",
+    "ideaNota": "Juntar recuerdos de rosarinos que miraban Titanes: muñecos, figuritas y fotos de la época"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/12/23/900/0/jorge-bocacci-2379766.jpg",
+     "fuente": "Exitoína",
+     "credito": "Exitoína",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/12/23/900/0/jorge-bocacci-2379769.jpg",
+     "fuente": "Exitoína",
+     "credito": "Exitoína",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/23/trim/1140/641/jorge-bocacci-2379763.jpg",
+     "fuente": "Exitoína",
+     "credito": "Exitoína",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/55de2085-2446-4ff9-ac75-1af0b690a8fa.jpg?width=1200&height=1600",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-murio-jorge-bocacci-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: paulbr75 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí su recorrido en los medios",
+   "carrusel": [
+    {
+     "etiqueta": "En la tele",
+     "titular": "El presentador de los Titanes",
+     "texto": "Estuvo en el ciclo de **1978 a 1991** y volvió entre **1997 y 2000**. Compartió la pantalla con **Martín Karadagián**."
+    },
+    {
+     "etiqueta": "En la radio",
+     "titular": "Seis Martín Fierro y mucho tango",
+     "texto": "Debutó al micrófono en **1972** y su programa de tango ganó **seis Martín Fierro**. En **2024** lo homenajearon con una placa en Corrientes y Carlos Pellegrini."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-incendio-velez-sarsfield",
    "cat": "noticias",
@@ -784,136 +1158,6 @@
    ]
   },
   {
-   "id": "2026-12-23-salario-pretendido-noviembre",
-   "cat": "noticias",
-   "volanta": "TRABAJO",
-   "titulo": "Cuánto piden de sueldo quienes buscan trabajo: $2,08 millones",
-   "resumen": "Es el promedio bruto de noviembre, según Bumeran. En un año subió 16,13%, la mitad que la inflación, que fue de 31,9%.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/el-salario-pretendido-por-los-argentinos-perdio-la-carrera-contra-la-inflacion-cuanto-piden-ganar-segun-el-sector/",
-   "fecha": "2026-12-23T02:49:00-03:00",
-   "tanda": "2026-12-23-0719",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto tendrías que ganar para vivir tranquilo?",
-    "datoLocal": "El informe es nacional y no trae datos de Rosario. Sirve de referencia para quien se postula a un puesto.",
-    "ideaNota": "Preguntar en la peatonal Córdoba cuánto pedirían hoy en una entrevista de trabajo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/BW2GMJ7FZFCNJCMDBUH5W3JFXY.JPG?auth=3fa5048723a299c203df0f414bff77f020c3e7b3dbce0d7fc5ddcb1491623690&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/GSNCZBX2DBBDZHQ5BHEHWTOB3A.jpg?auth=e040ae9427c6ca517407393636814f7fb5206468ba6c0ea314e51f3af39eb119&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Bloomberg / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://radioup.com.ar/wp-content/uploads/2025/11/pesos-salarios-paritarias-inflacion.webp",
-     "fuente": "Radio Up",
-     "credito": "Radio Up",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-salario-pretendido-noviembre-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: erwinbosman / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números según el puesto",
-   "carrusel": [
-    {
-     "etiqueta": "Por puesto",
-     "titular": "De $1,5 a $2,8 millones",
-     "texto": "Los junior piden **$1.517.585**; los semi senior y senior, **$2.135.011**; jefes y supervisores, **$2.872.894**. Son montos brutos."
-    },
-    {
-     "etiqueta": "La brecha",
-     "titular": "Ellas piden menos que ellos",
-     "texto": "Los varones pidieron **$2.145.625** y las mujeres **$1.991.763**: una diferencia de **7,72%**. Tecnología fue la única área que le ganó a la inflación."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-mercado-autos-caida-2026",
-   "cat": "noticias",
-   "volanta": "AUTOS",
-   "titulo": "Autos 0 km: 2026 cerraría con unas 540.000 ventas, 12% menos",
-   "resumen": "Las que más perdieron son las marcas que fabrican en el país: vendieron cerca de 95.000 unidades menos que en 2025. Crecieron las chinas.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/la-industria-automotriz-caera-un-12-en-2026-y-las-fabricas-vendieron-casi-95000-unidades-menos-ganadores-y-perdedores/",
-   "fecha": "2026-12-23T02:49:00-03:00",
-   "tanda": "2026-12-23-0719",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Comprarías un auto chino o preferís uno nacional?",
-    "datoLocal": "Los números son de todo el país; la nota no detalla las ventas de Rosario.",
-    "ideaNota": "Recorrer concesionarias de Rosario y preguntar qué se vende y qué quedó parado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/UXRELTY2WJDAJDSPRQ2JPXXAD4.jpg?auth=4686e33d0eb1f872957cc2cf9197745734e4f6feac3f50aa91cd22437ed123b8&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/RQTVF2IRLVHEPC2QV63WN7LPOQ.JPG?auth=1032ca59f9d718c09dab3055d6dc31d3695ebe5c71f2bbe50916b1db6f637f03&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "China Daily / Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://assets.iprofesional.com/assets/jpg/2025/12/609225.jpg",
-     "fuente": "iProfesional",
-     "credito": "iProfesional",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-mercado-autos-caida-2026-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: niekverlaan / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué marcas ganaron y perdieron",
-   "carrusel": [
-    {
-     "etiqueta": "Las que cayeron",
-     "titular": "Renault, Peugeot y Volkswagen",
-     "texto": "Renault vendió **36%** menos; Peugeot, **31%**; Volkswagen, **29%**; Toyota, **19%**, y Fiat, **17%**. En promedio, las ocho terminales bajaron **19,5%**."
-    },
-    {
-     "etiqueta": "Las que crecieron",
-     "titular": "El avance de las marcas chinas",
-     "texto": "Sumaron unas **30.200 unidades** y BYD explicó más de **15.500**. También subieron **Honda (64%)** y **Subaru (35%)**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-clima-nochebuena-alerta",
    "cat": "alerta",
    "volanta": "CLIMA",
@@ -1251,193 +1495,6 @@
      "etiqueta": "El arranque",
      "titular": "Riestra, Sarmiento y Tucumán",
      "texto": "Debuta **de visitante** ante Riestra. Después recibe a **Sarmiento** y a **Atlético Tucumán**, y en la cuarta fecha visita a Newell’s."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-monti-tc-mouras",
-   "cat": "deporte",
-   "volanta": "ROSARINOS",
-   "titulo": "Ignacio Monti, el rosarino de 21 años que salta al TC Mouras",
-   "resumen": "Viene de salir tercero en la Fórmula 2 Argentina y de ganar la última carrera del año. En 2027 correrá con el Rus Med Team.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/motores/un-joven-rosarino-dara-el-salto-al-tc-mouras-y-suena-llegar-al-turismo-carretera-n10298347.html",
-   "fecha": "2026-12-22T20:45:00-03:00",
-   "tanda": "2026-12-23-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo ves corriendo en el Turismo Carretera?",
-    "datoLocal": "El TC abre su temporada 2027 en Rosario el 14 de febrero, el mismo día que tiene fecha el clásico.",
-    "ideaNota": "Entrevistar a Monti y mostrar cómo entrena y cuánto cuesta correr un año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://campeones.com.ar/wp-content/uploads/2026/05/Monti-Victoria-F2Arg-2026.jpg",
-     "fuente": "Campeones",
-     "credito": "Campeones",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://campeones.com.ar/wp-content/uploads/2026/05/Monti-F2Arg-2026.jpg",
-     "fuente": "Campeones",
-     "credito": "Campeones",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/22/l4ORj3iQR_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/9952c2168508d51e7682a1657aef62c4/adjuntos/203/imagenes/103/607/0103607659/642x0/smart/ignacio-monti-tc-mouras-2027.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/15993ac8056d99b6bff21c38804c50a1/adjuntos/203/imagenes/103/600/0103600121/1200x675/smart/ignacio-monti-tc-mouras-1.jpeg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-monti-tc-mouras-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mibro / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo llegó hasta acá",
-   "carrusel": [
-    {
-     "etiqueta": "Su año",
-     "titular": "De empezar mal a ganar en La Plata",
-     "texto": "Cambió de estructura después de un **arranque flojo** y tuvo que armar equipo de nuevo. Cerró con un triunfo por **512 milésimas** en La Plata."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Primera vez en un auto con techo",
-     "texto": "Correrá para un equipo con taller en **Arrecifes**. Conseguir el **financiamiento** es uno de sus desafíos y la meta es llegar algún día al **TC**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-san-lorenzo-armas-monzon",
-   "cat": "noticias",
-   "volanta": "SAN LORENZO",
-   "titulo": "San Lorenzo: preso un hombre con 13 armas a su nombre",
-   "resumen": "La Fiscalía cree que las compraba legalmente y se las pasaba a una banda. También quedó detenido un adolescente de 16 años. No hay condena.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/cordon-industrial-un-usuario-armas-y-un-adolescente-acusados-integrar-un-clan-narco-n10299043.html",
-   "fecha": "2026-12-22T17:22:00-03:00",
-   "tanda": "2026-12-23-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alcanza el control sobre quienes compran armas de forma legal?",
-    "datoLocal": "La causa se sigue en los Tribunales de San Lorenzo y apunta a la banda conocida como Los Monzón, en el Cordón Industrial.",
-    "ideaNota": "Averiguar cómo se controla en la región a los legítimos usuarios de armas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ec23196a9e986c935fcb95840e107ab4/adjuntos/203/imagenes/103/513/0103513422/1200x675/smart/images-32.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-san-lorenzo-armas-monzon-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo habría sido la maniobra",
-   "carrusel": [
-    {
-     "etiqueta": "La acusación",
-     "titular": "Denunciaba robos que serían falsos",
-     "texto": "Según los fiscales, el hombre, de **48 años**, declaraba robadas las armas para desprenderse de ellas. Le dieron **dos años** de prisión preventiva."
-    },
-    {
-     "etiqueta": "El adolescente",
-     "titular": "Lo vinculan con un ataque a tiros",
-     "texto": "Habría organizado la balacera del **18 de noviembre** contra una casa de calle Carrillo al 100. Seguirá detenido hasta el **30 de marzo**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-primera-c-2027-rosarinos",
-   "cat": "deporte",
-   "volanta": "ASCENSO",
-   "titulo": "Primera C 2027: clásico en la fecha 8 y duelo con el club de los Messi",
-   "resumen": "Argentino quedó en la Zona A. Central Córdoba y Leones FC comparten la Zona B y se cruzan en la séptima fecha.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/ascenso-central-cordoba-argentino-y-leones-fc-ya-conocen-sus-rivales-el-torneo-la-primera-c-n10299070.html",
-   "fecha": "2026-12-22T18:36:00-03:00",
-   "tanda": "2026-12-23-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién de los tres tiene más chances de ascender?",
-    "datoLocal": "El clásico entre Argentino y Central Córdoba se juega en el estadio Olaeta, en barrio Sarmiento.",
-    "ideaNota": "Visitar a los tres clubes en la vuelta al trabajo y contar con qué plantel arrancan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c3f9ad52d15e24e6e9b510f134be9549/adjuntos/203/imagenes/103/464/0103464666/1200x675/smart/image-2026-10-12t224235551.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c2e26605849f1b07cc8a2a7a79e46d33/adjuntos/203/imagenes/103/400/0103400359/642x0/smart/agradecimiento-salaito-los-jugadores-argentino-saludan-los-hinchas-que-se-instalaron-la-calle-galvez-no-le-pudieron-devolver-el-apoyo-una-actuacion-convincente.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-primera-c-2027-rosarinos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá contra quién debuta cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "El debut",
-     "titular": "Uno de local y dos de visitante",
-     "texto": "**Argentino** recibe a UAI Urquiza. **Central Córdoba** va a la cancha de J.J. Urquiza y **Leones FC** visita a El Porvenir."
-    },
-    {
-     "etiqueta": "El formato",
-     "titular": "Dos zonas y dos ascensos",
-     "texto": "Son **28 equipos** en dos grupos de 14. Los ganadores juegan una **final por el primer ascenso** y el segundo sale de un reducido."
     }
    ]
   },
@@ -1852,71 +1909,6 @@
      "etiqueta": "La condición",
      "titular": "Lali, fuera del temario",
      "texto": "La versión es de **Ángel de Brito**: solo **política y economía**. Rosemblat es pareja de **Lali Espósito**, a quien Milei criticó varias veces."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-noche-shopping-alto-rosario",
-   "cat": "noticias-am",
-   "volanta": "ROSARIO",
-   "titulo": "Compras de Navidad: el Alto Rosario abre este miércoles hasta las 23",
-   "resumen": "Es la Noche Shopping, de 9 a 23, con rebajas que varían según el local. El jueves 24 el horario se acorta y el 25 no abre.",
-   "fuente": "Rosario Times",
-   "url": "https://rosariotimes.com/todos-los-descuentos-de-noche-shopping-en-alto-rosario-este-miercoles-23-hasta-40-en-locales-seleccionados/",
-   "fecha": "2026-12-22T00:00:00-03:00",
-   "tanda": "2026-12-22-2318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ya tenés todos los regalos o vas a último momento?",
-    "datoLocal": "Miércoles 23 de 9 a 23 y jueves 24 de 9 a 17. Los locales que participan están identificados con un sticker.",
-    "ideaNota": "Recorrer el shopping y el centro para comparar precios y ver cuánto gasta la gente por regalo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://norteenlinea.com/wp-content/uploads/2026/12/irsa-rosario.jpg",
-     "fuente": "Norte en Línea",
-     "credito": "Alto Rosario (difusión)",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariotimes.com/wp-content/uploads/2026/12/noche-shopping-22122026in1.webp",
-     "fuente": "Rosario Times",
-     "credito": "Rosario Times",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/44cd98c689fdcfbc5550cb01194ac63a/adjuntos/296/imagenes/009/867/0009867073/1200x675/smart/noche-shoppings-2026.jpg",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-noche-shopping-alto-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: StockSnap / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los horarios y las rebajas",
-   "carrusel": [
-    {
-     "etiqueta": "Las rebajas",
-     "titular": "Del 10% al 40%, según la marca",
-     "texto": "Participan **casi 70 locales**. La lista de marcas llega al **40%** y en varias rige solo para **productos seleccionados**: conviene preguntar antes de pagar."
-    },
-    {
-     "etiqueta": "Los horarios",
-     "titular": "Cómo abre en la semana de Navidad",
-     "texto": "Miércoles 23: de **9 a 23**. Jueves 24: de **9 a 17**. Viernes 25: **cerrado**. Tampoco abre el 1° de enero."
     }
    ]
   },
