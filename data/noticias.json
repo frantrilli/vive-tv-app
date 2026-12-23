@@ -1,7 +1,503 @@
 {
- "actualizado": "2026-12-23T19:20:17-03:00",
- "tanda": "2026-12-23-1920",
+ "actualizado": "2026-12-23T20:19:58-03:00",
+ "tanda": "2026-12-23-2019",
  "items": [
+  {
+   "id": "2026-12-23-temporal-100-reclamos",
+   "cat": "alerta",
+   "volanta": "TEMPORAL",
+   "titulo": "Más de 100 reclamos por la lluvia y Rosario espera otra tormenta",
+   "resumen": "El suelo quedó blando y la Municipalidad se prepara para lo que viene. El mayor riesgo de tormentas es en las primeras horas del jueves.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/viva-la-radio-rosario/mas-de-100-reclamos-por-las-tormentas-en-rosario-el-proximo-fenomeno-esta-muy-cerca_624447",
+   "fecha": "2026-12-23T18:37:00-03:00",
+   "tanda": "2026-12-23-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo quedó tu cuadra después de la lluvia? Mandanos la foto",
+    "datoLocal": "Con el suelo tan húmedo, ráfagas fuertes podrían multiplicar los problemas con los árboles. Conviene seguir las alertas del Servicio Meteorológico.",
+    "ideaNota": "Pasar una guardia con Protección Civil y mostrar cómo se atiende cada reclamo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/d9b5d78d-3473-41dd-88f0-3160c937580f.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/f9d76e8c-4847-4da9-857d-d733f3578d01.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798031731015/sites/rosario3/img/2026/10/22/lluvia.jpg_726409099.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-temporal-100-reclamos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué fue lo más reclamado",
+   "carrusel": [
+    {
+     "etiqueta": "El balance",
+     "titular": "Cables, árboles y agua acumulada",
+     "texto": "Hubo más de **50 avisos** por cables y columnas, cerca de **50** por arbolado y **14 anegamientos** que fueron pasajeros. Cayeron más de **60 milímetros**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Hasta tres tormentas por semana",
+     "texto": "Ese es el ritmo que describe el área operativa municipal. Esta vez **no hubo ráfagas fuertes** y por eso los daños fueron menores."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-colectivos-servicios-navidad",
+   "cat": "ahora",
+   "volanta": "NAVIDAD",
+   "titulo": "Colectivos, La Florida y trámites: qué cambia el 24 y el 25",
+   "resumen": "El jueves los colectivos pasan con frecuencia de medio festivo y el viernes, de feriado. Los distritos atienden hasta el mediodía del 24.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/sociedad/navidad-en-rosario--como-funcionaran-los-servicios-el-24-y-25_a6b2be08ee3dc44542e116d07",
+   "fecha": "2026-12-23T13:00:00-03:00",
+   "tanda": "2026-12-23-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Trabajás en Nochebuena? Contanos cómo volvés a casa",
+    "datoLocal": "La oficina SUBE de la Terminal, en Cafferata 702, abre el jueves de 7 a 19.30 y el viernes de 10 a 19.30.",
+    "ideaNota": "Viajar en colectivo el 24 a la tarde y hablar con choferes y pasajeros que trabajan esa noche"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a315730979cd5ba7ddd035fc3bec1ad3/adjuntos/203/imagenes/101/863/0101863064/1200x675/smart/colectivos2jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2021/12/colectivos-nuevos.jpeg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-colectivos-servicios-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Vien_beos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los horarios de cada servicio",
+   "carrusel": [
+    {
+     "etiqueta": "Para el río",
+     "titular": "La Florida y el Alem, con horario especial",
+     "texto": "El balneario y las piletas del Parque Alem abren el **jueves de 9 a 18** y el **viernes de 11 a 20**."
+    },
+    {
+     "etiqueta": "En la calle",
+     "titular": "Medido, bicis y urgencias",
+     "texto": "El estacionamiento medido se cobra el **24 de 9 a 20** y el **25 no funciona**. Las bicis públicas siguen las **24 horas**. Por emergencias, el SIES atiende en el **107**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-movi-condena-pasajera-115",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Se cayó al bajar del 115: Movi deberá pagarle $74 millones",
+   "resumen": "La Justicia le dio la razón a una pasajera que se lesionó en 2024. A esa cifra se le suman intereses y también responde la aseguradora.",
+   "fuente": "Versión Rosario",
+   "url": "https://www.versionrosario.com.ar/condenaron-a-movi-rosario-por-pasajera-que-sufrio-heridas/",
+   "fecha": "2026-12-23T13:30:00-03:00",
+   "tanda": "2026-12-23-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te pasó algo parecido arriba de un colectivo?",
+    "datoLocal": "Fue en Tarragona y Schweitzer, el 20 de febrero de 2024, cerca de las 14.30, en un coche de la línea 115.",
+    "ideaNota": "Explicar con un abogado qué hacer si te lastimás en un colectivo y qué pruebas guardar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2021/12/colectivos-nuevos.jpeg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a315730979cd5ba7ddd035fc3bec1ad3/adjuntos/203/imagenes/101/863/0101863064/1200x675/smart/colectivos2jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-movi-condena-pasajera-115-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fue el caso",
+   "carrusel": [
+    {
+     "etiqueta": "El caso",
+     "titular": "Terminó en el quirófano",
+     "texto": "Se lastimó la **pierna, la rodilla y el pie**. La operaron en **marzo de 2024** y recibió el alta en junio. Según ella, la conductora no paró a ayudarla."
+    },
+    {
+     "etiqueta": "La otra versión",
+     "titular": "Qué dijo la empresa",
+     "texto": "Movi negó los hechos y sostuvo que la mujer **tropezó con restos de una garita**. La jueza **Mónica Klebcar** falló a favor de la pasajera."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-seisas-cuidacoches-oficios",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Seisas propone enseñar oficios a los cuidacoches",
+   "resumen": "El senador que impulsó la prohibición quiere sumar capacitación laboral. Por ahora es un anuncio: el debate sería en 2027.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/tras-promover-la-prohibicion-de-los-cuidacoches-seisas-impulsara-su-insercion-laboral-a-partir-de-la-capacitacion-20261223-0011.html",
+   "fecha": "2026-12-23T09:00:00-03:00",
+   "tanda": "2026-12-23-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alcanza con capacitar o hace falta algo más?",
+    "datoLocal": "Rosario ya adhirió a la ley provincial que prohíbe la actividad. También lo hicieron Santa Fe, San Lorenzo y Santo Tomé.",
+    "ideaNota": "Hablar con cuidacoches de Rosario y preguntarles qué oficio les gustaría aprender"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798026856480/sites/rosario3/img/2026/12/23/ciro2.jpg_815021171.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/23b701b782019c6c4f5e1318a9668ede/adjuntos/203/imagenes/103/048/0103048194/1200x675/smart/cuidacoches.jpg",
+     "fuente": "La Capital",
+     "credito": "Archivo / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/09/cuidacoches.jpg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-seisas-cuidacoches-oficios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: fill / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué trabajos incluiría",
+   "carrusel": [
+    {
+     "etiqueta": "La idea",
+     "titular": "Construcción y gas, los primeros rubros",
+     "texto": "El programa se llama **Reiniciar** y apunta a personas en situación de calle. Participarían **Cáritas** y la **Pastoral Social**."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Sin cupos ni presupuesto a la vista",
+     "texto": "La nota no precisa **cuánta gente** podría anotarse ni **cómo se pagaría**. La ley que prohíbe cuidar coches, en cambio, **ya está vigente**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-pichetto-autos-chinos",
+   "cat": "noticias",
+   "volanta": "EL PAÍS",
+   "titulo": "Pichetto quiere prohibir por 10 años los autos chinos electrificados",
+   "resumen": "El proyecto del diputado alcanza a eléctricos e híbridos, nuevos y usados. Recién se presentó y los importadores ya salieron a criticarlo.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/23/un-proyecto-de-ley-busca-prohibir-la-importacion-de-autos-electricos-e-hibridos-chinos-que-impacto-puede-tener-en-el-mercado/",
+   "fecha": "2026-12-23T15:07:00-03:00",
+   "tanda": "2026-12-23-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuidar la industria local o tener más opciones para comprar?",
+    "datoLocal": "Las marcas chinas ya tienen el 10,1% del mercado argentino: más de 45.000 unidades patentadas entre enero y octubre.",
+    "ideaNota": "Recorrer concesionarias de Rosario y preguntar cuánto se venden los autos chinos y a qué precio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/miguel-angel-pichetto-busca-prohibir-los-autos-U6LMQZXB2NHCRAAWYB3DYQD73E.JPG?auth=dd1696d6bcb7d793869804f6a9ccb66ba5913896c619fb163248f212160a12b8&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Hernán Zenteno / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/M2XJON4QTFH5NHZHTR7L4DFHZM.jpg?auth=bfd0bcf4164bd873bda23f9e616c9ae36603b1811bdb42e001cae409f6955460&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/byd-que-desembarco-como-filial-es-la-marca-china-QV2VP6ZLQNGMJPM2RCXDKE6F6Q.jpg?auth=520228703cef736234cfc9302ead45a6ac48ea07b419b41d9aa86c3164db9ed3&width=420&height=246&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-pichetto-autos-chinos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Joenomias / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá a qué autos alcanzaría",
+   "carrusel": [
+    {
+     "etiqueta": "El proyecto",
+     "titular": "También incluye motos y marcas conocidas",
+     "texto": "Cuenta dónde se fabrica, no la marca. Quedan afuera los **repuestos** y los vehículos **del Mercosur** que cumplan las reglas de origen. **Todavía no es ley**."
+    },
+    {
+     "etiqueta": "Las dos miradas",
+     "titular": "Fábricas en baja, importadores en alerta",
+     "texto": "La producción nacional cayó **15,7%** hasta noviembre. El importador **Hugo Belcastro** calcula que, con la prohibición, los precios subirían **al menos 50%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-nombres-bebes-argentina",
+   "cat": "noticias",
+   "volanta": "EL PAÍS",
+   "titulo": "Isabella y Benjamín, los nombres más elegidos del país en 2026",
+   "resumen": "El Renaper contó 290.180 nacimientos entre enero y noviembre. Los datos son provisorios y suman cada nombre por separado.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/23/cuales-fueron-los-nombres-mas-elegidos-para-los-bebes-en-argentina-durante-2026/",
+   "fecha": "2026-12-23T19:52:00-03:00",
+   "tanda": "2026-12-23-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tu nombre está en la lista? Contanos quién te lo eligió",
+    "datoLocal": "En la provincia de Santa Fe el podio es otro: según el ranking difundido esta semana, ganaron Mateo y Olivia.",
+    "ideaNota": "Preguntar en una maternidad de Rosario qué nombres eligieron para los bebés de esta Navidad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/M7LL7PQDEVFMLJPLD4PVWJLGRQ.png?auth=15c15b36867ab04187b8c35bf50f59eae8632e24a68fd917786146a8e3e861bb&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Imagen ilustrativa / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/08/baja-natalidad-ninos-argentina-1024x682.jpg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-nombres-bebes-argentina-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: SeppH / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí si tu nombre está en el top",
+   "carrusel": [
+    {
+     "etiqueta": "Los más elegidos",
+     "titular": "Quiénes completan el podio",
+     "texto": "Nenas: **Isabella** (7.476), Valentina (6.381) y Olivia (6.036). Varones: **Benjamín** (7.018), Gael (6.608) y Mateo (5.717)."
+    },
+    {
+     "etiqueta": "Las novedades",
+     "titular": "Amadeo entró directo al noveno puesto",
+     "texto": "También se sumó **Lorenzo**, y salieron Gabriel y Agustín. **Lionel** quedó 14°. Isabella lleva **diez años** seguidos en la cima."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-corralones-caida-ventas",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "Corralones: se vende menos y crece el pago con cheque",
+   "resumen": "Los materiales cayeron 6,2% entre enero y octubre, según datos de unos 30 comercios del país. El bajón se aceleró desde julio.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/-economia-negocios-agro-/corralones-aceptan-mas-cheques-y-pierden-clientes-particulares-suben-menos-los-precios-pero-se-acelero-la-caida-de-ventas-20261223-0038.html",
+   "fecha": "2026-12-23T15:00:00-03:00",
+   "tanda": "2026-12-23-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Frenaste una obra en tu casa este año?",
+    "datoLocal": "Las cifras salen de Dropex, un programa de gestión con sede en Rosario que usan corralones y ferreterías.",
+    "ideaNota": "Visitar un corralón de Rosario y comparar cuánto sale hoy levantar una pieza"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1763505495656/sites/rosario3/img/2025/11/18/construccixn.jpg_760710429.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/10/cemento-3.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1748785897091/sites/rosario3/img/2024/09/26/construccion_costos.jpg_2021735020.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-corralones-caida-ventas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: reksik004 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se dejó de comprar",
+   "carrusel": [
+    {
+     "etiqueta": "Quién compra",
+     "titular": "El que arregla su casa se achicó",
+     "texto": "Los clientes particulares bajaron **8,3%** y gastan **14% menos** por compra. Su peso en la facturación pasó de **40% a 34%**."
+    },
+    {
+     "etiqueta": "Los precios",
+     "titular": "Suben, pero menos que la inflación",
+     "texto": "Los materiales aumentaron **18,7%**, contra **33,1%** del índice general. Los cheques ya son el **39%** de los cobros y superan al efectivo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-prestianni-benfica-2031",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Prestianni firmó con Benfica hasta 2031 en su mejor temporada",
+   "resumen": "El ex Vélez, de 20 años, estiró dos años su contrato. Lleva 15 goles y 8 asistencias en 27 partidos.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/futbol/benfica-le-prolongo-el-contrato-a-gianluca-prestianni-hasta-2031-nid23122026/",
+   "fecha": "2026-12-23T17:00:00-03:00",
+   "tanda": "2026-12-23-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo ponés en la Selección de Scaloni?",
+    "datoLocal": "No hay vínculo con Rosario en la nota. Con la Selección ya jugó cinco amistosos y le hizo un gol a Burkina Faso.",
+    "ideaNota": "Preguntar a hinchas de Newell’s y Central a qué juvenil argentino sumarían a la Selección"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.slbenfica.pt/-/media/benficadp/images/departamento-de-comunicacao/2026/futebol/jogadores/prestianni/renovacao/renovacao/prestianni-1-new.jpg?h=725&w=1208&v=639336540620000000&hash=CDD067B28149B9D414EF581741C91C65",
+     "fuente": "Benfica",
+     "credito": "SL Benfica",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/gianluca-prestianni-renovo-contrato-con-benfica-SWRHGKYGONHLROW4646P33RGWM.JPG?auth=b77485d9490a9afb2f22a6aa4de2a37403892fa28ca47b44bee440b45d1f9bd7&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Benfica / La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/los-buenos-rendimientos-de-prestianni-son-YWWY5DG6KJELDEJ4XVUNXOVPAA.jpg?auth=87981ce71a0901272d14b6d8e7d58ca68e7a2c6eb3a18fe0d5bdf20fd5250550&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Diego Lima / AFP",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-prestianni-benfica-2031-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números del delantero",
+   "carrusel": [
+    {
+     "etiqueta": "El recorrido",
+     "titular": "De Vélez a Portugal por 8 millones",
+     "texto": "Llegó en **enero de 2024**, por **8 millones de euros**. Desde entonces suma **83 partidos** y **19 goles**, casi todos en esta temporada."
+    },
+    {
+     "etiqueta": "El mercado",
+     "titular": "Lo siguen tres gigantes de Europa",
+     "texto": "Se menciona a **Bayern Múnich, Arsenal y PSG**, sin ofertas formales. Según el diario A Bola, la cláusula sube a **110 millones de euros**."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-gazzani-imputado-homicidio",
    "cat": "noticias",
@@ -450,63 +946,6 @@
    ]
   },
   {
-   "id": "2026-12-23-estatuto-periodista-santafesinos",
-   "cat": "noticias",
-   "volanta": "CONGRESO",
-   "titulo": "Estatuto del Periodista: así votaron los diputados santafesinos",
-   "resumen": "La prórroga no logró los dos tercios para tratarse y el régimen se cae el 1° de enero. En la provincia hubo nueve votos a favor y nueve en contra.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/diputados-rechazo-tratar-la-prorroga-del-estatuto-del-periodista-que-perdera-vigencia-en-2027-20261223-0025.html",
-   "fecha": "2026-12-23T12:10:00-03:00",
-   "tanda": "2026-12-23-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sabías que el periodismo tiene un régimen laboral propio?",
-    "datoLocal": "Impacta en trabajadores de prensa de Rosario: regula jornada de 36 horas semanales, estabilidad e indemnización especial.",
-    "ideaNota": "Hablar con trabajadores de medios rosarinos sobre qué cambia para ellos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798039102176/sites/rosario3/img/2026/12/23/diputados1.png_815021172.png",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://static.eldiario.es/clip/f90708b4-f0fd-467d-9163-9f8bf73e3271_16-9-discover-aspect-ratio_default_0.jpg",
-     "fuente": "elDiarioAR",
-     "credito": "elDiarioAR",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-estatuto-periodista-santafesinos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Alexas_Fotos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quién votó cada cosa",
-   "carrusel": [
-    {
-     "etiqueta": "A favor",
-     "titular": "Nueve apoyaron tratar la prórroga",
-     "texto": "**Borgatta, Carignano, Farías, Giuliano, Germán Martínez, Paulón, Rossi, Scaglia y Tepp**. En todo el recinto fueron 138 a favor, 90 en contra y una abstención."
-    },
-    {
-     "etiqueta": "En contra",
-     "titular": "Otros nueve la rechazaron",
-     "texto": "**Bonacci, Bongiovanni, Diez, Mayoraz, Montenegro, Pellegrini, Ravera, Razzini y Tomassoni**. José Núñez estuvo **ausente**. Los gremios de prensa fueron a la Justicia."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-central-newells-kilometros-2027",
    "cat": "deporte",
    "volanta": "FÚTBOL",
@@ -560,63 +999,6 @@
      "etiqueta": "Newell’s",
      "titular": "Tucumán y Mendoza, lo más lejos",
      "texto": "Se ahorra Chubut, Córdoba y Santiago del Estero porque ahí es local. Viaja **1.132 km menos** que Central, que quedó **13°** entre los que más recorren."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-club-olympia-robo-chapas",
-   "cat": "noticias",
-   "volanta": "BARRIO CRISTALERÍA",
-   "titulo": "Robaron chapas del Club Olympia y un vecino avisó: dos detenidos",
-   "resumen": "Fue este miércoles a las 8.15 en Morrow al 3500. La Policía encontró a los sospechosos a pocos metros y recuperó el material.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/detuvieron-a-dos-hombres-por-robar-chapas-de-un-club-en-barrio-cristaleria_624267",
-   "fecha": "2026-12-23T11:38:00-03:00",
-   "tanda": "2026-12-23-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tu club de barrio también sufrió robos? Contanos",
-    "datoLocal": "El club es de fútbol infantil. En 2024 ya había denunciado más de 50 robos en pocos meses.",
-    "ideaNota": "Visitar el Olympia y mostrar qué necesita para seguir abierto"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f3eba1e3-b348-4471-aea0-014bbbccf37c.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Captura-de-pantalla-2026-12-23-123245-6b2bea7232854.webp",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-club-olympia-robo-chapas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: sam_higgins_rulz / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo los encontraron",
-   "carrusel": [
-    {
-     "etiqueta": "El aviso",
-     "titular": "Una llamada al 911",
-     "texto": "El Comando Radioeléctrico los alcanzó cuando se iban **a pie** por el pasaje **13128**. Tienen **22 y 26 años** y la causa quedó en la Comisaría 10ª."
-    },
-    {
-     "etiqueta": "El club",
-     "titular": "Una historia que se repite",
-     "texto": "En marzo de **2024**, el Olympia contó que llevaba más de **50 robos** en el año. Entonces advertía que podía llegar a **cerrar** sus puertas."
     }
    ]
   },
@@ -1497,63 +1879,6 @@
    ]
   },
   {
-   "id": "2026-12-23-funes-super-whisky",
-   "cat": "noticias",
-   "volanta": "FUNES",
-   "titulo": "Whisky en el baúl: investigan a dos empleados y un policía en Funes",
-   "resumen": "Tres botellas aparecieron dentro de un auto en el estacionamiento de un súper. Dos trabajadores fueron aprehendidos; el suboficial ya se había ido cuando llegó el patrullero.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/detuvieron-a-dos-empleados-y-un-policia-por-intentar-robar-whisky-en-un-supermercado-de-funes_624261",
-   "fecha": "2026-12-23T11:06:00-03:00",
-   "tanda": "2026-12-23-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué harías si descubrís algo así en tu trabajo?",
-    "datoLocal": "Fue el martes a las 17:45 en Los Nogales al 2500, Funes. Uno de los empleados es de Rosario y el otro de Roldán.",
-    "ideaNota": "Consultar a comerciantes de Funes cómo controlan los robos internos y quién contrata la custodia adicional"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/9e1599a2-2b53-450c-a1fd-b97247c18a3e.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://sl24.com.ar/wp-content/uploads/2026/12/La-reina.jpg",
-     "fuente": "SL24",
-     "credito": "SL24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-funes-super-whisky-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: DuyNod / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo los descubrieron",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Las cámaras mostraron algo raro",
-     "texto": "Personal del local siguió los movimientos y halló **tres botellas de 750 ml** en el baúl de un **Volkswagen Gol rojo**. Fue el martes, cerca de las **17:45**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Se investiga como presunto hurto",
-     "texto": "Los empleados tienen **24 años**. El policía, de **32**, hacía adicionales en el súper y no estaba al llegar el patrullero. Interviene el **Ministerio Público de la Acusación**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-controles-transito-navidad",
    "cat": "ahora",
    "volanta": "NAVIDAD",
@@ -1684,71 +2009,6 @@
    ]
   },
   {
-   "id": "2026-12-23-mapa-obras-rosario",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Un mapa digital mostrará cuánto cuesta cada obra en Rosario",
-   "resumen": "La ordenanza ya está promulgada y el Municipio tiene 90 días para ponerla en marcha. Se podrá buscar por barrio y ver qué empresa está a cargo.",
-   "fuente": "Mirador Provincial",
-   "url": "https://miradorprovincial.com/2026/12/23/rosario-debera-publicar-cuanto-cuestan-sus-obras-y-quienes-las-ejecutan-en-un-mapa-digital",
-   "fecha": "2026-12-23T08:14:00-03:00",
-   "tanda": "2026-12-23-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué obra de tu barrio querés seguir de cerca?",
-    "datoLocal": "Va a tener filtros por distrito o barrio, con presupuesto, empresa y fechas previstas de inicio y final.",
-    "ideaNota": "Elegir tres obras en marcha y preguntar a los vecinos si saben cuánto cuestan y cuándo terminan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.miradorprovincial.com/wp-content/uploads/2026/12/Martina-mp-25-780x518.jpg",
-     "fuente": "Mirador Provincial",
-     "credito": "Mirador Provincial",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.miradorprovincial.com/wp-content/uploads/2026/12/Martina-mp-1-6.jpg",
-     "fuente": "Mirador Provincial",
-     "credito": "Mirador Provincial",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://n3f.com.ar/wp-content/uploads/2026/08/Proponen-crear-un-mapa-online-para-seguir-las-obra.jpg",
-     "fuente": "N3F",
-     "credito": "N3F",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-mapa-obras-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ernestoeslava / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué datos vas a poder ver",
-   "carrusel": [
-    {
-     "etiqueta": "Qué va a mostrar",
-     "titular": "Presupuesto, empresa y plazos",
-     "texto": "La **ordenanza 10.955** pide publicar costo oficial, monto adjudicado, contratista y fechas. Se actualizará en un plazo máximo de **90 días hábiles**."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "No obliga a informar el avance",
-     "texto": "La norma no exige detallar **cuánto se avanzó ni cuánto se pagó**. Durante 2026, Municipio y Provincia tuvieron **357 obras** en ejecución en la ciudad."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-recoleccion-navidad-rosario",
    "cat": "ahora",
    "volanta": "ROSARIO",
@@ -1859,55 +2119,6 @@
      "etiqueta": "Por qué",
      "titular": "Lluvias y agua que baja del norte",
      "texto": "La crecida se alimenta del **norte del país** y de las lluvias recientes. Hay trabajos municipales en zonas con **socavones**, donde no se puede pisar."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-parrilla-pellegrini-clienta",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Reclamó en una parrilla de Pellegrini y denunció una agresión",
-   "resumen": "La clienta, de 33 años, decía que le habían vendido algo en mal estado. La policía detuvo a la responsable del local, de 51.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/reclamo-por-un-producto-en-mal-estado-en-una-parrilla-de-pellegrini-y-termino-agredida-detuvieron-a-la-duena/",
-   "fecha": "2026-12-23T10:05:00-03:00",
-   "tanda": "2026-12-23-1021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hacés cuando te venden algo en mal estado?",
-    "datoLocal": "Fue en Pellegrini al 1700, en el sector de rotisería. Por reclamos de consumo atiende la Oficina Municipal del Consumidor, Córdoba 852.",
-    "ideaNota": "Explicar con la Oficina del Consumidor cómo reclamar por comida en mal estado, paso a paso"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/WhatsApp-Image-2026-12-23-at-06-46-34-6b2bc343e2e2d.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "Difusión policial / Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-parrilla-pellegrini-clienta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: vika-imperia550 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe del caso",
-   "carrusel": [
-    {
-     "etiqueta": "El caso",
-     "titular": "Un reclamo que terminó en denuncia",
-     "texto": "La clienta decía que el producto estaba **en mal estado**. Hubo discusión y, según la información policial, una **agresión física**."
-    },
-    {
-     "etiqueta": "Lo que falta saber",
-     "titular": "Detenida, sin cargos informados",
-     "texto": "La mujer de **51 años** fue llevada a la **comisaría 2ª**. No se informó el delito, si hubo lesiones ni la versión del comercio."
     }
    ]
   },
@@ -2037,63 +2248,6 @@
      "etiqueta": "También suben",
      "titular": "Alquileres y consorcios, con más casos",
      "texto": "Vivienda sumó **2.033 actuaciones**, cerca de 42% más. En alquileres, el **71%** se resolvió a favor del consumidor; en telecomunicaciones, el **90%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-superluna-esta-noche",
-   "cat": "ahora",
-   "volanta": "HOY",
-   "titulo": "Esta noche hay superluna: a qué hora mirarla",
-   "resumen": "Es la última de 2026 y llega a su punto justo a las 22:28. Se ve a simple vista, siempre que las nubes dejen.",
-   "fuente": "MDZ",
-   "url": "https://www.mdzol.com/estilo/2026/12/23/la-ultima-superluna-del-ano-a-que-hora-verla-hoy-en-argentina-2004022.html",
-   "fecha": "2026-12-23T07:06:00-03:00",
-   "tanda": "2026-12-23-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Desde qué lugar de Rosario la mirarías? Mandanos tu foto",
-    "datoLocal": "En Rosario hay pronóstico de tormentas para la noche, así que puede quedar tapada. La costanera es buena opción porque mira al este.",
-    "ideaNota": "Fotografiar la salida de la luna sobre el Paraná desde la costanera y armar un álbum con fotos de la audiencia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://assets.mdzol.com/social/2004022-7cdc71e90e.jpg",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/embedded_image/5d40083b50e8-luna-llena-2164616.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-superluna-esta-noche-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: alsen / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí cómo sacarle una buena foto",
-   "carrusel": [
-    {
-     "etiqueta": "Por qué",
-     "titular": "La luna, más cerca de lo habitual",
-     "texto": "Coincide la luna llena con su paso cercano a la Tierra, que será el **jueves a las 5:38**. Según la NASA puede verse hasta **14% más grande** y **30% más brillante**."
-    },
-    {
-     "etiqueta": "La foto",
-     "titular": "El mejor momento es cuando asoma",
-     "texto": "Buscá un lugar abierto con vista **al este**. Apoyá el celular en algo firme o usá **trípode**, y sumá árboles o edificios al cuadro."
     }
    ]
   },
@@ -2228,71 +2382,6 @@
    ]
   },
   {
-   "id": "2026-12-23-combustibles-impuestos-febrero",
-   "cat": "ahora",
-   "volanta": "BOLSILLO",
-   "titulo": "Nafta y gasoil: la suba de impuestos pasa a febrero",
-   "resumen": "El Gobierno volvió a correr los aumentos pendientes, que debían aplicarse desde el 1° de enero. La medida no fija ni congela el precio en el surtidor.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/el-gobierno-postergo-hasta-febrero-la-aplicacion-de-los-aumentos-impositivos-sobre-los-combustibles/",
-   "fecha": "2026-12-23T03:14:00-03:00",
-   "tanda": "2026-12-23-0719",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto gastás por mes en nafta?",
-    "datoLocal": "Si salís a la ruta en enero, este impuesto no debería sumar al precio. Las petroleras igual pueden mover los valores por otros motivos.",
-    "ideaNota": "Relevar precios en estaciones de Rosario antes del recambio turístico y comparar marcas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/KELLRCY4WRCD5BC5OR47MWK5OI.jpg?auth=c8196a26f304707822f953bec06ddfa5d4e72251a8651edacb9388dc632260a6&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Maximiliano Luna / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/07/01/m_1782943098_77465.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://assets.mdzol.com/social/2004092-e87214a883.jpg",
-     "fuente": "MDZ",
-     "credito": "engin akyurt / Unsplash",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-combustibles-impuestos-febrero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: chapay / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué cambia y desde cuándo",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se posterga",
-     "titular": "Un mes más sin ese aumento",
-     "texto": "El **Decreto 1525/2026** alcanza a la nafta y al gasoil. Son actualizaciones acumuladas de **2024, 2025** y los primeros tres trimestres de **2026**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "El aumento no se cancela",
-     "texto": "Lo pendiente empezaría a regir el **1° de febrero de 2027**. El decreto **no dice cuánto** subiría el litro."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-bono-jubilados-enero",
    "cat": "ahora",
    "volanta": "JUBILADOS",
@@ -2403,87 +2492,6 @@
      "etiqueta": "Las fiestas",
      "titular": "Navidad inestable, finde mejor",
      "texto": "**Jueves 24:** hasta 40% de chances de tormenta a la noche. **Viernes 25:** chaparrones y 30 grados. **Sábado y domingo:** parcialmente nublado, sin lluvias anunciadas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-murio-clint-eastwood",
-   "cat": "noticias-am",
-   "volanta": "CINE",
-   "titulo": "Murió Clint Eastwood a los 96 años",
-   "resumen": "El actor y director falleció este martes en su casa de Carmel, California. Lo comunicó la vocera de la familia al New York Times.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/entretenimiento/2026/12/23/murio-clint-eastwood-estrella-de-million-dollar-baby-y-dirty-harry/",
-   "fecha": "2026-12-22T22:54:00-03:00",
-   "tanda": "2026-12-23-0017",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Con qué película de Clint Eastwood te quedás?",
-    "datoLocal": "Para volver a verlo: “Los imperdonables” y “Million Dollar Baby” son las dos que le dieron el Oscar a mejor director y mejor película.",
-    "ideaNota": "Salir a la peatonal a preguntar por la película favorita de Eastwood y sumar la mirada de un crítico o cineclub rosarino"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.hola.com/horizon/landscape/d56fd52df34f-gettyimages-631116472.jpg",
-     "fuente": "¡Hola!",
-     "credito": "Getty Images for AFI",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.hola.com/horizon/original_aspect_ratio/783e93e40205-gettyimages-607434546.jpg",
-     "fuente": "¡Hola!",
-     "credito": "United Artists / Sunset Boulevard / Corbis vía Getty Images",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/murio-el-emblematico-actor-clint-eastwood-a-los-VHN5DV2STNFHBIUASSU2EIMX2I.jpg?auth=eb4186b90f80c0046b5e284afe4d7ff239ffb79f5e9398a79cc073aa7624cb2e&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Reuters",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.hola.com/horizon/original_aspect_ratio/1897fa9d3a7d-gettyimages-1235154474.jpg",
-     "fuente": "¡Hola!",
-     "credito": "AFP vía Getty Images",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.hola.com/horizon/original_aspect_ratio/cd334daf2623-gettyimages-3238642.jpg",
-     "fuente": "¡Hola!",
-     "credito": "Getty Images",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-22-murio-clint-eastwood-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: we-o_rd35rxy0spjt42vbd / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá el repaso de su carrera",
-   "carrusel": [
-    {
-     "etiqueta": "Su legado",
-     "titular": "Del western a dirigir 40 películas",
-     "texto": "Arrancó en TV con **“Rawhide”**, saltó a la fama con los westerns de **Sergio Leone** y fue Harry el Sucio. Como director firmó **40 largometrajes**."
-    },
-    {
-     "etiqueta": "Los premios",
-     "titular": "Dos películas, cuatro Oscar",
-     "texto": "Ganó mejor director y mejor película con **“Los imperdonables”** (1992) y repitió con **“Million Dollar Baby”** (2004). Sumó **11 nominaciones**."
     }
    ]
   }
