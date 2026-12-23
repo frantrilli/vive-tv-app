@@ -1,7 +1,486 @@
 {
- "actualizado": "2026-12-23T09:19:59-03:00",
- "tanda": "2026-12-23-0919",
+ "actualizado": "2026-12-23T10:21:28-03:00",
+ "tanda": "2026-12-23-1021",
  "items": [
+  {
+   "id": "2026-12-23-recoleccion-navidad-rosario",
+   "cat": "ahora",
+   "volanta": "ROSARIO",
+   "titulo": "Basura en Navidad: el 24 hay que sacarla antes del mediodía",
+   "resumen": "El jueves se adelanta la recolección nocturna y el viernes 25 no pasan los camiones. El servicio vuelve desde la medianoche del sábado.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/navidad-en-rosario-cambios-en-el-cronograma-de-recoleccion-de-residuos-pid2575410",
+   "fecha": "2026-12-23T09:54:00-03:00",
+   "tanda": "2026-12-23-1021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo queda tu cuadra después de Nochebuena?",
+    "datoLocal": "Si en tu barrio el camión pasa de noche, este jueves sacá las bolsas antes de las 12. El viernes 25, nada en la calle.",
+    "ideaNota": "Acompañar a los recolectores en el turno adelantado del 24 y contar cómo trabajan en las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/reco-6b2bc49713967.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-recoleccion-navidad-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: netkids / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué día sacar la basura",
+   "carrusel": [
+    {
+     "etiqueta": "Jueves 24",
+     "titular": "El camión nocturno pasa más temprano",
+     "texto": "Las bolsas van afuera **antes de las 12**. Los recorridos que suelen ser de noche tienen que terminar **entre las 18 y las 19**."
+    },
+    {
+     "etiqueta": "Viernes y sábado",
+     "titular": "El 25 no hay recolección",
+     "texto": "El **viernes 25** piden no sacar residuos. Vuelve desde la **medianoche del sábado 26**, con refuerzo todo el día. Papeles y cartones de regalos, separados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-rambla-playa-crecida",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "La Rambla se achica: quedan entre 12 y 15 metros de playa",
+   "resumen": "El Paraná crecido y los camalotes le ganaron lugar a la arena. La medida surge de una recorrida periodística de este miércoles, no de un dato oficial.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/el-parana-avanza-sobre-la-playa-en-rosario-quedan-apenas-15-metros-de-arena-en-la-rambla_624222",
+   "fecha": "2026-12-23T09:06:00-03:00",
+   "tanda": "2026-12-23-1021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Fuiste a la Rambla estos días? Mandanos tu foto",
+    "datoLocal": "Si vas a la Rambla vas a encontrar menos arena y sectores con socavones donde no se puede pisar.",
+    "ideaNota": "Medir la playa con una cinta en la Rambla y comparar con fotos del verano pasado"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/5d180f22-e9e1-4e85-a4ed-a795800e752e.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/resolve/post16x9/2026/12/Captura-de-pantalla-2026-12-23-095656-6b2bc6bb83e35.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/La-Rambla-pierde-ancho-de-playa-por-la-crecida-sostenida-del-rio-Parana.webp",
+     "fuente": "Rosario La Ciudad",
+     "credito": "Rosario La Ciudad",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-rambla-playa-crecida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: shammiknr / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó la costa",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasa",
+     "titular": "El agua le ganó a la arena",
+     "texto": "Desde los canteros hasta el río quedan **entre 12 y 15 metros**. Hay **camalotes** acumulados en parte de la playa."
+    },
+    {
+     "etiqueta": "Por qué",
+     "titular": "Lluvias y agua que baja del norte",
+     "texto": "La crecida se alimenta del **norte del país** y de las lluvias recientes. Hay trabajos municipales en zonas con **socavones**, donde no se puede pisar."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-parrilla-pellegrini-clienta",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Reclamó en una parrilla de Pellegrini y denunció una agresión",
+   "resumen": "La clienta, de 33 años, decía que le habían vendido algo en mal estado. La policía detuvo a la responsable del local, de 51.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/reclamo-por-un-producto-en-mal-estado-en-una-parrilla-de-pellegrini-y-termino-agredida-detuvieron-a-la-duena/",
+   "fecha": "2026-12-23T10:05:00-03:00",
+   "tanda": "2026-12-23-1021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hacés cuando te venden algo en mal estado?",
+    "datoLocal": "Fue en Pellegrini al 1700, en el sector de rotisería. Por reclamos de consumo atiende la Oficina Municipal del Consumidor, Córdoba 852.",
+    "ideaNota": "Explicar con la Oficina del Consumidor cómo reclamar por comida en mal estado, paso a paso"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/WhatsApp-Image-2026-12-23-at-06-46-34-6b2bc343e2e2d.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Difusión policial / Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-parrilla-pellegrini-clienta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: vika-imperia550 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe del caso",
+   "carrusel": [
+    {
+     "etiqueta": "El caso",
+     "titular": "Un reclamo que terminó en denuncia",
+     "texto": "La clienta decía que el producto estaba **en mal estado**. Hubo discusión y, según la información policial, una **agresión física**."
+    },
+    {
+     "etiqueta": "Lo que falta saber",
+     "titular": "Detenida, sin cargos informados",
+     "texto": "La mujer de **51 años** fue llevada a la **comisaría 2ª**. No se informó el delito, si hubo lesiones ni la versión del comercio."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-papa-noel-parapente-el-trebol",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Papá Noel voló en parapente sobre El Trébol con un reno de luces",
+   "resumen": "Es Juan Viganoni, un piloto de motocross entrerriano que recién está aprendiendo a volar. Dice que lo hizo para probar y en joda.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/se-vistio-de-papa-noel-y-sobrevolo-el-trebol-en-parapente-lo-hice-para-probar_624226",
+   "fecha": "2026-12-23T09:26:00-03:00",
+   "tanda": "2026-12-23-1021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué harías si ves pasar a Papá Noel volando por tu barrio?",
+    "datoLocal": "El vuelo fue en El Trébol, en el centro-oeste santafesino. Viganoni es de San Justo, Entre Ríos.",
+    "ideaNota": "Entrevistar a Viganoni por videollamada y pedirle que muestre el trineo por dentro"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/f0f88d98-8c6f-49ea-87ba-0dfbe062dbc3.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elmonterizo.com/storage/articles/261282.webp",
+     "fuente": "El Monterizo",
+     "credito": "Instagram @juan_viganoni / El Monterizo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-papa-noel-parapente-el-trebol-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: garten-gg / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/p/DhJ0rYklq7s/",
+    "plataforma": "Instagram",
+    "autor": "@juan_viganoni",
+    "credito": "Video: @juan_viganoni en Instagram",
+    "nota": "Insertado en la nota de El Monterizo: posteo original del protagonista. Chequear si es el vuelo de El Trébol o el de San Justo"
+   },
+   "carruselBajada": "Conocé al Papá Noel volador",
+   "carrusel": [
+    {
+     "etiqueta": "Quién es",
+     "titular": "Piloto de motos y aprendiz de parapente",
+     "texto": "**Juan Viganoni** corre en motocross desde chico. Con el parapente lleva **dos meses y medio** y cuenta que todavía está aprendiendo."
+    },
+    {
+     "etiqueta": "El trineo",
+     "titular": "Un reno luminoso en el cielo",
+     "texto": "Le sumó **luces** al equipo y armó un trineo con la silueta de un **reno**. Admitió que despegar así cuesta más."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-pobreza-di-tella-36",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "Di Tella estima que la pobreza trepó al 36,2% en octubre-noviembre",
+   "resumen": "Es una proyección privada, no el dato del INDEC. Para todo el semestre junio-noviembre calcula 33,1%, unas 9,8 millones de personas.",
+   "fuente": "MDZ",
+   "url": "https://www.mdzol.com/economia/2026/12/23/la-pobreza-subio-al-362-y-casi-10-millones-de-personas-no-cubren-la-canasta-basica-2004145.html",
+   "fecha": "2026-12-23T09:57:00-03:00",
+   "tanda": "2026-12-23-1021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te alcanza el sueldo para llegar a fin de mes?",
+    "datoLocal": "La estimación es para el total urbano y no trae un número de Rosario. La canasta citada, $522.814 por adulto, es la del Gran Buenos Aires.",
+    "ideaNota": "Armar la canasta básica en un súper de Rosario y comparar el ticket con el de un año atrás"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/25Gr2JydVZJYGm6pu1z1QaZIqiLYK3sJT992CzAy1wc/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTk2LzAwMDE5OTY4NjcuanBn",
+     "fuente": "MDZ",
+     "credito": "Rodrigo D'Angelo / MDZ",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/ZYWA2FERORDJPEOPAZHVSANGKY.avif",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.mdzol.com/social/2004145-50efa12809.jpg",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-pobreza-di-tella-36-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 652234 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números del informe",
+   "carrusel": [
+    {
+     "etiqueta": "La curva",
+     "titular": "Bajó en invierno y volvió a subir",
+     "texto": "Fue de **34,7%** en junio, bajó a **30,6%** en el tercer trimestre y saltó a **36,2%** en octubre-noviembre. La indigencia semestral es de **7,3%**."
+    },
+    {
+     "etiqueta": "El motivo",
+     "titular": "La canasta le ganó a los ingresos",
+     "texto": "En el Gran Buenos Aires la canasta subió **36,8%** en un año y los ingresos familiares, **25,1%**. El último dato del INDEC, del primer semestre, fue **32,3%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-rotondi-boca-newells",
+   "cat": "deporte",
+   "volanta": "MERCADO",
+   "titulo": "Rotondi, el ex Newell’s que sondeó la Lepra, ahora suena en Boca",
+   "resumen": "El extremo de Cruz Azul aparece como alternativa si no se da lo de Tiago Palacios. Newell’s había preguntado por él, sin hacer una oferta.",
+   "fuente": "El Liberal",
+   "url": "https://www.elliberal.com.ar/nota/101994/2026/12/boca-tiene-un-plan-b-por-tiago-palacios--de-quien-se-trata",
+   "fecha": "2026-12-23T09:07:00-03:00",
+   "tanda": "2026-12-23-1021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Leproso: ¿harías el esfuerzo por Rotondi?",
+    "datoLocal": "Se formó en Newell’s y debutó en Primera con la Lepra en junio de 2017. El sondeo rojinegro fue rumbo a 2027.",
+    "ideaNota": "Preguntar en la puerta del Coloso si los hinchas quieren la vuelta de Rotondi"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.elliberal.com.ar//img/publicaciones/2026/12/23/alta/1238680.jpg",
+     "fuente": "El Liberal",
+     "credito": "El Liberal",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://sanluis24.com.ar/wp-content/uploads/2026/12/i.jpg",
+     "fuente": "SanLuis24",
+     "credito": "SanLuis24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-rotondi-boca-newells-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los números de Rotondi",
+   "carrusel": [
+    {
+     "etiqueta": "El jugador",
+     "titular": "De Newell’s a ganar todo en México",
+     "texto": "Tiene **29 años** y juega en Cruz Azul desde 2022. Suma **185 partidos, 30 goles y 30 asistencias**, según El Liberal."
+    },
+    {
+     "etiqueta": "La traba",
+     "titular": "Un pase nada barato",
+     "texto": "Tiene contrato hasta **junio de 2028** y una cláusula de **11 millones de dólares**, según medios mexicanos. En Boca la prioridad sigue siendo **Palacios**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-malcorra-se-va-de-union",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Malcorra, ex Central, se va de Unión: “Muy caro para ser suplente”",
+   "resumen": "Esa fue la explicación que le dio el club, según contó su representante. Tenía contrato hasta mediados de 2027, con una cláusula de salida en diciembre.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/actualidad-tatengue/union-malcorra-ligaprofesinal-afa-futbol_0_HyY4zXMoVP.html",
+   "fecha": "2026-12-22T21:37:00-03:00",
+   "tanda": "2026-12-23-1021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Canalla: ¿qué recuerdo te dejó Malcorra?",
+    "datoLocal": "Es un jugador muy conocido por el hincha de Central. A los 39 años tiene que definir cómo sigue su carrera.",
+    "ideaNota": "Armar un repaso de sus mejores momentos en Arroyito con hinchas en la calle"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/09/07/eMpaKxZy5_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Manuel Fabatia / El Litoral",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/08/28/WPDLkxkzk_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Manuel Fabatia / El Litoral",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/07/20/Skpxr7E8d_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Prensa Unión",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-malcorra-se-va-de-union-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué se va",
+   "carrusel": [
+    {
+     "etiqueta": "La decisión",
+     "titular": "El club no lo tendrá en cuenta para 2027",
+     "texto": "Había arrancado como titular, pero un **desgarro** le sacó lugar. Pesaron **el sueldo y la edad**, según Radio Eme."
+    },
+    {
+     "etiqueta": "Su enojo",
+     "titular": "No se lo esperaba",
+     "texto": "El mediocampista de **39 años** pensaba tomarse unos días para decidir. Su representante, **Sergio Levinton**, dijo que se va enojado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-panamericana-dos-muertos",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Dos muertos en choques en la Panamericana en la previa de Nochebuena",
+   "resumen": "Fueron dos accidentes distintos en las primeras horas de este miércoles, en los kilómetros 32 y 46. También hubo al menos cinco heridos.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/23/dos-choques-en-el-acceso-norte-y-el-ramal-pilar-dejaron-dos-muertos-uno-de-los-autos-se-incendio/",
+   "fecha": "2026-12-23T08:26:00-03:00",
+   "tanda": "2026-12-23-1021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajás para las Fiestas? Contanos cómo está la ruta",
+    "datoLocal": "Si viajás de Rosario a Buenos Aires por la autopista, entrás a Capital por este mismo acceso.",
+    "ideaNota": "Ir al peaje de la autopista a Buenos Aires y hablar con quienes viajan para Navidad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/43XAZDMUTJHILN776ZRMSITTII.jpeg?auth=ee08758e6d0f88a5a019bcefe40ee940bdc4dcbf6df476306dd6123b343e88d8&smart=true&width=1200&height=675&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Policía Bonaerense",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.quepasaweb.com.ar/wp-content/uploads/2026/12/choque-panamericana-4.jpg.webp",
+     "fuente": "Qué Pasa",
+     "credito": "Qué Pasa",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/PCY25RESOJB53PNJSKAGR75GPM.jpeg?auth=7d320cf07fbf4ef9935a591cd9a42965edc8d710dc1181b80a6e771e702dda64&smart=true&width=1200&height=1600&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Policía Bonaerense",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-panamericana-dos-muertos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: flo222 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fueron los choques",
+   "carrusel": [
+    {
+     "etiqueta": "Kilómetro 46",
+     "titular": "Murió una mujer de 45 años",
+     "texto": "Pasó en el **ramal Pilar**, sentido a Capital. Un vehículo se prendió fuego y hubo **cuatro heridos**. No se informó la causa."
+    },
+    {
+     "etiqueta": "Kilómetro 32",
+     "titular": "Una camioneta chocó contra un camión",
+     "texto": "Volcó y murió **el conductor**. La mujer que iba con él fue llevada al hospital de **Pablo Nogués**. El tránsito se desvió por la colectora."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-balance-consumidor-rosario",
    "cat": "noticias",
@@ -404,6 +883,14 @@
     },
     {
      "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-23-093735-6b2bc0b3e4b9d.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
      "src": "data/media/2026-12-23/2026-12-23-incendio-velez-sarsfield-1.jpg",
      "fuente": "Pixabay",
      "credito": "Foto: fish96 / Pixabay",
@@ -788,63 +1275,6 @@
      "etiqueta": "El reclamo",
      "titular": "Piden que fumiguen",
      "texto": "Según Pérez, la Provincia solo lo haría si hay **riesgo para las personas**, como casos de dengue. Ya hubo invasiones fuertes en **2019 y 2024**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-casilda-conexiones-gas",
-   "cat": "noticias",
-   "volanta": "LA REGIÓN",
-   "titulo": "Casilda vuelve a dar conexiones de gas: habrá unas 2.000",
-   "resumen": "Hacía más de una década que no se sumaban hogares a la red. Ampliaron la planta reguladora para tener más caudal.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/casilda-anuncio-2-000-nuevas-conexiones-de-gas-martin-nicolini-destaco-el-trabajo-de-gestion-y-planificacion-detras-del-proyecto/",
-   "fecha": "2026-12-22T16:59:00-03:00",
-   "tanda": "2026-12-23-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En tu casa tenés gas natural o seguís con garrafa?",
-    "datoLocal": "Es para vecinos de Casilda. Los barrios todavía no están definidos y se va a respetar la lista de espera que ya existe.",
-    "ideaNota": "Viajar a Casilda y contar cómo vive una familia que espera el gas desde hace años"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Servcas-3.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/22/adsM1LqX4_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-casilda-conexiones-gas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Magnascan / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá a qué ritmo se van a conectar",
-   "carrusel": [
-    {
-     "etiqueta": "El plan",
-     "titular": "Unas cien casas por mes",
-     "texto": "A ese ritmo, completar las **2.000 conexiones** llevaría cerca de **20 meses**. La obra es de **Servicios Casildenses** junto con Litoral Gas."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Sin barrios ni costos todavía",
-     "texto": "No se informó **cuánto cuesta** conectarse ni qué zonas van primero. Dependerá de las **condiciones técnicas** de la red."
     }
    ]
   },
@@ -1986,274 +2416,6 @@
    ]
   },
   {
-   "id": "2026-12-22-ludopatia-ii-vuelve-senado",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Apuestas ilegales: Diputados cambió la ley y vuelve al Senado",
-   "resumen": "El proyecto conocido como Ludopatía II tuvo 149 votos a favor y 90 abstenciones. Permite bloquear sitios de juego no autorizados en 24 horas, pero le falta la sanción definitiva.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/23/diputados-hizo-modificaciones-a-la-ley-de-ludopatia-ii-y-debera-volver-al-senado/",
-   "fecha": "2026-12-22T21:12:00-03:00",
-   "tanda": "2026-12-22-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés chicos que apuesten desde el celular?",
-    "datoLocal": "Si se aprueba, bancos y billeteras virtuales de todo el país no podrán procesar pagos a sitios de apuestas ilegales.",
-    "ideaNota": "Hablar con docentes y familias de una escuela rosarina sobre las apuestas online entre adolescentes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/rn-2026-12-22T160021.760.jpg?w=1200",
-     "fuente": "Río Negro",
-     "credito": "Prensa Cámara de Diputados",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/UY3INHCUQNC2DJ7J654ZJUCILA.JPG?auth=8d4eb6ad25c48a1d8794649033785815aafe286d669c5948956f0fec6955462a&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/VLDLEU2L2VFY5GLUHAFCXRAQKU.JPG?auth=33521781b716b2a34de57ec5b354e32075777882ce2b7e25118621008c814645&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Diputados_11zon.jpg?w=1200",
-     "fuente": "Río Negro",
-     "credito": "Río Negro",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-ludopatia-ii-vuelve-senado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AidanHowe / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué cambia con las apuestas",
-   "carrusel": [
-    {
-     "etiqueta": "Qué propone",
-     "titular": "Bloqueo rápido y corte de pagos",
-     "texto": "El **Enacom** tendría hasta **24 horas** para bloquear plataformas ilegales. Bancos y **billeteras virtuales** no podrían procesarles pagos."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Otra vuelta por el Senado",
-     "texto": "Se tocaron los artículos **15 y 17** para que no choque con la ley de ludopatía ya vigente. El Senado todavía **no tiene fecha** para tratarlo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-milei-cadena-nacional-balance",
-   "cat": "ahora",
-   "volanta": "PAÍS",
-   "titulo": "Milei en cadena: 18 meses difíciles y la promesa de un 2027 mejor",
-   "resumen": "Con todo el Gabinete al lado, el Presidente habló 16 minutos. Atribuyó la caída de la economía a un golpe político interno y a otro externo, y aseguró que el financiamiento de 2027 está cerrado.",
-   "fuente": "Ámbito",
-   "url": "https://www.ambito.com/politica/javier-milei-grabo-la-cadena-nacional-situacion-economica-y-shock-externo-los-ejes-del-mensaje-n6358854",
-   "fecha": "2026-12-22T20:30:00-03:00",
-   "tanda": "2026-12-22-2120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo fue tu 2026 en lo económico?",
-    "datoLocal": "Dijo que las jubilaciones se ajustan con la inflación de dos meses atrás y que, si baja, le ganan a los precios.",
-    "ideaNota": "Preguntar en la peatonal Córdoba cómo termina el año cada bolsillo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/22/1CbvXT5wQ_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Presidencia de la Nación",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/3053ab1152461bb2d00f3f27af27a408/adjuntos/239/imagenes/043/850/0043850464/javier-milei-cadena-nacional-fin-2026.jpeg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/9b5cd97e5ab417b2812c8d24eabbb036/adjuntos/326/videos/000/348/0000348261/1200x675/smart/javier-milei-cadena-nacional-presupuesto.jpeg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-milei-cadena-nacional-balance-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Mampu / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números que dio el Presidente",
-   "carrusel": [
-    {
-     "etiqueta": "Su explicación",
-     "titular": "Habló de dos golpes a la economía",
-     "texto": "Uno, según él, vino del Congreso: **40 leyes** contra el equilibrio fiscal y **7 pedidos** de juicio político. El otro, de afuera: el petróleo pasó de **60 a 120 dólares**."
-    },
-    {
-     "etiqueta": "Lo que promete",
-     "titular": "Un respaldo de US$120.000 millones",
-     "texto": "Ahí suma swaps, reservas, exportaciones e inversiones: **no es plata disponible** hoy en el Central. Dijo que **2027** “debería ser un año de crecimiento”."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-santa-fe-impuestos-2027",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Impuestos 2027 en Santa Fe: el Inmobiliario sube 14% promedio",
-   "resumen": "La Provincia promulgó la ley tributaria y el Presupuesto del año que viene. La patente mantiene sus alícuotas y tendrá un tope de aumento para los autos modelo 2022 o anteriores.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/santa-fe-presupuesto-ley-tributaria-2027-promulgacion/",
-   "fecha": "2026-12-22T14:24:00-03:00",
-   "tanda": "2026-12-22-2120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto pagás hoy de patente y de Inmobiliario?",
-    "datoLocal": "Si alquilás una vivienda única, el contrato queda exento del impuesto de Sellos.",
-    "ideaNota": "Hacer la cuenta con un contador: cuánto pagará en 2027 una casa y un auto promedio de Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/fachada-gobernacion-rosario-sede-gobierno-1024x576.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing (sede de Gobernación en Rosario)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/09/pullaro-puente-1-1024x614.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.miradorprovincial.com/wp-content/uploads/2026/12/JQ-HJnr4k_1300x655__1.jpg.jpg",
-     "fuente": "Mirador Provincial",
-     "credito": "Mirador Provincial",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-santa-fe-impuestos-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué cambia en tus boletas",
-   "carrusel": [
-    {
-     "etiqueta": "Casa y auto",
-     "titular": "Cuánto suben las boletas",
-     "texto": "El Inmobiliario urbano y rural sube **14% promedio** y se actualiza otra vez en el segundo semestre. En patente, los modelos **2022 o anteriores** tienen tope de **30%** respecto de 2025."
-    },
-    {
-     "etiqueta": "El Presupuesto",
-     "titular": "En qué se va la plata",
-     "texto": "Los gastos previstos son **$18,87 billones**. De ese total, más de **$2,45 billones** van a obra pública y gastos de capital. También se crea un fondo para caminos rurales."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-aysa-privatizada",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "AySA ya es privada: el Estado recibe US$340 millones",
-   "resumen": "Un consorcio de cuatro empresas se quedó con el 90% de la compañía de agua y cloacas del área metropolitana de Buenos Aires. La plata se usará para pagar deuda en enero.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/22/el-gobierno-completo-la-privatizacion-de-aysa-y-recibio-usd-340-millones-el-plan-de-inversiones-de-los-nuevos-duenos/",
-   "fecha": "2026-12-22T20:16:00-03:00",
-   "tanda": "2026-12-22-2120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿El agua tiene que ser pública o privada?",
-    "datoLocal": "No cambia la boleta de Rosario: acá el servicio lo da Aguas Santafesinas, que este miércoles tiene audiencia pública en la ciudad.",
-    "ideaNota": "Preguntar a los vecinos cómo es el servicio de agua en su barrio, en la previa de la audiencia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/WPB56ELOPZCIZHCCVWN32O6OAA.jpg?auth=17997d577d16a297728e321ca1f92232ccd276b7f5ecb369357c28582d488efe&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/01/aysa-2--1024x576.jpg",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/TBLCA5EZMFDPTE3ALGT3XKLQFQ.jpg?auth=bcec087d51d08e7910547267556178f27a6a31c706c4f532fa79dcff6a45e24d&smart=true&width=1200&height=797&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Canal 26",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-aysa-privatizada-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: JonasKIM / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé a los nuevos dueños",
-   "carrusel": [
-    {
-     "etiqueta": "Quién compró",
-     "titular": "Se llamará Aguas del Plata",
-     "texto": "Entran **PHX Aqua, Rowing, Arcos y Transclor**. El otro **10%** queda para los trabajadores. La concesión es por **30 años**, con opción a 10 más."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Inversiones y cambios de tarifa",
-     "texto": "Prometieron **US$2.000 millones** entre 2027 y 2031. Desde el **1° de febrero** cambian los coeficientes por zona y cerca del **60%** de los hogares usuarios pagaría más."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-los-monos-27-allanamientos",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -2319,71 +2481,6 @@
    ]
   },
   {
-   "id": "2026-12-22-gazzani-168-kilos-policias",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Gazzani suma otra causa: 168 kilos de marihuana y tres policías",
-   "resumen": "El acusado de liderar Los Menores fue indagado este martes por la Justicia federal. La investigación arrancó con un secuestro de droga de enero de 2024 en zona oeste.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/amplian-acusacion-matias-gazzani-exponen-sus-comienzos-y-mas-vinculos-policias-n10299057.html",
-   "fecha": "2026-12-22T18:36:00-03:00",
-   "tanda": "2026-12-22-2020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés que esta causa va a llegar a fondo con los policías?",
-    "datoLocal": "La causa se centra en el barrio 7 de Septiembre. La droga apareció en una casa de Felipe Moré y Gutenberg.",
-    "ideaNota": "Armar una línea de tiempo en video con las causas abiertas contra Los Menores"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/cd5868bd49bf461a3534f4f1ad50fdd4/adjuntos/203/imagenes/103/607/0103607964/1200x675/smart/gazzanienaudiencia.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/matias-Gazzani-lider-los-menores-1024x683.jpeg",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/647M3IIH6FGW5CRF23LLMOX7FM.jpg?auth=675f6e0738a6122204277c09deaab07049cb6e8ab8fda61ee98fcc6f82139343&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-gazzani-168-kilos-policias-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué acusan a los policías",
-   "carrusel": [
-    {
-     "etiqueta": "La acusación",
-     "titular": "Lo ubican como organizador",
-     "texto": "Los fiscales sostienen que manejó la venta de droga entre **noviembre de 2018** y el **28 de enero de 2024**. Tenía pedido de captura por esta causa desde **2025**."
-    },
-    {
-     "etiqueta": "Los policías",
-     "titular": "Balaceras para culpar a otros",
-     "texto": "Tres policías están imputados por encubrir al menos **seis balaceras** para incriminar a los **hermanos Tripi**. Uno ya **aceptó la acusación** en un juicio abreviado."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-club-fortin-carrasco-techo",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -2445,136 +2542,6 @@
      "etiqueta": "Cómo ayudar",
      "titular": "Quieren empezar de cero",
      "texto": "Necesitan **sacar escombros**, cerrar el frente y conseguir **materiales**. Hacen guardia de noche porque la sede quedó abierta. **Defensa Civil** la revisa el miércoles."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-corte-creditos-uva",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Créditos UVA: la Corte dejó firmes fallos que bajan las cuotas",
-   "resumen": "Rechazó los planteos del Banco Nación en unas 20 causas de Mendoza por préstamos de 2017. No es una rebaja automática para todos: vale para esos casos.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/politica/la-corte-suprema-fallo-a-favor-de-bajar-las-cuotas-de-los-creditos-hipotecarios-uva-tomados-en-2017-nid22122026/",
-   "fecha": "2026-12-22T16:03:00-03:00",
-   "tanda": "2026-12-22-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés un crédito UVA? ¿Cuánto de tu sueldo se va en la cuota?",
-    "datoLocal": "No se mencionan casos de Rosario. Si tenés un UVA, tu cuota no cambia por este fallo: el alcance depende de cada juicio.",
-    "ideaNota": "Hablar con rosarinos que sacaron un UVA en 2017 y con un abogado que explique qué pueden hacer"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/ricardo-lorenzetti-carlos-rosenkrantz-y-horacio-EIQYSQJMRBBZJDBQMXVPQ6BUZI.JPG?auth=05a42f68b5fd6168111df0c99429b465dd3ea98835d2cf9b0c62c2f9e5cc2b66&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Marcelo Manera / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/MM2TMOJUHA4WGNRWGA2TAZJSGM.jpg?smart=true&auth=4abf5cb4368cd89b2739d67fef7de8ded57995e7b6aff623a16a79c8f0a60cac&width=1200&height=630",
-     "fuente": "Página 12",
-     "credito": "Página 12",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxcdn.puntobiz.com.ar/puntobiz/122026/1797968925066.jpg?&cw=600&ch=365",
-     "fuente": "Punto Biz",
-     "credito": "Punto Biz",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-corte-creditos-uva-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: OleksandrPidvalnyi / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé a quiénes alcanza el fallo",
-   "carrusel": [
-    {
-     "etiqueta": "Los casos",
-     "titular": "La cuota se comía medio sueldo",
-     "texto": "En dos de las causas, el pago llegó a llevarse más del **54%** de los ingresos. La Justicia puso un tope del **30%** y recalculó teniendo en cuenta los **salarios**."
-    },
-    {
-     "etiqueta": "El alcance",
-     "titular": "Qué no dijo la Corte",
-     "texto": "No opinó sobre si los **UVA** son válidos: rechazó los recursos por **falta de fundamentos**. Un economista advirtió que suma riesgos al **crédito hipotecario**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-tercer-mono-titi",
-   "cat": "viral",
-   "volanta": "ROSARIO",
-   "titulo": "Eran tres monos tití y falta uno: lo buscan en Rosario",
-   "resumen": "El que apareció entre los cables de Las Flores no era el único: según la ONG Mundo Aparte, tres ejemplares se ofrecían por Marketplace desde octubre. Dos ya están a salvo y piden que entreguen al que falta.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/buscan-a-un-tercer-mono-titi-que-falta-en-rosario-no-puede-estar-solo-y-probablemente-se-muera-20261222-0047.html",
-   "fecha": "2026-12-22T15:45:05-03:00",
-   "tanda": "2026-12-22-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste un mono tití en tu barrio? Contanos dónde",
-    "datoLocal": "Quien lo tenga puede entregarlo por su cuenta en Mundo Aparte o en Fauna de la Provincia. El primero apareció en Las Flores, zona sur.",
-    "ideaNota": "Visitar Mundo Aparte y mostrar qué otros animales llegan por venta ilegal en redes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Sin-titulo-1-7.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797965105101/sites/rosario3/img/2026/12/22/monos_1.jpg_815021172.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/export/sites/rosario3/img/2026/12/15/rescate_mono.jpg_1365766287.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-tercer-mono-titi-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jggrz / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé de dónde venían los tres",
-   "carrusel": [
-    {
-     "etiqueta": "El origen",
-     "titular": "Los vendían por internet",
-     "texto": "Son tití de **pincel negro**, una especie de Brasil. El veterinario Claudio Patalano cree que llegaron por **tráfico ilegal** y dice que se publicaban en **Marketplace**."
-    },
-    {
-     "etiqueta": "El que falta",
-     "titular": "Solo, corre peligro",
-     "texto": "En la ciudad puede **electrocutarse** o ser atacado por perros y gatos. El de Las Flores sigue en **cuarentena** en la granja **La Esmeralda**, en Santa Fe."
     }
    ]
   }
