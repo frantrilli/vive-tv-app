@@ -1,7 +1,389 @@
 {
- "actualizado": "2026-12-23T06:19:00-03:00",
- "tanda": "2026-12-23-0619",
+ "actualizado": "2026-12-23T07:19:08-03:00",
+ "tanda": "2026-12-23-0719",
  "items": [
+  {
+   "id": "2026-12-23-detenido-ciclista-avellaneda",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Ciclista muerto en Avellaneda al 2600: detuvieron al conductor",
+   "resumen": "Manejaba una Hilux y había dado positivo de alcohol y cocaína. Había quedado libre después del choque y la PDI lo detuvo el martes a la noche.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/detuvieron-al-conductor-que-dio-positivo-de-alcohol-y-cocaina-tras-atropellar-y-matar-a-un-ciclista_624182",
+   "fecha": "2026-12-23T06:44:00-03:00",
+   "tanda": "2026-12-23-0719",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tendría que haber quedado detenido desde el primer momento?",
+    "datoLocal": "El choque fue en avenida Avellaneda al 2600 y la detención, en una casa de Valparaíso al 700.",
+    "ideaNota": "Recorrer Avellaneda al 2600 y preguntarles a vecinos y ciclistas cómo se vive el tránsito en la zona"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/658da423-72ec-4122-a0e3-b983ead50850.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3aab2a43cd2fe4d90960074213bc7654/adjuntos/203/imagenes/103/604/0103604000/1200x675/smart/ciclista-embestido.jpg",
+     "fuente": "La Capital",
+     "credito": "Google Street View / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/cde53efb3ca6c609c26c8d48d0615899/adjuntos/203/imagenes/103/604/0103604094/642x0/smart/alcoholemia-positiva-2.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-detenido-ciclista-avellaneda-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jcx516 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo sigue la causa",
+   "carrusel": [
+    {
+     "etiqueta": "La detención",
+     "titular": "Lo buscaron en su casa",
+     "texto": "Es **Mauro C., de 35 años**. El test le había marcado **1,6 gramos** de alcohol por litro de sangre. Interviene el fiscal **Alejandro Ferlazzo**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Falta la audiencia imputativa",
+     "texto": "Será en el Colegio de Jueces, **sin fecha informada**. La víctima, Raúl Ludueña, tenía **82 años** según la policía; Cadena 3 menciona 85."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-combustibles-impuestos-febrero",
+   "cat": "ahora",
+   "volanta": "BOLSILLO",
+   "titulo": "Nafta y gasoil: la suba de impuestos pasa a febrero",
+   "resumen": "El Gobierno volvió a correr los aumentos pendientes, que debían aplicarse desde el 1° de enero. La medida no fija ni congela el precio en el surtidor.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/23/el-gobierno-postergo-hasta-febrero-la-aplicacion-de-los-aumentos-impositivos-sobre-los-combustibles/",
+   "fecha": "2026-12-23T03:14:00-03:00",
+   "tanda": "2026-12-23-0719",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto gastás por mes en nafta?",
+    "datoLocal": "Si salís a la ruta en enero, este impuesto no debería sumar al precio. Las petroleras igual pueden mover los valores por otros motivos.",
+    "ideaNota": "Relevar precios en estaciones de Rosario antes del recambio turístico y comparar marcas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/KELLRCY4WRCD5BC5OR47MWK5OI.jpg?auth=c8196a26f304707822f953bec06ddfa5d4e72251a8651edacb9388dc632260a6&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Maximiliano Luna / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/07/01/m_1782943098_77465.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.mdzol.com/social/2004092-e87214a883.jpg",
+     "fuente": "MDZ",
+     "credito": "engin akyurt / Unsplash",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-combustibles-impuestos-febrero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: chapay / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué cambia y desde cuándo",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se posterga",
+     "titular": "Un mes más sin ese aumento",
+     "texto": "El **Decreto 1525/2026** alcanza a la nafta y al gasoil. Son actualizaciones acumuladas de **2024, 2025** y los primeros tres trimestres de **2026**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "El aumento no se cancela",
+     "texto": "Lo pendiente empezaría a regir el **1° de febrero de 2027**. El decreto **no dice cuánto** subiría el litro."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-bono-jubilados-enero",
+   "cat": "ahora",
+   "volanta": "JUBILADOS",
+   "titulo": "Jubilados: en enero vuelve el bono y sigue en $70.000",
+   "resumen": "Ya salió el decreto. Lo cobran completo quienes reciben hasta un haber mínimo; el resto, una parte o nada, según su ingreso.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/23/el-gobierno-confirmo-nuevamente-el-pago-del-bono-de-70000-para-jubilados-y-pensionados/",
+   "fecha": "2026-12-23T04:02:00-03:00",
+   "tanda": "2026-12-23-0719",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Para qué te alcanzan hoy $70.000?",
+    "datoLocal": "Corre para quienes cobran por ANSES en todo el país, también en Rosario. Se paga junto con el haber y no hay descuentos.",
+    "ideaNota": "Hablar con jubilados en la puerta de ANSES o de un centro de jubilados sobre cómo pasan las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://assets.iprofesional.com/assets/png/2024/09/584909.png",
+     "fuente": "iProfesional",
+     "credito": "iProfesional",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/02/m_1796222127_45799.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-bono-jubilados-enero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate quiénes lo cobran completo",
+   "carrusel": [
+    {
+     "etiqueta": "Quiénes",
+     "titular": "También la PUAM y las pensiones",
+     "texto": "Incluye **jubilaciones, PUAM y pensiones no contributivas**. Si cobrás más que la mínima, el bono solo completa hasta **mínima + $70.000**."
+    },
+    {
+     "etiqueta": "Cuánto",
+     "titular": "La mínima pasaría los $530.000",
+     "texto": "Según Mendoza Today, el haber mínimo sería de **$460.694** y con el bono llegaría a **$530.694**. Son valores estimados, a confirmar por ANSES."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-emergencia-islas-entre-rios",
+   "cat": "noticias",
+   "volanta": "LA REGIÓN",
+   "titulo": "Islas de Entre Ríos: Nación declaró la emergencia por la crecida",
+   "resumen": "Abarca a ganaderos y apicultores de seis departamentos, entre ellos Victoria, del otro lado del puente. Rige hasta el 31 de julio de 2027.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/23/declararon-la-emergencia-agropecuaria-en-entre-rios-por-las-inundaciones/",
+   "fecha": "2026-12-23T03:44:00-03:00",
+   "tanda": "2026-12-23-0719",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo ves el río en estos días? Mandanos tu foto",
+    "datoLocal": "Victoria está unida a Rosario por el puente y es uno de los seis departamentos incluidos.",
+    "ideaNota": "Cruzar a las islas frente a Rosario y mostrar cómo sacan la hacienda los productores"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.eldiario.com.ar/wp-content/uploads/2026/12/hacienda-inundaciones.jpg",
+     "fuente": "El Diario",
+     "credito": "El Diario",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.elentrerios.com/galeria/fotos/2026/08/26/l_1787734389.jpg",
+     "fuente": "El Entre Ríos",
+     "credito": "El Entre Ríos",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/BCMEISRZR5BMTLJEYE6FPU576M.JPG?auth=9dd9c328abc8b62aeed7cf33f0baf64edacaf077c7485e8c24f8bab44f2140ad&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Silas Ismael / Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-emergencia-islas-entre-rios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ArtTower / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé a quiénes alcanza la medida",
+   "carrusel": [
+    {
+     "etiqueta": "Las zonas",
+     "titular": "Seis departamentos con islas",
+     "texto": "Son **La Paz, Paraná, Diamante, Victoria, Gualeguay e Islas del Ibicuy**. Solo entran campos **ganaderos y apícolas** de islas y bajos anegadizos."
+    },
+    {
+     "etiqueta": "El trámite",
+     "titular": "No alcanza con estar en la zona",
+     "texto": "Cada productor necesita un **certificado de la Provincia**. Con eso puede pedir **alivio en impuestos y crédito**. La medida corre desde el **1° de agosto**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-salario-pretendido-noviembre",
+   "cat": "noticias",
+   "volanta": "TRABAJO",
+   "titulo": "Cuánto piden de sueldo quienes buscan trabajo: $2,08 millones",
+   "resumen": "Es el promedio bruto de noviembre, según Bumeran. En un año subió 16,13%, la mitad que la inflación, que fue de 31,9%.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/23/el-salario-pretendido-por-los-argentinos-perdio-la-carrera-contra-la-inflacion-cuanto-piden-ganar-segun-el-sector/",
+   "fecha": "2026-12-23T02:49:00-03:00",
+   "tanda": "2026-12-23-0719",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto tendrías que ganar para vivir tranquilo?",
+    "datoLocal": "El informe es nacional y no trae datos de Rosario. Sirve de referencia para quien se postula a un puesto.",
+    "ideaNota": "Preguntar en la peatonal Córdoba cuánto pedirían hoy en una entrevista de trabajo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/BW2GMJ7FZFCNJCMDBUH5W3JFXY.JPG?auth=3fa5048723a299c203df0f414bff77f020c3e7b3dbce0d7fc5ddcb1491623690&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/GSNCZBX2DBBDZHQ5BHEHWTOB3A.jpg?auth=e040ae9427c6ca517407393636814f7fb5206468ba6c0ea314e51f3af39eb119&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Bloomberg / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://radioup.com.ar/wp-content/uploads/2025/11/pesos-salarios-paritarias-inflacion.webp",
+     "fuente": "Radio Up",
+     "credito": "Radio Up",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-salario-pretendido-noviembre-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: erwinbosman / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números según el puesto",
+   "carrusel": [
+    {
+     "etiqueta": "Por puesto",
+     "titular": "De $1,5 a $2,8 millones",
+     "texto": "Los junior piden **$1.517.585**; los semi senior y senior, **$2.135.011**; jefes y supervisores, **$2.872.894**. Son montos brutos."
+    },
+    {
+     "etiqueta": "La brecha",
+     "titular": "Ellas piden menos que ellos",
+     "texto": "Los varones pidieron **$2.145.625** y las mujeres **$1.991.763**: una diferencia de **7,72%**. Tecnología fue la única área que le ganó a la inflación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-mercado-autos-caida-2026",
+   "cat": "noticias",
+   "volanta": "AUTOS",
+   "titulo": "Autos 0 km: 2026 cerraría con unas 540.000 ventas, 12% menos",
+   "resumen": "Las que más perdieron son las marcas que fabrican en el país: vendieron cerca de 95.000 unidades menos que en 2025. Crecieron las chinas.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/23/la-industria-automotriz-caera-un-12-en-2026-y-las-fabricas-vendieron-casi-95000-unidades-menos-ganadores-y-perdedores/",
+   "fecha": "2026-12-23T02:49:00-03:00",
+   "tanda": "2026-12-23-0719",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Comprarías un auto chino o preferís uno nacional?",
+    "datoLocal": "Los números son de todo el país; la nota no detalla las ventas de Rosario.",
+    "ideaNota": "Recorrer concesionarias de Rosario y preguntar qué se vende y qué quedó parado"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/UXRELTY2WJDAJDSPRQ2JPXXAD4.jpg?auth=4686e33d0eb1f872957cc2cf9197745734e4f6feac3f50aa91cd22437ed123b8&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/RQTVF2IRLVHEPC2QV63WN7LPOQ.JPG?auth=1032ca59f9d718c09dab3055d6dc31d3695ebe5c71f2bbe50916b1db6f637f03&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "China Daily / Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.iprofesional.com/assets/jpg/2025/12/609225.jpg",
+     "fuente": "iProfesional",
+     "credito": "iProfesional",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-mercado-autos-caida-2026-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: niekverlaan / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué marcas ganaron y perdieron",
+   "carrusel": [
+    {
+     "etiqueta": "Las que cayeron",
+     "titular": "Renault, Peugeot y Volkswagen",
+     "texto": "Renault vendió **36%** menos; Peugeot, **31%**; Volkswagen, **29%**; Toyota, **19%**, y Fiat, **17%**. En promedio, las ocho terminales bajaron **19,5%**."
+    },
+    {
+     "etiqueta": "Las que crecieron",
+     "titular": "El avance de las marcas chinas",
+     "texto": "Sumaron unas **30.200 unidades** y BYD explicó más de **15.500**. También subieron **Honda (64%)** y **Subaru (35%)**."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-clima-nochebuena-alerta",
    "cat": "alerta",
@@ -1156,71 +1538,6 @@
    ]
   },
   {
-   "id": "2026-12-22-rodrigo-messi-barcelona",
-   "cat": "noticias",
-   "volanta": "ROSARINOS",
-   "titulo": "España: citan a Rodrigo Messi en una causa por presunto fraude",
-   "resumen": "El hermano mayor de Leo tendrá que declarar como investigado en Barcelona el 22 de febrero. La Fiscalía apunta a comisiones por fichajes y renovaciones del Barça; no hay condena.",
-   "fuente": "Vía País",
-   "url": "https://viapais.com.ar/rosario/escandalo-judicial-espana-citaron-hermano-lionel-messi-presunto-fraude-millonario_0_1gfYEWAkyx.html",
-   "fecha": "2026-12-22T14:38:00-03:00",
-   "tanda": "2026-12-22-2120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué opinás de los negocios detrás de los pases del fútbol?",
-    "datoLocal": "La sociedad de Rodrigo Messi que figura en la causa se llama Amb Rosario 2016.",
-    "ideaNota": "Consultar a un abogado tributarista rosarino cómo se investigan las comisiones del fútbol"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://viapais.com.ar/images/2026/12/22/hA6WuBUFTR_924x520.jpg",
-     "fuente": "Vía País",
-     "credito": "Redes / Vía País",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://viapais.com.ar/images/2026/12/22/Ng7peqKzMt_0x1000__detail.jpg",
-     "fuente": "Vía País",
-     "credito": "Redes / Vía País",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.eldebate.com/files/article_social/files/fp/uploads/2026/12/21/6b294c272c4c5.r_d.919-447-6250.jpeg",
-     "fuente": "El Debate",
-     "credito": "Europa Press / El Debate (Josep Maria Bartomeu)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-rodrigo-messi-barcelona-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué operaciones investigan",
-   "carrusel": [
-    {
-     "etiqueta": "La causa",
-     "titular": "Una comisión por Ansu Fati",
-     "texto": "La sociedad de Rodrigo Messi habría cobrado **750.000 euros** más IVA por la renovación de **Ansu Fati**. La cuota que se sospecha impaga rondaría los **405.000 euros**."
-    },
-    {
-     "etiqueta": "Los otros citados",
-     "titular": "El Barça y Bartomeu, también",
-     "texto": "La querella habla de hasta **2,7 millones de euros** entre **2020 y 2021**, por varias operaciones. El club dice que ya presentó declaraciones para regularizar su situación."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-milei-cadena-nacional-balance",
    "cat": "ahora",
    "volanta": "PAÍS",
@@ -1477,63 +1794,6 @@
      "etiqueta": "Lo secuestrado",
      "titular": "Plata, droga y armas",
      "texto": "Contaron **$24.844.680** y **US$23.420**. Había **396 gramos** de cocaína, una 9 mm con la numeración adulterada, una .380, 57 cartuchos y una contadora de billetes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-casona-orono-urquiza-edificio",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Oroño y Urquiza: harán un edificio detrás de la histórica casona",
-   "resumen": "El Concejo autorizó el convenio. La casa que fue de la familia Cullen se conserva y se restaura, y atrás se levanta una torre de hasta 40 metros.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/patrimonio-el-concejo-dio-el-ok-construir-un-edificio-detras-una-casona-bulevar-orono-n10298995.html",
-   "fecha": "2026-12-22T17:22:00-03:00",
-   "tanda": "2026-12-22-2020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gusta que convivan una casona histórica y una torre?",
-    "datoLocal": "Es en bulevar Oroño y Urquiza. El ingreso al edificio nuevo va a ser por Urquiza, y en la casona habrá comercios y oficinas.",
-    "ideaNota": "Ir a la esquina con un arquitecto y contar la historia de la casa y cómo cambiaría la cuadra"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/bb974f7bff0e0383509eec7e18f2ae17/adjuntos/203/imagenes/103/607/0103607512/1200x675/smart/casa-urquiza-y-orono.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/87a3379ce585e52857a36c534da7920a/adjuntos/203/imagenes/103/087/0103087252/1200x675/smart/whatsapp-image-2026-04-12-at-132108.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-casona-orono-urquiza-edificio-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 3844328 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué se conserva y qué se construye",
-   "carrusel": [
-    {
-     "etiqueta": "El proyecto",
-     "titular": "Menos altura que la pedida",
-     "texto": "Tendrá planta baja y unos **14 pisos**, con tope de **40 metros**. La idea original llegaba a **48,45**. El plan entró al Concejo en abril y se discutió mucho en comisión."
-    },
-    {
-     "etiqueta": "La casona",
-     "titular": "De palacio familiar a casa vacía",
-     "texto": "La diseñó **José Gerbino** a principios del siglo pasado. Después fue clínica y **residencia para mayores**. Está deshabitada hace unos **tres años**."
     }
    ]
   },
@@ -1985,79 +2245,6 @@
    ]
   },
   {
-   "id": "2026-12-22-faravelli-firmo-newells",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Faravelli ya firmó: es el primer refuerzo de Newell’s para 2027",
-   "resumen": "El mediocampista surgido en el club volvió como jugador libre y con contrato por dos años. Es la primera incorporación del ciclo Berizzo.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/newells-hizo-oficial-la-llegada-su-primer-refuerzo-bienvenido-lorenzo-faravelli-n10299041.html",
-   "fecha": "2026-12-22T16:17:00-03:00",
-   "tanda": "2026-12-22-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué puesto tiene que reforzar ahora Newell’s?",
-    "datoLocal": "Es rosarino, tiene 33 años y se formó en la Lepra: vuelve al club donde debutó en 2011.",
-    "ideaNota": "Juntar a hinchas en el Parque para que cuenten qué recuerdan de su primera etapa."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ba8cb1e0e81a9e5dad46aea669e167f8/adjuntos/203/imagenes/102/860/0102860277/faravelli.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/lorenzo-faravelli-newells-2.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/8f13f478e5e6285fafa9373b57441823/adjuntos/203/imagenes/103/559/0103559617/1200x675/smart/image-9.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Lorenzo-Faravelli-y-su-regreso-a-Newells.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-faravelli-firmo-newells-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Repasá el camino que hizo hasta volver",
-   "carrusel": [
-    {
-     "etiqueta": "El regreso",
-     "titular": "Vuelve a su primera casa",
-     "texto": "Debutó en la Lepra el **28 de febrero de 2011**, ante Tigre, y fue parte del plantel **campeón de 2013** que dirigía Gerardo Martino."
-    },
-    {
-     "etiqueta": "De dónde viene",
-     "titular": "Títulos en Ecuador y en México",
-     "texto": "Ganó la **Sudamericana** con Independiente del Valle y la **Concachampions 2025** con Cruz Azul, donde metió **12 goles en 97 partidos**. Su último club fue Necaxa."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-asado-nochebuena-buen-pastor",
    "cat": "ahora",
    "volanta": "ROSARIO",
@@ -2183,71 +2370,6 @@
      "etiqueta": "Lo que falta",
      "titular": "El municipio no respondió",
      "texto": "Según la nota, ni el funcionario ni el intendente dieron explicaciones. Antes de la feria navideña se pidió a los puesteros **dejar de pagar**. Interviene la fiscalía de **Cañada de Gómez**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-presupuesto-2027-ley",
-   "cat": "ahora",
-   "volanta": "CONGRESO",
-   "titulo": "Ya es ley el Presupuesto 2027: tuvo 144 votos en Diputados",
-   "resumen": "La Cámara aceptó los cambios que había hecho el Senado, sobre todo en los fondos para universidades. Hubo 6 votos en contra y 85 abstenciones.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/22/diputados-en-vivo-el-oficialismo-logro-el-quorum-y-se-debate-para-aprobar-el-presupuesto-2027-y-el-super-rigi/",
-   "fecha": "2026-12-22T14:57:00-03:00",
-   "tanda": "2026-12-22-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En qué debería gastar más el Estado el año que viene?",
-    "datoLocal": "Las universidades nacionales, entre ellas la UNR, se reparten $9,3 billones. Diputados había votado antes $11 billones.",
-    "ideaNota": "Consultar en la UNR cómo queda su presupuesto con el monto aprobado."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/U5XMCBI7MFDLVHTQL7PC53QP6A.JPG?auth=2ec57f9d94f0c8822d595ece7053949fde378788d81e407c8db338cfb897be4e&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Agustín Marcarian / Reuters",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Diputados-en-vivo_11zon.jpg",
-     "fuente": "Diario Río Negro",
-     "credito": "Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg/1280px-P%C3%B3rtico_de_columnas_griegas_del_Congreso.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Cámara de Diputados de la Nación / Dominio público",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-presupuesto-2027-ley-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números que prevé el Gobierno",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Dólar a $1.847 e inflación del 18%",
-     "texto": "Son las proyecciones oficiales para **fin de 2027**, con un crecimiento del **4%**. El gasto total llega a **$216 billones**, un 25,3% más."
-    },
-    {
-     "etiqueta": "La sesión",
-     "titular": "El peronismo se abstuvo",
-     "texto": "Las **85 abstenciones** fueron del bloque peronista y la izquierda votó en contra. Después seguía el debate del **Súper RIGI**, para inversiones de más de **US$ 1.000 millones**."
     }
    ]
   },
@@ -2390,71 +2512,6 @@
    ]
   },
   {
-   "id": "2026-12-22-clasico-fixture-2027",
-   "cat": "deporte",
-   "volanta": "CLÁSICO",
-   "titulo": "El clásico rosarino ya tiene fecha: 14 de febrero en el Coloso",
-   "resumen": "Se sorteó la Liga 2027. Newell’s recibe a Central en la cuarta fecha del Apertura y la revancha será en julio en Arroyito.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/clasicos-confirmados-newells-y-central-ya-conocen-el-fixture-la-liga-profesional-2027-n10298987.html",
-   "fecha": "2026-12-22T13:04:00-03:00",
-   "tanda": "2026-12-22-1321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo llega tu equipo al primer clásico de 2027?",
-    "datoLocal": "El Coloso recibe el partido el fin de semana del 14 de febrero y el Gigante, el del 25 de julio. Falta confirmar día y hora.",
-    "ideaNota": "Juntar a un hincha de cada club para que analicen el arranque del campeonato."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/303042060787706218cb1062094e1fa8/adjuntos/203/imagenes/103/522/0103522364/ibarra-central-guch-newells-clasico-rosarino.jpeg",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f20c4b6c-8559-4deb-8fc9-6d5aa02c0472.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1788804857572/sites/rosario3/img/2026/09/07/clasico_rosarino.jpg_2045344936.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "PitchdGroundhopping / CC BY-SA 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé los primeros rivales de los dos",
-   "carrusel": [
-    {
-     "etiqueta": "El arranque",
-     "titular": "Debut el fin de semana del 24 de enero",
-     "texto": "**Newell’s** recibe a Barracas Central, visita a Defensa y Justicia y recibe a Central Córdoba. **Central** visita a Riestra, recibe a Sarmiento y visita a Atlético Tucumán."
-    },
-    {
-     "etiqueta": "El formato",
-     "titular": "Todos contra todos, con 30 equipos",
-     "texto": "El **Apertura** termina el 6 de junio y clasifica a **16 equipos** a octavos. Siguen los **dos descensos**: uno por promedios y otro por tabla anual."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-parana-rosario-evacuacion",
    "cat": "alerta",
    "volanta": "PARANÁ",
@@ -2565,71 +2622,6 @@
      "etiqueta": "Para ir",
      "titular": "Sábado 26, desde las 19",
      "texto": "La cita es en **Alem y Gaboto**, con **entrada gratuita** y buffet toda la noche. Organiza la Biblioteca Popular **Constancio C. Vigil**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-audiencia-assa-rosario",
-   "cat": "noticias",
-   "volanta": "TARIFAS",
-   "titulo": "Agua: mañana se debate en Rosario cómo se calcula la boleta",
-   "resumen": "La audiencia pública de Aguas Santafesinas es este miércoles a las 9 en la Estación Fluvial. Hay 34 inscriptos y 14 van a hablar.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/politica/assa-audienciapublica-rosario-lisandroenrico-aguassantafesinas-regimentarifario-tarifas-estacionfluvial-entereguladordeserviciossanitarios-aguapotable-tarifasocial_0_OomlAJYs05.html",
-   "fecha": "2026-12-22T07:00:00-03:00",
-   "tanda": "2026-12-22-1019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto te vino la última boleta del agua?",
-    "datoLocal": "Es en el Salón Amarras de la Estación Fluvial, con modalidad presencial y virtual. Iba a ser hoy y se pasó un día.",
-    "ideaNota": "Cubrir la audiencia y comparar con vecinos las boletas de agua de principio y de fin de año."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/21/kDcN1C532_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.cfin.com.ar/wp-content/uploads/2026/05/aguas-santafesinas.jpg",
-     "fuente": "CFIN",
-     "credito": "CFIN",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/21/e-msFAXuL_450x680__2.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-audiencia-assa-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: com77380 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué se va a discutir",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se discute",
-     "titular": "Una tarifa que se actualiza sola",
-     "texto": "El nuevo régimen ajusta por salarios, inflación e insumos. En los últimos meses el servicio subió cerca de un **25% promedio**. No se trata un pedido puntual de aumento."
-    },
-    {
-     "etiqueta": "Mañana",
-     "titular": "Quiénes van a exponer",
-     "texto": "Abren el ministro **Lisandro Enrico** y las autoridades de la empresa. Entre los inscriptos están la **Defensoría del Pueblo** y entidades de consumidores. Se hablará de la **Tarifa Social**."
     }
    ]
   }
