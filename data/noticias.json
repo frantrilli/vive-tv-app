@@ -1,7 +1,161 @@
 {
- "actualizado": "2026-12-22T23:18:10-03:00",
- "tanda": "2026-12-22-2318",
+ "actualizado": "2026-12-23T00:17:00-03:00",
+ "tanda": "2026-12-23-0017",
  "items": [
+  {
+   "id": "2026-12-22-murio-clint-eastwood",
+   "cat": "noticias-am",
+   "volanta": "CINE",
+   "titulo": "Murió Clint Eastwood a los 96 años",
+   "resumen": "El actor y director falleció este martes en su casa de Carmel, California. Lo comunicó la vocera de la familia al New York Times.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/entretenimiento/2026/12/23/murio-clint-eastwood-estrella-de-million-dollar-baby-y-dirty-harry/",
+   "fecha": "2026-12-22T22:54:00-03:00",
+   "tanda": "2026-12-23-0017",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Con qué película de Clint Eastwood te quedás?",
+    "datoLocal": "Para volver a verlo: “Los imperdonables” y “Million Dollar Baby” son las dos que le dieron el Oscar a mejor director y mejor película.",
+    "ideaNota": "Salir a la peatonal a preguntar por la película favorita de Eastwood y sumar la mirada de un crítico o cineclub rosarino"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.hola.com/horizon/landscape/d56fd52df34f-gettyimages-631116472.jpg",
+     "fuente": "¡Hola!",
+     "credito": "Getty Images for AFI",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.hola.com/horizon/original_aspect_ratio/783e93e40205-gettyimages-607434546.jpg",
+     "fuente": "¡Hola!",
+     "credito": "United Artists / Sunset Boulevard / Corbis vía Getty Images",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/murio-el-emblematico-actor-clint-eastwood-a-los-VHN5DV2STNFHBIUASSU2EIMX2I.jpg?auth=eb4186b90f80c0046b5e284afe4d7ff239ffb79f5e9398a79cc073aa7624cb2e&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Reuters",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.hola.com/horizon/original_aspect_ratio/1897fa9d3a7d-gettyimages-1235154474.jpg",
+     "fuente": "¡Hola!",
+     "credito": "AFP vía Getty Images",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.hola.com/horizon/original_aspect_ratio/cd334daf2623-gettyimages-3238642.jpg",
+     "fuente": "¡Hola!",
+     "credito": "Getty Images",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-22-murio-clint-eastwood-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: we-o_rd35rxy0spjt42vbd / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá el repaso de su carrera",
+   "carrusel": [
+    {
+     "etiqueta": "Su legado",
+     "titular": "Del western a dirigir 40 películas",
+     "texto": "Arrancó en TV con **“Rawhide”**, saltó a la fama con los westerns de **Sergio Leone** y fue Harry el Sucio. Como director firmó **40 largometrajes**."
+    },
+    {
+     "etiqueta": "Los premios",
+     "titular": "Dos películas, cuatro Oscar",
+     "texto": "Ganó mejor director y mejor película con **“Los imperdonables”** (1992) y repitió con **“Million Dollar Baby”** (2004). Sumó **11 nominaciones**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-newells-refuerzos-rios-mazzanti",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Newell’s: Gonzalo Ríos está cerca y quieren a Mazzanti",
+   "resumen": "Tras cerrar a Faravelli, la Lepra busca más refuerzos para Berizzo, que empieza a entrenar al plantel este sábado. Ninguno de los dos está confirmado.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/estadio-3/berizzo-y-el-desafio-de-construir-un-newells-competitivo-para-2027_624144",
+   "fecha": "2026-12-22T22:05:00-03:00",
+   "tanda": "2026-12-23-0017",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué puesto tiene que reforzar primero Newell’s?",
+    "datoLocal": "El plantel vuelve al trabajo este sábado temprano en Bella Vista y debuta en el Coloso el 23 de enero contra Barracas Central.",
+    "ideaNota": "Ir a Bella Vista el sábado, en la primera práctica de Berizzo, y juntar la opinión de los hinchas sobre los refuerzos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/74468063-f250-4e33-a255-e30b92408490.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/0da538bc-7a94-4333-9c1d-f652191a6ced.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.miradorprovincial.com/wp-content/uploads/2026/12/Martina-mp-16-1.jpg",
+     "fuente": "Mirador Provincial",
+     "credito": "Mirador Provincial",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://rumboalacancha.com.ar/wp-content/uploads/2026/03/mazzanti.webp",
+     "fuente": "Rumbo a la Cancha",
+     "credito": "Rumbo a la Cancha",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-22-newells-refuerzos-rios-mazzanti-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KEREM_TASER / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué busca el Toto Berizzo",
+   "carrusel": [
+    {
+     "etiqueta": "El mercado",
+     "titular": "Los nombres que suenan en el Parque",
+     "texto": "**Gonzalo Ríos** estaría cerca de sumarse. Por **Walter Mazzanti** también compite Independiente. Además, se busca un **lateral izquierdo**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Un mes para armar el equipo",
+     "texto": "Primera práctica: **este sábado** en Bella Vista. Debut: **23 de enero** ante Barracas Central, de local. El clásico con Central, el **14 de febrero**."
+    }
+   ]
+  },
   {
    "id": "2026-12-22-fito-suspendido-lluvia",
    "cat": "ahora",
@@ -413,87 +567,6 @@
      "etiqueta": "Lo que falta",
      "titular": "Otra vuelta por el Senado",
      "texto": "Se tocaron los artículos **15 y 17** para que no choque con la ley de ludopatía ya vigente. El Senado todavía **no tiene fecha** para tratarlo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-22-messi-album-boda-tevez",
-   "cat": "viral",
-   "volanta": "ROSARINOS",
-   "titulo": "Cartas, abrazos y la Bombonera: el álbum de Messi en Argentina",
-   "resumen": "Leo subió a Instagram nueve fotos de su fin de semana, entre el casamiento de Tini y De Paul y la despedida de Tevez, y agradeció el cariño recibido.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/22/lionel-messi-compartio-sus-mejores-fotos-en-el-casamiento-de-tini-stoessel-y-de-paul-y-la-despedida-de-tevez-gracias-por-tanto-carino/",
-   "fecha": "2026-12-22T14:37:00-03:00",
-   "tanda": "2026-12-22-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Con cuál de las fotos de Leo te quedás?",
-    "datoLocal": "Dos rosarinos en primer plano: Messi posa con Antonela Roccuzzo antes de la fiesta.",
-    "ideaNota": "Mostrar las fotos en la peatonal y que los rosarinos elijan su favorita"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/KT7Q6N6QAJA35O2AXJ4QRGUOJA.png?auth=bdb88008242dab0d47b50536c845bbf0218fde9f645fcb8172035f9e9896b286&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram @leomessi",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/7AISTNZBKBEWHBP6XTP3MMJ5WA.png?auth=5c9568e3a19ca61dccad7ac5a99f8bc5e9e42e1b66e4e5f445f656c91f8f88ff&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram @leomessi",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/6TRFBCX63JC2ZOSUPI5RUHSFMQ.png?auth=cf4db9679ac96879b8aaa567f23439995d3d75a4319ed64d46d0b766b7fc898d&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram @leomessi",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://somosfamosos.com/wp-content/uploads/2026/12/1000498265.webp",
-     "fuente": "Somos Famosos",
-     "credito": "Instagram @leomessi",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/7CBEAN2DLRA63EBPRITYODSIBU.png?auth=e2f9c83c77e6cf00e0e77ef2e6208fd5d0b95c7e90ca8b2c177789a405da48a2&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram @leomessi",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-messi-album-boda-tevez-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: alexis0612 / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá las fotos que eligió Leo",
-   "carrusel": [
-    {
-     "etiqueta": "La boda",
-     "titular": "Una ronda de cartas con De Paul",
-     "texto": "En el álbum aparecen la **partida de cartas** con De Paul y sus amigos, el **abrazo con el novio** y la foto con **Antonela**, los dos listos para la fiesta."
-    },
-    {
-     "etiqueta": "La Bombonera",
-     "titular": "El cierre, con Tevez",
-     "texto": "También eligió imágenes de la **despedida del Apache**: sentado en el césped, el saludo a la tribuna y el **abrazo con Tevez** en la cancha de Boca."
     }
    ]
   },
@@ -1976,71 +2049,6 @@
    ]
   },
   {
-   "id": "2026-12-22-copa-argentina-rivales",
-   "cat": "deporte",
-   "volanta": "COPA ARGENTINA",
-   "titulo": "Central va con Douglas Haig y Newell’s con Cañuelas en la Copa",
-   "resumen": "El sorteo de esta tarde en Ezeiza definió los cruces de la primera fase de la Copa Argentina 2027. Faltan confirmar fechas y sedes.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/22/se-realiza-el-sorteo-de-los-cruces-de-la-copa-argentina-2027/",
-   "fecha": "2026-12-22T15:14:00-03:00",
-   "tanda": "2026-12-22-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hasta dónde llega tu equipo en la Copa Argentina?",
-    "datoLocal": "Los dos rosarinos arrancan contra equipos del ascenso: Douglas Haig es de Pergamino y juega el Federal; Cañuelas, la Primera C.",
-    "ideaNota": "Viajar a Pergamino y contar cómo se prepara Douglas Haig para enfrentar a Central."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/2VnrkAwa7GWFpi8bEK0HZ7Ol3_AoZI0VBUHGp8Do7ug/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvODEzLzAwMDE4MTM3NDAuanBn",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/547f67ae2f67af47a69ae4af8c87f9a7/adjuntos/203/imagenes/103/435/0103435052/1200x675/smart/almiron-jorge-299-lv.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/408cb5a2d07866b45f8a23cb518a1650/adjuntos/203/imagenes/103/607/0103607517/1200x675/smart/berizzo-newells-boero.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-22/2026-12-22-copa-argentina-rivales-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá contra quién juegan los grandes",
-   "carrusel": [
-    {
-     "etiqueta": "Los rosarinos",
-     "titular": "Dos rivales del ascenso",
-     "texto": "**Central** enfrentará a **Douglas Haig**, de Pergamino. A **Newell’s** le tocó **Cañuelas**. Todavía no se informaron los días ni los estadios."
-    },
-    {
-     "etiqueta": "Los otros cruces",
-     "titular": "Boca, River y el resto",
-     "texto": "**Boca**, el último campeón, va con Atenas de Río Cuarto. **River**, con Sol de América de Formosa. Racing juega con Cipolletti e Independiente con Defensores de Villa Ramallo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-22-presupuesto-2027-ley",
    "cat": "ahora",
    "volanta": "CONGRESO",
@@ -2453,6 +2461,14 @@
      "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b2a92ead6d74242f23f996e/facebook?v=cfb215c0e1c25049dad44311d2fd1ba0&s=7f46bb2b85a163741e5eeb18cdabea6e",
      "fuente": "Rosario Plus",
      "credito": "Rosario Plus",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4efd263b4a8b73255458c8b7b95cc81c/adjuntos/203/imagenes/024/975/0024975639/1200x675/smart/vigiljpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
      "licencia": "medio",
      "relacion": "archivo"
     },
