@@ -1,7 +1,649 @@
 {
- "actualizado": "2026-12-24T15:22:13-03:00",
- "tanda": "2026-12-24-1522",
+ "actualizado": "2026-12-24T16:21:50-03:00",
+ "tanda": "2026-12-24-1621",
  "items": [
+  {
+   "id": "2026-12-24-clima-brindis-tormenta-madrugada",
+   "cat": "alerta",
+   "volanta": "NOCHEBUENA",
+   "titulo": "El brindis sería sin lluvia, pero la tormenta volvería a las 2",
+   "resumen": "La meteoróloga Vanessa Balchunas espera una pausa entre la tarde y la noche en Rosario. De madrugada regresarían las lluvias y seguirían buena parte del 25.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/mesa-afuera-pero-condiciones-como-estara-el-tiempo-nochebuena-n10299327.html",
+   "fecha": "2026-12-24T08:18:00-03:00",
+   "tanda": "2026-12-24-1621",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Mesa adentro o mesa afuera? Contanos qué elegiste",
+    "datoLocal": "En Rosario conviene tener un plan bajo techo para después del brindis y para el almuerzo del 25.",
+    "ideaNota": "Recorrer patios y terrazas y mostrar cómo se las arregla cada familia con el pronóstico"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/7e95365d86fc5e193e6970fb405fad24/adjuntos/203/imagenes/102/089/0102089310/1200x675/smart/nochebuena-mesa-afuerajpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6be20230d15fcbfc2075548ad93ed322/adjuntos/203/imagenes/102/091/0102091280/642x0/smart/el-fin-semana-largo-tendra-tendra-la-lluvia-y-la-humedad-como-protagonistas.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/lluvia-Rosario.jpg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-clima-brindis-tormenta-madrugada-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Boboshow / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá a qué hora podría llover",
+   "carrusel": [
+    {
+     "etiqueta": "Esta noche",
+     "titular": "Una tregua para la cena",
+     "texto": "El SMN no descarta **tormentas aisladas**, con entre **10% y 40%** de probabilidad de lluvia. La actividad eléctrica podría arrancar cerca de las **2 de la madrugada**."
+    },
+    {
+     "etiqueta": "El 25",
+     "titular": "Almuerzo bajo techo, por las dudas",
+     "texto": "Se esperan lluvias en la madrugada y durante **gran parte del viernes**. Desde el **fin de semana** el tiempo mejoraría y bajarían las máximas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-extorsion-sitios-encuentros-106-victimas",
+   "cat": "noticias",
+   "volanta": "POLICIALES",
+   "titulo": "Buscaban una cita y los extorsionaban: 14 detenidos y 106 víctimas",
+   "resumen": "La PDI de Santa Fe desarmó una red que, según la investigación, manejaba parte de las amenazas desde cárceles. El perjuicio pasa los $350 millones.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/buscaban-encuentros-sexuales-internet-y-eran-extorsionados-mas-100-victimas-y-14-detenidos-n10299420.html",
+   "fecha": "2026-12-24T13:35:00-03:00",
+   "tanda": "2026-12-24-1621",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te llegó alguna vez un llamado extorsivo? ¿Qué hiciste?",
+    "datoLocal": "La causa la lleva la Justicia santafesina, con el fiscal de Cibercrimen Matías Ocariz. Las notas no precisan de qué ciudades son las víctimas.",
+    "ideaNota": "Consultar a un especialista en cibercrimen qué hacer si te llega una amenaza así"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e01ba31959f3283d9bda25154d6e824e/adjuntos/203/imagenes/103/612/0103612058/whatsapp-image-2026-12-24-at-130857.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798119603052/sites/rosario3/img/2026/12/24/pdi1.jpg_928314581.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/56229.jpg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/56235.jpg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-extorsion-sitios-encuentros-106-victimas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: geralt / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo era la maniobra",
+   "carrusel": [
+    {
+     "etiqueta": "La trampa",
+     "titular": "Primero la web, después la amenaza",
+     "texto": "Las víctimas entraban a **sitios de encuentros** y luego recibían llamados intimidatorios para que pagaran. Gente **en libertad** cobraba y movía el dinero."
+    },
+    {
+     "etiqueta": "El operativo",
+     "titular": "Allanaron casas y requisaron penales",
+     "texto": "Hubo **14 allanamientos** y **6 requisas** en cárceles de Buenos Aires y Mendoza. Secuestraron **33 celulares**, tres notebooks y un revólver."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-mazzantti-newells-penarol",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Mazzantti, cada vez más lejos de Newell’s: lo vinculan con Peñarol",
+   "resumen": "Newell’s no puede pagar la opción de compra del delantero. En Uruguay aseguran que lo pidió el DT de Peñarol, aunque el club no lo confirmó.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/mazzantti-se-aleja-newells-el-dt-independiente-quiere-verlo-y-afirman-que-jugara-penarol-n10299437.html",
+   "fecha": "2026-12-24T13:57:00-03:00",
+   "tanda": "2026-12-24-1621",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Hinchas de la Lepra: ¿harían el esfuerzo por retenerlo?",
+    "datoLocal": "La opción ronda los 3 millones de dólares y la dirigencia rojinegra buscaba renovar el préstamo.",
+    "ideaNota": "Preguntar a hinchas en el Parque Independencia a quién dejarían y a quién traerían"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9b6da76a9ea3b8af38bed760dcff87a1/adjuntos/203/imagenes/103/021/0103021089/1200x675/smart/image-2026-03-09t201047023.png",
+     "fuente": "La Capital",
+     "credito": "Prensa Newell’s (CANOB) / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/161e4c785d416b3acee1e421224beb2b/adjuntos/203/imagenes/103/546/0103546838/642x0/smart/walter-mazzantti-llega-convertir-un-gol-y-puede-ser-una-las-cartas-del-triunfo-newells-la-plata.png",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-mazzantti-newells-penarol-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KEREM_TASER / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate quién más lo tiene en la mira",
+   "carrusel": [
+    {
+     "etiqueta": "El freno",
+     "titular": "Una cifra que el club no puede pagar",
+     "texto": "Llegó a préstamo de **Independiente** y comprarlo cuesta unos **3 millones de dólares**. La Lepra intentaba estirar el préstamo."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El Rojo también tiene que decidir",
+     "texto": "**Gustavo Álvarez**, nuevo técnico de Independiente, quiere verlo antes de definir. La versión de **Peñarol** todavía **no es oficial**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-afa-retiene-newells-luciano-herrera",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "AFA le retendrá US$9.127 a Newell’s por deuda con un club jujeño",
+   "resumen": "Se descontarán de los derechos de TV y son por la formación de Luciano Herrera. El extremo, hoy en México, podría pasar a Gimnasia La Plata.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/la-afa-retendra-casi-10-mil-dolares-newells-los-derechos-tv-saldar-una-deuda-un-club-amateur-n10299423.html",
+   "fecha": "2026-12-24T13:36:00-03:00",
+   "tanda": "2026-12-24-1621",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se valora lo suficiente a los clubes de barrio que forman jugadores?",
+    "datoLocal": "La plata sale de la primera cuota de TV de Newell’s, que es de 350.000 dólares.",
+    "ideaNota": "Hablar con un club de barrio rosarino sobre cuánto cobra cuando un chico llega a Primera"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3f606a916ae2956e02be083a01dec200/adjuntos/203/imagenes/103/283/0103283150/1200x675/smart/image-2026-07-20t152813605.png",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/aab8db27b0c441909350ec0fccaee780/adjuntos/203/imagenes/102/713/0102713289/642x0/smart/luciano-herrera-grita-ganas-su-gol-que-significo-el-empate-newells-estudiantes-la-plata.png",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/15997da8986bf040ed3fa5e0a5687b69/adjuntos/203/imagenes/103/611/0103611892/1200x675/smart/image-4.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-afa-retiene-newells-luciano-herrera-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: benscripps / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé a qué club le toca la plata",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "El destino: Sportivo Alberdi",
+     "texto": "Es un club de **San Martín, Jujuy**, y reclamó los **derechos de formación** del extremo. El monto equivale al **2,6%** de la primera cuota de TV."
+    },
+    {
+     "etiqueta": "El jugador",
+     "titular": "Herrera no seguiría en México",
+     "texto": "Se fue a préstamo con opción de compra, pero su club actual **lo dejará salir**. **Gimnasia La Plata** aparece como posible destino."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-central-cordoba-refuerzos-escalante-raga",
+   "cat": "deporte",
+   "volanta": "CHARRÚA",
+   "titulo": "Central Córdoba se arma para ascender: refuerzos y seis renovaciones",
+   "resumen": "El Charrúa sumó al delantero David Escalante y al volante colombiano Carlos Raga. El arquero Matías Giroldi, figura del equipo, se queda.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/el-charrua-ya-piensa-el-ascenso-sumo-dos-refuerzos-y-renovo-contrato-varias-sus-figuras-n10299451.html",
+   "fecha": "2026-12-24T15:34:00-03:00",
+   "tanda": "2026-12-24-1621",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Es el año del Charrúa? Dejanos tu pronóstico",
+    "datoLocal": "Central Córdoba juega en el Gabino Sosa y competirá en la Zona B de la Primera C 2027.",
+    "ideaNota": "Ir al Gabino Sosa y conocer a Raga, el colombiano que llega a barrio Tablada"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5c0a08c6c3d1100ea7cd03e63a635e23/adjuntos/203/imagenes/103/612/0103612383/1200x675/smart/image-6.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/1f616063d1f5d74715472701b89bd64e/adjuntos/203/imagenes/103/612/0103612384/642x0/smart/escalante.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Estadio_Gabino_Sosa_-_CA_Central_Cordoba_-_Rosario_%281%29.jpg/1280px-Estadio_Gabino_Sosa_-_CA_Central_Cordoba_-_Rosario_%281%29.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Robertoe / CC BY-SA 3.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Estadio_Gabino_Sosa_-_CA_Central_Cordoba_-_Rosario_%282%29.jpg/1280px-Estadio_Gabino_Sosa_-_CA_Central_Cordoba_-_Rosario_%282%29.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Robertoe / CC BY-SA 3.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes llegan y quiénes se quedan",
+   "carrusel": [
+    {
+     "etiqueta": "Los que llegan",
+     "titular": "Un delantero y un creativo",
+     "texto": "**Escalante** viene de Acasuso y **Raga**, de 22 años, de Cambaceres. También figura el central **Lucas Zapata**, que pasó por Leones."
+    },
+    {
+     "etiqueta": "El debut",
+     "titular": "Arranca de visitante en febrero",
+     "texto": "El equipo de **Arnaldo Scialle** empezará ante **JJ Urquiza**, casi seguro en la **segunda quincena de febrero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-guardian-100-futbolistas-messi",
+   "cat": "deporte",
+   "volanta": "RANKING",
+   "titulo": "Messi, noveno: los 10 argentinos entre los mejores 100 del año",
+   "resumen": "El diario inglés The Guardian puso primero a Harry Kane. El rosarino es el argentino mejor ubicado y el único del país entre los diez primeros.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/diez-futbolistas-argentinos-los-mejores-100-del-ano-segun-el-ranking-un-diario-ingles-messi-noveno-n10299447.html",
+   "fecha": "2026-12-24T15:20:00-03:00",
+   "tanda": "2026-12-24-1621",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En qué puesto pondrías a Messi en 2026?",
+    "datoLocal": "El mejor argentino de la lista es rosarino. Lautaro Martínez, el segundo, recién aparece en el puesto 23.",
+    "ideaNota": "Pedirles a chicos de una escuelita de fútbol rosarina que armen su propio top 5"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/3S43ZTCFMFAXPMC2VS2KHFWP3E.JPG?auth=52fad750a5a8186464d4e579c5ab49429c96f99d0d18880938c2b32bfa8525fd&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Dylan Martinez",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/129cdfcdfa7c5403bf308adbbc17fd74/adjuntos/203/imagenes/103/442/0103442468/arge.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/NDDWMTARGBGK5HQKFLFFNKXORE.JPG?auth=dadfa9ffd837458b603e822681b3a3d161345e248406e7f182e35b39ad3bd682&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Ivana Maritano",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-guardian-100-futbolistas-messi-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá en qué puesto quedó cada uno",
+   "carrusel": [
+    {
+     "etiqueta": "Los de arriba",
+     "titular": "Kane, Yamal y Mbappé, el podio",
+     "texto": "Los argentinos: **Messi (9)**, Lautaro Martínez (23), **Nico Paz (32)**, Enzo Fernández (37) y **Julián Álvarez (43)**."
+    },
+    {
+     "etiqueta": "Completan",
+     "titular": "Dibu, Cuti y Paredes también están",
+     "texto": "**Emiliano Martínez (54)**, Mac Allister (56), Cuti Romero (70), **Paredes (74)**, de Boca, y **Lisandro Martínez (94)**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-controles-rutas-santa-fe-navidad",
+   "cat": "ahora",
+   "volanta": "RUTAS",
+   "titulo": "¿Manejás esta noche? Controles en las rutas de Santa Fe",
+   "resumen": "La Provincia montó operativos de alcoholemia, velocidad y papeles para hoy y mañana. Se repiten el 31 de diciembre y el 1 de enero.",
+   "fuente": "UNO Santa Fe",
+   "url": "https://www.unosantafe.com.ar/santa-fe/santa-fe-refuerza-los-controles-las-rutas-navidad-y-ano-nuevo-n10299404.html",
+   "fecha": "2026-12-24T12:50:00-03:00",
+   "tanda": "2026-12-24-1621",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién es el conductor designado en tu familia?",
+    "datoLocal": "Los puestos están en los principales corredores de la provincia. No se difundió en qué rutas ni a qué hora.",
+    "ideaNota": "Acompañar un control a la salida de Rosario y mostrar qué piden"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a1fab08894f8fd1a6ee4c7e41e33e7e4/adjuntos/204/imagenes/103/611/0103611781/1200x675/smart/d8d523f0-cc8a-49f8-9804-da7325cff077.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "Gobierno de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/56270.jpg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-controles-rutas-santa-fe-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: miguelrd68 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué papeles tenés que llevar",
+   "carrusel": [
+    {
+     "etiqueta": "En la guantera",
+     "titular": "Sirven los documentos digitales",
+     "texto": "**DNI**, licencia, seguro, tarjeta verde y **RTO**. La licencia puede ser **digital**. Sumá matafuego y balizas; si tenés GNC, su autorización."
+    },
+    {
+     "etiqueta": "Qué miran",
+     "titular": "No es solo la alcoholemia",
+     "texto": "También revisan **velocidad**, cinturón, casco y **cantidad de pasajeros**. El estado de las rutas se informa en X, en **@RedSegVial**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-la-t-y-la-m-fin-manager",
+   "cat": "noticias-am",
+   "volanta": "MÚSICA",
+   "titulo": "La T y la M cortó con su mánager y alerta por shows falsos",
+   "resumen": "El dúo terminó su contrato con Mariano Zelaya y alertó por ventas falsas: hoy nadie más está autorizado a ofrecer fechas en su nombre.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/ratingcero/se-termino-la-t-y-la-m-anunciaron-el-final-un-vinculo-clave-y-alertaron-sus-fans-n258021",
+   "fecha": "2026-12-24T15:47:00-03:00",
+   "tanda": "2026-12-24-1621",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te vendieron alguna vez entradas para un show que no existía?",
+    "datoLocal": "Si te ofrecen contratarlos o te venden entradas para el verano 2027, la única vía válida es el propio dúo.",
+    "ideaNota": "Consultar en Defensa del Consumidor cómo chequear un show antes de pagar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/b84b5c655043d999599a3c762e042eae/adjuntos/326/imagenes/000/418/0000418430/1200x675/smart/la-t-y-la-m-cumbia.png",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/e6dd549a88b81fa313eeaf065237ef76/adjuntos/326/imagenes/000/418/0000418431/790x0/smart/la-t-y-la-m-cumbia.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.mdzol.com/social/2004393-364d0130f7.jpg",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-la-t-y-la-m-fin-manager-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo evitar una estafa",
+   "carrusel": [
+    {
+     "etiqueta": "La alerta",
+     "titular": "Todavía no hay fechas confirmadas",
+     "texto": "Tobías Medrano y Matías Rapen dijeron que **ningún tercero** puede vender, reservar o cobrar shows. Eso incluye el **verano 2027**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Prometen novedades pronto",
+     "texto": "El comunicado salió el **23 de diciembre**. Hasta nuevo aviso, se los contrata **solo a través de ellos**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-fmi-ultimo-pago-332-millones",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "Nochebuena con vencimiento: Argentina le paga US$332 millones al FMI",
+   "resumen": "Es la última cuota de 2026 con el organismo. El próximo examen es el 9 de enero, cuando vencen unos US$4.400 millones con bonistas.",
+   "fuente": "Canal 26",
+   "url": "https://www.canal26.com/economia/2026/12/24/en-el-ultimo-desembolso-del-ano-el-gobierno-pagara-us332-millones-al-fmi-y-enfrenta-vencimientos-por-mas-de-us7000-millones-en-2027/",
+   "fecha": "2026-12-24T11:26:00-03:00",
+   "tanda": "2026-12-24-1621",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo imaginás la economía en 2027?",
+    "datoLocal": "La nota no trae un efecto directo en Rosario. La fecha para seguir es el 9 de enero, por el pago a los bonistas.",
+    "ideaNota": "Pedirle a un economista de la UNR que explique la deuda en un minuto"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/1d9eb8cac381f2061f5c773e8aee3c91/adjuntos/296/imagenes/009/807/0009807415/1200x675/smart/luis-caputo-y-kristalina-georgieva-copia.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/da57b3041d565447e7cfa11429f2f5b9/adjuntos/296/imagenes/009/858/0009858835/1200x675/smart/luis-caputo.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://statics.eleconomista.com.ar/2024/07/66a270b27c533.jpg",
+     "fuente": "El Economista",
+     "credito": "El Economista",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-fmi-ultimo-pago-332-millones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Maklay62 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto vence en 2027",
+   "carrusel": [
+    {
+     "etiqueta": "El año",
+     "titular": "Más de US$4.000 millones en 2026",
+     "texto": "Con esta cuota, los pagos al **Fondo** suman cerca de **US$4.300 millones** en el año."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "2027 trae una cuenta más pesada",
+     "texto": "Al FMI habrá que pagarle más de **US$7.000 millones** en diez meses. Para enero, el Gobierno espera **US$250 millones** de la CAF el **28 de diciembre**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-saenz-transener-apagon-norte",
+   "cat": "noticias",
+   "volanta": "APAGÓN",
+   "titulo": "“Háganse cargo”: Salta denunciará a Transener por los apagones",
+   "resumen": "El gobernador Gustavo Sáenz exigió obras tras el segundo corte masivo en menos de una semana. Rechazó que la culpa sea de los aires acondicionados.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/politica-y-economia/tras-el-segundo-apagon-en-una-semana-saenz-exigio-obras-a-transener-y-anuncio-denuncias_624663",
+   "fecha": "2026-12-24T13:31:00-03:00",
+   "tanda": "2026-12-24-1621",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién debería responder cuando se corta la luz?",
+    "datoLocal": "El corte no alcanzó a Rosario: afectó a Salta, Jujuy, Tucumán y Catamarca.",
+    "ideaNota": "Consultar a la EPE cómo está preparada Rosario para los picos de calor"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.salta.gob.ar/public/images/noticias/111742-saenz-exigio-a-transener-obras-de-infraestructura-para-garantizar-el-servicio-electrico-en-el-norte-argentino.webp",
+     "fuente": "Gobierno de Salta",
+     "credito": "Gobierno de Salta",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Gustavo_Adolfo_Ruberto_S%C3%A1enz_Gobernador.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "argentina.gob.ar / CC BY 4.0",
+     "licencia": "libre",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.quepasasalta.com.ar/social/397107-cbc024ea70.jpg",
+     "fuente": "Qué Pasa Salta",
+     "credito": "Qué Pasa Salta",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-saenz-transener-apagon-norte-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jplenio / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué le reclama a la empresa",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Pide inversiones, no explicaciones",
+     "texto": "El primer apagón fue el **17 de diciembre** y el segundo, **este miércoles**. En algunas localidades también faltó el **agua**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Las denuncias irán a CAMMESA",
+     "texto": "También a los organismos de control. Según Salta, a las transportistas les **condonaron $189 mil millones** en inversiones y **mantuvieron las tarifas**."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-benito-auto-reparado-taller",
    "cat": "viral",
@@ -484,55 +1126,6 @@
    ]
   },
   {
-   "id": "2026-12-24-moto-robada-puerto-san-martin",
-   "cat": "noticias",
-   "volanta": "REGIÓN",
-   "titulo": "Un rosarino, preso en Puerto San Martín por una moto robada",
-   "resumen": "Tiene 22 años. Vio al patrullero, tiró la moto e intentó escapar a pie, pero lo alcanzaron a pocos metros.",
-   "fuente": "SL24",
-   "url": "https://sl24.com.ar/intento-escapar-corriendo-al-advertir-la-presencia-policial-y-fue-detenido-con-una-moto-robada-en-puerto-san-martin/",
-   "fecha": "2026-12-24T10:26:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te robaron la moto este año? Contanos en qué barrio",
-    "datoLocal": "El detenido vive en Rosario. La moto estaba estacionada frente a una casa de Mayor José Cerezo al 2500, en Puerto General San Martín.",
-    "ideaNota": "Averiguar cuántas motos se roban por mes en Rosario y en el cordón industrial"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://sl24.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-09.41.31-1.jpeg",
-     "fuente": "SL24",
-     "credito": "SL24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-moto-robada-puerto-san-martin-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: imperioame / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo lo atraparon",
-   "carrusel": [
-    {
-     "etiqueta": "El robo",
-     "titular": "Se la llevaron de la puerta de una casa",
-     "texto": "Era una **Honda XR 125** blanca. Con el aviso del robo, la policía salió a patrullar y encontró una parecida en **Yrigoyen y Nerbutti**."
-    },
-    {
-     "etiqueta": "La detención",
-     "titular": "Quiso correr y no llegó lejos",
-     "texto": "El joven quedó en la **Comisaría 5ª**. Según la nota, lo acusan de **tentativa de robo**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-tucuman-madryn-partido-mas-largo",
    "cat": "deporte",
    "volanta": "LIGA 2027",
@@ -793,63 +1386,6 @@
    ]
   },
   {
-   "id": "2026-12-24-hamas-responde-milei-israel",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "Hamas le respondió a Milei por sus dichos sobre Israel",
-   "resumen": "Un vocero del grupo lo acusó de “decadencia moral”. Es la reacción a lo que el Presidente dijo en la entrevista con Pedro Rosemblat.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/america/mundo/2026/12/24/hamas-acuso-a-milei-de-decadencia-moral-luego-de-que-el-presidente-argentino-dijera-que-todo-lo-que-hace-israel-es-legitima-defensa/",
-   "fecha": "2026-12-24T13:29:00-03:00",
-   "tanda": "2026-12-24-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste la entrevista completa? ¿Qué tema te pareció el más importante?",
-    "datoLocal": "No hay un impacto local directo: es otra repercusión de la entrevista de la que habló todo el país.",
-    "ideaNota": "Hablar con un especialista en política internacional de la UNR sobre la postura argentina"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Elekes Andor / CC BY 4.0",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ZXGJRMBN65FPJLJ7UGQWZTO4YU.JPG?auth=d11c6c520c184c72d2e42bf5a0ed011a46e111e5fc39f21405168c580f557ce3&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Yara Nardi / Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-hamas-responde-milei-israel-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jorono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dijo cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "Qué dijo Milei",
-     "titular": "Defendió todo lo que hace Israel",
-     "texto": "En **Gelatina** sostuvo que esas acciones son legítima defensa. También vinculó a los palestinos con los atentados a la **Embajada de Israel** y la **AMIA**."
-    },
-    {
-     "etiqueta": "La respuesta",
-     "titular": "Habló el vocero Hazem Qasem",
-     "texto": "El portavoz de **Hamas** calificó las palabras del Presidente como **retórica racista**. La información fue difundida por la agencia **EFE**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-chile-nota-gendarmeria-hielos-sur",
    "cat": "noticias",
    "volanta": "PAÍS",
@@ -960,112 +1496,6 @@
      "etiqueta": "Las Fiestas",
      "titular": "Se turnan para no dejar la planta",
      "texto": "La ocupación es **pacífica** y habrá gente adentro en Nochebuena. Esperan que se **complete el pago** de los salarios atrasados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-choque-lanteri-dos-jovenes",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Dos jóvenes murieron en un choque en el norte de la provincia",
-   "resumen": "Iban en moto y chocaron con un auto en la ruta provincial 97 S, en Lanteri. El conductor, de 21 años, quedó arrestado.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/sucesos/lanteri-rutaprovincial97s-pablotomasgoy-kevinamarilla-santafe-juancarloskoguc-dilanjuanlencina-choquefatal_0_9gGTTUflC3.html",
-   "fecha": "2026-12-24T07:12:00-03:00",
-   "tanda": "2026-12-24-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le dirías a quien sale a la ruta esta noche?",
-    "datoLocal": "Pasó el miércoles a la noche en el norte santafesino. Hoy muchas familias de la región viajan para juntarse.",
-    "ideaNota": "Acompañar un control de alcoholemia en los accesos a Rosario durante la Nochebuena"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/11/14/pxBHThNTD_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-choque-lanteri-dos-jovenes-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Security / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué investiga la fiscalía",
-   "carrusel": [
-    {
-     "etiqueta": "Las víctimas",
-     "titular": "Tenían 20 y 21 años",
-     "texto": "Eran de la zona rural de **Guadalupe Norte** y se movían en una moto de 110. El aviso a la policía llegó a las **21.20** del miércoles."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Esperan el resultado de alcoholemia",
-     "texto": "El fiscal **Juan Carlos Koguc** ordenó el arresto del conductor del Volkswagen, oriundo de **Las Garzas**. Todavía no se informó cómo fue el choque."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-wanda-nara-masterchef-carton",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Wanda se fue de MasterChef y dejó una Wanda de cartón",
-   "resumen": "La conductora se retiró del estudio tras un ida y vuelta con el jurado. En su lugar quedó una figura suya de tamaño real.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/24/wanda-nara-abandono-el-estudio-de-masterchef-tras-un-cruce-con-el-jurado-y-dejo-un-reemplazo-en-su-lugar-no-me-valoran/",
-   "fecha": "2026-12-24T00:44:00-03:00",
-   "tanda": "2026-12-24-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Enojo real o paso de comedia? ¿Vos qué creés?",
-    "datoLocal": "Fue en la gala del miércoles 23 de MasterChef Celebrity, que se ve por Telefe.",
-    "ideaNota": "Salir a la peatonal con una figura de cartón y preguntar quién debería conducir el programa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/XQ5AEEGF5ZE2FAZZMLVXNHB63M.png?auth=7702a077d806545009e8e9351407460239796c9521f2a6298af40e51bae69e3a&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Captura Telefe / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/EHTS5KM3K5CUBBVY6HB3JFK5HE.png?auth=e58e692982e3ee38902ca981db51b4dfb99c34c59895c5a054908ed4c899a128&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Captura Telefe / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-wanda-nara-masterchef-carton-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí cómo reaccionó el jurado",
-   "carrusel": [
-    {
-     "etiqueta": "El cruce",
-     "titular": "Todo empezó con un casting",
-     "texto": "Wanda habló de **buscar reemplazante** y Damián Betular le siguió la broma. Ella dijo que se sentía **irrelevante** y se despidió de los participantes."
-    },
-    {
-     "etiqueta": "La respuesta",
-     "titular": "“Nunca dijimos eso”",
-     "texto": "Así contestó **Germán Martitegui**. Betular le pidió que se quedara. La nota **no aclara** si la salida fue en serio o parte del show."
     }
    ]
   },
@@ -1213,55 +1643,6 @@
      "etiqueta": "Esta noche",
      "titular": "Costanera con acceso limitado",
      "texto": "Trabajan **Policía, Prefectura y Gendarmería** en la zona del río. Habrá **alcoholemia** durante la madrugada del 25 y el esquema se repite en **Año Nuevo**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-santa-fe-obras-billones-2026",
-   "cat": "noticias",
-   "volanta": "PROVINCIA",
-   "titulo": "Santa Fe prevé cerrar 2026 con $1,6 billones en obras",
-   "resumen": "Entre enero y octubre ya ejecutó $1,5 billones. La suba sería del 50% contra 2025, aunque sin descontar la inflación.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/politica/pullaro-quiere-llegar-a-una-ejecucion-de--1-6-billones-en-obras_a6b2d12a8e3dc44542e2bc82e",
-   "fecha": "2026-12-24T12:21:00-03:00",
-   "tanda": "2026-12-24-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué obra le falta a tu barrio?",
-    "datoLocal": "Entre los trabajos figura el tercer carril de la autopista Rosario–Santa Fe.",
-    "ideaNota": "Recorrer el tercer carril de la autopista y mostrar cuánto avanzó"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b2d12a8e3dc44542e2bc82e/facebook?v=8c2cf1e04ea90c1d4ce9577149276b55&s=bef37ada101e77ff0c9c59f7cfcc57db",
-     "fuente": "Rosario Plus",
-     "credito": "Rosario Plus",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-santa-fe-obras-billones-2026-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: MonikaP / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá a qué obras va la plata",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Récord, pero en pesos corrientes",
-     "texto": "El Gobierno provincial estima superar **$1,62 billones** en gastos de capital. El **50% de aumento** es nominal: no hay una comparación **a valores constantes**."
-    },
-    {
-     "etiqueta": "Los destinos",
-     "titular": "Puente, autopista y acueducto",
-     "texto": "En la lista están el **puente Santa Fe–Santo Tomé**, el **tercer carril** a Rosario y el **acueducto San Javier**, además de seguridad, salud, educación y vivienda."
     }
    ]
   },
@@ -1736,128 +2117,6 @@
    ]
   },
   {
-   "id": "2026-12-24-arca-devolucion-30-dolar-tarjeta",
-   "cat": "noticias",
-   "volanta": "TU BOLSILLO",
-   "titulo": "¿Pagaste en dólares con tarjeta? Desde enero podés recuperar el 30%",
-   "resumen": "ARCA habilitará el 1° de enero el pedido por las percepciones de 2026. Vale para compras y gastos en el exterior.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/24/se-podra-solicitar-la-devolucion-del-30-de-impuestos-por-gastos-en-el-exterior-quienes-estan-habilitados-y-como-hacer-el-tramite/",
-   "fecha": "2026-12-24T08:15:00-03:00",
-   "tanda": "2026-12-24-1221",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alguna vez pediste la devolución? ¿Te la pagaron?",
-    "datoLocal": "Si viajaste o compraste afuera desde Rosario, el trámite es online con clave fiscal y la plata se devuelve en pesos.",
-    "ideaNota": "Mostrar paso a paso el trámite con un contador rosarino"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/57SJQEGJHNHHRKM4K3LMC2Z5UI.png?auth=3e19db683c1a717f71d316d9831512f2cb8d9a66d2d1c68ace35ed55b5a4f3c7&smart=true&width=1200&height=655&quality=85",
-     "fuente": "Infobae",
-     "credito": "Imagen ilustrativa / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/LGENDQTHVNA6DIVQBCXDFAWPW4.jpg?auth=984f5589b5faf2e942a37fee939f391813e3d8f9d747ced08b785f42d87ad587&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://blogdelcontador.com.ar/wp-content/uploads/2026/12/compras-tarjeta-exterior-devolucion-percepcion-30-arca-2027-1400x900.jpg",
-     "fuente": "Blog del Contador",
-     "credito": "Blog del Contador",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-arca-devolucion-30-dolar-tarjeta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Brett_Hondow / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué trámite te toca hacer",
-   "carrusel": [
-    {
-     "etiqueta": "Sin Ganancias",
-     "titular": "Monotributistas y no inscriptos",
-     "texto": "Se pide en la web de ARCA, en **Devolución de percepciones**: una solicitud **por cada mes** de 2026. Hace falta **CBU propio** y domicilio fiscal electrónico."
-    },
-    {
-     "etiqueta": "Con Ganancias",
-     "titular": "Empleados con descuentos",
-     "texto": "Hay que cargar las percepciones en el **Siradig** (formulario 572) hasta el **31 de marzo de 2027**. El reintegro lo hace el **empleador**, hasta el total retenido en el año."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-brindis-dignidad-jubilados-rosario",
-   "cat": "noticias",
-   "volanta": "JUBILADOS",
-   "titulo": "Con pan y agua: así brindaron los jubilados en la peatonal",
-   "resumen": "El Brindis de la Dignidad se hizo el miércoles en Córdoba y San Martín. Reclamaron por haberes y remedios.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/jubilados-realizaron-el-tradicional-brindis-de-la-dignidad-en-rosario-con-pan-y-agua-y-reclamaron-mejoras-en-sus-haberes/",
-   "fecha": "2026-12-24T08:56:00-03:00",
-   "tanda": "2026-12-24-1221",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo pasan las Fiestas los jubilados de tu familia?",
-    "datoLocal": "Fue en pleno centro de Rosario, con lluvia, y participó más de una docena de organizaciones.",
-    "ideaNota": "Acompañar a un jubilado rosarino a hacer las compras de Navidad y ver para qué le alcanza"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/jubilados-brindis-dignidad1.jpg",
-     "fuente": "Conclusión",
-     "credito": "Gentileza Amsafé Rosario / Conclusión",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/V5J6CN7CHVAYNBEXVNL3HJ6WXA.jpg?smart=true&auth=c6731f844b6a6c183da8fdc4d69f0fb90d5509216338b840f6512d132c7698d5&width=1200&height=630",
-     "fuente": "Página 12",
-     "credito": "Gentileza / Página 12",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-brindis-dignidad-jubilados-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: congerdesign / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué pidieron",
-   "carrusel": [
-    {
-     "etiqueta": "El reclamo",
-     "titular": "Que la mínima cubra la canasta",
-     "texto": "Piden llevar el haber mínimo al valor de la **canasta básica**, que vuelvan los **medicamentos gratis**, transporte sin cargo y la defensa de **PAMI e IAPOS**."
-    },
-    {
-     "etiqueta": "La postal",
-     "titular": "Un arbolito con cajas de remedios",
-     "texto": "Decoraron el árbol de Navidad con **envases de medicamentos**. En noviembre, el día **18**, ya se habían movilizado por las calles de **Rosario**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-papa-noel-en-vivo-santa-tracker",
    "cat": "noticias-am",
    "volanta": "NAVIDAD",
@@ -2004,79 +2263,6 @@
    ]
   },
   {
-   "id": "2026-12-24-aeropuerto-rosario-masterplan",
-   "cat": "noticias",
-   "volanta": "AEROPUERTO",
-   "titulo": "Predio ferial, hotel y hangares: el plan para Fisherton",
-   "resumen": "La Provincia trabaja en un masterplan para casi 500 hectáreas del aeropuerto y quiere mostrárselo a los privados en 2027.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/el-aeropuerto-que-viene-predio-ferial-terminal-de-cargas-y-hangares-privados/",
-   "fecha": "2026-12-24T08:00:00-03:00",
-   "tanda": "2026-12-24-1122",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le falta al aeropuerto de Rosario?",
-    "datoLocal": "El proyecto es para el aeropuerto de Fisherton e incluye, a futuro, prolongar la avenida Jorge Newbery.",
-    "ideaNota": "Preguntarles a vecinos de Fisherton y a pasajeros qué priorizarían en el predio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/proyecto-aeropuerto-rosario1-1024x568.jpeg",
-     "fuente": "RedBoing",
-     "credito": "Gobierno de Santa Fe (imagen del proyecto)",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/proyecto-aeropuerto-rosario.jpg",
-     "fuente": "RedBoing",
-     "credito": "Imagen del proyecto / RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/gustavo-puccini-sobre-el-aeropuerto-de-rosario-1024x768-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2409a75330bb56d24447eacc8b373e3d/adjuntos/203/imagenes/102/839/0102839463/1200x675/smart/aeropuerto.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-aeropuerto-rosario-masterplan-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Kim_R_Hunter / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo sería el nuevo predio",
-   "carrusel": [
-    {
-     "etiqueta": "El proyecto",
-     "titular": "Cuatro negocios en un mismo lugar",
-     "texto": "Un **predio ferial**, un edificio de **oficinas y hotel**, un sector de **hangares privados** y una **terminal de cargas**, que es la parte más lejana en el tiempo."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Todavía es un diseño preliminar",
-     "texto": "El ministro **Gustavo Puccini** habló de licitaciones después de **2027**. No está definido qué pagaría la Provincia y qué los privados."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-parana-supera-alerta-rosario",
    "cat": "alerta",
    "volanta": "PARANÁ",
@@ -2211,128 +2397,6 @@
      "etiqueta": "La causa",
      "titular": "Los horarios no coinciden",
      "texto": "El parte oficial ubica el ingreso al Heca a las **22.25** y la muerte a las **23.30**; otros medios hablan de la madrugada. Investiga la fiscal **Marina Vigo** y no se conoce el motivo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-funes-nicolas-marrone-rusia",
-   "cat": "noticias",
-   "volanta": "FUNES",
-   "titulo": "Murió en Rusia un vecino de Funes: juntan fondos para traerlo",
-   "resumen": "Nicolás Marrone tenía 35 años y había viajado a pasar las Fiestas con la familia de su esposa. Sus seres queridos buscan reunir 25.000 euros para la repatriación.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/murio-un-joven-de-funes-durante-un-viaje-a-rusia-y-su-familia-pide-ayuda-para-repatriar-sus-restos-20261223-0066.html",
-   "fecha": "2026-12-23T19:24:00-03:00",
-   "tanda": "2026-12-24-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocías a Nico? Dejale un mensaje a su familia",
-    "datoLocal": "Era oriundo de Funes, y vecinos y allegados de la ciudad acompañan la campaña.",
-    "ideaNota": "Hablar con la familia o los amigos de Funes, si están de acuerdo, para contar quién era Nico"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798064675789/sites/rosario3/img/2026/12/23/nico_marrone.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://flex-app.tadevel-cdn.com/hostname/infofunes.com.ar/api/v1/image/article/6b2c2be5e3dc44542e1c0ac4/facebook?v=eebb295479f4403cbadd1481dd726d55&s=d0ca6d6754fb9a79a0b3de673479629a",
-     "fuente": "InfoFunes",
-     "credito": "InfoFunes",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-funes-nicolas-marrone-rusia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: alexw70s / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo se puede ayudar",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Falleció mientras dormía",
-     "texto": "Estaba en Rusia junto a su esposa, **Alexandra**. Según medios de la región, Marrone vivía en **Europa**. La nota no precisa la causa de la muerte."
-    },
-    {
-     "etiqueta": "La campaña",
-     "titular": "“Ayudemos a Nico a volver a casa”",
-     "texto": "La meta es llegar a **25.000 euros**. Los datos de la cuenta, a nombre de **Melisa Marrone**, están en la nota de Rosario3. A quien no pueda aportar le piden que comparta."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-central-festejo-137-lluvia",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Ni la lluvia frenó a los canallas: así festejaron los 137 años",
-   "resumen": "Los hinchas coparon la zona del Cruce Alberdi en la madrugada del 24 para celebrar el cumpleaños de Rosario Central. Hubo banderas, canciones y fuegos artificiales.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/deportes-rosario/bajo-la-lluvia-y-con-fuegos-artificiales-central-celebro-sus-137-anos_624531",
-   "fecha": "2026-12-24T08:07:00-03:00",
-   "tanda": "2026-12-24-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Estuviste en el festejo? Mandanos tu foto",
-    "datoLocal": "La reunión fue en Avenida Alberdi 23 bis, con la mayor cantidad de gente sobre Avenida Avellaneda.",
-    "ideaNota": "Juntar videos de hinchas en la madrugada y armar un compilado propio del cumpleaños"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/501100af-2480-4380-a710-cb505517bcc0.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261224-WA0001.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariocentral.com/wp-content/uploads/2025/12/DJI_0001-scaled.jpg",
-     "fuente": "Rosario Central",
-     "credito": "Prensa Rosario Central (festejo 2025)",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Pablo D. Flores / CC BY-SA 3.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá las fotos de la madrugada canalla",
-   "carrusel": [
-    {
-     "etiqueta": "El festejo",
-     "titular": "Fiesta en la sede fundacional",
-     "texto": "El punto de encuentro fue **Avenida Alberdi 23 bis**, cerca del **Parque Scalabrini Ortiz**. Aunque llovía, la gente se quedó a cantar."
-    },
-    {
-     "etiqueta": "La historia",
-     "titular": "Un club nacido en vísperas de Navidad",
-     "texto": "Central se fundó el **24 de diciembre de 1889**. Por eso el cumpleaños auriazul cae siempre en **Nochebuena**."
     }
    ]
   }
