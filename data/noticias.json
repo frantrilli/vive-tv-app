@@ -1,7 +1,357 @@
 {
- "actualizado": "2026-12-23T23:21:15-03:00",
- "tanda": "2026-12-23-2321",
+ "actualizado": "2026-12-24T00:18:00-03:00",
+ "tanda": "2026-12-24-0018",
  "items": [
+  {
+   "id": "2026-12-23-aceiteros-paritaria-2027",
+   "cat": "noticias",
+   "volanta": "ACEITEROS",
+   "titulo": "Aceiteros: el básico arrancará 2027 en más de $2,8 millones",
+   "resumen": "El gremio de San Lorenzo y las cámaras exportadoras firmaron en Rosario la escala para 2027. La suba es del 10% hasta junio, en cuotas, y después se revisa según la inflación.",
+   "fuente": "Agrofy News",
+   "url": "https://news.agrofy.com.ar/noticia/217283/aceiteros-exportadoras-firmaron-nueva-escala-salarial-2027-basico-arranca-2833286",
+   "fecha": "2026-12-23T20:52:00-03:00",
+   "tanda": "2026-12-24-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo cerró la paritaria en tu trabajo este año?",
+    "datoLocal": "Alcanza a las plantas del cordón industrial del departamento San Lorenzo. Firmaron empresas como Cargill, Bunge, Molinos Agro, Renova y Vicentin.",
+    "ideaNota": "Hablar con trabajadores de las plantas de San Lorenzo y Puerto San Martín y con comerciantes de la zona sobre cómo se mueve el consumo con estos sueldos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/f4ab5727-42a9-4fcd-9114-05b01082b8ad.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://bichosdecampo.com/wp-content/uploads/2026/12/aceiteros.png",
+     "fuente": "Bichos de Campo",
+     "credito": "Bichos de Campo",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-aceiteros-paritaria-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: charlesricardo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo suben los sueldos mes a mes",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Así queda la categoría inicial",
+     "texto": "En enero y febrero el básico será de **$2.833.286**. Sube a $2.914.237 en marzo y llega a **$2.968.205** en abril y mayo."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Vuelven a sentarse en abril",
+     "texto": "Con la inflación de diciembre ajustarán las escalas y en **abril de 2027** revisarán el acuerdo. En marzo se suma un pago único de entre **$91.625 y $149.372**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-pan-dulce-pistacho-rosario",
+   "cat": "noticias-am",
+   "volanta": "NAVIDAD",
+   "titulo": "El pan dulce de pistacho es el más pedido en Rosario",
+   "resumen": "Un pastelero de la ciudad contó qué se está llevando la gente para las Fiestas. También crecen los de masa madre y los budines rellenos.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/viva-la-radio-rosario/la-reina-es-la-de-pistacho-que-sabores-ganan-lugar-en-la-mesa-navidena_624494",
+   "fecha": "2026-12-23T23:17:00-03:00",
+   "tanda": "2026-12-24-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Pan dulce clásico con frutas o de pistacho?",
+    "datoLocal": "A mediados de mes, el kilo de pan dulce iba de $18.000 a $38.000 en las panaderías rosarinas, según la Asociación de Panaderos.",
+    "ideaNota": "Hacer una cata a ciegas en la peatonal: frutas, chips de chocolate y pistacho, y que voten los rosarinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/3f5269e6-78e1-4601-a40b-063fd8238cc0.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/9aa464a7-f5e4-4c2e-bd41-7d22f722562a.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 (otra nota)",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-pan-dulce-pistacho-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: guanabarino / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí los sabores que más salen",
+   "carrusel": [
+    {
+     "etiqueta": "Los sabores",
+     "titular": "Pistacho primero, y hay para todos",
+     "texto": "Detrás del **pistacho** aparecen dulce de leche, naranja y chocolate. Los de **masa madre** llevan entre **24 y 48 horas** de elaboración."
+    },
+    {
+     "etiqueta": "Los precios",
+     "titular": "Cuánto se paga en la ciudad",
+     "texto": "El 16 de diciembre, los panaderos hablaban de **$10.000 a $20.000** el medio kilo y de **$18.000 a $38.000** el kilo, cerca de un 25% más que en 2025."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-encuesta-fiestas-qsocial",
+   "cat": "noticias",
+   "volanta": "FIESTAS",
+   "titulo": "Seis de cada diez llegan a las Fiestas peor que el año pasado",
+   "resumen": "Una encuesta nacional de QSocial marca que el 57% está en peor situación económica que en 2025. La ropa y los regalos son lo primero que se recorta.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/politica/economia/navidad-y-ano-nuevo-con-menos-consumo-el-57-de-los-argentinos-llega-peor-que-el-ano-pasado-y-recorta-hasta-la-mesa-familiar/12/2026/",
+   "fecha": "2026-12-23T12:00:00-03:00",
+   "tanda": "2026-12-24-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué sacaste de la mesa navideña este año?",
+    "datoLocal": "La encuesta es nacional y no trae datos de Rosario. Dato útil: casi la mitad gastará menos de $100.000 en comida y bebida para las dos cenas.",
+    "ideaNota": "Armar la mesa de Nochebuena con $100.000 en un súper y un almacén de barrio, y mostrar qué entra y qué queda afuera"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/navidad-2.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/5ef2ae58c81c-expansion-de-supermercados-de-proximidad-y-bazares-2316779.jpg",
+     "fuente": "Perfil",
+     "credito": "Cedoc / Perfil",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-encuesta-fiestas-qsocial-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: olkbp / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá en qué se achica el gasto",
+   "carrusel": [
+    {
+     "etiqueta": "El recorte",
+     "titular": "Lo que se compra menos",
+     "texto": "Ropa para las Fiestas: **71%**. Regalos: **63%**. Bebidas con alcohol: 55%. Pan dulce, turrones y sidra: 52%. Carne: **43%**."
+    },
+    {
+     "etiqueta": "El motivo",
+     "titular": "Pesa más el sueldo que los precios",
+     "texto": "Entre quienes gastarán menos, el **63%** dice que el ingreso no alcanza como antes y el **24%** culpa a los aumentos. Fueron **1.100 casos** online, del 18 al 21 de diciembre."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-river-sanciones-centurion-pereyra",
+   "cat": "deporte",
+   "volanta": "RIVER",
+   "titulo": "Dos fechas a jugadores de River, pero podrán jugar el Apertura",
+   "resumen": "Centurión y Pereyra fueron sancionados por sus expulsiones en la final del Trofeo de Campeones contra Belgrano. La pena se cumple solo en ese torneo.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/deportes/trofeo-campeones-dos-fechas-suspension-los-jugadores-river-expulsados-frente-belgrano-n257972",
+   "fecha": "2026-12-23T21:58:00-03:00",
+   "tanda": "2026-12-24-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Las sanciones deberían cumplirse en el torneo siguiente?",
+    "datoLocal": "Es el mismo Tribunal de Disciplina que interviene en los partidos de Central y Newell’s. La suspensión no se traslada al Apertura 2027.",
+    "ideaNota": "Preguntarles a hinchas de Central y Newell’s qué opinan de una sanción que no se cumple en el torneo siguiente"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://canalshowsport.com.ar/wp-content/uploads/2026/12/FOTO-PRINCIPAL-WEB-28.jpg",
+     "fuente": "Canal Showsport",
+     "credito": "Canal Showsport",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/e3cdad53b81c34a76de6d8877cfabee1/adjuntos/326/imagenes/000/416/0000416652/790x0/smart/river-plate-campeon-del-trofeo-campeones-2026-goleo-4-0-belgrano-cordoba.jpg",
+     "fuente": "C5N",
+     "credito": "Instagram @riverplate / C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/14b9d443-2721-4588-84de-f48b94eb8513.jpg?width=1200&height=675",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-river-sanciones-centurion-pereyra-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué casi no los afecta",
+   "carrusel": [
+    {
+     "etiqueta": "Las rojas",
+     "titular": "Una pelea y un codazo",
+     "texto": "**Centurión** vio la roja tras un tumulto al inicio del segundo tiempo. **Pereyra**, sobre el final, por un codazo a Alcides Benítez. River ganó **4 a 0** en el Kempes."
+    },
+    {
+     "etiqueta": "También Belgrano",
+     "titular": "Olave puede pagar una multa",
+     "texto": "Al DT **Juan Carlos Olave** y al preparador físico Alfonso Meoni les dieron **un partido** o una multa de unos **$1.050.000** a cada uno."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-luck-ra-titi-rumores",
+   "cat": "noticias-am",
+   "volanta": "FAMOSOS",
+   "titulo": "Luck Ra negó un romance con una ex Gran Hermano",
+   "resumen": "En Intrusos lo vincularon con Titi Tcherkaski después del cumpleaños de Wanda Nara. El cantante pidió en Instagram que no le inventen novias.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/23/luck-ra-habria-iniciado-un-romance-con-una-exparticipante-de-gran-hermano-la-reaccion-del-cantante/",
+   "fecha": "2026-12-23T18:19:00-03:00",
+   "tanda": "2026-12-24-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le creés a Luck Ra o hay algo más?",
+    "datoLocal": "El tema estuvo entre las búsquedas en alza de Google en Argentina en la noche del miércoles.",
+    "ideaNota": "Salir a la peatonal con sus canciones y preguntar a quién le dedicarían una en estas Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://assets.pronto.com.ar/social/267832-d18798fda0.jpg",
+     "fuente": "Pronto",
+     "credito": "Redes sociales / Pronto",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ciudad.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F7-183-26061ab8373d1798062439862-1798063048.jpg?auth=c112fce62c6e02f066fc8488bf168cf77cc698390c6c67f6487818b3482041d3&width=1023",
+     "fuente": "Ciudad Magazine",
+     "credito": "Ciudad Magazine",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-luck-ra-titi-rumores-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé de dónde salió el rumor",
+   "carrusel": [
+    {
+     "etiqueta": "El rumor",
+     "titular": "Qué contaron en la tele",
+     "texto": "La versión salió de **Marcela Baños** en Intrusos: dijo que hubo acercamiento en la fiesta de los **40 de Wanda Nara**, donde él cantó. No hay confirmación."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "“Amigos, no me inventen novias”",
+     "texto": "Lo escribió en una historia de **Instagram** y a la prensa le aseguró que sigue **soltero**. Se había separado de **La Joaqui** hace unos cinco meses."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-ladron-ventiluz-tucuman",
+   "cat": "viral",
+   "volanta": "INSÓLITO",
+   "titulo": "Quiso huir por un ventiluz y quedó atascado tras un robo",
+   "resumen": "Pasó en Los Pocitos, Tucumán: el dueño de la agencia de quiniela lo encontró colgado y lo retuvo con su yerno hasta que llegó la Policía.",
+   "fuente": "Radio Tucumán",
+   "url": "https://radiotucuman.com.ar/nota/47452/atraparon-a-un-ladron-colgado-de-un-ventiluz-tras-robar-mas-de-1400000-de-una-quiniela",
+   "fecha": "2026-12-23T08:05:00-03:00",
+   "tanda": "2026-12-24-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál es el robo más insólito que te contaron?",
+    "datoLocal": "Ocurrió en Tucumán, el domingo 20 a la madrugada, y se conoció esta semana. No tiene vínculo con Rosario.",
+    "ideaNota": "Preguntar a dueños de agencias de quiniela de Rosario qué medidas de seguridad toman en estas fechas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiotucuman.com.ar/12-2026/resize_1798024216.jpeg",
+     "fuente": "Radio Tucumán",
+     "credito": "Audiencia judicial / Radio Tucumán",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/22/44776_Captura_de_pantalla_2026-12-22_185345.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Audiencia judicial / Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-ladron-ventiluz-tucuman-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jackmac34 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo terminó la fuga",
+   "carrusel": [
+    {
+     "etiqueta": "El robo",
+     "titular": "Entraron a las 4.30 de la madrugada",
+     "texto": "Según la acusación, eran dos y treparon un portón. Se llevaron **$1.460.000** y **dos módems** de la agencia, que funciona en una casa."
+    },
+    {
+     "etiqueta": "El final",
+     "titular": "Uno escapó y el otro no pasó",
+     "texto": "El cómplice salió por el **ventiluz** con la plata; el segundo quedó **trabado**. La fiscalía pidió **10 días** de prisión preventiva por hurto agravado."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-brian-bilbao-18-anios",
    "cat": "noticias",
@@ -564,71 +914,6 @@
    ]
   },
   {
-   "id": "2026-12-23-ferdinand-bombonera",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Ferdinand, fascinado con la Bombonera: “La mejor experiencia”",
-   "resumen": "El exdefensor inglés filmó sus 28 horas en Buenos Aires por la despedida de Tevez, con Riquelme y Messi en el vestuario.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/23/rio-ferdinand-filmo-la-intimidad-de-la-despedida-de-tevez-su-charla-con-riquelme-el-impacto-que-genero-messi-en-el-vestuario-y-la-locura-por-la-bombonera/",
-   "fecha": "2026-12-23T12:26:00-03:00",
-   "tanda": "2026-12-23-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué cancha argentina tendría que conocer Ferdinand?",
-    "datoLocal": "El costado rosarino es Messi: Ferdinand contó que el clima del vestuario cambió cuando entró.",
-    "ideaNota": "Preguntarle a turistas en Rosario si vinieron por el fútbol y qué cancha quieren conocer"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/F5IFOADNTRAKND2FT5JXEPQIGY.JPG?auth=f45c883cf98489bad81805e1b81a851927fb9b8f497ba1b930dd4830482b73fd&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/CDV3QJBILZBZRNLSREGP7OPVME.JPG?auth=8d9dbb0ab78395d5e284beedb01d119e53f6221592d6ab6b2f869cea154c9a28&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lmneuquen.com/p/f998cec90097d5fe665ccebe7c36f0de/adjuntos/195/imagenes/008/469/0008469039/1200x675/smart/tevez-maradona.jpg",
-     "fuente": "LM Neuquén",
-     "credito": "LM Neuquén",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-ferdinand-bombonera-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí qué contó de Messi",
-   "carrusel": [
-    {
-     "etiqueta": "Messi",
-     "titular": "Desmintió un saludo frío",
-     "texto": "Dijo que un video de **pocos segundos** se presta a cualquier lectura. Para él, el rosarino es **de otra categoría** y celebró haber jugado con **Messi y Ronaldo**."
-    },
-    {
-     "etiqueta": "Riquelme",
-     "titular": "Buscó el abrazo y una camiseta",
-     "texto": "Se cruzó con **Román** en el vestuario y le pidió una **camiseta**. En la cancha, Los Apaches de Tevez le ganaron **7 a 5** a Boca."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-mariana-techo-temporal",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -983,63 +1268,6 @@
      "etiqueta": "Lo que viene",
      "titular": "Cuánto haría falta para negociar",
      "texto": "Según Konur, una propuesta de entre **20 y 25 millones** de euros podría abrir la charla en **enero**. También menciona a **Boca** entre los interesados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-consumo-noviembre-cac",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "El consumo cayó 1,9% en noviembre y ya son cuatro bajas seguidas",
-   "resumen": "El dato de la Cámara de Comercio compara con un año atrás. Frente a octubre, el retroceso fue de 0,3%.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/economia/el-consumo-masivo-cayo-19-interanual-en-noviembre-segun-la-cac-y-sumo-cuatro-meses-en-baja-awiJR4k1YjEt",
-   "fecha": "2026-12-23T18:14:00-03:00",
-   "tanda": "2026-12-23-2220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué dejaste de comprar este año?",
-    "datoLocal": "El informe es nacional y las notas no traen datos separados de Rosario. La inflación de noviembre fue de 1,5%.",
-    "ideaNota": "Recorrer comercios de barrio en la previa de Nochebuena y comparar con el año pasado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/9e8b23d4bb6b-221126kioscograssig.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Electrodomesticos-3.jpg",
-     "fuente": "Conclusión",
-     "credito": "Darío Soldani / Conclusión",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-consumo-noviembre-cac-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Alexas_Fotos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá en qué se gasta más y en qué menos",
-   "carrusel": [
-    {
-     "etiqueta": "Lo que sube",
-     "titular": "Vivienda y salidas",
-     "texto": "Alquileres y servicios públicos crecieron **5,8%** interanual. Recreación y cultura, **4,3%**. Ropa y calzado, **2%**."
-    },
-    {
-     "etiqueta": "Lo que baja",
-     "titular": "Menos transporte y más cautela",
-     "texto": "Transporte y vehículos retrocedió **2,4%**, con una caída de **4%** en la nafta. El crédito para consumo también **pierde en términos reales**."
     }
    ]
   },
@@ -2149,234 +2377,6 @@
      "etiqueta": "Las pruebas",
      "titular": "Qué encontraron los investigadores",
      "texto": "El celular, los papeles y la carabina de Molina estaban cerca del **río Monje**. La camioneta apareció en un allanamiento del **4 de diciembre de 2025**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-snitch-harry-potter-monumento",
-   "cat": "viral",
-   "volanta": "ROSARIO",
-   "titulo": "Una snitch gigante de Harry Potter apareció en el Monumento",
-   "resumen": "La réplica de la pelota alada del quidditch se puede visitar hasta el 3 de enero. Es parte de la promoción de la nueva serie, que se estrena este viernes.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/zoom/rosario-se-suma-la-expectativa-la-nueva-serie-harry-potter-n10299182.html",
-   "fecha": "2026-12-23T12:37:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ya te sacaste la foto? Mandanos la tuya",
-    "datoLocal": "Está junto al Monumento a la Bandera hasta el domingo 3 de enero, con lugar para sacarse fotos.",
-    "ideaNota": "Ir al Monumento con fans disfrazados y grabar las reacciones de la gente"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c9efa440e5ec65770c16fceb3eafde2a/adjuntos/203/imagenes/103/609/0103609522/1200x675/smart/snitch.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798044368234/sites/rosario3/img/2026/12/23/harry_potter.jpg_670192535.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-snitch-harry-potter-monumento-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: _badun / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá hasta cuándo se puede visitar",
-   "carrusel": [
-    {
-     "etiqueta": "La visita",
-     "titular": "La pelota dorada, al lado del Monumento",
-     "texto": "Queda instalada **hasta el 3 de enero**. En Buenos Aires hay otra en el Obelisco y recrearon el **andén 9¾** en Retiro."
-    },
-    {
-     "etiqueta": "La serie",
-     "titular": "Estreno doble en Navidad",
-     "texto": "Arranca el **viernes 25** en HBO Max con dos capítulos. Los demás salen los lunes, del **4 de enero al 8 de febrero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-jorge-80-anos-secundario-unr",
-   "cat": "viral",
-   "volanta": "HISTORIAS",
-   "titulo": "A los 80 terminó el secundario en la UNR y fue abanderado",
-   "resumen": "Jorge es de Roldán y había dejado los estudios de joven por el trabajo y una mudanza a Misiones. Ahora quiere anotarse en Literatura.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/a-los-80-anos-completo-el-secundario-en-la-unr-y-ahora-suena-con-estudiar-literatura-pid2575465",
-   "fecha": "2026-12-23T15:50:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien que volvió a estudiar de grande? Etiquetalo",
-    "datoLocal": "Cursó en la escuela secundaria de la Universidad Nacional de Rosario y vive en Roldán.",
-    "ideaNota": "Visitar a Jorge en Roldán y acompañarlo a anotarse en la facultad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/f-bartolacci-1797901382-4057410740471560853-3208673308-6b2c17f14ce96.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-jorge-80-anos-secundario-unr-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la historia de Jorge",
-   "carrusel": [
-    {
-     "etiqueta": "El camino",
-     "titular": "Lo convenció su hija mayor",
-     "texto": "Trabajó **20 años** en construcción y la escuela quedó pendiente. Una charla con su hija lo animó a volver y terminó llevando **la bandera**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "De San Martín a la Literatura",
-     "texto": "Lee, escribe y dio conferencias sobre el general San Martín. **Química** fue lo que más le costó. El próximo paso es la carrera de **Literatura**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-arbol-auto-9-de-julio",
-   "cat": "noticias",
-   "volanta": "TEMPORAL",
-   "titulo": "Un árbol cayó de raíz y aplastó un auto en barrio Martín",
-   "resumen": "Fue en 9 de Julio al 500, tras una noche con unos 60 milímetros de lluvia en Rosario. No hubo heridos.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/un-arbol-cayo-sobre-un-auto-tras-la-tormenta-pid2575455",
-   "fecha": "2026-12-23T13:36:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hay un árbol peligroso en tu cuadra? Mandanos la foto",
-    "datoLocal": "Protección Civil recibió unos 40 reclamos por ramas y árboles. En la cuadra piden revisar ejemplares inclinados y copas pegadas a los cables.",
-    "ideaNota": "Relevar con vecinos de barrio Martín los árboles inclinados que reclamaron"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798047853993/sites/rosario3/img/2026/12/23/auto.jpg_815021172.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Captura-de-pantalla-2026-12-23-133119-6b2bf88d578cd.webp",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-arbol-auto-9-de-julio-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó el auto",
-   "carrusel": [
-    {
-     "etiqueta": "El árbol",
-     "titular": "Techo hundido y parabrisas roto",
-     "texto": "Cayó sobre un **Toyota Etios** estacionado y una rama quedó en los cables. Lo sacaron con una **grúa** y después reabrieron la calle."
-    },
-    {
-     "etiqueta": "La tormenta",
-     "titular": "Unos 60 milímetros en una noche",
-     "texto": "Se midieron **57 mm** en Protección Civil y **60 mm** en el sur. Hubo anegamientos y se cortó el show de **Fito Páez** en el Anfiteatro."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-schmuck-intendencia-2027",
-   "cat": "noticias",
-   "volanta": "ELECCIONES 2027",
-   "titulo": "Schmuck quiere ser intendenta: “Tengo la vocación”",
-   "resumen": "La presidenta del Concejo dijo en Radio 2 que buscaría la candidatura, a 50 días del cierre de listas. Aclaró que sería una decisión colectiva.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/politica/schmuck-quiere-ser-intendenta-no-dependo-de-ningun-varon-mi-candidatura-es-una-decision-colectiva-20261223-0021.html",
-   "fecha": "2026-12-23T11:14:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema debería resolver primero la próxima intendencia?",
-    "datoLocal": "En 2027 se elige quién sucede a la gestión de Pablo Javkin en la Municipalidad.",
-    "ideaNota": "Armar una ronda de vecinos con el tema que le pedirían a cada precandidato"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798035294672/sites/rosario3/img/2026/12/23/schmuck1.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.letrap.com.ar/p/28c2ee2bb2480af4c6580281c56cd35e/adjuntos/349/imagenes/100/005/0100005259/1200x630/smart/maria-eugenia-schmuck.jpg",
-     "fuente": "Letra P",
-     "credito": "Letra P",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.letrap.com.ar/p/184db82b79e6ebf7ef165d9d9d3fc767/adjuntos/349/imagenes/100/158/0100158294/1260x0/smart/javkin-schmuck-concejopng.png",
-     "fuente": "Letra P",
-     "credito": "Letra P",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-schmuck-intendencia-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ClickerHappy / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué balance hizo",
-   "carrusel": [
-    {
-     "etiqueta": "Qué dijo",
-     "titular": "Balance de su paso por el Concejo",
-     "texto": "Rescató la prohibición de los **cuidacoches** y la regulación de las **apps de transporte**. Lamentó que no hubiera votos unánimes."
-    },
-    {
-     "etiqueta": "Seguridad",
-     "titular": "Los números que mostró",
-     "texto": "Afirmó que los homicidios pasaron de **252 en 2023 a 68**, una baja del **73%**, y lo atribuyó al trabajo conjunto de Municipio y Provincia."
     }
    ]
   },
