@@ -1,7 +1,584 @@
 {
- "actualizado": "2026-12-24T16:21:50-03:00",
- "tanda": "2026-12-24-1621",
+ "actualizado": "2026-12-24T17:20:45-03:00",
+ "tanda": "2026-12-24-1720",
  "items": [
+  {
+   "id": "2026-12-24-pirotecnia-francia-segui",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Vendía pirotecnia en Bella Vista y terminó en la comisaría",
+   "resumen": "La mujer, de 55 años, tenía la mercadería a la venta en Francia y bulevar Seguí. Una denuncia llevó a la policía al lugar este jueves al mediodía.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/una-mujer-fue-detenida-vender-pirotecnia-francia-y-segui-n10299461.html",
+   "fecha": "2026-12-24T16:59:00-03:00",
+   "tanda": "2026-12-24-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En tu barrio se escucha pirotecnia? Contanos desde dónde nos leés",
+    "datoLocal": "Vender pirotecnia en la calle está prohibido en Rosario. El operativo fue en barrio Bella Vista.",
+    "ideaNota": "Hablar con familias de personas con autismo y con dueños de mascotas sobre cómo pasan la noche"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/625e7112b48f4dd233f2ea302b5d6bd8/adjuntos/203/imagenes/103/612/0103612443/2026-12-24-pirotecnia.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1767009239901/sites/rosario3/img/2025/12/29/explosivos.jpg_726409100.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1767009262467/sites/rosario3/img/2025/12/29/explosivos2.jpg_674070907.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-pirotecnia-francia-segui-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Till_Frers_Photography / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá todo lo que le secuestraron",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "La denunciaron cerca de las 12",
+     "texto": "Dos móviles de la **Brigada de Explosivos** retiraron el material. A la vendedora la llevaron a la **comisaría 21ª** por una infracción al Código de Convivencia."
+    },
+    {
+     "etiqueta": "Lo secuestrado",
+     "titular": "De los fosforitos a un globo aerostático",
+     "texto": "Había **100 cajas de estallidos**, **20 de fosforitos**, bases y candelas de 25 tiros, cañitas voladoras, petardos y hasta un globo aerostático."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-kiosquera-acoso-rioja-1400",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Kiosquera denunció un ataque sexual: “Nadie se quiso meter”",
+   "resumen": "Ocurrió cerca de las 22 en Rioja al 1400, en pleno centro. La empleada estaba sola, pidió ayuda a los gritos y asegura que nadie intervino.",
+   "fuente": "RosarioPlus",
+   "url": "https://www.rosarioplus.com/actualidad/seguridad/acoso-a-una-empleada-de-un-kiosco-en-rosario--se-masturbo-frente-a-ella-y-la-toco_a6b2d6f7a81a7620217218cc9",
+   "fecha": "2026-12-24T16:17:00-03:00",
+   "tanda": "2026-12-24-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué harías si escuchás a alguien pedir ayuda desde un local?",
+    "datoLocal": "Fue en Rioja casi Corrientes. La joven dice que el mismo hombre habría hecho algo similar en otros comercios de la zona.",
+    "ideaNota": "Recorrer los kioscos nocturnos del centro y preguntar cómo se cuidan quienes atienden solas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798126754346/sites/rosario3/img/2026/12/24/acoso.jpg_815021171.jpg",
+     "fuente": "Rosario3",
+     "credito": "Cámara de seguridad del local / Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/joven-masturbacion-kiosco.jpeg",
+     "fuente": "Versión Rosario",
+     "credito": "Cámara de seguridad / Versión Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-kiosquera-acoso-rioja-1400-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: WebTechExperts / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué contó la empleada",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "Entró como un cliente más",
+     "texto": "El hombre pasó detrás del mostrador, cometió **actos obscenos** frente a la joven y le agarró el **brazo**. Ella le dio mercadería para que se fuera."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "Qué le habría dicho la policía",
+     "texto": "Según la víctima, los agentes le explicaron que **no podían hacer nada** porque se trataría de un **paciente psiquiátrico**. Es su versión de lo ocurrido."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-barco-ciudad-rosario-pruebas",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "El Barco Ciudad de Rosario, a días de probar sus motores",
+   "resumen": "La primera prueba sería en tierra, en la última semana del año. Después viene la inspección y, ya en 2027, el regreso al agua. Todavía no hay fecha.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/el-barco-ciudad-rosario-enciende-motores-2027-n10299444.html",
+   "fecha": "2026-12-24T15:49:00-03:00",
+   "tanda": "2026-12-24-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te subiste alguna vez al Ciudad de Rosario? Mandanos tu foto",
+    "datoLocal": "La Terminal Fluvial ya le guarda una dársena. La obra se hace en el astillero Fluvimar, en la zona del Mangrullo.",
+    "ideaNota": "Visitar el astillero y juntar recuerdos de rosarinos que viajaron en el barco"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6403dc8debb8ceba899eacfb42c85859/adjuntos/203/imagenes/103/532/0103532834/1200x675/smart/barcociudad22.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f601df48cdc451df5e3e66802896036a/adjuntos/203/imagenes/103/344/0103344004/642x0/smart/chapa-y-pintura-nuevo-el-barco-ciudad-rosario-es-sometido-una-reparacion-integral-y-profunda-el-astillero-fluvimar-promente-anclarlo-la-terminal-fluvial-noviembre.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariotimes.com/wp-content/uploads/2026/11/barco-ciudad-rosario-16112026in1.webp",
+     "fuente": "Rosario Times",
+     "credito": "Rosario Times",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c19519efd983ce5d26821dc0a6b5547d/adjuntos/203/imagenes/007/355/0007355927/642x0/smart/nave-insignia-como-anos-anteriores-la-caravana-sera-encabezada-el-barco-ciudad-rosario-foto-sebastian-suarez-meccia9.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-barco-ciudad-rosario-pruebas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AnnaD15n3y / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo avanza la restauración",
+   "carrusel": [
+    {
+     "etiqueta": "La obra",
+     "titular": "Motores, hélices y chapa a nuevo",
+     "texto": "Lleva más de **5 toneladas** de perfiles de acero y **310 m²** de chapa naval. Las dos hélices de bronce, de **45 kilos** cada una, son nuevas."
+    },
+    {
+     "etiqueta": "La demora",
+     "titular": "Por qué no llegó a tiempo",
+     "texto": "Faltaban planos para Prefectura, hubo que rehacer el **revestimiento** y las hélices viejas estaban **fisuradas**. Tiene lugar para **335 personas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-ponce-newells-berizzo",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Berizzo quiere la vuelta de Ezequiel Ponce a Newell’s",
+   "resumen": "El delantero de 29 años juega en Elche y, según RedBoing, ya habló con el DT. Por ahora es un interés: no hay anuncio del club.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/berizzo-busca-repatriar-a-un-delantero-de-la-casa-con-presente-en-europa/",
+   "fecha": "2026-12-24T16:56:00-03:00",
+   "tanda": "2026-12-24-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Leprosos: ¿les gusta la vuelta de Ponce?",
+    "datoLocal": "Sería el segundo refuerzo de Newell’s para 2027, después de Faravelli.",
+    "ideaNota": "Preguntar en el Parque a los hinchas qué puesto hay que reforzar primero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/ezequiel-ponce-newells-1024x742-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "Fotobaires / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/ponce-elche-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/newells-ezequiel-ponce-1024x749-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "Fotobaires / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/IMG_7356.JPG-1024x684-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-ponce-newells-berizzo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KEREM_TASER / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los números del delantero",
+   "carrusel": [
+    {
+     "etiqueta": "Su historia",
+     "titular": "Debutó en la Lepra con 16 años",
+     "texto": "Jugó **33 partidos** y metió **5 goles** antes de que lo comprara la **Roma** en 2015. Después pasó por Granada, Lille, AEK y Spartak de Moscú."
+    },
+    {
+     "etiqueta": "Su presente",
+     "titular": "Contrato en España hasta junio",
+     "texto": "Volvió a Elche en **agosto** y su vínculo vence en **junio de 2027**. En 2026 sumó **5 goles en 28 partidos** entre Houston Dynamo y Elche."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-goleador-2026-martin-pino",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "El goleador argentino del año no jugó en Primera: es Martín Pino",
+   "resumen": "El delantero de Godoy Cruz terminó arriba de todos los de la Liga Profesional. Fue pieza clave del ascenso del equipo mendocino.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/goles-son-amores-que-jugadores-estan-el-top-3-los-que-mas-anotaron-el-futbol-argentino-2026-n10299464.html",
+   "fecha": "2026-12-24T17:02:00-03:00",
+   "tanda": "2026-12-24-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo querrías en Central o en Newell’s?",
+    "datoLocal": "Pino estará en Primera en 2027 con Godoy Cruz. Entre los máximos goleadores no aparece ningún jugador de Central ni de Newell’s.",
+    "ideaNota": "Armar el ranking de goleadores de los clubes rosarinos en 2026"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/23/trim/720/410/martin-pino-2379914.png",
+     "fuente": "442",
+     "credito": "@GodoyCruz / 442",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/63ae5d109e901bd00dd906fffa9b8bd8/adjuntos/203/imagenes/103/612/0103612470/1200x675/smart/image-7.jpg",
+     "fuente": "La Capital",
+     "credito": "Diario Uno / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariouno.com.ar/p/f7fe6e2621993f1466ede202936c2249/adjuntos/298/imagenes/009/726/0009726114/1200x0/smart/tarragona.jpg",
+     "fuente": "Diario Uno",
+     "credito": "Diario Uno",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/12/03/900/0/ignacio-lago-2371853.jpg",
+     "fuente": "442",
+     "credito": "442",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-goleador-2026-martin-pino-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes completan el podio",
+   "carrusel": [
+    {
+     "etiqueta": "El número uno",
+     "titular": "21 gritos en 33 partidos",
+     "texto": "Es la cifra que dan La Capital y Diario Uno, contando la **final del ascenso**. Otros rankings le asignan **20**. Sumó además **9 asistencias**."
+    },
+    {
+     "etiqueta": "El podio",
+     "titular": "Tarragona y Silba, con 19",
+     "texto": "**Cristian Tarragona** (Unión) los hizo en 35 partidos y **Luis Silba** (Deportivo Madryn), en 40. Cuarto quedó **Ignacio Lago**, de Colón, con 17."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-chaco-directivos-escuela-bullying",
+   "cat": "noticias",
+   "volanta": "JUSTICIA",
+   "titulo": "Bullying en Chaco: imputan a cinco autoridades de una escuela",
+   "resumen": "La causa investiga la muerte de Denisse Agüero, una alumna cuya familia había denunciado acoso escolar. Les atribuyen presunto incumplimiento de sus deberes.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/actualidad/chaco-imputan-cinco-directivos-el-caso-bullying-y-suicidio-denisse-aguero-n681255",
+   "fecha": "2026-12-24T14:20:00-03:00",
+   "tanda": "2026-12-24-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo actúa la escuela de tus hijos ante el acoso?",
+    "datoLocal": "El caso reabre una pregunta para cualquier familia: qué tiene que hacer una escuela cuando recibe una denuncia de acoso.",
+    "ideaNota": "Consultar a especialistas de Rosario cómo detectar el bullying y dónde pedir ayuda"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/aula-vacia-escuela-primaria-archivo-1-1.jpg",
+     "fuente": "El Argentino",
+     "credito": "El Argentino",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-chaco-directivos-escuela-bullying-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stux / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué investiga la fiscalía",
+   "carrusel": [
+    {
+     "etiqueta": "La imputación",
+     "titular": "Del supervisor a una preceptora",
+     "texto": "La medida alcanza también a la **directora**, la **vicedirectora** y la **jefa de preceptores** de la Escuela 31. Solo la directora aceptó **declarar**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "También hay dos menores imputados",
+     "texto": "La familia había hecho **denuncias reiteradas**. La investigación está en la **Fiscalía N° 2** y todavía no hay condenas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-eaaf-restos-villa-gesell",
+   "cat": "noticias",
+   "volanta": "MEMORIA",
+   "titulo": "Vuelos de la muerte: recuperan restos óseos en Villa Gesell",
+   "resumen": "El Equipo Argentino de Antropología Forense abrió dos tumbas sin nombre en el cementerio municipal. Falta el análisis genético para saber de quiénes son.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/vuelos-de-la-muerte-el-eaaf-encontro-restos-oseos-de-cuerpos-inhumados-sin-identidad-en-el-cementerio-de-villa-gesell/",
+   "fecha": "2026-12-24T09:30:00-03:00",
+   "tanda": "2026-12-24-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Por qué creés que es importante seguir buscando?",
+    "datoLocal": "Los restos aún no tienen identidad: los estudios antropológicos y genéticos se harán en el laboratorio del EAAF.",
+    "ideaNota": "Entrevistar a organismos de derechos humanos de Rosario sobre las búsquedas que siguen abiertas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/BDIKOLXHLRHABGAOAG67NOLH6Q.jpg?auth=244cbf68650ae588458f916568500269227afe6bbc92db8e63e8ed429e0e8990&smart=true&width=350&height=197&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/F7ALRTTVIZCVFGVJOPLUQTA76Y.jpg?auth=0a0f01b4f3f15df9260fb6a41ebd9a55c8d9453403d994c8e6c3c572845508b6&smart=true&width=350&height=197&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/887ab6cc-870b-4542-8424-ecdf1de65899.jpg?width=1200&height=675",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-eaaf-restos-villa-gesell-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Galapagus45 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo sigue la investigación",
+   "carrusel": [
+    {
+     "etiqueta": "El hallazgo",
+     "titular": "Dos sepulturas sin identificar",
+     "texto": "El equipo revisó los **libros del cementerio** y papeles del juzgado hasta marcar **dos tumbas**. Las abrió por orden de la **Justicia federal**."
+    },
+    {
+     "etiqueta": "El antecedente",
+     "titular": "En 2010 identificaron a una víctima",
+     "texto": "Era **Santiago Villanueva**, desaparecido desde **junio de 1978**. Estaba enterrado sin nombre en la sepultura **número 10** de ese cementerio."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-robo-camioneta-menores-lanus",
+   "cat": "noticias",
+   "volanta": "INSEGURIDAD",
+   "titulo": "Cinco menores armados le robaron la camioneta en Lanús",
+   "resumen": "Una cámara grabó cómo rodearon a la conductora, de 46 años, y se fueron con el vehículo. Después apareció, pero a ellos no los identificaron.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/robo-pirana-lanus-el-momento-el-que-5-menores-edad-interceptaron-una-mujer-y-escaparon-su-camioneta-n257994",
+   "fecha": "2026-12-24T11:48:00-03:00",
+   "tanda": "2026-12-24-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué recaudos tomás al entrar o salir con el auto?",
+    "datoLocal": "Desde septiembre rige el nuevo Régimen Penal Juvenil, que fija un máximo de 15 años de pena para adolescentes en todo el país.",
+    "ideaNota": "Consultar a un abogado penalista cómo se aplica el nuevo régimen juvenil en Santa Fe"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://cdn.jwplayer.com/v2/media/vQIsyHdM/poster.jpg?width=1280",
+     "fuente": "El Litoral",
+     "credito": "Cámara de seguridad / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elconurbano.com.ar/wp-content/uploads/2026/12/LADRONES.png",
+     "fuente": "El Conurbano",
+     "credito": "Cámara de seguridad / El Conurbano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-robo-camioneta-menores-lanus-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: TheDigitalWay / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fue el robo",
+   "carrusel": [
+    {
+     "etiqueta": "El robo",
+     "titular": "La rodearon entre cinco",
+     "texto": "Tendrían **entre 10 y 16 años**, según C5N; otros medios hablan de edades más bajas. **Dos llevaban armas** y la amenazaron para sacarle el vehículo."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Interviene la Justicia juvenil",
+     "texto": "Ocurrió el **miércoles** en la calle **Montevideo**. Investiga la fiscal **Natalia Milione**, de Avellaneda-Lanús, con las imágenes de la zona."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-cayetana-alvarez-toledo-congreso",
+   "cat": "noticias",
+   "volanta": "MUNDO",
+   "titulo": "Una hispano-argentina preside el Congreso de España",
+   "resumen": "Cayetana Álvarez de Toledo, hija de madre argentina, fue elegida con 186 votos. Pasó la adolescencia en Buenos Aires.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/politica/cayetana-alvarez-de-toledo-la-hispano-argentina-que-presidira-el-congreso-espanol-aBKlx4I2VXwV",
+   "fecha": "2026-12-24T01:35:00-03:00",
+   "tanda": "2026-12-24-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Sabías que tenía nacionalidad argentina?",
+    "datoLocal": "Tiene nacionalidad española, argentina y francesa. El cargo es la tercera autoridad del Estado español.",
+    "ideaNota": "Hablar con rosarinos que viven en España sobre cómo siguen el cambio político"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/alvarez-de-toledo-defendio-el-uso-del-espanol-ZQ5WUC6RMJCKHPXGKPP4WAHQUE.JPG?auth=438eb98d96311d97954b682f4408748e712b83cd1194de247886c49248671759&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Oscar del Pozo / AFP",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/08e72b7cb297-afp20261223e3ap8h9v1highresspainpoliticsparliament.jpg",
+     "fuente": "Perfil",
+     "credito": "AFP",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/la-diputada-del-partido-popular-cayetana-alvarez-J6VFNOLFGZDXJGSHDB5JQDQJZY.JPG?auth=feaf88f1421f18e076b50387a2e192b2cf14070a239c1de47d4036192e763472&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Oscar del Pozo / AFP",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-cayetana-alvarez-toledo-congreso-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: c1n3ma / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé su recorrido político",
+   "carrusel": [
+    {
+     "etiqueta": "La votación",
+     "titular": "Ganó con apoyo de Vox",
+     "texto": "La diputada del **Partido Popular** sumó **186 votos**. La socialista **Francina Armengol**, que ocupaba el cargo, obtuvo **157**."
+    },
+    {
+     "etiqueta": "Quién es",
+     "titular": "De Buenos Aires a Madrid",
+     "texto": "Tiene **52 años**, es doctora en Historia por **Oxford** y trabajó como periodista. Entró en política en **2006** y fue portavoz del PP hasta 2020."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-clima-brindis-tormenta-madrugada",
    "cat": "alerta",
@@ -800,55 +1377,6 @@
    ]
   },
   {
-   "id": "2026-12-24-pileta-quinto-piso-palermo",
-   "cat": "noticias",
-   "volanta": "INSÓLITO",
-   "titulo": "Le cayó una pileta desde un edificio: está fuera de peligro",
-   "resumen": "Fue en Palermo, en Buenos Aires. La bajaban con sogas desde un quinto piso y golpeó a un sereno de 56 años que trabaja en la obra de al lado.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/seguridad/insolito-cayo-una-pileta-de-fibra-de-vidrio-de-un-edificio-de-palermo-y-un-peaton-termino-en-el-nid24122026/",
-   "fecha": "2026-12-24T13:49:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te cayó algo alguna vez desde un balcón?",
-    "datoLocal": "No fue en Rosario, pero sirve de aviso: es época de instalar y cambiar piletas en balcones y terrazas.",
-    "ideaNota": "Consultar en Rosario qué permisos hacen falta para poner una pileta en un balcón o terraza"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-pileta-que-cayo-de-un-edificio-de-la-calle-JDPCKOOZYJFCVNRDB2OAC3GFDI.jpg?auth=c38e4c5745712429fa2326bc3dbf5bab739226347d06171b71936423c4d0346c&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Policía de la Ciudad / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-pileta-quinto-piso-palermo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 652234 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo se soltó",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Las sogas cedieron en el tercer piso",
-     "texto": "Estaban cambiando la pileta de **fibra de vidrio** de un departamento de **Costa Rica al 6000**. Según la policía, a mitad de camino **se soltó** y terminó en la vereda."
-    },
-    {
-     "etiqueta": "Las consecuencias",
-     "titular": "Un herido y dos imputados",
-     "texto": "La víctima sufrió un **golpe en la cabeza** y un corte en la ceja. El fiscal imputó al **dueño** y a un **plomero** por no tomar medidas de seguridad."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-pelea-colectivero-pasajero-moreno",
    "cat": "viral",
    "volanta": "VIRAL",
@@ -967,267 +1495,6 @@
      "etiqueta": "El mensaje",
      "titular": "El agradecimiento de la familia",
      "texto": "“Detrás de cada logro hay un equipo”, escribieron los **Rosatti** en el comunicado con el que contaron el regalo. La historia tuvo **repercusión nacional**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-billete-20000-impreso-neuquen",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Sacó plata del cajero y un billete de $20.000 vino con un ticket",
-   "resumen": "Le pasó a una mujer en Neuquén: el billete tenía impresos datos de una estación de servicio. Lo subió a Facebook y se hizo viral.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/saco-dinero-un-cajero-recibio-un-insolito-billete-20000-y-es-furor-redes-n258010",
-   "fecha": "2026-12-24T14:07:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te dio el cajero un billete roto o raro? Mandanos la foto",
-    "datoLocal": "La regla vale también en Rosario: un billete dañado sirve si conserva al menos el 60% de su superficie y los bancos deben recibirlo.",
-    "ideaNota": "Probar en bancos del centro qué responden cuando alguien lleva un billete dañado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/5QNNLFJHG5FNNH6PBMA3FLV4YU.jpeg?auth=2822330bb4112c2cab448b93e24cc7a18b49a5ac7ee3559c74ee26fbc8be1587&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Facebook de Susi Ojeda / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-billete-20000-impreso-neuquen-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Hans / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué hacer si te pasa",
-   "carrusel": [
-    {
-     "etiqueta": "El hallazgo",
-     "titular": "Estaba entre $600.000 del cajero",
-     "texto": "**Susi Ojeda** había retirado el dinero en el **Banco Provincia del Neuquén**. La que notó la impresión fue su hija, que le mandó una **foto**."
-    },
-    {
-     "etiqueta": "¿Sirve?",
-     "titular": "Lo usaron para comprar galletitas",
-     "texto": "Su **nieta** pagó con ese billete y se lo aceptaron. Para el Banco Central, uno dañado vale si conserva el **60%**, y los bancos deben recibirlo **aunque no seas cliente**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-villarruel-mensaje-navidad",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "Villarruel saludó por Navidad y habló de un futuro “incierto”",
-   "resumen": "La vicepresidenta grabó un video en su despacho del Senado. Pidió unión y paz, en medio de su pelea con el Gobierno.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/futuro-incierto-el-sugestivo-mensaje-victoria-villarruel-navidad-n258008",
-   "fecha": "2026-12-24T13:31:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le pedís a la política para 2027?",
-    "datoLocal": "El mensaje es nacional y no menciona a Rosario. Se conoció un día después de que Milei la cuestionara en la entrevista con Rosemblat.",
-    "ideaNota": "Juntar los saludos navideños de los referentes santafesinos y comparar qué dice cada uno"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/b484f837256a49d326977c6213066fcf/adjuntos/326/imagenes/000/418/0000418334/1200x675/smart/victoria-villarruel.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-villarruel-mensaje-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: matches21 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué dijo en el video",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "La fe, en el centro del saludo",
-     "texto": "“Cuando el futuro se vuelve incierto lo que nos sostiene es la fe”, dijo. También pidió que **Dios acompañe** al país en **2027**."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Un vínculo roto con la Rosada",
-     "texto": "Termina firmando un papel que habla de **unión y paz**. La relación con el Gobierno está quebrada: el miércoles, **Milei dijo que lo traicionó**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-bolmaro-parte-medico-alta",
-   "cat": "deporte",
-   "volanta": "BÁSQUET",
-   "titulo": "Alivio por Bolmaro: los estudios no mostraron lesiones",
-   "resumen": "Pasó la noche en observación por una conmoción cerebral. Su club, el Olimpia Milano, informó que está bien.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/basquet/el-equipo-de-bolmaro-dio-detalles-sobre-su-salud-luego-de-que-sufriera-una-conmocion-cerebral_624666",
-   "fecha": "2026-12-24T14:04:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le dejás un mensaje de aliento a Bolmaro?",
-    "datoLocal": "Es cordobés y juega en la Selección. La nota no informa cuándo volverá a jugar.",
-    "ideaNota": "Preguntar a un médico deportivo de un club rosarino cómo se actúa ante un golpe en la cabeza"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/bd3576dfa4da45e93523074d6d2632af/adjuntos/326/imagenes/000/418/0000418252/1200x675/smart/image.png",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/bfd1fc7e8c88e082b302e3fcb333354a/adjuntos/326/imagenes/000/418/0000418246/790x0/smart/bolmaro-caida-basquet.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/EILYPLZNF5EYBKFAYDUY5FEL3U.webp?auth=2628100cdace87acc9fc95c80ad40fd6fe0a4282be91fed6f388422fe4bf0775&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Prensa Olimpia Milano",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    }
-   ],
-   "carruselBajada": "Enterate cómo sigue su recuperación",
-   "carrusel": [
-    {
-     "etiqueta": "El golpe",
-     "titular": "Cayó mal al buscar una volcada",
-     "texto": "Fue en el triunfo por **104 a 93** ante **Paris Basketball**, por la Euroliga. Los controles también descartaron una lesión en el **hombro**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Alta médica y reposo absoluto",
-     "texto": "C5N indicó que recibiría el alta este **jueves 24**. Tiene que hacer **reposo** y seguirá **bajo control** médico."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-tucuman-madryn-partido-mas-largo",
-   "cat": "deporte",
-   "volanta": "LIGA 2027",
-   "titulo": "Casi 2.000 km para ver un partido: el viaje más largo de la Liga",
-   "resumen": "Atlético Tucumán recibirá a Deportivo Madryn el 11 de abril. Será el cruce con mayor distancia entre rivales de la temporada.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/deportes/atletico-tucuman-y-deportivo-madryn-disputaran-el-partido-mas-largo-de-la-liga-profesional-2027_624668",
-   "fecha": "2026-12-24T13:05:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál fue el viaje más largo que hiciste por tu equipo?",
-    "datoLocal": "La nota no menciona a Newell’s ni a Central. Según ESPN, los dos rosarinos viajarán menos que Barracas, que sumará 6.123 km.",
-    "ideaNota": "Armar el mapa de viajes de Newell’s y Central en 2027 y calcular cuánto le cuesta al hincha"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c624c67d-46ee-4772-80d2-13d4d0037c89.jpg?width=1200&height=673",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-tucuman-madryn-partido-mas-largo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ecasasnovas / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuántos kilómetros son",
-   "carrusel": [
-    {
-     "etiqueta": "La distancia",
-     "titular": "1.950 kilómetros por ruta",
-     "texto": "En línea recta son **1.774,5 km**. Se juega en el **Monumental José Fierro**, por la **fecha 11** del Apertura."
-    },
-    {
-     "etiqueta": "Los viajeros",
-     "titular": "Madryn, el que más va a recorrer",
-     "texto": "ESPN calculó que los chubutenses harán **17.473 km** como visitantes en el año. Entre los grandes, **Racing** sumará **5.579** y **Boca, 5.253**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-microfono-tevez-penal-palermo",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "El micrófono de Tevez contó cómo se armó el penal para Palermo",
-   "resumen": "En su despedida, el Apache le pidió al árbitro que cobrara uno y a Bonucci que hiciera la falta. ESPN difundió los audios.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/deportes/el-microfono-de-tevez-revelo-que-les-pidio-a-baldassi-y-a-bonucci-para-que-pateara-palermo_624686",
-   "fecha": "2026-12-24T14:22:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A quién le darías un penal en tu despedida?",
-    "datoLocal": "El árbitro fue Héctor Baldassi. En el audio también aparece el rosarino Lionel Messi, durante el sorteo.",
-    "ideaNota": "Preguntar a hinchas de Newell’s y Central a qué ídolo le regalarían un último penal"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg/1280px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "ProtoplasmaKid / CC BY-SA 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/33747c20-6f29-4f76-9f01-2d2923f3c282.jpg?width=1200&height=900",
-     "fuente": "Cadena 3",
-     "credito": "Matibro / Wikimedia Commons / CC BY-SA 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-microfono-tevez-penal-palermo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: picselweb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo armó la jugada",
-   "carrusel": [
-    {
-     "etiqueta": "El plan",
-     "titular": "Bonucci la quitó limpia, pero fue penal",
-     "texto": "**Tevez** convenció a los dos antes de la jugada. El italiano sacó la pelota sin falta y **Baldassi** marcó igual el punto del penal."
-    },
-    {
-     "etiqueta": "El remate",
-     "titular": "Entró recién al tercer intento",
-     "texto": "**Buffon** le atajó dos a **Martín Palermo**, pero el árbitro hizo repetir. En el **tercero** llegó el gol. Fue el domingo 20 en **La Bombonera**."
     }
    ]
   },
@@ -1382,169 +1649,6 @@
      "etiqueta": "El video",
      "titular": "Lo compartió un comunicador del clima",
      "texto": "**Nacho López Amorín** publicó en X un video que le mandaron desde los departamentos **Ruca Liú** y habló de una nevada fuera de época."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-chile-nota-gendarmeria-hielos-sur",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Chile reclamó por una patrulla de Gendarmería en los Hielos",
-   "resumen": "Envió una nota diplomática por un recorrido del 11 al 14 de diciembre en Campo de Hielo Sur, en una zona con límites sin definir.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/america/america-latina/2026/12/24/chile-envio-una-nota-diplomatica-por-incursion-de-gendarmeria-argentina-a-campos-de-hielo-sur/",
-   "fecha": "2026-12-24T11:24:00-03:00",
-   "tanda": "2026-12-24-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sabías que hay un tramo del límite con Chile sin definir?",
-    "datoLocal": "El recorrido fue en el Circo de los Altares y lo hizo un grupo del Escuadrón 42 de Gendarmería, con base en El Calafate.",
-    "ideaNota": "Explicar con un geógrafo de la UNR, mapa en mano, qué parte del límite sigue pendiente"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/KFVIFNGKW5CKZHZP4SG4BCHTYU.jpg?auth=81e4b77bc8bdff21e5aff86641ad407b7239a151a4d07d230531b9b0780b0bad&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.biobiochile.cl/wp-content/uploads/2026/12/a-1-gob-argentina-por-denuncian-otra-incursion-de-gendarmes-argentinos-en-campo-de-hielo-sur-tras-comparecencia-de-canciller.png",
-     "fuente": "BioBioChile",
-     "credito": "Agencia UNO / Gobierno de Argentina / BBCL",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-chile-nota-gendarmeria-hielos-sur-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KnobbyB / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé qué zona está en discusión",
-   "carrusel": [
-    {
-     "etiqueta": "El reclamo",
-     "titular": "Dicen que nadie les avisó",
-     "texto": "Para Chile, el **acuerdo de 1998** y la práctica habitual obligan a informar antes estas actividades. Argentina había mostrado la patrulla en sus **redes**."
-    },
-    {
-     "etiqueta": "El fondo",
-     "titular": "Un límite con tramos pendientes",
-     "texto": "El acuerdo fijó parte de la frontera entre el **Fitz Roy** y el cerro **Daudet**, pero dejó sectores sin resolver. El Senado chileno tratará el tema el **4 de enero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-pauny-navidad-fabrica-tomada",
-   "cat": "noticias",
-   "volanta": "TRABAJO",
-   "titulo": "Pauny: Navidad en la fábrica tomada, a la espera de los sueldos",
-   "resumen": "Los operarios de la planta de tractores de Las Varillas, Córdoba, cobraron $263.000 cada uno a cuenta de los sueldos que les deben.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/politica-y-economia/tras-un-pago-parcial-los-trabajadores-de-pauny-pasaran-la-navidad-en-la-fabrica_624640",
-   "fecha": "2026-12-24T12:58:00-03:00",
-   "tanda": "2026-12-24-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A alguien de tu familia le toca trabajar esta noche?",
-    "datoLocal": "Pauny hace tractores en Las Varillas, en el este cordobés, para el mismo sector agropecuario que mueve a nuestra región.",
-    "ideaNota": "Consultar a fabricantes de maquinaria agrícola de Santa Fe cómo cierran el año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/d40d4ba1-99c6-4ca7-a054-a3f61f88eb31.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://viapais.com.ar/images/2026/11/03/8Id1YKuJ8O_1200x675.jpg",
-     "fuente": "Vía País",
-     "credito": "Pauny / Vía País",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-pauny-navidad-fabrica-tomada-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Alexas_Fotos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de dónde salió la plata",
-   "carrusel": [
-    {
-     "etiqueta": "El pago",
-     "titular": "Terminaron un tractor y se vendió",
-     "texto": "Con esa venta cobraron **417 empleados**. Habían completado **dos unidades**, que estuvieron listas el 11 de diciembre y pasaron los controles."
-    },
-    {
-     "etiqueta": "Las Fiestas",
-     "titular": "Se turnan para no dejar la planta",
-     "texto": "La ocupación es **pacífica** y habrá gente adentro en Nochebuena. Esperan que se **complete el pago** de los salarios atrasados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-cadete-atropellado-maipu-san-lorenzo",
-   "cat": "ahora",
-   "volanta": "CENTRO",
-   "titulo": "Chocaron a un cadete en Maipú y San Lorenzo: esperó tirado al SIES",
-   "resumen": "Compañeros y testigos se quejaron por la demora de la ambulancia, que habría sido de unos 40 minutos. No hay parte médico.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/operativo-por-una-persona-atropellada-en-el-centro-de-rosario-pid2575564",
-   "fecha": "2026-12-24T13:07:00-03:00",
-   "tanda": "2026-12-24-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te tocó esperar una ambulancia? Contanos cuánto tardó",
-    "datoLocal": "Fue en pleno centro y el operativo policial complicó el tránsito en la zona de Maipú y San Lorenzo.",
-    "ideaNota": "Hablar con los cadetes que trabajan en Nochebuena y consultar al SIES por los tiempos de respuesta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Captura-de-pantalla-2026-12-24-130656-6b2d435053d42.webp",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-cadete-atropellado-maipu-san-lorenzo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: imperioame / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dijeron los testigos",
-   "carrusel": [
-    {
-     "etiqueta": "El choque",
-     "titular": "Un auto y un repartidor en moto",
-     "texto": "El hombre tenía **casco puesto** y parecía **consciente**. Una mujer se quedó a su lado hasta que llegara la asistencia. Su estado de salud no fue informado."
-    },
-    {
-     "etiqueta": "El reclamo",
-     "titular": "Piden explicaciones por la espera",
-     "texto": "Quienes estaban ahí hablaron de unos **40 minutos** al rayo del sol. Es lo que se contó en la **transmisión en vivo**: no hay versión oficial del **SIES**."
     }
    ]
   },
