@@ -1,7 +1,438 @@
 {
- "actualizado": "2026-12-24T13:20:21-03:00",
- "tanda": "2026-12-24-1320",
+ "actualizado": "2026-12-24T14:20:34-03:00",
+ "tanda": "2026-12-24-1420",
  "items": [
+  {
+   "id": "2026-12-24-robo-minimarket-san-martin-san-lorenzo",
+   "cat": "ahora",
+   "volanta": "CENTRO",
+   "titulo": "Robo en un minimarket: lo detuvieron cuando esperaba el colectivo",
+   "resumen": "Pasó en San Martín y San Lorenzo. Un empleado contó que al sospechoso no lo dejaron subir y la policía lo demoró ahí mismo.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/detuvieron-a-un-hombre-tras-un-robo-en-un-minimarket-en-pleno-centro-pid2575566",
+   "fecha": "2026-12-24T13:18:00-03:00",
+   "tanda": "2026-12-24-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés un comercio en el centro? Contanos si te robaron este año",
+    "datoLocal": "Fue en la esquina de San Martín y San Lorenzo. Según testigos, el local ya había pasado por situaciones parecidas.",
+    "ideaNota": "Recorrer los comercios de la cuadra y preguntar cómo se cuidan en las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Captura-de-pantalla-2026-12-24-131740-6b2d45c5f2f86.webp",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-robo-minimarket-san-martin-san-lorenzo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: MemoryCatcher / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo lo encontraron",
+   "carrusel": [
+    {
+     "etiqueta": "El robo",
+     "titular": "Agarró cosas cerca de la puerta",
+     "texto": "Después se quedó en la zona **esperando el colectivo**. La policía lo demoró en **San Martín y San Lorenzo**, en pleno centro."
+    },
+    {
+     "etiqueta": "Lo que no cierra",
+     "titular": "¿Vino, plata o espumante?",
+     "texto": "Los testigos **no coinciden** sobre qué se llevó: uno habló de una **botella de vino y dinero**, otro de un espumante. Sus pertenencias quedaron incorporadas a la causa."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-refugio-animales-san-lorenzo-agua",
+   "cat": "noticias",
+   "volanta": "SAN LORENZO",
+   "titulo": "Un refugio de animales quedó bajo agua: lo desagotan con máquinas",
+   "resumen": "Cayeron hasta 110 milímetros en la noche. El municipio trabaja en el predio, cerca de la autopista, y espera sacar toda el agua en las próximas horas.",
+   "fuente": "SL24",
+   "url": "https://sl24.com.ar/la-municipalidad-trabaja-para-desagotar-el-predio-de-un-refugio-de-animales-afectado-por-las-intensas-lluvias/",
+   "fecha": "2026-12-24T12:16:00-03:00",
+   "tanda": "2026-12-24-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Adoptaste un animal de un refugio? Mandanos su foto",
+    "datoLocal": "El predio está en la zona de calle Hermes Binner, en San Lorenzo, y lo maneja una organización no gubernamental.",
+    "ideaNota": "Visitar el refugio, ver cómo están los animales y contar qué necesitan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://sl24.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-11.48.53.jpeg",
+     "fuente": "SL24",
+     "credito": "SL24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-refugio-animales-san-lorenzo-agua-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Dan-Reyes / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo están sacando el agua",
+   "carrusel": [
+    {
+     "etiqueta": "La lluvia",
+     "titular": "Hasta 110 milímetros en una noche",
+     "texto": "El agua se acumuló en el predio de una ONG que aloja animales, en la zona de **Hermes Binner**, cerca de la autopista. La nota habla de **110 milímetros**."
+    },
+    {
+     "etiqueta": "El trabajo",
+     "titular": "Máquinas para que corra a las cunetas",
+     "texto": "Personal municipal busca **mejorar el escurrimiento**. Calculan que el lugar quedará seco en las **próximas horas**. No se informó cuántos animales viven ahí."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-nevada-copahue-nochebuena",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Navidad blanca en Argentina: nevó en Copahue en pleno verano",
+   "resumen": "La nieve tapó calles, autos y alrededores de las casas en la villa termal neuquina. Las imágenes ya circulan en redes.",
+   "fuente": "LM Neuquén",
+   "url": "https://www.lmneuquen.com/neuquen/blanca-navidad-neuquen-una-nevada-sorprendio-copahue-la-vispera-nochebuena-n1266161",
+   "fecha": "2026-12-24T12:19:00-03:00",
+   "tanda": "2026-12-24-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Navidad con nieve o con pileta? Te leemos",
+    "datoLocal": "Mientras Rosario viene de días de calor y tormentas, en la cordillera neuquina esperan la Nochebuena con nieve.",
+    "ideaNota": "Preguntar en la peatonal quién cambiaría el calor rosarino por una Navidad con nieve"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lmneuquen.com/p/f78cb96fc091586b61b96d2fd9c24c79/adjuntos/195/imagenes/008/470/0008470648/1200x675/smart/copahue-nevado-diciembre-2026.png",
+     "fuente": "LM Neuquén",
+     "credito": "LM Neuquén",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-nevada-copahue-nochebuena-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Peaktural_photo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://x.com/MeteoNacho/status/2136079769217237450",
+    "plataforma": "X",
+    "autor": "@MeteoNacho",
+    "credito": "Video: Ruca Liú (Copahue), vía @MeteoNacho en X",
+    "nota": "Insertado en la nota de LM Neuquén. Lo grabaron desde Ruca Liú y se lo enviaron a quien lo publicó"
+   },
+   "carruselBajada": "Mirá cómo amaneció la villa termal",
+   "carrusel": [
+    {
+     "etiqueta": "La postal",
+     "titular": "Copos de verano en la cordillera",
+     "texto": "Nevó fuerte en la noche del **miércoles 23**. Copahue queda en el **norte de Neuquén**, cerca del límite con Chile, y es conocida por sus termas."
+    },
+    {
+     "etiqueta": "El video",
+     "titular": "Lo compartió un comunicador del clima",
+     "texto": "**Nacho López Amorín** publicó en X un video que le mandaron desde los departamentos **Ruca Liú** y habló de una nevada fuera de época."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-hamas-responde-milei-israel",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "Hamas le respondió a Milei por sus dichos sobre Israel",
+   "resumen": "Un vocero del grupo lo acusó de “decadencia moral”. Es la reacción a lo que el Presidente dijo en la entrevista con Pedro Rosemblat.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/america/mundo/2026/12/24/hamas-acuso-a-milei-de-decadencia-moral-luego-de-que-el-presidente-argentino-dijera-que-todo-lo-que-hace-israel-es-legitima-defensa/",
+   "fecha": "2026-12-24T13:29:00-03:00",
+   "tanda": "2026-12-24-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste la entrevista completa? ¿Qué tema te pareció el más importante?",
+    "datoLocal": "No hay un impacto local directo: es otra repercusión de la entrevista de la que habló todo el país.",
+    "ideaNota": "Hablar con un especialista en política internacional de la UNR sobre la postura argentina"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Elekes Andor / CC BY 4.0",
+     "licencia": "libre",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ZXGJRMBN65FPJLJ7UGQWZTO4YU.JPG?auth=d11c6c520c184c72d2e42bf5a0ed011a46e111e5fc39f21405168c580f557ce3&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Yara Nardi / Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-hamas-responde-milei-israel-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jorono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dijo cada uno",
+   "carrusel": [
+    {
+     "etiqueta": "Qué dijo Milei",
+     "titular": "Defendió todo lo que hace Israel",
+     "texto": "En **Gelatina** sostuvo que esas acciones son legítima defensa. También vinculó a los palestinos con los atentados a la **Embajada de Israel** y la **AMIA**."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "Habló el vocero Hazem Qasem",
+     "texto": "El portavoz de **Hamas** calificó las palabras del Presidente como **retórica racista**. La información fue difundida por la agencia **EFE**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-chile-nota-gendarmeria-hielos-sur",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Chile reclamó por una patrulla de Gendarmería en los Hielos",
+   "resumen": "Envió una nota diplomática por un recorrido del 11 al 14 de diciembre en Campo de Hielo Sur, en una zona con límites sin definir.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/24/chile-envio-una-nota-diplomatica-por-incursion-de-gendarmeria-argentina-a-campos-de-hielo-sur/",
+   "fecha": "2026-12-24T11:24:00-03:00",
+   "tanda": "2026-12-24-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Sabías que hay un tramo del límite con Chile sin definir?",
+    "datoLocal": "El recorrido fue en el Circo de los Altares y lo hizo un grupo del Escuadrón 42 de Gendarmería, con base en El Calafate.",
+    "ideaNota": "Explicar con un geógrafo de la UNR, mapa en mano, qué parte del límite sigue pendiente"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/KFVIFNGKW5CKZHZP4SG4BCHTYU.jpg?auth=81e4b77bc8bdff21e5aff86641ad407b7239a151a4d07d230531b9b0780b0bad&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.biobiochile.cl/wp-content/uploads/2026/12/a-1-gob-argentina-por-denuncian-otra-incursion-de-gendarmes-argentinos-en-campo-de-hielo-sur-tras-comparecencia-de-canciller.png",
+     "fuente": "BioBioChile",
+     "credito": "Agencia UNO / Gobierno de Argentina / BBCL",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-chile-nota-gendarmeria-hielos-sur-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KnobbyB / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Conocé qué zona está en discusión",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Dicen que nadie les avisó",
+     "texto": "Para Chile, el **acuerdo de 1998** y la práctica habitual obligan a informar antes estas actividades. Argentina había mostrado la patrulla en sus **redes**."
+    },
+    {
+     "etiqueta": "El fondo",
+     "titular": "Un límite con tramos pendientes",
+     "texto": "El acuerdo fijó parte de la frontera entre el **Fitz Roy** y el cerro **Daudet**, pero dejó sectores sin resolver. El Senado chileno tratará el tema el **4 de enero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-pauny-navidad-fabrica-tomada",
+   "cat": "noticias",
+   "volanta": "TRABAJO",
+   "titulo": "Pauny: Navidad en la fábrica tomada, a la espera de los sueldos",
+   "resumen": "Los operarios de la planta de tractores de Las Varillas, Córdoba, cobraron $263.000 cada uno a cuenta de los sueldos que les deben.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/politica-y-economia/tras-un-pago-parcial-los-trabajadores-de-pauny-pasaran-la-navidad-en-la-fabrica_624640",
+   "fecha": "2026-12-24T12:58:00-03:00",
+   "tanda": "2026-12-24-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A alguien de tu familia le toca trabajar esta noche?",
+    "datoLocal": "Pauny hace tractores en Las Varillas, en el este cordobés, para el mismo sector agropecuario que mueve a nuestra región.",
+    "ideaNota": "Consultar a fabricantes de maquinaria agrícola de Santa Fe cómo cierran el año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/d40d4ba1-99c6-4ca7-a054-a3f61f88eb31.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/11/03/8Id1YKuJ8O_1200x675.jpg",
+     "fuente": "Vía País",
+     "credito": "Pauny / Vía País",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-pauny-navidad-fabrica-tomada-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Alexas_Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de dónde salió la plata",
+   "carrusel": [
+    {
+     "etiqueta": "El pago",
+     "titular": "Terminaron un tractor y se vendió",
+     "texto": "Con esa venta cobraron **417 empleados**. Habían completado **dos unidades**, que estuvieron listas el 11 de diciembre y pasaron los controles."
+    },
+    {
+     "etiqueta": "Las Fiestas",
+     "titular": "Se turnan para no dejar la planta",
+     "texto": "La ocupación es **pacífica** y habrá gente adentro en Nochebuena. Esperan que se **complete el pago** de los salarios atrasados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-choque-lanteri-dos-jovenes",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Dos jóvenes murieron en un choque en el norte de la provincia",
+   "resumen": "Iban en moto y chocaron con un auto en la ruta provincial 97 S, en Lanteri. El conductor, de 21 años, quedó arrestado.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/sucesos/lanteri-rutaprovincial97s-pablotomasgoy-kevinamarilla-santafe-juancarloskoguc-dilanjuanlencina-choquefatal_0_9gGTTUflC3.html",
+   "fecha": "2026-12-24T07:12:00-03:00",
+   "tanda": "2026-12-24-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué le dirías a quien sale a la ruta esta noche?",
+    "datoLocal": "Pasó el miércoles a la noche en el norte santafesino. Hoy muchas familias de la región viajan para juntarse.",
+    "ideaNota": "Acompañar un control de alcoholemia en los accesos a Rosario durante la Nochebuena"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/11/14/pxBHThNTD_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-choque-lanteri-dos-jovenes-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Security / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué investiga la fiscalía",
+   "carrusel": [
+    {
+     "etiqueta": "Las víctimas",
+     "titular": "Tenían 20 y 21 años",
+     "texto": "Eran de la zona rural de **Guadalupe Norte** y se movían en una moto de 110. El aviso a la policía llegó a las **21.20** del miércoles."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Esperan el resultado de alcoholemia",
+     "texto": "El fiscal **Juan Carlos Koguc** ordenó el arresto del conductor del Volkswagen, oriundo de **Las Garzas**. Todavía no se informó cómo fue el choque."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-wanda-nara-masterchef-carton",
+   "cat": "noticias-am",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "Wanda se fue de MasterChef y dejó una Wanda de cartón",
+   "resumen": "La conductora se retiró del estudio tras un ida y vuelta con el jurado. En su lugar quedó una figura suya de tamaño real.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/24/wanda-nara-abandono-el-estudio-de-masterchef-tras-un-cruce-con-el-jurado-y-dejo-un-reemplazo-en-su-lugar-no-me-valoran/",
+   "fecha": "2026-12-24T00:44:00-03:00",
+   "tanda": "2026-12-24-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Enojo real o paso de comedia? ¿Vos qué creés?",
+    "datoLocal": "Fue en la gala del miércoles 23 de MasterChef Celebrity, que se ve por Telefe.",
+    "ideaNota": "Salir a la peatonal con una figura de cartón y preguntar quién debería conducir el programa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/XQ5AEEGF5ZE2FAZZMLVXNHB63M.png?auth=7702a077d806545009e8e9351407460239796c9521f2a6298af40e51bae69e3a&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Captura Telefe / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/EHTS5KM3K5CUBBVY6HB3JFK5HE.png?auth=e58e692982e3ee38902ca981db51b4dfb99c34c59895c5a054908ed4c899a128&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Captura Telefe / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-wanda-nara-masterchef-carton-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí cómo reaccionó el jurado",
+   "carrusel": [
+    {
+     "etiqueta": "El cruce",
+     "titular": "Todo empezó con un casting",
+     "texto": "Wanda habló de **buscar reemplazante** y Damián Betular le siguió la broma. Ella dijo que se sentía **irrelevante** y se despidió de los participantes."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "“Nunca dijimos eso”",
+     "texto": "Así contestó **Germán Martitegui**. Betular le pidió que se quedara. La nota **no aclara** si la salida fue en serio o parte del show."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-cadete-atropellado-maipu-san-lorenzo",
    "cat": "ahora",
@@ -333,63 +764,6 @@
      "etiqueta": "Lo que se sabe",
      "titular": "Falta confirmar el fenómeno",
      "texto": "Vecinos lo describieron como **la cola de un tornado**. No vimos una **confirmación oficial** de que lo haya sido. Bomberos, policía y municipio trabajan en la zona."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-china-suarez-cautelar-martin-cirio",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "China Suárez: Martín Cirio no podrá hablar más de sus hijos",
-   "resumen": "La actriz consiguió una cautelar, según contó Paula Varela en Intrusos. Alcanza también al bebé que espera.",
-   "fuente": "Ciudad Magazine",
-   "url": "https://www.ciudad.com.ar/espectaculos/2026/12/23/la-china-suarez-no-perdono-a-martin-cirio-y-tomo-una-drastica-decision-tras-su-polemico-video-sobre-el-embarazo/",
-   "fecha": "2026-12-23T17:26:00-03:00",
-   "tanda": "2026-12-24-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Los hijos de famosos tienen que quedar afuera de los streamings?",
-    "datoLocal": "La medida protege a los menores, pero no le impide al streamer seguir opinando sobre la actriz.",
-    "ideaNota": "Preguntar en la calle dónde está el límite entre opinar y exponer a los chicos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/cd3f1fb9-33be-472d-8798-1e0edd315167.jpg?width=1200&height=675",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/314ea5fe0f2341c8995f1d8f60632e06/adjuntos/296/imagenes/009/867/0009867889/1200x675/smart/china-suarez-y-cirio-2.png",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-china-suarez-cautelar-martin-cirio-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: StockSnap / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué le prohibieron",
-   "carrusel": [
-    {
-     "etiqueta": "La medida",
-     "titular": "Ni nombrarlos ni mostrarlos",
-     "texto": "Cirio no puede difundir **imágenes, datos ni referencias** de los chicos, tampoco de manera indirecta. Si no cumple, se expone a una **sanción económica**."
-    },
-    {
-     "etiqueta": "El origen",
-     "titular": "Un video sobre el embarazo",
-     "texto": "El conflicto creció por comentarios del streamer sobre el **anuncio del embarazo** de la actriz con **Mauro Icardi**. La restricción **no abarca** lo que diga sobre ella."
     }
    ]
   },
@@ -1400,63 +1774,6 @@
    ]
   },
   {
-   "id": "2026-12-24-casa-prefabricada-condena-18-millones",
-   "cat": "noticias",
-   "volanta": "JUSTICIA",
-   "titulo": "Compró una casa prefabricada y no pudo vivir: cobrará $18 millones",
-   "resumen": "Pasó en Pueblo Irigoyen, en la provincia. La empresa Viviendas Don Palacios fue condenada a pagar esa suma más intereses.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/sociedad/una-empresa-debe-pagar--18-millones-por-una-casa-prefabricada-defectuosa_a6b2cfea4e3dc44542e2928d3",
-   "fecha": "2026-12-24T08:22:00-03:00",
-   "tanda": "2026-12-24-1122",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Compraste una casa prefabricada? Contanos cómo te fue",
-    "datoLocal": "El caso es del interior santafesino y sirve de antecedente para quien contrate una vivienda de este tipo en la región.",
-    "ideaNota": "Consultar a un abogado y a Defensa del Consumidor qué revisar antes de firmar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b2cfea4e3dc44542e2928d3/facebook?v=870433e4684d6b23ffde5ba6fc6ee65f&s=f88bdd90cc0af4b89ac238b382fd44dc",
-     "fuente": "Rosario Plus",
-     "credito": "Rosario Plus",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/justicia-tribunales-rosario-PAMI.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-casa-prefabricada-condena-18-millones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Ralphs_Fotos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué falló en la obra",
-   "carrusel": [
-    {
-     "etiqueta": "El caso",
-     "titular": "Humedad y fallas desde el inicio",
-     "texto": "El hombre firmó en **abril de 2022** por una vivienda de **60 m²** para su familia. La instalaron a comienzos de **2023** y tuvo filtraciones y problemas de estructura."
-    },
-    {
-     "etiqueta": "El fallo",
-     "titular": "La base estaba mal hecha",
-     "texto": "La jueza **Lucrecia Mantello** dio por probado que la **platea de hormigón** se ejecutó mal y dañó el resto. La Cámara no dio curso a la apelación del comprador."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-cines-rosario-cerrados-nochebuena",
    "cat": "noticias-am",
    "volanta": "CINES",
@@ -1506,71 +1823,6 @@
    ]
   },
   {
-   "id": "2026-12-24-milei-digamos-393-contador",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Contaron los “digamos” de Milei con Rosemblat: van 393",
-   "resumen": "El canal Gelatina juntó todas las veces en un video de poco más de tres minutos. Es una cuenta propia y avisan que pudo faltar alguna.",
-   "fuente": "Revista Noticias",
-   "url": "https://noticias.perfil.com/noticias/politica/el-contador-que-publico-gelatina-de-las-veces-que-milei-dijo-digamos.phtml",
-   "fecha": "2026-12-24T10:26:00-03:00",
-   "tanda": "2026-12-24-1122",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál es tu muletilla? Confesala en los comentarios",
-    "datoLocal": "El dato para la sobremesa: equivale a un “digamos” cada 21 segundos.",
-    "ideaNota": "Salir a la peatonal y contarles las muletillas a los rosarinos en un minuto de charla"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/12/24/trim/1280/720/javier-milei-2380390.jpg",
-     "fuente": "Revista Noticias",
-     "credito": "Revista Noticias",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/javier-milei-pedro-rosemblat-entrevista-casa-rosada-recuento-digamos.jpeg",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Elekes Andor / CC BY 4.0",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-milei-digamos-393-contador-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la muletilla",
-   "carrusel": [
-    {
-     "etiqueta": "La cuenta",
-     "titular": "Uno cada 21 segundos",
-     "texto": "La charla en Casa Rosada duró unas **dos horas y veinte**. Con **393** repeticiones, el promedio da una cada **21 segundos**."
-    },
-    {
-     "etiqueta": "En redes",
-     "titular": "No todos contaron lo mismo",
-     "texto": "En redes también circuló la cifra de **299**, sin un recuento verificado. La entrevista superó los **700 mil** espectadores simultáneos en YouTube."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-clan-monzon-lavado-preventiva",
    "cat": "noticias",
    "volanta": "SAN LORENZO",
@@ -1616,71 +1868,6 @@
      "etiqueta": "En la celda",
      "titular": "Celulares dentro de los colchones",
      "texto": "En requisas a las celdas de Monzón y Correa hallaron **teléfonos** y un **reloj inteligente**. La medida la dictó el juez **Rodrigues Da Crus** el miércoles."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-quinteros-vuelve-velez-2028",
-   "cat": "deporte",
-   "volanta": "VÉLEZ",
-   "titulo": "Quinteros vuelve a Vélez, donde fue campeón en 2024",
-   "resumen": "Firmó por dos temporadas, hasta diciembre de 2028. Toma el lugar que dejó Guillermo Barros Schelotto al irse a Racing.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/futbol/velez-vuelve-a-confiar-en-gustavo-quinteros-como-su-director-tecnico-hasta-2028_624552",
-   "fecha": "2026-12-24T09:05:00-03:00",
-   "tanda": "2026-12-24-1122",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Segundas partes son buenas para un técnico?",
-    "datoLocal": "Será uno de los DT rivales de Central y Newell’s en la Liga Profesional 2027.",
-    "ideaNota": "Repasar qué técnicos volvieron a Central y a Newell’s y cómo les fue"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/1032a128-c02e-4fe5-a401-80ab82c30e27.jpg?width=1200&height=931",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/gustavo-quinteros-regresa-a-velez-donde-se-SFQFZJ4WYZHVNDBDHFDPIZSCIU.JPG?auth=300b2f2a234d0fa85b102f09077527cdd2464a06f8ecaf6ad479b87d6200be25&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Manuel Cortina / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/gustavo-quinteros-con-el-trofeo-de-la-liga-GIEWEGCXNFFAZCV3TW5WPBYQGE.jpg?auth=19777d0704f2fba6a4464bad4017565eaadbf8c919db24386c2f9e9ea425ce94&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Manuel Cortina / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-quinteros-vuelve-velez-2028-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué ganó en su primer ciclo",
-   "carrusel": [
-    {
-     "etiqueta": "Primer ciclo",
-     "titular": "Un título y tres finales perdidas",
-     "texto": "Ganó la **Liga Profesional 2024**. Ese año perdió las definiciones de la **Copa de la Liga**, la **Copa Argentina** y el **Trofeo de Campeones**."
-    },
-    {
-     "etiqueta": "Después",
-     "titular": "Gremio, Independiente y la vuelta",
-     "texto": "Dirigió poco tiempo en **Brasil** y luego a **Independiente**, hasta abril de 2026, sin títulos. Ahora le toca armar el plantel para **2027**."
     }
    ]
   },
@@ -1746,120 +1933,6 @@
      "etiqueta": "El cruce",
      "titular": "Nadie se hace cargo de la falla",
      "texto": "Sáenz rechazó que se culpe a los **aires acondicionados** y anunció denuncias. **Transener** y **Transnoa** sostienen que el problema no nació en sus instalaciones."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-jubilados-minima-enero-2027",
-   "cat": "ahora",
-   "volanta": "JUBILADOS",
-   "titulo": "Jubilación mínima de enero: $530.694 con el bono incluido",
-   "resumen": "Los haberes de ANSES suben 1,52% y se mantiene el refuerzo de hasta $70.000. Los pagos arrancan el lunes 11 de enero.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/24/cuanto-cobraran-los-jubilados-de-la-minima-con-bono-incluido-en-enero-de-2027/",
-   "fecha": "2026-12-24T01:57:00-03:00",
-   "tanda": "2026-12-24-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Para cuánto alcanza la mínima en tu casa?",
-    "datoLocal": "El calendario va por terminación de DNI: del 11 de enero (0) al 22 (9), según publicó A24.",
-    "ideaNota": "Acompañar a un jubilado rosarino a hacer las compras del mes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/5GJBZRZ43JCJ5ISMR7KIMDXJII.jpg?auth=d71e558ee4b43d233e2f13ebfbc49fa72ccca30578e6f408743cb484583c2240&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/08799b808c39e328855c927377d8cfa3/adjuntos/296/imagenes/009/865/0009865310/1200x675/smart/jubilados_enero.jpeg",
-     "fuente": "A24",
-     "credito": "A24.com",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-jubilados-minima-enero-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 2078645 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los montos y las fechas",
-   "carrusel": [
-    {
-     "etiqueta": "Los montos",
-     "titular": "Cuánto queda en cada caso",
-     "texto": "Mínima: **$460.694** más bono. PUAM: **$438.555** con bono. Pensiones no contributivas por vejez o invalidez: **$392.486** con bono. AUH: **$165.553**, sin bono."
-    },
-    {
-     "etiqueta": "Las fechas",
-     "titular": "Cuándo se cobra según tu DNI",
-     "texto": "Terminados en 0 a 4: del **11 al 15 de enero**, un número por día. Terminados en 5 a 9: del **18 al 22 de enero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-angel-correa-local-central-funes",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Ángel Correa compró ropa de Central en Funes: ¿guiño canalla?",
-   "resumen": "El delantero de River pasó por un local oficial canalla durante sus vacaciones y se sacó una foto. No hay ninguna negociación confirmada.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/correa-visito-un-local-de-central-en-funes-y-reavivo-la-ilusion-canaya/",
-   "fecha": "2026-12-23T20:09:00-03:00",
-   "tanda": "2026-12-24-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo ves algún día con la camiseta de Central?",
-    "datoLocal": "Correa se crió en barrio Las Flores, en la zona sur, y tiene tatuado el escudo canalla.",
-    "ideaNota": "Ir al local de Funes y que cuenten cómo fue la visita"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/angel-correa-tienda-canalla-rosario-central-visita-1024x573-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "Pasión Canaya / RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/795ab2dca7c481e30225135fec21170c/adjuntos/203/imagenes/103/583/0103583188/642x0/smart/angel-correa-metio-cuatro-goles-la-semi-independiente.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/dc5ef0be240c2f249ffa8cdf40b0cee9/adjuntos/203/imagenes/103/583/0103583225/amigos11.jpg?2026-12-09-21-06-21",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Descubrí qué fue a buscar",
-   "carrusel": [
-    {
-     "etiqueta": "La visita",
-     "titular": "Regalos de Navidad en azul y amarillo",
-     "texto": "Se llevó **indumentaria del club** y regalos para las Fiestas. El comercio, **Pasión Canaya**, subió la foto a Instagram y le dejó un mensaje: lo esperan."
-    },
-    {
-     "etiqueta": "Lo concreto",
-     "titular": "Por ahora es solo una foto",
-     "texto": "Hoy juega en **River**, que le ganó por penales a Central la **final del Clausura**. Ni el club ni el jugador hablaron de un pase."
     }
    ]
   },
@@ -2063,55 +2136,6 @@
      "etiqueta": "Las subas",
      "titular": "El más barato aumentó 26%",
      "texto": "El intermedio subió **25%** y el premium, **21%**. La inflación estimada para el año es del **31,1%**. Bajaron **verduras** y algunos clásicos de la mesa dulce."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-brenda-perez-vivienda",
-   "cat": "noticias",
-   "volanta": "PÉREZ",
-   "titulo": "Es ciega, vive con su hija en una casa precaria y necesita ayuda",
-   "resumen": "Brenda tiene 34 años y vive en Pérez. Vecinos y una amiga juntan alimentos, ropa y artículos para el hogar, y buscan una vivienda digna para las dos.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/la-historia-de-brenda-y-su-hija-moviliza-una-campana-solidaria-para-conseguir-una-vivienda-digna-20261223-0069.html",
-   "fecha": "2026-12-23T20:30:00-03:00",
-   "tanda": "2026-12-24-0920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Podés dar una mano? Compartí para que llegue a más gente",
-    "datoLocal": "Es en la ciudad de Pérez. El teléfono para ayudar está publicado en la nota de Rosario3.",
-    "ideaNota": "Acompañar a los vecinos en la entrega de donaciones, si Brenda está de acuerdo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798069355438/sites/rosario3/img/2026/12/23/brenda_y_su_hija.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "El Tres / Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-brenda-perez-vivienda-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: niekverlaan / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué necesitan y cómo ayudar",
-   "carrusel": [
-    {
-     "etiqueta": "Su situación",
-     "titular": "Cuando llueve, entra agua",
-     "texto": "La casa tiene **filtraciones**, una instalación eléctrica **precaria** y le falta un baño adecuado. Lo que Brenda cobra **apenas cubre la comida**."
-    },
-    {
-     "etiqueta": "La campaña",
-     "titular": "Ya apareció una cocina",
-     "texto": "La ofreció una mujer durante la transmisión del caso. Lo más urgente es la **vivienda**, y también piden que **intervenga el municipio**."
     }
    ]
   },
@@ -2445,63 +2469,6 @@
      "etiqueta": "Emergencias",
      "titular": "También hay un helicóptero sanitario",
      "texto": "Ya cubre **Circunvalación** y la **autopista a Buenos Aires**. Ante una emergencia en esas trazas hay que llamar al **140**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-newells-real-madrid-leyendas",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Newell’s y Real Madrid, en un partido de leyendas en el Coloso",
-   "resumen": "Sería el sábado 16 de enero a las 19, a cien años del amistoso que la Lepra ganó 4 a 0. Lo organiza una productora y falta el anuncio oficial de los clubes.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/23/newells-y-real-madrid-disputaran-un-partido-de-leyendas-en-rosario-los-detalles/",
-   "fecha": "2026-12-23T17:45:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A qué ídolo leproso no podés dejar afuera de este partido?",
-    "datoLocal": "Se jugaría en el Parque Independencia. Las entradas todavía no están a la venta: los detalles se darían en los próximos días.",
-    "ideaNota": "Buscar en el Parque a hinchas que cuenten qué saben del 4 a 0 de 1927"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lmneuquen.com/p/136df9fb4c2a0ea25fcb512dffa59931/adjuntos/195/imagenes/008/470/0008470458/1200x675/smart/newells-madrid.png",
-     "fuente": "LM Neuquén",
-     "credito": "LM Neuquén",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lmneuquen.com/p/fa101611fb500b690e16c238c9547dcd/adjuntos/195/imagenes/008/470/0008470456/770x0/smart/nob-rm.jpg",
-     "fuente": "LM Neuquén",
-     "credito": "LM Neuquén",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-newells-real-madrid-leyendas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué figuras vendrían",
-   "carrusel": [
-    {
-     "etiqueta": "Los nombres",
-     "titular": "De Maxi Rodríguez a Luis Figo",
-     "texto": "Por Newell’s suenan **Maxi Rodríguez**, Bernardi, Vella, Pablo Pérez y Duscher. Del lado español, **Luis Figo**, Makelele y Karembeu. Las listas no son oficiales."
-    },
-    {
-     "etiqueta": "La historia",
-     "titular": "El 4 a 0 de 1927",
-     "texto": "El **17 de julio de 1927** el Madrid pasó por el Parque en su gira americana y perdió **4 a 0**: uno de Aguirre, dos de Francia y uno de Libonatti."
     }
    ]
   }
