@@ -1,7 +1,430 @@
 {
- "actualizado": "2026-12-24T00:18:00-03:00",
- "tanda": "2026-12-24-0018",
+ "actualizado": "2026-12-24T06:19:00-03:00",
+ "tanda": "2026-12-24-0619",
  "items": [
+  {
+   "id": "2026-12-24-clima-nochebuena-rosario",
+   "cat": "alerta",
+   "volanta": "CLIMA",
+   "titulo": "Rosario: alerta amarilla a la mañana y mejora para Nochebuena",
+   "resumen": "Tras la alerta naranja prevista para la madrugada, el aviso baja a amarillo a la mañana. A la tarde y a la noche ya no hay alertas, aunque puede quedar alguna tormenta aislada.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/clima/clima-en-rosario-como-estara-el-tiempo-este-jueves-24-de-diciembre_624502",
+   "fecha": "2026-12-24T00:11:00-03:00",
+   "tanda": "2026-12-24-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Brindás adentro o te la jugás con la mesa en el patio?",
+    "datoLocal": "A la hora del brindis se esperan unos 26 grados, con chance de lluvia de entre 10 y 40%, según el pronóstico que publicó Radiofónica.",
+    "ideaNota": "Recorrer la ciudad a primera hora y mostrar cómo quedó después de la tormenta, barrio por barrio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/daabcb73-4d9f-457a-8f1a-3c2320a25540.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/711d4bf75d774982eebd35d52571b85f/adjuntos/203/imagenes/103/611/0103611111/2026-12-23-navidad-clima-by_vbenedetto-82963130.jpg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/20261103_202828.jpg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-clima-nochebuena-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo viene hasta el fin de semana",
+   "carrusel": [
+    {
+     "etiqueta": "Hoy",
+     "titular": "La mañana, el tramo para cuidarse",
+     "texto": "La alerta **amarilla** contempla tormentas con ráfagas de hasta **90 km/h**, posible granizo y entre **40 y 70 milímetros** de lluvia."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El sol vuelve el sábado",
+     "texto": "**Viernes 25:** nublado, con chance de lluvia. **Sábado 26 y domingo 27:** sin lluvias a la vista. El **martes 29** la máxima rondaría entre 33 y 35 grados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-central-137-anios",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Central cumple 137 años y Arroyito tenía la fiesta lista",
+   "resumen": "Los hinchas se habían convocado para la medianoche frente a la sede fundacional, sobre avenida Alberdi, con fuegos artificiales y aun con lluvia. Todavía no encontramos una crónica de cómo salió.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/central-y-la-cuenta-regresiva-la-medianoche-se-viene-el-festejo-un-nuevo-cumpleanos-n10299233.html",
+   "fecha": "2026-12-23T15:32:00-03:00",
+   "tanda": "2026-12-24-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Canalla, ¿estuviste en la sede? Mandanos tu video del festejo",
+    "datoLocal": "El vallado en la sede de avenida Alberdi estaba puesto desde la mañana del 23 y había cortes previstos a la noche en las calles de la zona.",
+    "ideaNota": "Pedirles a los hinchas sus videos de la medianoche y juntar historias de familias que van todos los años"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5af4ebbf52f6f87f10571b7f7bc4c80b/adjuntos/203/imagenes/103/609/0103609964/cumple.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariocentral.com/wp-content/uploads/2025/12/DJI_0001-scaled.jpg",
+     "fuente": "Rosario Central",
+     "credito": "Prensa Rosario Central (festejo 2025)",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1766547146375/sites/rosario3/img/2025/12/24/central_fuegos_crop1766547130575.jpg_1756841869.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3 (festejo 2025)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6fb34f0b24c06a4bb9469a5f3efe40f0/adjuntos/203/imagenes/004/802/0004802574/1200x675/smart/los-vecinos-la-ciudad-sufrieron-los-estallidos-la-pirotecnia-del-festejo-cumpleanos-rosario-central.jpg",
+     "fuente": "La Capital (otra nota)",
+     "credito": "La Capital (festejo 2025)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Conocé cómo es el ritual canalla",
+   "carrusel": [
+    {
+     "etiqueta": "La tradición",
+     "titular": "Una cita que arman los hinchas",
+     "texto": "La gente se autoconvoca cada **23 de diciembre** a la noche en la sede de **avenida Alberdi**. El club acompaña, sobre todo con los fuegos de las **0 horas**."
+    },
+    {
+     "etiqueta": "El año",
+     "titular": "Con qué llega a los 137",
+     "texto": "En 2026 Central ganó la **Supercopa Internacional**, fue semifinalista del **Apertura** y jugó la final del **Clausura**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-one-vision-app-rosario",
+   "cat": "noticias",
+   "volanta": "HECHO EN ROSARIO",
+   "titulo": "Crearon en Rosario una app gratis para personas ciegas",
+   "resumen": "One Visión IA se maneja con la voz, reconoce objetos y ayuda a cruzar la calle. Se va a poder bajar desde el 2 de enero en Android y iOS.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/una-idea-que-nacio-una-esquina-rosario-y-se-convirtio-una-aplicacion-ia-personas-no-videntes-n10299064.html",
+   "fecha": "2026-12-23T15:09:00-03:00",
+   "tanda": "2026-12-24-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué esquina de Rosario es la más difícil de cruzar?",
+    "datoLocal": "La idea surgió en Marcos Paz y Avellaneda, y la probaron alumnos y docentes de la Escuela Especial 2014 Luis Braille.",
+    "ideaNota": "Hacer un recorrido por el centro con un usuario de la app y mostrar qué detecta y qué le falta a la ciudad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/38349f19a5a3687f7a4e4fd70ad3d0c7/adjuntos/203/imagenes/103/607/0103607992/1200x675/smart/one-vision-2212-1.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.cadenanueve.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-18.05.25.jpeg",
+     "fuente": "Cadena Nueve",
+     "credito": "Cadena Nueve",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-one-vision-app-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Dimhou / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí todo lo que puede hacer",
+   "carrusel": [
+    {
+     "etiqueta": "El origen",
+     "titular": "Todo empezó en una esquina",
+     "texto": "**Pablo Fratini** y **Luciano Rodas** vieron a un hombre ciego que intentaba cruzar en **Marcos Paz y Avellaneda**. De ahí salió el proyecto."
+    },
+    {
+     "etiqueta": "Cómo funciona",
+     "titular": "La cámara mira y la voz cuenta",
+     "texto": "Describe el camino, lee mensajes, hace llamadas y prende la linterna si está oscuro. Es **gratuita** y parte de las funciones anda **sin internet**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-playas-brasil-contaminadas",
+   "cat": "noticias",
+   "volanta": "VERANO",
+   "titulo": "¿Vas a Brasil? Crecen las playas no aptas para bañarse",
+   "resumen": "Un relevamiento de Folha de San Pablo marca que los puntos con la peor calificación subieron de 135 a 166 en un año. Hay sectores comprometidos en Camboriú, Bombinhas y Salvador.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/alertan-quienes-viajen-brasil-playas-contaminacion-fecal-n10299320.html",
+   "fecha": "2026-12-23T23:15:00-03:00",
+   "tanda": "2026-12-24-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te vas a Brasil este verano? ¿A qué playa?",
+    "datoLocal": "Si viajás, mirá antes los boletines oficiales: IMA en Santa Catarina, Cetesb en San Pablo e Inema en Bahía.",
+    "ideaNota": "Consultar en agencias de viaje rosarinas si los pasajeros preguntan por esto o cambian de destino"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/374f5e6bccd753455501cdfbeab163ab/adjuntos/203/imagenes/103/611/0103611065/2026-12-23-rio-janeiro.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/d336495b0dab209c46354eeed2e9586e/adjuntos/368/imagenes/100/445/0100445954/1000x0/smart/florianopolis-el-emblema-sureno.jpg",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/9389dce9-99a8-4f7f-ac08-1499d2523d17.jpg?width=1200&height=752",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-playas-brasil-contaminadas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 1857643 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué playas están comprometidas",
+   "carrusel": [
+    {
+     "etiqueta": "Dónde",
+     "titular": "Camboriú, entre las más complicadas",
+     "texto": "En la playa central de **Balneario Camboriú**, **8 de 10** sectores dieron mal. En Santa Catarina son **69 de 263** puntos y en Salvador, **20 de 38**."
+    },
+    {
+     "etiqueta": "Cómo cuidarse",
+     "titular": "Después de la lluvia, mejor esperar",
+     "texto": "No te metas al mar por **24 a 48 horas** tras una lluvia fuerte. Evitá canales y **desembocaduras**, y ojo con que los chicos traguen agua."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-unr-presupuesto-bartolacci",
+   "cat": "noticias",
+   "volanta": "UNR",
+   "titulo": "La UNR tendría $460 mil millones en 2027, según su rector",
+   "resumen": "Franco Bartolacci valoró la partida que aprobó el Congreso para las universidades, aunque aclaró que no resuelve los problemas de fondo. Además, deja el rectorado en agosto.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/el-rector-la-unr-celebro-el-presupuesto-universitario-2027-es-un-cambio-sustancial-n10299249.html",
+   "fecha": "2026-12-23T18:01:00-03:00",
+   "tanda": "2026-12-24-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estudiás o trabajás en la UNR? ¿Qué es lo más urgente?",
+    "datoLocal": "Alcanza a las facultades y escuelas de la UNR. Falta que la ley se promulgue y se ejecute.",
+    "ideaNota": "Preguntar en la Siberia y en las facultades del centro en qué debería gastarse primero la plata"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/95619e3cdae6e8d698c6faa7414cc06e/adjuntos/203/imagenes/103/610/0103610164/1200x675/smart/barto.png",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.sumario.com.ar/media/ext/63fab5c899f94f384ec6.jpg@1200.jpg",
+     "fuente": "Sumario",
+     "credito": "Sumario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-unr-presupuesto-bartolacci-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ElasticComputeFarm / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué cambia en la universidad",
+   "carrusel": [
+    {
+     "etiqueta": "La plata",
+     "titular": "Una mejora que no alcanza a todo",
+     "texto": "El rector dijo que recuperar lo perdido llevará **tiempo**. El consejo de rectores, que él preside, sigue con el **reclamo judicial** por el financiamiento."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Se va en agosto",
+     "texto": "Bartolacci termina su gestión y no seguirá en cargos universitarios. Destaca más de **70 carreras nuevas** y **23.000 egresados** de la Escuela de Oficios."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-alimentos-aceites-lcg",
+   "cat": "noticias",
+   "volanta": "PRECIOS",
+   "titulo": "Alimentos: el aceite fue lo que más subió esta semana",
+   "resumen": "La consultora LCG midió un alza promedio de 0,2% en alimentos y bebidas durante la cuarta semana de diciembre. El aceite trepó 2,3%, pero en el mes acumula una baja.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/politica/economia/aceites-y-condimentos-lideraron-los-aumentos-de-precios-en-la-cuarta-semana-de-diciembre/12/2026/",
+   "fecha": "2026-12-23T16:00:00-03:00",
+   "tanda": "2026-12-24-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué producto te sorprendió en la góndola esta semana?",
+    "datoLocal": "El informe es nacional y no trae datos de Rosario. Dato útil: en el último mes las verduras bajaron 5,9% y las bebidas subieron 4,8%.",
+    "ideaNota": "Comparar el precio del aceite y de las bebidas en un súper, un chino y un almacén de barrio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Gondolas-Aceites.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn.eldestapeweb.com/eldestape/092023/1694446838192.jpg",
+     "fuente": "El Destape",
+     "credito": "El Destape",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-alimentos-aceites-lcg-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: maabsnco0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué subió y qué bajó",
+   "carrusel": [
+    {
+     "etiqueta": "En la semana",
+     "titular": "Subas chicas, con el aceite adelante",
+     "texto": "Detrás del aceite (**2,3%**) quedaron los condimentos (**1,8%**). Carnes y verduras avanzaron **0,6%**, y lácteos y bebidas bajaron 0,6%."
+    },
+    {
+     "etiqueta": "En el mes",
+     "titular": "Las bebidas, lo que más aumentó",
+     "texto": "En cuatro semanas las bebidas treparon **4,8%** y los panificados **3,5%**. Las verduras cayeron **5,9%** y el aceite, **4,1%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-tinelli-agata-distanciados",
+   "cat": "noticias-am",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "Tinelli y Ágata Lescano estarían distanciados",
+   "resumen": "Se dejaron de seguir en Instagram y ella sacó una foto de los dos. Lo contó Marcia “Pochi” Frisciotti en Puro Show; ninguno de los dos lo confirmó.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/en-la-reposera/espectaculos/tinelli-y-agata-lescano-distanciados-ella-borro-la-foto-del-hilo-rojo",
+   "fecha": "2026-12-23T12:00:00-03:00",
+   "tanda": "2026-12-24-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Dejar de seguirse en redes, ¿es señal de ruptura?",
+    "datoLocal": "Es una versión de la televisión, sin confirmación de los protagonistas. Habían blanqueado el romance hace poco más de un mes.",
+    "ideaNota": "Salir a la peatonal a preguntar si borrarían las fotos con su ex"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.pronto.com.ar/clX_R6J0DGtnRWfT456XCQ4JuMzHmE4jOnUdpZqA67A/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMucHJvbnRvLmNvbS5hci9pbWcvMTc5Nzk3NTAzODU3Ny10a2I4a2wuanBn",
+     "fuente": "Pronto",
+     "credito": "Redes sociales / Pronto",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/GFI5SUNOYBDODDTXFUKQBOQ7TE.png?auth=dac895dd7e355edc59466b1347aae7e95c699341f2ae1c87ed1bee39e644d71a&smart=true&width=350&height=201&quality=85",
+     "fuente": "Infobae",
+     "credito": "Instagram / Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-tinelli-agata-distanciados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Modman / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué señales dieron en redes",
+   "carrusel": [
+    {
+     "etiqueta": "Las señales",
+     "titular": "El posteo que ya no está",
+     "texto": "Lescano borró la imagen que había subido con la frase del **“hilo rojo”**. Según contaron en **Puro Show**, tampoco se siguen más en **Instagram**."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Todavía no hablaron",
+     "texto": "La versión salió de **personas cercanas** a la pareja, según el programa. **Ni Tinelli ni Lescano** la confirmaron o la negaron en público."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-aceiteros-paritaria-2027",
    "cat": "noticias",
@@ -174,185 +597,6 @@
    ]
   },
   {
-   "id": "2026-12-23-river-sanciones-centurion-pereyra",
-   "cat": "deporte",
-   "volanta": "RIVER",
-   "titulo": "Dos fechas a jugadores de River, pero podrán jugar el Apertura",
-   "resumen": "Centurión y Pereyra fueron sancionados por sus expulsiones en la final del Trofeo de Campeones contra Belgrano. La pena se cumple solo en ese torneo.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/deportes/trofeo-campeones-dos-fechas-suspension-los-jugadores-river-expulsados-frente-belgrano-n257972",
-   "fecha": "2026-12-23T21:58:00-03:00",
-   "tanda": "2026-12-24-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Las sanciones deberían cumplirse en el torneo siguiente?",
-    "datoLocal": "Es el mismo Tribunal de Disciplina que interviene en los partidos de Central y Newell’s. La suspensión no se traslada al Apertura 2027.",
-    "ideaNota": "Preguntarles a hinchas de Central y Newell’s qué opinan de una sanción que no se cumple en el torneo siguiente"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://canalshowsport.com.ar/wp-content/uploads/2026/12/FOTO-PRINCIPAL-WEB-28.jpg",
-     "fuente": "Canal Showsport",
-     "credito": "Canal Showsport",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/e3cdad53b81c34a76de6d8877cfabee1/adjuntos/326/imagenes/000/416/0000416652/790x0/smart/river-plate-campeon-del-trofeo-campeones-2026-goleo-4-0-belgrano-cordoba.jpg",
-     "fuente": "C5N",
-     "credito": "Instagram @riverplate / C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/14b9d443-2721-4588-84de-f48b94eb8513.jpg?width=1200&height=675",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-23-river-sanciones-centurion-pereyra-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué casi no los afecta",
-   "carrusel": [
-    {
-     "etiqueta": "Las rojas",
-     "titular": "Una pelea y un codazo",
-     "texto": "**Centurión** vio la roja tras un tumulto al inicio del segundo tiempo. **Pereyra**, sobre el final, por un codazo a Alcides Benítez. River ganó **4 a 0** en el Kempes."
-    },
-    {
-     "etiqueta": "También Belgrano",
-     "titular": "Olave puede pagar una multa",
-     "texto": "Al DT **Juan Carlos Olave** y al preparador físico Alfonso Meoni les dieron **un partido** o una multa de unos **$1.050.000** a cada uno."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-luck-ra-titi-rumores",
-   "cat": "noticias-am",
-   "volanta": "FAMOSOS",
-   "titulo": "Luck Ra negó un romance con una ex Gran Hermano",
-   "resumen": "En Intrusos lo vincularon con Titi Tcherkaski después del cumpleaños de Wanda Nara. El cantante pidió en Instagram que no le inventen novias.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/23/luck-ra-habria-iniciado-un-romance-con-una-exparticipante-de-gran-hermano-la-reaccion-del-cantante/",
-   "fecha": "2026-12-23T18:19:00-03:00",
-   "tanda": "2026-12-24-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le creés a Luck Ra o hay algo más?",
-    "datoLocal": "El tema estuvo entre las búsquedas en alza de Google en Argentina en la noche del miércoles.",
-    "ideaNota": "Salir a la peatonal con sus canciones y preguntar a quién le dedicarían una en estas Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://assets.pronto.com.ar/social/267832-d18798fda0.jpg",
-     "fuente": "Pronto",
-     "credito": "Redes sociales / Pronto",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ciudad.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F7-183-26061ab8373d1798062439862-1798063048.jpg?auth=c112fce62c6e02f066fc8488bf168cf77cc698390c6c67f6487818b3482041d3&width=1023",
-     "fuente": "Ciudad Magazine",
-     "credito": "Ciudad Magazine",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-23-luck-ra-titi-rumores-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé de dónde salió el rumor",
-   "carrusel": [
-    {
-     "etiqueta": "El rumor",
-     "titular": "Qué contaron en la tele",
-     "texto": "La versión salió de **Marcela Baños** en Intrusos: dijo que hubo acercamiento en la fiesta de los **40 de Wanda Nara**, donde él cantó. No hay confirmación."
-    },
-    {
-     "etiqueta": "La respuesta",
-     "titular": "“Amigos, no me inventen novias”",
-     "texto": "Lo escribió en una historia de **Instagram** y a la prensa le aseguró que sigue **soltero**. Se había separado de **La Joaqui** hace unos cinco meses."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-ladron-ventiluz-tucuman",
-   "cat": "viral",
-   "volanta": "INSÓLITO",
-   "titulo": "Quiso huir por un ventiluz y quedó atascado tras un robo",
-   "resumen": "Pasó en Los Pocitos, Tucumán: el dueño de la agencia de quiniela lo encontró colgado y lo retuvo con su yerno hasta que llegó la Policía.",
-   "fuente": "Radio Tucumán",
-   "url": "https://radiotucuman.com.ar/nota/47452/atraparon-a-un-ladron-colgado-de-un-ventiluz-tras-robar-mas-de-1400000-de-una-quiniela",
-   "fecha": "2026-12-23T08:05:00-03:00",
-   "tanda": "2026-12-24-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál es el robo más insólito que te contaron?",
-    "datoLocal": "Ocurrió en Tucumán, el domingo 20 a la madrugada, y se conoció esta semana. No tiene vínculo con Rosario.",
-    "ideaNota": "Preguntar a dueños de agencias de quiniela de Rosario qué medidas de seguridad toman en estas fechas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiotucuman.com.ar/12-2026/resize_1798024216.jpeg",
-     "fuente": "Radio Tucumán",
-     "credito": "Audiencia judicial / Radio Tucumán",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/22/44776_Captura_de_pantalla_2026-12-22_185345.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Audiencia judicial / Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-23-ladron-ventiluz-tucuman-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jackmac34 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo terminó la fuga",
-   "carrusel": [
-    {
-     "etiqueta": "El robo",
-     "titular": "Entraron a las 4.30 de la madrugada",
-     "texto": "Según la acusación, eran dos y treparon un portón. Se llevaron **$1.460.000** y **dos módems** de la agencia, que funciona en una casa."
-    },
-    {
-     "etiqueta": "El final",
-     "titular": "Uno escapó y el otro no pasó",
-     "texto": "El cómplice salió por el **ventiluz** con la plata; el segundo quedó **trabado**. La fiscalía pidió **10 días** de prisión preventiva por hurto agravado."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-brian-bilbao-18-anios",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -463,71 +707,6 @@
      "etiqueta": "El segundo",
      "titular": "La revancha, en Arroyito",
      "texto": "El otro clásico es por la **fecha 4 del Clausura**, el fin de semana del **25 de julio**, en el **Gigante**. También resta la programación definitiva."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-rosemblat-ciclista-casa-rosada",
-   "cat": "viral",
-   "volanta": "TENSIÓN",
-   "titulo": "Un ciclista le cortó el paso a Rosemblat al salir de la Rosada",
-   "resumen": "Pasó después de la entrevista con Milei: el hombre se plantó delante de la camioneta del conductor. Quedó registrado en fotos y video.",
-   "fuente": "Ciudad Magazine",
-   "url": "https://www.ciudad.com.ar/espectaculos/2026/12/23/asi-fue-el-incidente-que-sufrio-pedro-rosemblat-al-salir-de-su-entrevista-con-javier-milei/",
-   "fecha": "2026-12-23T21:30:00-03:00",
-   "tanda": "2026-12-23-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste la entrevista? ¿Qué te pareció?",
-    "datoLocal": "La charla se siguió por streaming en todo el país: según A24, superó los 700 mil espectadores simultáneos.",
-    "ideaNota": "Preguntar en la calle quién vio la entrevista y si se informan más por streaming que por la tele"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ciudad.com.ar/resizer/v2/el-tenso-episodio-de-pedro-rosemblat-a-la-salida-de-la-rosada-fotos-rs-fotos-FY4LR4JJWBGRVGSQEJNPN6T67Q.jpg?auth=3ec165f193659ab1b9be842c9b3a9a4ef885cfa379b1a202c37a603d5c4b0faf&width=767",
-     "fuente": "Ciudad Magazine",
-     "credito": "RS Fotos",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ciudad.com.ar/resizer/v2/el-tenso-episodio-de-pedro-rosemblat-a-la-salida-de-la-rosada-fotos-rs-fotos-X3GNYPY3QBC7JL4PIUZ4RJ7YVA.jpg?auth=d5c5eb52b01da5571861cf3866eb6282f4fb3e84a8a46ba4e63b867f6d54f524&width=767",
-     "fuente": "Ciudad Magazine",
-     "credito": "RS Fotos",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/12/24/trim/1140/641/lali-esposito-y-pedro-rosemblat-2380254.jpg",
-     "fuente": "Caras",
-     "credito": "Instagram / Caras",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-rosemblat-ciclista-casa-rosada-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Julianza / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue el momento",
-   "carrusel": [
-    {
-     "etiqueta": "La salida",
-     "titular": "La camioneta no podía avanzar",
-     "texto": "Eran cerca de las **18.45**. El hombre dejó la **bicicleta** en la calle, se puso adelante del vehículo y, según A24, **insultó al conductor**."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Venía de un final tenso",
-     "texto": "La nota con el Presidente se cortó tras una discusión por **Lali Espósito**. Rosemblat iba hacia los estudios de **Gelatina**.."
     }
    ]
   },
@@ -658,71 +837,6 @@
      "etiqueta": "El crack",
      "titular": "Gran Maestro a los 12 años",
      "texto": "Hoy tiene **13** y es el **segundo más joven** de la historia en lograr ese título. También es el campeón argentino superior **más chico** que hubo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-bolmaro-conmocion",
-   "cat": "deporte",
-   "volanta": "BÁSQUET",
-   "titulo": "Susto por Bolmaro: se golpeó la cabeza y lo llevaron al hospital",
-   "resumen": "El cordobés cayó de espaldas tras una volcada en la Euroliga. Su club, Olimpia Milano, informó una conmoción cerebral y que está despierto.",
-   "fuente": "Diario Río Negro",
-   "url": "https://www.rionegro.com.ar/deportes/susto-por-bolmaro-en-la-euroliga-sufrio-una-conmocion-cerebral-por-un-golpazo-y-fue-trasladado-a-un-hospital-4847516/",
-   "fecha": "2026-12-23T20:02:00-03:00",
-   "tanda": "2026-12-23-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le dejás un mensaje de fuerza a Leandro?",
-    "datoLocal": "Es uno de los argentinos que juegan la Euroliga. El club todavía no dio plazos para su regreso.",
-    "ideaNota": "Hablar con un médico deportivo de Rosario sobre qué hacer ante un golpe en la cabeza en la cancha"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-20.00.36.jpeg",
-     "fuente": "Diario Río Negro",
-     "credito": "Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/EILYPLZNF5EYBKFAYDUY5FEL3U.webp?auth=2628100cdace87acc9fc95c80ad40fd6fe0a4282be91fed6f388422fe4bf0775&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Prensa Olimpia Milano",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/c1a43323d18547c362730ee44d7ad85a/adjuntos/296/imagenes/009/867/0009867952/1200x675/smart/leandro-bolmaro.jpg",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-bolmaro-conmocion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: daschorsch / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo está el argentino",
-   "carrusel": [
-    {
-     "etiqueta": "El golpe",
-     "titular": "Salió en camilla y con collarín",
-     "texto": "Fue en el **tercer cuarto** ante Paris Basketball. Perdió el conocimiento **un instante**, lo recuperó enseguida y lo derivaron para hacerle **estudios**."
-    },
-    {
-     "etiqueta": "El partido",
-     "titular": "Estaba siendo figura",
-     "texto": "Llevaba **13 puntos** y **5 asistencias** en 17 minutos. Olimpia Milano terminó ganando **104 a 93** por la jornada 19."
     }
    ]
   },
@@ -1344,71 +1458,6 @@
    ]
   },
   {
-   "id": "2026-12-23-alerta-naranja-madrugada-24",
-   "cat": "alerta",
-   "volanta": "ALERTA NARANJA",
-   "titulo": "Rosario, en alerta naranja para la madrugada del jueves",
-   "resumen": "El tramo más fuerte de las tormentas llegaría en las primeras horas del 24. Para la tarde y la Nochebuena se espera una mejora, aunque puede haber algún chaparrón.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/sociedad/tormentas-en-rosario--cuando-llegaran-las-lluvias-mas-intensas-y-cuando-mejorara_a6b2c58d9e3dc44542e21cda7",
-   "fecha": "2026-12-23T20:28:00-03:00",
-   "tanda": "2026-12-23-2119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto o video",
-    "datoLocal": "A la mañana del jueves la alerta baja a amarilla. Para la tarde y la noche del 24 no hay aviso vigente.",
-    "ideaNota": "Salir a primera hora del jueves a mostrar cómo amaneció la ciudad después de la tormenta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/1000398777.webp",
-     "fuente": "Rosario la Ciudad",
-     "credito": "Rosario la Ciudad",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elmonterizo.com/storage/articles/261396.webp",
-     "fuente": "El Monterizo",
-     "credito": "El Monterizo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariotimes.com/wp-content/uploads/2026/12/alerta-rosario-21122026in2.webp",
-     "fuente": "Rosario Times",
-     "credito": "Rosario Times",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-alerta-naranja-madrugada-24-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AbelEscobar / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá hora por hora qué se espera",
-   "carrusel": [
-    {
-     "etiqueta": "Madrugada del 24",
-     "titular": "Ráfagas de más de 100 km/h",
-     "texto": "El Servicio Meteorológico prevé entre **70 y 180 milímetros**, posible granizo y viento que puede pasar los **100 km/h**. En algunos puntos podría llover todavía más."
-    },
-    {
-     "etiqueta": "Las fiestas",
-     "titular": "Nochebuena más tranquila",
-     "texto": "**Jueves a la tarde y noche:** mejora, con chance de tormentas aisladas. **Viernes 25:** inestable, sin alertas. **Sábado 26:** vuelve el sol."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-rosemblat-balance-entrevista-milei",
    "cat": "noticias",
    "volanta": "EL PAÍS",
@@ -1794,71 +1843,6 @@
      "etiqueta": "La pista",
      "titular": "Ocho líneas de teléfono bajo análisis",
      "texto": "La PDI investigaba desde el **5 de octubre**. Sospecha que la pareja del preso preparaba la droga y cobraba. La causa es del fiscal **César Cabrera Molino**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-angel-de-brito-deja-bondi",
-   "cat": "noticias-am",
-   "volanta": "STREAMING",
-   "titulo": "Ángel de Brito se va de Bondi después de tres años",
-   "resumen": "Horas después de brindar en el cierre de “Ángel responde”, el conductor contó que no llegó a un acuerdo para seguir en 2027.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/23/angel-de-brito-confirmo-su-salida-de-bondi-despues-de-tres-anos-no-hubo-acuerdo/",
-   "fecha": "2026-12-23T18:49:00-03:00",
-   "tanda": "2026-12-23-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A qué canal te gustaría que vaya Ángel de Brito?",
-    "datoLocal": "Si lo seguías por streaming, el de este miércoles fue su último programa en el canal. El futuro de LAM en 2027 tampoco está confirmado.",
-    "ideaNota": "Preguntar en la calle si los rosarinos miran más tele o más streaming"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/el-periodista-revelo-que-no-continuara-con-su-6OFIKVBH6RBBJCJOBJQJEKDFSA.jpg?auth=81a4f699a9638ae7b018f516e3df716979155c5249b05036c64973adc5f6a041&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Captura YouTube / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn.eldestapeweb.com/eldestape/122026/1798061343361/angel-de-brito-jpg..jpg?&cw=1600&ch=900",
-     "fuente": "El Destape",
-     "credito": "El Destape",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/E2SDZQOIPNAOFBU57TE5O4HOQQ.jpg?auth=274173c3bb8576e47f5fe957d4bbc1727f460004bd41db0eb2907322b91def9b&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-angel-de-brito-deja-bondi-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué se va",
-   "carrusel": [
-    {
-     "etiqueta": "El motivo",
-     "titular": "“No llegué a un acuerdo económico”",
-     "texto": "Eso le dijo a **La Nación**. En X avisó que este **miércoles** había sido su último día, y en Instagram contó que todavía no sabe dónde va a seguir."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "La productora cambió de dueño",
-     "texto": "**Grupo Octubre** compró Mandarina, la empresa detrás de Bondi y de **LAM**. En noviembre, De Brito había dicho que tenía ofertas de **América** y de El Nueve."
     }
    ]
   },
