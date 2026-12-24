@@ -1,7 +1,526 @@
 {
- "actualizado": "2026-12-23T20:19:58-03:00",
- "tanda": "2026-12-23-2019",
+ "actualizado": "2026-12-23T21:19:05-03:00",
+ "tanda": "2026-12-23-2119",
  "items": [
+  {
+   "id": "2026-12-23-alerta-naranja-madrugada-24",
+   "cat": "alerta",
+   "volanta": "ALERTA NARANJA",
+   "titulo": "Rosario, en alerta naranja para la madrugada del jueves",
+   "resumen": "El tramo más fuerte de las tormentas llegaría en las primeras horas del 24. Para la tarde y la Nochebuena se espera una mejora, aunque puede haber algún chaparrón.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/sociedad/tormentas-en-rosario--cuando-llegaran-las-lluvias-mas-intensas-y-cuando-mejorara_a6b2c58d9e3dc44542e21cda7",
+   "fecha": "2026-12-23T20:28:00-03:00",
+   "tanda": "2026-12-23-2119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto o video",
+    "datoLocal": "A la mañana del jueves la alerta baja a amarilla. Para la tarde y la noche del 24 no hay aviso vigente.",
+    "ideaNota": "Salir a primera hora del jueves a mostrar cómo amaneció la ciudad después de la tormenta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/1000398777.webp",
+     "fuente": "Rosario la Ciudad",
+     "credito": "Rosario la Ciudad",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elmonterizo.com/storage/articles/261396.webp",
+     "fuente": "El Monterizo",
+     "credito": "El Monterizo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariotimes.com/wp-content/uploads/2026/12/alerta-rosario-21122026in2.webp",
+     "fuente": "Rosario Times",
+     "credito": "Rosario Times",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-alerta-naranja-madrugada-24-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AbelEscobar / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá hora por hora qué se espera",
+   "carrusel": [
+    {
+     "etiqueta": "Madrugada del 24",
+     "titular": "Ráfagas de más de 100 km/h",
+     "texto": "El Servicio Meteorológico prevé entre **70 y 180 milímetros**, posible granizo y viento que puede pasar los **100 km/h**. En algunos puntos podría llover todavía más."
+    },
+    {
+     "etiqueta": "Las fiestas",
+     "titular": "Nochebuena más tranquila",
+     "texto": "**Jueves a la tarde y noche:** mejora, con chance de tormentas aisladas. **Viernes 25:** inestable, sin alertas. **Sábado 26:** vuelve el sol."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-rosemblat-balance-entrevista-milei",
+   "cat": "noticias",
+   "volanta": "EL PAÍS",
+   "titulo": "Rosemblat, tras entrevistar a Milei: qué balance hizo",
+   "resumen": "El conductor de Gelatina dijo que no buscaba ganarle al Presidente sino hacerle preguntas que no suele recibir. También contestó las críticas previas.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/24/pedro-rosemblat-hablo-tras-la-entrevista-no-nos-propusimos-resolver-lo-que-el-peronismo-no-puede-que-es-ganarle-a-milei/",
+   "fecha": "2026-12-23T21:07:00-03:00",
+   "tanda": "2026-12-23-2119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Los políticos tendrían que dar más entrevistas a quienes piensan distinto?",
+    "datoLocal": "La charla duró más de dos horas y quedó completa en el canal de YouTube de Gelatina.",
+    "ideaNota": "Preguntar en la peatonal quién vio la entrevista y qué le pareció el formato"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/GI6ODDU4Y5DKHETPKFLJTO67XI.jpg?auth=46ec7a97ae3a37ceb8f0080a446c7d416a4557025eed2456996a8675915e62f0&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Milei-en-Gelatina.jpeg",
+     "fuente": "Diario Río Negro",
+     "credito": "Captura Gelatina / Diario Río Negro",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.paparazzi.com.ar/wp-content/uploads/2026/12/PAPARAZZI-2026-12-23T184224.311-1052x630.jpg",
+     "fuente": "Paparazzi",
+     "credito": "Paparazzi",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-rosemblat-balance-entrevista-milei-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Studio_Iris / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números que dejó la charla",
+   "carrusel": [
+    {
+     "etiqueta": "La audiencia",
+     "titular": "Unas 800 mil personas en vivo",
+     "texto": "Según Infobae, el video ya superó los **4 millones** de vistas. Hablaron de jubilados, **$LIBRA**, ANDIS, Malvinas y **Lali Espósito**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Quiere sentar a Lula y a Sheinbaum",
+     "texto": "Rosemblat considera a Milei un **mal presidente**, pero le reconoce apoyo popular. Ahora buscará entrevistar a **otros líderes** de la región."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-argentino-2027-refuerzos-camiseta",
+   "cat": "deporte",
+   "volanta": "PRIMERA C",
+   "titulo": "Argentino arma el 2027: tres refuerzos y camiseta nueva",
+   "resumen": "Leonardo Acoglanis sigue como técnico del Salaíto. El plantel arranca la pretemporada el 4 de enero con 24 futbolistas.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/deportes/argentino-2027-continua-el-dt-acoglanis-nueva-camiseta-y-la-llegada-de-refuerzos/12/2026/",
+   "fecha": "2026-12-23T17:00:00-03:00",
+   "tanda": "2026-12-23-2119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué te parece la nueva camiseta del Salaíto?",
+    "datoLocal": "El debut es en Rosario, en el estadio José Martín Olaeta, contra UAI Urquiza. El clásico rosarino se juega en la octava fecha.",
+    "ideaNota": "Ir al primer entrenamiento del 4 de enero y presentar a los refuerzos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/b7d5a094-7eba-4c6b-9db6-ed02231a85e8.jpg",
+     "fuente": "Prensa Argentino",
+     "credito": "Prensa Argentino",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/2598a78f-c314-49a9-bbe2-91c7ac2b04a7.jpg",
+     "fuente": "Prensa Argentino",
+     "credito": "Prensa Argentino",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/938485138_2958647131219899_270450315955956934_n.jpg",
+     "fuente": "Prensa Argentino",
+     "credito": "Prensa Argentino",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/7959b6d7b787c74bba21ec32a22e21a5/adjuntos/203/imagenes/103/529/0103529603/1200x675/smart/image-2026-11-13t191143466.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-argentino-2027-refuerzos-camiseta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KEREM_TASER / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé a los que llegan",
+   "carrusel": [
+    {
+     "etiqueta": "Las caras nuevas",
+     "titular": "Dos con pasado en la región",
+     "texto": "Firmaron **Nahuel Fonsfría**, defensor surgido en Newell’s; **Alejo Fernández**, que vuelve tras jugar en Leones; y **Jesús Escribanich**, ex Colón."
+    },
+    {
+     "etiqueta": "El arranque",
+     "titular": "Debut en casa ante UAI Urquiza",
+     "texto": "Después visita a **Sportivo Barracas** y recibe a **Ituzaingó**. Siguen los delanteros **Cantiani** y **Mateo González**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-colapinto-amigo-invisible-f1",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Colapinto le regaló un kit matero a Antonelli y se delató solo",
+   "resumen": "En el amigo invisible de la Fórmula 1 el argentino puso su nombre en el paquete. A él le tocó un mate con el 43 de parte de Lance Stroll.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/automovilismo/el-amigo-invisible-de-la-formula-1-que-le-regalo-franco-colapinto-a-kimi-antonelli-y-que-recibio-de-nid23122026/",
+   "fecha": "2026-12-23T19:00:00-03:00",
+   "tanda": "2026-12-23-2119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué le regalarías a un extranjero para que conozca la Argentina?",
+    "datoLocal": "El intercambio se grabó en Abu Dhabi, durante el Gran Premio de Abu Dhabi.",
+    "ideaNota": "Preguntar en la peatonal cuál fue el peor regalo de amigo invisible que recibieron"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/franco-colapinto-abriendo-su-regalo-del-amigo-PWDKQNFKYFBF7BLU3VLOQVS4TA.png?auth=9d4a9c10ea515127cef111a9faf0c5978b392e7439f84ee6a13bc3068ec72a71&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Captura F1 / La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/c105cd54b9c7814c654e55c76164d861/adjuntos/150/imagenes/043/852/0043852423/610x0/smart/kimi-secret-santa.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Captura F1 / Minuto Uno",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/05/05/900/0/franco-colapinto-y-kimi-antonelli-en-miami-2234136.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-colapinto-amigo-invisible-f1-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 13748526 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://x.com/F1/status/2135389909120921818",
+    "plataforma": "X",
+    "autor": "@F1",
+    "credito": "Video: @F1 en X",
+    "nota": "Insertado en la nota de La Nación. Es el posteo oficial que anuncia el juego: revisalo antes de usarlo, porque no pudimos abrirlo"
+   },
+   "carruselBajada": "Mirá qué había en cada paquete",
+   "carrusel": [
+    {
+     "etiqueta": "Lo que dio",
+     "titular": "Mate, termo, yerba y alfajores",
+     "texto": "El regalo para **Kimi Antonelli**, el campeón del mundo, traía también calcomanías. El detalle: Colapinto lo **firmó con su nombre**."
+    },
+    {
+     "etiqueta": "Lo que recibió",
+     "titular": "Un mate con el número 43",
+     "texto": "**Lance Stroll** le sumó yerba **Playadito** y un toque de su país: **jarabe de arce**, un clásico canadiense."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-enzo-diaz-racing-acuerdo",
+   "cat": "deporte",
+   "volanta": "MERCADO",
+   "titulo": "Enzo Díaz, ex River, sería el primer refuerzo de Racing",
+   "resumen": "El lateral de 31 años arregló de palabra con el club que ahora dirige Guillermo. Falta que se desvincule de San Pablo.",
+   "fuente": "MDZ",
+   "url": "https://www.mdzol.com/deportes/2026/12/23/tras-la-llegada-de-guillermo-barros-schelotto-racing-acordo-la-llegada-de-un-ex-river-2004334.html",
+   "fecha": "2026-12-23T21:00:00-03:00",
+   "tanda": "2026-12-23-2119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo hubieras querido en Newell’s o en Central?",
+    "datoLocal": "El pase todavía no es oficial. Llegaría como jugador libre, con contrato hasta diciembre de 2028.",
+    "ideaNota": "Armar un repaso de los laterales que buscan Central y Newell’s para 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/12/23200300/Enzo-Diaz-San-Pablo-1-e1798067048806-1200x740.webp",
+     "fuente": "La Página Millonaria",
+     "credito": "La Página Millonaria",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://rda-media.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-7.41.38-PM.jpeg",
+     "fuente": "Racing de Alma",
+     "credito": "Racing de Alma",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/QhwQA6zQU_e43Z8ljEzCHBczkHdrOg1RPXjLU9Dj370/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4MDY4NjQxOTgxLWhuY2YxcS5qcGc",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-enzo-diaz-racing-acuerdo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: phillipkofler / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué falta para que firme",
+   "carrusel": [
+    {
+     "etiqueta": "El presente",
+     "titular": "Casi siete meses sin jugar",
+     "texto": "Su último partido fue el **31 de mayo**. En **San Pablo** lo apartaron en julio y hay un conflicto por **pagos atrasados**."
+    },
+    {
+     "etiqueta": "El antecedente",
+     "titular": "78 partidos y tres títulos en River",
+     "texto": "Llegó desde **Talleres**, ganó la **Liga 2023**, el Trofeo de Campeones y la **Supercopa Argentina**, y se fue a Brasil a principios de 2025."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-merentiel-tigres-boca-rechazo",
+   "cat": "deporte",
+   "volanta": "BOCA",
+   "titulo": "Tigres ofreció US$4 millones por Merentiel y Boca dijo que no",
+   "resumen": "La propuesta mexicana era por el 70% del pase. El representante del uruguayo reclama desde hace un año y medio una mejora de contrato.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/futbol/boca-rechazo-una-oferta-de-tigres-por-merentiel_624454",
+   "fecha": "2026-12-23T19:05:00-03:00",
+   "tanda": "2026-12-23-2119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Boca tiene que venderlo o mejorarle el contrato?",
+    "datoLocal": "El contrato del delantero vence en diciembre de 2027 y la cláusula de salida es de 18 millones de dólares.",
+    "ideaNota": "Consultar a hinchas de Boca en Rosario si lo venderían"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/d27b4406-ada6-4e13-a8de-10184f9fa127.jpg?width=1200&height=672",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/11597639_1.jpg?w=1024",
+     "fuente": "Diario Río Negro",
+     "credito": "Archivo Clarín / Diario Río Negro",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/11/21/xs_1795308706_42661.webp",
+     "fuente": "El Once",
+     "credito": "El Once",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-merentiel-tigres-boca-rechazo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá por qué no hubo acuerdo",
+   "carrusel": [
+    {
+     "etiqueta": "La oferta",
+     "titular": "Boca la consideró baja",
+     "texto": "El **30%** restante de la ficha es de **Palmeiras**. El club solo se sentaría a negociar si la cifra sube."
+    },
+    {
+     "etiqueta": "El jugador",
+     "titular": "Goleador y con interesados",
+     "texto": "Tiene **30 años** y fue el máximo goleador del equipo en **2023, 2025 y 2026**. Su agente dice que quiere quedarse, pero habla de sondeos de **México y Arabia Saudita**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-turismo-noviembre-exterior",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "Menos argentinos viajan afuera: las salidas bajaron 8%",
+   "resumen": "En noviembre también llegaron menos extranjeros, así que el saldo siguió en rojo. Brasil se mantuvo como el destino más elegido.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/turismo-los-viajes-de-argentinos-al-exterior-cayeron-un-8-en-noviembre-pero-se-mantuvo-el-deficit-nid23122026/",
+   "fecha": "2026-12-23T18:07:00-03:00",
+   "tanda": "2026-12-23-2119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Este verano te quedás en el país o cruzás la frontera?",
+    "datoLocal": "Los viajes a Chile cayeron 29,3% y los que eligieron Uruguay crecieron 19,5%.",
+    "ideaNota": "Consultar en agencias de viaje de Rosario qué destinos se están vendiendo para enero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/brasil-fue-el-destino-mas-elegido-por-los-5YEL7NQ5O5GGTEKRSZXMOSMXVU.jpg?auth=40389f5a9bf5c1a7b7ed1b72ade31e8581badff28890a1e8888573ae4372dac9&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Shutterstock / La Nación",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Deficit-turistico.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-turismo-noviembre-exterior-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JESHOOTS-com / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué destinos suben y cuáles bajan",
+   "carrusel": [
+    {
+     "etiqueta": "Noviembre",
+     "titular": "Salieron más de los que entraron",
+     "texto": "Viajaron al exterior **702.400 turistas** argentinos y llegaron **475.800** extranjeros, según el **INDEC**."
+    },
+    {
+     "etiqueta": "En el año",
+     "titular": "La brecha se achica",
+     "texto": "Entre enero y noviembre salieron **9,69 millones** de residentes, **13,4% menos** que en 2025. Los ingresos de extranjeros subieron **7,7%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-inversion-privada-caida",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "La inversión privada cayó 16,8%, la peor baja en dos décadas",
+   "resumen": "El retroceso va del primer trimestre de 2025 al tercero de 2026. La compra de máquinas y la construcción explican la mayor parte.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/politica/economia/la-inversion-privada-cayo-168-el-peor-retroceso-en-dos-decadas/12/2026/",
+   "fecha": "2026-12-23T12:00:00-03:00",
+   "tanda": "2026-12-23-2119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Si tenés un negocio, ¿pensás invertir en 2027 o esperar?",
+    "datoLocal": "El rubro más golpeado es la maquinaria hecha en el país. Las notas no traen datos separados de Rosario.",
+    "ideaNota": "Hablar con una metalúrgica de Rosario sobre si compró máquinas este año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Inversion-cero.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798025871673/sites/rosario3/img/2026/12/23/construccion_4.jpeg_1572130063.jpeg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-inversion-privada-caida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué sectores frenaron más",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Máquinas, 16,1% menos en un año",
+     "texto": "El dato compara el **tercer trimestre** con el de 2025. La construcción bajó **1,7%** y acumula más de **20%** de caída desde 2023."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Esperan un rebote parcial",
+     "texto": "Analistas citados por Rosario3 prevén una mejora en **2027**, con obra pública provincial en año electoral. No alcanzaría para **recuperar lo perdido**."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-temporal-100-reclamos",
    "cat": "alerta",
@@ -1684,71 +2203,6 @@
    ]
   },
   {
-   "id": "2026-12-23-capibaras-plantel-camisetas-2027",
-   "cat": "deporte",
-   "volanta": "RUGBY",
-   "titulo": "Capibaras XV mostró plantel y camisetas en el Hipódromo",
-   "resumen": "Son 41 jugadores para el Súper Rugby Américas 2027, 20 de ellos de Rosario. El debut será el 19 de febrero ante Peñarol, también en el Hipódromo.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/capibaras-xv-presento-su-plantel-y-nuevas-camisetas-para-el-super-rugby-americas-2027-20261223-0031.html",
-   "fecha": "2026-12-23T13:17:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Con cuál de las tres camisetas te quedás?",
-    "datoLocal": "El primer partido se juega en Rosario, el viernes 19 de febrero. El Jockey Club es el club que más jugadores aporta: siete.",
-    "ideaNota": "Llevar las camisetas a los clubes de la ciudad y que voten los pibes del rugby"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798042648137/sites/rosario3/img/2026/12/23/rugby_plantel_capiabaras_2027_crxdito_martxn_perego_prensa_capibaras_xv.jpeg_726409099.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Prensa Capibaras XV / M. Perego",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798043112793/sites/rosario3/img/2026/12/23/rugby_camisetas_capiabaras_2027_crxdito_martxn_perego_prensa_capibaras_xv.jpg_1121229225.jpg",
-     "fuente": "Rosario3",
-     "credito": "Prensa Capibaras XV / M. Perego",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.unosantafe.com.ar/p/3afd1fa3faf0f7d8ed9da9e7a9211633/adjuntos/204/imagenes/103/608/0103608752/642x0/smart/image.png",
-     "fuente": "Uno Santa Fe",
-     "credito": "Prensa Capibaras XV",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-capibaras-plantel-camisetas-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: TheOtherKev / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo son las camisetas nuevas",
-   "carrusel": [
-    {
-     "etiqueta": "El equipo",
-     "titular": "Seis refuerzos de afuera",
-     "texto": "Llegan, entre otros, **Tomás Bartolini**, excapitán de Tarucas, y el hooker **Ignacio Dorronsoro**, con cinco años en Italia. La pretemporada empieza el 14 de enero."
-    },
-    {
-     "etiqueta": "La camiseta",
-     "titular": "Tres provincias en un diseño",
-     "texto": "La alternativa une el **azul de Rosario**, el **celeste de Santa Fe** y el **rojo de Entre Ríos**. En su primer año llegaron a semifinales."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-ypf-paquetes-captura-internacional",
    "cat": "noticias",
    "volanta": "EL PAÍS",
@@ -1944,71 +2398,6 @@
    ]
   },
   {
-   "id": "2026-12-23-pullaro-reeleccion",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Pullaro y la reelección: ni la confirma ni la descarta",
-   "resumen": "El gobernador dijo en Reconquista que la candidatura para 2027 la tienen que discutir los 11 partidos que integran Unidos.",
-   "fuente": "RosarioPlus",
-   "url": "https://www.rosarioplus.com/actualidad/politica/pullaro-no-confirmo-pero------todavia-no-dije-que-si--a-la-reeleccion_a6b2bb210e3dc44542e080dee",
-   "fecha": "2026-12-23T08:38:00-03:00",
-   "tanda": "2026-12-23-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema tiene que resolver primero el próximo gobernador?",
-    "datoLocal": "En 2027 se elige gobernador en Santa Fe. La definición del oficialismo ordena también las candidaturas en Rosario.",
-    "ideaNota": "Preguntar en la peatonal qué balance hacen los rosarinos de la gestión provincial"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/dad44c411033452b0ae309184256360d/adjuntos/204/imagenes/102/760/0102760529/pullaro.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://infovera.com.ar/web/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-10.36.13-AM.jpeg",
-     "fuente": "InfoVera",
-     "credito": "InfoVera",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.venado24.com.ar/archivos24//uploads/2026/12/pullaro-michlig-chiarella.png",
-     "fuente": "Venado 24",
-     "credito": "Venado 24",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-pullaro-reeleccion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Engin_Akyurt / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate quiénes lo empujan a competir",
-   "carrusel": [
-    {
-     "etiqueta": "Qué dijo",
-     "titular": "La decisión queda en manos de Unidos",
-     "texto": "Pullaro respondió “todavía no dijimos que sí” y recordó que el frente reúne a **11 partidos**. Habló durante una entrega de viviendas en **Reconquista**."
-    },
-    {
-     "etiqueta": "Quiénes empujan",
-     "titular": "En el radicalismo ya lo lanzaron",
-     "texto": "El senador **Felipe Michlig** dio por iniciada la campaña en un encuentro de la UCR. El gobernador también nombró a **Leonel Chiarella**, titular del partido."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-recoleccion-navidad-rosario",
    "cat": "ahora",
    "volanta": "ROSARIO",
@@ -2054,71 +2443,6 @@
      "etiqueta": "Viernes y sábado",
      "titular": "El 25 no hay recolección",
      "texto": "El **viernes 25** piden no sacar residuos. Vuelve desde la **medianoche del sábado 26**, con refuerzo todo el día. Papeles y cartones de regalos, separados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-rambla-playa-crecida",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "La Rambla se achica: quedan entre 12 y 15 metros de playa",
-   "resumen": "El Paraná crecido y los camalotes le ganaron lugar a la arena. La medida surge de una recorrida periodística de este miércoles, no de un dato oficial.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/el-parana-avanza-sobre-la-playa-en-rosario-quedan-apenas-15-metros-de-arena-en-la-rambla_624222",
-   "fecha": "2026-12-23T09:06:00-03:00",
-   "tanda": "2026-12-23-1021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Fuiste a la Rambla estos días? Mandanos tu foto",
-    "datoLocal": "Si vas a la Rambla vas a encontrar menos arena y sectores con socavones donde no se puede pisar.",
-    "ideaNota": "Medir la playa con una cinta en la Rambla y comparar con fotos del verano pasado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/5d180f22-e9e1-4e85-a4ed-a795800e752e.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/resolve/post16x9/2026/12/Captura-de-pantalla-2026-12-23-095656-6b2bc6bb83e35.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/La-Rambla-pierde-ancho-de-playa-por-la-crecida-sostenida-del-rio-Parana.webp",
-     "fuente": "Rosario La Ciudad",
-     "credito": "Rosario La Ciudad",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-rambla-playa-crecida-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: shammiknr / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó la costa",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasa",
-     "titular": "El agua le ganó a la arena",
-     "texto": "Desde los canteros hasta el río quedan **entre 12 y 15 metros**. Hay **camalotes** acumulados en parte de la playa."
-    },
-    {
-     "etiqueta": "Por qué",
-     "titular": "Lluvias y agua que baja del norte",
-     "texto": "La crecida se alimenta del **norte del país** y de las lluvias recientes. Hay trabajos municipales en zonas con **socavones**, donde no se puede pisar."
     }
    ]
   },
@@ -2183,315 +2507,6 @@
      "etiqueta": "El trineo",
      "titular": "Un reno luminoso en el cielo",
      "texto": "Le sumó **luces** al equipo y armó un trineo con la silueta de un **reno**. Admitió que despegar así cuesta más."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-balance-consumidor-rosario",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Deudas en Rosario: los reclamos subieron 68% en un año",
-   "resumen": "Es el balance 2026 de la Oficina Municipal del Consumidor. En total abrió 9.394 casos, casi 45% más que en el período anterior.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/endeudamiento-rosario-crecieron-un-68-los-reclamos-deudas-y-refinanciaciones-n10298937.html",
-   "fecha": "2026-12-23T06:30:00-03:00",
-   "tanda": "2026-12-23-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo venís con la tarjeta y las cuotas a fin de año?",
-    "datoLocal": "La oficina atiende en Córdoba 852, de lunes a viernes de 8.30 a 16. También podés llamar gratis al 0800-666-8845.",
-    "ideaNota": "Pasar una mañana en la oficina de Córdoba 852 y contar tres casos reales, con consejos para frenar el hostigamiento por deudas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/8bc66de153230476557796cc89ac80a6/adjuntos/203/imagenes/102/428/0102428493/1200x675/smart/mercado-pagojpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/06/30/BAV-N84Ia_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/06/30/nDnYfsdwA_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Fernando Nicola / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-balance-consumidor-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué se reclama y dónde ir",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Las finanzas encabezan las quejas",
-     "texto": "Hubo **3.719 expedientes** financieros: **1.387** por deudas y refinanciaciones, **476** por estafas y delitos informáticos y **299** por hostigamiento al cobrar."
-    },
-    {
-     "etiqueta": "También suben",
-     "titular": "Alquileres y consorcios, con más casos",
-     "texto": "Vivienda sumó **2.033 actuaciones**, cerca de 42% más. En alquileres, el **71%** se resolvió a favor del consumidor; en telecomunicaciones, el **90%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-ventas-navidad-centro",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Navidad en el centro: repuntan las ventas y esperan empatar 2025",
-   "resumen": "La Asociación Empresaria notó más movimiento desde el jueves pasado. Dice que la gente elige sobre todo por precio.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/las-ventas-de-navidad-repuntan-en-el-centro-esperamos-igualar-lo-del-ano-pasado_624186",
-   "fecha": "2026-12-23T07:19:00-03:00",
-   "tanda": "2026-12-23-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto pensás gastar en regalos este año?",
-    "datoLocal": "Mañana, jueves 24, los comercios y supermercados de Rosario cierran a las 17 por un acuerdo del sector, según Ciudad de Rosario.",
-    "ideaNota": "Recorrer las peatonales el 23 a la tarde y preguntar qué se regala y cuánto se gasta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/86b13bce-7b9f-4541-8c38-7658ac354139.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://ciudadderosario.com/wp-content/uploads/2026/12/comercios-24-31-rosario-cordoba-corrientes.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Pablo D. Flores / CC BY-SA 2.5",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/Vidrieras_Navidad04-1024x684-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-ventas-navidad-centro-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá hasta qué hora podés comprar",
-   "carrusel": [
-    {
-     "etiqueta": "Las compras",
-     "titular": "El precio manda",
-     "texto": "Hay promos de bancos con hasta **30% de descuento** y **seis cuotas** sin interés. La AER todavía no dio cifras de ventas ni de ticket promedio."
-    },
-    {
-     "etiqueta": "Los horarios",
-     "titular": "El 24 y el 31, hasta las 17",
-     "texto": "Este miércoles los súper grandes estiran hasta **las 22**. El **viernes 25** no abren, y en el resto de los comercios decide cada dueño."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-detenido-ciclista-avellaneda",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Ciclista muerto en Avellaneda al 2600: detuvieron al conductor",
-   "resumen": "Manejaba una Hilux y había dado positivo de alcohol y cocaína. Había quedado libre después del choque y la PDI lo detuvo el martes a la noche.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/detuvieron-al-conductor-que-dio-positivo-de-alcohol-y-cocaina-tras-atropellar-y-matar-a-un-ciclista_624182",
-   "fecha": "2026-12-23T06:44:00-03:00",
-   "tanda": "2026-12-23-0719",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tendría que haber quedado detenido desde el primer momento?",
-    "datoLocal": "El choque fue en avenida Avellaneda al 2600 y la detención, en una casa de Valparaíso al 700.",
-    "ideaNota": "Recorrer Avellaneda al 2600 y preguntarles a vecinos y ciclistas cómo se vive el tránsito en la zona"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/658da423-72ec-4122-a0e3-b983ead50850.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/3aab2a43cd2fe4d90960074213bc7654/adjuntos/203/imagenes/103/604/0103604000/1200x675/smart/ciclista-embestido.jpg",
-     "fuente": "La Capital",
-     "credito": "Google Street View / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/cde53efb3ca6c609c26c8d48d0615899/adjuntos/203/imagenes/103/604/0103604094/642x0/smart/alcoholemia-positiva-2.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-detenido-ciclista-avellaneda-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jcx516 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo sigue la causa",
-   "carrusel": [
-    {
-     "etiqueta": "La detención",
-     "titular": "Lo buscaron en su casa",
-     "texto": "Es **Mauro C., de 35 años**. El test le había marcado **1,6 gramos** de alcohol por litro de sangre. Interviene el fiscal **Alejandro Ferlazzo**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Falta la audiencia imputativa",
-     "texto": "Será en el Colegio de Jueces, **sin fecha informada**. La víctima, Raúl Ludueña, tenía **82 años** según la policía; Cadena 3 menciona 85."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-bono-jubilados-enero",
-   "cat": "ahora",
-   "volanta": "JUBILADOS",
-   "titulo": "Jubilados: en enero vuelve el bono y sigue en $70.000",
-   "resumen": "Ya salió el decreto. Lo cobran completo quienes reciben hasta un haber mínimo; el resto, una parte o nada, según su ingreso.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/el-gobierno-confirmo-nuevamente-el-pago-del-bono-de-70000-para-jubilados-y-pensionados/",
-   "fecha": "2026-12-23T04:02:00-03:00",
-   "tanda": "2026-12-23-0719",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Para qué te alcanzan hoy $70.000?",
-    "datoLocal": "Corre para quienes cobran por ANSES en todo el país, también en Rosario. Se paga junto con el haber y no hay descuentos.",
-    "ideaNota": "Hablar con jubilados en la puerta de ANSES o de un centro de jubilados sobre cómo pasan las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://assets.iprofesional.com/assets/png/2024/09/584909.png",
-     "fuente": "iProfesional",
-     "credito": "iProfesional",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/02/m_1796222127_45799.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-bono-jubilados-enero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate quiénes lo cobran completo",
-   "carrusel": [
-    {
-     "etiqueta": "Quiénes",
-     "titular": "También la PUAM y las pensiones",
-     "texto": "Incluye **jubilaciones, PUAM y pensiones no contributivas**. Si cobrás más que la mínima, el bono solo completa hasta **mínima + $70.000**."
-    },
-    {
-     "etiqueta": "Cuánto",
-     "titular": "La mínima pasaría los $530.000",
-     "texto": "Según Mendoza Today, el haber mínimo sería de **$460.694** y con el bono llegaría a **$530.694**. Son valores estimados, a confirmar por ANSES."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-clima-nochebuena-alerta",
-   "cat": "alerta",
-   "volanta": "CLIMA",
-   "titulo": "Alerta en Rosario hoy y mañana: así vendría la Nochebuena",
-   "resumen": "Este miércoles sigue la alerta amarilla, con ráfagas que pueden llegar a 90 km/h. El jueves 24 hay otro aviso, para la madrugada y la mañana.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-alerta-amarillo-el-miercoles-y-tambien-el-jueves-n10299100.html",
-   "fecha": "2026-12-23T00:01:00-03:00",
-   "tanda": "2026-12-23-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cenás adentro o te la jugás con el patio?",
-    "datoLocal": "Para el jueves a la tarde y a la noche la chance de tormentas aisladas baja a un 40%, con 30 grados de máxima.",
-    "ideaNota": "Preguntar en la calle quién ya tiene plan B para la mesa de Nochebuena si llueve"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/dba46aff0bf380056532ba691ddddc2f/adjuntos/203/imagenes/103/608/0103608473/2026-12-22-clima-hrio-78890402.jpg",
-     "fuente": "La Capital",
-     "credito": "Héctor Rio / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2024/01/DSC_3448-1024x684.jpg",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-clima-nochebuena-alerta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Felix-Mittermeier / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá el pronóstico hasta el domingo",
-   "carrusel": [
-    {
-     "etiqueta": "Miércoles",
-     "titular": "Puede volver a la noche",
-     "texto": "Se esperan entre **22 y 31 grados**. La alerta es para la mañana, pero a la noche la probabilidad de tormentas llega al **70%**."
-    },
-    {
-     "etiqueta": "Las fiestas",
-     "titular": "Navidad inestable, finde mejor",
-     "texto": "**Jueves 24:** hasta 40% de chances de tormenta a la noche. **Viernes 25:** chaparrones y 30 grados. **Sábado y domingo:** parcialmente nublado, sin lluvias anunciadas."
     }
    ]
   }
