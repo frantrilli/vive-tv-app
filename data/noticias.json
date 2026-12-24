@@ -1,7 +1,794 @@
 {
- "actualizado": "2026-12-24T11:22:06-03:00",
- "tanda": "2026-12-24-1122",
+ "actualizado": "2026-12-24T12:21:08-03:00",
+ "tanda": "2026-12-24-1221",
  "items": [
+  {
+   "id": "2026-12-24-ruta-33-agua-ruta-9-cortada",
+   "cat": "alerta",
+   "volanta": "RUTAS",
+   "titulo": "¿Salís a la ruta? Agua en la 33 y corte total en la 9",
+   "resumen": "El problema en la 33 está entre Pujato y Zavalla. La 9 quedó cerrada entre Tortugas y la ruta provincial 15.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-region/en-vispera-navidad-el-agua-complica-el-transito-algunas-zonas-la-region-n10299374.html",
+   "fecha": "2026-12-24T11:25:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajás hoy para pasar Nochebuena? Contanos cómo está tu ruta",
+    "datoLocal": "El tramo anegado de la ruta 33 está a unos 50 kilómetros de Rosario, cerca del enlace con la A012, y no tenía carteles que avisen.",
+    "ideaNota": "Ir hasta Pujato y Zavalla a mostrar el estado de la calzada y hablar con quienes viajan por las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798118107292/sites/rosario3/img/2026/12/24/agua_acumulada_ruta_33.jpeg_1804594264.jpeg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/63a8f63786f03de8a2256e3d6e2a595a/adjuntos/203/imagenes/103/611/0103611494/642x0/smart/ruta-33-inundada.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/resolve/webp_16x9_1080/2026/12/WhatsApp-Image-2026-12-24-at-09-01-00-6b2d342466dee.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-ruta-33-agua-ruta-9-cortada-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: RonaldPlett / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué tramos conviene evitar",
+   "carrusel": [
+    {
+     "etiqueta": "Ruta 33",
+     "titular": "Unos 500 metros bajo el agua",
+     "texto": "Un canal desbordó por el agua que baja de los campos y tapó **ambas manos** entre **Pujato y Zavalla**. Los camiones levantan agua y dejan sin visión a los autos."
+    },
+    {
+     "etiqueta": "Ruta 9",
+     "titular": "Corte total cerca de Tortugas",
+     "texto": "Seguridad Vial de la Provincia informó el cierre entre **Tortugas y la ruta provincial 15** y pide **evitar la zona**. Con más lluvia en el pronóstico, el cuidado es extra al atardecer."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-estaciones-sin-nafta-nochebuena",
+   "cat": "ahora",
+   "volanta": "NOCHEBUENA",
+   "titulo": "Cargá nafta antes de las 22: esta noche cierran las estaciones",
+   "resumen": "No habrá venta de combustible desde las 22 de este jueves hasta las 6 del viernes. Se repite el 31 a la noche.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/informacion-general/suspenden-la-venta-de-combustibles-en-todo-el-pais-durante-las-noches-de-navidad-y-ano-nuevo-pid2575542",
+   "fecha": "2026-12-24T11:23:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ya llenaste el tanque o te agarró desprevenido?",
+    "datoLocal": "La medida es para todo el país, así que también alcanza a Rosario. Las tiendas de las estaciones tampoco atienden en ese horario.",
+    "ideaNota": "Recorrer estaciones de Rosario a la tarde y mostrar las filas de último momento"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Captura-de-pantalla-2026-12-24-112051-6b2d2af79a8ae.webp",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/e968a547-2f54-4597-8392-597ae1ce9c8d.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/90459a26-919d-4dec-a969-e0aa7cff079c.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-estaciones-sin-nafta-nochebuena-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: andreas160578 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los horarios de las dos noches",
+   "carrusel": [
+    {
+     "etiqueta": "Horarios",
+     "titular": "Ocho horas sin surtidores",
+     "texto": "El corte va de **22 a 6** en las dos noches: del **24 al 25** de diciembre y del **31 al 1° de enero**. Conviene cargar con tiempo si tenés que viajar."
+    },
+    {
+     "etiqueta": "Por qué",
+     "titular": "Quiénes sí pueden cargar",
+     "texto": "El descanso surge de los **convenios colectivos** del sector. Quedan guardias mínimas para **ambulancias, patrulleros, bomberos** y otros vehículos de emergencia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-bancos-31-diciembre-asueto-bcra",
+   "cat": "ahora",
+   "volanta": "BANCOS",
+   "titulo": "Bancos: el 31 podrían cerrar y no reabrir hasta el lunes 4",
+   "resumen": "El Banco Central le dio asueto a su personal el jueves 31 e invitó a las entidades a hacer lo mismo. No es obligatorio.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/el-bcra-dio-asueto-para-el-31-de-diciembre-habra-o-no-bancos-el-ultimo-dia-del-ano-20261224-0025.html",
+   "fecha": "2026-12-24T11:23:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Está bien que los bancos cierren el 31?",
+    "datoLocal": "Si los bancos adhieren, no habría atención en sucursales del jueves 31 al domingo 3 de enero. Hoy, 24, abren con normalidad.",
+    "ideaNota": "Consultar en las sucursales del centro si van a adherir y preguntarles a los clientes cómo se organizan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798122194214/sites/rosario3/img/2026/12/24/banco_nacion_rosario.jpg_2045344936.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/BPPIW5SZ7FBRPGJE6OPUWJDH2I.png?auth=4852f2bd82549964ce9c894dcdd4d1c477f8c8e76f9b07019a24193b03c76bfd&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Imagen ilustrativa / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/2ZQMG34I4FE2JMPT44XHLQ4X7U.png?auth=fadb1a817997c04eebdec6a325aecb9071272a5f857cce5981622c5877cabd84&smart=true&width=1200&height=669&quality=85",
+     "fuente": "Infobae",
+     "credito": "Imagen ilustrativa / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-bancos-31-diciembre-asueto-bcra-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: SatyaPrem / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué pasa hoy y el jueves 31",
+   "carrusel": [
+    {
+     "etiqueta": "Hoy",
+     "titular": "Este 24 hay atención",
+     "texto": "El Gobierno dio asueto a los estatales, pero **dejó afuera a los bancos**. Es la primera vez desde **2015** que abren un 24 de diciembre, según Infobae. El gremio lo criticó."
+    },
+    {
+     "etiqueta": "El 31",
+     "titular": "Depende de cada entidad",
+     "texto": "El Central **invitó** a bancos y casas de cambio a sumarse al asueto. Si lo hacen, serían **cuatro días** sin sucursales. La operatoria **digital** seguiría funcionando."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-linea-de-la-costa-todos-los-dias",
+   "cat": "noticias",
+   "volanta": "VERANO",
+   "titulo": "A la playa en bondi: la Línea de la Costa, todos los días",
+   "resumen": "Desde este viernes 25 deja de ser solo de fin de semana. Une el centro con Costa Alta hasta principios de marzo.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/sociedad/la-linea-de-la-costa-comienza-a-funcionar-todos-los-dias_a6b2d2d06e3dc44542e2f8ab0",
+   "fecha": "2026-12-24T11:34:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vas a la costa en colectivo, en bici o en auto?",
+    "datoLocal": "Sale de Rioja y Belgrano y pasa por La Florida, la Rambla Catalunya y las piletas del Parque Alem. El trasbordo con otras líneas urbanas es gratis.",
+    "ideaNota": "Hacer el recorrido completo un día de calor y medir cuánto tarda del centro a la playa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kahv9rqmd6ccdiud81l23vf67.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2024/09/linea-de-la-costa-2024-e1732819659609.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://ojodeprensa.com.ar/wp-content/uploads/2025/12/costa-scaled.jpg",
+     "fuente": "Ojo de Prensa",
+     "credito": "Ojo de Prensa",
+     "licencia": "medio",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá los horarios y por dónde pasa",
+   "carrusel": [
+    {
+     "etiqueta": "Horarios",
+     "titular": "De la mañana a la noche",
+     "texto": "El primer coche parte a las **8** desde **Rioja y Belgrano**. El último sale a las **21:35** desde **Costa Alta**. Desde noviembre circulaba solo los fines de semana."
+    },
+    {
+     "etiqueta": "Recorrido",
+     "titular": "Las paradas más buscadas",
+     "texto": "Conecta la **Estación Fluvial**, el Parque Alem, la **Rambla Catalunya**, La Florida, Costa Alta y el Paseo del Caminante. Se puede seguir en vivo por **Google Maps**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-colecta-incendio-italia-9-de-julio",
+   "cat": "noticias",
+   "volanta": "SOLIDARIDAD",
+   "titulo": "Incendio en Italia y 9 de Julio: colecta para una familia",
+   "resumen": "Ana, Darío y su hijo Enzo viven justo arriba de donde empezó el fuego. Sus vecinos juntan plata para los gastos urgentes.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/lanzaron-una-colecta-para-una-familia-del-edificio-del-centro-que-se-incendio-el-lunes-20261224-0012.html",
+   "fecha": "2026-12-24T09:13:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Podés dar una mano? Compartilo para que llegue a más gente",
+    "datoLocal": "Pasó en el centro de Rosario, en un edificio de ocho pisos de Italia y 9 de Julio. Se ayuda por transferencia al alias ANAPAIVA.85.",
+    "ideaNota": "Visitar a la familia, mostrar cómo quedó el departamento y contar qué les falta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798114146831/sites/rosario3/img/2026/12/24/befunky-collage_-26-.jpg_674070907.jpg",
+     "fuente": "Rosario3",
+     "credito": "Gentileza de la familia / Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/b0375b14043e619e199f336f2114a441/adjuntos/203/imagenes/103/606/0103606641/1200x675/smart/fuga-gas.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/76a0951829bb5d4dc5b38f6ef7a6f882/adjuntos/203/imagenes/103/606/0103606642/642x0/smart/fuga-gas01.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/d3ceedbe894f89ba3ae3e9a3655b030e/adjuntos/203/imagenes/103/606/0103606643/642x0/smart/fuga-gas02.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-colecta-incendio-italia-9-de-julio-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Hinnerwaeldler / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó y cómo ayudar",
+   "carrusel": [
+    {
+     "etiqueta": "Los daños",
+     "titular": "El calor arruinó el primer piso",
+     "texto": "El fuego empezó el **lunes 21** en el acceso a la cochera y llegó al gabinete de gas. En el departamento se cayeron revoques y quedaron **artefactos inutilizados**."
+    },
+    {
+     "etiqueta": "Cómo ayudar",
+     "titular": "Un alias para colaborar",
+     "texto": "El alias es **ANAPAIVA.85**, a nombre de **Ana Beatriz Paiva** (Banco Macro). La idea es cubrir lo urgente hasta que se defina si responde el **seguro**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-kudelka-dt-talleres-ex-newells",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Kudelka ya tiene club: tras irse de Newell’s, vuelve a Talleres",
+   "resumen": "El club cordobés lo anunció este jueves. Reemplaza a Omar De Felippe y arranca su segundo ciclo.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/talleres/vuelve-un-idolo-frank-dario-kudelka-fue-anunciado-oficialmente-como-nuevo-dt-de-talleres_624559",
+   "fecha": "2026-12-24T11:11:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Hincha leproso: ¿lo vas a extrañar a Kudelka?",
+    "datoLocal": "Dejó Newell’s por diferencias con la dirigencia en el armado del plantel. En el Parque lo sucede Eduardo Berizzo.",
+    "ideaNota": "Preguntarles a hinchas de Newell’s qué balance hacen de Kudelka y qué esperan de Berizzo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/kudelka-vuelve-a-la-t-B7TKNIDDAJGZJOKD65DZRYO6XY.jpg?auth=8d7502ebf730ecfaa6b8ecf68a4b07160818d5267a9a4ee47344e8d4b1cb23c5&width=1023",
+     "fuente": "El Doce",
+     "credito": "El Doce",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/b1ce6114-ed87-4227-82aa-f70cbf1904b2.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1772106465746/sites/rosario3/img/2021/03/11/kudelka_frank_dario.jpeg_760709586.jpeg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/kudelka-cursara-su-segundo-ciclo-en-talleres-TWIPA6M6AZDZXDTVB5YTOZUSBY.jpg?auth=a3e7e9f7521c66c228fbbe2d9b158e5697a28306fac8f813d5d9733176a4500e&width=767",
+     "fuente": "El Doce",
+     "credito": "El Doce",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-kudelka-dt-talleres-ex-newells-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/reel/DhVV6ipI-HC/",
+    "plataforma": "Instagram",
+    "autor": "@tallerescbaoficial",
+    "credito": "Video: @tallerescbaoficial en Instagram",
+    "nota": "Anuncio oficial del club. Insertado en las notas de Cadena 3 y Rosario3"
+   },
+   "carruselBajada": "Mirá los números de su primer ciclo",
+   "carrusel": [
+    {
+     "etiqueta": "Su historia",
+     "titular": "Dos ascensos seguidos",
+     "texto": "Dirigió a la T entre **2015 y 2018**: fueron **114 partidos**, con 60 triunfos, 35 empates y 19 derrotas. Subió dos categorías y la metió en la **Libertadores**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Presentación el martes",
+     "texto": "Se espera que hable el **martes próximo** junto al presidente **Andrés Fassi**. En Newell’s ya trabaja **Berizzo**, que sumó a Faravelli como primer refuerzo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-clorinda-rio-paraguay-record",
+   "cat": "alerta",
+   "volanta": "INUNDACIONES",
+   "titulo": "Clorinda: el río Paraguay superó el récord de 1983",
+   "resumen": "Llegó a 9,24 metros en Puerto Pilcomayo y sigue creciendo. El intendente pidió a los vecinos que se autoevacúen.",
+   "fuente": "El Comercial",
+   "url": "https://www.elcomercial.com.ar/59626-el-rio-paraguay-supero-en-clorinda-la-marca-historica-de-la-inundacion-de-1983",
+   "fecha": "2026-12-24T12:00:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o amigos en Formosa? Contanos cómo están",
+    "datoLocal": "El Paraguay desemboca en el Paraná, que ya pasó la marca de alerta en Rosario con 5,01 metros.",
+    "ideaNota": "Consultar a especialistas qué efecto puede tener esta crecida en la costa rosarina durante enero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.minutoya.com.ar/uploads/2026/12/23/1798035770497-image-2026-12-23t112202-950-social.jpg",
+     "fuente": "Minuto Ya",
+     "credito": "Minuto Ya",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/20261214_101544-1536x865-1-1024x577.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elterritorio-s3.cdn.net.ar/s3i233/2026/12/elterritorio/images/02/91/58/2915844_d37e262bc3d6500581fa72d36eadc34ee5688b71e7d72980742ae3b3513cc954/lg.webp",
+     "fuente": "El Territorio",
+     "credito": "Julián Grondona / El Territorio",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-clorinda-rio-paraguay-record-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Hermann / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto resisten las defensas",
+   "carrusel": [
+    {
+     "etiqueta": "El récord",
+     "titular": "Dos centímetros más que en 1983",
+     "texto": "La marca anterior era de **9,22 metros**, del 30 de mayo de 1983. El intendente **Ariel Caniza** pidió ir a zonas altas y habló de una crecida **sin precedentes**."
+    },
+    {
+     "etiqueta": "Las defensas",
+     "titular": "Filtraciones y bolsas de arena",
+     "texto": "Las barreras se hicieron para aguantar hasta **10,50 metros**, pero el miércoles hubo **dos filtraciones**. El paso a Paraguay por **Puerto Falcón** está cerrado desde el lunes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-milei-navidad-olivos-vacaciones-gabinete",
+   "cat": "noticias",
+   "volanta": "GOBIERNO",
+   "titulo": "Milei pasa la Navidad en Olivos y manda a descansar al Gabinete",
+   "resumen": "El Presidente se queda con sus perros por la pirotecnia. Los ministros podrán tomarse enero, con guardias mínimas.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/politica/la-navidad-de-milei-las-vacaciones-de-los-ministros-y-el-pedido-a-sus-funcionarios-akiUg3l3DNjH",
+   "fecha": "2026-12-24T08:50:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tus mascotas también sufren la pirotecnia? ¿Qué hacés para cuidarlas?",
+    "datoLocal": "En enero los ministerios nacionales trabajarán con guardias mínimas: conviene tenerlo en cuenta si tenés trámites pendientes.",
+    "ideaNota": "Hablar con veterinarios de Rosario sobre cómo cuidar a perros y gatos en Nochebuena"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/720-12-1.avif",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/099bdeef83dc-1365-x-766-3.jpg",
+     "fuente": "Perfil",
+     "credito": "AFP / Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1792415932389/sites/rosario3/img/2026/09/28/casa_rosada_jpg_25343506.jpg_1221028662.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-milei-navidad-olivos-vacaciones-gabinete-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JanDix / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué cambia para los ministros",
+   "carrusel": [
+    {
+     "etiqueta": "En Olivos",
+     "titular": "Una Nochebuena con sus perros",
+     "texto": "Milei eligió la quinta presidencial para **acompañar a los perros** por los estruendos. No está claro si estará **Karina Milei**. En su entorno dicen que **no se tomará vacaciones**."
+    },
+    {
+     "etiqueta": "El Gabinete",
+     "titular": "Enero libre y sin destinos vetados",
+     "texto": "A diferencia de 2024 y 2025, **no hay lugares prohibidos** para veranear. Habrá **guardias mínimas** y, si surge una urgencia, los funcionarios tendrán que **volver**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-arca-devolucion-30-dolar-tarjeta",
+   "cat": "noticias",
+   "volanta": "TU BOLSILLO",
+   "titulo": "¿Pagaste en dólares con tarjeta? Desde enero podés recuperar el 30%",
+   "resumen": "ARCA habilitará el 1° de enero el pedido por las percepciones de 2026. Vale para compras y gastos en el exterior.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/24/se-podra-solicitar-la-devolucion-del-30-de-impuestos-por-gastos-en-el-exterior-quienes-estan-habilitados-y-como-hacer-el-tramite/",
+   "fecha": "2026-12-24T08:15:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alguna vez pediste la devolución? ¿Te la pagaron?",
+    "datoLocal": "Si viajaste o compraste afuera desde Rosario, el trámite es online con clave fiscal y la plata se devuelve en pesos.",
+    "ideaNota": "Mostrar paso a paso el trámite con un contador rosarino"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/57SJQEGJHNHHRKM4K3LMC2Z5UI.png?auth=3e19db683c1a717f71d316d9831512f2cb8d9a66d2d1c68ace35ed55b5a4f3c7&smart=true&width=1200&height=655&quality=85",
+     "fuente": "Infobae",
+     "credito": "Imagen ilustrativa / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/LGENDQTHVNA6DIVQBCXDFAWPW4.jpg?auth=984f5589b5faf2e942a37fee939f391813e3d8f9d747ced08b785f42d87ad587&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://blogdelcontador.com.ar/wp-content/uploads/2026/12/compras-tarjeta-exterior-devolucion-percepcion-30-arca-2027-1400x900.jpg",
+     "fuente": "Blog del Contador",
+     "credito": "Blog del Contador",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-arca-devolucion-30-dolar-tarjeta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Brett_Hondow / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué trámite te toca hacer",
+   "carrusel": [
+    {
+     "etiqueta": "Sin Ganancias",
+     "titular": "Monotributistas y no inscriptos",
+     "texto": "Se pide en la web de ARCA, en **Devolución de percepciones**: una solicitud **por cada mes** de 2026. Hace falta **CBU propio** y domicilio fiscal electrónico."
+    },
+    {
+     "etiqueta": "Con Ganancias",
+     "titular": "Empleados con descuentos",
+     "texto": "Hay que cargar las percepciones en el **Siradig** (formulario 572) hasta el **31 de marzo de 2027**. El reintegro lo hace el **empleador**, hasta el total retenido en el año."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-brindis-dignidad-jubilados-rosario",
+   "cat": "noticias",
+   "volanta": "JUBILADOS",
+   "titulo": "Con pan y agua: así brindaron los jubilados en la peatonal",
+   "resumen": "El Brindis de la Dignidad se hizo el miércoles en Córdoba y San Martín. Reclamaron por haberes y remedios.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/jubilados-realizaron-el-tradicional-brindis-de-la-dignidad-en-rosario-con-pan-y-agua-y-reclamaron-mejoras-en-sus-haberes/",
+   "fecha": "2026-12-24T08:56:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo pasan las Fiestas los jubilados de tu familia?",
+    "datoLocal": "Fue en pleno centro de Rosario, con lluvia, y participó más de una docena de organizaciones.",
+    "ideaNota": "Acompañar a un jubilado rosarino a hacer las compras de Navidad y ver para qué le alcanza"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/jubilados-brindis-dignidad1.jpg",
+     "fuente": "Conclusión",
+     "credito": "Gentileza Amsafé Rosario / Conclusión",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.pagina12.com.ar/resizer/v2/V5J6CN7CHVAYNBEXVNL3HJ6WXA.jpg?smart=true&auth=c6731f844b6a6c183da8fdc4d69f0fb90d5509216338b840f6512d132c7698d5&width=1200&height=630",
+     "fuente": "Página 12",
+     "credito": "Gentileza / Página 12",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-brindis-dignidad-jubilados-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: congerdesign / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué pidieron",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Que la mínima cubra la canasta",
+     "texto": "Piden llevar el haber mínimo al valor de la **canasta básica**, que vuelvan los **medicamentos gratis**, transporte sin cargo y la defensa de **PAMI e IAPOS**."
+    },
+    {
+     "etiqueta": "La postal",
+     "titular": "Un arbolito con cajas de remedios",
+     "texto": "Decoraron el árbol de Navidad con **envases de medicamentos**. En noviembre, el día **18**, ya se habían movilizado por las calles de **Rosario**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-bajo-catamarca-estacion-electrica",
+   "cat": "noticias",
+   "volanta": "OBRAS",
+   "titulo": "Bajo Catamarca: tres ofertas para la obra eléctrica del centro",
+   "resumen": "La estación Belgrano tiene un presupuesto de más de $22.600 millones y busca reforzar la luz en el centro de Rosario.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/tres-ofertas-para-construir-la-nueva-estacion-transformadora-de-bajo-catamarca/",
+   "fecha": "2026-12-23T13:24:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se te corta seguido la luz en el centro?",
+    "datoLocal": "Apunta a la zona entre avenida Belgrano, bulevar Oroño y calle San Juan.",
+    "ideaNota": "Recorrer el Bajo Catamarca y mostrar cómo avanza la demolición"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://ojodeprensa.com.ar/wp-content/uploads/2026/12/2026-12-23NID_288310O_2.jpeg",
+     "fuente": "Ojo de Prensa",
+     "credito": "Gobierno de Santa Fe / Ojo de Prensa",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/bajo-catamarca-apertura-sobres-epe-1024x682-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-07.58.06.jpeg",
+     "fuente": "ON24",
+     "credito": "ON24",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-bajo-catamarca-estacion-electrica-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Camera-man / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto ofertó cada empresa",
+   "carrusel": [
+    {
+     "etiqueta": "Las ofertas",
+     "titular": "De $22.220 a $36.300 millones",
+     "texto": "La más baja es de **Tecsa y Montelectro**. Le sigue el grupo **Bauza, Proyección Electroluz y Coemyc**, con $22.874 millones. **Argencobra** pidió $36.300 millones."
+    },
+    {
+     "etiqueta": "Los plazos",
+     "titular": "Primero, terminar de demoler",
+     "texto": "Las viejas estructuras ya se están tirando abajo y el terreno debería quedar listo el **15 de febrero**. El plan también suma potencia a la **estación Sarmiento**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-papa-noel-en-vivo-santa-tracker",
+   "cat": "noticias-am",
+   "volanta": "NAVIDAD",
+   "titulo": "¿Por dónde anda Papá Noel? Así lo podés seguir en vivo",
+   "resumen": "Google muestra el recorrido del trineo en un mapa gratuito que se abre desde el celular o la compu.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/donde-esta-papa-noel-asi-podes-seguir-su-trineo-en-vivo-hasta-que-llegue-a-casa/",
+   "fecha": "2026-12-24T08:55:00-03:00",
+   "tanda": "2026-12-24-1221",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué hora llega Papá Noel a tu casa? ¿Quién se disfraza?",
+    "datoLocal": "Se espera que el trineo pase por la Argentina durante la noche de este jueves.",
+    "ideaNota": "Pedirles a las familias rosarinas videos de los chicos esperando a Papá Noel"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/santa8228.webp",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/MGDGITUED5BKRHK373Y6IZXNDA.png?auth=685e2503ae4b5a7e413d676ac20ecf5be07436d40d69e97cbe73b6c9d46b4baa&smart=true&width=1200&height=655&quality=85",
+     "fuente": "Infobae",
+     "credito": "Google / Infobae",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/22/MgQxjfCwjZ_1200x675.jpg",
+     "fuente": "Vía País",
+     "credito": "Freepik / Vía País",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-papa-noel-en-vivo-santa-tracker-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Marisa04 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí cómo seguir el trineo",
+   "carrusel": [
+    {
+     "etiqueta": "El mapa",
+     "titular": "Gratis y sin descargar nada",
+     "texto": "Se llama **Santa Tracker** y funciona desde **2004**. El viaje arrancó a las **7 de la mañana** de acá, cuando empezó la Navidad en el extremo oriental de Rusia."
+    },
+    {
+     "etiqueta": "Para chicos",
+     "titular": "Juegos mientras esperan",
+     "texto": "La página trae **juegos** navideños y actividades. Hay otra opción: **NORAD**, el comando de defensa de Norteamérica, que sigue a Papá Noel desde **1955**."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-banda-narco-exjefe-comunal",
    "cat": "noticias",
@@ -572,307 +1359,6 @@
    ]
   },
   {
-   "id": "2026-12-24-boca-premios-sudamericana-2026",
-   "cat": "deporte",
-   "volanta": "BOCA",
-   "titulo": "Cuánta plata le dejó a Boca ganar la Sudamericana",
-   "resumen": "Sumó US$16,28 millones en el año entre las dos copas. Para 2027 ya tiene otros US$4 millones asegurados.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/boca-juniors/la-millonaria-suma-que-gano-boca-por-la-copa-sudamericana-y-cuanto-asegurara-en-2027_624555",
-   "fecha": "2026-12-24T09:27:00-03:00",
-   "tanda": "2026-12-24-1122",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En qué debería gastar Boca esa plata?",
-    "datoLocal": "Entre todos, los clubes argentinos juntaron más de US$65 millones en las copas de 2026.",
-    "ideaNota": "Averiguar cuánto recibieron Central y Newell’s por sus últimas copas internacionales"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/cd2fe538-6b32-4830-b24c-12044ef8c05a.jpg?width=1200&height=798",
-     "fuente": "Cadena 3",
-     "credito": "Conmebol",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.todojujuy.com/p/399cad67c1f7f6386aeea91e1ed18f40/adjuntos/227/imagenes/003/492/0003492099/1200x675/smart/boca-juniors-le-gano-autoridad-atletico-mineiro-y-se-consagro-campeon-la-copa-sudamericana.png",
-     "fuente": "Todo Jujuy",
-     "credito": "Todo Jujuy",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.todojujuy.com/p/c4b76b3beef896045ff8dc6a8898bdb0/adjuntos/227/imagenes/003/492/0003492098/790x0/smart/miguel-merentiel-amplio-la-ventaja-barranquilla.jpg",
-     "fuente": "Todo Jujuy",
-     "credito": "Todo Jujuy",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-boca-premios-sudamericana-2026-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pasja1000 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá de dónde salió cada millón",
-   "carrusel": [
-    {
-     "etiqueta": "2026",
-     "titular": "US$10 millones por una final",
-     "texto": "La **Sudamericana** le dejó **US$13,35 millones**, con el premio por vencer a **Atlético Mineiro** incluido. El resto vino de la fase de grupos de la Libertadores."
-    },
-    {
-     "etiqueta": "2027",
-     "titular": "La Recopa puede sumar más",
-     "texto": "Tiene **US$3 millones** por jugar la Libertadores y **US$1 millón** por la Recopa. Si le gana a **Palmeiras**, agrega otros **US$2 millones**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-autos-nuevos-mas-vendidos-2026",
-   "cat": "noticias",
-   "volanta": "AUTOS",
-   "titulo": "Los 10 autos nuevos que más se vendieron en 2026",
-   "resumen": "El Yaris Cross sacó una ventaja enorme. De los 81 modelos que llegaron este año, uno solo se fabrica en el país.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/24/este-ano-llegaron-81-modelos-al-mercado-local-cuales-fueron-los-10-nuevos-autos-mas-vendidos-en-la-argentina/",
-   "fecha": "2026-12-24T06:00:00-03:00",
-   "tanda": "2026-12-24-1122",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te comprarías un auto chino?",
-    "datoLocal": "El ranking es nacional y solo toma los modelos lanzados en 2026: sirve para comparar antes de ir a la concesionaria.",
-    "ideaNota": "Preguntar en concesionarias rosarinas cuál es el modelo más pedido acá"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/S6M2FSBSN5DS7HLENLF3AVUBTI.jpg?auth=f56e3b9fd5bb60b252df88c7321e1f3cc8ddb65ee7dec23e0ecf8729cd498546&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/6GWYZ4DHRZABDMNV4ZIGAVU2QQ.jpg?auth=7edcd4d363dab8ce14a00f4d6d56aa3595785ea161bb8d4fc648e4b57b22026a&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/L43J33ZVV5ALVNT7YUPFZFOD5E.jpg?auth=f8ef5da759566ae30cc32f8e9007f8f9eda54174a56aa244399471a4ffb11c9b&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-autos-nuevos-mas-vendidos-2026-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Joenomias / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá el ranking completo",
-   "carrusel": [
-    {
-     "etiqueta": "Podio",
-     "titular": "Toyota ganó por mucha diferencia",
-     "texto": "1. **Yaris Cross**: 12.158. 2. **BYD Atto 2**: 4.349. 3. **Chery Tiggo 7**: 4.090. 4. Chevrolet Captiva: 3.917. 5. Peugeot Partner: 2.868."
-    },
-    {
-     "etiqueta": "Del 6 al 10",
-     "titular": "Uno solo es nacional",
-     "texto": "6. Honda WR-V. 7. Nissan Kait. 8. Renault Boreal. 9. Citroën Berlingo. 10. Chevrolet Sonic. El único fabricado acá, entre los 81, es la pickup **Renault Niagara**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-boxeador-argentino-preso-guaruja",
-   "cat": "noticias",
-   "volanta": "BRASIL",
-   "titulo": "Un boxeador argentino, preso por matar a un vendedor en Brasil",
-   "resumen": "Mariano Rico, de 29 años, manejaba alcoholizado según la policía. La víctima iba en bicicleta por la ciclovía, en Guarujá.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/un-boxeador-argentino-detenido-en-brasil-tras-atropellar-y-matar-a-un-vendedor-ambulante_624565",
-   "fecha": "2026-12-24T10:11:00-03:00",
-   "tanda": "2026-12-24-1122",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tiene que haber penas más duras por manejar alcoholizado?",
-    "datoLocal": "No hay un vínculo con Rosario en la nota. En plena temporada, Guarujá es un destino de playa cercano a San Pablo.",
-    "ideaNota": "Mostrar un control de alcoholemia en Rosario durante las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/80a87b43-52c5-481e-a30e-8ce7cfd5d91a.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/m_1798117264_73090.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-boxeador-argentino-preso-guaruja-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WikiImages / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dice la investigación",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "El auto se metió en la ciclovía",
-     "texto": "Fue el **lunes a las 6:20**. Murió **Ednaldo Paulo da Silva**, de 48 años, que vendía cocos y tenía dos hijos. Las cámaras grabaron el choque."
-    },
-    {
-     "etiqueta": "La acusación",
-     "titular": "Sin licencia y con alcohol",
-     "texto": "El test dio **0,23 mg/l**, con un límite de 0,04. Varios medios hablan de homicidio con **dolo eventual**; otros, de homicidio culposo. **No hay condena**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-internet-argentina-ranking",
-   "cat": "noticias",
-   "volanta": "INTERNET",
-   "titulo": "Internet: Argentina, puesto 56 en fijo y 70 en el celular",
-   "resumen": "La conexión hogareña supera a la mediana mundial, pero la móvil queda 38% abajo, según el índice de Ookla de noviembre.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/argentina-ranking-mundial-velocidad-internet-fija-movil/",
-   "fecha": "2026-12-23T12:05:00-03:00",
-   "tanda": "2026-12-24-1122",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo anda internet en tu barrio? Mandanos tu test",
-    "datoLocal": "El informe que cita la nota mide Buenos Aires y Córdoba, pero no trae datos de Rosario.",
-    "ideaNota": "Medir la velocidad del celular en cinco barrios de Rosario y comparar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/conectividad-internet-argentina-ranking-1024x768.avif",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/internet-conexion-ranking-mundial.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-23-internet-argentina-ranking-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: USA-Reiseblogger / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quién nos gana en la región",
-   "carrusel": [
-    {
-     "etiqueta": "En casa",
-     "titular": "Décimos en Latinoamérica",
-     "texto": "La mediana es de **153,37 Mbps** contra 144,78 del mundo. En la región lidera **Chile**, con 422,10. También están arriba **Uruguay y Paraguay**."
-    },
-    {
-     "etiqueta": "En el celular",
-     "titular": "Lejos de la mediana mundial",
-     "texto": "El país marca **71,61 Mbps** y el mundo, **115,95**. Buenos Aires va mucho mejor: **199,76** y puesto 36 entre 151 ciudades."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-alacranes-rosario-que-hacer",
-   "cat": "noticias",
-   "volanta": "ALACRANES",
-   "titulo": "Alacranes en Rosario: a qué hospital ir si te pica uno",
-   "resumen": "Los especialistas piden atención sobre todo con chicos y mascotas. En la provincia se registran más de 360 casos por año.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/alacranes-en-rosario-crecen-en-la-ciudad-y-alertan-por-chicos-y-mascotas/",
-   "fecha": "2026-12-23T16:03:00-03:00",
-   "tanda": "2026-12-24-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Encontraste alacranes en tu casa? Contanos en qué barrio",
-    "datoLocal": "Chicos: Hospital Vilela o Provincial. Adultos: HECA, Carrasco, Provincial o Centenario.",
-    "ideaNota": "Acompañar a un especialista a revisar desagües y cámaras en una casa rosarina"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/alacran-rosario-1024x576.avif",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/edf9ffb2c0e2f8ded5a3c5ed7152b69e/adjuntos/203/imagenes/100/025/0100025382/1200x675/smart/alacran-11jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital / Archivo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/de4bf7febb9e17d87b2608a54fd06a94/adjuntos/203/imagenes/102/060/0102060693/1200x675/smart/alacranes-peligro-rosario-santa-fejpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá qué hacer y adónde ir",
-   "carrusel": [
-    {
-     "etiqueta": "Si te pica",
-     "titular": "Agua, jabón, hielo y a la guardia",
-     "texto": "Nada de torniquetes ni remedios caseros. El suero es **gratuito** y se aplica solo si el cuadro lo pide. Los casos más graves se dan sobre todo en **menores de 12 años**."
-    },
-    {
-     "etiqueta": "En casa",
-     "titular": "Fumigar puede ser peor",
-     "texto": "El insecticida puede hacerlos salir de su refugio. Conviene **eliminar cucarachas**, poner **tela metálica** en los desagües, burletes en las puertas y sacar los escombros."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-apagon-norte-saenz-transener",
    "cat": "noticias",
    "volanta": "APAGÓN",
@@ -934,79 +1420,6 @@
      "etiqueta": "El cruce",
      "titular": "Nadie se hace cargo de la falla",
      "texto": "Sáenz rechazó que se culpe a los **aires acondicionados** y anunció denuncias. **Transener** y **Transnoa** sostienen que el problema no nació en sus instalaciones."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-cabotaje-santa-fe-puertos",
-   "cat": "noticias",
-   "volanta": "PUERTOS",
-   "titulo": "Barcos extranjeros entre puertos argentinos: qué espera Santa Fe",
-   "resumen": "Diputados convirtió en ley el nuevo régimen de cabotaje. La Provincia lo celebró porque apunta a bajar fletes; legisladores peronistas lo cuestionaron.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/santa-fe-celebro-la-nueva-ley-de-cabotaje-como-busca-reducir-costos-y-reactivar-sus-puertos/",
-   "fecha": "2026-12-24T08:36:00-03:00",
-   "tanda": "2026-12-24-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Más carga por el río o por la ruta? ¿Qué preferís?",
-    "datoLocal": "Según la Provincia, un convoy de 42 barcazas lleva lo mismo que 2.250 camiones.",
-    "ideaNota": "Hablar con trabajadores portuarios y transportistas de Rosario sobre el cambio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2023/02/BARCO006-1024x683.jpg",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/a60840d1435c252fb673ba4d03abd34b/adjuntos/239/imagenes/043/849/0043849549/730x0/smart/quourum-diputados.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/Maximiliano-Pullaro-Pablo-Javkin-Gustavo-Puccini-transporte-fluvial-1024x575-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/283b1aa8b8fed32712b66d66cb1dc9d0/adjuntos/239/imagenes/030/277/0030277212/1200x675/smart/ley-marina-mercante-la-declamacion-y-la-realidad.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-cabotaje-santa-fe-puertos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: analogicus / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué cambia y qué se discute",
-   "carrusel": [
-    {
-     "etiqueta": "La ley",
-     "titular": "Salió con 137 votos contra 102",
-     "texto": "Los buques de otra bandera podrán llevar carga entre puertos del país **sin permisos excepcionales**. El régimen anterior regía desde **1944**."
-    },
-    {
-     "etiqueta": "Las dos miradas",
-     "titular": "Fletes más bajos o menos trabajo local",
-     "texto": "La Provincia dice que la barcaza cuesta **tres veces menos** que el camión. El diputado santafesino **Diego Giuliano** advirtió que puede precarizar a los trabajadores."
     }
    ]
   },
@@ -1702,63 +2115,6 @@
    ]
   },
   {
-   "id": "2026-12-24-choque-junin-pasaje-1530",
-   "cat": "noticias",
-   "volanta": "TRÁNSITO",
-   "titulo": "Chocaron una moto y un auto en Junín: una joven, con fractura",
-   "resumen": "La acompañante de la moto, de 21 años, se quebró el fémur y sufrió un golpe en la cabeza. Está en el Hospital Centenario y los dos conductores quedaron detenidos.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/una-joven-sufrio-fractura-de-femur-y-un-traumatismo-de-craneo-tras-un-choque_624525",
-   "fecha": "2026-12-24T07:25:00-03:00",
-   "tanda": "2026-12-24-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué esquina de Rosario te parece la más peligrosa?",
-    "datoLocal": "Fue en Junín y Pasaje 1530, durante la madrugada de este jueves.",
-    "ideaNota": "Recorrer la esquina y preguntarles a los vecinos si hay choques seguido"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/6dd9532a-0120-410c-a116-61a70f97706b.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-07.22.36.jpeg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-choque-junin-pasaje-1530-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo están los heridos",
-   "carrusel": [
-    {
-     "etiqueta": "Los heridos",
-     "titular": "La joven perdió el conocimiento",
-     "texto": "El Sies le diagnosticó **fractura de fémur** y **traumatismo de cráneo**. El conductor de la moto, de 20 años, se lastimó una pierna y no necesitó internación."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Los dos conductores, a la comisaría",
-     "texto": "El auto, un Suzuki Fun, lo manejaba un hombre de **50 años**. Quedaron en la **Comisaría 12ª** mientras se hacen las pericias."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-parana-paraguay-catastrofe",
    "cat": "noticias",
    "volanta": "CRECIDA",
@@ -1885,79 +2241,6 @@
      "etiqueta": "Lo que falta",
      "titular": "Sin rivales ni fechas",
      "texto": "Hace falta el aval de la **FIFA** y de las otras asociaciones. DeporTV menciona a **Japón** como posible rival, pero no es oficial."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-ferrari-explica-salida-central",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Ferrari explicó por qué dejó Central: “Me dolió”",
-   "resumen": "El excoordinador de inferiores se suma al cuerpo técnico de Leonardo Ponzio en River. Asegura que había avisado a fines de noviembre que quería irse.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/paulo-ferrari-hablo-tras-su-salida-de-central-y-explico-por-que-se-fue-a-river-me-dolio-que-se-dijeran-pavadas-20261223-0072.html",
-   "fecha": "2026-12-23T21:47:00-03:00",
-   "tanda": "2026-12-24-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Hincha de Central: ¿entendés la decisión de Ferrari?",
-    "datoLocal": "Llevaba cuatro años trabajando en el club de Arroyito, del que además es hincha.",
-    "ideaNota": "Preguntar a hinchas de Central en Arroyito qué opinan de su paso a River"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798073223968/sites/rosario3/img/2026/12/23/ferrari.jpg_928314581.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f6aa42f8b29ad18ec5f50a83b8a41002/adjuntos/203/imagenes/103/605/0103605644/pf.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797865413276/sites/rosario3/img/2026/12/21/ferrari_version1797865412595.jpg_1194476301.jpg",
-     "fuente": "Rosario3 (otra nota)",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ETFYL4V25RFP3LMPHJX5VLI6QA.jfif?auth=864b16e7738122074162e5ffdc3386bfbba730763aa5671fd8b8a27f56728f87&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Prensa River",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Pablo D. Flores / CC BY-SA 3.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé su versión de la salida",
-   "carrusel": [
-    {
-     "etiqueta": "El llamado",
-     "titular": "Ponzio lo contactó el domingo",
-     "texto": "Fueron compañeros y ahora comparten cuerpo técnico. Antes de aceptar, Ferrari habló con **Gonzalo Belloso**, que según contó le **deseó lo mejor**."
-    },
-    {
-     "etiqueta": "Su descargo",
-     "titular": "Le molestó lo que se dijo en redes",
-     "texto": "Entiende el enojo de **algunos hinchas**, pero sostiene que trabajó a pleno hasta el **último día**. Su objetivo era volver al fútbol profesional."
     }
    ]
   },
@@ -2157,193 +2440,6 @@
    ]
   },
   {
-   "id": "2026-12-24-harry-potter-serie-messi",
-   "cat": "noticias-am",
-   "volanta": "SERIES",
-   "titulo": "Vuelve Harry Potter: la serie se estrena en plena Navidad",
-   "resumen": "HBO Max sube los dos primeros episodios este viernes 25 a las 5 de la mañana. Messi fue una de las caras de la campaña.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/zoom/la-serie-harry-potter-llega-hbo-max-el-estreno-el-spot-messi-y-la-polemica-j-k-rowling-n10299232.html",
-   "fecha": "2026-12-24T06:30:00-03:00",
-   "tanda": "2026-12-24-0717",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le das una chance al nuevo Harry o te quedás con las películas?",
-    "datoLocal": "El rosarino Lionel Messi protagonizó el spot de lanzamiento, que salió el 9 de diciembre.",
-    "ideaNota": "Juntar a fans rosarinos de la saga para ver el estreno y grabar sus reacciones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/33b66fba3eb01ff25d62298c9220b1fd/adjuntos/203/imagenes/103/610/0103610262/1200x675/smart/image-2026-12-23t161859095.jpg",
-     "fuente": "La Capital",
-     "credito": "HBO Max / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/631864_landscape.jpg",
-     "fuente": "iProfesional",
-     "credito": "Spot de HBO Max / iProfesional",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/3ea6d64347b268a2a1ddb808dd768180/adjuntos/203/imagenes/103/376/0103376230/642x0/smart/harry-potter.jpg",
-     "fuente": "La Capital",
-     "credito": "HBO Max / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-harry-potter-serie-messi-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: manseok_Kim / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá el calendario y el nuevo elenco",
-   "carrusel": [
-    {
-     "etiqueta": "Cuándo verla",
-     "titular": "Ocho capítulos hasta febrero",
-     "texto": "Después del estreno doble, sale un episodio cada **domingo a las 22**, del **3 de enero al 7 de febrero**."
-    },
-    {
-     "etiqueta": "Quién es quién",
-     "titular": "Tres caras nuevas en Hogwarts",
-     "texto": "**Dominic McLaughlin** es Harry, **Arabella Stanton** es Hermione y **Alastair Stout** es Ron. John Lithgow hace de Dumbledore."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-clima-nochebuena-rosario",
-   "cat": "alerta",
-   "volanta": "CLIMA",
-   "titulo": "Rosario: alerta amarilla a la mañana y mejora para Nochebuena",
-   "resumen": "Tras la alerta naranja prevista para la madrugada, el aviso baja a amarillo a la mañana. A la tarde y a la noche ya no hay alertas, aunque puede quedar alguna tormenta aislada.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/clima/clima-en-rosario-como-estara-el-tiempo-este-jueves-24-de-diciembre_624502",
-   "fecha": "2026-12-24T00:11:00-03:00",
-   "tanda": "2026-12-24-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Brindás adentro o te la jugás con la mesa en el patio?",
-    "datoLocal": "A la hora del brindis se esperan unos 26 grados, con chance de lluvia de entre 10 y 40%, según el pronóstico que publicó Radiofónica.",
-    "ideaNota": "Recorrer la ciudad a primera hora y mostrar cómo quedó después de la tormenta, barrio por barrio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/daabcb73-4d9f-457a-8f1a-3c2320a25540.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/711d4bf75d774982eebd35d52571b85f/adjuntos/203/imagenes/103/611/0103611111/2026-12-23-navidad-clima-by_vbenedetto-82963130.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/20261103_202828.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-clima-nochebuena-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo viene hasta el fin de semana",
-   "carrusel": [
-    {
-     "etiqueta": "Hoy",
-     "titular": "La mañana, el tramo para cuidarse",
-     "texto": "La alerta **amarilla** contempla tormentas con ráfagas de hasta **90 km/h**, posible granizo y entre **40 y 70 milímetros** de lluvia."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El sol vuelve el sábado",
-     "texto": "**Viernes 25:** nublado, con chance de lluvia. **Sábado 26 y domingo 27:** sin lluvias a la vista. El **martes 29** la máxima rondaría entre 33 y 35 grados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-gazzani-triple-crimen",
-   "cat": "noticias",
-   "volanta": "LOS MENORES",
-   "titulo": "A Gazzani lo acusan por el triple crimen en el que murió un bebé",
-   "resumen": "La Fiscalía lo señala como coautor del ataque de 2022 a la familia Caminos. El lunes responde la defensa y decide la jueza.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/un-triple-crimen-un-bebe-las-victimas-grave-acusacion-matias-gazzani-y-los-menores-n10299289.html",
-   "fecha": "2026-12-23T20:03:00-03:00",
-   "tanda": "2026-12-23-2220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué esperás de la Justicia en esta causa?",
-    "datoLocal": "El triple crimen fue en barrio 7 de Septiembre, en la zona de Colombia bis y Schweitzer.",
-    "ideaNota": "Repasar con un abogado penalista qué pasos siguen hasta un eventual juicio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/8dc32fe5-a4d8-430b-9fd8-475b38b84dee.jpg?width=1200&height=900",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/matias-gazzani-banda-los-menores-e1797721755444.jpg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-gazzani-triple-crimen-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué lo acusan",
-   "carrusel": [
-    {
-     "etiqueta": "Los cargos",
-     "titular": "Tres acusaciones de la Fiscalía",
-     "texto": "Jefe de **asociación ilícita**, coautor del **triple homicidio** del 23 de abril de 2022 e instigador de un ataque de noviembre de ese año con **dos heridos**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "La audiencia continúa el lunes",
-     "texto": "Los fiscales pidieron **prisión preventiva**. Por el triple crimen la pena prevista es **perpetua**. Por ahora es una acusación: no hay condena."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-colectivos-servicios-navidad",
    "cat": "ahora",
    "volanta": "NAVIDAD",
@@ -2454,71 +2550,6 @@
      "etiqueta": "La historia",
      "titular": "El 4 a 0 de 1927",
      "texto": "El **17 de julio de 1927** el Madrid pasó por el Parque en su gira americana y perdió **4 a 0**: uno de Aguirre, dos de Francia y uno de Libonatti."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-femicidio-lucia-fagunde-preventiva",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Femicidio de Lucía Fagunde: su pareja quedó en prisión preventiva",
-   "resumen": "Imputaron a un hombre de 26 años por el crimen de la joven de 23, baleada el 15 de diciembre. La familia se concentró en el Centro de Justicia Penal.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/femicidio-en-rosario-imputaron-a-joven-de-26-anos-por-el-crimen-de-su-pareja-y-quedo-preso_624379",
-   "fecha": "2026-12-23T16:43:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué falta para llegar a tiempo en los casos de violencia de género?",
-    "datoLocal": "El ataque fue en una casa de Carrasco al 2000, según la Fiscalía. Lucía murió horas después en el HECA.",
-    "ideaNota": "Hablar con la familia de Lucía y con organizaciones que acompañan a víctimas en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/L22SIZLNMFCHDPM5OWRWYM673Q.jpeg?smart=true&auth=e38d26dd3fedcc76d3a01469d81251b115ceeec873caec41923da11c324fc73e&width=1200&height=630",
-     "fuente": "Página 12",
-     "credito": "Gentileza / Página 12",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/548ece7e-0cc4-40f9-9d4d-16d48fd7b2e4.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/315514c94dbe96c170677eb4d378a0eb/adjuntos/203/imagenes/103/553/0103553440/2026-11-25-centro-justicia-penal-by_vbenedetto-82379642.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-femicidio-lucia-fagunde-preventiva-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pixel2013 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué dice la acusación",
-   "carrusel": [
-    {
-     "etiqueta": "La causa",
-     "titular": "Femicidio y arma de guerra",
-     "texto": "El juez **Alejandro Negroni** dictó la preventiva. El fiscal Urruticoechea lo acusa de **femicidio calificado** y de portar ilegalmente una pistola calibre 45."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Un vínculo con violencia, según Fiscalía",
-     "texto": "Para la acusación hubo **violencia física y psicológica** en una relación que empezó cuando ella tenía **13 años**. Al hombre lo detuvieron en el Hospital Alberdi."
     }
    ]
   }
