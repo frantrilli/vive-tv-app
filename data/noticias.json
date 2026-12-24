@@ -1,7 +1,820 @@
 {
- "actualizado": "2026-12-24T10:20:02-03:00",
- "tanda": "2026-12-24-1020",
+ "actualizado": "2026-12-24T11:22:06-03:00",
+ "tanda": "2026-12-24-1122",
  "items": [
+  {
+   "id": "2026-12-24-banda-narco-exjefe-comunal",
+   "cat": "noticias",
+   "volanta": "NARCOTRÁFICO",
+   "titulo": "Un exjefe comunal y un policía, presos por 900 kilos de cocaína",
+   "resumen": "Son diez los detenidos tras el tiroteo en el peaje de Solís. Las camionetas interceptadas habían salido de Rosario.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/seguridad/un-exjefe-comunal--un-policia-y-un-abogado-enredados-con-casi-900-kilos-de-cocaina_a6b2d2498e3dc44542e2e3d33",
+   "fecha": "2026-12-24T11:06:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué controles hacen falta en las rutas de la región?",
+    "datoLocal": "El convoy partió de Rosario y hubo allanamientos también en Roldán, además de Esperanza, San Justo, Laguna Paiva, Huanqueros y Santa Fe capital.",
+    "ideaNota": "Reconstruir en un mapa el recorrido de la droga, desde las avionetas hasta el peaje"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/xs_1798118412_84051.webp",
+     "fuente": "Elonce",
+     "credito": "Gobierno de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/e_1798118371_74857.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/e_1798118371_69258.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-9.42.51-AM-1.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/ce989d08-743e-40f2-8f11-f6cf83b0330b.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-banda-narco-exjefe-comunal-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: TheOtherKev / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes son los detenidos",
+   "carrusel": [
+    {
+     "etiqueta": "Detenidos",
+     "titular": "Quiénes cayeron",
+     "texto": "Walter Sola, expresidente comunal de **Villa Saralegui**, fue apresado con dos hijos. También un **policía en disponibilidad** y el abogado **Gastón Hominal**, en Esperanza."
+    },
+    {
+     "etiqueta": "La ruta",
+     "titular": "Dos avionetas y un cambio de plan",
+     "texto": "La hipótesis: el mal tiempo impidió aterrizar en el norte santafesino y la carga bajó en **Santiago del Estero**. Siguió por tierra. Hubo **13 allanamientos** en seis localidades."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-funes-sin-luz-fisherton-agua",
+   "cat": "alerta",
+   "volanta": "TEMPORAL",
+   "titulo": "Funes: barrios sin luz y semáforos apagados tras la tormenta",
+   "resumen": "En Fisherton el agua tapó buena parte de Juan B. Justo y Malavia. Los cortes se reportaron en la mañana de este jueves.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/cortes-de-luz-en-funes-y-anegamientos-en-fisherton-tras-las-tormentas-de-este-jueves-pid2575526",
+   "fecha": "2026-12-24T09:56:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Seguís sin luz? Contanos desde qué barrio y hace cuánto",
+    "datoLocal": "Los más complicados: calle Mendoza en dirección a Rosario y los barrios San Sebastián y Vida, en Funes. En Fisherton, Juan B. Justo y Malavia.",
+    "ideaNota": "Recorrer San Sebastián y Vida y mostrar cómo se preparan los vecinos para Nochebuena"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Captura-de-pantalla-2026-12-24-095524-6b2d1693a6e05.webp",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/29b563d0-c771-4755-856c-9740ad959215.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/Las-tormentas-provocan-cortes-de-luz-en-varios-sectores-de-Funes-y-sus-alrededores-1.webp",
+     "fuente": "Rosario la Ciudad",
+     "credito": "Rosario la Ciudad",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-funes-sin-luz-fisherton-agua-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Boyan_Chen / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué zonas están afectadas",
+   "carrusel": [
+    {
+     "etiqueta": "Funes",
+     "titular": "Casas y comercios a oscuras",
+     "texto": "El corte pega sobre todo en la zona de **calle Mendoza** y en los barrios **San Sebastián y Vida**. Hay **semáforos sin funcionar**: conviene manejar con cuidado."
+    },
+    {
+     "etiqueta": "Fisherton",
+     "titular": "El agua llegó a las entradas",
+     "texto": "En **Juan B. Justo y Malavia** se cubrió gran parte de la calzada y el agua alcanzó terrenos y accesos. También hubo daños en **columnas y árboles**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-ruta-11-reabrio-emilia-videla",
+   "cat": "alerta",
+   "volanta": "RUTA 11",
+   "titulo": "Reabrió la ruta 11 entre Emilia y Videla, pero todavía hay agua",
+   "resumen": "Vialidad Nacional levantó los desvíos este jueves a la mañana y pide bajar la velocidad entre los kilómetros 532 y 538.",
+   "fuente": "LT10",
+   "url": "https://www.lt10.com.ar/noticia/517280--reabrieron-la-ruta-11-entre-emilia-y-videla-con-agua-en-la-calzada",
+   "fecha": "2026-12-24T09:07:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajás por la 11 para las Fiestas? Contanos cómo está",
+    "datoLocal": "Si salís de Rosario hacia el norte, ya no hace falta desviarse en Nelson ni en Gobernador Crespo.",
+    "ideaNota": "Hablar con choferes y viajeros que llegan desde el norte a la Terminal de Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lt10.com.ar/multimedia/in1798114190113.png",
+     "fuente": "LT10",
+     "credito": "LT10",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://agenciafe.com/data/img_cont/img_imagenes/santa-fe-habilitaron-con-precaucion-el-transito-en-la-ruta-nacional-11-entre-emilia-y-vide-276056.webp",
+     "fuente": "AgenciaFe",
+     "credito": "AgenciaFe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/818b859d-1de8-474a-9165-4032e77b13fc.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-ruta-11-reabrio-emilia-videla-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AllThingsCoastal / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué tener en cuenta al pasar",
+   "carrusel": [
+    {
+     "etiqueta": "Qué cambió",
+     "titular": "Paso libre para todos los vehículos",
+     "texto": "El corte total había empezado el **miércoles** por las lluvias. Se levantaron los desvíos en **Nelson** (ruta 4) y **Gobernador Crespo** (ruta 39)."
+    },
+    {
+     "etiqueta": "Precaución",
+     "titular": "Agua entre los km 532 y 538",
+     "texto": "La calzada sigue con agua y las **banquinas están resbaladizas**. Vialidad mantiene el monitoreo y pide circular a **velocidad reducida**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-aeropuerto-rosario-masterplan",
+   "cat": "noticias",
+   "volanta": "AEROPUERTO",
+   "titulo": "Predio ferial, hotel y hangares: el plan para Fisherton",
+   "resumen": "La Provincia trabaja en un masterplan para casi 500 hectáreas del aeropuerto y quiere mostrárselo a los privados en 2027.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/el-aeropuerto-que-viene-predio-ferial-terminal-de-cargas-y-hangares-privados/",
+   "fecha": "2026-12-24T08:00:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué le falta al aeropuerto de Rosario?",
+    "datoLocal": "El proyecto es para el aeropuerto de Fisherton e incluye, a futuro, prolongar la avenida Jorge Newbery.",
+    "ideaNota": "Preguntarles a vecinos de Fisherton y a pasajeros qué priorizarían en el predio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/proyecto-aeropuerto-rosario1-1024x568.jpeg",
+     "fuente": "RedBoing",
+     "credito": "Gobierno de Santa Fe (imagen del proyecto)",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/proyecto-aeropuerto-rosario.jpg",
+     "fuente": "RedBoing",
+     "credito": "Imagen del proyecto / RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/gustavo-puccini-sobre-el-aeropuerto-de-rosario-1024x768-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2409a75330bb56d24447eacc8b373e3d/adjuntos/203/imagenes/102/839/0102839463/1200x675/smart/aeropuerto.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-aeropuerto-rosario-masterplan-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Kim_R_Hunter / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo sería el nuevo predio",
+   "carrusel": [
+    {
+     "etiqueta": "El proyecto",
+     "titular": "Cuatro negocios en un mismo lugar",
+     "texto": "Un **predio ferial**, un edificio de **oficinas y hotel**, un sector de **hangares privados** y una **terminal de cargas**, que es la parte más lejana en el tiempo."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Todavía es un diseño preliminar",
+     "texto": "El ministro **Gustavo Puccini** habló de licitaciones después de **2027**. No está definido qué pagaría la Provincia y qué los privados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-casa-prefabricada-condena-18-millones",
+   "cat": "noticias",
+   "volanta": "JUSTICIA",
+   "titulo": "Compró una casa prefabricada y no pudo vivir: cobrará $18 millones",
+   "resumen": "Pasó en Pueblo Irigoyen, en la provincia. La empresa Viviendas Don Palacios fue condenada a pagar esa suma más intereses.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/sociedad/una-empresa-debe-pagar--18-millones-por-una-casa-prefabricada-defectuosa_a6b2cfea4e3dc44542e2928d3",
+   "fecha": "2026-12-24T08:22:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Compraste una casa prefabricada? Contanos cómo te fue",
+    "datoLocal": "El caso es del interior santafesino y sirve de antecedente para quien contrate una vivienda de este tipo en la región.",
+    "ideaNota": "Consultar a un abogado y a Defensa del Consumidor qué revisar antes de firmar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b2cfea4e3dc44542e2928d3/facebook?v=870433e4684d6b23ffde5ba6fc6ee65f&s=f88bdd90cc0af4b89ac238b382fd44dc",
+     "fuente": "Rosario Plus",
+     "credito": "Rosario Plus",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/justicia-tribunales-rosario-PAMI.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-casa-prefabricada-condena-18-millones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Ralphs_Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué falló en la obra",
+   "carrusel": [
+    {
+     "etiqueta": "El caso",
+     "titular": "Humedad y fallas desde el inicio",
+     "texto": "El hombre firmó en **abril de 2022** por una vivienda de **60 m²** para su familia. La instalaron a comienzos de **2023** y tuvo filtraciones y problemas de estructura."
+    },
+    {
+     "etiqueta": "El fallo",
+     "titular": "La base estaba mal hecha",
+     "texto": "La jueza **Lucrecia Mantello** dio por probado que la **platea de hormigón** se ejecutó mal y dañó el resto. La Cámara no dio curso a la apelación del comprador."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-cines-rosario-cerrados-nochebuena",
+   "cat": "noticias-am",
+   "volanta": "CINES",
+   "titulo": "¿Plan de cine hoy? En Rosario están cerrados por Nochebuena",
+   "resumen": "Las salas vuelven este viernes 25 con horario reducido. Esta semana, además, no se renueva la cartelera.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/espectaculos/sin-estrenos-esta-semana-y-cines-cerrados-hoy-por-nochebuena-pid2575537",
+   "fecha": "2026-12-24T10:52:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué película ves siempre en Navidad?",
+    "datoLocal": "El viernes, según el complejo, las boleterías abren desde las 16 o desde las 18.",
+    "ideaNota": "Armar un ranking de películas navideñas votado por los rosarinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-24-104946-6b2d2391a23d1.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-cines-rosario-cerrados-nochebuena-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: dbreen / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuándo vuelven a abrir",
+   "carrusel": [
+    {
+     "etiqueta": "Hoy",
+     "titular": "Ninguna sala abre este 24",
+     "texto": "El día habitual de estrenos cayó en la **víspera de Navidad**, así que tampoco hay **películas nuevas** esta semana."
+    },
+    {
+     "etiqueta": "Mañana",
+     "titular": "Reabren el viernes, más tarde",
+     "texto": "Las boleterías arrancan **desde las 16 o las 18**, según el complejo. Siguen las películas que **ya estaban en cartel**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-milei-digamos-393-contador",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Contaron los “digamos” de Milei con Rosemblat: van 393",
+   "resumen": "El canal Gelatina juntó todas las veces en un video de poco más de tres minutos. Es una cuenta propia y avisan que pudo faltar alguna.",
+   "fuente": "Revista Noticias",
+   "url": "https://noticias.perfil.com/noticias/politica/el-contador-que-publico-gelatina-de-las-veces-que-milei-dijo-digamos.phtml",
+   "fecha": "2026-12-24T10:26:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál es tu muletilla? Confesala en los comentarios",
+    "datoLocal": "El dato para la sobremesa: equivale a un “digamos” cada 21 segundos.",
+    "ideaNota": "Salir a la peatonal y contarles las muletillas a los rosarinos en un minuto de charla"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/24/trim/1280/720/javier-milei-2380390.jpg",
+     "fuente": "Revista Noticias",
+     "credito": "Revista Noticias",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/javier-milei-pedro-rosemblat-entrevista-casa-rosada-recuento-digamos.jpeg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Elekes Andor / CC BY 4.0",
+     "licencia": "libre",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-milei-digamos-393-contador-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la muletilla",
+   "carrusel": [
+    {
+     "etiqueta": "La cuenta",
+     "titular": "Uno cada 21 segundos",
+     "texto": "La charla en Casa Rosada duró unas **dos horas y veinte**. Con **393** repeticiones, el promedio da una cada **21 segundos**."
+    },
+    {
+     "etiqueta": "En redes",
+     "titular": "No todos contaron lo mismo",
+     "texto": "En redes también circuló la cifra de **299**, sin un recuento verificado. La entrevista superó los **700 mil** espectadores simultáneos en YouTube."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-clan-monzon-lavado-preventiva",
+   "cat": "noticias",
+   "volanta": "SAN LORENZO",
+   "titulo": "Clan Monzón: tres acusados de lavado quedaron presos",
+   "resumen": "La Justicia federal les dictó la preventiva. Los investigan por inmuebles, vehículos y joyas que no coinciden con sus ingresos.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/prision-preventiva-para-tres-integrantes-del-clan-monzon-en-una-causa-federal-por-lavado-de-activos/",
+   "fecha": "2026-12-24T09:00:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alcanza con la cárcel o hay que ir por los bienes?",
+    "datoLocal": "La causa apunta a una banda del Cordón Industrial, con base en la zona de San Lorenzo.",
+    "ideaNota": "Explicar con un fiscal qué pasa con los bienes que se secuestran en causas narco"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://sl24.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-09.41.31-1.jpeg",
+     "fuente": "SL24",
+     "credito": "SL24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-clan-monzon-lavado-preventiva-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: qimono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué encontró la fiscalía",
+   "carrusel": [
+    {
+     "etiqueta": "La causa",
+     "titular": "Seis meses siguiendo el dinero",
+     "texto": "Los imputados son **Joana Monzón**, **Darío Rubén Correa** y un tercer hombre. Según la fiscalía, el patrimonio tendría origen en el **narcotráfico** y el tráfico de armas."
+    },
+    {
+     "etiqueta": "En la celda",
+     "titular": "Celulares dentro de los colchones",
+     "texto": "En requisas a las celdas de Monzón y Correa hallaron **teléfonos** y un **reloj inteligente**. La medida la dictó el juez **Rodrigues Da Crus** el miércoles."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-quinteros-vuelve-velez-2028",
+   "cat": "deporte",
+   "volanta": "VÉLEZ",
+   "titulo": "Quinteros vuelve a Vélez, donde fue campeón en 2024",
+   "resumen": "Firmó por dos temporadas, hasta diciembre de 2028. Toma el lugar que dejó Guillermo Barros Schelotto al irse a Racing.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/futbol/velez-vuelve-a-confiar-en-gustavo-quinteros-como-su-director-tecnico-hasta-2028_624552",
+   "fecha": "2026-12-24T09:05:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Segundas partes son buenas para un técnico?",
+    "datoLocal": "Será uno de los DT rivales de Central y Newell’s en la Liga Profesional 2027.",
+    "ideaNota": "Repasar qué técnicos volvieron a Central y a Newell’s y cómo les fue"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/1032a128-c02e-4fe5-a401-80ab82c30e27.jpg?width=1200&height=931",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/gustavo-quinteros-regresa-a-velez-donde-se-SFQFZJ4WYZHVNDBDHFDPIZSCIU.JPG?auth=300b2f2a234d0fa85b102f09077527cdd2464a06f8ecaf6ad479b87d6200be25&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Manuel Cortina / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/gustavo-quinteros-con-el-trofeo-de-la-liga-GIEWEGCXNFFAZCV3TW5WPBYQGE.jpg?auth=19777d0704f2fba6a4464bad4017565eaadbf8c919db24386c2f9e9ea425ce94&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Manuel Cortina / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-quinteros-vuelve-velez-2028-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué ganó en su primer ciclo",
+   "carrusel": [
+    {
+     "etiqueta": "Primer ciclo",
+     "titular": "Un título y tres finales perdidas",
+     "texto": "Ganó la **Liga Profesional 2024**. Ese año perdió las definiciones de la **Copa de la Liga**, la **Copa Argentina** y el **Trofeo de Campeones**."
+    },
+    {
+     "etiqueta": "Después",
+     "titular": "Gremio, Independiente y la vuelta",
+     "texto": "Dirigió poco tiempo en **Brasil** y luego a **Independiente**, hasta abril de 2026, sin títulos. Ahora le toca armar el plantel para **2027**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-boca-premios-sudamericana-2026",
+   "cat": "deporte",
+   "volanta": "BOCA",
+   "titulo": "Cuánta plata le dejó a Boca ganar la Sudamericana",
+   "resumen": "Sumó US$16,28 millones en el año entre las dos copas. Para 2027 ya tiene otros US$4 millones asegurados.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/boca-juniors/la-millonaria-suma-que-gano-boca-por-la-copa-sudamericana-y-cuanto-asegurara-en-2027_624555",
+   "fecha": "2026-12-24T09:27:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En qué debería gastar Boca esa plata?",
+    "datoLocal": "Entre todos, los clubes argentinos juntaron más de US$65 millones en las copas de 2026.",
+    "ideaNota": "Averiguar cuánto recibieron Central y Newell’s por sus últimas copas internacionales"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/cd2fe538-6b32-4830-b24c-12044ef8c05a.jpg?width=1200&height=798",
+     "fuente": "Cadena 3",
+     "credito": "Conmebol",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.todojujuy.com/p/399cad67c1f7f6386aeea91e1ed18f40/adjuntos/227/imagenes/003/492/0003492099/1200x675/smart/boca-juniors-le-gano-autoridad-atletico-mineiro-y-se-consagro-campeon-la-copa-sudamericana.png",
+     "fuente": "Todo Jujuy",
+     "credito": "Todo Jujuy",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.todojujuy.com/p/c4b76b3beef896045ff8dc6a8898bdb0/adjuntos/227/imagenes/003/492/0003492098/790x0/smart/miguel-merentiel-amplio-la-ventaja-barranquilla.jpg",
+     "fuente": "Todo Jujuy",
+     "credito": "Todo Jujuy",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-boca-premios-sudamericana-2026-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pasja1000 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá de dónde salió cada millón",
+   "carrusel": [
+    {
+     "etiqueta": "2026",
+     "titular": "US$10 millones por una final",
+     "texto": "La **Sudamericana** le dejó **US$13,35 millones**, con el premio por vencer a **Atlético Mineiro** incluido. El resto vino de la fase de grupos de la Libertadores."
+    },
+    {
+     "etiqueta": "2027",
+     "titular": "La Recopa puede sumar más",
+     "texto": "Tiene **US$3 millones** por jugar la Libertadores y **US$1 millón** por la Recopa. Si le gana a **Palmeiras**, agrega otros **US$2 millones**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-autos-nuevos-mas-vendidos-2026",
+   "cat": "noticias",
+   "volanta": "AUTOS",
+   "titulo": "Los 10 autos nuevos que más se vendieron en 2026",
+   "resumen": "El Yaris Cross sacó una ventaja enorme. De los 81 modelos que llegaron este año, uno solo se fabrica en el país.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/24/este-ano-llegaron-81-modelos-al-mercado-local-cuales-fueron-los-10-nuevos-autos-mas-vendidos-en-la-argentina/",
+   "fecha": "2026-12-24T06:00:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te comprarías un auto chino?",
+    "datoLocal": "El ranking es nacional y solo toma los modelos lanzados en 2026: sirve para comparar antes de ir a la concesionaria.",
+    "ideaNota": "Preguntar en concesionarias rosarinas cuál es el modelo más pedido acá"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/S6M2FSBSN5DS7HLENLF3AVUBTI.jpg?auth=f56e3b9fd5bb60b252df88c7321e1f3cc8ddb65ee7dec23e0ecf8729cd498546&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/6GWYZ4DHRZABDMNV4ZIGAVU2QQ.jpg?auth=7edcd4d363dab8ce14a00f4d6d56aa3595785ea161bb8d4fc648e4b57b22026a&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/L43J33ZVV5ALVNT7YUPFZFOD5E.jpg?auth=f8ef5da759566ae30cc32f8e9007f8f9eda54174a56aa244399471a4ffb11c9b&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-autos-nuevos-mas-vendidos-2026-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Joenomias / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá el ranking completo",
+   "carrusel": [
+    {
+     "etiqueta": "Podio",
+     "titular": "Toyota ganó por mucha diferencia",
+     "texto": "1. **Yaris Cross**: 12.158. 2. **BYD Atto 2**: 4.349. 3. **Chery Tiggo 7**: 4.090. 4. Chevrolet Captiva: 3.917. 5. Peugeot Partner: 2.868."
+    },
+    {
+     "etiqueta": "Del 6 al 10",
+     "titular": "Uno solo es nacional",
+     "texto": "6. Honda WR-V. 7. Nissan Kait. 8. Renault Boreal. 9. Citroën Berlingo. 10. Chevrolet Sonic. El único fabricado acá, entre los 81, es la pickup **Renault Niagara**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-boxeador-argentino-preso-guaruja",
+   "cat": "noticias",
+   "volanta": "BRASIL",
+   "titulo": "Un boxeador argentino, preso por matar a un vendedor en Brasil",
+   "resumen": "Mariano Rico, de 29 años, manejaba alcoholizado según la policía. La víctima iba en bicicleta por la ciclovía, en Guarujá.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/un-boxeador-argentino-detenido-en-brasil-tras-atropellar-y-matar-a-un-vendedor-ambulante_624565",
+   "fecha": "2026-12-24T10:11:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tiene que haber penas más duras por manejar alcoholizado?",
+    "datoLocal": "No hay un vínculo con Rosario en la nota. En plena temporada, Guarujá es un destino de playa cercano a San Pablo.",
+    "ideaNota": "Mostrar un control de alcoholemia en Rosario durante las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/80a87b43-52c5-481e-a30e-8ce7cfd5d91a.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/m_1798117264_73090.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-boxeador-argentino-preso-guaruja-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: WikiImages / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dice la investigación",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "El auto se metió en la ciclovía",
+     "texto": "Fue el **lunes a las 6:20**. Murió **Ednaldo Paulo da Silva**, de 48 años, que vendía cocos y tenía dos hijos. Las cámaras grabaron el choque."
+    },
+    {
+     "etiqueta": "La acusación",
+     "titular": "Sin licencia y con alcohol",
+     "texto": "El test dio **0,23 mg/l**, con un límite de 0,04. Varios medios hablan de homicidio con **dolo eventual**; otros, de homicidio culposo. **No hay condena**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-internet-argentina-ranking",
+   "cat": "noticias",
+   "volanta": "INTERNET",
+   "titulo": "Internet: Argentina, puesto 56 en fijo y 70 en el celular",
+   "resumen": "La conexión hogareña supera a la mediana mundial, pero la móvil queda 38% abajo, según el índice de Ookla de noviembre.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/argentina-ranking-mundial-velocidad-internet-fija-movil/",
+   "fecha": "2026-12-23T12:05:00-03:00",
+   "tanda": "2026-12-24-1122",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo anda internet en tu barrio? Mandanos tu test",
+    "datoLocal": "El informe que cita la nota mide Buenos Aires y Córdoba, pero no trae datos de Rosario.",
+    "ideaNota": "Medir la velocidad del celular en cinco barrios de Rosario y comparar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/conectividad-internet-argentina-ranking-1024x768.avif",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/internet-conexion-ranking-mundial.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-23-internet-argentina-ranking-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: USA-Reiseblogger / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quién nos gana en la región",
+   "carrusel": [
+    {
+     "etiqueta": "En casa",
+     "titular": "Décimos en Latinoamérica",
+     "texto": "La mediana es de **153,37 Mbps** contra 144,78 del mundo. En la región lidera **Chile**, con 422,10. También están arriba **Uruguay y Paraguay**."
+    },
+    {
+     "etiqueta": "En el celular",
+     "titular": "Lejos de la mediana mundial",
+     "texto": "El país marca **71,61 Mbps** y el mundo, **115,95**. Buenos Aires va mucho mejor: **199,76** y puesto 36 entre 151 ciudades."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-alacranes-rosario-que-hacer",
    "cat": "noticias",
@@ -377,193 +1190,6 @@
    ]
   },
   {
-   "id": "2026-12-24-capibaras-xv-plantel-2027",
-   "cat": "deporte",
-   "volanta": "RUGBY",
-   "titulo": "Capibaras XV mostró plantel y camisetas para el 2027",
-   "resumen": "La franquicia del Litoral presentó a sus 41 jugadores en el Hipódromo de Rosario. Debuta ahí mismo el 19 de febrero, contra Peñarol.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/capibaras-xv-presento-su-plantel-y-nuevas-camisetas-para-el-super-rugby-americas-2027-20261223-0031.html",
-   "fecha": "2026-12-23T13:25:00-03:00",
-   "tanda": "2026-12-24-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál de las tres camisetas te gusta más?",
-    "datoLocal": "Hay 20 jugadores de Rosario. Jockey Club es el club que más aporta, con siete.",
-    "ideaNota": "Entrevistar a los jugadores rosarinos en el arranque de la pretemporada"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798043112793/sites/rosario3/img/2026/12/23/rugby_camisetas_capiabaras_2027_crxdito_martxn_perego_prensa_capibaras_xv.jpg_1121229225.jpg",
-     "fuente": "Capibaras XV",
-     "credito": "M. Perego / Prensa Capibaras XV",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798042648137/sites/rosario3/img/2026/12/23/rugby_plantel_capiabaras_2027_crxdito_martxn_perego_prensa_capibaras_xv.jpeg_726409099.jpeg",
-     "fuente": "Capibaras XV",
-     "credito": "M. Perego / Prensa Capibaras XV",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798042779066/sites/rosario3/img/2026/12/23/rugby_camiseta_del_litoral_2027_crxdito_martxn_perego_prensa_capibaras_xv.jpeg_158021514.jpeg",
-     "fuente": "Capibaras XV",
-     "credito": "M. Perego / Prensa Capibaras XV",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/fc3b04fdc548d94b12c7ad4acf704bab/adjuntos/203/imagenes/103/608/0103608166/capi-plantel-e8e16c4.jpg",
-     "fuente": "La Capital",
-     "credito": "Gustavo de los Ríos / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes juegan y cuándo empieza",
-   "carrusel": [
-    {
-     "etiqueta": "El equipo",
-     "titular": "24 forwards, 17 backs y seis refuerzos",
-     "texto": "Los dirige **Nicolás Galatro**. Además de los siete de **Jockey**, hay cuatro de **Duendes**, tres de **Plaza** y tres de **Universitario** de Rosario."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Pretemporada desde el 14 de enero",
-     "texto": "El estreno en el Súper Rugby Américas es el **viernes 19 de febrero**. Una de las camisetas lleva los colores de **Rosario, Santa Fe y Entre Ríos**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-moneda-cataratas-bcra",
-   "cat": "noticias",
-   "volanta": "MONEDAS",
-   "titulo": "Las Cataratas ya tienen moneda propia: es de plata y a color",
-   "resumen": "El Banco Central emitió solo 2.500 piezas de colección. Se pueden pedir hasta las 0 del martes 29 de diciembre.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/24/el-bcra-lanzo-una-moneda-conmemorativa-de-uno-de-los-destinos-mas-populares-del-pais-como-es-y-donde-conseguirla/",
-   "fecha": "2026-12-24T01:58:00-03:00",
-   "tanda": "2026-12-24-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué lugar de Rosario pondrías en una moneda?",
-    "datoLocal": "El único punto de venta presencial que menciona la nota está en Buenos Aires: Reconquista 266.",
-    "ideaNota": "Visitar a coleccionistas de monedas de Rosario y ver sus piezas más raras"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.bcra.gob.ar/wp-content/uploads/foto-moneda-cataratas-del-iguazu-2026-anverso-y-reverso-1.png",
-     "fuente": "Banco Central",
-     "credito": "BCRA",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/2RBFI2SZEVCKNMGHH52YIWLQ7I.JPG?auth=07d04daff803cc84f1f7d17f283b28bf71322e3976d1753581cbd383d0704757&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-moneda-cataratas-bcra-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: MRublack / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí cómo es la pieza",
-   "carrusel": [
-    {
-     "etiqueta": "La moneda",
-     "titular": "Una mariposa delante de los saltos",
-     "texto": "Es de **plata 925**, mide **33 milímetros** y pesa **13,5 gramos**. El valor facial es de **$25**. Del otro lado está el Escudo Nacional."
-    },
-    {
-     "etiqueta": "La serie",
-     "titular": "Nueve países, una misma colección",
-     "texto": "Forma parte de la **XIV Serie Iberoamericana** y se acuñó en la **Casa de Moneda de España**. La anterior de Argentina fue la del **Puente de la Mujer**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-murio-georgina-melatini-surf",
-   "cat": "deporte",
-   "volanta": "DOLOR",
-   "titulo": "Murió a los 27 Georgina Melatini, figura del surf adaptado",
-   "resumen": "La Asociación de Surf Argentina confirmó la noticia. Fue medallista mundial y creó una escuela para que otras personas pudieran subirse a una tabla.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/murio-a-los-27-anos-georgina-melatini-destacada-referente-del-surf-adaptado-argentino-20261223-0044.html",
-   "fecha": "2026-12-23T16:09:00-03:00",
-   "tanda": "2026-12-24-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué deportista adaptado te inspira? Nombralo",
-    "datoLocal": "La nota no informa la causa de la muerte. Su nombre estuvo entre lo más buscado en Google en el país.",
-    "ideaNota": "Mostrar los espacios de deporte adaptado que funcionan en Rosario y el río"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://storage.lacapitalmdp.com/2024/11/Melatini-Pablo-Franco-1024x683.jpg",
-     "fuente": "La Capital de Mar del Plata",
-     "credito": "Pablo Franco / ISA",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://storage.lacapitalmdp.com/2024/11/Melatini-Sean-Evans-1024x683.jpg",
-     "fuente": "La Capital de Mar del Plata",
-     "credito": "Sean Evans / ISA",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798052696631/sites/rosario3/img/2026/12/23/surf.png_1563092755.png",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-murio-georgina-melatini-surf-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Kanenori / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé su historia con el mar",
-   "carrusel": [
-    {
-     "etiqueta": "Su camino",
-     "titular": "De la pileta a las olas",
-     "texto": "Nació con **mielomeningocele** y empezó nadando. A los **17 años** conoció el surf, y llegó a la **Selección argentina** de la disciplina."
-    },
-    {
-     "etiqueta": "Lo que deja",
-     "titular": "Medallas y una escuela propia",
-     "texto": "Ganó títulos **sudamericanos y latinoamericanos** y subió al podio en el Mundial. También fundó **Santa Surf**, dedicada al surf adaptado."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-parana-supera-alerta-rosario",
    "cat": "alerta",
    "volanta": "PARANÁ",
@@ -840,63 +1466,6 @@
    ]
   },
   {
-   "id": "2026-12-24-taser-santa-fe-51-usos",
-   "cat": "noticias",
-   "volanta": "SEGURIDAD",
-   "titulo": "Taser en Santa Fe: 29 de los 51 usos registrados fueron en Rosario",
-   "resumen": "El conteo arranca en septiembre de 2025, cuando la Policía empezó a usarlas. Las crisis de salud mental son el motivo más frecuente de los que detalla la nota.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe-la-provincia-registro-51-intervenciones-taser-y-monitorea-75-parejas-dispositivos-duales-n681125",
-   "fecha": "2026-12-23T12:45:00-03:00",
-   "tanda": "2026-12-24-0920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Estás de acuerdo con que la Policía use Taser?",
-    "datoLocal": "Además de los 29 casos de Rosario, hubo usos en Villa Gobernador Gálvez, Granadero Baigorria e Ibarlucea.",
-    "ideaNota": "Pedirle a la Provincia el detalle de los 29 casos y consultar a especialistas en salud mental"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e2bd9ad58bdc9f28f7b37c44c7ebbf47/adjuntos/203/imagenes/102/753/0102753552/1200x675/smart/armas-byrna-1810.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/59ebd22a25d6bf92d6e3bf82531a15ea/adjuntos/268/imagenes/003/966/0003966997/1200x675/smart/taser-1.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-taser-santa-fe-51-usos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: cocoparisienne / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé en qué casos se usaron",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Rosario, muy por encima de la capital",
-     "texto": "Son **29 registros** contra **9** en la ciudad de Santa Fe. La nota no aclara si todos fueron **disparos**. Había **350 operadores** habilitados al 1° de agosto."
-    },
-    {
-     "etiqueta": "Otro control",
-     "titular": "75 parejas con dispositivos duales",
-     "texto": "Son equipos que avisan si un **agresor** se acerca a una zona prohibida. La plataforma registró **68.478 eventos** en lo que va de **2026**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-brenda-perez-vivienda",
    "cat": "noticias",
    "volanta": "PÉREZ",
@@ -942,63 +1511,6 @@
      "etiqueta": "La campaña",
      "titular": "Ya apareció una cocina",
      "texto": "La ofreció una mujer durante la transmisión del caso. Lo más urgente es la **vivienda**, y también piden que **intervenga el municipio**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-murio-ricardo-degoumois",
-   "cat": "deporte",
-   "volanta": "AUTOMOVILISMO",
-   "titulo": "Murió a los 27 años Ricardo Degoumois, expiloto santafesino",
-   "resumen": "Nacido en Reconquista, corrió en el TC Mouras y el TC Pista, y tuvo su debut en el Turismo Carretera. En los últimos años trabajaba como abogado.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/automovilismo/automovilismo-murio-ricardo-degoumois-expiloto-de-tc-pista-a-los-27-anos-nid24122026/",
-   "fecha": "2026-12-24T07:57:00-03:00",
-   "tanda": "2026-12-24-0920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo viste correr? Dejale un mensaje a su familia",
-    "datoLocal": "Era de Reconquista, en el norte de Santa Fe, donde ejercía con su padre.",
-    "ideaNota": "Recordar su carrera con gente del karting santafesino, con respeto por la familia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://stactcwebimages.blob.core.windows.net/images/news/sin-slug/2026-12-23/ricardo-degoumois-crop-1798045777578-882657206.webp",
-     "fuente": "ACTC",
-     "credito": "ACTC",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/QMK6XMAHAFG4NK4PR6BV2DT6FA.jpg?auth=10c69b2579773bd90573deca75ed28b36329596ac300ba83c4a0389ed77e1c34&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-murio-ricardo-degoumois-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Picudio / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé su recorrido en las pistas",
-   "carrusel": [
-    {
-     "etiqueta": "Los comienzos",
-     "titular": "Campeón desde el karting",
-     "texto": "De chico ganó el **Panamericano de Easykart** en Venezuela. Después fue campeón de la **Fórmula Metropolitana** y llegó al automovilismo nacional."
-    },
-    {
-     "etiqueta": "En el TC",
-     "titular": "Dos triunfos en La Plata",
-     "texto": "Los logró en **2017** en el **TC Mouras**, con el equipo de Omar Martínez. Más tarde sumó **35 carreras** en el TC Pista, con **dos podios**."
     }
    ]
   },
@@ -1190,63 +1702,6 @@
    ]
   },
   {
-   "id": "2026-12-24-bar-alberdi-botellas-detenido",
-   "cat": "noticias",
-   "volanta": "ZONA NORTE",
-   "titulo": "Bar de Alberdi: detuvieron a un joven que tenía tres botellas",
-   "resumen": "Un joven de 19 años quedó detenido esta madrugada dentro del local, que tenía los ventanales dañados. Fuentes oficiales dicen que llevaba fernet, Cynar y ron.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/rompio-los-ventanales-de-un-bar-e-intento-llevarse-tres-botellas-fue-detenido_624527",
-   "fecha": "2026-12-24T07:37:00-03:00",
-   "tanda": "2026-12-24-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés un comercio? Contanos si te pasó algo así",
-    "datoLocal": "Fue cerca de las 3.45 en Alberdi 465 bis, en la zona norte de Rosario.",
-    "ideaNota": "Consultar a comerciantes de Alberdi cómo cuidan los locales durante las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/03ea0216-0dd4-42a6-b6b4-9903175e1811.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/09/policia-santa-fe.jpeg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-bar-alberdi-botellas-detenido-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué encontró la policía en el bar",
-   "carrusel": [
-    {
-     "etiqueta": "El aviso",
-     "titular": "Alertaron por un robo en curso",
-     "texto": "La policía llegó cerca de las **3.45** y vio rotos los vidrios del frente. El dueño, de **54 años**, autorizó el ingreso y adentro estaba el sospechoso."
-    },
-    {
-     "etiqueta": "La prueba",
-     "titular": "Secuestraron un pedazo de mampostería",
-     "texto": "Lo hallaron afuera y creen que **pudo usarse** para romper los ventanales. El detenido fue llevado a la **Comisaría 10ª**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-choque-junin-pasaje-1530",
    "cat": "noticias",
    "volanta": "TRÁNSITO",
@@ -1300,63 +1755,6 @@
      "etiqueta": "La investigación",
      "titular": "Los dos conductores, a la comisaría",
      "texto": "El auto, un Suzuki Fun, lo manejaba un hombre de **50 años**. Quedaron en la **Comisaría 12ª** mientras se hacen las pericias."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-ruta-11-cortada-emilia-videla",
-   "cat": "alerta",
-   "volanta": "RUTA 11",
-   "titulo": "¿Viajás al norte? La ruta 11 sigue cortada entre Emilia y Videla",
-   "resumen": "El agua acumulada mantiene cerrado el tramo y obliga a desviarse. El nivel empezó a bajar en la madrugada, según el presidente comunal de Emilia.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/la-ruta-11-sigue-cortada-entre-emilia-y-videla-las-cunetas-estan-tapadas-de-yuyos_624529",
-   "fecha": "2026-12-24T07:49:00-03:00",
-   "tanda": "2026-12-24-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés que viajar por la 11 en estas Fiestas?",
-    "datoLocal": "Afecta a quienes salen de Rosario hacia el norte provincial: ir de Emilia a San Justo suma más de 100 km.",
-    "ideaNota": "Consultar en la Terminal si hay demoras o cambios en los colectivos que van al norte"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/818b859d-1de8-474a-9165-4032e77b13fc.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/0ecce9e9609364a0981cd0b34ff5e63f/adjuntos/268/imagenes/003/864/0003864213/1200x675/smart/ruta-nacional-11-once-jpeg.jpeg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-ruta-11-cortada-emilia-videla-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: andrewtheshrew / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá por dónde hay que desviarse",
-   "carrusel": [
-    {
-     "etiqueta": "Los desvíos",
-     "titular": "Dos caminos alternativos",
-     "texto": "Una opción es la **ruta provincial 62** hasta María Luisa y de ahí a San Cristóbal. La otra es la **ruta provincial 1**, por la costa."
-    },
-    {
-     "etiqueta": "El reclamo",
-     "titular": "“Las cunetas están tapadas de yuyos”",
-     "texto": "Lo dijo **Adrián Constantin**, presidente comunal de Emilia, que apunta a la falta de mantenimiento. Una empresa ya inició **bacheo y corte de pasto**."
     }
    ]
   },
@@ -1824,71 +2222,6 @@
    ]
   },
   {
-   "id": "2026-12-24-santilli-jefatura-gabinete",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "Santilli candidato: ¿sigue o no como jefe de Gabinete?",
-   "resumen": "Milei ya lo eligió para pelear la gobernación bonaerense en 2027, pero no está resuelto si dejará el cargo para hacer campaña. En la Casa Rosada dicen que es pronto para hablar de eso.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/24/milei-acelera-las-definiciones-electorales-y-se-abre-un-interrogante-sobre-el-futuro-de-santilli-en-el-gabinete/",
-   "fecha": "2026-12-24T01:47:00-03:00",
-   "tanda": "2026-12-24-0717",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se puede ser funcionario y candidato al mismo tiempo?",
-    "datoLocal": "Como jefe de Gabinete coordina a los ministros nacionales; antes, desde Interior, era el nexo con los gobernadores.",
-    "ideaNota": "Preguntar en la peatonal si un funcionario tendría que renunciar para ser candidato"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/CDO4KBLJLZGONEHWTJRGSM4YMI.jpg?auth=a2569e037a94090531fc77969c8d13de7fe3f039d124ed88e89a47acff2b41d5&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/73240521_0.jpg?w=1200&h=630&crop=1&resize=1200,630",
-     "fuente": "Río Negro",
-     "credito": "Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/VFFC22LFJZBSFHFACYYKQ7FXU4.jpg?auth=5a5ec46bf55f8299e41278661034c2232ee3e277ee29fa38c6676487612e9073&smart=true&width=350&height=263&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-santilli-jefatura-gabinete-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Mampu / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué depende la decisión",
-   "carrusel": [
-    {
-     "etiqueta": "Las opciones",
-     "titular": "Quedarse o salir a hacer campaña",
-     "texto": "Puede seguir **hasta las elecciones de 2027** o ser reemplazado antes. La última palabra la tiene **Milei** y todavía **no hay fecha**."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "El calendario bonaerense, en duda",
-     "texto": "No se sabe si habrá **PASO** en la provincia ni si se votará **el mismo día** que para presidente. De eso dependen los tiempos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-clima-nochebuena-rosario",
    "cat": "alerta",
    "volanta": "CLIMA",
@@ -1950,258 +2283,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "El sol vuelve el sábado",
      "texto": "**Viernes 25:** nublado, con chance de lluvia. **Sábado 26 y domingo 27:** sin lluvias a la vista. El **martes 29** la máxima rondaría entre 33 y 35 grados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-playas-brasil-contaminadas",
-   "cat": "noticias",
-   "volanta": "VERANO",
-   "titulo": "¿Vas a Brasil? Crecen las playas no aptas para bañarse",
-   "resumen": "Un relevamiento de Folha de San Pablo marca que los puntos con la peor calificación subieron de 135 a 166 en un año. Hay sectores comprometidos en Camboriú, Bombinhas y Salvador.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/alertan-quienes-viajen-brasil-playas-contaminacion-fecal-n10299320.html",
-   "fecha": "2026-12-23T23:15:00-03:00",
-   "tanda": "2026-12-24-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te vas a Brasil este verano? ¿A qué playa?",
-    "datoLocal": "Si viajás, mirá antes los boletines oficiales: IMA en Santa Catarina, Cetesb en San Pablo e Inema en Bahía.",
-    "ideaNota": "Consultar en agencias de viaje rosarinas si los pasajeros preguntan por esto o cambian de destino"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/374f5e6bccd753455501cdfbeab163ab/adjuntos/203/imagenes/103/611/0103611065/2026-12-23-rio-janeiro.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/d336495b0dab209c46354eeed2e9586e/adjuntos/368/imagenes/100/445/0100445954/1000x0/smart/florianopolis-el-emblema-sureno.jpg",
-     "fuente": "Los Andes",
-     "credito": "Los Andes",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/9389dce9-99a8-4f7f-ac08-1499d2523d17.jpg?width=1200&height=752",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-23-playas-brasil-contaminadas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 1857643 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué playas están comprometidas",
-   "carrusel": [
-    {
-     "etiqueta": "Dónde",
-     "titular": "Camboriú, entre las más complicadas",
-     "texto": "En la playa central de **Balneario Camboriú**, **8 de 10** sectores dieron mal. En Santa Catarina son **69 de 263** puntos y en Salvador, **20 de 38**."
-    },
-    {
-     "etiqueta": "Cómo cuidarse",
-     "titular": "Después de la lluvia, mejor esperar",
-     "texto": "No te metas al mar por **24 a 48 horas** tras una lluvia fuerte. Evitá canales y **desembocaduras**, y ojo con que los chicos traguen agua."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-lali-pedro-te-amo",
-   "cat": "noticias-am",
-   "volanta": "LALI",
-   "titulo": "“Pedro te amo”: la respuesta de Lali tras el cruce con Milei",
-   "resumen": "La cantante apoyó a su marido en X y después deseó felices fiestas. En Instagram subió un tramo de “Fanático” en vivo.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/24/el-mensaje-de-lali-esposito-a-pedro-rosemblat-tras-su-entrevista-con-javier-milei/",
-   "fecha": "2026-12-23T21:05:00-03:00",
-   "tanda": "2026-12-23-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿El Estado tiene que contratar artistas para festivales?",
-    "datoLocal": "El debate toca a las fiestas populares: Milei sostuvo que no hay motivo para que el Estado financie a los artistas y Rosemblat lo discutió.",
-    "ideaNota": "Consultar a músicos y productores de la región cómo se financian los festivales del verano"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/VZXQOLIORZANRAB6G6GBOMG3PI.jpg?auth=623f0bb0f7da7d23795d856e37a287dede8aa98227cf7ff80636f2464447acbe&height=630&width=1200&quality=70&focal=1081%2C1165",
-     "fuente": "Canal 26",
-     "credito": "Instagram: Lali Espósito",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/12/24/trim/1140/641/lali-esposito-y-pedro-rosemblat-2380254.jpg",
-     "fuente": "Caras",
-     "credito": "Instagram / Caras",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/1e108e38-a529-454c-bb3a-06ca16c21a01.jpg?width=1200&height=1551",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-lali-pedro-te-amo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué publicó la cantante",
-   "carrusel": [
-    {
-     "etiqueta": "Los posteos",
-     "titular": "Dos mensajes cortos en X",
-     "texto": "Primero le dedicó unas palabras a **Rosemblat** y luego saludó por **las fiestas**. En esos textos **no nombró al Presidente**."
-    },
-    {
-     "etiqueta": "La canción",
-     "titular": "Eligió “Fanático” para Instagram",
-     "texto": "Es el tema que le dedicó a **Milei**, grabado en su show en **Vélez**. Lali y Rosemblat se casaron el **31 de octubre**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-quini-villa-nueva",
-   "cat": "noticias",
-   "volanta": "QUINI 6",
-   "titulo": "Navidad millonaria: ganó más de $3.050 millones en el Quini 6",
-   "resumen": "El único acertante de la Revancha jugó en Villa Nueva, Córdoba. En Siempre Sale hubo 20 ganadores y tres son de Santa Fe.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/informacion-general/un-ganador-del-quini-6-festeja-navidad-tres-mil-millones-pesos-n10299314.html",
-   "fecha": "2026-12-23T21:35:00-03:00",
-   "tanda": "2026-12-23-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué es lo primero que harías con $3.050 millones?",
-    "datoLocal": "Tres apostadores santafesinos acertaron cinco números en Siempre Sale y cobran $21.778.389 cada uno.",
-    "ideaNota": "Recorrer agencias de Rosario y preguntar qué números juega la gente para las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/46e0dde6f4bcb72a91f2b58173fba6d6/adjuntos/205/imagenes/103/610/0103610959/quini-6.jpg",
-     "fuente": "UNO Entre Ríos",
-     "credito": "UNO Entre Ríos",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/b0e4111ae3c50f2fa1317a7b6d8f1898/adjuntos/203/imagenes/103/610/0103610937/2026-12-23-quini-6.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/b524a443-d92c-4ca4-8b3f-1a86eeed60be.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-quini-villa-nueva-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ChiniGaray / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números que salieron",
-   "carrusel": [
-    {
-     "etiqueta": "Revancha",
-     "titular": "La jugada que valió una fortuna",
-     "texto": "Salieron **02, 04, 09, 10, 20 y 38**. El premio fue de **$3.050.435.074** para una sola boleta. No se conoce la identidad de quien ganó."
-    },
-    {
-     "etiqueta": "El próximo",
-     "titular": "El domingo hay $9.400 millones",
-     "texto": "**Tradicional** y **La Segunda** quedaron vacantes. El sorteo que viene es el **domingo 27** a las 21.15."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-mariana-techo-temporal",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Se les cayó el techo mientras dormían: una mamá pide ayuda",
-   "resumen": "Mariana, madre de siete, sacó a una de sus hijas de abajo de la chapa en pleno temporal. Ahora busca reconstruir la pieza.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/el-drama-de-mariana-tras-el-temporal-se-derrumbo-el-techo-sobre-la-cama-de-sus-hijos-y-pide-ayuda-para-reconstruir-su-casa-pid2575493",
-   "fecha": "2026-12-23T20:33:00-03:00",
-   "tanda": "2026-12-23-2220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Podés dar una mano con materiales o mano de obra?",
-    "datoLocal": "La casa está en Juan José Paso al 2100. Los datos para colaborar figuran en la nota de Telefe Rosario: conviene confirmarlos con la familia antes de difundirlos.",
-    "ideaNota": "Visitar a la familia, mostrar cómo quedó la pieza y armar la lista de lo que falta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Screenshot-2026-12-23-201027-6b2c5a58edbb5.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/d9b5d78d-3473-41dd-88f0-3160c937580f.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-mariana-techo-temporal-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Josch13 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue la noche del derrumbe",
-   "carrusel": [
-    {
-     "etiqueta": "El derrumbe",
-     "titular": "La rescataron entre dos",
-     "texto": "Cerca de la **una de la madrugada** cedieron la chapa y un tirante. Mariana y otra hija sacaron a la chica atrapada, y a la mamá un tirante le **golpeó la espalda**."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "La pieza quedó destruida",
-     "texto": "Los **vecinos** fueron los primeros en llegar. La familia necesita ayuda para **levantar de nuevo la habitación**. La nota no menciona respuesta oficial."
     }
    ]
   },
@@ -2373,70 +2454,6 @@
      "etiqueta": "La historia",
      "titular": "El 4 a 0 de 1927",
      "texto": "El **17 de julio de 1927** el Madrid pasó por el Parque en su gira americana y perdió **4 a 0**: uno de Aguirre, dos de Francia y uno de Libonatti."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-milei-rosemblat-que-dijo",
-   "cat": "ahora",
-   "volanta": "ENTREVISTA",
-   "titulo": "Milei y Rosemblat, cara a cara: jubilados, ANDIS y cruces",
-   "resumen": "El Presidente recibió al periodista en Casa Rosada y negó que se les pegue a los jubilados. El tramo más tenso fue por los audios que mencionan a su hermana Karina.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/politica/milei-nego-la-represion-a-jubilados-en-la-entrevista-con-pedro-rosemblat_a6b2c251be3dc44542e1b3205",
-   "fecha": "2026-12-23T16:53:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste la entrevista? ¿Qué momento te quedó?",
-    "datoLocal": "Uno de los temas fue la jubilación mínima, que la nota ubica en $453 mil: Milei admitió que puede ser poca plata.",
-    "ideaNota": "Preguntarles a jubilados en la peatonal qué les pareció lo que se dijo de sus haberes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Screenshot-2026-12-23-165126-6b2c262fc8d2c.webp",
-     "fuente": "Telefe Rosario",
-     "credito": "Captura Gelatina / Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/KF7NLWVI6ZHVTMCKGKPO64CHBQ.jpg?auth=7208c33028cf06ed5723340f145ef8d85c1c3ff5f750317bb7aca514d20a88fb&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Elekes Andor / CC BY 4.0",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    }
-   ],
-   "video": {
-    "url": "https://www.youtube.com/watch?v=lRtb_E_ve3k",
-    "plataforma": "YouTube",
-    "autor": "Gelatina",
-    "credito": "Video: Gelatina en YouTube",
-    "nota": "Transmisión original del canal que hizo la entrevista, insertada en la nota de Rosario3"
-   },
-   "carruselBajada": "Mirá los momentos más tensos",
-   "carrusel": [
-    {
-     "etiqueta": "Jubilados",
-     "titular": "“A los jubilados no se les pega”",
-     "texto": "Milei habló de infiltrados en las marchas y pidió tiempo para reformar el sistema. La charla salió en vivo por Gelatina y pasó los **550 mil espectadores** en minutos."
-    },
-    {
-     "etiqueta": "El cruce",
-     "titular": "La causa ANDIS, el pico de tensión",
-     "texto": "Consultado por presuntos sobreprecios en remedios, dijo que **Spagnuolo** debe defenderse en la Justicia y sostuvo que los audios sobre **Karina Milei** eran falsos."
     }
    ]
   },
