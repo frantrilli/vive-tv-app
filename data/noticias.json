@@ -1,7 +1,430 @@
 {
- "actualizado": "2026-12-24T17:20:45-03:00",
- "tanda": "2026-12-24-1720",
+ "actualizado": "2026-12-24T18:19:06-03:00",
+ "tanda": "2026-12-24-1819",
  "items": [
+  {
+   "id": "2026-12-24-espeleta-olimpico-avioneta",
+   "cat": "noticias",
+   "volanta": "NARCOTRÁFICO",
+   "titulo": "Un exolímpico de raíces rosarinas, preso por la avioneta con cocaína",
+   "resumen": "Carlos Espeleta, de 41 años, compitió en pesas en Beijing 2008. Es uno de los siete detenidos por el cargamento hallado en Piquillín, Córdoba; también cayó su padre.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/un-exdeportista-olimpico-rosarino-fue-detenido-una-causa-narcotrafico-cordoba-n10299460.html",
+   "fecha": "2026-12-24T17:27:00-03:00",
+   "tanda": "2026-12-24-1819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te acordabas de su paso por los Juegos Olímpicos?",
+    "datoLocal": "Según los investigadores, la familia tiene raíces en Rosario y el domicilio que figuraba en Marcos Juárez era temporario.",
+    "ideaNota": "Buscar a entrenadores y compañeros del levantamiento de pesas rosarino que lo conocieron"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/cae65b0db5216cc85b31c3a53fd74920/adjuntos/203/imagenes/103/612/0103612465/image-73.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/avion-bolivia-con-cocaina-cordoba.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/avioneta-piquillin.avif",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-espeleta-olimpico-avioneta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pezibear / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué encontraron en el operativo",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "La avioneta había salido de Bolivia",
+     "texto": "En el Cessna 206 había unos **450 panes de cocaína**, cerca de **480 kilos**. También secuestraron tres camionetas, un dron y antenas satelitales."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Seis meses de investigación",
+     "texto": "Hay **siete detenidos**, entre ellos dos pilotos bolivianos. Interviene la **Justicia federal**. La nota no incluye la versión de las defensas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-entradas-futbol-afa-2027",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Ir a la cancha en 2027: la general de Primera se va a $60.000",
+   "resumen": "La AFA aprobó una suba del 50% para la máxima categoría. También aumentan el ascenso y el futsal; la nota no precisa desde qué fecha rige.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/deportes/afa-aumento-el-precio-de-las-entradas-generales-para-2027-pid2575586",
+   "fecha": "2026-12-24T17:33:00-03:00",
+   "tanda": "2026-12-24-1819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto pagarías como máximo por una popular?",
+    "datoLocal": "En Primera, los jubilados pagarían $30.000 y los menores $15.000. En la Primera C, donde juegan Central Córdoba y Argentino, la general pasa a $35.000.",
+    "ideaNota": "Preguntar a hinchas de Central, Newell’s y Central Córdoba si van a poder seguir yendo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Screenshot-2026-12-24-173305-6b2d8184c2067.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1797625809216/sites/rosario3/img/2025/11/13/entrada_nob_coloso.jpg_506286608.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-entradas-futbol-afa-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tookapic / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los precios de cada categoría",
+   "carrusel": [
+    {
+     "etiqueta": "Primera",
+     "titular": "Cuánto sale la popular",
+     "texto": "La general llega a **$60.000**. Jubilados y pensionados: **$30.000**. Menores: **$15.000**."
+    },
+    {
+     "etiqueta": "El resto",
+     "titular": "El ascenso y el futsal también suben",
+     "texto": "Primera Nacional: **$45.000**. Primera C: de $24.000 a **$35.000**. Futsal: de $15.000 a **$25.000**. El fútbol femenino queda en $35.000."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-newells-vuelve-lunes-berizzo",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Newell’s vuelve el lunes: primer contacto del plantel con Berizzo",
+   "resumen": "Pasada la Navidad, los jugadores retoman el trabajo con el nuevo técnico. Por ahora hay un solo refuerzo, Lorenzo Faravelli, y varios nombres que podrían irse.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/horas-despues-del-brindis-newells-comenzara-pensar-el-inicio-una-nueva-temporada-n10299456.html",
+   "fecha": "2026-12-24T17:34:00-03:00",
+   "tanda": "2026-12-24-1819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué puesto tiene que reforzar sí o sí la Lepra?",
+    "datoLocal": "El regreso es el lunes 28, una semana antes que Central, que arranca el 4 de enero en Arroyo Seco.",
+    "ideaNota": "Estar en el primer entrenamiento y pedirles a los hinchas su once ideal"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/336287013f745c049179aca8f21e0e53/adjuntos/203/imagenes/103/608/0103608060/1200x675/smart/faravelli_berizzo.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/IMG_7355.JPG-1024x684-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-newells-vuelve-lunes-berizzo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KEREM_TASER / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate quiénes podrían irse",
+   "carrusel": [
+    {
+     "etiqueta": "El regreso",
+     "titular": "Berizzo se presenta ante el grupo",
+     "texto": "El plantel vuelve el **lunes**. Viene de quedar afuera de los playoffs del Clausura ante **Gimnasia**, en La Plata."
+    },
+    {
+     "etiqueta": "El mercado",
+     "titular": "Los que tienen pretendientes",
+     "texto": "Por **Guch** aparecen Racing y Vitória; por **Regiardo**, Independiente; y por **Gómez Mattar**, un club inglés. También podría salir Reinatti."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-malvinas-burnham-navidad",
+   "cat": "noticias",
+   "volanta": "MALVINAS",
+   "titulo": "Malvinas: el mensaje navideño del premier británico a los isleños",
+   "resumen": "Andy Burnham reiteró que las islas seguirán bajo dominio británico mientras sus habitantes lo quieran. Es su primer saludo de Navidad como primer ministro.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/24/el-mensaje-del-primer-ministro-del-reino-unido-a-los-habitantes-de-las-islas-malvinas-por-navidad-seguiran-siendo-britanicas-mientras-ustedes-lo-deseen/",
+   "fecha": "2026-12-24T17:27:00-03:00",
+   "tanda": "2026-12-24-1819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo te cayó el mensaje del primer ministro británico?",
+    "datoLocal": "El saludo también fue para las tropas instaladas en las islas. La Argentina mantiene su reclamo de soberanía.",
+    "ideaNota": "Conversar con veteranos de Malvinas de Rosario sobre el mensaje"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/2535fc5d3ccd510131f155e8fa96172f/adjuntos/326/imagenes/000/418/0000418499/1200x675/smart/andy-burnham-saludo-navidad-24-12-26.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://buenosairesherald.com/wp-content/uploads/2026/09/Andy-Burnham.jpg",
+     "fuente": "Buenos Aires Herald",
+     "credito": "Buenos Aires Herald",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/9235f93d856f9056c66608aa6f366d6c/adjuntos/326/imagenes/000/417/0000417597/790x0/smart/las-islas-malvinas.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-malvinas-burnham-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: u_z3u7n7e7 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé el contexto de la tensión",
+   "carrusel": [
+    {
+     "etiqueta": "El mensaje",
+     "titular": "Un saludo con definición política",
+     "texto": "**Burnham** les habló a los isleños y a las **tropas**, y prometió nuevas **obras de infraestructura**."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "Una relación con varios frentes",
+     "texto": "Hay una **denuncia penal argentina** por un avión que aterrizó en las islas el **9 de noviembre** y una disputa por el proyecto petrolero **Sea Lion**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-giuliani-huelga-hambre-navidad",
+   "cat": "noticias",
+   "volanta": "VENEZUELA",
+   "titulo": "Giuliani, preso en Venezuela, pasa la Navidad en huelga de hambre",
+   "resumen": "El abogado argentino está incomunicado en la cárcel de Yare II. Su familia no sabe nada de él desde el domingo 20.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/24/german-giuliani-el-argentino-preso-en-venezuela-pasara-la-navidad-en-huelga-de-hambre-e-incomunicado/",
+   "fecha": "2026-12-24T17:25:00-03:00",
+   "tanda": "2026-12-24-1819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué mensaje le mandarías a su familia esta noche?",
+    "datoLocal": "Fue detenido en mayo de 2025 y lo condenaron a 30 años de prisión hace dos semanas, el 10 de diciembre.",
+    "ideaNota": "Contactar a la familia para contar cómo pasa la Nochebuena"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/f74b5a6dd371b744ddd49e169fff35de/adjuntos/296/imagenes/009/686/0009686610/1200x675/smart/abogado-giuliani-preso-venezuela.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/1391caf4668ed64c7a66701f107e2da3/adjuntos/296/imagenes/009/693/0009693083/1200x675/smart/german-giuliani-1401202.webp",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-giuliani-huelga-hambre-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Ichigo121212 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué está reclamando",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Pide su libertad y que revisen las causas",
+     "texto": "También exige que vuelvan las **llamadas, visitas y paquetes**, que fueron suspendidos, y **atención médica** para los detenidos enfermos."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "De la detención a la condena",
+     "texto": "Lo detuvieron el **22 de mayo de 2025**. El **10 de diciembre** recibió una pena de **30 años**. Está preso en el estado Miranda."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-faustino-oro-olimpia-premeditado",
+   "cat": "deporte",
+   "volanta": "OLIMPIA",
+   "titulo": "“Fue premeditado”: el ajedrez no cree en el error con Faustino Oro",
+   "resumen": "El presidente de la federación argentina, Mario Petrucci, cuestionó que el chico no recibiera el Olimpia de Oro en la gala. Los organizadores sostienen que fue involuntario.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/deportes/el-presidente-la-fada-afirmo-que-el-error-faustino-oro-los-premios-olimpia-fue-premeditado-n258031",
+   "fecha": "2026-12-24T17:57:00-03:00",
+   "tanda": "2026-12-24-1819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Error o decisión? ¿Vos qué pensás?",
+    "datoLocal": "Faustino tiene 13 años y va a recibir igual el premio, que esa noche fue solo para Leandro Paredes.",
+    "ideaNota": "Visitar una escuela de ajedrez de Rosario y preguntar qué generó Faustino en los chicos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/41ddb91e5b9780d17147159f1042ae59/adjuntos/326/imagenes/000/418/0000418524/1200x675/smart/faustino-oro-jugando-ajedrez.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/f6f22b45961c03cfee3bafd336e450ed/adjuntos/296/imagenes/009/867/0009867860/1200x675/smart/faustino-oro-en-los-premios-.jpg",
+     "fuente": "A24",
+     "credito": "Prensa Premios Olimpia",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-faustino-oro-olimpia-premeditado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Ralf1403 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé las dos versiones del caso",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "Qué dijo la federación",
+     "texto": "**Petrucci** contó que sintió frustración en la gala y alivio cuando se admitió la falla. Le agradeció a **Daniel Scioli** por pedir transparencia."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "Qué explicó el organizador",
+     "texto": "El **Círculo de Periodistas Deportivos** habló de una falla de comunicación interna. El ganador se vota **online** el mismo día de la ceremonia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-luciano-herrera-gimnasia",
+   "cat": "deporte",
+   "volanta": "EX NEWELL’S",
+   "titulo": "Luciano Herrera no sigue en Pumas y lo quiere Gimnasia",
+   "resumen": "El extremo jujeño no se afirmó en México y el club lo dejará buscar equipo. Al Lobo le interesa, pero todavía no hay acuerdo.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/un-ex-newells-al-que-ya-no-quieren-mexico-podria-llegar-gimnasia-la-plata-n10299406.html",
+   "fecha": "2026-12-24T12:58:00-03:00",
+   "tanda": "2026-12-24-1819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gustaría que Herrera vuelva a Newell’s?",
+    "datoLocal": "En la Lepra jugó 46 partidos, con seis goles y cuatro asistencias. Había salido a préstamo a mitad de año.",
+    "ideaNota": "Preguntar a hinchas leprosos si le darían otra oportunidad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/15997da8986bf040ed3fa5e0a5687b69/adjuntos/203/imagenes/103/611/0103611892/1200x675/smart/image-4.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a60b791269ea3d3ac5684854dc2399d3/adjuntos/203/imagenes/102/810/0102810091/ver1.jpg?2025-11-14-19-50-02",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3f606a916ae2956e02be083a01dec200/adjuntos/203/imagenes/103/283/0103283150/1200x675/smart/image-2026-07-20t152813605.png",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-luciano-herrera-gimnasia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: derJani / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números que dejó en México",
+   "carrusel": [
+    {
+     "etiqueta": "En México",
+     "titular": "Pocos partidos y un solo gol",
+     "texto": "En **Pumas** jugó unos **diez partidos**, con **un gol** y una asistencia. Ya no lo tienen en cuenta."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "El técnico del Lobo lo pidió",
+     "texto": "**Ariel Pereyra** lo quiere en Gimnasia. El obstáculo sería la **mala relación** del club con el representante del jugador."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-pirotecnia-francia-segui",
    "cat": "noticias",
@@ -454,128 +877,6 @@
      "etiqueta": "El antecedente",
      "titular": "En 2010 identificaron a una víctima",
      "texto": "Era **Santiago Villanueva**, desaparecido desde **junio de 1978**. Estaba enterrado sin nombre en la sepultura **número 10** de ese cementerio."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-robo-camioneta-menores-lanus",
-   "cat": "noticias",
-   "volanta": "INSEGURIDAD",
-   "titulo": "Cinco menores armados le robaron la camioneta en Lanús",
-   "resumen": "Una cámara grabó cómo rodearon a la conductora, de 46 años, y se fueron con el vehículo. Después apareció, pero a ellos no los identificaron.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/robo-pirana-lanus-el-momento-el-que-5-menores-edad-interceptaron-una-mujer-y-escaparon-su-camioneta-n257994",
-   "fecha": "2026-12-24T11:48:00-03:00",
-   "tanda": "2026-12-24-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué recaudos tomás al entrar o salir con el auto?",
-    "datoLocal": "Desde septiembre rige el nuevo Régimen Penal Juvenil, que fija un máximo de 15 años de pena para adolescentes en todo el país.",
-    "ideaNota": "Consultar a un abogado penalista cómo se aplica el nuevo régimen juvenil en Santa Fe"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://cdn.jwplayer.com/v2/media/vQIsyHdM/poster.jpg?width=1280",
-     "fuente": "El Litoral",
-     "credito": "Cámara de seguridad / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elconurbano.com.ar/wp-content/uploads/2026/12/LADRONES.png",
-     "fuente": "El Conurbano",
-     "credito": "Cámara de seguridad / El Conurbano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-robo-camioneta-menores-lanus-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: TheDigitalWay / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo fue el robo",
-   "carrusel": [
-    {
-     "etiqueta": "El robo",
-     "titular": "La rodearon entre cinco",
-     "texto": "Tendrían **entre 10 y 16 años**, según C5N; otros medios hablan de edades más bajas. **Dos llevaban armas** y la amenazaron para sacarle el vehículo."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Interviene la Justicia juvenil",
-     "texto": "Ocurrió el **miércoles** en la calle **Montevideo**. Investiga la fiscal **Natalia Milione**, de Avellaneda-Lanús, con las imágenes de la zona."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-cayetana-alvarez-toledo-congreso",
-   "cat": "noticias",
-   "volanta": "MUNDO",
-   "titulo": "Una hispano-argentina preside el Congreso de España",
-   "resumen": "Cayetana Álvarez de Toledo, hija de madre argentina, fue elegida con 186 votos. Pasó la adolescencia en Buenos Aires.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/politica/cayetana-alvarez-de-toledo-la-hispano-argentina-que-presidira-el-congreso-espanol-aBKlx4I2VXwV",
-   "fecha": "2026-12-24T01:35:00-03:00",
-   "tanda": "2026-12-24-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sabías que tenía nacionalidad argentina?",
-    "datoLocal": "Tiene nacionalidad española, argentina y francesa. El cargo es la tercera autoridad del Estado español.",
-    "ideaNota": "Hablar con rosarinos que viven en España sobre cómo siguen el cambio político"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/alvarez-de-toledo-defendio-el-uso-del-espanol-ZQ5WUC6RMJCKHPXGKPP4WAHQUE.JPG?auth=438eb98d96311d97954b682f4408748e712b83cd1194de247886c49248671759&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Oscar del Pozo / AFP",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/08e72b7cb297-afp20261223e3ap8h9v1highresspainpoliticsparliament.jpg",
-     "fuente": "Perfil",
-     "credito": "AFP",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-diputada-del-partido-popular-cayetana-alvarez-J6VFNOLFGZDXJGSHDB5JQDQJZY.JPG?auth=feaf88f1421f18e076b50387a2e192b2cf14070a239c1de47d4036192e763472&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Oscar del Pozo / AFP",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-cayetana-alvarez-toledo-congreso-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: c1n3ma / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé su recorrido político",
-   "carrusel": [
-    {
-     "etiqueta": "La votación",
-     "titular": "Ganó con apoyo de Vox",
-     "texto": "La diputada del **Partido Popular** sumó **186 votos**. La socialista **Francina Armengol**, que ocupaba el cargo, obtuvo **157**."
-    },
-    {
-     "etiqueta": "Quién es",
-     "titular": "De Buenos Aires a Madrid",
-     "texto": "Tiene **52 años**, es doctora en Historia por **Oxford** y trabajó como periodista. Entró en política en **2006** y fue portavoz del PP hasta 2020."
     }
    ]
   },
@@ -1279,55 +1580,6 @@
    ]
   },
   {
-   "id": "2026-12-24-pistola-horno-pizza-santa-fe",
-   "cat": "viral",
-   "volanta": "SANTA FE",
-   "titulo": "Prendió el horno para la pizza y su pistola empezó a disparar",
-   "resumen": "Un cabo de Prefectura había guardado el arma ahí adentro y se olvidó. Pasó el martes en la capital provincial y no hubo heridos.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/santa-fe-prefecto-olvido-la-pistola-el-horno-lo-encendio-calentar-una-pizza-y-empezo-un-tiroteo-n258007",
-   "fecha": "2026-12-24T13:22:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué es lo más insólito que te olvidaste adentro del horno?",
-    "datoLocal": "Fue en la ciudad de Santa Fe, en un departamento de Quintana al 2000, barrio Sargento Cabral.",
-    "ideaNota": "Consultar a un especialista cómo se guarda un arma en casa de forma segura"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://cdnartic.ar/QRM4PX0hEBmp_cn2rIi3fcswpA4=/1200x630/smart/filters:format(jpeg):quality(70)/https://radiorafaela.cdnartic.ar/media/2026/12/una_pizza_con_extra_de_polvora_un_prefecto_olvido_su_pistola_dentro_del_horno_puso_a_cocinar_y_explotaron_las_balas.webp",
-     "fuente": "Radio Rafaela",
-     "credito": "Radio Rafaela",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-pistola-horno-pizza-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: px_steven_be / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué encontró al volver",
-   "carrusel": [
-    {
-     "etiqueta": "El olvido",
-     "titular": "Salió al quiosco y escuchó tiros",
-     "texto": "El hombre, de **32 años**, dejó la pizza calentándose y se fue a comprar. Al regresar oyó **detonaciones** que venían de su propia casa y llamó al **911**."
-    },
-    {
-     "etiqueta": "Qué sigue",
-     "titular": "Secuestraron el arma y la investigan",
-     "texto": "Se llevaron la **pistola reglamentaria** y los cargadores. Interviene la fiscal **María Laura Martí** y peritos de la PDI. **No hubo heridos.**"
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-paulon-juicio-politico-libra",
    "cat": "ahora",
    "volanta": "CONGRESO",
@@ -1373,177 +1625,6 @@
      "etiqueta": "El trámite",
      "titular": "Se presenta el 28 de diciembre",
      "texto": "El pedido original es de **febrero de 2025** y apunta a **mal desempeño** y eventuales delitos. Es una iniciativa opositora: todavía **no hay ninguna decisión** de Diputados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-pelea-colectivero-pasajero-moreno",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Quiso viajar sin pagar y terminó a las piñas con el colectivero",
-   "resumen": "Una pasajera filmó la pelea arriba de un coche de la línea 501, en Moreno, provincia de Buenos Aires. El video se hizo viral.",
-   "fuente": "Ámbito",
-   "url": "https://www.ambito.com/informacion-general/una-discusion-el-boleto-termino-las-pinas-un-colectivero-y-un-pasajero-moreno-n6359503",
-   "fecha": "2026-12-24T13:42:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste alguna pelea arriba del bondi? Contanos en qué línea",
-    "datoLocal": "Fue en el conurbano. En Rosario, el tema abre la charla sobre cómo trabajan los choferes y qué hacen si alguien no paga.",
-    "ideaNota": "Hablar con choferes rosarinos sobre qué hacen cuando alguien sube sin pagar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/5f1f2fe17157e2d37f84ee7f4d91cf63/adjuntos/239/imagenes/043/854/0043854562/1200x675/smart/pelea-colectivo-moreno.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f33a1a4f-942c-46c4-aee2-4568ec40dbc3.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-pelea-colectivero-pasajero-moreno-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: naeeeem / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo terminó el viaje",
-   "carrusel": [
-    {
-     "etiqueta": "La pelea",
-     "titular": "Del “no podés viajar” a los golpes",
-     "texto": "Fue el **miércoles a la tarde** en **Cuartel V**. El chofer no lo dejó viajar sin boleto, se insultaron y siguieron a las trompadas."
-    },
-    {
-     "etiqueta": "El final",
-     "titular": "Lo bajaron los propios pasajeros",
-     "texto": "El joven dejó el coche y el colectivo **siguió su recorrido**. Hasta la mañana del jueves **no había denuncias**, según el medio local SM Noticias."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-carniceria-bell-ville-motos",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Una carnicería cordobesa le regaló una moto a cada empleado",
-   "resumen": "Fue la familia Rosatti, de Bell Ville. El festejo circuló en redes y emocionó en plena previa de Navidad.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/carniceria-familiar-cordoba-regalo-una-moto-cada-uno-sus-empleados-las-fiestas-n258016",
-   "fecha": "2026-12-24T14:36:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué te regalaron en el laburo este año?",
-    "datoLocal": "Bell Ville queda en el sudeste de Córdoba, sobre el corredor que une esa provincia con Rosario.",
-    "ideaNota": "Preguntar en la peatonal qué recibió cada uno en su trabajo para las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/VNIBS42AVNCLNNURM2UB4XNMDA.jpg?auth=4405abdd2f4097a58a6af7904aa745f542e32be80a13df5bd24623a9d470efac&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ZTT4KNB2FFH4ZKAHR3JREWQS3E.jpg?auth=17c24c8edff8b87e2e23ea2b2246a672a56c8eac3f8ff0b784400ebc848566ba&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/7YF36AMUDFGOPES47XQ3DCGI44.jpg?auth=9cb187abfc575c7d9904a626f6656188ab833f5c28b5f41177be1f95ee5e7bea&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-carniceria-bell-ville-motos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Meromex / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las fotos del festejo",
-   "carrusel": [
-    {
-     "etiqueta": "La sorpresa",
-     "titular": "Una moto para cada integrante",
-     "texto": "La **Carnicería Rosatti** eligió las Fiestas para agradecer al equipo. Las notas **no dicen cuántas** motos entregó."
-    },
-    {
-     "etiqueta": "El mensaje",
-     "titular": "El agradecimiento de la familia",
-     "texto": "“Detrás de cada logro hay un equipo”, escribieron los **Rosatti** en el comunicado con el que contaron el regalo. La historia tuvo **repercusión nacional**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-robo-minimarket-san-martin-san-lorenzo",
-   "cat": "ahora",
-   "volanta": "CENTRO",
-   "titulo": "Robo en un minimarket: lo detuvieron cuando esperaba el colectivo",
-   "resumen": "Pasó en San Martín y San Lorenzo. Un empleado contó que al sospechoso no lo dejaron subir y la policía lo demoró ahí mismo.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/detuvieron-a-un-hombre-tras-un-robo-en-un-minimarket-en-pleno-centro-pid2575566",
-   "fecha": "2026-12-24T13:18:00-03:00",
-   "tanda": "2026-12-24-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés un comercio en el centro? Contanos si te robaron este año",
-    "datoLocal": "Fue en la esquina de San Martín y San Lorenzo. Según testigos, el local ya había pasado por situaciones parecidas.",
-    "ideaNota": "Recorrer los comercios de la cuadra y preguntar cómo se cuidan en las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Captura-de-pantalla-2026-12-24-131740-6b2d45c5f2f86.webp",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-robo-minimarket-san-martin-san-lorenzo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: MemoryCatcher / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo lo encontraron",
-   "carrusel": [
-    {
-     "etiqueta": "El robo",
-     "titular": "Agarró cosas cerca de la puerta",
-     "texto": "Después se quedó en la zona **esperando el colectivo**. La policía lo demoró en **San Martín y San Lorenzo**, en pleno centro."
-    },
-    {
-     "etiqueta": "Lo que no cierra",
-     "titular": "¿Vino, plata o espumante?",
-     "texto": "Los testigos **no coinciden** sobre qué se llevó: uno habló de una **botella de vino y dinero**, otro de un espumante. Sus pertenencias quedaron incorporadas a la causa."
     }
    ]
   },
@@ -1698,55 +1779,6 @@
      "etiqueta": "La defensa",
      "titular": "Dice que la compra está en regla",
      "texto": "Sus abogados presentaron **papeles de la compra**, hecha en septiembre. Belloso **no fue citado** a audiencia de formalización y los fiscales no pidieron otras medidas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-pirotecnia-san-lorenzo-clausuras",
-   "cat": "noticias",
-   "volanta": "SAN LORENZO",
-   "titulo": "Pirotecnia: clausuraron tres comercios en San Lorenzo",
-   "resumen": "También intimaron a dos particulares que vendían. Esta noche habrá restricciones en la costanera y controles de alcoholemia.",
-   "fuente": "SL24",
-   "url": "https://sl24.com.ar/pirotecnia-en-san-lorenzo-clausuraron-tres-comercios-e-intimaron-a-dos-particulares-en-el-inicio-del-operativo-de-navidad/",
-   "fecha": "2026-12-24T13:06:00-03:00",
-   "tanda": "2026-12-24-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En tu barrio se escucha menos pirotecnia que antes?",
-    "datoLocal": "Si vas a la costanera de San Lorenzo, no se podrá circular en auto por Colón entre bulevar Urquiza y San Luis.",
-    "ideaNota": "Acompañar un control nocturno y hablar con familias de chicos con autismo y dueños de mascotas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://sl24.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-24-130531.png",
-     "fuente": "SL24",
-     "credito": "SL24",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-pirotecnia-san-lorenzo-clausuras-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Till_Frers_Photography / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué controles hay esta noche",
-   "carrusel": [
-    {
-     "etiqueta": "Las clausuras",
-     "titular": "Dónde encontraron la venta",
-     "texto": "Los inspectores actuaron en los barrios **José Hernández, Bouchard y Moreno** y en el centro. Los casos pasaron al **Juzgado de Faltas**."
-    },
-    {
-     "etiqueta": "Esta noche",
-     "titular": "Costanera con acceso limitado",
-     "texto": "Trabajan **Policía, Prefectura y Gendarmería** en la zona del río. Habrá **alcoholemia** durante la madrugada del 25 y el esquema se repite en **Año Nuevo**."
     }
    ]
   },
