@@ -1,7 +1,633 @@
 {
- "actualizado": "2026-12-23T22:20:37-03:00",
- "tanda": "2026-12-23-2220",
+ "actualizado": "2026-12-23T23:21:15-03:00",
+ "tanda": "2026-12-23-2321",
  "items": [
+  {
+   "id": "2026-12-23-brian-bilbao-18-anios",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Brian Bilbao, 18 años de cárcel por traer cocaína en avionetas",
+   "resumen": "El juez federal Carlos Vera Barros aprobó un acuerdo con pena única por dos causas. Una es la de los 475 kilos secuestrados en Pueblo Andino.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/condenan-a-18-anos-de-prision-al-jefe-narco-brian-bilbao-por-contrabando-de-cocaina_624474",
+   "fecha": "2026-12-23T20:55:00-03:00",
+   "tanda": "2026-12-23-2321",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece una pena acorde al caso?",
+    "datoLocal": "La droga de una de las causas bajó en octubre de 2024 en Pueblo Andino, al norte de Rosario. El fallo lo firmó un juez federal rosarino.",
+    "ideaNota": "Repasar en un mapa las pistas clandestinas que aparecieron en la región y consultar a la fiscalía federal qué causas siguen abiertas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/1e016d7a-6b99-4ccc-bbe6-bfc37a8fffd8.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/fdf2c65595ae2ed734f5711f8811d0a2/adjuntos/203/imagenes/102/803/0102803527/1200x675/smart/brianbilbao.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-brian-bilbao-18-anios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: anaterate / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo operaba la banda",
+   "carrusel": [
+    {
+     "etiqueta": "La condena",
+     "titular": "Hubo acuerdo y no habrá juicio",
+     "texto": "Lo dieron por jefe de una **asociación ilícita** dedicada al contrabando. La pena única es de **18 años** e incluye uso de documento falso y resistencia a la autoridad."
+    },
+    {
+     "etiqueta": "La caída",
+     "titular": "Estuvo prófugo dos años",
+     "texto": "Lo buscaban desde **octubre de 2023**. Gendarmería lo detuvo en **noviembre de 2025** en Exaltación de la Cruz, en una camioneta con **956 kilos** de cocaína."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-di-maria-clasico-cumple",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Di María ya vio la fecha del clásico: caería en su cumpleaños",
+   "resumen": "Belloso contó que el Fideo le escribió apenas terminó el sorteo para avisarle. El partido con Newell’s quedó proyectado para el fin de semana del 14 de febrero.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/gonzalo-belloso-revelo-el-mensaje-que-recibio-angel-di-maria-el-sorteo-del-fixture-2027-n10299109.html",
+   "fecha": "2026-12-23T09:12:00-03:00",
+   "tanda": "2026-12-23-2321",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién se queda con el clásico del 14 de febrero?",
+    "datoLocal": "El clásico es por la fecha 4 del Apertura, en el Coloso Marcelo Bielsa. Falta que confirmen día y horario.",
+    "ideaNota": "Salir a la peatonal a pedirles a canallas y leprosos un pronóstico para el clásico del cumpleaños"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/8574419541b98553be63e1ec64f409e1/adjuntos/150/imagenes/043/666/0043666655/di-maria-2.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/31fe6fcf94ac488e837e6ef8bc27288e/adjuntos/203/imagenes/102/878/0102878534/belloso.JPG",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-di-maria-clasico-cumple-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuándo se juegan los clásicos",
+   "carrusel": [
+    {
+     "etiqueta": "La coincidencia",
+     "titular": "Cumple 39 el 14 de febrero",
+     "texto": "El presidente de Central reveló el mensaje en **DSports Radio**. El partido va por la **fecha 4 del Apertura** en cancha de Newell’s, aunque el día **no está confirmado**."
+    },
+    {
+     "etiqueta": "El segundo",
+     "titular": "La revancha, en Arroyito",
+     "texto": "El otro clásico es por la **fecha 4 del Clausura**, el fin de semana del **25 de julio**, en el **Gigante**. También resta la programación definitiva."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-rosemblat-ciclista-casa-rosada",
+   "cat": "viral",
+   "volanta": "TENSIÓN",
+   "titulo": "Un ciclista le cortó el paso a Rosemblat al salir de la Rosada",
+   "resumen": "Pasó después de la entrevista con Milei: el hombre se plantó delante de la camioneta del conductor. Quedó registrado en fotos y video.",
+   "fuente": "Ciudad Magazine",
+   "url": "https://www.ciudad.com.ar/espectaculos/2026/12/23/asi-fue-el-incidente-que-sufrio-pedro-rosemblat-al-salir-de-su-entrevista-con-javier-milei/",
+   "fecha": "2026-12-23T21:30:00-03:00",
+   "tanda": "2026-12-23-2321",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste la entrevista? ¿Qué te pareció?",
+    "datoLocal": "La charla se siguió por streaming en todo el país: según A24, superó los 700 mil espectadores simultáneos.",
+    "ideaNota": "Preguntar en la calle quién vio la entrevista y si se informan más por streaming que por la tele"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ciudad.com.ar/resizer/v2/el-tenso-episodio-de-pedro-rosemblat-a-la-salida-de-la-rosada-fotos-rs-fotos-FY4LR4JJWBGRVGSQEJNPN6T67Q.jpg?auth=3ec165f193659ab1b9be842c9b3a9a4ef885cfa379b1a202c37a603d5c4b0faf&width=767",
+     "fuente": "Ciudad Magazine",
+     "credito": "RS Fotos",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ciudad.com.ar/resizer/v2/el-tenso-episodio-de-pedro-rosemblat-a-la-salida-de-la-rosada-fotos-rs-fotos-X3GNYPY3QBC7JL4PIUZ4RJ7YVA.jpg?auth=d5c5eb52b01da5571861cf3866eb6282f4fb3e84a8a46ba4e63b867f6d54f524&width=767",
+     "fuente": "Ciudad Magazine",
+     "credito": "RS Fotos",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/24/trim/1140/641/lali-esposito-y-pedro-rosemblat-2380254.jpg",
+     "fuente": "Caras",
+     "credito": "Instagram / Caras",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-rosemblat-ciclista-casa-rosada-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Julianza / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue el momento",
+   "carrusel": [
+    {
+     "etiqueta": "La salida",
+     "titular": "La camioneta no podía avanzar",
+     "texto": "Eran cerca de las **18.45**. El hombre dejó la **bicicleta** en la calle, se puso adelante del vehículo y, según A24, **insultó al conductor**."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "Venía de un final tenso",
+     "texto": "La nota con el Presidente se cortó tras una discusión por **Lali Espósito**. Rosemblat iba hacia los estudios de **Gelatina**.."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-lali-pedro-te-amo",
+   "cat": "noticias-am",
+   "volanta": "LALI",
+   "titulo": "“Pedro te amo”: la respuesta de Lali tras el cruce con Milei",
+   "resumen": "La cantante apoyó a su marido en X y después deseó felices fiestas. En Instagram subió un tramo de “Fanático” en vivo.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/24/el-mensaje-de-lali-esposito-a-pedro-rosemblat-tras-su-entrevista-con-javier-milei/",
+   "fecha": "2026-12-23T21:05:00-03:00",
+   "tanda": "2026-12-23-2321",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿El Estado tiene que contratar artistas para festivales?",
+    "datoLocal": "El debate toca a las fiestas populares: Milei sostuvo que no hay motivo para que el Estado financie a los artistas y Rosemblat lo discutió.",
+    "ideaNota": "Consultar a músicos y productores de la región cómo se financian los festivales del verano"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/VZXQOLIORZANRAB6G6GBOMG3PI.jpg?auth=623f0bb0f7da7d23795d856e37a287dede8aa98227cf7ff80636f2464447acbe&height=630&width=1200&quality=70&focal=1081%2C1165",
+     "fuente": "Canal 26",
+     "credito": "Instagram: Lali Espósito",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/24/trim/1140/641/lali-esposito-y-pedro-rosemblat-2380254.jpg",
+     "fuente": "Caras",
+     "credito": "Instagram / Caras",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/1e108e38-a529-454c-bb3a-06ca16c21a01.jpg?width=1200&height=1551",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-lali-pedro-te-amo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué publicó la cantante",
+   "carrusel": [
+    {
+     "etiqueta": "Los posteos",
+     "titular": "Dos mensajes cortos en X",
+     "texto": "Primero le dedicó unas palabras a **Rosemblat** y luego saludó por **las fiestas**. En esos textos **no nombró al Presidente**."
+    },
+    {
+     "etiqueta": "La canción",
+     "titular": "Eligió “Fanático” para Instagram",
+     "texto": "Es el tema que le dedicó a **Milei**, grabado en su show en **Vélez**. Lali y Rosemblat se casaron el **31 de octubre**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-faustino-oro-olimpia",
+   "cat": "deporte",
+   "volanta": "AJEDREZ",
+   "titulo": "Faustino Oro también tendrá el Olimpia de Oro: admiten un error",
+   "resumen": "El Círculo de Periodistas Deportivos informó que el premio era compartido con Leandro Paredes, pero en la gala solo se entregó uno.",
+   "fuente": "A24",
+   "url": "https://www.a24.com/deportes/faustino-oro-tambien-gano-el-olimpia-oro-2026-y-compartira-el-premio-leandro-paredes-el-motivo-n1628945",
+   "fecha": "2026-12-23T18:31:00-03:00",
+   "tanda": "2026-12-23-2321",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién fue para vos el deportista argentino del año?",
+    "datoLocal": "La estatuilla se la darán en los próximos días en un acto especial, con cobertura de la misma señal que transmitió la gala.",
+    "ideaNota": "Visitar una escuela de ajedrez de Rosario y ver si creció la cantidad de chicos por el efecto Faustino"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/f6f22b45961c03cfee3bafd336e450ed/adjuntos/296/imagenes/009/867/0009867860/1200x675/smart/faustino-oro-en-los-premios-.jpg",
+     "fuente": "A24",
+     "credito": "Prensa Premios Olimpia",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TZGK7BEUMJGPVKVFOPVE5EGIWU.jpg?auth=da2688ffab37d385718659a6312640f7fbcaed444c03bc6e353df17db20e85d4&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Premios Olimpia",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/0b157979faf4547838323ebb368fc660/adjuntos/296/imagenes/009/867/0009867863/1200x0/smart/leandro-paredes-gano-el-olimpia-de-oro.avif",
+     "fuente": "A24",
+     "credito": "@leoparedes20 / A24",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-faustino-oro-olimpia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: eloiroudaire77 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo fue la confusión",
+   "carrusel": [
+    {
+     "etiqueta": "El error",
+     "titular": "Falló la comunicación interna",
+     "texto": "La votación fue pareja y se habían decidido **dos estatuillas de oro**. En la ceremonia del **lunes 21** solo la recibió **Paredes**, y Oro se llevó la de plata."
+    },
+    {
+     "etiqueta": "El crack",
+     "titular": "Gran Maestro a los 12 años",
+     "texto": "Hoy tiene **13** y es el **segundo más joven** de la historia en lograr ese título. También es el campeón argentino superior **más chico** que hubo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-bolmaro-conmocion",
+   "cat": "deporte",
+   "volanta": "BÁSQUET",
+   "titulo": "Susto por Bolmaro: se golpeó la cabeza y lo llevaron al hospital",
+   "resumen": "El cordobés cayó de espaldas tras una volcada en la Euroliga. Su club, Olimpia Milano, informó una conmoción cerebral y que está despierto.",
+   "fuente": "Diario Río Negro",
+   "url": "https://www.rionegro.com.ar/deportes/susto-por-bolmaro-en-la-euroliga-sufrio-una-conmocion-cerebral-por-un-golpazo-y-fue-trasladado-a-un-hospital-4847516/",
+   "fecha": "2026-12-23T20:02:00-03:00",
+   "tanda": "2026-12-23-2321",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le dejás un mensaje de fuerza a Leandro?",
+    "datoLocal": "Es uno de los argentinos que juegan la Euroliga. El club todavía no dio plazos para su regreso.",
+    "ideaNota": "Hablar con un médico deportivo de Rosario sobre qué hacer ante un golpe en la cabeza en la cancha"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-20.00.36.jpeg",
+     "fuente": "Diario Río Negro",
+     "credito": "Diario Río Negro",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/EILYPLZNF5EYBKFAYDUY5FEL3U.webp?auth=2628100cdace87acc9fc95c80ad40fd6fe0a4282be91fed6f388422fe4bf0775&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Prensa Olimpia Milano",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/c1a43323d18547c362730ee44d7ad85a/adjuntos/296/imagenes/009/867/0009867952/1200x675/smart/leandro-bolmaro.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-bolmaro-conmocion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: daschorsch / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo está el argentino",
+   "carrusel": [
+    {
+     "etiqueta": "El golpe",
+     "titular": "Salió en camilla y con collarín",
+     "texto": "Fue en el **tercer cuarto** ante Paris Basketball. Perdió el conocimiento **un instante**, lo recuperó enseguida y lo derivaron para hacerle **estudios**."
+    },
+    {
+     "etiqueta": "El partido",
+     "titular": "Estaba siendo figura",
+     "texto": "Llevaba **13 puntos** y **5 asistencias** en 17 minutos. Olimpia Milano terminó ganando **104 a 93** por la jornada 19."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-quini-villa-nueva",
+   "cat": "noticias",
+   "volanta": "QUINI 6",
+   "titulo": "Navidad millonaria: ganó más de $3.050 millones en el Quini 6",
+   "resumen": "El único acertante de la Revancha jugó en Villa Nueva, Córdoba. En Siempre Sale hubo 20 ganadores y tres son de Santa Fe.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/informacion-general/un-ganador-del-quini-6-festeja-navidad-tres-mil-millones-pesos-n10299314.html",
+   "fecha": "2026-12-23T21:35:00-03:00",
+   "tanda": "2026-12-23-2321",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué es lo primero que harías con $3.050 millones?",
+    "datoLocal": "Tres apostadores santafesinos acertaron cinco números en Siempre Sale y cobran $21.778.389 cada uno.",
+    "ideaNota": "Recorrer agencias de Rosario y preguntar qué números juega la gente para las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/46e0dde6f4bcb72a91f2b58173fba6d6/adjuntos/205/imagenes/103/610/0103610959/quini-6.jpg",
+     "fuente": "UNO Entre Ríos",
+     "credito": "UNO Entre Ríos",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/b0e4111ae3c50f2fa1317a7b6d8f1898/adjuntos/203/imagenes/103/610/0103610937/2026-12-23-quini-6.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/b524a443-d92c-4ca4-8b3f-1a86eeed60be.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-quini-villa-nueva-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ChiniGaray / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números que salieron",
+   "carrusel": [
+    {
+     "etiqueta": "Revancha",
+     "titular": "La jugada que valió una fortuna",
+     "texto": "Salieron **02, 04, 09, 10, 20 y 38**. El premio fue de **$3.050.435.074** para una sola boleta. No se conoce la identidad de quien ganó."
+    },
+    {
+     "etiqueta": "El próximo",
+     "titular": "El domingo hay $9.400 millones",
+     "texto": "**Tradicional** y **La Segunda** quedaron vacantes. El sorteo que viene es el **domingo 27** a las 21.15."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-indec-brecha-ingresos",
+   "cat": "noticias",
+   "volanta": "INGRESOS",
+   "titulo": "El 10% más rico gana 15 veces lo que recibe el 10% más pobre",
+   "resumen": "Es la distancia que midió el Indec en el tercer trimestre de 2026. Un año antes era de 13 veces.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/economia/se-amplio-la-brecha-ingresos-los-argentinos-mas-ricos-y-los-mas-pobres-n10299284.html",
+   "fecha": "2026-12-23T20:07:00-03:00",
+   "tanda": "2026-12-23-2321",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te alcanza lo que entra en tu casa por mes?",
+    "datoLocal": "El informe reúne 31 aglomerados urbanos y la nota no separa los datos del Gran Rosario. La mitad de las personas vive con hasta $562.500 mensuales per cápita.",
+    "ideaNota": "Comparar cómo arman las Fiestas dos familias rosarinas con ingresos muy distintos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/b0f77986420fa590a47885024aea5e34/adjuntos/203/imagenes/100/382/0100382446/1200x675/smart/mujeresjpgjpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/23/m_1798059564_73291.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/1d9d41fd69470c23f53e0363e035804e/adjuntos/296/imagenes/009/194/0009194634/1200x675/smart/las-personas-que-ganan-mas-200000-pertenecen-la-poblacion-mayores-ingresos.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-indec-brecha-ingresos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: cristianbarrios1974 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la desigualdad",
+   "carrusel": [
+    {
+     "etiqueta": "La distancia",
+     "titular": "De $150.000 a $2.240.000",
+     "texto": "Son los ingresos **medianos por persona** en cada punta. El índice de **Gini**, que sube con la desigualdad, pasó de **0,431 a 0,435** en un año."
+    },
+    {
+     "etiqueta": "El trabajo",
+     "titular": "Informales y mujeres, más abajo",
+     "texto": "El **44%** de los ocupados es informal y promedia **$737.005**, contra $1.599.753 de los formales. Por su ocupación principal, ellas ganan **29,3% menos**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-iglesia-carta-milei",
+   "cat": "noticias",
+   "volanta": "NAVIDAD",
+   "titulo": "La Iglesia saludó a Milei por Navidad y le pidió diálogo",
+   "resumen": "Los obispos le mandaron una carta al Presidente con una frase de León XIV. Proponen que las diferencias sirvan para llegar a acuerdos.",
+   "fuente": "A24",
+   "url": "https://www.a24.com/politica/la-iglesia-le-pidio-dialogo-milei-su-saludo-navidad-y-recordo-un-mensaje-del-papa-leon-xiv-n1628968",
+   "fecha": "2026-12-23T19:06:00-03:00",
+   "tanda": "2026-12-23-2321",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué deseo pedís para el país esta Navidad?",
+    "datoLocal": "La nota no menciona a la arquidiócesis rosarina. La frase citada es del discurso del Papa del 8 de noviembre en el Palacio Libertad.",
+    "ideaNota": "Pedirle al Arzobispado de Rosario su mensaje navideño y los horarios de misas de Nochebuena"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.elliberal.com.ar/img/publicaciones/2026/12/23/alta/1238810.jpg",
+     "fuente": "El Liberal",
+     "credito": "Instagram @padremarcelocolombo",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/dc524f11264fcd6240b097deea557206/adjuntos/296/imagenes/009/635/0009635951/1200x675/smart/garcia-cuerva.webp",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-iglesia-carta-milei-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: geralt / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué dice la carta",
+   "carrusel": [
+    {
+     "etiqueta": "La carta",
+     "titular": "La firman cuatro obispos",
+     "texto": "Lleva las firmas de **Marcelo Colombo**, Ángel Rossi, César Daniel Fernández y Raúl Pizarro. Está fechada el **22 de diciembre** e incluye a los **colaboradores** del Presidente."
+    },
+    {
+     "etiqueta": "El trasfondo",
+     "titular": "Llega tras cruces con la UCA",
+     "texto": "La Gaceta recordó la tensión reciente por los **datos de pobreza** de Agustín Salvia. El saludo apela al **encuentro** y desea un año de **paz y esperanza**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-ferdinand-bombonera",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Ferdinand, fascinado con la Bombonera: “La mejor experiencia”",
+   "resumen": "El exdefensor inglés filmó sus 28 horas en Buenos Aires por la despedida de Tevez, con Riquelme y Messi en el vestuario.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/23/rio-ferdinand-filmo-la-intimidad-de-la-despedida-de-tevez-su-charla-con-riquelme-el-impacto-que-genero-messi-en-el-vestuario-y-la-locura-por-la-bombonera/",
+   "fecha": "2026-12-23T12:26:00-03:00",
+   "tanda": "2026-12-23-2321",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué cancha argentina tendría que conocer Ferdinand?",
+    "datoLocal": "El costado rosarino es Messi: Ferdinand contó que el clima del vestuario cambió cuando entró.",
+    "ideaNota": "Preguntarle a turistas en Rosario si vinieron por el fútbol y qué cancha quieren conocer"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/F5IFOADNTRAKND2FT5JXEPQIGY.JPG?auth=f45c883cf98489bad81805e1b81a851927fb9b8f497ba1b930dd4830482b73fd&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/CDV3QJBILZBZRNLSREGP7OPVME.JPG?auth=8d9dbb0ab78395d5e284beedb01d119e53f6221592d6ab6b2f869cea154c9a28&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lmneuquen.com/p/f998cec90097d5fe665ccebe7c36f0de/adjuntos/195/imagenes/008/469/0008469039/1200x675/smart/tevez-maradona.jpg",
+     "fuente": "LM Neuquén",
+     "credito": "LM Neuquén",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-ferdinand-bombonera-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí qué contó de Messi",
+   "carrusel": [
+    {
+     "etiqueta": "Messi",
+     "titular": "Desmintió un saludo frío",
+     "texto": "Dijo que un video de **pocos segundos** se presta a cualquier lectura. Para él, el rosarino es **de otra categoría** y celebró haber jugado con **Messi y Ronaldo**."
+    },
+    {
+     "etiqueta": "Riquelme",
+     "titular": "Buscó el abrazo y una camiseta",
+     "texto": "Se cruzó con **Román** en el vestuario y le pidió una **camiseta**. En la cancha, Los Apaches de Tevez le ganaron **7 a 5** a Boca."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-mariana-techo-temporal",
    "cat": "noticias",
@@ -490,71 +1116,6 @@
    ]
   },
   {
-   "id": "2026-12-23-sofi-martinez-leuco",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Sofi Martínez y Diego Leuco habrían vuelto por tercera vez",
-   "resumen": "Lo aseguró Pepe Ochoa en LAM: estarían en Uruguay para pasar juntos la Navidad. Ninguno de los dos lo confirmó.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/ocio/no-hay-dos-sin-tres-sofi-martinez-y-diego-leuco-lograron-encontrarse-20261223-0051.html",
-   "fecha": "2026-12-23T17:30:00-03:00",
-   "tanda": "2026-12-23-2220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés en las terceras oportunidades?",
-    "datoLocal": "Es una versión de la televisión: por ahora no hay foto ni posteo de la pareja.",
-    "ideaNota": "Preguntar en la peatonal quién volvió con un ex y cómo le fue"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798055203093/sites/rosario3/img/2026/12/23/1000104989.jpg_1768679257.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/1e1bc98f008186e876acb0c65ca1926a/adjuntos/368/imagenes/100/778/0100778633/1200x675/smart/diego-leuco-sofi-martinez-vacaciones-1jpg.webp",
-     "fuente": "Los Andes",
-     "credito": "Los Andes",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/df54273968fe7a20bb80e5a220601cbc/adjuntos/368/imagenes/100/746/0100746954/1000x0/smart/diego-leuco-y-sofi-martinez-tuvieron-una-relacion-intermitente.jpg",
-     "fuente": "Los Andes",
-     "credito": "Gentileza / Los Andes",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-sofi-martinez-leuco-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá la historia de idas y vueltas",
-   "carrusel": [
-    {
-     "etiqueta": "La historia",
-     "titular": "Convivencia y dos rupturas",
-     "texto": "Según Infobae, se mudaron juntos en **2022** y se separaron en **2024**. Hubo otro intento en **febrero de 2025**, que tampoco prosperó."
-    },
-    {
-     "etiqueta": "Lo que se dice",
-     "titular": "El temor al qué dirán",
-     "texto": "Ochoa contó que las **separaciones públicas** demoraron el regreso, y anticipó que en los próximos días podrían **blanquearlo**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-alerta-naranja-madrugada-24",
    "cat": "alerta",
    "volanta": "ALERTA NARANJA",
@@ -830,315 +1391,6 @@
    ]
   },
   {
-   "id": "2026-12-23-enzo-diaz-racing-acuerdo",
-   "cat": "deporte",
-   "volanta": "MERCADO",
-   "titulo": "Enzo Díaz, ex River, sería el primer refuerzo de Racing",
-   "resumen": "El lateral de 31 años arregló de palabra con el club que ahora dirige Guillermo. Falta que se desvincule de San Pablo.",
-   "fuente": "MDZ",
-   "url": "https://www.mdzol.com/deportes/2026/12/23/tras-la-llegada-de-guillermo-barros-schelotto-racing-acordo-la-llegada-de-un-ex-river-2004334.html",
-   "fecha": "2026-12-23T21:00:00-03:00",
-   "tanda": "2026-12-23-2119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo hubieras querido en Newell’s o en Central?",
-    "datoLocal": "El pase todavía no es oficial. Llegaría como jugador libre, con contrato hasta diciembre de 2028.",
-    "ideaNota": "Armar un repaso de los laterales que buscan Central y Newell’s para 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/12/23200300/Enzo-Diaz-San-Pablo-1-e1798067048806-1200x740.webp",
-     "fuente": "La Página Millonaria",
-     "credito": "La Página Millonaria",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://rda-media.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-7.41.38-PM.jpeg",
-     "fuente": "Racing de Alma",
-     "credito": "Racing de Alma",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/QhwQA6zQU_e43Z8ljEzCHBczkHdrOg1RPXjLU9Dj370/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4MDY4NjQxOTgxLWhuY2YxcS5qcGc",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-enzo-diaz-racing-acuerdo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: phillipkofler / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué falta para que firme",
-   "carrusel": [
-    {
-     "etiqueta": "El presente",
-     "titular": "Casi siete meses sin jugar",
-     "texto": "Su último partido fue el **31 de mayo**. En **San Pablo** lo apartaron en julio y hay un conflicto por **pagos atrasados**."
-    },
-    {
-     "etiqueta": "El antecedente",
-     "titular": "78 partidos y tres títulos en River",
-     "texto": "Llegó desde **Talleres**, ganó la **Liga 2023**, el Trofeo de Campeones y la **Supercopa Argentina**, y se fue a Brasil a principios de 2025."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-merentiel-tigres-boca-rechazo",
-   "cat": "deporte",
-   "volanta": "BOCA",
-   "titulo": "Tigres ofreció US$4 millones por Merentiel y Boca dijo que no",
-   "resumen": "La propuesta mexicana era por el 70% del pase. El representante del uruguayo reclama desde hace un año y medio una mejora de contrato.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/futbol/boca-rechazo-una-oferta-de-tigres-por-merentiel_624454",
-   "fecha": "2026-12-23T19:05:00-03:00",
-   "tanda": "2026-12-23-2119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Boca tiene que venderlo o mejorarle el contrato?",
-    "datoLocal": "El contrato del delantero vence en diciembre de 2027 y la cláusula de salida es de 18 millones de dólares.",
-    "ideaNota": "Consultar a hinchas de Boca en Rosario si lo venderían"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/d27b4406-ada6-4e13-a8de-10184f9fa127.jpg?width=1200&height=672",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/11597639_1.jpg?w=1024",
-     "fuente": "Diario Río Negro",
-     "credito": "Archivo Clarín / Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/11/21/xs_1795308706_42661.webp",
-     "fuente": "El Once",
-     "credito": "El Once",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-merentiel-tigres-boca-rechazo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá por qué no hubo acuerdo",
-   "carrusel": [
-    {
-     "etiqueta": "La oferta",
-     "titular": "Boca la consideró baja",
-     "texto": "El **30%** restante de la ficha es de **Palmeiras**. El club solo se sentaría a negociar si la cifra sube."
-    },
-    {
-     "etiqueta": "El jugador",
-     "titular": "Goleador y con interesados",
-     "texto": "Tiene **30 años** y fue el máximo goleador del equipo en **2023, 2025 y 2026**. Su agente dice que quiere quedarse, pero habla de sondeos de **México y Arabia Saudita**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-turismo-noviembre-exterior",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "Menos argentinos viajan afuera: las salidas bajaron 8%",
-   "resumen": "En noviembre también llegaron menos extranjeros, así que el saldo siguió en rojo. Brasil se mantuvo como el destino más elegido.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/turismo-los-viajes-de-argentinos-al-exterior-cayeron-un-8-en-noviembre-pero-se-mantuvo-el-deficit-nid23122026/",
-   "fecha": "2026-12-23T18:07:00-03:00",
-   "tanda": "2026-12-23-2119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Este verano te quedás en el país o cruzás la frontera?",
-    "datoLocal": "Los viajes a Chile cayeron 29,3% y los que eligieron Uruguay crecieron 19,5%.",
-    "ideaNota": "Consultar en agencias de viaje de Rosario qué destinos se están vendiendo para enero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/brasil-fue-el-destino-mas-elegido-por-los-5YEL7NQ5O5GGTEKRSZXMOSMXVU.jpg?auth=40389f5a9bf5c1a7b7ed1b72ade31e8581badff28890a1e8888573ae4372dac9&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Shutterstock / La Nación",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Deficit-turistico.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-turismo-noviembre-exterior-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: JESHOOTS-com / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué destinos suben y cuáles bajan",
-   "carrusel": [
-    {
-     "etiqueta": "Noviembre",
-     "titular": "Salieron más de los que entraron",
-     "texto": "Viajaron al exterior **702.400 turistas** argentinos y llegaron **475.800** extranjeros, según el **INDEC**."
-    },
-    {
-     "etiqueta": "En el año",
-     "titular": "La brecha se achica",
-     "texto": "Entre enero y noviembre salieron **9,69 millones** de residentes, **13,4% menos** que en 2025. Los ingresos de extranjeros subieron **7,7%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-inversion-privada-caida",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "La inversión privada cayó 16,8%, la peor baja en dos décadas",
-   "resumen": "El retroceso va del primer trimestre de 2025 al tercero de 2026. La compra de máquinas y la construcción explican la mayor parte.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/politica/economia/la-inversion-privada-cayo-168-el-peor-retroceso-en-dos-decadas/12/2026/",
-   "fecha": "2026-12-23T12:00:00-03:00",
-   "tanda": "2026-12-23-2119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Si tenés un negocio, ¿pensás invertir en 2027 o esperar?",
-    "datoLocal": "El rubro más golpeado es la maquinaria hecha en el país. Las notas no traen datos separados de Rosario.",
-    "ideaNota": "Hablar con una metalúrgica de Rosario sobre si compró máquinas este año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Inversion-cero.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798025871673/sites/rosario3/img/2026/12/23/construccion_4.jpeg_1572130063.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-inversion-privada-caida-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué sectores frenaron más",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Máquinas, 16,1% menos en un año",
-     "texto": "El dato compara el **tercer trimestre** con el de 2025. La construcción bajó **1,7%** y acumula más de **20%** de caída desde 2023."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Esperan un rebote parcial",
-     "texto": "Analistas citados por Rosario3 prevén una mejora en **2027**, con obra pública provincial en año electoral. No alcanzaría para **recuperar lo perdido**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-temporal-100-reclamos",
-   "cat": "alerta",
-   "volanta": "TEMPORAL",
-   "titulo": "Más de 100 reclamos por la lluvia y Rosario espera otra tormenta",
-   "resumen": "El suelo quedó blando y la Municipalidad se prepara para lo que viene. El mayor riesgo de tormentas es en las primeras horas del jueves.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/viva-la-radio-rosario/mas-de-100-reclamos-por-las-tormentas-en-rosario-el-proximo-fenomeno-esta-muy-cerca_624447",
-   "fecha": "2026-12-23T18:37:00-03:00",
-   "tanda": "2026-12-23-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo quedó tu cuadra después de la lluvia? Mandanos la foto",
-    "datoLocal": "Con el suelo tan húmedo, ráfagas fuertes podrían multiplicar los problemas con los árboles. Conviene seguir las alertas del Servicio Meteorológico.",
-    "ideaNota": "Pasar una guardia con Protección Civil y mostrar cómo se atiende cada reclamo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/d9b5d78d-3473-41dd-88f0-3160c937580f.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f9d76e8c-4847-4da9-857d-d733f3578d01.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798031731015/sites/rosario3/img/2026/10/22/lluvia.jpg_726409099.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-temporal-100-reclamos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué fue lo más reclamado",
-   "carrusel": [
-    {
-     "etiqueta": "El balance",
-     "titular": "Cables, árboles y agua acumulada",
-     "texto": "Hubo más de **50 avisos** por cables y columnas, cerca de **50** por arbolado y **14 anegamientos** que fueron pasajeros. Cayeron más de **60 milímetros**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Hasta tres tormentas por semana",
-     "texto": "Ese es el ritmo que describe el área operativa municipal. Esta vez **no hubo ráfagas fuertes** y por eso los daños fueron menores."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-colectivos-servicios-navidad",
    "cat": "ahora",
    "volanta": "NAVIDAD",
@@ -1249,128 +1501,6 @@
      "etiqueta": "La otra versión",
      "titular": "Qué dijo la empresa",
      "texto": "Movi negó los hechos y sostuvo que la mujer **tropezó con restos de una garita**. La jueza **Mónica Klebcar** falló a favor de la pasajera."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-pichetto-autos-chinos",
-   "cat": "noticias",
-   "volanta": "EL PAÍS",
-   "titulo": "Pichetto quiere prohibir por 10 años los autos chinos electrificados",
-   "resumen": "El proyecto del diputado alcanza a eléctricos e híbridos, nuevos y usados. Recién se presentó y los importadores ya salieron a criticarlo.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/un-proyecto-de-ley-busca-prohibir-la-importacion-de-autos-electricos-e-hibridos-chinos-que-impacto-puede-tener-en-el-mercado/",
-   "fecha": "2026-12-23T15:07:00-03:00",
-   "tanda": "2026-12-23-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuidar la industria local o tener más opciones para comprar?",
-    "datoLocal": "Las marcas chinas ya tienen el 10,1% del mercado argentino: más de 45.000 unidades patentadas entre enero y octubre.",
-    "ideaNota": "Recorrer concesionarias de Rosario y preguntar cuánto se venden los autos chinos y a qué precio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/miguel-angel-pichetto-busca-prohibir-los-autos-U6LMQZXB2NHCRAAWYB3DYQD73E.JPG?auth=dd1696d6bcb7d793869804f6a9ccb66ba5913896c619fb163248f212160a12b8&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Hernán Zenteno / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/M2XJON4QTFH5NHZHTR7L4DFHZM.jpg?auth=bfd0bcf4164bd873bda23f9e616c9ae36603b1811bdb42e001cae409f6955460&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/byd-que-desembarco-como-filial-es-la-marca-china-QV2VP6ZLQNGMJPM2RCXDKE6F6Q.jpg?auth=520228703cef736234cfc9302ead45a6ac48ea07b419b41d9aa86c3164db9ed3&width=420&height=246&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-pichetto-autos-chinos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Joenomias / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá a qué autos alcanzaría",
-   "carrusel": [
-    {
-     "etiqueta": "El proyecto",
-     "titular": "También incluye motos y marcas conocidas",
-     "texto": "Cuenta dónde se fabrica, no la marca. Quedan afuera los **repuestos** y los vehículos **del Mercosur** que cumplan las reglas de origen. **Todavía no es ley**."
-    },
-    {
-     "etiqueta": "Las dos miradas",
-     "titular": "Fábricas en baja, importadores en alerta",
-     "texto": "La producción nacional cayó **15,7%** hasta noviembre. El importador **Hugo Belcastro** calcula que, con la prohibición, los precios subirían **al menos 50%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-nombres-bebes-argentina",
-   "cat": "noticias",
-   "volanta": "EL PAÍS",
-   "titulo": "Isabella y Benjamín, los nombres más elegidos del país en 2026",
-   "resumen": "El Renaper contó 290.180 nacimientos entre enero y noviembre. Los datos son provisorios y suman cada nombre por separado.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/23/cuales-fueron-los-nombres-mas-elegidos-para-los-bebes-en-argentina-durante-2026/",
-   "fecha": "2026-12-23T19:52:00-03:00",
-   "tanda": "2026-12-23-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tu nombre está en la lista? Contanos quién te lo eligió",
-    "datoLocal": "En la provincia de Santa Fe el podio es otro: según el ranking difundido esta semana, ganaron Mateo y Olivia.",
-    "ideaNota": "Preguntar en una maternidad de Rosario qué nombres eligieron para los bebés de esta Navidad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/M7LL7PQDEVFMLJPLD4PVWJLGRQ.png?auth=15c15b36867ab04187b8c35bf50f59eae8632e24a68fd917786146a8e3e861bb&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Imagen ilustrativa / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/08/baja-natalidad-ninos-argentina-1024x682.jpg",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-nombres-bebes-argentina-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: SeppH / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí si tu nombre está en el top",
-   "carrusel": [
-    {
-     "etiqueta": "Los más elegidos",
-     "titular": "Quiénes completan el podio",
-     "texto": "Nenas: **Isabella** (7.476), Valentina (6.381) y Olivia (6.036). Varones: **Benjamín** (7.018), Gael (6.608) y Mateo (5.717)."
-    },
-    {
-     "etiqueta": "Las novedades",
-     "titular": "Amadeo entró directo al noveno puesto",
-     "texto": "También se sumó **Lorenzo**, y salieron Gabriel y Agustín. **Lionel** quedó 14°. Isabella lleva **diez años** seguidos en la cima."
     }
    ]
   },
@@ -2251,71 +2381,6 @@
    ]
   },
   {
-   "id": "2026-12-23-ypf-paquetes-captura-internacional",
-   "cat": "noticias",
-   "volanta": "EL PAÍS",
-   "titulo": "Paquetes explosivos a YPF: piden la captura internacional",
-   "resumen": "La Justicia busca a Tomás Schenberger, señalado como presunto autor de los envíos. Lo ubicaron por una huella en la nota que iba con el explosivo.",
-   "fuente": "Los Andes",
-   "url": "https://www.losandes.com.ar/policiales/identificaron-al-sospechoso-enviar-paquetes-bomba-ypf-emitieron-orden-captura-internacional-n6018957",
-   "fecha": "2026-12-23T14:45:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te preocupa la seguridad de los envíos por correo?",
-    "datoLocal": "No hay vínculo con Rosario en la nota. Los paquetes se despacharon en Buenos Aires el 19 de diciembre.",
-    "ideaNota": "Consultar en correos de Rosario qué controles se hacen a los envíos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/export/sites/rosario3/img/2026/12/23/explosivo.jpg_1139109862.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798052710882/sites/rosario3/img/2026/12/23/elementos.jpg_220820942.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/010a2dd874c3e79be17bdca3df4694c8/adjuntos/368/imagenes/100/778/0100778724/1000x0/smart/image.png",
-     "fuente": "Los Andes",
-     "credito": "Los Andes",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-ypf-paquetes-captura-internacional-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo dieron con él",
-   "carrusel": [
-    {
-     "etiqueta": "La pista",
-     "titular": "Una huella y las cámaras",
-     "texto": "El juez **Ariel Lijo** ordenó la captura. Los envíos iban al titular de YPF, **Horacio Marín**, y a un funcionario de Parques Nacionales."
-    },
-    {
-     "etiqueta": "El operativo",
-     "titular": "Un detenido en Avellaneda",
-     "texto": "Allanaron un inmueble y detuvieron a un hombre de **43 años**. Hallaron manuales, cables y temporizadores. Los dos paquetes fueron **neutralizados**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-controles-transito-navidad",
    "cat": "ahora",
    "volanta": "NAVIDAD",
@@ -2426,70 +2491,6 @@
      "etiqueta": "Viernes y sábado",
      "titular": "El 25 no hay recolección",
      "texto": "El **viernes 25** piden no sacar residuos. Vuelve desde la **medianoche del sábado 26**, con refuerzo todo el día. Papeles y cartones de regalos, separados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-papa-noel-parapente-el-trebol",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Papá Noel voló en parapente sobre El Trébol con un reno de luces",
-   "resumen": "Es Juan Viganoni, un piloto de motocross entrerriano que recién está aprendiendo a volar. Dice que lo hizo para probar y en joda.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/se-vistio-de-papa-noel-y-sobrevolo-el-trebol-en-parapente-lo-hice-para-probar_624226",
-   "fecha": "2026-12-23T09:26:00-03:00",
-   "tanda": "2026-12-23-1021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué harías si ves pasar a Papá Noel volando por tu barrio?",
-    "datoLocal": "El vuelo fue en El Trébol, en el centro-oeste santafesino. Viganoni es de San Justo, Entre Ríos.",
-    "ideaNota": "Entrevistar a Viganoni por videollamada y pedirle que muestre el trineo por dentro"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f0f88d98-8c6f-49ea-87ba-0dfbe062dbc3.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elmonterizo.com/storage/articles/261282.webp",
-     "fuente": "El Monterizo",
-     "credito": "Instagram @juan_viganoni / El Monterizo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-papa-noel-parapente-el-trebol-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: garten-gg / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/p/DhJ0rYklq7s/",
-    "plataforma": "Instagram",
-    "autor": "@juan_viganoni",
-    "credito": "Video: @juan_viganoni en Instagram",
-    "nota": "Insertado en la nota de El Monterizo: posteo original del protagonista. Chequear si es el vuelo de El Trébol o el de San Justo"
-   },
-   "carruselBajada": "Conocé al Papá Noel volador",
-   "carrusel": [
-    {
-     "etiqueta": "Quién es",
-     "titular": "Piloto de motos y aprendiz de parapente",
-     "texto": "**Juan Viganoni** corre en motocross desde chico. Con el parapente lleva **dos meses y medio** y cuenta que todavía está aprendiendo."
-    },
-    {
-     "etiqueta": "El trineo",
-     "titular": "Un reno luminoso en el cielo",
-     "texto": "Le sumó **luces** al equipo y armó un trineo con la silueta de un **reno**. Admitió que despegar así cuesta más."
     }
    ]
   }
