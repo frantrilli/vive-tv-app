@@ -1,7 +1,389 @@
 {
- "actualizado": "2026-12-24T18:19:06-03:00",
- "tanda": "2026-12-24-1819",
+ "actualizado": "2026-12-24T19:20:32-03:00",
+ "tanda": "2026-12-24-1920",
  "items": [
+  {
+   "id": "2026-12-24-colectivo-alcorta-incendio-pellegrini",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Ardió un colectivo con pasajeros en Pellegrini y Ovidio Lagos",
+   "resumen": "Era un interurbano de la empresa Alcorta. El fuego destrozó la parte de atrás, donde está el motor, y no hubo heridos de consideración.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/sociedad/se-incendio-un-colectivo-en-rosario--las-llamas-destruyeron-la-parte-trasera_a6b2d949281a76202172537f9",
+   "fecha": "2026-12-24T18:55:00-03:00",
+   "tanda": "2026-12-24-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajás en interurbanos? Contanos en qué estado están",
+    "datoLocal": "Fue sobre Ovidio Lagos, entre Montevideo y Pellegrini. Los pasajeros iban hacia Peyrano y Santa Teresa.",
+    "ideaNota": "Hablar con usuarios de interurbanos en la Terminal y pedirle a la empresa el estado de su flota"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/0ab23384-5161-4035-b199-f5bcf982a40d.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elmonterizo.com/storage/articles/266913.webp",
+     "fuente": "El Monterizo",
+     "credito": "El Monterizo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Alcorta-bus.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-colectivo-alcorta-incendio-pellegrini-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: automatic6517 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó la unidad",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Humo atrás y evacuación rápida",
+     "texto": "Fue cerca de las **16**. Según testigos, el fuego empezó a la altura de **Montevideo** y el coche frenó casi en Pellegrini. Actuaron Zapadores y Voluntarios."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Falta saber cómo empezó",
+     "texto": "La causa **no está confirmada**: la definirá una pericia. El Sies asistió a **uno de los conductores**. Los pasajeros siguieron viaje en otra unidad."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-evacuados-inundaciones-navidad",
+   "cat": "alerta",
+   "volanta": "INUNDACIONES",
+   "titulo": "Navidad lejos de casa: hay casi 10 mil evacuados en el país",
+   "resumen": "Formosa, Corrientes y Chaco concentran la mayor parte. En la ciudad de Santa Fe, 329 personas pasan la Nochebuena en centros de asistencia.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/sociedad/casi-10-mil-personas-pasaran-la-navidad-evacuadas-por-las-inundaciones-en-argentina_a6b2d932a81a76202172523ba",
+   "fecha": "2026-12-24T18:53:00-03:00",
+   "tanda": "2026-12-24-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué mensaje les dejarías a las familias evacuadas?",
+    "datoLocal": "En la capital provincial hay 197 adultos y 132 menores alojados por la crecida del Paraná, el mismo río que en Rosario ya pasó el nivel de alerta.",
+    "ideaNota": "Averiguar qué organizaciones de Rosario juntan donaciones para el Litoral y cómo sumarse"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://diarioelnorte.com.ar/wp-content/uploads/2026/12/image-1460-146.webp",
+     "fuente": "Diario El Norte",
+     "credito": "Diario El Norte",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.diariovenado.com.ar/uploads/2026/12/2ec105919d3f8f35.jpg",
+     "fuente": "Diario Venado",
+     "credito": "Gentileza / Diario Venado",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-evacuados-inundaciones-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: j_lloa / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé la situación en cada provincia",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Las provincias más golpeadas",
+     "texto": "Formosa: unas **4.000 personas**, según el intendente de Clorinda. Corrientes: **2.660**. Chaco: **2.253**. Misiones informó 523 el día 15."
+    },
+    {
+     "etiqueta": "Santa Fe",
+     "titular": "Preparan un tercer centro",
+     "texto": "Se levanta en **Colastiné Norte** y ya tiene **31 módulos** terminados. En la ciudad hay **329 personas** repartidas en dos centros de asistencia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-seleccion-amistoso-japon",
+   "cat": "deporte",
+   "volanta": "SELECCIÓN",
+   "titulo": "Japón asoma como rival de Argentina en marzo de 2027",
+   "resumen": "El amistoso estaría acordado, pero todavía no hay sede ni anuncio oficial. Sería parte de la preparación para las Eliminatorias.",
+   "fuente": "MDZ",
+   "url": "https://www.mdzol.com/deportes/2026/12/24/el-destacado-amistoso-que-podria-jugar-la-seleccion-argentina-en-marzo-ante-un-rival-asiatico-2004575.html",
+   "fecha": "2026-12-24T18:00:00-03:00",
+   "tanda": "2026-12-24-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gusta Japón como rival o preferís otro?",
+    "datoLocal": "Las Eliminatorias arrancarían en la segunda mitad de 2027, así que este sería uno de los primeros ensayos del equipo de Scaloni.",
+    "ideaNota": "Preguntar en la calle a quién convocarían para el primer partido del año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/77Ur5n7ojQd_edCj9mXiAVuQp8ybvAssTp0999Lw0t8/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTUwLzAwMDE5NTAwMDguanBn",
+     "fuente": "MDZ",
+     "credito": "@jfa_samuraiblue / MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariopopular.com.ar/p/7e1580fc849e8fa488c02a73c3c7b7d2/adjuntos/143/imagenes/008/270/0008270815/1200x675/smart/argentina_3.jpg",
+     "fuente": "Diario Popular",
+     "credito": "Diario Popular",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/87e30a16541d7f249cc18c0de01b76d6/adjuntos/204/imagenes/103/445/0103445264/seleccion-argentina.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/647c47e5-23de-43ab-9266-4d7b3847fc37.jpg?width=1200&height=818",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-seleccion-amistoso-japon-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 12019 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué eligen Asia",
+   "carrusel": [
+    {
+     "etiqueta": "El rival",
+     "titular": "Un equipo del top 20",
+     "texto": "Japón está **17°** en el ranking FIFA. Sería el rival mejor ubicado que enfrenta Argentina en amistosos en **siete años**."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "Los europeos no tienen fechas libres",
+     "texto": "Están ocupados con la **Nations League**. Este partido **no figura** en el acuerdo que firmó la AFA por tres amistosos en Asia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-karadagian-serie-pelicula",
+   "cat": "noticias-am",
+   "volanta": "TITANES",
+   "titulo": "Vuelve Karadagian: preparan una serie y una película animada",
+   "resumen": "La productora Zeppelin Studio contará la vida del creador de Titanes en el Ring y llevará a sus personajes al cine. Los dos estrenos están previstos para 2027.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/espectaculos/cine/la-leyenda-continua-se-viene-una-serie-sobre-la-vida-de-martin-karadagian-el-creador-de-titanes-en-nid24122026/",
+   "fecha": "2026-12-24T17:22:00-03:00",
+   "tanda": "2026-12-24-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién era tu titán favorito?",
+    "datoLocal": "La película animada está pensada para los cines argentinos. Todavía no se anunciaron elenco, voces ni plataforma.",
+    "ideaNota": "Juntar recuerdos, figuritas y discos de Titanes en el Ring entre coleccionistas rosarinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.pagina12.com.ar/resizer/v2/MRSKRIQWNJBIZHCT2L6SNHH2I4.jpg?quality=75&auth=a0414b416cc5b61c3fa9b6283290e8ffbbfe870259e64005a39b46ceebff0371&width=1337",
+     "fuente": "Página 12",
+     "credito": "Redes sociales / Página 12",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://escribiendocine-s3.cdn.net.ar/s3i233/2026/12/escribiendocine/images/02/91/48/2914874_c712236a1e7ee3102a246a48535502c69697361bd81c04fb4ea891d63104a5a3/lg.webp?_v=v3-80",
+     "fuente": "EscribiendoCine",
+     "credito": "Zeppelin Studio",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/martin-VRABLJDQCJACRNOYAS3KBN4OWM.jpg?auth=c73257f5de5d373aca0b863029d8d76715847042823c4959c0fd1a17ec66e792&width=1200&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Archivo / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-karadagian-serie-pelicula-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: u_u6pzrdgu0x / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo serán los dos proyectos",
+   "carrusel": [
+    {
+     "etiqueta": "La serie",
+     "titular": "La vida del hombre detrás del campeón",
+     "texto": "Se llama, por ahora, **“Titán, la historia de Martín Karadagian”**. El guion es de **Leonel D’Agostino**."
+    },
+    {
+     "etiqueta": "La película",
+     "titular": "Los titanes, en versión animada",
+     "texto": "La escribe **Nicolás Zacman** y la dirección artística es de **Cielo Salviolo**. También planean shows de **lucha con público**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-argentina-stream-fighter",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Políticos a las piñas: el videojuego argentino que se hizo viral",
+   "resumen": "Argentina Stream Fighter es gratis, se juega en la web y se inspira en Street Fighter II. Reúne caricaturas de dirigentes de distintos partidos.",
+   "fuente": "El Once",
+   "url": "https://www.elonce.com/sociedad/crearon-un-videojuego-de-pelea-con-politicos-argentinos-de-milei-a-cristina-kirchner.htm",
+   "fecha": "2026-12-24T12:56:00-03:00",
+   "tanda": "2026-12-24-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué personaje le sumarías al juego?",
+    "datoLocal": "Se puede jugar desde Rosario sin descargar nada, en la compu o en el celular.",
+    "ideaNota": "Armar un minitorneo en la redacción o en la peatonal y filmar las reacciones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pxcdn.lanueva.com/122026/1798138364418.jpg",
+     "fuente": "La Nueva",
+     "credito": "La Nueva",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://culturageek.com.ar/wp-content/uploads/2026/12/Argentina-Stream-Fighter-culturageek.com-4.webp",
+     "fuente": "Cultura Geek",
+     "credito": "Cultura Geek",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/e_1798128301_75666.webp",
+     "fuente": "El Once",
+     "credito": "El Once",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-argentina-stream-fighter-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AndrzejRembowski / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los personajes y sus poderes",
+   "carrusel": [
+    {
+     "etiqueta": "El juego",
+     "titular": "Más de 30.000 peleas en dos semanas",
+     "texto": "Lo creó **Eduardo Labollita** y lo probaron unas **12.000 personas** en ese período. Hay peleas contra la compu, contra un amigo y modo arcade."
+    },
+    {
+     "etiqueta": "Los personajes",
+     "titular": "Motosierra, guitarra y botellazo",
+     "texto": "Están “El Javo” (**Milei**), “La Jefa” (**Cristina Kirchner**) y “El Arquitecto” (**Massa**), entre otros. Por las fiestas sumaron a Papá Noel."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-messi-saludo-eldense",
+   "cat": "deporte",
+   "volanta": "MESSI",
+   "titulo": "Desde Rosario, Messi saludó por Navidad a los hinchas del Eldense",
+   "resumen": "Les deseó felices fiestas a los vecinos de Elda, la ciudad española del club que compró en octubre, y se despidió con un “Nos vemos pronto”.",
+   "fuente": "AgenciaFe",
+   "url": "https://www.agenciafe.com/nota/405377-Messi-sorprendio-con-un-saludo-de-Navidad-para-uno-de-los-clubes-que-compro",
+   "fecha": "2026-12-24T00:00:00-03:00",
+   "tanda": "2026-12-24-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te lo cruzaste a Leo en Rosario en estos días?",
+    "datoLocal": "Messi descansa en la ciudad con su familia. En Rosario también está ligado a Leones, que juega en la Primera C.",
+    "ideaNota": "Recorrer su barrio de la infancia y preguntar cómo se vive tenerlo en la ciudad para las fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.elnacional.cat/uploads/s1/61/19/05/62/messi-samarreta-eldense-foto-cd-eldense-grande.jpeg",
+     "fuente": "El Nacional",
+     "credito": "CD Eldense",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://imagenes.primicias.ec/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c294db468e.r_d.1496-459-4000.jpeg",
+     "fuente": "Primicias",
+     "credito": "EFE / Primicias",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-messi-saludo-eldense-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo le va a su club en España",
+   "carrusel": [
+    {
+     "etiqueta": "El club",
+     "titular": "Juega en la Segunda de España",
+     "texto": "Messi compró el **CD Eldense** el **1 de octubre**. Es el único club profesional europeo del que es dueño."
+    },
+    {
+     "etiqueta": "La campaña",
+     "titular": "Salió de la zona de descenso",
+     "texto": "Desde su llegada ganó **7**, empató **1** y perdió **6**. Pasó del puesto 19 al **15**."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-espeleta-olimpico-avioneta",
    "cat": "noticias",
@@ -1580,160 +1962,6 @@
    ]
   },
   {
-   "id": "2026-12-24-paulon-juicio-politico-libra",
-   "cat": "ahora",
-   "volanta": "CONGRESO",
-   "titulo": "$LIBRA: Paulón ampliará el pedido de juicio político a Milei",
-   "resumen": "El diputado socialista por Santa Fe lo presentará el lunes. Suma lo que el Presidente dijo sobre la criptomoneda en la entrevista con Pedro Rosemblat.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/politica/tras-sus-nuevos-dichos-libra-ampliaran-un-pedido-juicio-politico-contra-javier-milei-n258020",
-   "fecha": "2026-12-24T15:10:00-03:00",
-   "tanda": "2026-12-24-1522",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué te pareció la explicación de Milei sobre $LIBRA?",
-    "datoLocal": "El pedido lo impulsa Esteban Paulón, diputado nacional por Santa Fe.",
-    "ideaNota": "Entrevistar a Paulón y consultar también a un diputado santafesino de La Libertad Avanza"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Elekes Andor / CC BY 4.0",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-paulon-juicio-politico-libra-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 139904 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué cambia el lunes",
-   "carrusel": [
-    {
-     "etiqueta": "El motivo",
-     "titular": "Lo que Milei dijo en la entrevista",
-     "texto": "Reconoció que se **“comprometió”** a compartir el tuit sobre **$LIBRA**. Para Paulón, esas declaraciones deben sumarse al planteo que ya había hecho."
-    },
-    {
-     "etiqueta": "El trámite",
-     "titular": "Se presenta el 28 de diciembre",
-     "texto": "El pedido original es de **febrero de 2025** y apunta a **mal desempeño** y eventuales delitos. Es una iniciativa opositora: todavía **no hay ninguna decisión** de Diputados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-refugio-animales-san-lorenzo-agua",
-   "cat": "noticias",
-   "volanta": "SAN LORENZO",
-   "titulo": "Un refugio de animales quedó bajo agua: lo desagotan con máquinas",
-   "resumen": "Cayeron hasta 110 milímetros en la noche. El municipio trabaja en el predio, cerca de la autopista, y espera sacar toda el agua en las próximas horas.",
-   "fuente": "SL24",
-   "url": "https://sl24.com.ar/la-municipalidad-trabaja-para-desagotar-el-predio-de-un-refugio-de-animales-afectado-por-las-intensas-lluvias/",
-   "fecha": "2026-12-24T12:16:00-03:00",
-   "tanda": "2026-12-24-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Adoptaste un animal de un refugio? Mandanos su foto",
-    "datoLocal": "El predio está en la zona de calle Hermes Binner, en San Lorenzo, y lo maneja una organización no gubernamental.",
-    "ideaNota": "Visitar el refugio, ver cómo están los animales y contar qué necesitan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://sl24.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-11.48.53.jpeg",
-     "fuente": "SL24",
-     "credito": "SL24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-refugio-animales-san-lorenzo-agua-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Dan-Reyes / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo están sacando el agua",
-   "carrusel": [
-    {
-     "etiqueta": "La lluvia",
-     "titular": "Hasta 110 milímetros en una noche",
-     "texto": "El agua se acumuló en el predio de una ONG que aloja animales, en la zona de **Hermes Binner**, cerca de la autopista. La nota habla de **110 milímetros**."
-    },
-    {
-     "etiqueta": "El trabajo",
-     "titular": "Máquinas para que corra a las cunetas",
-     "texto": "Personal municipal busca **mejorar el escurrimiento**. Calculan que el lugar quedará seco en las **próximas horas**. No se informó cuántos animales viven ahí."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-nevada-copahue-nochebuena",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Navidad blanca en Argentina: nevó en Copahue en pleno verano",
-   "resumen": "La nieve tapó calles, autos y alrededores de las casas en la villa termal neuquina. Las imágenes ya circulan en redes.",
-   "fuente": "LM Neuquén",
-   "url": "https://www.lmneuquen.com/neuquen/blanca-navidad-neuquen-una-nevada-sorprendio-copahue-la-vispera-nochebuena-n1266161",
-   "fecha": "2026-12-24T12:19:00-03:00",
-   "tanda": "2026-12-24-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Navidad con nieve o con pileta? Te leemos",
-    "datoLocal": "Mientras Rosario viene de días de calor y tormentas, en la cordillera neuquina esperan la Nochebuena con nieve.",
-    "ideaNota": "Preguntar en la peatonal quién cambiaría el calor rosarino por una Navidad con nieve"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lmneuquen.com/p/f78cb96fc091586b61b96d2fd9c24c79/adjuntos/195/imagenes/008/470/0008470648/1200x675/smart/copahue-nevado-diciembre-2026.png",
-     "fuente": "LM Neuquén",
-     "credito": "LM Neuquén",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-nevada-copahue-nochebuena-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Peaktural_photo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://x.com/MeteoNacho/status/2136079769217237450",
-    "plataforma": "X",
-    "autor": "@MeteoNacho",
-    "credito": "Video: Ruca Liú (Copahue), vía @MeteoNacho en X",
-    "nota": "Insertado en la nota de LM Neuquén. Lo grabaron desde Ruca Liú y se lo enviaron a quien lo publicó"
-   },
-   "carruselBajada": "Mirá cómo amaneció la villa termal",
-   "carrusel": [
-    {
-     "etiqueta": "La postal",
-     "titular": "Copos de verano en la cordillera",
-     "texto": "Nevó fuerte en la noche del **miércoles 23**. Copahue queda en el **norte de Neuquén**, cerca del límite con Chile, y es conocida por sus termas."
-    },
-    {
-     "etiqueta": "El video",
-     "titular": "Lo compartió un comunicador del clima",
-     "texto": "**Nacho López Amorín** publicó en X un video que le mandaron desde los departamentos **Ruca Liú** y habló de una nevada fuera de época."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-matias-belloso-lavado-investigacion",
    "cat": "noticias",
    "volanta": "JUSTICIA FEDERAL",
@@ -1779,71 +2007,6 @@
      "etiqueta": "La defensa",
      "titular": "Dice que la compra está en regla",
      "texto": "Sus abogados presentaron **papeles de la compra**, hecha en septiembre. Belloso **no fue citado** a audiencia de formalización y los fiscales no pidieron otras medidas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-tornado-norte-cordoba-rio-seco",
-   "cat": "alerta",
-   "volanta": "CÓRDOBA",
-   "titulo": "Noche de terror en el norte de Córdoba: hablan de un tornado",
-   "resumen": "El temporal volteó árboles, postes y techos en Villa de María del Río Seco. No se reportaron heridos.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/juntos/un-tornado-arraso-campos-y-provoco-graves-danos-en-villa-de-maria-del-rio-seco_624618",
-   "fecha": "2026-12-24T12:18:00-03:00",
-   "tanda": "2026-12-24-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia o amigos en la zona? Contanos cómo están",
-    "datoLocal": "Si viajás al norte cordobés por las Fiestas, consultá antes: hubo postes y árboles caídos y cortes de luz.",
-    "ideaNota": "Hablar con rosarinos que estén pasando las Fiestas en el norte de Córdoba"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/55e21110-44c6-430e-9c6f-5b7848fffbc3.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Estación FM / Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/0e62f922-d750-4617-b47d-53f5bfc677a9.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/38a38da9-4a63-48fe-9635-5154205922b5.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-tornado-norte-cordoba-rio-seco-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Jan-Mallander / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó la zona",
-   "carrusel": [
-    {
-     "etiqueta": "Los daños",
-     "titular": "Campos arrasados y sin luz",
-     "texto": "El productor y diputado **Luis Picat** habló de **miles de hectáreas** afectadas y más de **30 postes** en el suelo. En su campo, el viento destruyó la casa y el galpón."
-    },
-    {
-     "etiqueta": "Lo que se sabe",
-     "titular": "Falta confirmar el fenómeno",
-     "texto": "Vecinos lo describieron como **la cola de un tornado**. No vimos una **confirmación oficial** de que lo haya sido. Bomberos, policía y municipio trabajan en la zona."
     }
    ]
   },
@@ -2173,86 +2336,6 @@
    ]
   },
   {
-   "id": "2026-12-24-kudelka-dt-talleres-ex-newells",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Kudelka ya tiene club: tras irse de Newell’s, vuelve a Talleres",
-   "resumen": "El club cordobés lo anunció este jueves. Reemplaza a Omar De Felippe y arranca su segundo ciclo.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/talleres/vuelve-un-idolo-frank-dario-kudelka-fue-anunciado-oficialmente-como-nuevo-dt-de-talleres_624559",
-   "fecha": "2026-12-24T11:11:00-03:00",
-   "tanda": "2026-12-24-1221",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Hincha leproso: ¿lo vas a extrañar a Kudelka?",
-    "datoLocal": "Dejó Newell’s por diferencias con la dirigencia en el armado del plantel. En el Parque lo sucede Eduardo Berizzo.",
-    "ideaNota": "Preguntarles a hinchas de Newell’s qué balance hacen de Kudelka y qué esperan de Berizzo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/kudelka-vuelve-a-la-t-B7TKNIDDAJGZJOKD65DZRYO6XY.jpg?auth=8d7502ebf730ecfaa6b8ecf68a4b07160818d5267a9a4ee47344e8d4b1cb23c5&width=1023",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/b1ce6114-ed87-4227-82aa-f70cbf1904b2.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1772106465746/sites/rosario3/img/2021/03/11/kudelka_frank_dario.jpeg_760709586.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/kudelka-cursara-su-segundo-ciclo-en-talleres-TWIPA6M6AZDZXDTVB5YTOZUSBY.jpg?auth=a3e7e9f7521c66c228fbbe2d9b158e5697a28306fac8f813d5d9733176a4500e&width=767",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-kudelka-dt-talleres-ex-newells-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/reel/DhVV6ipI-HC/",
-    "plataforma": "Instagram",
-    "autor": "@tallerescbaoficial",
-    "credito": "Video: @tallerescbaoficial en Instagram",
-    "nota": "Anuncio oficial del club. Insertado en las notas de Cadena 3 y Rosario3"
-   },
-   "carruselBajada": "Mirá los números de su primer ciclo",
-   "carrusel": [
-    {
-     "etiqueta": "Su historia",
-     "titular": "Dos ascensos seguidos",
-     "texto": "Dirigió a la T entre **2015 y 2018**: fueron **114 partidos**, con 60 triunfos, 35 empates y 19 derrotas. Subió dos categorías y la metió en la **Libertadores**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Presentación el martes",
-     "texto": "Se espera que hable el **martes próximo** junto al presidente **Andrés Fassi**. En Newell’s ya trabaja **Berizzo**, que sumó a Faravelli como primer refuerzo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-papa-noel-en-vivo-santa-tracker",
    "cat": "noticias-am",
    "volanta": "NAVIDAD",
@@ -2314,87 +2397,6 @@
      "etiqueta": "Para chicos",
      "titular": "Juegos mientras esperan",
      "texto": "La página trae **juegos** navideños y actividades. Hay otra opción: **NORAD**, el comando de defensa de Norteamérica, que sigue a Papá Noel desde **1955**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-banda-narco-exjefe-comunal",
-   "cat": "noticias",
-   "volanta": "NARCOTRÁFICO",
-   "titulo": "Un exjefe comunal y un policía, presos por 900 kilos de cocaína",
-   "resumen": "Son diez los detenidos tras el tiroteo en el peaje de Solís. Las camionetas interceptadas habían salido de Rosario.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/seguridad/un-exjefe-comunal--un-policia-y-un-abogado-enredados-con-casi-900-kilos-de-cocaina_a6b2d2498e3dc44542e2e3d33",
-   "fecha": "2026-12-24T11:06:00-03:00",
-   "tanda": "2026-12-24-1122",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué controles hacen falta en las rutas de la región?",
-    "datoLocal": "El convoy partió de Rosario y hubo allanamientos también en Roldán, además de Esperanza, San Justo, Laguna Paiva, Huanqueros y Santa Fe capital.",
-    "ideaNota": "Reconstruir en un mapa el recorrido de la droga, desde las avionetas hasta el peaje"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/xs_1798118412_84051.webp",
-     "fuente": "Elonce",
-     "credito": "Gobierno de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/e_1798118371_74857.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/e_1798118371_69258.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-9.42.51-AM-1.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/ce989d08-743e-40f2-8f11-f6cf83b0330b.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-banda-narco-exjefe-comunal-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: TheOtherKev / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes son los detenidos",
-   "carrusel": [
-    {
-     "etiqueta": "Detenidos",
-     "titular": "Quiénes cayeron",
-     "texto": "Walter Sola, expresidente comunal de **Villa Saralegui**, fue apresado con dos hijos. También un **policía en disponibilidad** y el abogado **Gastón Hominal**, en Esperanza."
-    },
-    {
-     "etiqueta": "La ruta",
-     "titular": "Dos avionetas y un cambio de plan",
-     "texto": "La hipótesis: el mal tiempo impidió aterrizar en el norte santafesino y la carga bajó en **Santiago del Estero**. Siguió por tierra. Hubo **13 allanamientos** en seis localidades."
     }
    ]
   },
