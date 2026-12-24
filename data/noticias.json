@@ -1,7 +1,559 @@
 {
- "actualizado": "2026-12-23T21:19:05-03:00",
- "tanda": "2026-12-23-2119",
+ "actualizado": "2026-12-23T22:20:37-03:00",
+ "tanda": "2026-12-23-2220",
  "items": [
+  {
+   "id": "2026-12-23-mariana-techo-temporal",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Se les cayó el techo mientras dormían: una mamá pide ayuda",
+   "resumen": "Mariana, madre de siete, sacó a una de sus hijas de abajo de la chapa en pleno temporal. Ahora busca reconstruir la pieza.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/el-drama-de-mariana-tras-el-temporal-se-derrumbo-el-techo-sobre-la-cama-de-sus-hijos-y-pide-ayuda-para-reconstruir-su-casa-pid2575493",
+   "fecha": "2026-12-23T20:33:00-03:00",
+   "tanda": "2026-12-23-2220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Podés dar una mano con materiales o mano de obra?",
+    "datoLocal": "La casa está en Juan José Paso al 2100. Los datos para colaborar figuran en la nota de Telefe Rosario: conviene confirmarlos con la familia antes de difundirlos.",
+    "ideaNota": "Visitar a la familia, mostrar cómo quedó la pieza y armar la lista de lo que falta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Screenshot-2026-12-23-201027-6b2c5a58edbb5.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/d9b5d78d-3473-41dd-88f0-3160c937580f.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-mariana-techo-temporal-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Josch13 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue la noche del derrumbe",
+   "carrusel": [
+    {
+     "etiqueta": "El derrumbe",
+     "titular": "La rescataron entre dos",
+     "texto": "Cerca de la **una de la madrugada** cedieron la chapa y un tirante. Mariana y otra hija sacaron a la chica atrapada, y a la mamá un tirante le **golpeó la espalda**."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "La pieza quedó destruida",
+     "texto": "Los **vecinos** fueron los primeros en llegar. La familia necesita ayuda para **levantar de nuevo la habitación**. La nota no menciona respuesta oficial."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-gazzani-triple-crimen",
+   "cat": "noticias",
+   "volanta": "LOS MENORES",
+   "titulo": "A Gazzani lo acusan por el triple crimen en el que murió un bebé",
+   "resumen": "La Fiscalía lo señala como coautor del ataque de 2022 a la familia Caminos. El lunes responde la defensa y decide la jueza.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/un-triple-crimen-un-bebe-las-victimas-grave-acusacion-matias-gazzani-y-los-menores-n10299289.html",
+   "fecha": "2026-12-23T20:03:00-03:00",
+   "tanda": "2026-12-23-2220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué esperás de la Justicia en esta causa?",
+    "datoLocal": "El triple crimen fue en barrio 7 de Septiembre, en la zona de Colombia bis y Schweitzer.",
+    "ideaNota": "Repasar con un abogado penalista qué pasos siguen hasta un eventual juicio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/8dc32fe5-a4d8-430b-9fd8-475b38b84dee.jpg?width=1200&height=900",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/matias-gazzani-banda-los-menores-e1797721755444.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-gazzani-triple-crimen-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: qimono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué lo acusan",
+   "carrusel": [
+    {
+     "etiqueta": "Los cargos",
+     "titular": "Tres acusaciones de la Fiscalía",
+     "texto": "Jefe de **asociación ilícita**, coautor del **triple homicidio** del 23 de abril de 2022 e instigador de un ataque de noviembre de ese año con **dos heridos**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "La audiencia continúa el lunes",
+     "texto": "Los fiscales pidieron **prisión preventiva**. Por el triple crimen la pena prevista es **perpetua**. Por ahora es una acusación: no hay condena."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-fletero-vuelco-rioja",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Le chocaron la camioneta, volcó y el otro conductor se escapó",
+   "resumen": "Adolfo hacía un flete por calle Rioja con una amiga cuando un Siena blanco le pegó en la rueda trasera. Los vecinos los ayudaron a salir.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/choque-vuelco-y-fuga-lo-embistieron-mientras-trabajaba-y-huyeron-pid2575492",
+   "fecha": "2026-12-23T20:22:00-03:00",
+   "tanda": "2026-12-23-2220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste el choque o tenés cámara en la cuadra? Escribinos",
+    "datoLocal": "Fue este miércoles a la tarde sobre calle Rioja. La nota no precisa la esquina ni la patente del auto que se fue.",
+    "ideaNota": "Buscar cámaras y testigos en la cuadra y hablar con Adolfo sobre su herramienta de trabajo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/WhatsApp-Image-2026-12-23-at-18-41-01-6b2c57c6bbc7b.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/images/whatsapp-image-2026-12-23-at-18-41-02-6b2c57777480d.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-fletero-vuelco-rioja-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: PublicDomainPictures / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó el utilitario",
+   "carrusel": [
+    {
+     "etiqueta": "El choque",
+     "titular": "Le faltaba poco para cruzar",
+     "texto": "Según su relato, tenía la **prioridad de paso**. El **Fiat Siena** esperaba en la esquina, aceleró y lo embistió. El utilitario Renault **volcó**."
+    },
+    {
+     "etiqueta": "Después",
+     "titular": "Temor por su herramienta de trabajo",
+     "texto": "El conductor del Siena **no se detuvo**. Adolfo está indignado por el **abandono** y preocupado por los daños. La nota no informa si hubo heridos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-titan-pitbull-abandonado",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Titán, el pitbull que quedó solo y tiene en vilo a una cuadra",
+   "resumen": "Los vecinos cuentan que su dueña se fue hace una semana. Le llevan agua y comida, pero dicen que sale a la calle y muerde.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/titan-entre-el-abandono-y-el-peligro-pid2575495",
+   "fecha": "2026-12-23T20:46:00-03:00",
+   "tanda": "2026-12-23-2220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién tendría que hacerse cargo en un caso así?",
+    "datoLocal": "La casa está en González del Solar y Juan B. Justo. La puerta tiene un hueco por donde el perro entra y sale.",
+    "ideaNota": "Consultar a la Municipalidad y a una protectora qué se hace ante un perro abandonado que muerde"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Screenshot-2026-12-23-203100-6b2c5d6c3cac2.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-titan-pitbull-abandonado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: VMonte13 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué piden los vecinos",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasa",
+     "titular": "Lo cuidan, pero le tienen miedo",
+     "texto": "La casa está **deshabitada** y nadie sabe qué pasó con la mujer que vivía ahí. Los vecinos denuncian **mordeduras** cuando Titán sale."
+    },
+    {
+     "etiqueta": "El pedido",
+     "titular": "Una solución para todos",
+     "texto": "Reclaman una **intervención urgente** que cuide a la cuadra **y también al animal**. La nota no incluye la palabra de ninguna autoridad."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-central-plantel-2027",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Ruben, Mallo y Julián Fernández: tres dudas de Central para 2027",
+   "resumen": "El club todavía no definió qué pasará con ellos. En el caso de Ruben, esperan que el goleador histórico comunique su decisión.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/deportes-rosario/central-empieza-a-definir-el-plantel-para-2027-que-pasa-con-julian-mallo-y-ruben_624395",
+   "fecha": "2026-12-23T16:23:00-03:00",
+   "tanda": "2026-12-23-2220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A cuál de los tres no dejarías ir?",
+    "datoLocal": "El plantel canalla vuelve a entrenar el 4 de enero, así que las definiciones deberían llegar pronto.",
+    "ideaNota": "Hacer una encuesta entre hinchas canallas sobre quién tiene que seguir"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/370be4cf-bb74-43b6-97e8-2c71e5c87527.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/7e52231e6896cf630796474e9736956f/adjuntos/203/imagenes/103/598/0103598022/mallolv.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/1fb5b4f3-a96c-483f-bea6-887199ba0ae3.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-central-plantel-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá la situación de cada uno",
+   "carrusel": [
+    {
+     "etiqueta": "Fernández y Mallo",
+     "titular": "Uno volvió, al otro lo siguen",
+     "texto": "Central no usará la opción de compra por **Fernández**, que regresó a Estados Unidos, aunque podría pedir otro préstamo. A **Mallo** lo sigue **Nacional** de Uruguay."
+    },
+    {
+     "etiqueta": "Marco Ruben",
+     "titular": "Tres caminos posibles",
+     "texto": "Puede **seguir jugando**, hablarlo con **Almirón** o sumarse al club en **otra función**. La dirigencia quiere que siga vinculado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-ovando-serie-a",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Ovando, en la mira de Italia: hablan de 15 millones de euros",
+   "resumen": "Un periodista turco ubica a Inter, Lazio y Napoli detrás del defensor de 19 años. Todavía no hay ofertas formales.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/central-crio-un-distinto-como-ven-ignacio-ovando-la-distancia-y-cara-al-mercado-pases-n10299212.html",
+   "fecha": "2026-12-23T14:18:00-03:00",
+   "tanda": "2026-12-23-2220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Central tiene que venderlo ahora o esperar?",
+    "datoLocal": "Surgido en Central, debutó en octubre de 2025 y tiene contrato hasta 2029.",
+    "ideaNota": "Hablar con quienes lo formaron en las inferiores de Central"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2aae46bf5ccfc947c005c26664c05342/adjuntos/203/imagenes/103/609/0103609841/ovando.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e1eaa7e67ad3e1457e78d478796e9f96/adjuntos/203/imagenes/103/609/0103609830/642x0/smart/ovando-jugo-la-final-river-al-limite-lo-fisico-y-embargo-fue-uno-los-mejores-del-equipo.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://hooligan-soccer.com/wp-content/uploads/2026/12/libertad-v-rosario-central-copa-conmebol-libertadores-1024x683.jpg",
+     "fuente": "Hooligan Soccer",
+     "credito": "Hooligan Soccer",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/19ffe6945f3beb2d0d0c6f24ae5daf05/adjuntos/203/imagenes/103/609/0103609829/642x0/smart/ignacio-ovando-grita-fuerza-su-primer-gol-la-camiseta-central-frente-instituto.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-ovando-serie-a-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de su temporada",
+   "carrusel": [
+    {
+     "etiqueta": "Su 2026",
+     "titular": "43 partidos y 4 goles",
+     "texto": "El central de **1,82 m** sumó además **2 asistencias**. La valuación es de Ekrem Konur, que lo cotizaba en **125.000 euros** menos de un año atrás."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Cuánto haría falta para negociar",
+     "texto": "Según Konur, una propuesta de entre **20 y 25 millones** de euros podría abrir la charla en **enero**. También menciona a **Boca** entre los interesados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-consumo-noviembre-cac",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "El consumo cayó 1,9% en noviembre y ya son cuatro bajas seguidas",
+   "resumen": "El dato de la Cámara de Comercio compara con un año atrás. Frente a octubre, el retroceso fue de 0,3%.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/economia/el-consumo-masivo-cayo-19-interanual-en-noviembre-segun-la-cac-y-sumo-cuatro-meses-en-baja-awiJR4k1YjEt",
+   "fecha": "2026-12-23T18:14:00-03:00",
+   "tanda": "2026-12-23-2220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué dejaste de comprar este año?",
+    "datoLocal": "El informe es nacional y las notas no traen datos separados de Rosario. La inflación de noviembre fue de 1,5%.",
+    "ideaNota": "Recorrer comercios de barrio en la previa de Nochebuena y comparar con el año pasado"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/9e8b23d4bb6b-221126kioscograssig.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Electrodomesticos-3.jpg",
+     "fuente": "Conclusión",
+     "credito": "Darío Soldani / Conclusión",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-consumo-noviembre-cac-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Alexas_Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá en qué se gasta más y en qué menos",
+   "carrusel": [
+    {
+     "etiqueta": "Lo que sube",
+     "titular": "Vivienda y salidas",
+     "texto": "Alquileres y servicios públicos crecieron **5,8%** interanual. Recreación y cultura, **4,3%**. Ropa y calzado, **2%**."
+    },
+    {
+     "etiqueta": "Lo que baja",
+     "titular": "Menos transporte y más cautela",
+     "texto": "Transporte y vehículos retrocedió **2,4%**, con una caída de **4%** en la nafta. El crédito para consumo también **pierde en términos reales**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-flor-de-la-v-secundario",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Flor de la V terminó el secundario a los 51: “Nunca es tarde”",
+   "resumen": "Lo contó en Instagram con el diploma en la mano. Dijo que era una cuenta pendiente y que sus hijos la ayudaron a estudiar.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/ocio/flor-de-la-v-termino-el-secundario-a-los-51-anos-y-compartio-su-emocion-en-las-redes-nunca-es-tarde-para-volver-a-empezar-20261223-0041.html",
+   "fecha": "2026-12-23T16:00:00-03:00",
+   "tanda": "2026-12-23-2220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Volviste a estudiar de grande? Contanos tu historia",
+    "datoLocal": "En Rosario también hubo un caso esta semana: un hombre de 80 años terminó el secundario en la UNR.",
+    "ideaNota": "Juntar historias de rosarinos que terminaron la escuela de adultos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798050390522/sites/rosario3/img/2026/12/23/flor_de_la_v_escuela.png_786111822.png",
+     "fuente": "Rosario3",
+     "credito": "Instagram @flordelave / Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.revistagente.com/wp-content/uploads/2026/12/portada-flor.png",
+     "fuente": "Gente",
+     "credito": "Gente",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.revistagente.com/wp-content/uploads/2026/12/Flor-con-diploma-768x1024.png.webp",
+     "fuente": "Gente",
+     "credito": "Instagram @flordelave / Gente",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-flor-de-la-v-secundario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: greymatters / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/p/DhRE7L9oyI4/",
+    "plataforma": "Instagram",
+    "autor": "@flordelave",
+    "credito": "Instagram: @flordelave",
+    "nota": "Insertado en la nota de Rosario3. Es el posteo original del anuncio: revisalo antes de usarlo, porque no pudimos abrirlo y puede ser solo de fotos"
+   },
+   "carruselBajada": "Conocé quiénes la acompañaron",
+   "carrusel": [
+    {
+     "etiqueta": "El logro",
+     "titular": "Egresada de una escuela pública",
+     "texto": "Según La Gaceta, cursó en la **Secundaria N° 2 de Llavallol**, en el conurbano. El diploma va a tener su lugar en el **arbolito de Navidad**."
+    },
+    {
+     "etiqueta": "Su entorno",
+     "titular": "La familia, clave",
+     "texto": "Su marido, **Pablo**, la animó a anotarse. Sus hijos, **Paul e Isabella**, hicieron de profes. Sintió que reparaba algo de **su infancia**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-sofi-martinez-leuco",
+   "cat": "noticias-am",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "Sofi Martínez y Diego Leuco habrían vuelto por tercera vez",
+   "resumen": "Lo aseguró Pepe Ochoa en LAM: estarían en Uruguay para pasar juntos la Navidad. Ninguno de los dos lo confirmó.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/ocio/no-hay-dos-sin-tres-sofi-martinez-y-diego-leuco-lograron-encontrarse-20261223-0051.html",
+   "fecha": "2026-12-23T17:30:00-03:00",
+   "tanda": "2026-12-23-2220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés en las terceras oportunidades?",
+    "datoLocal": "Es una versión de la televisión: por ahora no hay foto ni posteo de la pareja.",
+    "ideaNota": "Preguntar en la peatonal quién volvió con un ex y cómo le fue"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798055203093/sites/rosario3/img/2026/12/23/1000104989.jpg_1768679257.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/1e1bc98f008186e876acb0c65ca1926a/adjuntos/368/imagenes/100/778/0100778633/1200x675/smart/diego-leuco-sofi-martinez-vacaciones-1jpg.webp",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/df54273968fe7a20bb80e5a220601cbc/adjuntos/368/imagenes/100/746/0100746954/1000x0/smart/diego-leuco-y-sofi-martinez-tuvieron-una-relacion-intermitente.jpg",
+     "fuente": "Los Andes",
+     "credito": "Gentileza / Los Andes",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-23/2026-12-23-sofi-martinez-leuco-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá la historia de idas y vueltas",
+   "carrusel": [
+    {
+     "etiqueta": "La historia",
+     "titular": "Convivencia y dos rupturas",
+     "texto": "Según Infobae, se mudaron juntos en **2022** y se separaron en **2024**. Hubo otro intento en **febrero de 2025**, que tampoco prosperó."
+    },
+    {
+     "etiqueta": "Lo que se dice",
+     "titular": "El temor al qué dirán",
+     "texto": "Ochoa contó que las **separaciones públicas** demoraron el regreso, y anticipó que en los próximos días podrían **blanquearlo**."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-alerta-naranja-madrugada-24",
    "cat": "alerta",
@@ -701,71 +1253,6 @@
    ]
   },
   {
-   "id": "2026-12-23-seisas-cuidacoches-oficios",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Seisas propone enseñar oficios a los cuidacoches",
-   "resumen": "El senador que impulsó la prohibición quiere sumar capacitación laboral. Por ahora es un anuncio: el debate sería en 2027.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/tras-promover-la-prohibicion-de-los-cuidacoches-seisas-impulsara-su-insercion-laboral-a-partir-de-la-capacitacion-20261223-0011.html",
-   "fecha": "2026-12-23T09:00:00-03:00",
-   "tanda": "2026-12-23-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alcanza con capacitar o hace falta algo más?",
-    "datoLocal": "Rosario ya adhirió a la ley provincial que prohíbe la actividad. También lo hicieron Santa Fe, San Lorenzo y Santo Tomé.",
-    "ideaNota": "Hablar con cuidacoches de Rosario y preguntarles qué oficio les gustaría aprender"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798026856480/sites/rosario3/img/2026/12/23/ciro2.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/23b701b782019c6c4f5e1318a9668ede/adjuntos/203/imagenes/103/048/0103048194/1200x675/smart/cuidacoches.jpg",
-     "fuente": "La Capital",
-     "credito": "Archivo / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/09/cuidacoches.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-seisas-cuidacoches-oficios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: fill / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué trabajos incluiría",
-   "carrusel": [
-    {
-     "etiqueta": "La idea",
-     "titular": "Construcción y gas, los primeros rubros",
-     "texto": "El programa se llama **Reiniciar** y apunta a personas en situación de calle. Participarían **Cáritas** y la **Pastoral Social**."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Sin cupos ni presupuesto a la vista",
-     "texto": "La nota no precisa **cuánta gente** podría anotarse ni **cómo se pagaría**. La ley que prohíbe cuidar coches, en cambio, **ya está vigente**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-pichetto-autos-chinos",
    "cat": "noticias",
    "volanta": "EL PAÍS",
@@ -884,201 +1371,6 @@
      "etiqueta": "Las novedades",
      "titular": "Amadeo entró directo al noveno puesto",
      "texto": "También se sumó **Lorenzo**, y salieron Gabriel y Agustín. **Lionel** quedó 14°. Isabella lleva **diez años** seguidos en la cima."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-corralones-caida-ventas",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "Corralones: se vende menos y crece el pago con cheque",
-   "resumen": "Los materiales cayeron 6,2% entre enero y octubre, según datos de unos 30 comercios del país. El bajón se aceleró desde julio.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/-economia-negocios-agro-/corralones-aceptan-mas-cheques-y-pierden-clientes-particulares-suben-menos-los-precios-pero-se-acelero-la-caida-de-ventas-20261223-0038.html",
-   "fecha": "2026-12-23T15:00:00-03:00",
-   "tanda": "2026-12-23-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Frenaste una obra en tu casa este año?",
-    "datoLocal": "Las cifras salen de Dropex, un programa de gestión con sede en Rosario que usan corralones y ferreterías.",
-    "ideaNota": "Visitar un corralón de Rosario y comparar cuánto sale hoy levantar una pieza"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1763505495656/sites/rosario3/img/2025/11/18/construccixn.jpg_760710429.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/10/cemento-3.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1748785897091/sites/rosario3/img/2024/09/26/construccion_costos.jpg_2021735020.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-corralones-caida-ventas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: reksik004 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué se dejó de comprar",
-   "carrusel": [
-    {
-     "etiqueta": "Quién compra",
-     "titular": "El que arregla su casa se achicó",
-     "texto": "Los clientes particulares bajaron **8,3%** y gastan **14% menos** por compra. Su peso en la facturación pasó de **40% a 34%**."
-    },
-    {
-     "etiqueta": "Los precios",
-     "titular": "Suben, pero menos que la inflación",
-     "texto": "Los materiales aumentaron **18,7%**, contra **33,1%** del índice general. Los cheques ya son el **39%** de los cobros y superan al efectivo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-prestianni-benfica-2031",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Prestianni firmó con Benfica hasta 2031 en su mejor temporada",
-   "resumen": "El ex Vélez, de 20 años, estiró dos años su contrato. Lleva 15 goles y 8 asistencias en 27 partidos.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/futbol/benfica-le-prolongo-el-contrato-a-gianluca-prestianni-hasta-2031-nid23122026/",
-   "fecha": "2026-12-23T17:00:00-03:00",
-   "tanda": "2026-12-23-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo ponés en la Selección de Scaloni?",
-    "datoLocal": "No hay vínculo con Rosario en la nota. Con la Selección ya jugó cinco amistosos y le hizo un gol a Burkina Faso.",
-    "ideaNota": "Preguntar a hinchas de Newell’s y Central a qué juvenil argentino sumarían a la Selección"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.slbenfica.pt/-/media/benficadp/images/departamento-de-comunicacao/2026/futebol/jogadores/prestianni/renovacao/renovacao/prestianni-1-new.jpg?h=725&w=1208&v=639336540620000000&hash=CDD067B28149B9D414EF581741C91C65",
-     "fuente": "Benfica",
-     "credito": "SL Benfica",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/gianluca-prestianni-renovo-contrato-con-benfica-SWRHGKYGONHLROW4646P33RGWM.JPG?auth=b77485d9490a9afb2f22a6aa4de2a37403892fa28ca47b44bee440b45d1f9bd7&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Benfica / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/los-buenos-rendimientos-de-prestianni-son-YWWY5DG6KJELDEJ4XVUNXOVPAA.jpg?auth=87981ce71a0901272d14b6d8e7d58ca68e7a2c6eb3a18fe0d5bdf20fd5250550&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Diego Lima / AFP",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-prestianni-benfica-2031-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números del delantero",
-   "carrusel": [
-    {
-     "etiqueta": "El recorrido",
-     "titular": "De Vélez a Portugal por 8 millones",
-     "texto": "Llegó en **enero de 2024**, por **8 millones de euros**. Desde entonces suma **83 partidos** y **19 goles**, casi todos en esta temporada."
-    },
-    {
-     "etiqueta": "El mercado",
-     "titular": "Lo siguen tres gigantes de Europa",
-     "texto": "Se menciona a **Bayern Múnich, Arsenal y PSG**, sin ofertas formales. Según el diario A Bola, la cláusula sube a **110 millones de euros**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-gazzani-imputado-homicidio",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Gazzani, imputado como jefe de Los Menores y por un homicidio",
-   "resumen": "La Fiscalía provincial lo acusa por un crimen y un ataque a tiros de 2022. Según el fiscal Saldutti, la pena en juego es la prisión perpetua.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/policiales/judiciales/imputan-a-matias-gazzani-como-jefe-de-una-banda-criminal-y-el-fiscal-advirtio-que-la-pena-en-expectativa-es-de-prision-perpetua/12/2026/",
-   "fecha": "2026-12-23T17:00:00-03:00",
-   "tanda": "2026-12-23-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés que esta detención cambia algo en los barrios?",
-    "datoLocal": "Los fiscales ubican a la banda operando en Rosario desde 2020. Aclararon que esta acusación no incluye el crimen de Pichín Bracamonte.",
-    "ideaNota": "Armar una línea de tiempo de la causa Los Menores con un especialista en seguridad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/matias-gazzani-banda-los-menores-e1797721755444.jpg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Diseno-sin-titulo-5-1.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/950eb6446252c9ae2824601f020c9852/adjuntos/203/imagenes/102/066/0102066485/1200x675/smart/menoresjpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-gazzani-imputado-homicidio-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué lo acusan",
-   "carrusel": [
-    {
-     "etiqueta": "Los cargos",
-     "titular": "Tres delitos, todos por hechos de 2022",
-     "texto": "Jefe de **asociación ilícita**, coautor de un **homicidio** en mayo e instigador de un ataque de noviembre que dejó **dos heridos**. Es una acusación: no hay condena."
-    },
-    {
-     "etiqueta": "La otra causa",
-     "titular": "Un año preso por el expediente federal",
-     "texto": "En los tribunales federales le dictaron **un año** de prisión preventiva por narcotráfico y lavado. Al detenerlo le secuestraron **ocho celulares**, que serán peritados."
     }
    ]
   },
@@ -1339,185 +1631,6 @@
      "etiqueta": "Los evacuados",
      "titular": "Alto Verde y Colastiné Sur",
      "texto": "En Alto Verde hay **292 personas** alojadas y en Colastiné Sur, **43**. Allí la vecinal denunció que una bomba de desagote está **apagada** y otra trabaja a medias."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-audiencia-aguas-santafesinas",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Boleta del agua: qué dejó la audiencia pública en Rosario",
-   "resumen": "Aguas Santafesinas defendió su nuevo esquema de tarifas en la Estación Fluvial y aseguró que ya no necesita fondos provinciales para funcionar.",
-   "fuente": "UNO Santa Fe",
-   "url": "https://www.unosantafe.com.ar/santa-fe/aguas-santafesinas-alcanzo-el-equilibrio-financiero-y-ya-no-recibe-aportes-provinciales-cubrir-gastos-operativos-n10299271.html",
-   "fecha": "2026-12-23T16:45:00-03:00",
-   "tanda": "2026-12-23-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto pagás de agua y cómo es el servicio en tu barrio?",
-    "datoLocal": "Se habló de beneficios para jubilados, rebajas y evaluación de casos sociales. Las notas sobre la audiencia no detallan montos ni porcentajes.",
-    "ideaNota": "Comparar boletas de agua de vecinos de distintos barrios"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/23/YyMrd6lZ2_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Gobierno de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/23/1MV0TFuN-_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Gobierno de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-audiencia-aguas-santafesinas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: olkbp / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dijo la empresa",
-   "carrusel": [
-    {
-     "etiqueta": "Las cuentas",
-     "titular": "“Prácticamente fundida”",
-     "texto": "Así describió el ministro **Lisandro Enrico** a la empresa al inicio de la gestión. La titular, **Renata Ghilotti**, dijo que ese dinero ahora va a **obra pública**."
-    },
-    {
-     "etiqueta": "Las obras",
-     "titular": "Más de 140 en 15 ciudades",
-     "texto": "La cifra incluye trabajos **terminados y en marcha**. Sobre la tarifa se explicaron las **etapas** y cómo se actualizará, además del impacto en las facturas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-murio-georgina-melatini",
-   "cat": "deporte",
-   "volanta": "DOLOR",
-   "titulo": "Murió Georgina Melatini, medallista mundial de surf adaptado",
-   "resumen": "Tenía 27 años y dos bronces mundiales. También había creado una escuela para que personas con discapacidad pudieran meterse al mar.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/deportes/conmocion-en-el-deporte-murio-georgina-melatini-medallista-en-el-mundial-de-surf-adaptado_624351",
-   "fecha": "2026-12-23T14:37:00-03:00",
-   "tanda": "2026-12-23-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien que haga deporte adaptado? Contanos su historia",
-    "datoLocal": "Santa Surf, su escuela, funciona en Santa Clara del Mar, en la costa bonaerense. Las notas consultadas no informan la causa de la muerte.",
-    "ideaNota": "Mostrar dónde se practica deporte adaptado en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/6283bd56-88b4-44f8-83f4-d89ffa16eafb.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798052696631/sites/rosario3/img/2026/12/23/surf.png_1563092755.png",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://diarioelnorte.com.ar/wp-content/uploads/2026/12/image-1459-310-1024x573.webp",
-     "fuente": "Diario El Norte",
-     "credito": "Diario El Norte",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-murio-georgina-melatini-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Kanenori / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé su historia",
-   "carrusel": [
-    {
-     "etiqueta": "La deportista",
-     "titular": "Dos medallas en California",
-     "texto": "Ganó el bronce en los mundiales de **2020 y 2024** y fue campeona **sudamericana y latinoamericana**. La noticia la dio la Asociación de Surf Argentina."
-    },
-    {
-     "etiqueta": "Su legado",
-     "titular": "Del agua a la enseñanza",
-     "texto": "Nació con **mielomeningocele**, empezó en la natación y descubrió la tabla a los **17 años**. Después fue instructora, jueza y fundadora de **Santa Surf**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-central-newells-kilometros-2027",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Central y Newell’s: cuántos kilómetros van a viajar en 2027",
-   "resumen": "El Canalla sumará 11.711 kilómetros y la Lepra, 10.579, entre ida y vuelta. Solo cuenta la fase regular del Apertura y el Clausura.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/logistica-definida-central-y-newells-ya-conocen-su-ruta-de-viaje-para-la-temporada-2027/",
-   "fecha": "2026-12-23T17:56:00-03:00",
-   "tanda": "2026-12-23-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál fue el viaje más largo que hiciste por tu club?",
-    "datoLocal": "Cada uno tiene 15 partidos afuera. Los clásicos son en casa: 14 de febrero en el Coloso y 25 de julio en el Gigante.",
-    "ideaNota": "Buscar hinchas de los dos clubes que viajen a todos lados"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/viajes.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/0ae3aa559673459b3a2ae7b17f5da381/adjuntos/203/imagenes/103/107/0103107980/avionn.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-central-newells-kilometros-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KIMDAEJEUNG / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los viajes más largos",
-   "carrusel": [
-    {
-     "etiqueta": "Central",
-     "titular": "De Puerto Madryn a Santiago del Estero",
-     "texto": "También va a **Mendoza** y tres veces a **Córdoba**: Instituto, Talleres y Belgrano. A la cuenta le falta la **Copa Libertadores**."
-    },
-    {
-     "etiqueta": "Newell’s",
-     "titular": "Tucumán y Mendoza, lo más lejos",
-     "texto": "Se ahorra Chubut, Córdoba y Santiago del Estero porque ahí es local. Viaja **1.132 km menos** que Central, que quedó **13°** entre los que más recorren."
     }
    ]
   },
@@ -2073,71 +2186,6 @@
    ]
   },
   {
-   "id": "2026-12-23-policias-combustible-seis-condenas",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Nafta de los patrulleros: condenaron a otros seis policías",
-   "resumen": "Aceptaron tres años de prisión en un juicio abreviado por el desvío de fondos de la Unidad Regional II. Ya son 15 las condenas en la causa.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/desvio-de-fondos-para-combustible-en-la-urii-condenaron-a-otros-seis-policias/",
-   "fecha": "2026-12-23T11:45:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué control pondrías sobre la plata de los patrulleros?",
-    "datoLocal": "La maniobra se investiga en una estación de servicio de Ovidio Lagos al 3900.",
-    "ideaNota": "Reconstruir con la Fiscalía cómo funcionaba la sobrefacturación"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/jefaturaII.jpeg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1778790205530/sites/rosario3/img/2025/11/18/policias-acosta-dominguez-ur2.jpg_674994428.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1774101102621/sites/rosario3/img/2023/05/30/jefatura_policia_unidad_regional_2.jpg_815021172.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-policias-combustible-seis-condenas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: chapay / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué falta del juicio",
-   "carrusel": [
-    {
-     "etiqueta": "Las penas",
-     "titular": "Prisión, multas e inhabilitación",
-     "texto": "Además de los **3 años**, pagan multas de entre **3 y 9 millones de pesos** y no pueden ocupar cargos públicos."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El resto irá a juicio en 2027",
-     "texto": "Hay **21 policías y 4 civiles** en la causa. Fiscalía pide **12 años** para Daniel Acosta, extitular de la Unidad, y **14** para Rodrigo Domínguez."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-schmuck-intendencia-2027",
    "cat": "noticias",
    "volanta": "ELECCIONES 2027",
@@ -2264,71 +2312,6 @@
      "etiqueta": "El operativo",
      "titular": "Un detenido en Avellaneda",
      "texto": "Allanaron un inmueble y detuvieron a un hombre de **43 años**. Hallaron manuales, cables y temporizadores. Los dos paquetes fueron **neutralizados**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-guillermo-presentacion-racing",
-   "cat": "deporte",
-   "volanta": "RACING",
-   "titulo": "Guillermo ya es DT de Racing y firmó hasta 2028",
-   "resumen": "El Mellizo fue presentado en Avellaneda junto a Diego Milito. Pidió confianza a los hinchas y dijo que tuvo ofertas del exterior.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/guillermo-barros-schelotto-fue-presentado-como-nuevo-entrenador-de-racing-al-hincha-le-pido-que-apoye-y-que-confie-20261223-0052.html",
-   "fecha": "2026-12-23T16:50:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le va a ir bien a Guillermo en Racing?",
-    "datoLocal": "Es uno de los cambios de banco de la Liga Profesional, la que juegan Central y Newell’s en 2027.",
-    "ideaNota": "Comparar en un informe los DT nuevos que van a enfrentar Central y Newell’s"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/3BIVRTSZ6FFZRDMQBQCJDXAKWY.png?auth=371dddb3bfafe23ff4976f2c5e64dd8c637e79d0342152699af2c2afa5febcbe&focal=281%2C184&width=1200&height=675&quality=70",
-     "fuente": "Canal 26",
-     "credito": "NA",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/OGWW4HHYTNHLRFBMD7E4CNAJCI.png?auth=24c64656204947dcb1b989c9c5c772f14f4dfe348863cc3fd7d3005b90af1335&smart=true&width=1200&height=668&quality=70",
-     "fuente": "Canal 26",
-     "credito": "NA",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxcdn.lanueva.com/122026/1798022001356.jpg",
-     "fuente": "La Nueva",
-     "credito": "NA / La Nueva",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-guillermo-presentacion-racing-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué prometió el Mellizo",
-   "carrusel": [
-    {
-     "etiqueta": "El técnico",
-     "titular": "Un interés que venía de 2015",
-     "texto": "Contó que hablaba con Racing desde que dejó Lanús, en **2015**. Primero va a **evaluar el plantel** y recién después buscará refuerzos."
-    },
-    {
-     "etiqueta": "El presidente",
-     "titular": "Milito asumió la culpa del 2026",
-     "texto": "Se definió como el **máximo responsable** del momento del club. El entrenador apunta a pelear **los primeros puestos** en 2027."
     }
    ]
   },
