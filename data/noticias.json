@@ -1,7 +1,568 @@
 {
- "actualizado": "2026-12-24T07:17:00-03:00",
- "tanda": "2026-12-24-0717",
+ "actualizado": "2026-12-24T08:19:00-03:00",
+ "tanda": "2026-12-24-0819",
  "items": [
+  {
+   "id": "2026-12-24-crimen-via-honda",
+   "cat": "noticias",
+   "volanta": "VÍA HONDA",
+   "titulo": "Crimen en Vía Honda: un joven de 28 años murió de un balazo",
+   "resumen": "Daniel Emanuel Espíndola fue atacado por la espalda en la zona de Espinosa y Cerrillos. Lo llevó al Heca un vecino, pero no sobrevivió. No hay detenidos.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/seguridad/lo-balearon-por-la-espalda-en-via-honda-y-murio-antes-de-la-nochebuena_a6b2cfb87b45510c43e528b60",
+   "fecha": "2026-12-24T08:05:00-03:00",
+   "tanda": "2026-12-24-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué cambio de seguridad le hace falta a tu barrio?",
+    "datoLocal": "Fue en Espinosa al 5100, entre Cerrillos y Felipe Moré, en la zona sudoeste de Rosario.",
+    "ideaNota": "Hablar con vecinos de Vía Honda sobre cómo viven la seguridad en estas Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/7c4e98cb-ebe1-45a3-854c-9519bd637e93.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/09/heca.jpg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/09/policia-santa-fe.jpeg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-crimen-via-honda-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Matcha_neko / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué se sabe y qué falta aclarar",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "Un solo disparo, por la espalda",
+     "texto": "La víctima tenía **28 años**. Un vecino la trasladó en su propio vehículo hasta el **Heca**, donde murió por la herida que sufrió en el abdomen."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Los horarios no coinciden",
+     "texto": "El parte oficial ubica el ingreso al Heca a las **22.25** y la muerte a las **23.30**; otros medios hablan de la madrugada. Investiga la fiscal **Marina Vigo** y no se conoce el motivo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-funes-nicolas-marrone-rusia",
+   "cat": "noticias",
+   "volanta": "FUNES",
+   "titulo": "Murió en Rusia un vecino de Funes: juntan fondos para traerlo",
+   "resumen": "Nicolás Marrone tenía 35 años y había viajado a pasar las Fiestas con la familia de su esposa. Sus seres queridos buscan reunir 25.000 euros para la repatriación.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/murio-un-joven-de-funes-durante-un-viaje-a-rusia-y-su-familia-pide-ayuda-para-repatriar-sus-restos-20261223-0066.html",
+   "fecha": "2026-12-23T19:24:00-03:00",
+   "tanda": "2026-12-24-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocías a Nico? Dejale un mensaje a su familia",
+    "datoLocal": "Era oriundo de Funes, y vecinos y allegados de la ciudad acompañan la campaña.",
+    "ideaNota": "Hablar con la familia o los amigos de Funes, si están de acuerdo, para contar quién era Nico"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798064675789/sites/rosario3/img/2026/12/23/nico_marrone.jpg_1825222445.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://flex-app.tadevel-cdn.com/hostname/infofunes.com.ar/api/v1/image/article/6b2c2be5e3dc44542e1c0ac4/facebook?v=eebb295479f4403cbadd1481dd726d55&s=d0ca6d6754fb9a79a0b3de673479629a",
+     "fuente": "InfoFunes",
+     "credito": "InfoFunes",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-funes-nicolas-marrone-rusia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: alexw70s / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo se puede ayudar",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Falleció mientras dormía",
+     "texto": "Estaba en Rusia junto a su esposa, **Alexandra**. Según medios de la región, Marrone vivía en **Europa**. La nota no precisa la causa de la muerte."
+    },
+    {
+     "etiqueta": "La campaña",
+     "titular": "“Ayudemos a Nico a volver a casa”",
+     "texto": "La meta es llegar a **25.000 euros**. Los datos de la cuenta, a nombre de **Melisa Marrone**, están en la nota de Rosario3. A quien no pueda aportar le piden que comparta."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-central-festejo-137-lluvia",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Ni la lluvia frenó a los canallas: así festejaron los 137 años",
+   "resumen": "Los hinchas coparon la zona del Cruce Alberdi en la madrugada del 24 para celebrar el cumpleaños de Rosario Central. Hubo banderas, canciones y fuegos artificiales.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/deportes-rosario/bajo-la-lluvia-y-con-fuegos-artificiales-central-celebro-sus-137-anos_624531",
+   "fecha": "2026-12-24T08:07:00-03:00",
+   "tanda": "2026-12-24-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estuviste en el festejo? Mandanos tu foto",
+    "datoLocal": "La reunión fue en Avenida Alberdi 23 bis, con la mayor cantidad de gente sobre Avenida Avellaneda.",
+    "ideaNota": "Juntar videos de hinchas en la madrugada y armar un compilado propio del cumpleaños"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/501100af-2480-4380-a710-cb505517bcc0.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261224-WA0001.jpg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariocentral.com/wp-content/uploads/2025/12/DJI_0001-scaled.jpg",
+     "fuente": "Rosario Central",
+     "credito": "Prensa Rosario Central (festejo 2025)",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Pablo D. Flores / CC BY-SA 3.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá las fotos de la madrugada canalla",
+   "carrusel": [
+    {
+     "etiqueta": "El festejo",
+     "titular": "Fiesta en la sede fundacional",
+     "texto": "El punto de encuentro fue **Avenida Alberdi 23 bis**, cerca del **Parque Scalabrini Ortiz**. Aunque llovía, la gente se quedó a cantar."
+    },
+    {
+     "etiqueta": "La historia",
+     "titular": "Un club nacido en vísperas de Navidad",
+     "texto": "Central se fundó el **24 de diciembre de 1889**. Por eso el cumpleaños auriazul cae siempre en **Nochebuena**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-bar-alberdi-botellas-detenido",
+   "cat": "noticias",
+   "volanta": "ZONA NORTE",
+   "titulo": "Bar de Alberdi: detuvieron a un joven que tenía tres botellas",
+   "resumen": "Un joven de 19 años quedó detenido esta madrugada dentro del local, que tenía los ventanales dañados. Fuentes oficiales dicen que llevaba fernet, Cynar y ron.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/rompio-los-ventanales-de-un-bar-e-intento-llevarse-tres-botellas-fue-detenido_624527",
+   "fecha": "2026-12-24T07:37:00-03:00",
+   "tanda": "2026-12-24-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés un comercio? Contanos si te pasó algo así",
+    "datoLocal": "Fue cerca de las 3.45 en Alberdi 465 bis, en la zona norte de Rosario.",
+    "ideaNota": "Consultar a comerciantes de Alberdi cómo cuidan los locales durante las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/03ea0216-0dd4-42a6-b6b4-9903175e1811.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/09/policia-santa-fe.jpeg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-bar-alberdi-botellas-detenido-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué encontró la policía en el bar",
+   "carrusel": [
+    {
+     "etiqueta": "El aviso",
+     "titular": "Alertaron por un robo en curso",
+     "texto": "La policía llegó cerca de las **3.45** y vio rotos los vidrios del frente. El dueño, de **54 años**, autorizó el ingreso y adentro estaba el sospechoso."
+    },
+    {
+     "etiqueta": "La prueba",
+     "titular": "Secuestraron un pedazo de mampostería",
+     "texto": "Lo hallaron afuera y creen que **pudo usarse** para romper los ventanales. El detenido fue llevado a la **Comisaría 10ª**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-choque-junin-pasaje-1530",
+   "cat": "noticias",
+   "volanta": "TRÁNSITO",
+   "titulo": "Chocaron una moto y un auto en Junín: una joven, con fractura",
+   "resumen": "La acompañante de la moto, de 21 años, se quebró el fémur y sufrió un golpe en la cabeza. Está en el Hospital Centenario y los dos conductores quedaron detenidos.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/una-joven-sufrio-fractura-de-femur-y-un-traumatismo-de-craneo-tras-un-choque_624525",
+   "fecha": "2026-12-24T07:25:00-03:00",
+   "tanda": "2026-12-24-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué esquina de Rosario te parece la más peligrosa?",
+    "datoLocal": "Fue en Junín y Pasaje 1530, durante la madrugada de este jueves.",
+    "ideaNota": "Recorrer la esquina y preguntarles a los vecinos si hay choques seguido"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/6dd9532a-0120-410c-a116-61a70f97706b.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-07.22.36.jpeg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-choque-junin-pasaje-1530-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo están los heridos",
+   "carrusel": [
+    {
+     "etiqueta": "Los heridos",
+     "titular": "La joven perdió el conocimiento",
+     "texto": "El Sies le diagnosticó **fractura de fémur** y **traumatismo de cráneo**. El conductor de la moto, de 20 años, se lastimó una pierna y no necesitó internación."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "Los dos conductores, a la comisaría",
+     "texto": "El auto, un Suzuki Fun, lo manejaba un hombre de **50 años**. Quedaron en la **Comisaría 12ª** mientras se hacen las pericias."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-ruta-11-cortada-emilia-videla",
+   "cat": "alerta",
+   "volanta": "RUTA 11",
+   "titulo": "¿Viajás al norte? La ruta 11 sigue cortada entre Emilia y Videla",
+   "resumen": "El agua acumulada mantiene cerrado el tramo y obliga a desviarse. El nivel empezó a bajar en la madrugada, según el presidente comunal de Emilia.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/la-ruta-11-sigue-cortada-entre-emilia-y-videla-las-cunetas-estan-tapadas-de-yuyos_624529",
+   "fecha": "2026-12-24T07:49:00-03:00",
+   "tanda": "2026-12-24-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés que viajar por la 11 en estas Fiestas?",
+    "datoLocal": "Afecta a quienes salen de Rosario hacia el norte provincial: ir de Emilia a San Justo suma más de 100 km.",
+    "ideaNota": "Consultar en la Terminal si hay demoras o cambios en los colectivos que van al norte"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/818b859d-1de8-474a-9165-4032e77b13fc.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/0ecce9e9609364a0981cd0b34ff5e63f/adjuntos/268/imagenes/003/864/0003864213/1200x675/smart/ruta-nacional-11-once-jpeg.jpeg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-ruta-11-cortada-emilia-videla-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: andrewtheshrew / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá por dónde hay que desviarse",
+   "carrusel": [
+    {
+     "etiqueta": "Los desvíos",
+     "titular": "Dos caminos alternativos",
+     "texto": "Una opción es la **ruta provincial 62** hasta María Luisa y de ahí a San Cristóbal. La otra es la **ruta provincial 1**, por la costa."
+    },
+    {
+     "etiqueta": "El reclamo",
+     "titular": "“Las cunetas están tapadas de yuyos”",
+     "texto": "Lo dijo **Adrián Constantin**, presidente comunal de Emilia, que apunta a la falta de mantenimiento. Una empresa ya inició **bacheo y corte de pasto**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-parana-paraguay-catastrofe",
+   "cat": "noticias",
+   "volanta": "CRECIDA",
+   "titulo": "Paraguay declaró la catástrofe y el Paraná sigue subiendo acá",
+   "resumen": "El país vecino tiene unas 42.000 familias afectadas por las inundaciones. En el puerto de Santa Fe el río marcó 5,49 metros y quedó a 21 centímetros del nivel de evacuación.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-sube-santa-fe-mientras-la-ribera-del-paraguay-se-vive-una-situacion-catastrofe-n681133",
+   "fecha": "2026-12-24T06:21:00-03:00",
+   "tanda": "2026-12-24-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís cerca del río? Contanos cómo está tu zona",
+    "datoLocal": "La nota no da la altura en Rosario. En Santa Fe subió 17 centímetros entre el martes a la mañana y el miércoles a la tarde.",
+    "ideaNota": "Ir a la costa rosarina y preguntar a pescadores y guarderías cómo se preparan para enero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/1279b49337bad28adbe2ab62e71e8a1f/adjuntos/268/imagenes/003/977/0003977494/1200x675/smart/crecida-rio-parana.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/ac226bd08fc1d10ab51ddaf4153a8e69/adjuntos/268/imagenes/003/982/0003982258/1200x0/smart/inundaciones-paraguay2.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/57685e25bc45f4a33ffecc2794712ea1/adjuntos/268/imagenes/003/977/0003977161/1200x0/smart/hidrometro-crecida-rio-parana-puerto-santa-fe-13-11-2026-554-metros.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/1c96971b6020-bf97f995-a217-4310-8e24-eb89d05f142cmedio.jpg",
+     "fuente": "Perfil",
+     "credito": "Gobierno de Corrientes",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-parana-paraguay-catastrofe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Schwoaze / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto mide el río en cada puerto",
+   "carrusel": [
+    {
+     "etiqueta": "Paraguay",
+     "titular": "Emergencia por 120 días",
+     "texto": "El presidente **Pedro Alliana** firmó la medida. El recuento preliminar habla de al menos **26 muertes**, en un fenómeno atribuido a **El Niño**."
+    },
+    {
+     "etiqueta": "Río arriba",
+     "titular": "Puertos por encima de la evacuación",
+     "texto": "**Corrientes** está en 8,13 m y **Barranqueras** en 7,90 m. El intendente santafesino, Poletti, anticipó que en enero el río podría llegar a **6,40 m**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-seleccion-gira-asia-tres-amistosos",
+   "cat": "deporte",
+   "volanta": "SELECCIÓN",
+   "titulo": "La Selección vuelve a Asia: la AFA firmó por tres amistosos",
+   "resumen": "El acuerdo es con la empresa Southgilmore y retoma un proyecto que había quedado postergado en 2026. Los rivales y las ciudades todavía no están confirmados.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/deportes/la-seleccion-argentina-prepara-una-gira-por-asia-jugara-tres-amistosos-y-espera-por-la-confirmacion-de-los-rivales-20261223-0064.html",
+   "fecha": "2026-12-23T18:51:00-03:00",
+   "tanda": "2026-12-24-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Contra quién te gustaría que juegue la Selección?",
+    "datoLocal": "Para verla en Asia hay que tener en cuenta la diferencia horaria. Todavía no hay fechas confirmadas.",
+    "ideaNota": "Preguntar en la peatonal qué rival eligen y quién se levantaría de madrugada a mirar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/cc592e31210146b0476300eb8c9209a2/adjuntos/239/imagenes/043/849/0043849855/730x0/smart/afa-acuerdo-china-firma-chiqui-tapia.jpeg",
+     "fuente": "Ámbito",
+     "credito": "Ámbito",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798062702555/sites/rosario3/img/2026/12/23/chiquijapones.jpg_1559198253.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-seleccion-gira-asia-tres-amistosos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: HI-MXWG / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de lo que falta definir",
+   "carrusel": [
+    {
+     "etiqueta": "El acuerdo",
+     "titular": "Tapia firmó con una firma china",
+     "texto": "Del otro lado estuvo **Liu Wei**, CEO de Southgilmore. La AFA remarca que Asia es una de las regiones con **más hinchas** de la Selección."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Sin rivales ni fechas",
+     "texto": "Hace falta el aval de la **FIFA** y de las otras asociaciones. DeporTV menciona a **Japón** como posible rival, pero no es oficial."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-ferrari-explica-salida-central",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Ferrari explicó por qué dejó Central: “Me dolió”",
+   "resumen": "El excoordinador de inferiores se suma al cuerpo técnico de Leonardo Ponzio en River. Asegura que había avisado a fines de noviembre que quería irse.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/deportes/paulo-ferrari-hablo-tras-su-salida-de-central-y-explico-por-que-se-fue-a-river-me-dolio-que-se-dijeran-pavadas-20261223-0072.html",
+   "fecha": "2026-12-23T21:47:00-03:00",
+   "tanda": "2026-12-24-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Hincha de Central: ¿entendés la decisión de Ferrari?",
+    "datoLocal": "Llevaba cuatro años trabajando en el club de Arroyito, del que además es hincha.",
+    "ideaNota": "Preguntar a hinchas de Central en Arroyito qué opinan de su paso a River"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798073223968/sites/rosario3/img/2026/12/23/ferrari.jpg_928314581.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f6aa42f8b29ad18ec5f50a83b8a41002/adjuntos/203/imagenes/103/605/0103605644/pf.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1797865413276/sites/rosario3/img/2026/12/21/ferrari_version1797865412595.jpg_1194476301.jpg",
+     "fuente": "Rosario3 (otra nota)",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ETFYL4V25RFP3LMPHJX5VLI6QA.jfif?auth=864b16e7738122074162e5ffdc3386bfbba730763aa5671fd8b8a27f56728f87&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Prensa River",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Pablo D. Flores / CC BY-SA 3.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Conocé su versión de la salida",
+   "carrusel": [
+    {
+     "etiqueta": "El llamado",
+     "titular": "Ponzio lo contactó el domingo",
+     "texto": "Fueron compañeros y ahora comparten cuerpo técnico. Antes de aceptar, Ferrari habló con **Gonzalo Belloso**, que según contó le **deseó lo mejor**."
+    },
+    {
+     "etiqueta": "Su descargo",
+     "titular": "Le molestó lo que se dijo en redes",
+     "texto": "Entiende el enojo de **algunos hinchas**, pero sostiene que trabajó a pleno hasta el **último día**. Su objetivo era volver al fútbol profesional."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-circunvalacion-luces-led",
    "cat": "noticias",
@@ -393,71 +954,6 @@
    ]
   },
   {
-   "id": "2026-12-24-central-137-anios",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Central cumple 137 años y Arroyito tenía la fiesta lista",
-   "resumen": "Los hinchas se habían convocado para la medianoche frente a la sede fundacional, sobre avenida Alberdi, con fuegos artificiales y aun con lluvia. Todavía no encontramos una crónica de cómo salió.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/central-y-la-cuenta-regresiva-la-medianoche-se-viene-el-festejo-un-nuevo-cumpleanos-n10299233.html",
-   "fecha": "2026-12-23T15:32:00-03:00",
-   "tanda": "2026-12-24-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Canalla, ¿estuviste en la sede? Mandanos tu video del festejo",
-    "datoLocal": "El vallado en la sede de avenida Alberdi estaba puesto desde la mañana del 23 y había cortes previstos a la noche en las calles de la zona.",
-    "ideaNota": "Pedirles a los hinchas sus videos de la medianoche y juntar historias de familias que van todos los años"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5af4ebbf52f6f87f10571b7f7bc4c80b/adjuntos/203/imagenes/103/609/0103609964/cumple.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariocentral.com/wp-content/uploads/2025/12/DJI_0001-scaled.jpg",
-     "fuente": "Rosario Central",
-     "credito": "Prensa Rosario Central (festejo 2025)",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1766547146375/sites/rosario3/img/2025/12/24/central_fuegos_crop1766547130575.jpg_1756841869.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3 (festejo 2025)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6fb34f0b24c06a4bb9469a5f3efe40f0/adjuntos/203/imagenes/004/802/0004802574/1200x675/smart/los-vecinos-la-ciudad-sufrieron-los-estallidos-la-pirotecnia-del-festejo-cumpleanos-rosario-central.jpg",
-     "fuente": "La Capital (otra nota)",
-     "credito": "La Capital (festejo 2025)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé cómo es el ritual canalla",
-   "carrusel": [
-    {
-     "etiqueta": "La tradición",
-     "titular": "Una cita que arman los hinchas",
-     "texto": "La gente se autoconvoca cada **23 de diciembre** a la noche en la sede de **avenida Alberdi**. El club acompaña, sobre todo con los fuegos de las **0 horas**."
-    },
-    {
-     "etiqueta": "El año",
-     "titular": "Con qué llega a los 137",
-     "texto": "En 2026 Central ganó la **Supercopa Internacional**, fue semifinalista del **Apertura** y jugó la final del **Clausura**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-one-vision-app-rosario",
    "cat": "noticias",
    "volanta": "HECHO EN ROSARIO",
@@ -637,63 +1133,6 @@
    ]
   },
   {
-   "id": "2026-12-23-aceiteros-paritaria-2027",
-   "cat": "noticias",
-   "volanta": "ACEITEROS",
-   "titulo": "Aceiteros: el básico arrancará 2027 en más de $2,8 millones",
-   "resumen": "El gremio de San Lorenzo y las cámaras exportadoras firmaron en Rosario la escala para 2027. La suba es del 10% hasta junio, en cuotas, y después se revisa según la inflación.",
-   "fuente": "Agrofy News",
-   "url": "https://news.agrofy.com.ar/noticia/217283/aceiteros-exportadoras-firmaron-nueva-escala-salarial-2027-basico-arranca-2833286",
-   "fecha": "2026-12-23T20:52:00-03:00",
-   "tanda": "2026-12-24-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo cerró la paritaria en tu trabajo este año?",
-    "datoLocal": "Alcanza a las plantas del cordón industrial del departamento San Lorenzo. Firmaron empresas como Cargill, Bunge, Molinos Agro, Renova y Vicentin.",
-    "ideaNota": "Hablar con trabajadores de las plantas de San Lorenzo y Puerto San Martín y con comerciantes de la zona sobre cómo se mueve el consumo con estos sueldos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f4ab5727-42a9-4fcd-9114-05b01082b8ad.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://bichosdecampo.com/wp-content/uploads/2026/12/aceiteros.png",
-     "fuente": "Bichos de Campo",
-     "credito": "Bichos de Campo",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-23-aceiteros-paritaria-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: charlesricardo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo suben los sueldos mes a mes",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Así queda la categoría inicial",
-     "texto": "En enero y febrero el básico será de **$2.833.286**. Sube a $2.914.237 en marzo y llega a **$2.968.205** en abril y mayo."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Vuelven a sentarse en abril",
-     "texto": "Con la inflación de diciembre ajustarán las escalas y en **abril de 2027** revisarán el acuerdo. En marzo se suma un pago único de entre **$91.625 y $149.372**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-pan-dulce-pistacho-rosario",
    "cat": "noticias-am",
    "volanta": "NAVIDAD",
@@ -751,63 +1190,6 @@
    ]
   },
   {
-   "id": "2026-12-23-encuesta-fiestas-qsocial",
-   "cat": "noticias",
-   "volanta": "FIESTAS",
-   "titulo": "Seis de cada diez llegan a las Fiestas peor que el año pasado",
-   "resumen": "Una encuesta nacional de QSocial marca que el 57% está en peor situación económica que en 2025. La ropa y los regalos son lo primero que se recorta.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/politica/economia/navidad-y-ano-nuevo-con-menos-consumo-el-57-de-los-argentinos-llega-peor-que-el-ano-pasado-y-recorta-hasta-la-mesa-familiar/12/2026/",
-   "fecha": "2026-12-23T12:00:00-03:00",
-   "tanda": "2026-12-24-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué sacaste de la mesa navideña este año?",
-    "datoLocal": "La encuesta es nacional y no trae datos de Rosario. Dato útil: casi la mitad gastará menos de $100.000 en comida y bebida para las dos cenas.",
-    "ideaNota": "Armar la mesa de Nochebuena con $100.000 en un súper y un almacén de barrio, y mostrar qué entra y qué queda afuera"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/navidad-2.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/5ef2ae58c81c-expansion-de-supermercados-de-proximidad-y-bazares-2316779.jpg",
-     "fuente": "Perfil",
-     "credito": "Cedoc / Perfil",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-23-encuesta-fiestas-qsocial-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: olkbp / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá en qué se achica el gasto",
-   "carrusel": [
-    {
-     "etiqueta": "El recorte",
-     "titular": "Lo que se compra menos",
-     "texto": "Ropa para las Fiestas: **71%**. Regalos: **63%**. Bebidas con alcohol: 55%. Pan dulce, turrones y sidra: 52%. Carne: **43%**."
-    },
-    {
-     "etiqueta": "El motivo",
-     "titular": "Pesa más el sueldo que los precios",
-     "texto": "Entre quienes gastarán menos, el **63%** dice que el ingreso no alcanza como antes y el **24%** culpa a los aumentos. Fueron **1.100 casos** online, del 18 al 21 de diciembre."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-brian-bilbao-18-anios",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -861,63 +1243,6 @@
      "etiqueta": "La caída",
      "titular": "Estuvo prófugo dos años",
      "texto": "Lo buscaban desde **octubre de 2023**. Gendarmería lo detuvo en **noviembre de 2025** en Exaltación de la Cruz, en una camioneta con **956 kilos** de cocaína."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-di-maria-clasico-cumple",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Di María ya vio la fecha del clásico: caería en su cumpleaños",
-   "resumen": "Belloso contó que el Fideo le escribió apenas terminó el sorteo para avisarle. El partido con Newell’s quedó proyectado para el fin de semana del 14 de febrero.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/gonzalo-belloso-revelo-el-mensaje-que-recibio-angel-di-maria-el-sorteo-del-fixture-2027-n10299109.html",
-   "fecha": "2026-12-23T09:12:00-03:00",
-   "tanda": "2026-12-23-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién se queda con el clásico del 14 de febrero?",
-    "datoLocal": "El clásico es por la fecha 4 del Apertura, en el Coloso Marcelo Bielsa. Falta que confirmen día y horario.",
-    "ideaNota": "Salir a la peatonal a pedirles a canallas y leprosos un pronóstico para el clásico del cumpleaños"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/8574419541b98553be63e1ec64f409e1/adjuntos/150/imagenes/043/666/0043666655/di-maria-2.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/31fe6fcf94ac488e837e6ef8bc27288e/adjuntos/203/imagenes/102/878/0102878534/belloso.JPG",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-di-maria-clasico-cumple-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuándo se juegan los clásicos",
-   "carrusel": [
-    {
-     "etiqueta": "La coincidencia",
-     "titular": "Cumple 39 el 14 de febrero",
-     "texto": "El presidente de Central reveló el mensaje en **DSports Radio**. El partido va por la **fecha 4 del Apertura** en cancha de Newell’s, aunque el día **no está confirmado**."
-    },
-    {
-     "etiqueta": "El segundo",
-     "titular": "La revancha, en Arroyito",
-     "texto": "El otro clásico es por la **fecha 4 del Clausura**, el fin de semana del **25 de julio**, en el **Gigante**. También resta la programación definitiva."
     }
    ]
   },
@@ -983,71 +1308,6 @@
      "etiqueta": "La canción",
      "titular": "Eligió “Fanático” para Instagram",
      "texto": "Es el tema que le dedicó a **Milei**, grabado en su show en **Vélez**. Lali y Rosemblat se casaron el **31 de octubre**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-faustino-oro-olimpia",
-   "cat": "deporte",
-   "volanta": "AJEDREZ",
-   "titulo": "Faustino Oro también tendrá el Olimpia de Oro: admiten un error",
-   "resumen": "El Círculo de Periodistas Deportivos informó que el premio era compartido con Leandro Paredes, pero en la gala solo se entregó uno.",
-   "fuente": "A24",
-   "url": "https://www.a24.com/deportes/faustino-oro-tambien-gano-el-olimpia-oro-2026-y-compartira-el-premio-leandro-paredes-el-motivo-n1628945",
-   "fecha": "2026-12-23T18:31:00-03:00",
-   "tanda": "2026-12-23-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién fue para vos el deportista argentino del año?",
-    "datoLocal": "La estatuilla se la darán en los próximos días en un acto especial, con cobertura de la misma señal que transmitió la gala.",
-    "ideaNota": "Visitar una escuela de ajedrez de Rosario y ver si creció la cantidad de chicos por el efecto Faustino"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/f6f22b45961c03cfee3bafd336e450ed/adjuntos/296/imagenes/009/867/0009867860/1200x675/smart/faustino-oro-en-los-premios-.jpg",
-     "fuente": "A24",
-     "credito": "Prensa Premios Olimpia",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TZGK7BEUMJGPVKVFOPVE5EGIWU.jpg?auth=da2688ffab37d385718659a6312640f7fbcaed444c03bc6e353df17db20e85d4&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Premios Olimpia",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/0b157979faf4547838323ebb368fc660/adjuntos/296/imagenes/009/867/0009867863/1200x0/smart/leandro-paredes-gano-el-olimpia-de-oro.avif",
-     "fuente": "A24",
-     "credito": "@leoparedes20 / A24",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-faustino-oro-olimpia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: eloiroudaire77 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo fue la confusión",
-   "carrusel": [
-    {
-     "etiqueta": "El error",
-     "titular": "Falló la comunicación interna",
-     "texto": "La votación fue pareja y se habían decidido **dos estatuillas de oro**. En la ceremonia del **lunes 21** solo la recibió **Paredes**, y Oro se llevó la de plata."
-    },
-    {
-     "etiqueta": "El crack",
-     "titular": "Gran Maestro a los 12 años",
-     "texto": "Hoy tiene **13** y es el **segundo más joven** de la historia en lograr ese título. También es el campeón argentino superior **más chico** que hubo."
     }
    ]
   },
@@ -1402,71 +1662,6 @@
    ]
   },
   {
-   "id": "2026-12-23-central-plantel-2027",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Ruben, Mallo y Julián Fernández: tres dudas de Central para 2027",
-   "resumen": "El club todavía no definió qué pasará con ellos. En el caso de Ruben, esperan que el goleador histórico comunique su decisión.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/deportes-rosario/central-empieza-a-definir-el-plantel-para-2027-que-pasa-con-julian-mallo-y-ruben_624395",
-   "fecha": "2026-12-23T16:23:00-03:00",
-   "tanda": "2026-12-23-2220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A cuál de los tres no dejarías ir?",
-    "datoLocal": "El plantel canalla vuelve a entrenar el 4 de enero, así que las definiciones deberían llegar pronto.",
-    "ideaNota": "Hacer una encuesta entre hinchas canallas sobre quién tiene que seguir"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/370be4cf-bb74-43b6-97e8-2c71e5c87527.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7e52231e6896cf630796474e9736956f/adjuntos/203/imagenes/103/598/0103598022/mallolv.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/1fb5b4f3-a96c-483f-bea6-887199ba0ae3.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-central-plantel-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá la situación de cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "Fernández y Mallo",
-     "titular": "Uno volvió, al otro lo siguen",
-     "texto": "Central no usará la opción de compra por **Fernández**, que regresó a Estados Unidos, aunque podría pedir otro préstamo. A **Mallo** lo sigue **Nacional** de Uruguay."
-    },
-    {
-     "etiqueta": "Marco Ruben",
-     "titular": "Tres caminos posibles",
-     "texto": "Puede **seguir jugando**, hablarlo con **Almirón** o sumarse al club en **otra función**. La dirigencia quiere que siga vinculado."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-ovando-serie-a",
    "cat": "deporte",
    "volanta": "CENTRAL",
@@ -1612,79 +1807,6 @@
    ]
   },
   {
-   "id": "2026-12-23-argentino-2027-refuerzos-camiseta",
-   "cat": "deporte",
-   "volanta": "PRIMERA C",
-   "titulo": "Argentino arma el 2027: tres refuerzos y camiseta nueva",
-   "resumen": "Leonardo Acoglanis sigue como técnico del Salaíto. El plantel arranca la pretemporada el 4 de enero con 24 futbolistas.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/deportes/argentino-2027-continua-el-dt-acoglanis-nueva-camiseta-y-la-llegada-de-refuerzos/12/2026/",
-   "fecha": "2026-12-23T17:00:00-03:00",
-   "tanda": "2026-12-23-2119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué te parece la nueva camiseta del Salaíto?",
-    "datoLocal": "El debut es en Rosario, en el estadio José Martín Olaeta, contra UAI Urquiza. El clásico rosarino se juega en la octava fecha.",
-    "ideaNota": "Ir al primer entrenamiento del 4 de enero y presentar a los refuerzos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/b7d5a094-7eba-4c6b-9db6-ed02231a85e8.jpg",
-     "fuente": "Prensa Argentino",
-     "credito": "Prensa Argentino",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/2598a78f-c314-49a9-bbe2-91c7ac2b04a7.jpg",
-     "fuente": "Prensa Argentino",
-     "credito": "Prensa Argentino",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/938485138_2958647131219899_270450315955956934_n.jpg",
-     "fuente": "Prensa Argentino",
-     "credito": "Prensa Argentino",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7959b6d7b787c74bba21ec32a22e21a5/adjuntos/203/imagenes/103/529/0103529603/1200x675/smart/image-2026-11-13t191143466.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-argentino-2027-refuerzos-camiseta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KEREM_TASER / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé a los que llegan",
-   "carrusel": [
-    {
-     "etiqueta": "Las caras nuevas",
-     "titular": "Dos con pasado en la región",
-     "texto": "Firmaron **Nahuel Fonsfría**, defensor surgido en Newell’s; **Alejo Fernández**, que vuelve tras jugar en Leones; y **Jesús Escribanich**, ex Colón."
-    },
-    {
-     "etiqueta": "El arranque",
-     "titular": "Debut en casa ante UAI Urquiza",
-     "texto": "Después visita a **Sportivo Barracas** y recibe a **Ituzaingó**. Siguen los delanteros **Cantiani** y **Mateo González**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-colapinto-amigo-invisible-f1",
    "cat": "viral",
    "volanta": "VIRAL",
@@ -1814,63 +1936,6 @@
    ]
   },
   {
-   "id": "2026-12-23-movi-condena-pasajera-115",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Se cayó al bajar del 115: Movi deberá pagarle $74 millones",
-   "resumen": "La Justicia le dio la razón a una pasajera que se lesionó en 2024. A esa cifra se le suman intereses y también responde la aseguradora.",
-   "fuente": "Versión Rosario",
-   "url": "https://www.versionrosario.com.ar/condenaron-a-movi-rosario-por-pasajera-que-sufrio-heridas/",
-   "fecha": "2026-12-23T13:30:00-03:00",
-   "tanda": "2026-12-23-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te pasó algo parecido arriba de un colectivo?",
-    "datoLocal": "Fue en Tarragona y Schweitzer, el 20 de febrero de 2024, cerca de las 14.30, en un coche de la línea 115.",
-    "ideaNota": "Explicar con un abogado qué hacer si te lastimás en un colectivo y qué pruebas guardar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2021/12/colectivos-nuevos.jpeg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a315730979cd5ba7ddd035fc3bec1ad3/adjuntos/203/imagenes/101/863/0101863064/1200x675/smart/colectivos2jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-movi-condena-pasajera-115-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo fue el caso",
-   "carrusel": [
-    {
-     "etiqueta": "El caso",
-     "titular": "Terminó en el quirófano",
-     "texto": "Se lastimó la **pierna, la rodilla y el pie**. La operaron en **marzo de 2024** y recibió el alta en junio. Según ella, la conductora no paró a ayudarla."
-    },
-    {
-     "etiqueta": "La otra versión",
-     "titular": "Qué dijo la empresa",
-     "texto": "Movi negó los hechos y sostuvo que la mujer **tropezó con restos de una garita**. La jueza **Mónica Klebcar** falló a favor de la pasajera."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-microtrafico-ocho-allanamientos",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1932,71 +1997,6 @@
      "etiqueta": "La pista",
      "titular": "Ocho líneas de teléfono bajo análisis",
      "texto": "La PDI investigaba desde el **5 de octubre**. Sospecha que la pareja del preso preparaba la droga y cobraba. La causa es del fiscal **César Cabrera Molino**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-regiardo-olympiacos",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Desde Grecia aseguran que Olympiacos quiere a Luca Regiardo",
-   "resumen": "El capitán leproso, de 20 años, está en la lista del club griego para enero. En el Parque solo aceptarían una venta, no un préstamo.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/luca-regiardo-el-capitan-newells-y-uno-sus-emblemas-la-mira-olympiakos-n10299225.html",
-   "fecha": "2026-12-23T14:28:00-03:00",
-   "tanda": "2026-12-23-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo venderías ahora o lo aguantarías un año más?",
-    "datoLocal": "Sería una baja sensible para el Newell’s que arma Berizzo. Antes ya lo habían seguido River e Independiente.",
-    "ideaNota": "Pedirle a hinchas en el Parque que le pongan precio al capitán"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/8d9b724a973feddddaf08ab3ea6279d4/adjuntos/203/imagenes/103/572/0103572907/luca.jpg?2026-12-04-20-32-42",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/64108f0cb9192bcf5093c19d11e91564/adjuntos/203/imagenes/103/441/0103441682/1200x675/smart/image-4.jpg",
-     "fuente": "La Capital",
-     "credito": "Club Newell’s Old Boys / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.sport24.gr/wp-content/uploads/2026/12/raggiardo-1-1200x800.jpg",
-     "fuente": "SPORT24",
-     "credito": "SPORT24",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-regiardo-olympiacos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate en qué está la negociación",
-   "carrusel": [
-    {
-     "etiqueta": "El interés",
-     "titular": "¿Ya hubo contacto? Hay dos versiones",
-     "texto": "Medios griegos citan al periodista **Germán García Grova** y hablan de conversaciones en marcha. **La Capital** dice que todavía no hubo contacto con el club."
-    },
-    {
-     "etiqueta": "El jugador",
-     "titular": "Contrato largo en el Parque",
-     "texto": "Según el sitio griego Gazzetta, el volante tiene vínculo hasta **diciembre de 2029**, con **52 partidos** jugados y **un gol**."
     }
    ]
   },
