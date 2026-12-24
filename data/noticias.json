@@ -1,7 +1,398 @@
 {
- "actualizado": "2026-12-24T12:21:08-03:00",
- "tanda": "2026-12-24-1221",
+ "actualizado": "2026-12-24T13:20:21-03:00",
+ "tanda": "2026-12-24-1320",
  "items": [
+  {
+   "id": "2026-12-24-cadete-atropellado-maipu-san-lorenzo",
+   "cat": "ahora",
+   "volanta": "CENTRO",
+   "titulo": "Chocaron a un cadete en Maipú y San Lorenzo: esperó tirado al SIES",
+   "resumen": "Compañeros y testigos se quejaron por la demora de la ambulancia, que habría sido de unos 40 minutos. No hay parte médico.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/operativo-por-una-persona-atropellada-en-el-centro-de-rosario-pid2575564",
+   "fecha": "2026-12-24T13:07:00-03:00",
+   "tanda": "2026-12-24-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te tocó esperar una ambulancia? Contanos cuánto tardó",
+    "datoLocal": "Fue en pleno centro y el operativo policial complicó el tránsito en la zona de Maipú y San Lorenzo.",
+    "ideaNota": "Hablar con los cadetes que trabajan en Nochebuena y consultar al SIES por los tiempos de respuesta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/Captura-de-pantalla-2026-12-24-130656-6b2d435053d42.webp",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-cadete-atropellado-maipu-san-lorenzo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: imperioame / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dijeron los testigos",
+   "carrusel": [
+    {
+     "etiqueta": "El choque",
+     "titular": "Un auto y un repartidor en moto",
+     "texto": "El hombre tenía **casco puesto** y parecía **consciente**. Una mujer se quedó a su lado hasta que llegara la asistencia. Su estado de salud no fue informado."
+    },
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Piden explicaciones por la espera",
+     "texto": "Quienes estaban ahí hablaron de unos **40 minutos** al rayo del sol. Es lo que se contó en la **transmisión en vivo**: no hay versión oficial del **SIES**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-matias-belloso-lavado-investigacion",
+   "cat": "noticias",
+   "volanta": "JUSTICIA FEDERAL",
+   "titulo": "Investigan por presunto lavado al hijo del presidente de Central",
+   "resumen": "A Matías Belloso, de 26 años, le secuestraron una camioneta y él entregó el celular. No está imputado formalmente y su defensa niega vínculos con Los Menores.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/investigacion-federal-secuestran-el-auto-y-el-celular-de-matias-belloso-por-presunto-lavado_624591",
+   "fecha": "2026-12-24T11:23:00-03:00",
+   "tanda": "2026-12-24-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué opinás del avance de las causas por apuestas y préstamos ilegales?",
+    "datoLocal": "La camioneta Jeep fue retenida en la zona norte de Rosario. El investigado es hijo de Gonzalo Belloso, que preside Rosario Central.",
+    "ideaNota": "Explicar con un penalista qué significa ser notificado de una causa federal y qué pasos siguen"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/8eba55f7-f226-4023-892f-6f4431c06b85.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-matias-belloso-lavado-investigacion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se sabe y qué falta confirmar",
+   "carrusel": [
+    {
+     "etiqueta": "La causa",
+     "titular": "Siguen la plata de las apuestas",
+     "texto": "La pesquisa surge de operativos de Gendarmería por **apuestas, préstamos informales y amenazas**. El juez **Eduardo Rodrígues Da Cruz** ordenó retener una **Jeep negra**."
+    },
+    {
+     "etiqueta": "La defensa",
+     "titular": "Dice que la compra está en regla",
+     "texto": "Sus abogados presentaron **papeles de la compra**, hecha en septiembre. Belloso **no fue citado** a audiencia de formalización y los fiscales no pidieron otras medidas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-pirotecnia-san-lorenzo-clausuras",
+   "cat": "noticias",
+   "volanta": "SAN LORENZO",
+   "titulo": "Pirotecnia: clausuraron tres comercios en San Lorenzo",
+   "resumen": "También intimaron a dos particulares que vendían. Esta noche habrá restricciones en la costanera y controles de alcoholemia.",
+   "fuente": "SL24",
+   "url": "https://sl24.com.ar/pirotecnia-en-san-lorenzo-clausuraron-tres-comercios-e-intimaron-a-dos-particulares-en-el-inicio-del-operativo-de-navidad/",
+   "fecha": "2026-12-24T13:06:00-03:00",
+   "tanda": "2026-12-24-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En tu barrio se escucha menos pirotecnia que antes?",
+    "datoLocal": "Si vas a la costanera de San Lorenzo, no se podrá circular en auto por Colón entre bulevar Urquiza y San Luis.",
+    "ideaNota": "Acompañar un control nocturno y hablar con familias de chicos con autismo y dueños de mascotas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://sl24.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-24-130531.png",
+     "fuente": "SL24",
+     "credito": "SL24",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-pirotecnia-san-lorenzo-clausuras-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Till_Frers_Photography / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué controles hay esta noche",
+   "carrusel": [
+    {
+     "etiqueta": "Las clausuras",
+     "titular": "Dónde encontraron la venta",
+     "texto": "Los inspectores actuaron en los barrios **José Hernández, Bouchard y Moreno** y en el centro. Los casos pasaron al **Juzgado de Faltas**."
+    },
+    {
+     "etiqueta": "Esta noche",
+     "titular": "Costanera con acceso limitado",
+     "texto": "Trabajan **Policía, Prefectura y Gendarmería** en la zona del río. Habrá **alcoholemia** durante la madrugada del 25 y el esquema se repite en **Año Nuevo**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-santa-fe-obras-billones-2026",
+   "cat": "noticias",
+   "volanta": "PROVINCIA",
+   "titulo": "Santa Fe prevé cerrar 2026 con $1,6 billones en obras",
+   "resumen": "Entre enero y octubre ya ejecutó $1,5 billones. La suba sería del 50% contra 2025, aunque sin descontar la inflación.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/politica/pullaro-quiere-llegar-a-una-ejecucion-de--1-6-billones-en-obras_a6b2d12a8e3dc44542e2bc82e",
+   "fecha": "2026-12-24T12:21:00-03:00",
+   "tanda": "2026-12-24-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué obra le falta a tu barrio?",
+    "datoLocal": "Entre los trabajos figura el tercer carril de la autopista Rosario–Santa Fe.",
+    "ideaNota": "Recorrer el tercer carril de la autopista y mostrar cuánto avanzó"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b2d12a8e3dc44542e2bc82e/facebook?v=8c2cf1e04ea90c1d4ce9577149276b55&s=bef37ada101e77ff0c9c59f7cfcc57db",
+     "fuente": "Rosario Plus",
+     "credito": "Rosario Plus",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-santa-fe-obras-billones-2026-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: MonikaP / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá a qué obras va la plata",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Récord, pero en pesos corrientes",
+     "texto": "El Gobierno provincial estima superar **$1,62 billones** en gastos de capital. El **50% de aumento** es nominal: no hay una comparación **a valores constantes**."
+    },
+    {
+     "etiqueta": "Los destinos",
+     "titular": "Puente, autopista y acueducto",
+     "texto": "En la lista están el **puente Santa Fe–Santo Tomé**, el **tercer carril** a Rosario y el **acueducto San Javier**, además de seguridad, salud, educación y vivienda."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-macri-pro-garante-cambio-2027",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "Macri ubicó al PRO como “garante” del cambio y dejó dudas para 2027",
+   "resumen": "En su video de fin de año no aclaró si el partido irá con Milei o con candidato propio.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/24/macri-reivindico-el-rol-del-pro-como-garante-del-cambio-el-proximo-paso-lo-vamos-a-dar-juntos-el-ano-que-viene/",
+   "fecha": "2026-12-24T12:23:00-03:00",
+   "tanda": "2026-12-24-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿El PRO tiene que ir junto a Milei o por separado?",
+    "datoLocal": "Santa Fe fue una de las paradas de la gira que Macri repasó en el video.",
+    "ideaNota": "Preguntarles a dirigentes del PRO de Rosario qué esperan para 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/FP5SD5V5JJGSZOXRM3LYZEGVG4.jpg?auth=afd2774f48c529ad54f3920db4cea25c68ee985e28e1dafa49070b57314d0ccd&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-expresidente-mauricio-macri-en-un-fragmento-de-5DMKDEJKA5BXTOJVAKH4GQRESM.jpg?auth=79c4406e6aa3f2d95ff0a605718cb88cd9742198f300c6e33e3b692d83068c69&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Captura de pantalla / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/SPCUWQNWIJACBNANXXON7TPZYA.jpg?auth=242395888d6c901c0935105047791becb4169b366ab93058211b6f42d5c99433&smart=true&width=350&height=237&quality=85",
+     "fuente": "Infobae",
+     "credito": "X: @mauriciomacri / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/6ag8dztZWsqZ3IsUaGRYtiAr0_pOKPq_3QYX6OLMdfE/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvODE5LzAwMDE4MTk4MzUuanBn",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-macri-pro-garante-cambio-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: OmarMedinaFilms / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dijo y qué evitó decir",
+   "carrusel": [
+    {
+     "etiqueta": "El mensaje",
+     "titular": "Apoyo a las reformas, con matices",
+     "texto": "Planteó que su espacio debe **sostener el rumbo**, respaldar reformas y también marcar **lo que haya que corregir**. Repasó su gira por **siete destinos** del país."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "El acuerdo, en pausa",
+     "texto": "La negociación con **La Libertad Avanza** seguiría frenada hasta **marzo o abril**. En el video no nombró a **Hernán Lacunza**, que sostiene su precandidatura presidencial."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-tornado-norte-cordoba-rio-seco",
+   "cat": "alerta",
+   "volanta": "CÓRDOBA",
+   "titulo": "Noche de terror en el norte de Córdoba: hablan de un tornado",
+   "resumen": "El temporal volteó árboles, postes y techos en Villa de María del Río Seco. No se reportaron heridos.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/juntos/un-tornado-arraso-campos-y-provoco-graves-danos-en-villa-de-maria-del-rio-seco_624618",
+   "fecha": "2026-12-24T12:18:00-03:00",
+   "tanda": "2026-12-24-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o amigos en la zona? Contanos cómo están",
+    "datoLocal": "Si viajás al norte cordobés por las Fiestas, consultá antes: hubo postes y árboles caídos y cortes de luz.",
+    "ideaNota": "Hablar con rosarinos que estén pasando las Fiestas en el norte de Córdoba"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/55e21110-44c6-430e-9c6f-5b7848fffbc3.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Estación FM / Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/0e62f922-d750-4617-b47d-53f5bfc677a9.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/38a38da9-4a63-48fe-9635-5154205922b5.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-tornado-norte-cordoba-rio-seco-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Jan-Mallander / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó la zona",
+   "carrusel": [
+    {
+     "etiqueta": "Los daños",
+     "titular": "Campos arrasados y sin luz",
+     "texto": "El productor y diputado **Luis Picat** habló de **miles de hectáreas** afectadas y más de **30 postes** en el suelo. En su campo, el viento destruyó la casa y el galpón."
+    },
+    {
+     "etiqueta": "Lo que se sabe",
+     "titular": "Falta confirmar el fenómeno",
+     "texto": "Vecinos lo describieron como **la cola de un tornado**. No vimos una **confirmación oficial** de que lo haya sido. Bomberos, policía y municipio trabajan en la zona."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-china-suarez-cautelar-martin-cirio",
+   "cat": "noticias-am",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "China Suárez: Martín Cirio no podrá hablar más de sus hijos",
+   "resumen": "La actriz consiguió una cautelar, según contó Paula Varela en Intrusos. Alcanza también al bebé que espera.",
+   "fuente": "Ciudad Magazine",
+   "url": "https://www.ciudad.com.ar/espectaculos/2026/12/23/la-china-suarez-no-perdono-a-martin-cirio-y-tomo-una-drastica-decision-tras-su-polemico-video-sobre-el-embarazo/",
+   "fecha": "2026-12-23T17:26:00-03:00",
+   "tanda": "2026-12-24-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Los hijos de famosos tienen que quedar afuera de los streamings?",
+    "datoLocal": "La medida protege a los menores, pero no le impide al streamer seguir opinando sobre la actriz.",
+    "ideaNota": "Preguntar en la calle dónde está el límite entre opinar y exponer a los chicos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/cd3f1fb9-33be-472d-8798-1e0edd315167.jpg?width=1200&height=675",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/314ea5fe0f2341c8995f1d8f60632e06/adjuntos/296/imagenes/009/867/0009867889/1200x675/smart/china-suarez-y-cirio-2.png",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-china-suarez-cautelar-martin-cirio-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: StockSnap / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué le prohibieron",
+   "carrusel": [
+    {
+     "etiqueta": "La medida",
+     "titular": "Ni nombrarlos ni mostrarlos",
+     "texto": "Cirio no puede difundir **imágenes, datos ni referencias** de los chicos, tampoco de manera indirecta. Si no cumple, se expone a una **sanción económica**."
+    },
+    {
+     "etiqueta": "El origen",
+     "titular": "Un video sobre el embarazo",
+     "texto": "El conflicto creció por comentarios del streamer sobre el **anuncio del embarazo** de la actriz con **Mauro Icardi**. La restricción **no abarca** lo que diga sobre ella."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-ruta-33-agua-ruta-9-cortada",
    "cat": "alerta",
@@ -656,71 +1047,6 @@
      "etiqueta": "La postal",
      "titular": "Un arbolito con cajas de remedios",
      "texto": "Decoraron el árbol de Navidad con **envases de medicamentos**. En noviembre, el día **18**, ya se habían movilizado por las calles de **Rosario**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-bajo-catamarca-estacion-electrica",
-   "cat": "noticias",
-   "volanta": "OBRAS",
-   "titulo": "Bajo Catamarca: tres ofertas para la obra eléctrica del centro",
-   "resumen": "La estación Belgrano tiene un presupuesto de más de $22.600 millones y busca reforzar la luz en el centro de Rosario.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/tres-ofertas-para-construir-la-nueva-estacion-transformadora-de-bajo-catamarca/",
-   "fecha": "2026-12-23T13:24:00-03:00",
-   "tanda": "2026-12-24-1221",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se te corta seguido la luz en el centro?",
-    "datoLocal": "Apunta a la zona entre avenida Belgrano, bulevar Oroño y calle San Juan.",
-    "ideaNota": "Recorrer el Bajo Catamarca y mostrar cómo avanza la demolición"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://ojodeprensa.com.ar/wp-content/uploads/2026/12/2026-12-23NID_288310O_2.jpeg",
-     "fuente": "Ojo de Prensa",
-     "credito": "Gobierno de Santa Fe / Ojo de Prensa",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/bajo-catamarca-apertura-sobres-epe-1024x682-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-07.58.06.jpeg",
-     "fuente": "ON24",
-     "credito": "ON24",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-bajo-catamarca-estacion-electrica-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Camera-man / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto ofertó cada empresa",
-   "carrusel": [
-    {
-     "etiqueta": "Las ofertas",
-     "titular": "De $22.220 a $36.300 millones",
-     "texto": "La más baja es de **Tecsa y Montelectro**. Le sigue el grupo **Bauza, Proyección Electroluz y Coemyc**, con $22.874 millones. **Argencobra** pidió $36.300 millones."
-    },
-    {
-     "etiqueta": "Los plazos",
-     "titular": "Primero, terminar de demoler",
-     "texto": "Las viejas estructuras ya se están tirando abajo y el terreno debería quedar listo el **15 de febrero**. El plan también suma potencia a la **estación Sarmiento**."
     }
    ]
   },
@@ -1538,71 +1864,6 @@
    ]
   },
   {
-   "id": "2026-12-24-mapa-digital-obras-rosario",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Vas a poder ver en un mapa cuánto cuesta la obra de tu cuadra",
-   "resumen": "El Concejo aprobó una plataforma pública para seguir las obras municipales. La ordenanza ya está promulgada y da 90 días para ponerla en marcha.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/rosario-tendra-un-mapa-digital-seguir-el-avance-las-obras-publicas-municipales-n10299205.html",
-   "fecha": "2026-12-23T20:50:00-03:00",
-   "tanda": "2026-12-24-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué obra de tu barrio querés seguir de cerca?",
-    "datoLocal": "Se va a poder filtrar por distrito o barrio y buscar por palabra clave o número de obra.",
-    "ideaNota": "Recorrer obras en marcha y preguntarles a los vecinos si saben cuándo terminan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7059cb750e6d0d203e05bc7980658c1e/adjuntos/203/imagenes/102/813/0102813404/1200x675/smart/pavimento1.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/3ee5dc25a1fff946a752541eb7a3b15b/adjuntos/203/imagenes/103/215/0103215150/1200x675/smart/81951379.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/b44ec51efddcbdeabae3b8050e540bf9/adjuntos/203/imagenes/103/285/0103285424/1200x675/smart/empalme.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-mapa-digital-obras-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Skibka / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué datos van a ser públicos",
-   "carrusel": [
-    {
-     "etiqueta": "Qué muestra",
-     "titular": "Plata, plazos y empresa a cargo",
-     "texto": "Cada obra tendrá su **ubicación**, el **presupuesto**, el monto adjudicado, la **contratista** y las fechas de inicio y de final."
-    },
-    {
-     "etiqueta": "Cómo sigue",
-     "titular": "Los datos se tienen que actualizar",
-     "texto": "La revisión no puede demorar más de **90 días hábiles**. La iniciativa es de los concejales **Franco Volpe** y **Sabrina Prence**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-parana-supera-alerta-rosario",
    "cat": "alerta",
    "volanta": "PARANÁ",
@@ -1737,79 +1998,6 @@
      "etiqueta": "El dinero",
      "titular": "A obras fueron 23 de cada 100 pesos",
      "texto": "Es lo que se usó del **fondo hídrico** entre 2024 y mayo de 2026, según el **CEPA**. Al 1° de junio había **$290.676 millones** en Letras del Tesoro."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-angel-de-brito-deja-lam",
-   "cat": "noticias-am",
-   "volanta": "TELEVISIÓN",
-   "titulo": "Ángel de Brito también dejó LAM: ¿quién conduce desde el lunes?",
-   "resumen": "Se despidió al aire el miércoles, el mismo día en que anunció su salida de Bondi. Pepe Ochoa, panelista del ciclo, queda al frente del programa.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/24/el-mensaje-de-angel-de-brito-para-sus-seguidores-luego-de-su-sorpresiva-salida-de-lam/",
-   "fecha": "2026-12-24T08:13:00-03:00",
-   "tanda": "2026-12-24-0920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿LAM sigue siendo LAM sin Ángel de Brito?",
-    "datoLocal": "Desde el lunes el ciclo sigue en América TV con Pepe Ochoa y el panel habitual.",
-    "ideaNota": "Preguntar en la peatonal quién debería conducir LAM"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/BUCO3KNDXBBZVCNQG3WY4PXUPQ.jpg?auth=1597ea77bb72e8f0d55661afd0cb3553ef187721bdc0d8187018a0a7501c5ca5&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "LAM / América TV",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.parati.com.ar/wp-content/uploads/2026/12/DE-BRITO-DESTACADA-600x314.jpg",
-     "fuente": "Para Ti",
-     "credito": "Para Ti",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.parati.com.ar/wp-content/uploads/2026/10/SLA4026-1-rotated.jpg.webp",
-     "fuente": "Para Ti",
-     "credito": "Para Ti",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/LJRW5PJL2JFLBO7OLODNXCWSNM.jpg?auth=c9bc1e9ae06a49a005009dfcd615dfbd4c0d3b85de16b3814d5fa808c99269ff&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "LAM / América TV",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-angel-de-brito-deja-lam-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: This_is_Engineering / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de por qué se fue",
-   "carrusel": [
-    {
-     "etiqueta": "La salida",
-     "titular": "Se fue después de 2.568 programas",
-     "texto": "Contó que no prosperaron las charlas con **América** ni con **El Nueve**: “**No tengo contrato firmado** ni para ir allá, ni para quedarme acá”."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Vacaciones y un futuro sin definir",
-     "texto": "De Brito no anunció proyecto nuevo. En **X** agradeció a su público por los años compartidos. **Pepe Ochoa** le respondió con un mensaje de gratitud."
     }
    ]
   },
@@ -2188,63 +2376,6 @@
    ]
   },
   {
-   "id": "2026-12-24-seleccion-gira-asia-tres-amistosos",
-   "cat": "deporte",
-   "volanta": "SELECCIÓN",
-   "titulo": "La Selección vuelve a Asia: la AFA firmó por tres amistosos",
-   "resumen": "El acuerdo es con la empresa Southgilmore y retoma un proyecto que había quedado postergado en 2026. Los rivales y las ciudades todavía no están confirmados.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/la-seleccion-argentina-prepara-una-gira-por-asia-jugara-tres-amistosos-y-espera-por-la-confirmacion-de-los-rivales-20261223-0064.html",
-   "fecha": "2026-12-23T18:51:00-03:00",
-   "tanda": "2026-12-24-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Contra quién te gustaría que juegue la Selección?",
-    "datoLocal": "Para verla en Asia hay que tener en cuenta la diferencia horaria. Todavía no hay fechas confirmadas.",
-    "ideaNota": "Preguntar en la peatonal qué rival eligen y quién se levantaría de madrugada a mirar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/cc592e31210146b0476300eb8c9209a2/adjuntos/239/imagenes/043/849/0043849855/730x0/smart/afa-acuerdo-china-firma-chiqui-tapia.jpeg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798062702555/sites/rosario3/img/2026/12/23/chiquijapones.jpg_1559198253.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-seleccion-gira-asia-tres-amistosos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: HI-MXWG / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de lo que falta definir",
-   "carrusel": [
-    {
-     "etiqueta": "El acuerdo",
-     "titular": "Tapia firmó con una firma china",
-     "texto": "Del otro lado estuvo **Liu Wei**, CEO de Southgilmore. La AFA remarca que Asia es una de las regiones con **más hinchas** de la Selección."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Sin rivales ni fechas",
-     "texto": "Hace falta el aval de la **FIFA** y de las otras asociaciones. DeporTV menciona a **Japón** como posible rival, pero no es oficial."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-circunvalacion-luces-led",
    "cat": "noticias",
    "volanta": "CIRCUNVALACIÓN",
@@ -2314,185 +2445,6 @@
      "etiqueta": "Emergencias",
      "titular": "También hay un helicóptero sanitario",
      "texto": "Ya cubre **Circunvalación** y la **autopista a Buenos Aires**. Ante una emergencia en esas trazas hay que llamar al **140**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-division-terrenos-rosario",
-   "cat": "noticias",
-   "volanta": "VIVIENDA",
-   "titulo": "Terrenos compartidos en Rosario: será más fácil dividirlos",
-   "resumen": "Una ordenanza nueva baja la superficie mínima para subdividir lotes en varios barrios. Apunta a familias que comparten terreno y quieren su propia escritura.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/rosario-facilito-la-division-terrenos-familiares-acceder-la-casa-propia-n10299014.html",
-   "fecha": "2026-12-24T06:25:00-03:00",
-   "tanda": "2026-12-24-0717",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En tu familia también viven varias casas en un mismo terreno?",
-    "datoLocal": "Alcanza a zonas de Tablada, Roque Sáenz Peña, Matheu, Azcuénaga, Belgrano, Alberdi y Ludueña, entre otras.",
-    "ideaNota": "Buscar una familia que comparta lote y contar qué le cambia tener la escritura propia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/0d4665f3ebe649e930f1257c7ffea4c0/adjuntos/203/imagenes/007/014/0007014497/1200x675/smart/en-obra-la-casa-que-liliana-la-madre-los-bebes-esta-construyendo-ayuda-la-comuna-zavalla.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/79d6e94d23cd0f34d741c24d8039a943/adjuntos/203/imagenes/102/913/0102913417/1200x675/smart/1732195462459.webp",
-     "fuente": "La Capital (otra nota)",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-division-terrenos-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: anncapictures / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de las medidas y los requisitos",
-   "carrusel": [
-    {
-     "etiqueta": "Las medidas",
-     "titular": "Cuánto tiene que medir cada lote",
-     "texto": "Con cloacas, el mínimo baja de 200 a **150 m²**. Sin cloacas, de 300 a **250 m²**. En los dos casos hacen falta **10 metros** de frente."
-    },
-    {
-     "etiqueta": "Los requisitos",
-     "titular": "Solo para vivienda única",
-     "texto": "Quien compra no puede tener **otra vivienda en Rosario**. Cada trámite suma como máximo **una unidad** y no se puede pasar a propiedad horizontal."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-pauls-convenio-adicciones",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Gastón Pauls y la Provincia, juntos contra las adicciones",
-   "resumen": "El actor firmó un convenio con el gobernador Pullaro a través de la fundación que preside. Santa Fe se suma así a la iniciativa nacional “25 firmas”.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/consumos-problematicos-la-provincia-firmo-un-acuerdo-el-actor-gaston-pauls-prevencion-adicciones-n10299189.html",
-   "fecha": "2026-12-24T06:35:00-03:00",
-   "tanda": "2026-12-24-0717",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hace falta en tu barrio para prevenir las adicciones?",
-    "datoLocal": "El acuerdo es provincial. La nota no detalla fondos ni acciones puntuales para Rosario.",
-    "ideaNota": "Visitar un centro de asistencia de Rosario y preguntar qué cambia con el convenio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/12a6cbc1de2c47b89a7ff787bfb7e43b/adjuntos/203/imagenes/103/609/0103609567/1200x675/smart/pauls.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/21/CQPOEVusN_1300x655__2.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/21/FpBiSld-0_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-pauls-convenio-adicciones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ua_Bob_Dmyt_ua / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué es la iniciativa 25 firmas",
-   "carrusel": [
-    {
-     "etiqueta": "El acuerdo",
-     "titular": "Prevención y salud mental",
-     "texto": "La idea es que los distintos niveles del Estado **trabajen en conjunto**. Según Pauls, el texto se venía preparando desde hace **un año**."
-    },
-    {
-     "etiqueta": "La fundación",
-     "titular": "Talleres para chicos y adolescentes",
-     "texto": "La Casa de la Cultura de la Calle nació en **2005**. Por sus talleres pasan más de **400 chicos y adolescentes** en situación vulnerable."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-colectivos-servicios-navidad",
-   "cat": "ahora",
-   "volanta": "NAVIDAD",
-   "titulo": "Colectivos, La Florida y trámites: qué cambia el 24 y el 25",
-   "resumen": "El jueves los colectivos pasan con frecuencia de medio festivo y el viernes, de feriado. Los distritos atienden hasta el mediodía del 24.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/sociedad/navidad-en-rosario--como-funcionaran-los-servicios-el-24-y-25_a6b2be08ee3dc44542e116d07",
-   "fecha": "2026-12-23T13:00:00-03:00",
-   "tanda": "2026-12-23-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Trabajás en Nochebuena? Contanos cómo volvés a casa",
-    "datoLocal": "La oficina SUBE de la Terminal, en Cafferata 702, abre el jueves de 7 a 19.30 y el viernes de 10 a 19.30.",
-    "ideaNota": "Viajar en colectivo el 24 a la tarde y hablar con choferes y pasajeros que trabajan esa noche"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a315730979cd5ba7ddd035fc3bec1ad3/adjuntos/203/imagenes/101/863/0101863064/1200x675/smart/colectivos2jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2021/12/colectivos-nuevos.jpeg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-colectivos-servicios-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Vien_beos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los horarios de cada servicio",
-   "carrusel": [
-    {
-     "etiqueta": "Para el río",
-     "titular": "La Florida y el Alem, con horario especial",
-     "texto": "El balneario y las piletas del Parque Alem abren el **jueves de 9 a 18** y el **viernes de 11 a 20**."
-    },
-    {
-     "etiqueta": "En la calle",
-     "titular": "Medido, bicis y urgencias",
-     "texto": "El estacionamiento medido se cobra el **24 de 9 a 20** y el **25 no funciona**. Las bicis públicas siguen las **24 horas**. Por emergencias, el SIES atiende en el **107**."
     }
    ]
   },
