@@ -1,7 +1,332 @@
 {
- "actualizado": "2026-12-24T06:19:00-03:00",
- "tanda": "2026-12-24-0619",
+ "actualizado": "2026-12-24T07:17:00-03:00",
+ "tanda": "2026-12-24-0717",
  "items": [
+  {
+   "id": "2026-12-24-circunvalacion-luces-led",
+   "cat": "noticias",
+   "volanta": "CIRCUNVALACIÓN",
+   "titulo": "Circunvalación: ya hay cables nuevos y prometen led para enero",
+   "resumen": "La concesionaria Arco Portuario dice que repuso el cableado robado en los 30 kilómetros. Las luces led estarían completas el 30 de enero.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/repusieron-el-cableado-la-iluminacion-circunvalacion-y-30-dias-tendra-luces-led-n10299259.html",
+   "fecha": "2026-12-24T06:10:00-03:00",
+   "tanda": "2026-12-24-0717",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué tramo de Circunvalación te da más miedo de noche?",
+    "datoLocal": "El tramo va del puente a Victoria al puerto. No va a tener cabinas de peaje: la única del corredor en servicio es la de General Lagos.",
+    "ideaNota": "Recorrer Circunvalación de noche y mostrar qué sectores siguen a oscuras"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a175b7f5a94337d5cc8278954159944a/adjuntos/203/imagenes/103/611/0103611005/circun44.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ac552aa8dfe86010048b3b57a48da2b1/adjuntos/203/imagenes/103/488/0103488004/642x0/smart/circunvalacion-2310-hr.jpg",
+     "fuente": "La Capital (otra nota)",
+     "credito": "Héctor Rio / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/8fbe02a3277e937f35d580a2b709ff61/adjuntos/203/imagenes/103/511/0103511964/1200x675/smart/circunvala46.jpg",
+     "fuente": "La Capital (otra nota)",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/dc1be6d5bfb9e9703a1e7fe01acd09eb/adjuntos/203/imagenes/103/610/0103610493/1200x675/smart/la-circunvalacion-y-la-autopista-buenos-aires-suman-un-helicoptero-sanitario-emergencias.jpg",
+     "fuente": "La Capital (otra nota)",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-circunvalacion-luces-led-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Photocurry / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto falta y qué se suma",
+   "carrusel": [
+    {
+     "etiqueta": "Las luces",
+     "titular": "Cuatro kilómetros listos, faltan 26",
+     "texto": "El recambio a led ya se hizo en **4 de los 30 kilómetros**. La fecha que dio el gerente de la firma, Alejandro Bobbio, es el **30 de enero**."
+    },
+    {
+     "etiqueta": "Emergencias",
+     "titular": "También hay un helicóptero sanitario",
+     "texto": "Ya cubre **Circunvalación** y la **autopista a Buenos Aires**. Ante una emergencia en esas trazas hay que llamar al **140**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-division-terrenos-rosario",
+   "cat": "noticias",
+   "volanta": "VIVIENDA",
+   "titulo": "Terrenos compartidos en Rosario: será más fácil dividirlos",
+   "resumen": "Una ordenanza nueva baja la superficie mínima para subdividir lotes en varios barrios. Apunta a familias que comparten terreno y quieren su propia escritura.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/rosario-facilito-la-division-terrenos-familiares-acceder-la-casa-propia-n10299014.html",
+   "fecha": "2026-12-24T06:25:00-03:00",
+   "tanda": "2026-12-24-0717",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En tu familia también viven varias casas en un mismo terreno?",
+    "datoLocal": "Alcanza a zonas de Tablada, Roque Sáenz Peña, Matheu, Azcuénaga, Belgrano, Alberdi y Ludueña, entre otras.",
+    "ideaNota": "Buscar una familia que comparta lote y contar qué le cambia tener la escritura propia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/0d4665f3ebe649e930f1257c7ffea4c0/adjuntos/203/imagenes/007/014/0007014497/1200x675/smart/en-obra-la-casa-que-liliana-la-madre-los-bebes-esta-construyendo-ayuda-la-comuna-zavalla.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/79d6e94d23cd0f34d741c24d8039a943/adjuntos/203/imagenes/102/913/0102913417/1200x675/smart/1732195462459.webp",
+     "fuente": "La Capital (otra nota)",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-division-terrenos-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: anncapictures / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de las medidas y los requisitos",
+   "carrusel": [
+    {
+     "etiqueta": "Las medidas",
+     "titular": "Cuánto tiene que medir cada lote",
+     "texto": "Con cloacas, el mínimo baja de 200 a **150 m²**. Sin cloacas, de 300 a **250 m²**. En los dos casos hacen falta **10 metros** de frente."
+    },
+    {
+     "etiqueta": "Los requisitos",
+     "titular": "Solo para vivienda única",
+     "texto": "Quien compra no puede tener **otra vivienda en Rosario**. Cada trámite suma como máximo **una unidad** y no se puede pasar a propiedad horizontal."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-pauls-convenio-adicciones",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Gastón Pauls y la Provincia, juntos contra las adicciones",
+   "resumen": "El actor firmó un convenio con el gobernador Pullaro a través de la fundación que preside. Santa Fe se suma así a la iniciativa nacional “25 firmas”.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/consumos-problematicos-la-provincia-firmo-un-acuerdo-el-actor-gaston-pauls-prevencion-adicciones-n10299189.html",
+   "fecha": "2026-12-24T06:35:00-03:00",
+   "tanda": "2026-12-24-0717",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hace falta en tu barrio para prevenir las adicciones?",
+    "datoLocal": "El acuerdo es provincial. La nota no detalla fondos ni acciones puntuales para Rosario.",
+    "ideaNota": "Visitar un centro de asistencia de Rosario y preguntar qué cambia con el convenio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/12a6cbc1de2c47b89a7ff787bfb7e43b/adjuntos/203/imagenes/103/609/0103609567/1200x675/smart/pauls.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/21/CQPOEVusN_1300x655__2.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/21/FpBiSld-0_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-pauls-convenio-adicciones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ua_Bob_Dmyt_ua / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué es la iniciativa 25 firmas",
+   "carrusel": [
+    {
+     "etiqueta": "El acuerdo",
+     "titular": "Prevención y salud mental",
+     "texto": "La idea es que los distintos niveles del Estado **trabajen en conjunto**. Según Pauls, el texto se venía preparando desde hace **un año**."
+    },
+    {
+     "etiqueta": "La fundación",
+     "titular": "Talleres para chicos y adolescentes",
+     "texto": "La Casa de la Cultura de la Calle nació en **2005**. Por sus talleres pasan más de **400 chicos y adolescentes** en situación vulnerable."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-harry-potter-serie-messi",
+   "cat": "noticias-am",
+   "volanta": "SERIES",
+   "titulo": "Vuelve Harry Potter: la serie se estrena en plena Navidad",
+   "resumen": "HBO Max sube los dos primeros episodios este viernes 25 a las 5 de la mañana. Messi fue una de las caras de la campaña.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/zoom/la-serie-harry-potter-llega-hbo-max-el-estreno-el-spot-messi-y-la-polemica-j-k-rowling-n10299232.html",
+   "fecha": "2026-12-24T06:30:00-03:00",
+   "tanda": "2026-12-24-0717",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le das una chance al nuevo Harry o te quedás con las películas?",
+    "datoLocal": "El rosarino Lionel Messi protagonizó el spot de lanzamiento, que salió el 9 de diciembre.",
+    "ideaNota": "Juntar a fans rosarinos de la saga para ver el estreno y grabar sus reacciones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/33b66fba3eb01ff25d62298c9220b1fd/adjuntos/203/imagenes/103/610/0103610262/1200x675/smart/image-2026-12-23t161859095.jpg",
+     "fuente": "La Capital",
+     "credito": "HBO Max / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/631864_landscape.jpg",
+     "fuente": "iProfesional",
+     "credito": "Spot de HBO Max / iProfesional",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3ea6d64347b268a2a1ddb808dd768180/adjuntos/203/imagenes/103/376/0103376230/642x0/smart/harry-potter.jpg",
+     "fuente": "La Capital",
+     "credito": "HBO Max / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-harry-potter-serie-messi-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: manseok_Kim / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá el calendario y el nuevo elenco",
+   "carrusel": [
+    {
+     "etiqueta": "Cuándo verla",
+     "titular": "Ocho capítulos hasta febrero",
+     "texto": "Después del estreno doble, sale un episodio cada **domingo a las 22**, del **3 de enero al 7 de febrero**."
+    },
+    {
+     "etiqueta": "Quién es quién",
+     "titular": "Tres caras nuevas en Hogwarts",
+     "texto": "**Dominic McLaughlin** es Harry, **Arabella Stanton** es Hermione y **Alastair Stout** es Ron. John Lithgow hace de Dumbledore."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-santilli-jefatura-gabinete",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "Santilli candidato: ¿sigue o no como jefe de Gabinete?",
+   "resumen": "Milei ya lo eligió para pelear la gobernación bonaerense en 2027, pero no está resuelto si dejará el cargo para hacer campaña. En la Casa Rosada dicen que es pronto para hablar de eso.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/24/milei-acelera-las-definiciones-electorales-y-se-abre-un-interrogante-sobre-el-futuro-de-santilli-en-el-gabinete/",
+   "fecha": "2026-12-24T01:47:00-03:00",
+   "tanda": "2026-12-24-0717",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se puede ser funcionario y candidato al mismo tiempo?",
+    "datoLocal": "Como jefe de Gabinete a los ministros nacionales; antes, desde Interior, era el nexo con los gobernadores.",
+    "ideaNota": "Preguntar en la peatonal si un funcionario tendría que renunciar para ser candidato"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/CDO4KBLJLZGONEHWTJRGSM4YMI.jpg?auth=a2569e037a94090531fc77969c8d13de7fe3f039d124ed88e89a47acff2b41d5&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/73240521_0.jpg?w=1200&h=630&crop=1&resize=1200,630",
+     "fuente": "Río Negro",
+     "credito": "Diario Río Negro",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/VFFC22LFJZBSFHFACYYKQ7FXU4.jpg?auth=5a5ec46bf55f8299e41278661034c2232ee3e277ee29fa38c6676487612e9073&smart=true&width=350&height=263&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-santilli-jefatura-gabinete-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Mampu / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué depende la decisión",
+   "carrusel": [
+    {
+     "etiqueta": "Las opciones",
+     "titular": "Quedarse o salir a hacer campaña",
+     "texto": "Puede seguir **hasta las elecciones de 2027** o ser reemplazado antes. La última palabra la tiene **Milei** y todavía **no hay fecha**."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "El calendario bonaerense, en duda",
+     "texto": "No se sabe si habrá **PASO** en la provincia ni si se votará **el mismo día** que para presidente. De eso dependen los tiempos."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-clima-nochebuena-rosario",
    "cat": "alerta",
@@ -308,120 +633,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Se va en agosto",
      "texto": "Bartolacci termina su gestión y no seguirá en cargos universitarios. Destaca más de **70 carreras nuevas** y **23.000 egresados** de la Escuela de Oficios."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-alimentos-aceites-lcg",
-   "cat": "noticias",
-   "volanta": "PRECIOS",
-   "titulo": "Alimentos: el aceite fue lo que más subió esta semana",
-   "resumen": "La consultora LCG midió un alza promedio de 0,2% en alimentos y bebidas durante la cuarta semana de diciembre. El aceite trepó 2,3%, pero en el mes acumula una baja.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/politica/economia/aceites-y-condimentos-lideraron-los-aumentos-de-precios-en-la-cuarta-semana-de-diciembre/12/2026/",
-   "fecha": "2026-12-23T16:00:00-03:00",
-   "tanda": "2026-12-24-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué producto te sorprendió en la góndola esta semana?",
-    "datoLocal": "El informe es nacional y no trae datos de Rosario. Dato útil: en el último mes las verduras bajaron 5,9% y las bebidas subieron 4,8%.",
-    "ideaNota": "Comparar el precio del aceite y de las bebidas en un súper, un chino y un almacén de barrio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Gondolas-Aceites.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn.eldestapeweb.com/eldestape/092023/1694446838192.jpg",
-     "fuente": "El Destape",
-     "credito": "El Destape",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-23-alimentos-aceites-lcg-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: maabsnco0 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué subió y qué bajó",
-   "carrusel": [
-    {
-     "etiqueta": "En la semana",
-     "titular": "Subas chicas, con el aceite adelante",
-     "texto": "Detrás del aceite (**2,3%**) quedaron los condimentos (**1,8%**). Carnes y verduras avanzaron **0,6%**, y lácteos y bebidas bajaron 0,6%."
-    },
-    {
-     "etiqueta": "En el mes",
-     "titular": "Las bebidas, lo que más aumentó",
-     "texto": "En cuatro semanas las bebidas treparon **4,8%** y los panificados **3,5%**. Las verduras cayeron **5,9%** y el aceite, **4,1%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-tinelli-agata-distanciados",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Tinelli y Ágata Lescano estarían distanciados",
-   "resumen": "Se dejaron de seguir en Instagram y ella sacó una foto de los dos. Lo contó Marcia “Pochi” Frisciotti en Puro Show; ninguno de los dos lo confirmó.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/en-la-reposera/espectaculos/tinelli-y-agata-lescano-distanciados-ella-borro-la-foto-del-hilo-rojo",
-   "fecha": "2026-12-23T12:00:00-03:00",
-   "tanda": "2026-12-24-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Dejar de seguirse en redes, ¿es señal de ruptura?",
-    "datoLocal": "Es una versión de la televisión, sin confirmación de los protagonistas. Habían blanqueado el romance hace poco más de un mes.",
-    "ideaNota": "Salir a la peatonal a preguntar si borrarían las fotos con su ex"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.pronto.com.ar/clX_R6J0DGtnRWfT456XCQ4JuMzHmE4jOnUdpZqA67A/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMucHJvbnRvLmNvbS5hci9pbWcvMTc5Nzk3NTAzODU3Ny10a2I4a2wuanBn",
-     "fuente": "Pronto",
-     "credito": "Redes sociales / Pronto",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/GFI5SUNOYBDODDTXFUKQBOQ7TE.png?auth=dac895dd7e355edc59466b1347aae7e95c699341f2ae1c87ed1bee39e644d71a&smart=true&width=350&height=201&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram / Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-23-tinelli-agata-distanciados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Modman / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué señales dieron en redes",
-   "carrusel": [
-    {
-     "etiqueta": "Las señales",
-     "titular": "El posteo que ya no está",
-     "texto": "Lescano borró la imagen que había subido con la frase del **“hilo rojo”**. Según contaron en **Puro Show**, tampoco se siguen más en **Instagram**."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Todavía no hablaron",
-     "texto": "La versión salió de **personas cercanas** a la pareja, según el programa. **Ni Tinelli ni Lescano** la confirmaron o la negaron en público."
     }
    ]
   },
@@ -971,63 +1182,6 @@
    ]
   },
   {
-   "id": "2026-12-23-iglesia-carta-milei",
-   "cat": "noticias",
-   "volanta": "NAVIDAD",
-   "titulo": "La Iglesia saludó a Milei por Navidad y le pidió diálogo",
-   "resumen": "Los obispos le mandaron una carta al Presidente con una frase de León XIV. Proponen que las diferencias sirvan para llegar a acuerdos.",
-   "fuente": "A24",
-   "url": "https://www.a24.com/politica/la-iglesia-le-pidio-dialogo-milei-su-saludo-navidad-y-recordo-un-mensaje-del-papa-leon-xiv-n1628968",
-   "fecha": "2026-12-23T19:06:00-03:00",
-   "tanda": "2026-12-23-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué deseo pedís para el país esta Navidad?",
-    "datoLocal": "La nota no menciona a la arquidiócesis rosarina. La frase citada es del discurso del Papa del 8 de noviembre en el Palacio Libertad.",
-    "ideaNota": "Pedirle al Arzobispado de Rosario su mensaje navideño y los horarios de misas de Nochebuena"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.elliberal.com.ar/img/publicaciones/2026/12/23/alta/1238810.jpg",
-     "fuente": "El Liberal",
-     "credito": "Instagram @padremarcelocolombo",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/dc524f11264fcd6240b097deea557206/adjuntos/296/imagenes/009/635/0009635951/1200x675/smart/garcia-cuerva.webp",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-iglesia-carta-milei-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: geralt / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué dice la carta",
-   "carrusel": [
-    {
-     "etiqueta": "La carta",
-     "titular": "La firman cuatro obispos",
-     "texto": "Lleva las firmas de **Marcelo Colombo**, Ángel Rossi, César Daniel Fernández y Raúl Pizarro. Está fechada el **22 de diciembre** e incluye a los **colaboradores** del Presidente."
-    },
-    {
-     "etiqueta": "El trasfondo",
-     "titular": "Llega tras cruces con la UCA",
-     "texto": "La Gaceta recordó la tensión reciente por los **datos de pobreza** de Agustín Salvia. El saludo apela al **encuentro** y desea un año de **paz y esperanza**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-mariana-techo-temporal",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1454,71 +1608,6 @@
      "etiqueta": "Su entorno",
      "titular": "La familia, clave",
      "texto": "Su marido, **Pablo**, la animó a anotarse. Sus hijos, **Paul e Isabella**, hicieron de profes. Sintió que reparaba algo de **su infancia**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-rosemblat-balance-entrevista-milei",
-   "cat": "noticias",
-   "volanta": "EL PAÍS",
-   "titulo": "Rosemblat, tras entrevistar a Milei: qué balance hizo",
-   "resumen": "El conductor de Gelatina dijo que no buscaba ganarle al Presidente sino hacerle preguntas que no suele recibir. También contestó las críticas previas.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/24/pedro-rosemblat-hablo-tras-la-entrevista-no-nos-propusimos-resolver-lo-que-el-peronismo-no-puede-que-es-ganarle-a-milei/",
-   "fecha": "2026-12-23T21:07:00-03:00",
-   "tanda": "2026-12-23-2119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Los políticos tendrían que dar más entrevistas a quienes piensan distinto?",
-    "datoLocal": "La charla duró más de dos horas y quedó completa en el canal de YouTube de Gelatina.",
-    "ideaNota": "Preguntar en la peatonal quién vio la entrevista y qué le pareció el formato"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/GI6ODDU4Y5DKHETPKFLJTO67XI.jpg?auth=46ec7a97ae3a37ceb8f0080a446c7d416a4557025eed2456996a8675915e62f0&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Milei-en-Gelatina.jpeg",
-     "fuente": "Diario Río Negro",
-     "credito": "Captura Gelatina / Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.paparazzi.com.ar/wp-content/uploads/2026/12/PAPARAZZI-2026-12-23T184224.311-1052x630.jpg",
-     "fuente": "Paparazzi",
-     "credito": "Paparazzi",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-rosemblat-balance-entrevista-milei-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Studio_Iris / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números que dejó la charla",
-   "carrusel": [
-    {
-     "etiqueta": "La audiencia",
-     "titular": "Unas 800 mil personas en vivo",
-     "texto": "Según Infobae, el video ya superó los **4 millones** de vistas. Hablaron de jubilados, **$LIBRA**, ANDIS, Malvinas y **Lali Espósito**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Quiere sentar a Lula y a Sheinbaum",
-     "texto": "Rosemblat considera a Milei un **mal presidente**, pero le reconoce apoyo popular. Ahora buscará entrevistar a **otros líderes** de la región."
     }
    ]
   },
@@ -2296,71 +2385,6 @@
      "etiqueta": "En duda",
      "titular": "Lo que falta confirmar",
      "texto": "Se habla de entre **700 y 800 kilos**. También hay versiones distintas sobre los heridos. No se difundieron los nombres de los **cinco detenidos**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-perpetua-crimen-marcelo-molina",
-   "cat": "noticias",
-   "volanta": "ROLDÁN",
-   "titulo": "Perpetua para madre, hija y un cómplice por el crimen de Molina",
-   "resumen": "Un tribunal de Rosario condenó a los tres por el asesinato de Marcelo Molina, en enero de 2025. Según la acusación, quemaron el cuerpo, que nunca apareció.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/triple-perpetua-para-madre-e-hija-y-un-complice-por-el-crimen-de-marcelo-molina-en-roldan_624375",
-   "fecha": "2026-12-23T15:51:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te acordabas de este caso que sacudió a Roldán?",
-    "datoLocal": "A la víctima la mataron en su casa de Las Heras al 800, en Roldán.",
-    "ideaNota": "Entrevistar a la fiscal Carla Ranciari sobre cómo se prueba un crimen sin cuerpo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f999b084-3a8b-44a3-957d-bf487126822d.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_540/2026/12/Captura-de-pantalla-2026-12-23-135807-6b2bfdbb9a360.webp",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/315514c94dbe96c170677eb4d378a0eb/adjuntos/203/imagenes/103/553/0103553440/2026-11-25-centro-justicia-penal-by_vbenedetto-82379642.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-perpetua-crimen-marcelo-molina-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo reconstruyeron el crimen",
-   "carrusel": [
-    {
-     "etiqueta": "La acusación",
-     "titular": "Un plan para matarlo y robarle",
-     "texto": "El **3 de enero de 2025** lo siguieron hasta su casa. Después se llevaron su camioneta **Saveiro**, herramientas y electrodomésticos."
-    },
-    {
-     "etiqueta": "Las pruebas",
-     "titular": "Qué encontraron los investigadores",
-     "texto": "El celular, los papeles y la carabina de Molina estaban cerca del **río Monje**. La camioneta apareció en un allanamiento del **4 de diciembre de 2025**."
     }
    ]
   },
