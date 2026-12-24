@@ -1,7 +1,446 @@
 {
- "actualizado": "2026-12-24T08:19:00-03:00",
- "tanda": "2026-12-24-0819",
+ "actualizado": "2026-12-24T09:20:16-03:00",
+ "tanda": "2026-12-24-0920",
  "items": [
+  {
+   "id": "2026-12-24-parana-supera-alerta-rosario",
+   "cat": "alerta",
+   "volanta": "PARANÁ",
+   "titulo": "El Paraná pasó la marca de alerta en Rosario: 5,01 metros",
+   "resumen": "Según la medición de Prefectura que publicó RedBoing, el río creció 6 centímetros y superó por uno el nivel de alerta. Quedó a 29 centímetros de la marca de evacuación.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/rio-parana-supero-nivel-alerta-rosario/",
+   "fecha": "2026-12-24T08:52:00-03:00",
+   "tanda": "2026-12-24-0920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo ves el río en tu zona? Mandanos tu foto",
+    "datoLocal": "La medida es frente al puerto de Rosario, donde la alerta es a los 5 metros. La nota no menciona barrios afectados.",
+    "ideaNota": "Ir a la costanera a registrar hasta dónde llega el agua y hablar con pescadores y guarderías"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-8-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798052589883/sites/rosario3/img/2026/11/13/crecida_del_paranx.jpg_1411859453.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/819c767f-b061-41fc-8049-548325582fed.webp",
+     "fuente": "El Ciudadano",
+     "credito": "Juan José García / El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-2-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
+     "fuente": "Cadena 3",
+     "credito": "Pablo D. Flores / CC BY-SA 2.5",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá hasta dónde podría llegar",
+   "carrusel": [
+    {
+     "etiqueta": "Hoy",
+     "titular": "Un centímetro arriba de la alerta",
+     "texto": "El río venía de marcar **4,95 metros** y ahora está en **5,01**. La alerta es a los **5 metros** y la evacuación, a los **5,30**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "El INA espera más agua en enero",
+     "texto": "El pronóstico previo daba unos **5,15 metros** para el **5 de enero**. Un hidrólogo del instituto estimó un posible pico de **5,35** cerca del día **10**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-ina-recorte-crecida",
+   "cat": "noticias",
+   "volanta": "INUNDACIONES",
+   "titulo": "Recortan áreas del INA, el organismo que pronostica las crecidas",
+   "resumen": "El decreto 1515/2026 achicó Obras Públicas, de donde depende el Instituto Nacional del Agua. Sus trabajadores aseguran que perdió 9 de sus 11 unidades de gestión.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/economia-y-negocios/en-plena-crecida--el-gobierno-desguazo-el-ina-y-la-plata-de-las-obras-esta-en-letras_a6b2cfbddb45510c43e52a9f7",
+   "fecha": "2026-12-24T08:00:00-03:00",
+   "tanda": "2026-12-24-0920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué obra contra inundaciones hace falta en tu zona?",
+    "datoLocal": "El INA hace los pronósticos de altura del Paraná para Rosario y Santa Fe. Hoy los sigue publicando.",
+    "ideaNota": "Entrevistar a un hidrólogo para explicar cómo se pronostica una crecida en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elsolnoticias.com.ar/wp-content/uploads/2026/12/1797986697728.webp",
+     "fuente": "El Sol Noticias",
+     "credito": "El Sol Noticias",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b2cfbddb45510c43e52a9f7/facebook?v=74e2445e423f6255fc074143f2c8d8d3&s=ebb17c037a28efb21417891d0b56815a",
+     "fuente": "Rosario Plus",
+     "credito": "Diario Panorama / Rosario Plus",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
+     "fuente": "Cadena 3",
+     "credito": "Pablo D. Flores / CC BY-SA 2.5",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-ina-recorte-crecida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Carola68 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué pasó con los fondos de obras",
+   "carrusel": [
+    {
+     "etiqueta": "El decreto",
+     "titular": "De 41 áreas a 21",
+     "texto": "Así quedó la **Secretaría de Obras Públicas**. El texto **no nombra al INA**: el dato de las unidades es de sus **trabajadores**. La nota no trae una explicación oficial."
+    },
+    {
+     "etiqueta": "El dinero",
+     "titular": "A obras fueron 23 de cada 100 pesos",
+     "texto": "Es lo que se usó del **fondo hídrico** entre 2024 y mayo de 2026, según el **CEPA**. Al 1° de junio había **$290.676 millones** en Letras del Tesoro."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-angel-de-brito-deja-lam",
+   "cat": "noticias-am",
+   "volanta": "TELEVISIÓN",
+   "titulo": "Ángel de Brito también dejó LAM: ¿quién conduce desde el lunes?",
+   "resumen": "Se despidió al aire el miércoles, el mismo día en que anunció su salida de Bondi. Pepe Ochoa, panelista del ciclo, queda al frente del programa.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/24/el-mensaje-de-angel-de-brito-para-sus-seguidores-luego-de-su-sorpresiva-salida-de-lam/",
+   "fecha": "2026-12-24T08:13:00-03:00",
+   "tanda": "2026-12-24-0920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿LAM sigue siendo LAM sin Ángel de Brito?",
+    "datoLocal": "Desde el lunes el ciclo sigue en América TV con Pepe Ochoa y el panel habitual.",
+    "ideaNota": "Preguntar en la peatonal quién debería conducir LAM"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/BUCO3KNDXBBZVCNQG3WY4PXUPQ.jpg?auth=1597ea77bb72e8f0d55661afd0cb3553ef187721bdc0d8187018a0a7501c5ca5&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "LAM / América TV",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.parati.com.ar/wp-content/uploads/2026/12/DE-BRITO-DESTACADA-600x314.jpg",
+     "fuente": "Para Ti",
+     "credito": "Para Ti",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.parati.com.ar/wp-content/uploads/2026/10/SLA4026-1-rotated.jpg.webp",
+     "fuente": "Para Ti",
+     "credito": "Para Ti",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/LJRW5PJL2JFLBO7OLODNXCWSNM.jpg?auth=c9bc1e9ae06a49a005009dfcd615dfbd4c0d3b85de16b3814d5fa808c99269ff&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "LAM / América TV",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-angel-de-brito-deja-lam-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: This_is_Engineering / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de por qué se fue",
+   "carrusel": [
+    {
+     "etiqueta": "La salida",
+     "titular": "Se fue después de 2.568 programas",
+     "texto": "Contó que no prosperaron las charlas con **América** ni con **El Nueve**: “**No tengo contrato firmado** ni para ir allá, ni para quedarme acá”."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Vacaciones y un futuro sin definir",
+     "texto": "De Brito no anunció proyecto nuevo. En **X** agradeció a su público por los años compartidos. **Pepe Ochoa** le respondió con un mensaje de gratitud."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-cena-navidad-precios-2026",
+   "cat": "noticias",
+   "volanta": "NAVIDAD",
+   "titulo": "Cena navideña para cuatro: de $123.400 a $385.200, según el menú",
+   "resumen": "La consultora Focus Market calculó una suba promedio del 25% en un año, por debajo de la inflación estimada. El menú económico fue el que más aumentó.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/politica/economia/la-canasta-navidena-de-2026-aumento-un-25-en-promedio-y-el-menu-economico-es-el-que-mas-subio/12/2026/",
+   "fecha": "2026-12-24T08:00:00-03:00",
+   "tanda": "2026-12-24-0920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto gastaste en la cena de esta noche?",
+    "datoLocal": "Son valores generales, no un relevamiento de Rosario: 11 productos para cuatro personas.",
+    "ideaNota": "Recorrer una carnicería y un súper de barrio para armar la cuenta rosarina de Nochebuena"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/cena-naveidena1.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/a7b544a0cbab-placidplace-dinner-7585934.jpg",
+     "fuente": "Perfil",
+     "credito": "CEDOC / Perfil",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/3ef39d07423ec14bdbb908bdea6bdaa8/adjuntos/326/imagenes/000/305/0000305745/1200x675/smart/pan-dulce-fiestas-canasta-navidena-navidad-ano-nuevo.png",
+     "fuente": "C5N",
+     "credito": "Télam / C5N",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-cena-navidad-precios-2026-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Shujonmoral / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto cuesta cada menú",
+   "carrusel": [
+    {
+     "etiqueta": "Los precios",
+     "titular": "Tres mesas, tres presupuestos",
+     "texto": "**Económico**, con lechón y sidra: **$123.400**. **Intermedio**, con asado: **$246.270**. **Premium**, con peceto: **$385.200**."
+    },
+    {
+     "etiqueta": "Las subas",
+     "titular": "El más barato aumentó 26%",
+     "texto": "El intermedio subió **25%** y el premium, **21%**. La inflación estimada para el año es del **31,1%**. Bajaron **verduras** y algunos clásicos de la mesa dulce."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-taser-santa-fe-51-usos",
+   "cat": "noticias",
+   "volanta": "SEGURIDAD",
+   "titulo": "Taser en Santa Fe: 29 de los 51 usos registrados fueron en Rosario",
+   "resumen": "El conteo arranca en septiembre de 2025, cuando la Policía empezó a usarlas. Las crisis de salud mental son el motivo más frecuente de los que detalla la nota.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe-la-provincia-registro-51-intervenciones-taser-y-monitorea-75-parejas-dispositivos-duales-n681125",
+   "fecha": "2026-12-23T12:45:00-03:00",
+   "tanda": "2026-12-24-0920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estás de acuerdo con que la Policía use Taser?",
+    "datoLocal": "Además de los 29 casos de Rosario, hubo usos en Villa Gobernador Gálvez, Granadero Baigorria e Ibarlucea.",
+    "ideaNota": "Pedirle a la Provincia el detalle de los 29 casos y consultar a especialistas en salud mental"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e2bd9ad58bdc9f28f7b37c44c7ebbf47/adjuntos/203/imagenes/102/753/0102753552/1200x675/smart/armas-byrna-1810.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/59ebd22a25d6bf92d6e3bf82531a15ea/adjuntos/268/imagenes/003/966/0003966997/1200x675/smart/taser-1.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-taser-santa-fe-51-usos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: cocoparisienne / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé en qué casos se usaron",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Rosario, muy por encima de la capital",
+     "texto": "Son **29 registros** contra **9** en la ciudad de Santa Fe. La nota no aclara si todos fueron **disparos**. Había **350 operadores** habilitados al 1° de agosto."
+    },
+    {
+     "etiqueta": "Otro control",
+     "titular": "75 parejas con dispositivos duales",
+     "texto": "Son equipos que avisan si un **agresor** se acerca a una zona prohibida. La plataforma registró **68.478 eventos** en lo que va de **2026**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-brenda-perez-vivienda",
+   "cat": "noticias",
+   "volanta": "PÉREZ",
+   "titulo": "Es ciega, vive con su hija en una casa precaria y necesita ayuda",
+   "resumen": "Brenda tiene 34 años y vive en Pérez. Vecinos y una amiga juntan alimentos, ropa y artículos para el hogar, y buscan una vivienda digna para las dos.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/la-historia-de-brenda-y-su-hija-moviliza-una-campana-solidaria-para-conseguir-una-vivienda-digna-20261223-0069.html",
+   "fecha": "2026-12-23T20:30:00-03:00",
+   "tanda": "2026-12-24-0920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Podés dar una mano? Compartí para que llegue a más gente",
+    "datoLocal": "Es en la ciudad de Pérez. El teléfono para ayudar está publicado en la nota de Rosario3.",
+    "ideaNota": "Acompañar a los vecinos en la entrega de donaciones, si Brenda está de acuerdo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798069355438/sites/rosario3/img/2026/12/23/brenda_y_su_hija.jpg_1825222445.jpg",
+     "fuente": "Rosario3",
+     "credito": "El Tres / Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-brenda-perez-vivienda-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: niekverlaan / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué necesitan y cómo ayudar",
+   "carrusel": [
+    {
+     "etiqueta": "Su situación",
+     "titular": "Cuando llueve, entra agua",
+     "texto": "La casa tiene **filtraciones**, una instalación eléctrica **precaria** y le falta un baño adecuado. Lo que Brenda cobra **apenas cubre la comida**."
+    },
+    {
+     "etiqueta": "La campaña",
+     "titular": "Ya apareció una cocina",
+     "texto": "La ofreció una mujer durante la transmisión del caso. Lo más urgente es la **vivienda**, y también piden que **intervenga el municipio**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-murio-ricardo-degoumois",
+   "cat": "deporte",
+   "volanta": "AUTOMOVILISMO",
+   "titulo": "Murió a los 27 años Ricardo Degoumois, expiloto santafesino",
+   "resumen": "Nacido en Reconquista, corrió en el TC Mouras y el TC Pista, y tuvo su debut en el Turismo Carretera. En los últimos años trabajaba como abogado.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/automovilismo/automovilismo-murio-ricardo-degoumois-expiloto-de-tc-pista-a-los-27-anos-nid24122026/",
+   "fecha": "2026-12-24T07:57:00-03:00",
+   "tanda": "2026-12-24-0920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo viste correr? Dejale un mensaje a su familia",
+    "datoLocal": "Era de Reconquista, en el norte de Santa Fe, donde ejercía con su padre.",
+    "ideaNota": "Recordar su carrera con gente del karting santafesino, con respeto por la familia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://stactcwebimages.blob.core.windows.net/images/news/sin-slug/2026-12-23/ricardo-degoumois-crop-1798045777578-882657206.webp",
+     "fuente": "ACTC",
+     "credito": "ACTC",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/QMK6XMAHAFG4NK4PR6BV2DT6FA.jpg?auth=10c69b2579773bd90573deca75ed28b36329596ac300ba83c4a0389ed77e1c34&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-murio-ricardo-degoumois-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Picudio / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé su recorrido en las pistas",
+   "carrusel": [
+    {
+     "etiqueta": "Los comienzos",
+     "titular": "Campeón desde el karting",
+     "texto": "De chico ganó el **Panamericano de Easykart** en Venezuela. Después fue campeón de la **Fórmula Metropolitana** y llegó al automovilismo nacional."
+    },
+    {
+     "etiqueta": "En el TC",
+     "titular": "Dos triunfos en La Plata",
+     "texto": "Los logró en **2017** en el **TC Mouras**, con el equipo de Omar Martínez. Más tarde sumó **35 carreras** en el TC Pista, con **dos podios**."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-crimen-via-honda",
    "cat": "noticias",
@@ -1662,223 +2101,6 @@
    ]
   },
   {
-   "id": "2026-12-23-ovando-serie-a",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Ovando, en la mira de Italia: hablan de 15 millones de euros",
-   "resumen": "Un periodista turco ubica a Inter, Lazio y Napoli detrás del defensor de 19 años. Todavía no hay ofertas formales.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/central-crio-un-distinto-como-ven-ignacio-ovando-la-distancia-y-cara-al-mercado-pases-n10299212.html",
-   "fecha": "2026-12-23T14:18:00-03:00",
-   "tanda": "2026-12-23-2220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Central tiene que venderlo ahora o esperar?",
-    "datoLocal": "Surgido en Central, debutó en octubre de 2025 y tiene contrato hasta 2029.",
-    "ideaNota": "Hablar con quienes lo formaron en las inferiores de Central"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2aae46bf5ccfc947c005c26664c05342/adjuntos/203/imagenes/103/609/0103609841/ovando.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e1eaa7e67ad3e1457e78d478796e9f96/adjuntos/203/imagenes/103/609/0103609830/642x0/smart/ovando-jugo-la-final-river-al-limite-lo-fisico-y-embargo-fue-uno-los-mejores-del-equipo.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://hooligan-soccer.com/wp-content/uploads/2026/12/libertad-v-rosario-central-copa-conmebol-libertadores-1024x683.jpg",
-     "fuente": "Hooligan Soccer",
-     "credito": "Hooligan Soccer",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/19ffe6945f3beb2d0d0c6f24ae5daf05/adjuntos/203/imagenes/103/609/0103609829/642x0/smart/ignacio-ovando-grita-fuerza-su-primer-gol-la-camiseta-central-frente-instituto.jpg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-ovando-serie-a-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de su temporada",
-   "carrusel": [
-    {
-     "etiqueta": "Su 2026",
-     "titular": "43 partidos y 4 goles",
-     "texto": "El central de **1,82 m** sumó además **2 asistencias**. La valuación es de Ekrem Konur, que lo cotizaba en **125.000 euros** menos de un año atrás."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Cuánto haría falta para negociar",
-     "texto": "Según Konur, una propuesta de entre **20 y 25 millones** de euros podría abrir la charla en **enero**. También menciona a **Boca** entre los interesados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-flor-de-la-v-secundario",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Flor de la V terminó el secundario a los 51: “Nunca es tarde”",
-   "resumen": "Lo contó en Instagram con el diploma en la mano. Dijo que era una cuenta pendiente y que sus hijos la ayudaron a estudiar.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/ocio/flor-de-la-v-termino-el-secundario-a-los-51-anos-y-compartio-su-emocion-en-las-redes-nunca-es-tarde-para-volver-a-empezar-20261223-0041.html",
-   "fecha": "2026-12-23T16:00:00-03:00",
-   "tanda": "2026-12-23-2220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Volviste a estudiar de grande? Contanos tu historia",
-    "datoLocal": "En Rosario también hubo un caso esta semana: un hombre de 80 años terminó el secundario en la UNR.",
-    "ideaNota": "Juntar historias de rosarinos que terminaron la escuela de adultos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798050390522/sites/rosario3/img/2026/12/23/flor_de_la_v_escuela.png_786111822.png",
-     "fuente": "Rosario3",
-     "credito": "Instagram @flordelave / Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.revistagente.com/wp-content/uploads/2026/12/portada-flor.png",
-     "fuente": "Gente",
-     "credito": "Gente",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.revistagente.com/wp-content/uploads/2026/12/Flor-con-diploma-768x1024.png.webp",
-     "fuente": "Gente",
-     "credito": "Instagram @flordelave / Gente",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-flor-de-la-v-secundario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: greymatters / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/p/DhRE7L9oyI4/",
-    "plataforma": "Instagram",
-    "autor": "@flordelave",
-    "credito": "Instagram: @flordelave",
-    "nota": "Insertado en la nota de Rosario3. Es el posteo original del anuncio: revisalo antes de usarlo, porque no pudimos abrirlo y puede ser solo de fotos"
-   },
-   "carruselBajada": "Conocé quiénes la acompañaron",
-   "carrusel": [
-    {
-     "etiqueta": "El logro",
-     "titular": "Egresada de una escuela pública",
-     "texto": "Según La Gaceta, cursó en la **Secundaria N° 2 de Llavallol**, en el conurbano. El diploma va a tener su lugar en el **arbolito de Navidad**."
-    },
-    {
-     "etiqueta": "Su entorno",
-     "titular": "La familia, clave",
-     "texto": "Su marido, **Pablo**, la animó a anotarse. Sus hijos, **Paul e Isabella**, hicieron de profes. Sintió que reparaba algo de **su infancia**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-colapinto-amigo-invisible-f1",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Colapinto le regaló un kit matero a Antonelli y se delató solo",
-   "resumen": "En el amigo invisible de la Fórmula 1 el argentino puso su nombre en el paquete. A él le tocó un mate con el 43 de parte de Lance Stroll.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/automovilismo/el-amigo-invisible-de-la-formula-1-que-le-regalo-franco-colapinto-a-kimi-antonelli-y-que-recibio-de-nid23122026/",
-   "fecha": "2026-12-23T19:00:00-03:00",
-   "tanda": "2026-12-23-2119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le regalarías a un extranjero para que conozca la Argentina?",
-    "datoLocal": "El intercambio se grabó en Abu Dhabi, durante el Gran Premio de Abu Dhabi.",
-    "ideaNota": "Preguntar en la peatonal cuál fue el peor regalo de amigo invisible que recibieron"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/franco-colapinto-abriendo-su-regalo-del-amigo-PWDKQNFKYFBF7BLU3VLOQVS4TA.png?auth=9d4a9c10ea515127cef111a9faf0c5978b392e7439f84ee6a13bc3068ec72a71&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Captura F1 / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/c105cd54b9c7814c654e55c76164d861/adjuntos/150/imagenes/043/852/0043852423/610x0/smart/kimi-secret-santa.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Captura F1 / Minuto Uno",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com//2026/05/05/900/0/franco-colapinto-y-kimi-antonelli-en-miami-2234136.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-colapinto-amigo-invisible-f1-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 13748526 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://x.com/F1/status/2135389909120921818",
-    "plataforma": "X",
-    "autor": "@F1",
-    "credito": "Video: @F1 en X",
-    "nota": "Insertado en la nota de La Nación. Es el posteo oficial que anuncia el juego: revisalo antes de usarlo, porque no pudimos abrirlo"
-   },
-   "carruselBajada": "Mirá qué había en cada paquete",
-   "carrusel": [
-    {
-     "etiqueta": "Lo que dio",
-     "titular": "Mate, termo, yerba y alfajores",
-     "texto": "El regalo para **Kimi Antonelli**, el campeón del mundo, traía también calcomanías. El detalle: Colapinto lo **firmó con su nombre**."
-    },
-    {
-     "etiqueta": "Lo que recibió",
-     "titular": "Un mate con el número 43",
-     "texto": "**Lance Stroll** le sumó yerba **Playadito** y un toque de su país: **jarabe de arce**, un clásico canadiense."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-colectivos-servicios-navidad",
    "cat": "ahora",
    "volanta": "NAVIDAD",
@@ -1932,136 +2154,6 @@
      "etiqueta": "En la calle",
      "titular": "Medido, bicis y urgencias",
      "texto": "El estacionamiento medido se cobra el **24 de 9 a 20** y el **25 no funciona**. Las bicis públicas siguen las **24 horas**. Por emergencias, el SIES atiende en el **107**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-microtrafico-ocho-allanamientos",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Investigan venta de droga en Coronda: ocho allanamientos en Rosario",
-   "resumen": "Cinco mujeres de entre 21 y 41 años fueron aprehendidas. La pista arrancó con las llamadas de un preso y los pagos por billetera virtual.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/ocho-allanamientos-y-cinco-mujeres-aprehendidas-en-una-investigacion-por-microtrafico-pid2575469",
-   "fecha": "2026-12-23T18:34:00-03:00",
-   "tanda": "2026-12-23-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué habría que cambiar en el control de celulares en las cárceles?",
-    "datoLocal": "Hubo procedimientos en Herrera al 1200, Piamonte al 3000, Casilda al 5700, Oncativo al 2300 y Casiano Casas al 1800, entre otros puntos.",
-    "ideaNota": "Consultar a la Fiscalía de Microtráfico cuántas causas arrancan en una cárcel"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/images/whatsapp-image-2026-12-23-at-18-08-22-6b2c3e510690a.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/WhatsApp-Image-2026-12-23-at-18-08-18-6b2c3e609234d.webp",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-6.08.21-PM-e1798061035459.jpeg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-microtrafico-ocho-allanamientos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Bru-nO / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué secuestraron",
-   "carrusel": [
-    {
-     "etiqueta": "Lo secuestrado",
-     "titular": "26 celulares y más de un millón de pesos",
-     "texto": "También había una **balanza** con restos de marihuana y una tarjeta de débito. En la celda del interno, en cambio, la requisa **no encontró nada**."
-    },
-    {
-     "etiqueta": "La pista",
-     "titular": "Ocho líneas de teléfono bajo análisis",
-     "texto": "La PDI investigaba desde el **5 de octubre**. Sospecha que la pareja del preso preparaba la droga y cobraba. La causa es del fiscal **César Cabrera Molino**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-parana-santa-fe-6-metros",
-   "cat": "alerta",
-   "volanta": "CRECIDA",
-   "titulo": "El Paraná llegó a 5,49 m en Santa Fe y en enero pasaría los 6",
-   "resumen": "El Instituto Nacional del Agua calcula entre 6,01 y 6,20 metros para el 5 de enero. Ya hay 335 personas en centros municipales.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/en-otros-temas/ambiente/el-parana-no-da-tregua-y-se-acerca-a-los-6-metros-en-santa-fe_a6b2c309ce3dc44542e1ccf9d",
-   "fecha": "2026-12-23T17:48:00-03:00",
-   "tanda": "2026-12-23-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís cerca del río? Contanos cómo lo ves en tu zona",
-    "datoLocal": "Las medidas son del puerto de la ciudad de Santa Fe, no de Rosario. Allá la evacuación se marca en 5,70 metros.",
-    "ideaNota": "Ir a la costa rosarina con pescadores e isleños a ver cuánto subió el agua"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/11/25/lTQvGvhip_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Fernando Nicola / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/03/u206eGRIW_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "MCSF / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/03/-FFgtlwJy_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "MCSF / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-parana-santa-fe-6-metros-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: anvel / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las fechas del pronóstico",
-   "carrusel": [
-    {
-     "etiqueta": "El pronóstico",
-     "titular": "Pasaría la marca de alerta con holgura",
-     "texto": "La alerta es a los **5,30 m** y ya quedó atrás. Para el **29 de diciembre** esperan **5,63 m**, y el salto mayor llegaría en los primeros días de enero."
-    },
-    {
-     "etiqueta": "Los evacuados",
-     "titular": "Alto Verde y Colastiné Sur",
-     "texto": "En Alto Verde hay **292 personas** alojadas y en Colastiné Sur, **43**. Allí la vecinal denunció que una bomba de desagote está **apagada** y otra trabaja a medias."
     }
    ]
   },
@@ -2252,143 +2344,6 @@
    ]
   },
   {
-   "id": "2026-12-23-rutas-7-8-33-camara-federal",
-   "cat": "noticias",
-   "volanta": "LA REGIÓN",
-   "titulo": "Rutas 7, 8 y 33: la Cámara Federal ratificó que hay que repararlas",
-   "resumen": "El tribunal rechazó las apelaciones de Vialidad Nacional y Corredores Viales. La orden alcanza al departamento General López, pero no tiene fecha de cierre de obra.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/la-camara-federal-confirmo-la-orden-de-reparar-las-rutas-7-8-y-33-en-el-sur-santafesino_624417",
-   "fecha": "2026-12-23T17:35:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál es el peor tramo de la 33 que te tocó manejar?",
-    "datoLocal": "La 33 es el camino de Rosario a Venado Tuerto. De esa ruta se tiene que hacer cargo Vialidad Nacional en forma directa.",
-    "ideaNota": "Recorrer la ruta 33 y registrar los baches con camioneros y vecinos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1780925506359/sites/rosario3/img/2025/12/09/ruta_33_desastre_1.jpg_815021172.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/61f94666-fabf-4edc-8b97-d21102fc311b.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/0a810213174708e8b2b8f41c6a1e1a24/adjuntos/203/imagenes/103/566/0103566014/rutas-nacionales-8-y-33-2.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-rutas-7-8-33-camara-federal-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: QuinceCreative / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate quién tiene que arreglarlas",
-   "carrusel": [
-    {
-     "etiqueta": "El fallo",
-     "titular": "Quién se ocupa de cada ruta",
-     "texto": "**Vialidad Nacional** responde por la **33**. En la **7 y la 8** trabajan las concesionarias, aunque el organismo tiene que controlarlas."
-    },
-    {
-     "etiqueta": "El origen",
-     "titular": "Un amparo de Venado Tuerto",
-     "texto": "Lo presentó la senadora provincial **Leticia Di Gregorio**. Entre las pruebas hay **55 actas** de 2024 por incumplimientos de contrato."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23-peaje-solis-cocaina-tiroteo",
-   "cat": "noticias",
-   "volanta": "NARCOTRÁFICO",
-   "titulo": "Tiroteo en un peaje de la ruta 8 y hasta 800 kilos de cocaína",
-   "resumen": "Gendarmería frenó dos camionetas en Solís, provincia de Buenos Aires, y detuvo a cinco personas. Investigan si hay lazos con narcos rosarinos; el pesaje es preliminar.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/policiales/tiroteo-en-un-peaje-bonaerense-cinco-detenidos-dos-heridos-800-kilos-de-cocaina-y-posibles-conexiones-con-narcos-rosarinos-20261223-0042.html",
-   "fecha": "2026-12-23T15:39:00-03:00",
-   "tanda": "2026-12-23-1828",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Pasaste por ese peaje esta mañana? Contanos qué viste",
-    "datoLocal": "El operativo fue a unos 200 km de Rosario y sería parte de una causa federal con jurisdicción en la ciudad. Ese vínculo no está confirmado.",
-    "ideaNota": "Consultar en Tribunales Federales de Rosario qué causa llevó al operativo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798051143862/sites/rosario3/img/2026/12/23/peaje_de_solis_droga.jpg_1070541448.jpg",
-     "fuente": "Rosario3",
-     "credito": "FM El Mundo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://assets.mdzol.com/social/2004247-675d1fd99d.jpg",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/embedded_image/edf020ba22a8-captura-1.jpg",
-     "fuente": "Perfil",
-     "credito": "Captura de video / Perfil",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-23/2026-12-23-peaje-solis-cocaina-tiroteo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: diegoparra / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.facebook.com/reel/1907644450266698/",
-    "plataforma": "Facebook",
-    "autor": "Camionero, cuenta sin identificar",
-    "credito": "Video: gentileza de un camionero, vía Facebook",
-    "nota": "Grabado por un camionero en el peaje, insertado en la nota de Rosario3. Verificar la cuenta antes de acreditar"
-   },
-   "carruselBajada": "Mirá cómo fue el operativo",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "Más de 15 disparos en el peaje",
-     "texto": "Los gendarmes pararon una **Amarok** y una **Saveiro**. Una tercera camioneta apareció en Parada Robles. Un camionero filmó la escena."
-    },
-    {
-     "etiqueta": "En duda",
-     "titular": "Lo que falta confirmar",
-     "texto": "Se habla de entre **700 y 800 kilos**. También hay versiones distintas sobre los heridos. No se difundieron los nombres de los **cinco detenidos**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-23-controles-transito-navidad",
    "cat": "ahora",
    "volanta": "NAVIDAD",
@@ -2486,6 +2441,14 @@
      "credito": "Foto: netkids / Pixabay",
      "licencia": "libre",
      "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2024/10/contenedores-basura-1-1024x683.jpg",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
     }
    ],
    "carruselBajada": "Mirá qué día sacar la basura",
