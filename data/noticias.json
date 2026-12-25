@@ -1,7 +1,454 @@
 {
- "actualizado": "2026-12-25T17:18:57-03:00",
- "tanda": "2026-12-25-1718",
+ "actualizado": "2026-12-25T18:18:59-03:00",
+ "tanda": "2026-12-25-1818",
  "items": [
+  {
+   "id": "2026-12-25-vojvoda-renovo-fortaleza-2027",
+   "cat": "deporte",
+   "volanta": "EX NEWELL’S",
+   "titulo": "Vojvoda se queda en Fortaleza: firmó hasta fines de 2027",
+   "resumen": "El DT con pasado en Newell’s renovó junto a su cuerpo técnico. Lo anunció el club en plena Navidad, tras volver a la Serie A de Brasil.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/juan-pablo-vojvoda-seguira-al-mando-fortaleza-el-club-lo-anuncio-como-un-regalo-papa-noel-n10299561.html",
+   "fecha": "2026-12-25T17:45:00-03:00",
+   "tanda": "2026-12-25-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gustaría verlo algún día como DT de Newell’s?",
+    "datoLocal": "Vojvoda pasó por Newell’s, igual que Gastón Liendo, uno de sus ayudantes, que también renovó.",
+    "ideaNota": "Buscar a excompañeros y formadores de Vojvoda en Newell’s para contar cómo era en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ole.com.ar/images/2026/11/15/RTPtEvJr6_720x0__1.jpg",
+     "fuente": "Olé",
+     "credito": "Prensa Fortaleza",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ole.com.ar/images/2026/11/15/4gbl5hcZi_720x0__1.jpg",
+     "fuente": "Olé",
+     "credito": "Prensa Fortaleza",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://p2.trrsf.com/image/fget/cf/774/0/images.terra.com/2026/12/25/899379258-img0572-2048x1365.jpg",
+     "fuente": "Terra",
+     "credito": "Leonardo Moreira / Fortaleza",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/653ed8246f9572f48218c8d77122abab/adjuntos/203/imagenes/100/027/0100027717/1200x675/smart/vojvodajpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-vojvoda-renovo-fortaleza-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: kleberbotasso / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá todo lo que ganó en Brasil",
+   "carrusel": [
+    {
+     "etiqueta": "El regreso",
+     "titular": "Volvió sin sueldo y logró el ascenso",
+     "texto": "Después de su salida de Racing regresó a Fortaleza **sin contrato ni salario**, según La Capital. Lo devolvió a la **Serie A** y ahora firmó hasta **fines de 2027**."
+    },
+    {
+     "etiqueta": "Su historia ahí",
+     "titular": "Cinco títulos y una final",
+     "texto": "Ganó **tres torneos cearenses** y **dos Copas do Nordeste**, y jugó la final de la Sudamericana 2023. El trabajo arranca este **domingo 27**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-martin-pino-eldense-messi",
+   "cat": "deporte",
+   "volanta": "MERCADO",
+   "titulo": "El club español de Messi va por el goleador de Godoy Cruz",
+   "resumen": "Martín Pino, de 28 años, tiene un acuerdo de palabra con el Eldense, de la segunda división de España. Todavía no hay anuncio oficial.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/uno-los-clubes-messi-espana-se-lleva-al-delantero-que-mas-goles-hizo-este-ano-argentina-n10299546.html",
+   "fecha": "2026-12-25T16:10:00-03:00",
+   "tanda": "2026-12-25-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué jugador de Newell’s o Central le recomendarías a Messi?",
+    "datoLocal": "El rosarino también es dueño de Leones FC, el club de Alvear que juega en la Primera C.",
+    "ideaNota": "Visitar Leones FC, en Alvear, y contar cómo trabaja el club de los Messi en la región"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/0356074f8e80a6606d7fcd5ae5e9145a/adjuntos/368/imagenes/100/758/0100758195/1000x0/smart/martin-pino-firmo-un-hat-trick-la-goleada-godoy-cruz-y-se-llevo-el-mejor-recuerdo-la-tarde-la-pelota-del-partido-premio-sus-tres-goles.png",
+     "fuente": "Los Andes",
+     "credito": "Prensa Tomba",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/2467ded9270a06b4962900872996b20e/adjuntos/368/imagenes/100/758/0100758197/1200x675/smart/martin-pino.png",
+     "fuente": "Los Andes",
+     "credito": "Prensa Tomba",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-17.57.52.jpeg?w=920&h=520&crop=1",
+     "fuente": "Río Negro",
+     "credito": "Axel Lloret / Diario UNO",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/63ae5d109e901bd00dd906fffa9b8bd8/adjuntos/203/imagenes/103/612/0103612470/1200x675/smart/image-7.jpg",
+     "fuente": "La Capital",
+     "credito": "Diario Uno (Mendoza)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-martin-pino-eldense-messi-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé al delantero que eligieron",
+   "carrusel": [
+    {
+     "etiqueta": "El goleador",
+     "titular": "La rompió en el ascenso",
+     "texto": "Fue el máximo artillero de la Primera Nacional: **20 o 21 goles en 33 partidos**, según el medio, y **9 asistencias**. Ayudó a Godoy Cruz a volver a Primera."
+    },
+    {
+     "etiqueta": "El pase",
+     "titular": "Contrato hasta 2030",
+     "texto": "Lo adelantó el periodista **César Luis Merlo**: firmaría hasta **junio de 2030**. Sería el **primer argentino** en llegar al Eldense desde que lo compró Messi."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-pauny-tractores-sueldos-atrasados",
+   "cat": "noticias",
+   "volanta": "CAMPO",
+   "titulo": "Armaron dos tractores y con esa venta cobraron parte del sueldo",
+   "resumen": "Son los 417 operarios de Pauny, en Las Varillas, Córdoba. Recibieron $263.500 cada uno y pasaron la Navidad con la planta tomada.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/una-fabrica-de-maquinaria-agricola-vendio-2-tractores-que-fabricaron-sus-trabajadores-para-pagarles-parte-de-los-sueldos-atrasados/",
+   "fecha": "2026-12-25T15:12:00-03:00",
+   "tanda": "2026-12-25-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está el trabajo en las fábricas de tu zona?",
+    "datoLocal": "La crisis del sector toca cerca: la nota también menciona dificultades en Vassalli, la fábrica de cosechadoras de Firmat.",
+    "ideaNota": "Ir a Firmat y hablar con trabajadores de Vassalli sobre cómo cierran el año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/d40d4ba1-99c6-4ca7-a054-a3f61f88eb31.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://canalc.com.ar/wp-content/uploads/2026/11/Tractor-Pauny.jpg",
+     "fuente": "Canal C",
+     "credito": "Canal C",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-pauny-tractores-sueldos-atrasados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Alexas_Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto cobraron y qué deben",
+   "carrusel": [
+    {
+     "etiqueta": "El acuerdo",
+     "titular": "Terminaron las máquinas ellos mismos",
+     "texto": "Las compró la firma **Maqvial** y cada trabajador cobró **$263.500**. Según Infobae, llevan **más de tres meses** sin recibir el sueldo completo."
+    },
+    {
+     "etiqueta": "La crisis",
+     "titular": "Cheques rechazados y futuro abierto",
+     "texto": "La empresa acumula **325 cheques rechazados** por más de **$2.449 millones**. Analiza sumar inversores, ir a un concurso preventivo o vender toda la firma."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-carlos-diaz-psicologo-maradona-chats",
+   "cat": "noticias",
+   "volanta": "MARADONA",
+   "titulo": "El psicólogo de Diego mostró chats y cuestionó su condena",
+   "resumen": "Carlos Díaz recibió 4 años de prisión por la muerte de Maradona. Publicó mensajes de un grupo de WhatsApp y sostuvo que el fallo fue mediático.",
+   "fuente": "Noticias Argentinas",
+   "url": "https://noticiasargentinas.com/sociedad/carlos-diaz-defendio-su-trabajo-como-psicologo-de-maradona-y-cuestiono-el-fallo---fue-mediatico-_a6b2ec6fe54cba3ee11ee9d00",
+   "fecha": "2026-12-25T17:24:00-03:00",
+   "tanda": "2026-12-25-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece que se hizo justicia por Diego?",
+    "datoLocal": "La condena todavía no está firme: Díaz espera que la revisen instancias superiores.",
+    "ideaNota": "Consultar a un penalista rosarino sobre qué puede pasar con las apelaciones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/CFMJJGU4IRCXNB4DCR6LNWC7GY.JPG?auth=8ce7deb67e9e6fcf53be0c2055b6472bef974c97a24a7008f50fd04ae8ddca41&smart=true&width=1000&quality=85",
+     "fuente": "Infobae",
+     "credito": "Agustín Marcarian / Reuters",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/3CXKFYU3XZFNLKMHE4ELZ5QX6A.jpg?auth=2479f384a32e18397d87ffadc64ebdcab1ab363105498b91143c769334799c12&smart=true&width=1000&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/SSAKT2LND5D3RCGWL3XIQPHLBU.JPG?auth=010818c4c76c37aff85e7fcc8f5b5a64d4c803a8cbc4c82a1a605491521c2afd&smart=true&width=1000&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-carlos-diaz-psicologo-maradona-chats-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: qimono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dicen él y los jueces",
+   "carrusel": [
+    {
+     "etiqueta": "Su defensa",
+     "titular": "Qué mostró Carlos Díaz",
+     "texto": "Difundió capturas de un grupo con **la familia y los médicos**. Afirma que solo **compartía ideas** y que no tenía autoridad sobre los enfermeros."
+    },
+    {
+     "etiqueta": "El fallo",
+     "titular": "Por qué lo condenaron",
+     "texto": "El tribunal de San Isidro le dio **4 años** por **homicidio culposo**. Entendió que faltó a su deber de cuidado con una pauta sobre los enfermeros, y que no la corrigió."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-river-cena-navidad-socios-monumental",
+   "cat": "viral",
+   "volanta": "GESTO",
+   "titulo": "River puso la mesa en el Monumental para socios en un mal momento",
+   "resumen": "Hubo recorrida por el museo, cena y brindis de Nochebuena. El Beto Alonso apareció de sorpresa.",
+   "fuente": "MDZ",
+   "url": "https://www.mdzol.com/deportes/2026/12/25/river-abrio-las-puertas-del-monumental-en-navidad-y-sorprendio-a-un-grupo-de-socios-2004682.html",
+   "fecha": "2026-12-25T16:57:00-03:00",
+   "tanda": "2026-12-25-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gustaría que Newell’s y Central hicieran algo así?",
+    "datoLocal": "La iniciativa fue para socios de River que atraviesan una situación difícil, en Buenos Aires.",
+    "ideaNota": "Preguntar en Newell’s y Central qué acciones hacen para socios que pasan solos las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/6Sv9lFz5Z60xL9RbWg39lKExJ9IgiyGTwm6dgHF6u3k/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4MjI4NjMwMDgxLXR2YWU3Ni5qcGc",
+     "fuente": "MDZ",
+     "credito": "Captura de video / MDZ",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/a5ce1a59-9f71-4401-84cb-51f5f226e2c6.jpg?width=1200&height=675",
+     "fuente": "Cadena 3",
+     "credito": "NA / Redes sociales",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/92e82a22ef4d4f8376cfd86ae75ec768/adjuntos/326/imagenes/000/249/0000249418/1200x675/smart/hinchas-river.png",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-river-cena-navidad-socios-monumental-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jplenio / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue la noche en la cancha",
+   "carrusel": [
+    {
+     "etiqueta": "La noche",
+     "titular": "Del museo a la mesa navideña",
+     "texto": "Los invitados entraron por el **museo del club** y vieron, entre otras piezas, **dos Copas Libertadores**. Los recibieron los vices **Ballotta y Taratuty**."
+    },
+    {
+     "etiqueta": "La sorpresa",
+     "titular": "Un ídolo entre los invitados",
+     "texto": "**Norberto “Beto” Alonso** llegó sin aviso y se llevó los aplausos. El club compartió el encuentro en sus **redes**, con la idea de River como familia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-punta-del-este-balacera-rambla",
+   "cat": "noticias",
+   "volanta": "URUGUAY",
+   "titulo": "Balacera a la salida de los boliches en Punta del Este: un muerto",
+   "resumen": "La víctima tenía 24 años. Otros dos jóvenes, de 18 y 20, fueron heridos en la rambla, cerca del puerto. Hay dos detenidos.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/el-mundo/horror-en-punta-del-este-una-balacera-en-la-rambla-dejo-un-muerto-y-dos-heridos-en-pleno-inicio-de-nid25122026/",
+   "fecha": "2026-12-25T11:28:00-03:00",
+   "tanda": "2026-12-25-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Pensás viajar a Uruguay este verano?",
+    "datoLocal": "Fue en la rambla Artigas y la calle 17, zona de salida nocturna, en pleno arranque de la temporada.",
+    "ideaNota": "Hablar con rosarinos que veranean en Punta del Este sobre cómo se vive la seguridad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/144abde23a78d84c01d010a09aecd655/adjuntos/268/imagenes/003/982/0003982477/1200x0/smart/punta-del-este-1.png",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/d55dc3897622540b3f150cd0e0436c79/adjuntos/268/imagenes/003/982/0003982476/1200x675/smart/punta-del-este.png",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-puerto-de-punta-del-5F6UXBSDK5B5HBACYSL4ZMRXF4.JPG?auth=5832f382c1f89dca2ef3d83e9b6e851651cffa4a2db2964988e6cd14c39de205&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Domitila Dellacha",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-punta-del-este-balacera-rambla-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 3345557 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe del ataque",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "Tiros en la madrugada de Navidad",
+     "texto": "El aviso al 911 entró a las **5.18**. El joven de **24 años** tenía dos balazos en la espalda y murió mientras lo operaban."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "Dos detenidos y un motivo sin aclarar",
+     "texto": "La policía frenó un auto a las **6.05** y detuvo a dos jóvenes de **19 y 21 años**. Se revisan cámaras y **no se sabe** por qué dispararon."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-villa-gesell-agresion-copa-amiga",
+   "cat": "noticias",
+   "volanta": "VILLA GESELL",
+   "titulo": "Salieron a festejar Navidad y una terminó detenida por herir a la otra",
+   "resumen": "Una mujer de 32 años está acusada de atacar con una copa a su amiga, de 30, en un bar. La causa es por lesiones graves.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/detuvieron-una-mujer-que-le-corto-la-cara-una-copa-una-amiga-discutir-un-hombre-n258073",
+   "fecha": "2026-12-25T17:41:00-03:00",
+   "tanda": "2026-12-25-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hace falta más control en los bares durante las Fiestas?",
+    "datoLocal": "Pasó en un resto-bar de Paseo 105 y avenida 2, en pleno centro de Villa Gesell.",
+    "ideaNota": "Consultar a bares de Pichincha cómo previenen y manejan las peleas entre clientes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/815da22828bf7c92fc27018e5ddb0e0e/adjuntos/326/imagenes/000/416/0000416859/790x0/smart/policia-mar-del-plata-2.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-villa-gesell-agresion-copa-amiga-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: servcemil / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo sigue la causa",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "Una discusión a las 4.30",
+     "texto": "Las dos amigas discutieron **por un hombre**. La víctima recibió cortes en la cara, necesitó **varios puntos** y fue atendida enseguida."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Pasó a ser por lesiones graves",
+     "texto": "La Policía llegó tras un aviso del **centro de monitoreo**. Un médico policial evaluó las heridas y se **agravó la acusación**. Declararon testigos."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-totoras-buscan-debora-juarez",
    "cat": "noticias",
@@ -276,185 +723,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "La Justicia y el Congreso",
      "texto": "Milei fue **sobreseído en octubre**, sin fallo firme. Dalbón quiere que citen a **Rosemblat** como testigo. El diputado Paulón prevé ampliar su proyecto el **lunes 28**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-varsavsky-sosneado-mendoza-hectareas",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Varsavsky, 328 mil hectáreas en Mendoza y una polémica por el precio",
-   "resumen": "El empresario habló de “un departamento chico en Miami” y estalló la discusión. Después aclaró que se refería a otro campo, de 7.000 hectáreas. El valor de El Sosneado no se informó.",
-   "fuente": "MDZ",
-   "url": "https://www.mdzol.com/economia/2026/12/24/martin-varsavsky-revelo-el-polemico-precio-por-el-que-compro-el-sosneado-en-mendoza-2004437.html",
-   "fecha": "2026-12-25T10:10:00-03:00",
-   "tanda": "2026-12-25-1718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tiene que haber un límite para comprar tierras en el país?",
-    "datoLocal": "La estancia queda en el sur mendocino, con nacientes de los ríos Atuel y Diamante y más de 100 km² de glaciares.",
-    "ideaNota": "Averiguar cuánto cuesta hoy una hectárea en el sur de Santa Fe y comparar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.diariouno.com.ar/p/8756be1dd31c1ce83441015a5b167baa/adjuntos/298/imagenes/009/632/0009632326/1200x675/smart/martin-varsavsky-mendoza.jpg",
-     "fuente": "Diario UNO",
-     "credito": "Diario UNO",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariouno.com.ar/p/a6f7b658a53fb792633cb7c5fd33598f/adjuntos/298/imagenes/009/862/0009862000/1200x0/smart/estancia-el-sosneado-2.jpg",
-     "fuente": "Diario UNO",
-     "credito": "Foto: Sominar / Diario UNO",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-varsavsky-sosneado-mendoza-hectareas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: howiegarca14 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí qué quieren hacer ahí",
-   "carrusel": [
-    {
-     "etiqueta": "La compra",
-     "titular": "Casi tan grande como Tunuyán",
-     "texto": "**El Sosneado** tiene **328.400 hectáreas** en el sur provincial. Varsavsky lo compró con los hermanos **Barbera** y otros socios, mediante la transferencia de dos sociedades."
-    },
-    {
-     "etiqueta": "Los planes",
-     "titular": "Turismo, sol y dudas por el agua",
-     "texto": "Dice que apuesta al **turismo de aventura** y la **energía solar**, y negó planes mineros o de acaparar agua. La sociedad prevé también actividades **mineras** y agropecuarias."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-subsidios-24-empresas-colectivos",
-   "cat": "noticias",
-   "volanta": "TRANSPORTE",
-   "titulo": "Reclaman $6.096 millones a 24 empresas de colectivos por subsidios",
-   "resumen": "Transporte de la Nación pide que devuelvan fondos de 2022 y 2023 que no pudieron justificar. Las empresas pueden presentar recursos.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/cobraron-subsidios-y-no-pudieron-justificarlos-24-empresas-de-colectivos-deberan-devolver-mas-de-6-000-millones/",
-   "fecha": "2026-12-24T19:11:00-03:00",
-   "tanda": "2026-12-25-1718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está el servicio de colectivos en tu barrio?",
-    "datoLocal": "Las notas no mencionan empresas que operen en Rosario. El monto se reclama sin actualizar por inflación.",
-    "ideaNota": "Preguntarle a la Municipalidad cómo se controlan los subsidios al transporte en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/LXTHKRI2VFFSDEAUHSGYKS4HLM.avif",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/3ebf08cbd37761604afde3502cd86465/adjuntos/298/imagenes/009/683/0009683349/1200x675/smart/sube.jpeg",
-     "fuente": "A24",
-     "credito": "Gobierno de Mendoza",
-     "licencia": "oficial",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2025/09/602820_landscape.jpg",
-     "fuente": "iProfesional",
-     "credito": "iProfesional",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué empresas deben más",
-   "carrusel": [
-    {
-     "etiqueta": "Los montos",
-     "titular": "Las que encabezan la lista",
-     "texto": "**Teniente General Roca** debe reintegrar **$1.505 millones** y **DOTA**, **$1.015 millones**. A dos firmas les rechazaron la rendición de 2022 completa."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Diez días para reclamar",
-     "texto": "Tienen **10 días hábiles** para pedir que se revise y otros **15** para un recurso jerárquico. Presentarlos **no frena** la devolución, salvo que Transporte lo decida."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-moreno-pelea-colectivero-pasajero",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "No quiso pagar el boleto y terminó a las piñas con el colectivero",
-   "resumen": "Pasó en un coche de la línea 501, en Moreno. Una pasajera filmó la pelea y el video corrió por las redes.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/actualidad/un-pasajero-se-nego-pagar-el-boleto-y-termino-las-pinas-un-colectivero-moreno-n681305",
-   "fecha": "2026-12-24T19:26:00-03:00",
-   "tanda": "2026-12-25-1718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te tocó ver una pelea arriba del bondi? Contanos",
-    "datoLocal": "Fue en Cuartel V, Moreno, en el conurbano. Según la nota, hasta el jueves a la mañana no había denuncias.",
-    "ideaNota": "Subirse a un colectivo en Rosario y hablar con choferes sobre las agresiones que sufren"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/fa5303b43734e746bb4647fe7a82f1a1/adjuntos/268/imagenes/003/982/0003982437/1200x0/smart/colectivo-pelea.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Captura de video / Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f33a1a4f-942c-46c4-aee2-4568ec40dbc3.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Captura de video / Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/7NNJJNCKGJCPDOWAITWMZ2EAIE.jpg?auth=b3ddabdb067247ac183e7f4b3997bfd103e4d53753949fcd56ae56cd81b30eeb&smart=true&width=1200&height=675&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Captura de video / Canal 26",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-moreno-pelea-colectivero-pasajero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo se frenó la pelea",
-   "carrusel": [
-    {
-     "etiqueta": "La pelea",
-     "titular": "Del reclamo a los golpes",
-     "texto": "Un joven subió sin pagar a un coche de **La Perlita** y el chofer no lo dejó viajar. La discusión pasó a los **empujones y las trompadas** delante de todos."
-    },
-    {
-     "etiqueta": "El final",
-     "titular": "Los pasajeros los separaron",
-     "texto": "Tuvieron que meterse los **demás pasajeros** para cortarla. El joven **se bajó** y el colectivo siguió viaje, tras varios minutos parado."
     }
    ]
   },
@@ -1506,71 +1774,6 @@
    ]
   },
   {
-   "id": "2026-12-25-rio-janeiro-tasa-turistas-2027",
-   "cat": "noticias",
-   "volanta": "VACACIONES",
-   "titulo": "Río les cobrará a los turistas: cuánto es y desde cuándo rige",
-   "resumen": "Los extranjeros pagarán 20 reales por día, unos US$3,50, si se alojan en la ciudad. Empieza en marzo, así que no toca a quienes viajen en enero.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/25/los-argentinos-que-vayan-de-vacaciones-a-rio-de-janeiro-deberan-pagar-un-nuevo-impuesto-al-turismo-cuanto-costara-por-dia/",
-   "fecha": "2026-12-25T11:45:00-03:00",
-   "tanda": "2026-12-25-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Este verano elegís Brasil o te quedás en el país?",
-    "datoLocal": "Si viajás a Río en enero o febrero, no la pagás: rige desde marzo de 2027.",
-    "ideaNota": "Consultar en agencias de Rosario cuánto sale una semana en Río este verano"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/RN5FQ3DQDRD3ZKPHZFP2PY6I4U.jpg?auth=77d6b85d2ea821d680aeccc431dcc56f83edd150193e02bca325df970cae6775&smart=true&width=1200&quality=85&height=630",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/374f5e6bccd753455501cdfbeab163ab/adjuntos/203/imagenes/103/611/0103611065/2026-12-23-rio-janeiro.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/64MC4KR3YVC2DLMFJSFBDS5OQM.JPG?auth=9de32d46556d05930c7fb4a5e0166d819ec4219d59603e0f015859705525c79e&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-rio-janeiro-tasa-turistas-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: heibe / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes pagan y quiénes no",
-   "carrusel": [
-    {
-     "etiqueta": "Quiénes pagan",
-     "titular": "Hoteles, alquileres y cruceros",
-     "texto": "Alcanza a **hoteles, hostales y alquileres temporarios**, también los de plataformas. Suma a los pasajeros de **cruceros** que bajen a pasear. Los brasileños de otras ciudades pagan **10 reales**."
-    },
-    {
-     "etiqueta": "Cuánto suma",
-     "titular": "Se cobra hasta siete días",
-     "texto": "Hay descuentos del **10%** en el quinto día y del **25%** en el sexto y el séptimo. Después de los **siete días** no se paga más."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-ruta-34-cortada-clason-san-genaro",
    "cat": "alerta",
    "volanta": "RUTA 34",
@@ -1860,136 +2063,6 @@
      "etiqueta": "El conductor",
      "titular": "Se habría ido y después volvió",
      "texto": "Manejaba una **Amarok** y tiene **64 años**. Que se retiró y regresó figura en el parte policial, pero **no está confirmado**. La causa es por **lesiones culposas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-formosa-navidad-rio-paraguay-964",
-   "cat": "alerta",
-   "volanta": "INUNDACIONES",
-   "titulo": "Formosa, bajo el agua: el río está 1,34 metros arriba de evacuación",
-   "resumen": "El Paraguay llegó a 9,64 metros en la capital. En Clorinda pasó el récord de 1983 y más de 2.000 familias dejaron su casa.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/25/formosa-vive-una-navidad-bajo-el-agua-el-rio-llego-a-960-metros-y-mas-de-2-mil-familias-continuan-lejos-de-sus-hogares/",
-   "fecha": "2026-12-25T04:31:00-03:00",
-   "tanda": "2026-12-25-1421",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué donarías para las familias inundadas?",
-    "datoLocal": "El Paraguay desemboca en el Paraná, que en Rosario está en 5,01 metros, un centímetro sobre el nivel de alerta.",
-    "ideaNota": "Consultar a un hidrólogo cuánto tarda en sentirse en Rosario la crecida del Paraguay"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/6817ab6d336c11fc320c818c5299cb4e/adjuntos/296/imagenes/009/868/0009868272/1200x675/smart/formosa.jpeg",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/14743b595c3cca10157d4bc218a07467/adjuntos/296/imagenes/009/868/0009868279/1200x675/smart/paaguay.jpg",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariopopular.com.ar/p/715f23b6645e364f996e79458785b797/adjuntos/143/imagenes/008/271/0008271073/1140x0/smart/image.png",
-     "fuente": "Diario Popular",
-     "credito": "Diario Popular",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-formosa-navidad-rio-paraguay-964-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 12019 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la crecida",
-   "carrusel": [
-    {
-     "etiqueta": "La crecida",
-     "titular": "Clorinda superó la marca de 1983",
-     "texto": "El agua llegó ahí a **9,24 metros**; el récord era **9,22**. El municipio contó **1.278 familias evacuadas**, sin sumar a las que se fueron por su cuenta."
-    },
-    {
-     "etiqueta": "La defensa",
-     "titular": "Miles de bolsas y más lluvia",
-     "texto": "Los vecinos llenaron más de **15.000 bolsas de arena** y hay **diez escuelas** usadas como refugio. Se esperan tormentas entre el **sábado y el martes**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-mateo-del-blanco-boca",
-   "cat": "deporte",
-   "volanta": "BOCA",
-   "titulo": "Brilló en Unión, juega en Francia y Boca lo quiere de vuelta",
-   "resumen": "Mateo Del Blanco, lateral de 23 años, aceptaría volver al país. Falta el acuerdo con el Estrasburgo, que escucharía un préstamo.",
-   "fuente": "MDZ",
-   "url": "https://www.mdzol.com/deportes/2026/12/25/boca-avanza-fuerte-por-un-refuerzo-de-una-liga-top-de-europa-ya-tiene-el-si-del-jugador-2004635.html",
-   "fecha": "2026-12-25T13:16:00-03:00",
-   "tanda": "2026-12-25-1421",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo querías en Central o en Newell’s?",
-    "datoLocal": "Llegaría para pelear el puesto con Lautaro Blanco, surgido en Rosario Central.",
-    "ideaNota": "Preguntarles a hinchas de Central y Newell’s qué lateral izquierdo traerían"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/HWlm6gWJnG4FUE2ZkUrNm7V4cXu6fJ6F-5pGq6iqCGY/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk2ODM0MjEwNTg5LTI2dHFmOS5qcGVn",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://mendozatoday.com.ar/files/image/400/400013/6b1c2d04bee0f_992_558!.jpg?s=f5e9400a472b75aeead8a6e14f2ce0eb&d=1797008914",
-     "fuente": "Mendoza Today",
-     "credito": "Mendoza Today",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/wg5BNUFqPp3OCtjWFgzRoZGL4m6WdOQUM9wHUFXNphs/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTM4LzAwMDE5MzgzOTAuSlBH",
-     "fuente": "MDZ",
-     "credito": "FotoBaires / MDZ",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-mateo-del-blanco-boca-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los detalles del pase",
-   "carrusel": [
-    {
-     "etiqueta": "El jugador",
-     "titular": "Se fue de Unión hace seis meses",
-     "texto": "El Estrasburgo pagó **2.850.000 euros** por todo su pase y lo tiene atado hasta **diciembre de 2028**. En Francia viene sumando **pocos minutos**."
-    },
-    {
-     "etiqueta": "La negociación",
-     "titular": "Boca prefiere que venga a préstamo",
-     "texto": "No quiere gastar mucho en un suplente, aunque la **compra** no está descartada. El dato del **sí del jugador** lo dio el periodista **Emiliano Raddi**. Todavía no hay firma."
     }
    ]
   },
@@ -2453,63 +2526,6 @@
      "etiqueta": "Las familias",
      "titular": "132 chicos lejos de su casa",
      "texto": "En Alto Verde hay **284 personas** y en Colastiné Sur, **45**. De ese total, **132 son menores**. Un tercer centro, en Colastiné Norte, ya tiene 31 módulos terminados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-alerta-navidad-todo-el-dia",
-   "cat": "alerta",
-   "volanta": "CLIMA",
-   "titulo": "Navidad con alerta amarilla: tormentas y ráfagas de hasta 90 km/h",
-   "resumen": "El Servicio Meteorológico mantiene el aviso para Rosario durante la mañana, la tarde y la noche de este viernes 25. El sábado bajaría la temperatura.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/navidad-con-tormentas-emiten-alerta-para-la-manana-la-tarde-y-la-noche-del-viernes-25-20261224-0069.html",
-   "fecha": "2026-12-24T19:54:00-03:00",
-   "tanda": "2026-12-25-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
-    "datoLocal": "El aviso abarca Rosario, San Lorenzo, Iriondo y Constitución. Se esperan entre 40 y 70 milímetros de lluvia.",
-    "ideaNota": "Recorrer los puntos de la ciudad que suelen anegarse y mostrar cómo están los desagües"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798152850156/sites/rosario3/img/2026/12/24/clima_tiempo_temporal_tormenta_arboles_caidos_calle_inundada-2433.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "Archivo / Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ea090d4c95e097e0685ca9d75c5db91f/adjuntos/203/imagenes/103/612/0103612818/2026-12-24-clima-by_vbenedetto-78816533.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-24-alerta-navidad-todo-el-dia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: adege / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo sigue el fin de semana",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se espera",
-     "titular": "Mucha agua en poco rato",
-     "texto": "Los acumulados irían de **40 a 70 milímetros**, con valores más altos en algunos puntos. También puede haber **granizo** y mucha actividad eléctrica. La máxima sería de **30 grados**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El sábado afloja",
-     "texto": "Podría llover en las primeras horas del **sábado 26**. Después, el viento del sudoeste despejaría el cielo, con una máxima de **26 grados**. El domingo se esperan **28**."
     }
    ]
   }
