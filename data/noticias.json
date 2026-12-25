@@ -1,7 +1,786 @@
 {
- "actualizado": "2026-12-25T15:19:05-03:00",
- "tanda": "2026-12-25-1519",
+ "actualizado": "2026-12-25T16:20:18-03:00",
+ "tanda": "2026-12-25-1620",
  "items": [
+  {
+   "id": "2026-12-25-yegua-pozo-vicente-medina",
+   "cat": "viral",
+   "volanta": "ROSARIO",
+   "titulo": "Una yegua cayó a un pozo en Nochebuena y la sacaron sana y salva",
+   "resumen": "Estaba a cuatro metros de profundidad en Vicente Medina al 6900. El rescate llevó unas dos horas, con la Brigada Ecológica y Rescate Animal.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/rescate-nochebuena-sacaron-una-yegua-un-pozo-4-metros-profundidad-n10299520.html",
+   "fecha": "2026-12-25T12:20:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste pozos abiertos en tu barrio? Contanos dónde",
+    "datoLocal": "Pasó en Vicente Medina al 6900, en la zona sudoeste de Rosario.",
+    "ideaNota": "Visitar a la yegua y hablar con el dueño y los rescatistas de la Brigada Ecológica"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/71e4d0b4e44604be5dc3a55b6cefe01e/adjuntos/203/imagenes/103/613/0103613200/1200x675/smart/yegua-pozo.png",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c761451b4f95dae426eb1284488743b2/adjuntos/203/imagenes/103/613/0103613201/642x0/smart/yegua-rescatada.png",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798214164176/sites/rosario3/img/2026/12/25/whatsapp_image_2026-12-25_at_10-29-39_am_-1-.jpeg_1976770126.jpeg",
+     "fuente": "Rosario3",
+     "credito": "Policía de Santa Fe / Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-yegua-pozo-vicente-medina-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: lilianecaliste / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue el rescate",
+   "carrusel": [
+    {
+     "etiqueta": "El rescate",
+     "titular": "El 911 sonó a las 21.45",
+     "texto": "Alertaron que había un animal atrapado en un pozo de **4 metros**. La Brigada Ecológica trabajó unas **dos horas** con maniobras no invasivas hasta sacarla."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El dueño tiene 15 días",
+     "texto": "La yegua quedó con un **acta de resguardo judicial**. Al propietario le dieron **15 días** para poner en regla la documentación sanitaria del animal."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-empalme-villa-constitucion-quemado-heca",
+   "cat": "noticias",
+   "volanta": "REGIÓN",
+   "titulo": "Pelea familiar y fuego en Empalme: un hombre está grave en el Heca",
+   "resumen": "Tiene quemaduras en el 60% del cuerpo y pronóstico reservado. Por el ataque detuvieron a un familiar de 20 años.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/empalme-villa-constitucion-un-hombre-pelea-su-vida-el-heca-y-detuvieron-un-joven-20-anos-n10299537.html",
+   "fecha": "2026-12-25T15:11:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué se puede hacer cuando una pelea familiar escala? Te leemos",
+    "datoLocal": "La víctima fue trasladada desde Empalme Villa Constitución al Heca, en Rosario.",
+    "ideaNota": "Consultar en el Heca cuántos pacientes quemados reciben de la región"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ee9ea45aeb0894ca3fd06bc25264f0f7/adjuntos/203/imagenes/103/613/0103613343/1200x675/smart/quemado-empalme-v-consittucion.png",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/09/heca.jpg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica (Heca)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-empalme-villa-constitucion-quemado-heca-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: FFBretzfeld / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué se sabe del caso",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Todo empezó antes de la cena",
+     "texto": "Fue cerca de las **19.50** del 24, en Empalme Villa Constitución. La víctima sufrió quemaduras en el **60% del cuerpo** y está en estado **crítico**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Lo detuvieron junto a las vías",
+     "texto": "El sospechoso, de **20 años**, cayó cerca de las **20.30**. La carátula provisoria es **lesiones graves y daño por incendio**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-podoroska-qualy-australia-2027",
+   "cat": "deporte",
+   "volanta": "TENIS",
+   "titulo": "Podoroska va por Australia: tres partidos la separan del cuadro",
+   "resumen": "La rosarina, 174ª del mundo, juega la clasificación del 11 al 14 de enero. Viene de un año de vuelta tras 14 meses sin competir.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/tenis-nadia-podoroska-el-deseo-disfrutar-y-clasificarse-al-abierto-australia-n10299536.html",
+   "fecha": "2026-12-25T15:34:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le ves chances a Nadia de meterse en Australia?",
+    "datoLocal": "Es rosarina, tiene 29 años y en 2026 ganó dos torneos ITF después de sus lesiones.",
+    "ideaNota": "Ir al club donde se formó Podoroska y hablar con las chicas que hoy entrenan ahí"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9f52489ea90687b2870aec2a8a58b7bd/adjuntos/203/imagenes/103/613/0103613404/image-94.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c5ca603a237a57f13ff3524ac8099181/adjuntos/203/imagenes/103/368/0103368236/642x0/smart/nadia-podoroska-competira-sexta-vez-el-tercer-grand-slam-tenis-del-ano.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/VLBSTMMA6RBBVKF6HI33G766HM.jpg?auth=d537158e445ca33ab99300453ba067d174517d83d46f1bc77a0922484a4af268&smart=true&width=1000&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/EWHX4ILP2ZCPDO3L7QBWCIRJ4Y.jfif?auth=982b4bdc365b32717352158546b373f59ecbce20d0afce105317494e3b9998d8&smart=true&width=1000&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-podoroska-qualy-australia-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: hansmarkutt / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cuándo juega la rosarina",
+   "carrusel": [
+    {
+     "etiqueta": "El desafío",
+     "titular": "Tiene que ganar tres veces seguidas",
+     "texto": "La clasificación va del **11 al 14 de enero**. El torneo principal se juega del **17 al 31**. También buscan un lugar **Sierra, Riera y Ortenzi**."
+    },
+    {
+     "etiqueta": "La vuelta",
+     "titular": "De las lesiones a dos títulos",
+     "texto": "Estuvo **14 meses** afuera por la cadera, el hombro y el antebrazo. En 2026 ganó en **Madrid y San Gregorio** y fue finalista en **San Pablo**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-ventas-navidad-came",
+   "cat": "noticias",
+   "volanta": "CONSUMO",
+   "titulo": "Navidad con promos y cuotas, pero las ventas quedaron casi iguales",
+   "resumen": "Los comercios pyme vendieron apenas 0,1% más que en 2025, según CAME. El gasto promedio por compra fue de $65.173.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/con-consumidores-cautelosos-que-usaron-mucho-la-tarjeta-las-ventas-de-navidad-subieron-solo-01-cual-fue-el-ticket-promedio/",
+   "fecha": "2026-12-25T13:23:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto gastaste en regalos esta Navidad?",
+    "datoLocal": "El dato es nacional. En Rosario, las jugueterías habían hablado de un leve repunte.",
+    "ideaNota": "Recorrer la peatonal Córdoba y preguntarles a los comerciantes cómo cerraron la Navidad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/4dba7a284fa6-images-6.jpg",
+     "fuente": "Perfil",
+     "credito": "Cedoc / Perfil",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/XNCCJYH3NNEJHMCSGJRHPL6JLA.jpeg?auth=6bccf001fb05c9e5542fca65995e9d0bdc8b7c21e3561ebaff575c6d76954cdb&smart=true&width=1000&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ITGLNHAL6NCLZO4BWW243T2S5Y.png?auth=454dd7fc3985948d086e2cf963742852ea2d59b1ee38b97607d0300147020a5a&smart=true&width=1000&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-ventas-navidad-came-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: matthiasboeckel / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se vendió más y qué menos",
+   "carrusel": [
+    {
+     "etiqueta": "Por rubro",
+     "titular": "Más perfumes, menos tecnología",
+     "texto": "Perfumería creció **8,6%** y calzado, **4%**. Audio, video y celulares cayeron **6,1%**; librerías, **4,9%**, y jugueterías, **1,2%**."
+    },
+    {
+     "etiqueta": "El balance",
+     "titular": "La mitad vendió lo que esperaba",
+     "texto": "El **87%** de los locales salió con promociones o cuotas. Al **28,8%** le fue mejor de lo previsto y el **21,5%** quedó por debajo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-encuesta-san-andres-rumbo-pais",
+   "cat": "noticias",
+   "volanta": "ENCUESTA",
+   "titulo": "Dos de cada tres argentinos no están conformes con el rumbo del país",
+   "resumen": "Lo midió la Universidad de San Andrés: 66% de insatisfechos contra 31% de satisfechos. Al 74% la plata le alcanza justo o no le alcanza.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/politica/insatisfaccion-record-66-los-argentinos-ve-un-rumbo-negativo-el-pais-n681351",
+   "fecha": "2026-12-25T15:54:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Llegás a fin de mes? Contanos cómo cerrás el año",
+    "datoLocal": "Es un sondeo nacional, sin datos propios de Rosario. La falta de trabajo es la mayor preocupación, con 39%.",
+    "ideaNota": "Repetir en la peatonal tres preguntas de la encuesta y comparar las respuestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/450828a20df5859370b4efa85976e041/adjuntos/268/imagenes/003/958/0003958034/1200x675/smart/milei-la-bolsa-comercio-buenos-aires.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/05ce58508ee9-0.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-encuesta-san-andres-rumbo-pais-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Chronomarchie / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la encuesta",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Milei: 35% aprueba, 61% desaprueba",
+     "texto": "El **60%** cree que el país empeoró en un año y el **18%**, que mejoró. Preocupan la falta de trabajo (**39%**) y los bajos salarios (38%)."
+    },
+    {
+     "etiqueta": "Cómo se hizo",
+     "titular": "1.010 casos, por internet",
+     "texto": "Las respuestas se tomaron del **3 al 10 de diciembre** a mayores de 18 años. El margen es de unos **3,15 puntos** hacia arriba o hacia abajo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-navidad-licha-enzo-macallister-rulli",
+   "cat": "deporte",
+   "volanta": "SELECCIÓN",
+   "titulo": "Licha se vistió de Papá Noel en una Nochebuena de campeones",
+   "resumen": "Lisandro Martínez, Enzo Fernández, Mac Allister y Rulli la pasaron juntos en Inglaterra. Además festejaron los 28 años de Alexis.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/deportes/cuatro-campeones-del-mundo-pasaron-la-navidad-juntos-una-sorpresa-y-quien-se-disfrazo-papa-noel-n258062",
+   "fecha": "2026-12-25T14:41:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién se disfrazó de Papá Noel en tu casa? Mandanos la foto",
+    "datoLocal": "Los cuatro juegan en la Premier League, que no frena por las Fiestas.",
+    "ideaNota": "Armar una galería con los Papá Noel caseros de los rosarinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/3uBW29aMkaCK7SrxCYSx-gc2j6DLjJAzw4WajfXLV7I/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4MjIxMjc5MTI3LTk5ZGxiZy5qcGVn",
+     "fuente": "MDZ",
+     "credito": "Instagram @lisandromartinez",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/25/e_1798220413_20803.webp",
+     "fuente": "Elonce",
+     "credito": "Instagram @lopezbenitezmuri",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ELIPV76GIFCQPIEBHCQ4LOIK2E.jpg?auth=90cf587fcb79f8c31177a336b5445ef536562dfc552779d012774deaf7a0d57e&smart=true&width=1000&quality=85",
+     "fuente": "Infobae",
+     "credito": "Instagram de Alexis Mac Allister",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-navidad-licha-enzo-macallister-rulli-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: vivienviv0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/p/DhX4MZfJAEw/",
+    "plataforma": "Instagram",
+    "autor": "@lopezbenitezmuri",
+    "credito": "Imágenes: @lopezbenitezmuri en Instagram",
+    "nota": "Post original de la pareja de Lisandro, insertado en la nota de Elonce. No pudimos abrirlo: revisá si trae video o solo fotos"
+   },
+   "carruselBajada": "Mirá quiénes estuvieron en la mesa",
+   "carrusel": [
+    {
+     "etiqueta": "La sorpresa",
+     "titular": "El traje rojo era para Aurora",
+     "texto": "Lisandro Martínez se disfrazó para sorprender a **su hija**. Su pareja, **Muri López Benítez**, compartió las imágenes en **Instagram**."
+    },
+    {
+     "etiqueta": "La reunión",
+     "titular": "La casa la puso Enzo",
+     "texto": "Según MDZ, fue en **Manchester**, con parejas e hijos. **Mac Allister** cumple años el 24 y sopló las velitas esa misma noche: **28**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-wanda-nara-anillo-migueles",
+   "cat": "noticias-am",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "Wanda mostró un anillo y un “Sí”: ¿se casa con Migueles?",
+   "resumen": "Las fotos de Navidad que subió a Instagram dispararon las versiones de boda. Por ahora no hay confirmación expresa ni fecha.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/ratingcero/wanda-nara-anuncio-que-se-casa-martin-migueles-el-impresionante-anillo-que-mostro-n258067",
+   "fecha": "2026-12-25T14:52:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Para vos hay casamiento o es solo un regalo?",
+    "datoLocal": "El posteo es del 25 y ya está entre lo más buscado en Google en Argentina.",
+    "ideaNota": "Preguntar en la peatonal quién se casaría de nuevo y por qué"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/8f18ffa7249ea996eae8adfa083a75c3/adjuntos/268/imagenes/003/982/0003982479/1200x675/smart/wanda-nara-14.png",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Instagram @wanda_nara",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/6689717ffc05a36f8320a41c1a6ab788/adjuntos/296/imagenes/009/868/0009868722/1200x675/smart/image.png",
+     "fuente": "A24",
+     "credito": "Instagram @wanda_nara",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/065bed763f9459e3a87d30765ee3df90/adjuntos/326/imagenes/000/418/0000418741/790x0/smart/wanda-anillo-2.jpg",
+     "fuente": "C5N",
+     "credito": "Instagram @wanda_nara",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-wanda-nara-anillo-migueles-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá la pista que dejó en las fotos",
+   "carrusel": [
+    {
+     "etiqueta": "La pista",
+     "titular": "Un “Sí” con un corazón rojo",
+     "texto": "Wanda posó con la mano sobre la cara de Migueles y el **anillo** en primer plano. Sumó un **“Sí”** y habló del **mejor regalo** de la Navidad."
+    },
+    {
+     "etiqueta": "Qué se sabe",
+     "titular": "La boda no está confirmada",
+     "texto": "Algunos medios ya hablan de compromiso, pero **ella no lo dijo de forma expresa**. En **marzo**, Migueles le había propuesto casamiento en redes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-santo-tome-intento-femicidio-quemaduras",
+   "cat": "noticias",
+   "volanta": "SANTO TOMÉ",
+   "titulo": "Investigan un intento de femicidio en Navidad: dos internados",
+   "resumen": "Una mujer sufrió quemaduras en el rostro y el pecho. El hombre señalado como agresor está crítico y quedó aprehendido.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/investigan-un-intento-femicidio-santo-tome-el-sospechoso-tiene-el-70-del-cuerpo-quemado-y-esta-grave-n681343",
+   "fecha": "2026-12-25T13:27:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Sabés a quién llamar ante la violencia de género? La línea 144 es gratis",
+    "datoLocal": "Pasó en barrio Las Vegas, en Santo Tomé. Ante violencia de género se puede llamar gratis al 144.",
+    "ideaNota": "Mostrar cómo funciona la atención por violencia de género en Rosario durante las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/07d971cfe3886c2eb748bde7e6d6ac10/adjuntos/268/imagenes/003/943/0003943713/1200x675/smart/hospital-cullen-107-1.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/10/02/PqZKFZ_8B_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2025/05/19/FtzuWYmpI_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-santo-tome-intento-femicidio-quemaduras-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlexDE / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué investiga la fiscalía",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Los dos están en el hospital Cullen",
+     "texto": "Ella tiene quemado el **15%** del cuerpo. Él, cerca del **70%**, y está en terapia intensiva. Fue de madrugada, en **barrio Las Vegas**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Falta saber cómo empezó el fuego",
+     "texto": "El fiscal **Andrés Marchi** ordenó la aprehensión y peritajes en el lugar. La madre de la mujer volverá a declarar. Línea **144**, gratis."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-tigre-mercedes-alcoholemia-atrincherado",
+   "cat": "viral",
+   "volanta": "CONTROLES",
+   "titulo": "Dio más de 3 de alcohol y se encerró media hora en su Mercedes",
+   "resumen": "Lo frenaron en la Panamericana, ramal Tigre, en un control de Navidad. El resultado pasó el máximo que puede medir el aparato.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/alcoholemia-positiva-tigre-supero-el-tope-del-aparato-y-se-atrinchero-media-hora-su-mercedes-benz-n258065",
+   "fecha": "2026-12-25T14:39:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué sanción le pondrías a alguien que maneja así?",
+    "datoLocal": "En Rosario, la medición más alta de esta Navidad fue de 2,39, en Pellegrini y Entre Ríos.",
+    "ideaNota": "Acompañar un control de alcoholemia en Rosario en la noche de Año Nuevo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/741e2dd72f206e8979127d9ce85be185/adjuntos/326/imagenes/000/418/0000418700/alcoholemia-tigre.jpg",
+     "fuente": "C5N",
+     "credito": "ANSV / C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.dib.com.ar/p/a89dce71cef1c24df48a85370b6d8eec/adjuntos/377/imagenes/100/062/0100062705/1000x0/smart/control.jpg",
+     "fuente": "DIB",
+     "credito": "DIB",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn1.eldia.com/122026/1798224785933.jpeg",
+     "fuente": "El Día",
+     "credito": "El Día",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-tigre-mercedes-alcoholemia-atrincherado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: piotrpiotrwojcicki / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo terminó la escena",
+   "carrusel": [
+    {
+     "etiqueta": "El control",
+     "titular": "No quería bajar del auto",
+     "texto": "El conductor pasó los **3 gramos por litro** y se quedó encerrado **más de media hora**. Al final los agentes lo sacaron y **retuvieron el auto**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El caso ya está en la Justicia",
+     "texto": "La provincia de Buenos Aires tiene **Alcohol Cero**, con hasta **18 meses** de suspensión. Los controles de verano arrancan el **1° de enero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-recoleta-kangoo-plaza-juegos",
+   "cat": "noticias",
+   "volanta": "NAVIDAD",
+   "titulo": "Chocó con 2 gramos de alcohol y metió la Kangoo en una plaza",
+   "resumen": "Pasó a las 10.30 en Recoleta. La camioneta quedó contra la reja de los juegos infantiles y el conductor terminó detenido.",
+   "fuente": "Canal 26",
+   "url": "https://www.canal26.com/policiales/2026/12/25/recoleta-manejaba-borracho-choco-contra-una-camioneta-que-se-incrusto-en-una-plaza-con-ninos-y-termino-detenido/",
+   "fecha": "2026-12-25T15:35:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Harían falta más controles a la mañana, después de las fiestas?",
+    "datoLocal": "El límite porteño es de 0,5 gramos por litro: el conductor lo cuadruplicó.",
+    "ideaNota": "Mostrar qué plazas de Rosario tienen los juegos pegados a la calle y sin protección"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://assets.mdzol.com/social/2004660-9753ee2753.jpg",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/b451433fe3d68fefa3f2890baec8ea18/adjuntos/150/imagenes/043/855/0043855843/610x0/1271x688:1291x708/choque-plaza-recoleta.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/WVTJNUUU3BEVNNOBGTVPP6NE6I.jpg?auth=d22ede325f4586da1dd308e6c0ecd6e2461c4527c7c955e2f38b0e9e5509a8a7&smart=true&width=1200&height=675&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Captura / Canal 26",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/2SNFOQQ6DRCLXDKZCSNTW2QK54.jpg?auth=31069f79d8f1166c43e0a0ddce5536cbb6b3e46e016c4511769879abc664e748&smart=true&width=1200&height=675&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Google Maps / Canal 26",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-recoleta-kangoo-plaza-juegos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá dónde frenó la camioneta",
+   "carrusel": [
+    {
+     "etiqueta": "El choque",
+     "titular": "La reja frenó a la Kangoo",
+     "texto": "Chocó con un Jeep en **Larrea y Peña**, subió a la vereda y entró a la plaza **República del Paraguay**. Quedó contra la **reja de los juegos**."
+    },
+    {
+     "etiqueta": "El resultado",
+     "titular": "Golpes leves y un detenido",
+     "texto": "No hizo falta llevar a nadie al hospital. El test dio **2 gramos por litro** y el conductor dijo que **le fallaron los frenos**, según TN."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-hantavirus-neuquen-terapia",
+   "cat": "noticias",
+   "volanta": "SALUD",
+   "titulo": "Sospecha de hantavirus en Neuquén: un joven, en estado crítico",
+   "resumen": "Los primeros análisis dieron reactivos y falta la confirmación por PCR. Hay tres contactos aislados y 15 trabajadores de salud en seguimiento.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/alerta-hantavirus-un-hombre-fue-internado-terapia-intensiva-neuquen-y-permanece-estado-critico-n258072",
+   "fecha": "2026-12-25T16:05:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vas a la Patagonia este verano? ¿Qué cuidados tomás?",
+    "datoLocal": "Si viajás a la cordillera, ventilá media hora las cabañas cerradas antes de entrar.",
+    "ideaNota": "Consultar a un infectólogo rosarino qué cuidados tener al viajar a la Patagonia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/ce77ce5da19a64054ff73902dea82264/adjuntos/326/imagenes/000/382/0000382552/1200x675/smart/hantavirus.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/2878e591e0790adc3d3ac88eb130dfb9/adjuntos/326/imagenes/000/379/0000379288/790x0/smart/hantavirus.png",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-hantavirus-neuquen-terapia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: fotoblend / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo prevenirlo si viajás",
+   "carrusel": [
+    {
+     "etiqueta": "El caso",
+     "titular": "Lo trasladaron en avión sanitario",
+     "texto": "Empezó con fiebre y falta de aire el **19 de diciembre**. Lo llevaron de **San Martín de los Andes** a la capital, asistido con **ECMO**."
+    },
+    {
+     "etiqueta": "Prevención",
+     "titular": "Ventilar, tapar y no barrer",
+     "texto": "Abrí los ambientes cerrados **30 minutos** antes de entrar, cubrite **nariz y boca** y limpiá con **lavandina diluida**, sin barrer."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-la-plata-parricidio-nochebuena",
+   "cat": "noticias",
+   "volanta": "LA PLATA",
+   "titulo": "Discusión fatal en Nochebuena: detuvieron a un joven por parricidio",
+   "resumen": "La víctima tenía 64 años y el acusado, su hijo, 25. Pasó en una casa del barrio San Carlos, en La Plata.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/25/parricidio-en-la-plata-discutio-con-su-padre-en-nochebuena-lo-mato-a-punaladas-y-quedo-detenido/",
+   "fecha": "2026-12-25T12:27:00-03:00",
+   "tanda": "2026-12-25-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hay suficiente ayuda para las familias en crisis? Te leemos",
+    "datoLocal": "En Rosario, la línea municipal gratuita 107 escucha y acompaña todo el año.",
+    "ideaNota": "Contar cómo trabaja la línea 107 de Rosario durante las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/5CI6K2TMHVAARO44WOXJ2ZVZJE.png?auth=e3707b6c8097834e5ac60d60ab7c79e8c4a0222966a149505f0dbd6788faab58&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.laplata1.com/adjuntos/1200/2026/12/110730_3ac10cf8b2c447a4ae687eb32acb2fd3.png.jpg",
+     "fuente": "La Plata 1",
+     "credito": "La Plata 1",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/c38899f67184f6900cca0742f7c57af1/adjuntos/150/imagenes/043/855/0043855591/1200x675/948x556:968x576/policia-cientifica.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-la-plata-parricidio-nochebuena-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: GlauchauCity / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué dice la investigación",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Vecinos escucharon una discusión",
+     "texto": "La Policía llegó por un llamado al **911** y encontró al hombre muerto en el patio de una casa de **calle 49**. El hijo fue **detenido en el lugar**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Homicidio agravado por el vínculo",
+     "texto": "Investiga la **UFI 16**, del fiscal **Álvaro Garganta**. Peritos deberán evaluar la **salud mental** del acusado. El motivo no está claro."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-messi-antonela-navidad-rosario",
    "cat": "viral",
@@ -1385,185 +2164,6 @@
    ]
   },
   {
-   "id": "2026-12-25-grinch-detenido-rio-negro",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Detuvieron al Grinch en plena meseta: el video que se hizo viral",
-   "resumen": "Es una parodia: un policía atrapa al personaje, que se llevaba los regalos de Papá Noel. Circuló antes de Nochebuena desde un paraje de Río Negro.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/video-asi-detuvieron-al-grinch-plena-meseta-rio-negro-n258051",
-   "fecha": "2026-12-25T11:41:00-03:00",
-   "tanda": "2026-12-25-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién fue el Grinch de tu familia esta Navidad? Etiquetalo",
-    "datoLocal": "Es un video humorístico, no un procedimiento real. No se informó quién lo filmó.",
-    "ideaNota": "Salir a la peatonal y preguntar quién es el Grinch de cada casa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/3b97761820a5d8965688463ae73b5838/adjuntos/326/imagenes/000/418/0000418598/1200x675/smart/grinch-detenido-rio-negro.png",
-     "fuente": "C5N",
-     "credito": "C5N (captura modificada con IA, según el medio)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lmcipolletti.com/p/1cbc585ad96dd2d469c43164a3709ff1/adjuntos/198/imagenes/008/470/0008470680/1200x675/smart/el-grinch-detenido-linea-sur.jpg",
-     "fuente": "LM Cipolletti",
-     "credito": "LM Cipolletti",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-grinch-detenido-rio-negro-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mdeluca88 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí cómo atraparon al Grinch",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Un operativo muy navideño",
-     "texto": "Papá Noel y el Grinch aparecen en un camino de tierra, hasta que un **policía** reduce al ladrón de regalos. La escena transcurre en **Prahuaniyeu**, un paraje de la **Meseta de Somuncurá**."
-    },
-    {
-     "etiqueta": "El dato",
-     "titular": "A 67 km de Los Menucos",
-     "texto": "El lugar queda al sur de ese pueblo, por la **Ruta 8** de Río Negro. En **Río Grande**, Tierra del Fuego, también hicieron circular un arresto parecido."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-evra-fernet-boca-riquelme",
-   "cat": "deporte",
-   "volanta": "EVRA",
-   "titulo": "Evra extraña la Argentina, culpa al fernet y se ofrece para Boca",
-   "resumen": "El francés grabó un video con la camiseta xeneize tras venir a la despedida de Tevez. En broma, le pidió a Riquelme jugar seis meses.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/deportes/patrice-evra-extrana-argentina-el-problema-el-fernet-y-el-pedido-riquelme-jugar-boca-n258053",
-   "fecha": "2026-12-25T12:37:00-03:00",
-   "tanda": "2026-12-25-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué figura retirada te gustaría ver en Newell’s o Central?",
-    "datoLocal": "El dato para el lector: es un posteo en tono de humor, no una negociación.",
-    "ideaNota": "Preguntar en la calle a qué ídolo extranjero traerían a Rosario por seis meses"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/69fed85f6e8917c3506bf0345bb9d147/adjuntos/326/imagenes/000/418/0000418642/1200x675/smart/evra-boca-2.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.radiogol.com.ar/wp-content/uploads/2026/12/d696a8a0-21f4-11f0-9d38-b324bdc69b32.jpg",
-     "fuente": "Radio Gol",
-     "credito": "Radio Gol",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Patrice_Evra_%2852472689279%29_%28cropped%29.jpg/1280px-Patrice_Evra_%2852472689279%29_%28cropped%29.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Web Summit / CC BY 2.0",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    }
-   ],
-   "carruselBajada": "Enterate qué le pidió a Riquelme",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Camiseta de Boca, mate y nostalgia",
-     "texto": "Ya de vuelta en **Dubái**, contó que extraña el país y le agradeció la invitación a **Carlos Tevez**. Entre risas, dijo que el **fernet** le cayó mal al estómago."
-    },
-    {
-     "etiqueta": "El pedido",
-     "titular": "Seis meses en la Bombonera",
-     "texto": "Le habló directo a **Riquelme** para que lo llame y lo sume por **un semestre**. También agradeció a los argentinos porque acá se sintió **como en su casa**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-detenidos-paquete-mercado-libre",
-   "cat": "noticias",
-   "volanta": "MERCADO LIBRE",
-   "titulo": "Cayeron tres personas por la caja sospechosa enviada a Mercado Libre",
-   "resumen": "El paquete había llegado en febrero a un depósito de La Matanza. A uno lo acusan de intimidación pública y estafa; habría un cuarto sospechoso prófugo.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/actualidad/cayo-un-acusado-el-paquete-explosivo-que-llego-un-deposito-mercado-libre-n681318",
-   "fecha": "2026-12-25T08:14:00-03:00",
-   "tanda": "2026-12-25-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te llegó alguna vez un paquete que no pediste?",
-    "datoLocal": "Los investigadores creen que se usaban documentos ajenos para validar cuentas falsas: sirve revisar que nadie haya abierto una a tu nombre.",
-    "ideaNota": "Consultar a un especialista cómo saber si usaron tu DNI para abrir una billetera virtual"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/74d95aa235a63bf414c222d56e3f2104/adjuntos/268/imagenes/003/982/0003982445/1200x675/smart/cayo-acusado-mercado-libre.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/7f12882377fbc2cb3f42b1938ac69f2f/adjuntos/268/imagenes/003/982/0003982446/1200x0/smart/cayo-acusado-mercado-libre-1.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.quepasaweb.com.ar/wp-content/uploads/2026/12/EXPLOSIVO-LA-MATANZA.jpg.webp",
-     "fuente": "Que Pasa Web",
-     "credito": "Que Pasa Web",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-detenidos-paquete-mercado-libre-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tianya1223 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué encontraron al allanar",
-   "carrusel": [
-    {
-     "etiqueta": "El paquete",
-     "titular": "Un celular, cables y una batería",
-     "texto": "Una empleada vio la caja el **20 de febrero** en **Villa Celina** y llamó al 911. Explosivos la neutralizó y **no hubo heridos**. Según Que Pasa Web, no tenía **carga explosiva**."
-    },
-    {
-     "etiqueta": "Los allanamientos",
-     "titular": "23 DNI y 12 mil dólares",
-     "texto": "También había **ocho celulares** y **14 millones de pesos**, según Que Pasa Web. Sospechan que se usaban documentos ajenos para validar **cuentas falsas** de Mercado Pago."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-auto-incrustado-casa-zona-sur",
    "cat": "viral",
    "volanta": "ZONA SUR",
@@ -1816,478 +2416,6 @@
    ]
   },
   {
-   "id": "2026-12-25-choque-autopista-rosario-cordoba-carcarana",
-   "cat": "noticias",
-   "volanta": "AUTOPISTA",
-   "titulo": "Choque en la autopista a Córdoba: una nena de 7 años, en el Vilela",
-   "resumen": "Una Chevrolet Tracker y un camión chocaron cerca de Carcarañá en la tarde del 24. Hubo cuatro heridos y la mamá de la nena quedó internada en el Heca, estable.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/siniestro-en-autopista-rosario-cordoba-nena-de-7-anos-fue-derivada-al-vilela-y-la-mama-al-heca_624774",
-   "fecha": "2026-12-24T19:32:00-03:00",
-   "tanda": "2026-12-25-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué cambiarías de la autopista Rosario-Córdoba?",
-    "datoLocal": "Fue en el kilómetro 335, en jurisdicción de Carcarañá. Las dos pacientes derivadas están en hospitales de Rosario.",
-    "ideaNota": "Consultar al Vilela y al Heca cómo evolucionan y hablar con los bomberos de Carcarañá"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/48addd8e-dc99-44be-ae68-4eb648b69e42.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/1566e6f5-df99-4cb4-a9cb-55c0d39263ee.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-choque-autopista-rosario-cordoba-carcarana-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jonbonsilver / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo fue el choque",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Una camioneta y un camión",
-     "texto": "Fue un choque por alcance, cerca de las **18:10** del jueves, en el **kilómetro 335**. Hubo **cuatro heridos**, dos de ellos menores. El camionero no tuvo lesiones."
-    },
-    {
-     "etiqueta": "Los traslados",
-     "titular": "Madre e hija, a Rosario",
-     "texto": "La nena fue llevada al **Vilela** y su mamá al **Heca**, donde está **estable**. La mano quedó cortada durante el operativo y todavía se investigan las causas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-nadalich-barra-independiente-detenido",
-   "cat": "deporte",
-   "volanta": "INDEPENDIENTE",
-   "titulo": "Cayó el jefe de la barra de Independiente por un robo en Liniers",
-   "resumen": "Mario Nadalich fue detenido horas antes de Nochebuena junto con otras cinco personas. Los acusan de un asalto en el que usaron ropa de enfermeros.",
-   "fuente": "El Liberal",
-   "url": "https://www.elliberal.com.ar/nota/102225/2026/12/se-disfrazaron-de-enfermeros-para-robar-y-detuvieron-al-jefe-de-la-barra-de-independiente",
-   "fecha": "2026-12-25T11:47:00-03:00",
-   "tanda": "2026-12-25-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hay que hacer para sacar a las barras de la cancha?",
-    "datoLocal": "La causa no tiene que ver con el fútbol: es por robo y privación ilegítima de la libertad. Los seis están acusados, sin condena.",
-    "ideaNota": "Preguntar a hinchas de Newell’s y Central qué piensan del peso de las barras en los clubes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/12/25/trim/720/410/mario-nadalich-2380540.png",
-     "fuente": "442 / Perfil",
-     "credito": "Redes sociales / 442",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-nadalich-barra-independiente-detenido-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué lo acusan",
-   "carrusel": [
-    {
-     "etiqueta": "La causa",
-     "titular": "Barbijos y ropa de enfermeros",
-     "texto": "El asalto fue el **8 de octubre** en una casa de **Liniers**. Según la investigación, cuatro entraron, ataron y golpearon a las víctimas, y otros **dos** los apoyaban desde afuera."
-    },
-    {
-     "etiqueta": "La interna",
-     "titular": "Líder de la tribuna desde 2018",
-     "texto": "La detención llega en plena **pelea por el control** de la barra, tras el cambio de dirigencia. Entre los **seis detenidos** también hay un **familiar** de Nadalich."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-rosario-centro-vacio-navidad",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "El día después: así amaneció el centro de Rosario en Navidad",
-   "resumen": "Persianas bajas, casi nadie en las peatonales y muy pocos autos. La postal contrasta con el ritmo de compras de los días previos.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://cadena3.com/noticia/sociedad/rosario-amanecio-con-calles-tranquilas-y-poco-movimiento-en-navidad_624857",
-   "fecha": "2026-12-25T10:15:00-03:00",
-   "tanda": "2026-12-25-1120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está tu barrio esta Navidad? Mandanos una foto",
-    "datoLocal": "Los colectivos circulan con frecuencia de feriado y sigue la alerta amarilla por tormentas durante todo el viernes.",
-    "ideaNota": "Salir con la cámara por las peatonales y la costanera y hablar con quienes trabajan en Navidad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/4aa17533-f7ec-461f-a0ae-b89c5508800b.jpg?width=1200&height=723",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/492ac8ab34e674f51f6ff4e482f72454/adjuntos/203/imagenes/102/109/0102109041/1200x675/smart/image-2024-12-31t155731816jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital (31/12/2024)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-rosario-centro-vacio-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlarconAudiovisual / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá cómo está la ciudad hoy",
-   "carrusel": [
-    {
-     "etiqueta": "La postal",
-     "titular": "Las peatonales, casi desiertas",
-     "texto": "Hasta el **miércoles** se llenaban de gente comprando regalos. Este **viernes 25** los locales del microcentro no abrieron y en algunas zonas casi no pasaban autos."
-    },
-    {
-     "etiqueta": "Para salir",
-     "titular": "Colectivos con horario de feriado",
-     "texto": "El transporte urbano funciona con **frecuencias de feriado**. Si vas a moverte, mirá el cielo: rige una **alerta amarilla** por tormentas todo el día en Rosario y la región."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-alerta-naranja-entre-rios",
-   "cat": "alerta",
-   "volanta": "CLIMA",
-   "titulo": "Alerta naranja en Entre Ríos: qué nivel le toca a Rosario",
-   "resumen": "El aviso más fuerte abarca el este entrerriano, con hasta 120 milímetros. El centro y el sur de Santa Fe siguen en amarillo.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/clima/navidad-bajo-alerta-naranja-y-amarilla-por-tormentas-en-ocho-provincias-las-zonas-afectadas_624824",
-   "fecha": "2026-12-25T08:21:00-03:00",
-   "tanda": "2026-12-25-1120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés planes de viajar a Entre Ríos este fin de semana?",
-    "datoLocal": "Rosario está en la zona amarilla: se esperan de 40 a 70 milímetros y ráfagas de hasta 90 km/h.",
-    "ideaNota": "Consultar a Protección Civil cómo se prepara la ciudad y hablar con quienes cruzan el puente a Victoria"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://entremediosweb.com/wp-content/uploads/2026/12/alerta-naranja-tormentas-parana-entre-rios-navidad-1024x640.jpg",
-     "fuente": "Entremediosweb",
-     "credito": "Entremediosweb",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/a036169c-76ed-4978-90db-07f06c432f57.jpg?width=1200&height=900",
-     "fuente": "Cadena 3",
-     "credito": "Daniel Cáceres / Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-alerta-naranja-entre-rios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Felix-Mittermeier / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué se espera en cada zona",
-   "carrusel": [
-    {
-     "etiqueta": "Nivel naranja",
-     "titular": "El este entrerriano, lo más complicado",
-     "texto": "Cerca del **río Uruguay** podrían caer entre **70 y 120 milímetros**, con ráfagas de más de **100 km/h**. Es el pronóstico del Servicio Meteorológico difundido a las 6:23."
-    },
-    {
-     "etiqueta": "Nivel amarillo",
-     "titular": "Santa Fe, entre las provincias con aviso",
-     "texto": "En el **centro y el sur** santafesino se prevén de **40 a 70 milímetros** y viento de hasta **90 km/h**. En total hay **ocho provincias** con algún nivel de alerta."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-lali-rosemblat-primera-navidad",
-   "cat": "noticias-am",
-   "volanta": "FAMOSOS",
-   "titulo": "Lali y Rosemblat, a las risas en su primera Navidad de casados",
-   "resumen": "La cantante compartió fotos de la cena de Nochebuena con un saludo para sus seguidores, un día después del cruce de Pedro con Milei.",
-   "fuente": "Canal 26",
-   "url": "https://www.canal26.com/espectaculos/2026/12/25/lali-esposito-y-pedro-rosemblat-celebraron-su-primera-navidad-como-matrimonio-y-dejaron-un-mensaje-especial-los-queremos-mucho/",
-   "fecha": "2026-12-25T10:52:00-03:00",
-   "tanda": "2026-12-25-1120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Subiste foto de Nochebuena o la pasaste sin celular?",
-    "datoLocal": "La nota no tiene un dato rosarino. Las fotos están en la cuenta de Instagram de Lali.",
-    "ideaNota": "Armar un álbum con las fotos de Nochebuena que manden los seguidores de Vive TV"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/FAU35AR75NHQTKUTVUM3ZIJZZ4.jpeg?auth=71a2a3e99eac62b5c2b8119dfdd5d1717e6565eb53c8dc8027f91a7899f906e4&smart=true&width=1200&height=1479&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Instagram de Lali Espósito / Canal 26",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/VHTNZIJYXREWDFO7N2GEMJB66I.jpeg?auth=e3fe38dc2a0cf67244dd20f2c569d620c3b085eb79e0d20c1e0ecc725c3ff6f8&smart=true&width=1200&height=1480&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Instagram de Lali Espósito / Canal 26",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-lali-rosemblat-primera-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jplenio / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue la noche de la pareja",
-   "carrusel": [
-    {
-     "etiqueta": "El saludo",
-     "titular": "Unas fotos movidas y un mensaje",
-     "texto": "Pasada la medianoche, Lali escribió **“Los queremos mucho”**. Entre los comentarios apareció el de **Marcela Amado**, la mamá de Pedro, que les dejó su cariño."
-    },
-    {
-     "etiqueta": "La pareja",
-     "titular": "Se casaron hace menos de dos meses",
-     "texto": "La boda fue el **31 de octubre** en una casona de **San Telmo**. Ofició la ceremonia el humorista **Martín Rechimuzzi**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-atn-inundaciones-provincias",
-   "cat": "noticias",
-   "volanta": "INUNDACIONES",
-   "titulo": "Casi $20.000 millones por el agua: Santa Fe no está en esta tanda",
-   "resumen": "Nación mandó fondos a Córdoba, Formosa, Misiones, Chaco y Corrientes. Santa Fe ya había cobrado $4.000 millones el 9 de diciembre.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
-   "fecha": "2026-12-25T09:55:00-03:00",
-   "tanda": "2026-12-25-1019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En qué obra contra el agua pondrías esa plata?",
-    "datoLocal": "Santa Fe quedó afuera del último reparto, pero acumula $12.000 millones en ATN durante 2026.",
-    "ideaNota": "Preguntarle a la Provincia en qué se usaron los $4.000 millones que llegaron el 9 de diciembre"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/HCU73RRL5VB4NH6CGPRJID46CM.JPG?auth=2b2eed9e29014fc4266e61cb2d967a950f7f1e23a8ff4f7269fdcf02733b4c1a&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Mauricio Garin / Reuters",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/de6fdd19-8576-453b-aed8-32f885c9cf0d.jpg?width=1200&height=900",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-atn-inundaciones-provincias-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: elluisx / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto recibió cada provincia",
-   "carrusel": [
-    {
-     "etiqueta": "El reparto",
-     "titular": "Córdoba, la que más recibió",
-     "texto": "Le tocaron **$5.000 millones**. Formosa, Misiones y Chaco recibieron **$4.000 millones** cada una, y Corrientes, **$2.500 millones**."
-    },
-    {
-     "etiqueta": "Santa Fe",
-     "titular": "Lo que ya había llegado",
-     "texto": "La provincia cobró **$4.000 millones** el 9 de diciembre y suma **$12.000 millones** en el año. En total, Nación repartió **$32.500 millones** este mes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-tren-sarmiento-paro-muerte-trabajador",
-   "cat": "ahora",
-   "volanta": "BUENOS AIRES",
-   "titulo": "Navidad sin tren Sarmiento: paro por la muerte de un trabajador",
-   "resumen": "El ramal Once-Moreno amaneció parado por una medida gremial. La vuelta se esperaba cerca de las 10, sin horario oficial confirmado.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/25/no-funciona-el-ferrocarril-sarmiento-por-una-medida-gremial/",
-   "fecha": "2026-12-25T09:12:00-03:00",
-   "tanda": "2026-12-25-1019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te quedaste alguna vez sin transporte en plena fiesta?",
-    "datoLocal": "Si sos rosarino y estás pasando las fiestas en Buenos Aires, chequeá el servicio antes de ir a Once.",
-    "ideaNota": "Hablar con ferroviarios de Rosario sobre las condiciones de seguridad en los talleres"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/JXD7VRFLBFH6PHA4AA3GLLEE7E.jpg?auth=07ea96a45674ce0d4c2a707e5429cb0e738179eb46a1db7ada19a7a6928951d6&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/PFZRPP3OXJHPRDGP3FPD3WPKCY.jpg?auth=7cad1b308702dfc946712b6b42e1a5e70a0c217c210ab2243a45c4c6c35e05c0&smart=true&width=1200&height=678&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Canal 26",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/LSBZR7AYBRCWHDALA3IM2UYSA4.jpg?auth=4d584ee84a5dc3cd16ec07bbd5f574a6561f44c7aa454ab15c2476301ee1d687&smart=true&width=1200&height=900&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Reddit / Canal 26",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/4455f768-fa1e-4e02-8cde-1ce1d86c1abb.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-tren-sarmiento-paro-muerte-trabajador-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: wal_172619 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué frenó el servicio",
-   "carrusel": [
-    {
-     "etiqueta": "El motivo",
-     "titular": "Una muerte en los talleres",
-     "texto": "Según fuentes gremiales, un trabajador murió en los **talleres de la línea**. Por eso sus compañeros frenaron el ramal **Once-Moreno**."
-    },
-    {
-     "etiqueta": "El servicio",
-     "titular": "Sin hora oficial de regreso",
-     "texto": "Los trenes iban a circular con **horario de feriado**. Los gremios calculaban la vuelta **cerca de las 10**, pero la empresa no lo había confirmado."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-achuras-control-alcoholemia",
-   "cat": "viral",
-   "volanta": "INSÓLITO",
-   "titulo": "Le dio positivo la alcoholemia y les tiró achuras a los agentes",
-   "resumen": "Fue en un control de Palermo, en la madrugada de Navidad. El conductor discutió con los inspectores y les arrojó sobras de asado.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/insolito-dio-positivo-en-un-control-de-alcoholemia-y-les-arrojo-achuras-a-los-agentes_624839",
-   "fecha": "2026-12-25T09:03:00-03:00",
-   "tanda": "2026-12-25-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál es la excusa más insólita que escuchaste en un control?",
-    "datoLocal": "Rosario también tuvo operativos en Nochebuena: la Municipalidad había anunciado más de 100 agentes en la calle.",
-    "ideaNota": "Pedirle a la Municipalidad los números de alcoholemia de Nochebuena y las excusas que más escuchan los inspectores"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/6e173264-bf33-48f2-ad1b-05f19c1908bd.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/858978d8-ce02-450c-95e7-64c3ba6b993e.jpg?width=1200&height=2133",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://holasalta.com/wp-content/uploads/2026/12/227aea7a7bceb64aef59a27413f77ce26abafba384796c2d_og.jpg",
-     "fuente": "HolaSalta",
-     "credito": "HolaSalta",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-achuras-control-alcoholemia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: miguelrd68 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo terminó el operativo",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Una morcilla contra el control",
-     "texto": "El episodio ocurrió en **Juan B. Justo y Santa Fe**, en Palermo. En ese mismo puesto quedaron retenidos **tres vehículos** durante la madrugada."
-    },
-    {
-     "etiqueta": "El operativo",
-     "titular": "Veinte puestos fijos en el AMBA",
-     "texto": "Hubo **20 controles fijos**, además de móviles. En la Ciudad el límite es de **0,5 g/l** y en la provincia de Buenos Aires rige **alcohol cero**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-unr-gratis-florida-alem",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -2413,63 +2541,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "El sábado afloja",
      "texto": "Podría llover en las primeras horas del **sábado 26**. Después, el viento del sudoeste despejaría el cielo, con una máxima de **26 grados**. El domingo se esperan **28**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-balacera-manantiales-siete-detenidos",
-   "cat": "noticias",
-   "volanta": "VÍA HONDA",
-   "titulo": "Balacera en la previa de Nochebuena: dos heridos y siete detenidos",
-   "resumen": "Un hombre de 54 años recibió un tiro en la pierna y una mujer de 42 sufrió esquirlas en la cara. Fue el jueves a la siesta, en Manantiales al 3700.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/policiales/balacera-en-via-honda-siete-sospechosos-aprehendidos-tras-un-ataque-que-dejo-dos-heridos-20261224-0067.html",
-   "fecha": "2026-12-24T19:12:00-03:00",
-   "tanda": "2026-12-25-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hace falta para que tu barrio sea más seguro?",
-    "datoLocal": "Pasó cerca de las 13:45 en el sudoeste de Rosario, entre Biedma y pasaje 1801, junto a las vías del Belgrano.",
-    "ideaNota": "Hablar con vecinos e instituciones de Vía Honda sobre cómo pasaron las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798150354188/sites/rosario3/img/2026/03/01/policia_patrullero_1.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "Archivo / Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/Z7ILCD4BYJHJXAUGTDJVZCELNU.png?auth=b041cce3504a74d54f0bb7881302064242a5118ecf42d88d5aeb78a9c05b185e&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Google Maps / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-24-balacera-manantiales-siete-detenidos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GlauchauCity / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué encontró la Policía",
-   "carrusel": [
-    {
-     "etiqueta": "Los heridos",
-     "titular": "Fractura de fémur por un disparo",
-     "texto": "Al hombre, **Manuel O.**, lo asistió el **SIES**. La mujer, **Cintia R.**, fue atendida en el hospital **Carrasco** por las esquirlas que recibió en el rostro."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Un auto secuestrado y ningún arma",
-     "texto": "Los siete aprehendidos son **varones** y quedaron a disposición de Flagrancia. Se llevaron un **Peugeot 208** con una marca que sería de bala. **No** se informó el hallazgo de armas."
     }
    ]
   }
