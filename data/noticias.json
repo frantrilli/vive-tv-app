@@ -1,7 +1,470 @@
 {
- "actualizado": "2026-12-25T14:21:23-03:00",
- "tanda": "2026-12-25-1421",
+ "actualizado": "2026-12-25T15:19:05-03:00",
+ "tanda": "2026-12-25-1519",
  "items": [
+  {
+   "id": "2026-12-25-messi-antonela-navidad-rosario",
+   "cat": "viral",
+   "volanta": "ROSARIO",
+   "titulo": "Messi pasó la Navidad en Rosario: las fotos que subió Antonela",
+   "resumen": "Antonela Roccuzzo mostró en Instagram el festejo con Leo y sus tres hijos. La mesa tenía cascanueces con el nombre de cada uno.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/25/las-fotos-del-festejo-navideno-de-lionel-messi-antonella-roccuzzo-y-sus-tres-hijos-el-detalle-en-la-decoracion/",
+   "fecha": "2026-12-25T14:35:00-03:00",
+   "tanda": "2026-12-25-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te cruzaste alguna vez con Messi en Rosario? Contanos dónde",
+    "datoLocal": "Messi se queda en la ciudad hasta el 3 de enero, cuando vuelve a Miami.",
+    "ideaNota": "Preguntar en la peatonal qué harían si se encuentran a Messi estos días en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/lionel-messi-hizo-una-pausa-para-celebrar-la-navidad-en-familia-en-rosario-EM3RZTZ3UFHFRKX3CSYTXY7K3Q.jpeg?auth=3b3a2bf8925706b28f757430b159a8e9d784f0523f4c222dcbf65d79adbe9f46&width=1023",
+     "fuente": "ElDoce",
+     "credito": "Instagram @antonelaroccuzzo",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/LYMPVMASSVC3BMD43UMS2PWP2Y.png?auth=c2bd26a54d5b86756b1c604442494dc7fb975bd4252ce40daa3a443b60d55eea&smart=true&width=1000&quality=85",
+     "fuente": "Infobae",
+     "credito": "Instagram @antonelaroccuzzo",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/STS6MAZJGZFM7EARR5XRM5T6BI.png?auth=cdcbf1593537a1d448fd36fb5d7e0387daa5f633fcac9676047d5ec0de9c993c&smart=true&width=1000&quality=85",
+     "fuente": "Infobae",
+     "credito": "Instagram @antonelaroccuzzo",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/el-look-de-anto-para-las-fiestas-UXZWK4RLNZHJBPYWS67IAOBOVU.jpeg?auth=a6e0c7a428a6f17f7309fc82e55587f32eb7b591c392a40738ed2371cf875637&width=767",
+     "fuente": "ElDoce",
+     "credito": "Instagram @antonelaroccuzzo",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-messi-antonela-navidad-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ChiemSeherin / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá hasta cuándo se queda en Rosario",
+   "carrusel": [
+    {
+     "etiqueta": "El festejo",
+     "titular": "Rojo, dorado y un detalle con nombres",
+     "texto": "Fueron **siete fotos** con un “Feliz Navidad”. En la mesa, cada integrante tenía un **cascanueces con su nombre**. Thiago, Mateo y Ciro posaron **junto al árbol**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Se queda hasta el 3 de enero",
+     "texto": "Messi pasa las Fiestas en **Rosario** y vuelve a Miami el **3 de enero**. El **19 de enero** jugará un amistoso contra River en el Monumental, con Inter Miami."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-bala-perdida-baigorria-14-anos",
+   "cat": "noticias",
+   "volanta": "BAIGORRIA",
+   "titulo": "Una bala perdida hirió en la cabeza a un chico de 14 años",
+   "resumen": "Fue cerca de la medianoche de Navidad, en Granadero Baigorria. Lo atendieron en el Hospital Eva Perón y ya tiene el alta.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/policiales/un-adolescente-fue-herido-en-la-cabeza-por-una-bala-perdida-en-baigorria-20261225-0012.html",
+   "fecha": "2026-12-25T13:09:00-03:00",
+   "tanda": "2026-12-25-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Escuchaste tiros en tu barrio durante los festejos?",
+    "datoLocal": "Fue en Granadero Baigorria. En Rosario hubo además un baleado en Matienzo y pasaje 1821.",
+    "ideaNota": "Hablar con médicos del Eva Perón sobre los heridos por tiros al aire en las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798212212559/sites/rosario3/img/2026/01/18/policrinico_eva_perxn_5_1.jpg_1825222445.jpg",
+     "fuente": "Rosario3",
+     "credito": "Archivo / Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/09/eva-peron.jpeg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/09/heca.jpg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica (Heca)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-bala-perdida-baigorria-14-anos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: StockSnap / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo está el chico",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Salió al patio y sintió un ardor",
+     "texto": "Según Versión Rosario, el chico volvió del **patio de su casa** con un ardor en la cabeza y su mamá lo llevó al **Eva Perón**. **Se presume** que fue una bala perdida."
+    },
+    {
+     "etiqueta": "La misma noche",
+     "titular": "Otro baleado, en zona oeste",
+     "texto": "A las **5**, un hombre de **28 años** llegó al Heca con un tiro en la **pierna izquierda**. Contó que discutió con varios hombres en Matienzo y pasaje 1821."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-excusas-alcoholemia-navidad-ansv",
+   "cat": "viral",
+   "volanta": "CONTROLES",
+   "titulo": "“Cobrame el acarreo”: las excusas en los controles de Navidad",
+   "resumen": "Hasta el mediodía hubo 118 alcoholemias positivas en más de 10 mil controles en el país. Algunos conductores salieron con respuestas insólitas.",
+   "fuente": "El Sol",
+   "url": "https://www.elsol.com.ar/el-pais/las-insolitas-excusas-de-los-conductores-alcoholizados-durante-los-controles-de-navidad/",
+   "fecha": "2026-12-25T14:10:00-03:00",
+   "tanda": "2026-12-25-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál es la excusa más insólita que escuchaste en un control?",
+    "datoLocal": "Son datos de todo el país, de la Agencia Nacional de Seguridad Vial: hubo 118 licencias retenidas.",
+    "ideaNota": "Pedirles a los inspectores de Rosario las excusas que más escuchan en los controles"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/8bf4459d965997afea6ad38eb28eeaa9/adjuntos/239/imagenes/041/230/0041230350/1200x675/smart/01-01-2024_se_realizan_controles_de_alcoholemiajpg.jpg",
+     "fuente": "Ámbito",
+     "credito": "Télam",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/da45ad07-6c5f-45ab-9db7-e612bca03f3b.jpg?width=1200&height=772",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamstca81j9eaoa8t3123afl.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Secretaría de Control / Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-excusas-alcoholemia-navidad-ansv-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué contestaron los conductores",
+   "carrusel": [
+    {
+     "etiqueta": "Las respuestas",
+     "titular": "Del enojo al “¿no brindaste?”",
+     "texto": "En Buenos Aires, uno pidió que le cobraran **el acarreo**. Otro les reprochó a los agentes no haber brindado. Un tercero dijo que tomó la última copa a las **22:30**."
+    },
+    {
+     "etiqueta": "Los números",
+     "titular": "Dos casos pasaron los 3 g/l",
+     "texto": "Los más altos fueron en la **Panamericana**, por encima de lo que mide el equipo. En Santo Tomé, Corrientes, hubo uno de **2,71** y en Gaiman, Chubut, de **2,01**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-ovando-mejor-puntaje-sub20-cies",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Ovando, el Sub 20 con mejor puntaje en un informe de 68 ligas",
+   "resumen": "El defensor de Central sacó 85,7 sobre 100 en el reporte del CIES, que deja afuera a las cinco grandes ligas de Europa. También figura Guch, de Newell’s.",
+   "fuente": "Los Andes",
+   "url": "https://www.losandes.com.ar/deportes/ni-boca-ni-river-quien-es-la-joya-argentina-que-obtuvo-el-mejor-puntaje-los-sub-20-68-ligas-n6019115",
+   "fecha": "2026-12-24T19:10:00-03:00",
+   "tanda": "2026-12-25-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Central tiene que venderlo ahora o aguantarlo un año más?",
+    "datoLocal": "Hay tres juveniles de clubes rosarinos: Ovando y Cantizano, de Central, y Guch, de Newell’s.",
+    "ideaNota": "Ir al barrio y al club donde empezó Ovando a hablar con quienes lo formaron"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2aae46bf5ccfc947c005c26664c05342/adjuntos/203/imagenes/103/609/0103609841/ovando.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://hooligan-soccer.com/wp-content/uploads/2026/12/libertad-v-rosario-central-copa-conmebol-libertadores-1024x683.jpg",
+     "fuente": "Hooligan Soccer",
+     "credito": "Hooligan Soccer",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/20cdad730d364687c5a1b126d0750368/adjuntos/368/imagenes/100/773/0100773336/1000x0/smart/el-defensor-rosario-pidio-el-cambio-los-12-minutos-del-segundo-tiempo-frente-barracas-y-encendio-las-alarmas.png",
+     "fuente": "Los Andes",
+     "credito": "@RosarioCentral",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-ovando-mejor-puntaje-sub20-cies-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué otros rosarinos aparecen",
+   "carrusel": [
+    {
+     "etiqueta": "El puntaje",
+     "titular": "Primero entre todos los evaluados",
+     "texto": "Ovando sumó **85,7**, por encima de Tomás Aranda, de Boca (**85**). El informe mira a nacidos desde **2007** con al menos 900 minutos jugados en el año."
+    },
+    {
+     "etiqueta": "Los otros",
+     "titular": "Guch y Cantizano, en el top 10",
+     "texto": "**Facundo Guch**, de Newell’s, quedó noveno entre los mediocampistas ofensivos, con 76,8. **Giovanni Cantizano**, de Central, octavo entre los extremos de su perfil, con **72**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-funes-mori-baile-bts-navidad",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Funes Mori bailó BTS en Navidad y el video explotó en redes",
+   "resumen": "El defensor, que está por dejar Estudiantes, hizo la coreografía de “Swim” y cerró con un grito para la banda surcoreana.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/25/la-particular-coreografia-del-ex-river-ramiro-funes-mori-al-ritmo-de-bts-el-video-que-es-furor-en-redes-sociales/",
+   "fecha": "2026-12-25T14:20:00-03:00",
+   "tanda": "2026-12-25-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién fue el bailarín de tu Navidad? Etiquetalo",
+    "datoLocal": "No tiene un dato rosarino: es el ex River que queda libre el 31 de diciembre.",
+    "ideaNota": "Juntar a fans rosarinas de BTS para que le pongan puntaje al baile"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/ed5b1ed2-ca24-4cf8-bbff-1097672d95e7.jpg?width=1200&height=841",
+     "fuente": "Cadena 3",
+     "credito": "Instagram / Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/QY4OGRR4YZDC7DGAHKS5HLFX6Y.jpg?auth=7745685adda3fb293ff4d8d047410560d525449b2d8d7faaa8fdf1fc2d58c85e&smart=true&width=1200&quality=85&height=630",
+     "fuente": "Infobae",
+     "credito": "Instagram / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/f165627480ae4d2013432dd83a98b2b4/adjuntos/150/imagenes/043/855/0043855659/funes-mori-bts.jpg",
+     "fuente": "Minutouno",
+     "credito": "Instagram / Minutouno",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-funes-mori-baile-bts-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Ostrovsky / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué pasa con su futuro",
+   "carrusel": [
+    {
+     "etiqueta": "El video",
+     "titular": "Coreografía completa y un grito final",
+     "texto": "Funes Mori, de **35 años**, siguió los pasos de **“Swim”** y remató con un “Aguante BTS”. El clip se hizo **viral** este viernes."
+    },
+    {
+     "etiqueta": "Su futuro",
+     "titular": "Queda libre el 31 de diciembre",
+     "texto": "**Estudiantes** no le renueva el contrato, que vence el **31**. El defensor, con pasado en **River**, puede elegir club como jugador libre."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-rio-janeiro-tasa-turistas-2027",
+   "cat": "noticias",
+   "volanta": "VACACIONES",
+   "titulo": "Río les cobrará a los turistas: cuánto es y desde cuándo rige",
+   "resumen": "Los extranjeros pagarán 20 reales por día, unos US$3,50, si se alojan en la ciudad. Empieza en marzo, así que no toca a quienes viajen en enero.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/los-argentinos-que-vayan-de-vacaciones-a-rio-de-janeiro-deberan-pagar-un-nuevo-impuesto-al-turismo-cuanto-costara-por-dia/",
+   "fecha": "2026-12-25T11:45:00-03:00",
+   "tanda": "2026-12-25-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Este verano elegís Brasil o te quedás en el país?",
+    "datoLocal": "Si viajás a Río en enero o febrero, no la pagás: rige desde marzo de 2027.",
+    "ideaNota": "Consultar en agencias de Rosario cuánto sale una semana en Río este verano"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/RN5FQ3DQDRD3ZKPHZFP2PY6I4U.jpg?auth=77d6b85d2ea821d680aeccc431dcc56f83edd150193e02bca325df970cae6775&smart=true&width=1200&quality=85&height=630",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/374f5e6bccd753455501cdfbeab163ab/adjuntos/203/imagenes/103/611/0103611065/2026-12-23-rio-janeiro.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/64MC4KR3YVC2DLMFJSFBDS5OQM.JPG?auth=9de32d46556d05930c7fb4a5e0166d819ec4219d59603e0f015859705525c79e&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-rio-janeiro-tasa-turistas-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: heibe / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes pagan y quiénes no",
+   "carrusel": [
+    {
+     "etiqueta": "Quiénes pagan",
+     "titular": "Hoteles, alquileres y cruceros",
+     "texto": "Alcanza a **hoteles, hostales y alquileres temporarios**, también los de plataformas. Suma a los pasajeros de **cruceros** que bajen a pasear. Los brasileños de otras ciudades pagan **10 reales**."
+    },
+    {
+     "etiqueta": "Cuánto suma",
+     "titular": "Se cobra hasta siete días",
+     "texto": "Hay descuentos del **10%** en el quinto día y del **25%** en el sexto y el séptimo. Después de los **siete días** no se paga más."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-thelma-fardin-defiende-rosemblat",
+   "cat": "noticias-am",
+   "volanta": "REDES",
+   "titulo": "Thelma Fardín salió a bancar a Rosemblat por la nota con Milei",
+   "resumen": "La actriz respondió en Instagram a los cuestionamientos al conductor y valoró que un medio no tradicional entrara a la Casa Rosada.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/thelma-fardin-salio-en-defensa-de-pedro-rosemblat-tras-la-entrevista-a-milei/",
+   "fecha": "2026-12-25T14:51:00-03:00",
+   "tanda": "2026-12-25-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué te pareció la entrevista de Rosemblat a Milei?",
+    "datoLocal": "La charla fue el miércoles en la Casa Rosada y sigue dando que hablar dos días después.",
+    "ideaNota": "Preguntar en la calle si vieron la entrevista completa o solo los recortes de redes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/Thelma-Fardin_InfobaeTV_3.jpg",
+     "fuente": "Radiofónica",
+     "credito": "Infobae TV",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/javier-milei-pedro-rosemblat-entrevista-casa-rosada-recuento-digamos.jpeg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/24/trim/1140/641/lali-esposito-y-pedro-rosemblat-2380254.jpg",
+     "fuente": "Caras",
+     "credito": "Instagram / Caras",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-thelma-fardin-defiende-rosemblat-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dijo la actriz",
+   "carrusel": [
+    {
+     "etiqueta": "Qué dijo",
+     "titular": "“Es un delirio”",
+     "texto": "Para Fardín, no se le puede pedir a **un comunicador** que arregle en **una entrevista** lo que otros no se animaron ni a soñar en **cuatro años**."
+    },
+    {
+     "etiqueta": "El otro punto",
+     "titular": "Hablar con quien piensa distinto",
+     "texto": "También le llamó la atención que **sorprenda** ver dialogar a dos personas con ideas opuestas. Lo publicó en sus **historias de Instagram**, sin nombrar a quienes lo criticaron."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-ruta-34-cortada-clason-san-genaro",
    "cat": "alerta",
@@ -922,71 +1385,6 @@
    ]
   },
   {
-   "id": "2026-12-25-central-newells-rivales-2027",
-   "cat": "deporte",
-   "volanta": "CENTRAL Y ÑULS",
-   "titulo": "River, Unión y otros viejos conocidos: los reencuentros de 2027",
-   "resumen": "Sin zonas en el torneo, Central y Newell’s vuelven a cruzarse con equipos que no enfrentan por el campeonato desde 2024.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/consecuencia-del-nuevo-formato-central-y-newells-en-2027-volveran-a-jugar-partidos-oficiales-con-rivales-que-hace-mas-de-dos-anos-que-no-enfrentan/",
-   "fecha": "2026-12-24T18:07:00-03:00",
-   "tanda": "2026-12-25-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué partido de 2027 ya tenés marcado en el calendario?",
-    "datoLocal": "Newell’s visita a River el fin de semana del 22 de agosto. Central va a la cancha de Unión el 15 de agosto.",
-    "ideaNota": "Preguntar a hinchas de los dos clubes qué recuerdan del último cruce con cada rival"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/jugar-partidos-oficiales-con-rivales.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/nobriver.webp",
-     "fuente": "El Ciudadano",
-     "credito": "Maxi Failla / El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/547f67ae2f67af47a69ae4af8c87f9a7/adjuntos/203/imagenes/103/435/0103435052/1200x675/smart/almiron-jorge-299-lv.jpg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincentin / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Pablo D. Flores / CC BY-SA 3.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá contra quiénes y cuándo",
-   "carrusel": [
-    {
-     "etiqueta": "Central",
-     "titular": "Tres rivales que no ve desde 2024",
-     "texto": "Son **Defensa y Justicia**, **Central Córdoba** y **Unión**. Al Ferroviario lo visita el **18 de julio** y al Tatengue, el **15 de agosto**. A Deportivo Madryn nunca lo enfrentó."
-    },
-    {
-     "etiqueta": "Newell’s",
-     "titular": "River, después de dos años",
-     "texto": "El último cruce fue **0 a 0** en el Monumental, en **agosto de 2024**. Se verán en Núñez por la **fecha 7 del Clausura**. También vuelve **Sarmiento**, en la fecha 2."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-grinch-detenido-rio-negro",
    "cat": "viral",
    "volanta": "VIRAL",
@@ -1695,63 +2093,6 @@
    ]
   },
   {
-   "id": "2026-12-25-wanda-nara-navidad-uruguay",
-   "cat": "noticias-am",
-   "volanta": "FAMOSOS",
-   "titulo": "Wanda pasó la Navidad en Uruguay y le puso apodo a Migueles",
-   "resumen": "Estuvo con sus hijos, su mamá y su novio, que se encargó de la parrilla. En las redes lo llamó “mi papito Noel”.",
-   "fuente": "Ciudad Magazine",
-   "url": "https://www.ciudad.com.ar/espectaculos/2026/12/25/wanda-nara-mostro-como-fue-su-navidad-de-lujo-en-uruguay-amor-regalos-y-un-look-rojo-infartante/",
-   "fecha": "2026-12-25T10:03:00-03:00",
-   "tanda": "2026-12-25-1120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "En tu casa, ¿quién se hizo cargo del asado de Nochebuena?",
-    "datoLocal": "La nota no tiene un dato rosarino. Sirve para preguntar por las costumbres de cada familia.",
-    "ideaNota": "Preguntar en la calle quién cocinó en Nochebuena y cuál fue el plato que no falló"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/VQ4YEX5M6JCGPMFSFVXRIKZWGM.jpg?auth=5180564c5a73a1a9c7f43a2704e68bfd811bf0076f70700dba0b952f95b13775&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ciudad.com.ar/resizer/v2/asi-fue-la-navidad-de-wanda-nara-en-uruguay-fotos-de-instagram-KRTYKSKIJ5DURHEUGUWAW5FD7Q.jpg?auth=61ac2e9e8173a73724a4a80c5da36651db6ba7734bebdd708962789d10141e7f&width=767",
-     "fuente": "Ciudad Magazine",
-     "credito": "Instagram de Wanda Nara / Ciudad Magazine",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-wanda-nara-navidad-uruguay-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: monicore / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes estuvieron en la mesa",
-   "carrusel": [
-    {
-     "etiqueta": "La noche",
-     "titular": "Parrilla, velas y moños rojos",
-     "texto": "La cena fue en su casa de la playa. **Martín Migueles** hizo el asado y **Francesca**, hija de Wanda, preparó un postre de **frambuesas con chocolate**."
-    },
-    {
-     "etiqueta": "La ausente",
-     "titular": "Zaira eligió la Patagonia",
-     "texto": "Su hermana no estuvo: viajó a **San Martín de los Andes** con **Jakob von Plessen** y sus hijos. Sí estuvo **Nora Colosimo**, la mamá de las dos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-atn-inundaciones-provincias",
    "cat": "noticias",
    "volanta": "INUNDACIONES",
@@ -1805,63 +2146,6 @@
      "etiqueta": "Santa Fe",
      "titular": "Lo que ya había llegado",
      "texto": "La provincia cobró **$4.000 millones** el 9 de diciembre y suma **$12.000 millones** en el año. En total, Nación repartió **$32.500 millones** este mes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-rayo-villa-dominguez-entre-rios",
-   "cat": "alerta",
-   "volanta": "ENTRE RÍOS",
-   "titulo": "Murió un hombre en una chacra: creen que lo alcanzó un rayo",
-   "resumen": "José María Romero tenía 48 años. La tormenta lo sorprendió la tarde del 24 en un campo de Villa Domínguez, cerca de Villaguay.",
-   "fuente": "El Once",
-   "url": "https://www.elonce.com/policiales/tragedia-en-villa-dominguez-un-hombre-de-48-anos-murio-tras-ser-alcanzado-por-un-rayo.htm",
-   "fecha": "2026-12-25T09:31:00-03:00",
-   "tanda": "2026-12-25-1019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hacés cuando te agarra una tormenta al aire libre?",
-    "datoLocal": "Rosario también tiene alerta amarilla por tormentas para este viernes 25.",
-    "ideaNota": "Consultar a Protección Civil de Rosario qué hacer si una tormenta eléctrica te sorprende en la costa o en un parque"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/05/08/m_1778236251_46168.webp",
-     "fuente": "El Once",
-     "credito": "El Once",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn3.r2820.com/s3i233/2026/12/r2820/images/02/91/69/2916928_37b3f0b5c3521f136e10fd7a07a61166bcfaf6aa2ba8e45ff2d75a8071f0d8da/lg.webp?_v=v3-45",
-     "fuente": "R2820",
-     "credito": "R2820",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-rayo-villa-dominguez-entre-rios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: eyeonicimages / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe hasta ahora",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "La tormenta lo encontró en el campo",
-     "texto": "Fue en un establecimiento rural en el acceso a **Villa Domínguez**, departamento Villaguay. La víctima es **José María Romero**, de 48 años."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Una descarga eléctrica",
-     "texto": "El médico policial habló de un **paro cardiorrespiratorio** por una descarga. Cerca había un **caballo muerto**. La hipótesis inicial es que fue un rayo."
     }
    ]
   },
@@ -1939,136 +2223,6 @@
    ]
   },
   {
-   "id": "2026-12-25-avellaneda-motociclista-asesinado",
-   "cat": "noticias",
-   "volanta": "INSEGURIDAD",
-   "titulo": "Iba en moto en la mañana de Navidad y lo mataron para robársela",
-   "resumen": "La víctima tenía 60 años. Dos asaltantes le cerraron el paso en Avellaneda, provincia de Buenos Aires, y le dispararon por la espalda.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/avellaneda-asesinaron-balazos-un-hombre-60-anos-que-se-resistio-un-robo-n258044",
-   "fecha": "2026-12-25T09:48:00-03:00",
-   "tanda": "2026-12-25-1019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cambiaste tus horarios o recorridos en moto por miedo a un robo?",
-    "datoLocal": "El hecho fue en la ciudad bonaerense de Avellaneda, no en la avenida Avellaneda de Rosario.",
-    "ideaNota": "Preguntarles a motociclistas y repartidores rosarinos en qué zonas y horarios se sienten más expuestos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/28bf11c87c0b83b7015af976cdd37680/adjuntos/326/imagenes/000/418/0000418571/1200x675/smart/avellaneda.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/7fd8ba9e-3255-4d6b-a1b2-e7542bdf9de0.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Captura TN / Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-avellaneda-motociclista-asesinado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: fjaka / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué investiga la Policía",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Lo cruzaron poco antes de las 6",
-     "texto": "Venía desde **Gerli** hacia Capital. En **Hipólito Yrigoyen y Cordero** lo interceptaron dos personas en otra moto. Murió a pocos metros."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Buscan a los dos atacantes",
-     "texto": "Huyeron con **la moto de la víctima**. Los peritos revisan **impactos en persianas** y esperan las imágenes de las **cámaras de la zona**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-navidad-solidaria-plaza-congreso",
-   "cat": "noticias",
-   "volanta": "SOLIDARIDAD",
-   "titulo": "Una mesa para miles: así fue la Nochebuena frente al Congreso",
-   "resumen": "La cena solidaria cumplió diez ediciones. Los organizadores calcularon unas 5.000 personas, muchas de ellas en situación de calle.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/actualidad/navidad-solidaria-en-congreso-comida-y-afecto-para-miles-de-personas-muchas-en-situacion-de-calle-ayMjK9W2OnSK",
-   "fecha": "2026-12-24T23:36:00-03:00",
-   "tanda": "2026-12-25-1019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien que haya cocinado para otros esta Navidad?",
-    "datoLocal": "En Rosario también hubo una Navidad solidaria para quienes no tenían dónde pasarla.",
-    "ideaNota": "Contar la historia de los voluntarios rosarinos que pasaron la Nochebuena sirviendo mesas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/6e0379b3a3cf-captura-de-pantalla-2026-12-24-225028.jpg",
-     "fuente": "Perfil",
-     "credito": "Pablo Cuarterolo / Perfil",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariopampero.com/2026/12/navidad-solidaria-frente-al-congreso-reunio-a-mas-de-5-000-personas.webp",
-     "fuente": "Diario Pampero",
-     "credito": "Diario Pampero",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/embedded_image/4c232e7d6293-whatsapp-image-2026-12-24-at-213809.jpg",
-     "fuente": "Perfil",
-     "credito": "Pablo Cuarterolo / Perfil",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/embedded_image/401350a7c15a-whatsapp-image-2026-12-24-at-213807.jpg",
-     "fuente": "Perfil",
-     "credito": "Pablo Cuarterolo / Perfil",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-navidad-solidaria-plaza-congreso-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 139904 / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá cómo se armó la mesa gigante",
-   "carrusel": [
-    {
-     "etiqueta": "La cena",
-     "titular": "Tres platos y brindis en la plaza",
-     "texto": "La organizaron el **MTE y la UTEP**. Hubo parrillas para más de **3.000 pollos**, música en vivo y unos **700 juguetes** para los chicos."
-    },
-    {
-     "etiqueta": "En números",
-     "titular": "Cada año se suma más gente",
-     "texto": "Según el MTE, en 2023 fueron **2.500 personas**; en 2024, unas **4.000**, y en 2025, cerca de **5.000**. También hubo peluquería y postas de salud."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-achuras-control-alcoholemia",
    "cat": "viral",
    "volanta": "INSÓLITO",
@@ -2130,63 +2284,6 @@
      "etiqueta": "El operativo",
      "titular": "Veinte puestos fijos en el AMBA",
      "texto": "Hubo **20 controles fijos**, además de móviles. En la Ciudad el límite es de **0,5 g/l** y en la provincia de Buenos Aires rige **alcohol cero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-tobias-ramirez-river-posteo-boca",
-   "cat": "deporte",
-   "volanta": "POLÉMICA",
-   "titulo": "Un jugador de River subió un mensaje violento contra Boca y lo borró",
-   "resumen": "Tobías Ramírez posó en Nochebuena con una cabeza de cerdo asada y un texto agresivo hacia los hinchas de Boca. La historia ya no está en su Instagram.",
-   "fuente": "Minuto Uno",
-   "url": "https://www.minutouno.com/deportes/el-picante-mensaje-navidad-que-posteo-un-jugador-river-contra-boca-y-luego-borro-n6359618",
-   "fecha": "2026-12-25T08:49:00-03:00",
-   "tanda": "2026-12-25-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Folclore del fútbol o se pasó de la raya?",
-    "datoLocal": "En la ciudad del clásico más caliente, el caso reabre la charla sobre qué pueden publicar los jugadores.",
-    "ideaNota": "Preguntarles a hinchas de Newell’s y Central dónde termina la cargada y empieza la violencia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/472be3ec06060166f2a1ee831aa92255/adjuntos/150/imagenes/043/855/0043855307/1200x675/947x493:967x513/tobias-ramirez.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariodecuyo.com.ar/p/5fed949952b2eca633261bdc3291979d/adjuntos/380/imagenes/100/310/0100310330/1000x0/smart/tobias-ramirez-28.jpg",
-     "fuente": "Diario de Cuyo",
-     "credito": "Diario de Cuyo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-tobias-ramirez-river-posteo-boca-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: vika-imperia550 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quién es y qué se sabe del posteo",
-   "carrusel": [
-    {
-     "etiqueta": "El posteo",
-     "titular": "Duró poco, pero la captura quedó",
-     "texto": "Lo publicó como historia de **Instagram** con emojis de trofeo, cerdo y cuchillo. Después **la eliminó**, sin que se informaran los motivos. La imagen siguió circulando."
-    },
-    {
-     "etiqueta": "Quién es",
-     "titular": "Un defensor con un solo partido",
-     "texto": "Llegó desde **Argentinos** en marzo, por unos **US$3,5 millones**. Una lesión de menisco lo frenó: en 2026 jugó apenas **46 minutos** oficiales."
     }
    ]
   },
@@ -2259,63 +2356,6 @@
      "etiqueta": "Qué llevar",
      "titular": "Un papel que lo acredite",
      "texto": "Los estudiantes muestran el **certificado de alumno regular**. Docentes y no docentes, el **recibo de sueldo**. Los dos lugares abren todos los días de **9 a 20**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-bancos-cierran-31-confirmado",
-   "cat": "ahora",
-   "volanta": "BANCOS",
-   "titulo": "Confirmado: los bancos no abren el 31 y vuelven el lunes 4",
-   "resumen": "Las cámaras que agrupan a las entidades adhirieron al asueto del Banco Central. El último día para ir a la ventanilla es el miércoles 30.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/economia/tras-el-reclamo-del-gremio-el-31-diciembre-no-abriran-los-bancos-n10299416.html",
-   "fecha": "2026-12-24T14:48:00-03:00",
-   "tanda": "2026-12-25-0818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Todavía hacés trámites en la ventanilla del banco?",
-    "datoLocal": "Entre el jueves 31 y el domingo 3 no habrá atención en sucursales. Si necesitás la caja, andá hasta el miércoles 30.",
-    "ideaNota": "Recorrer los cajeros del centro el miércoles 30 y mostrar si hay filas y si tienen efectivo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ad4494577d2f300b1effb41d0953eb0c/adjuntos/203/imagenes/101/899/0101899305/1200x675/smart/banco-central-03jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/MMZDSZBRGRSGIYZTMQ4GKZJQMM.jpg?smart=true&auth=c3606c9d1b80293fbc9d95f075a627464daa1932854ec9002de7fadf56b10964&width=1200&height=630",
-     "fuente": "Página 12",
-     "credito": "Página 12",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-24-bancos-cierran-31-confirmado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Peggy_Marco / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué va a seguir funcionando",
-   "carrusel": [
-    {
-     "etiqueta": "Qué cierra",
-     "titular": "Cuatro días sin sucursales",
-     "texto": "Se juntan el asueto del **jueves 31**, el feriado del **viernes 1** y el fin de semana. La Bolsa tampoco opera el 31. La medida llegó tras un reclamo del gremio **bancario**."
-    },
-    {
-     "etiqueta": "Qué funciona",
-     "titular": "Cajeros y celular, como siempre",
-     "texto": "Siguen activos los **cajeros automáticos**, el home banking, las apps y las **billeteras virtuales**. La atención en persona se retoma el **lunes 4 de enero**."
     }
    ]
   },
