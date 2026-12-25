@@ -1,7 +1,381 @@
 {
- "actualizado": "2026-12-25T19:19:37-03:00",
- "tanda": "2026-12-25-1919",
+ "actualizado": "2026-12-25T20:19:38-03:00",
+ "tanda": "2026-12-25-2019",
  "items": [
+  {
+   "id": "2026-12-25-newells-gonzalo-rios-refuerzo",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Newell’s tiene casi listo a Gonzalo Ríos, su segundo refuerzo",
+   "resumen": "El volante ofensivo de 27 años dejaría Independiente Rivadavia para firmar por tres temporadas. Falta el anuncio oficial.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/segundo-refuerzo-newells-esta-cerca-abrochar-la-incorporacion-del-volante-gonzalo-rios-n10299579.html",
+   "fecha": "2026-12-25T19:24:00-03:00",
+   "tanda": "2026-12-25-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gusta Ríos para el Newell’s de Berizzo?",
+    "datoLocal": "La pretemporada empieza este sábado a las 8 en Bella Vista. La otra cara nueva es Lorenzo Faravelli.",
+    "ideaNota": "Preguntarles a los hinchas en Bella Vista qué esperan de Ríos y qué puesto falta cubrir"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f38896e094e5d313d754c05eaf7a38d8/adjuntos/203/imagenes/103/613/0103613880/642x0/smart/gonzalo_rios.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariouno.com.ar/p/c53cf2eb9431cb2dedc97e8e93e92308/adjuntos/298/imagenes/009/807/0009807842/1200x0/smart/gonzalo-rios-1.jpeg",
+     "fuente": "Diario UNO",
+     "credito": "Axel Lloret / Diario UNO",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariouno.com.ar/p/06ff3ffd05849c7f70cda4ef49b41c9c/adjuntos/298/imagenes/009/807/0009807872/1200x0/smart/gonzalo-rios-2.jpeg",
+     "fuente": "Diario UNO",
+     "credito": "Axel Lloret / Diario UNO",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariouno.com.ar/p/be1b5672158dbe7317971ac5876ab460/adjuntos/298/imagenes/009/807/0009807875/1200x0/smart/rios-3.jpeg",
+     "fuente": "Diario UNO",
+     "credito": "Axel Lloret / Diario UNO",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-newells-gonzalo-rios-refuerzo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KEREM_TASER / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé de dónde viene el volante",
+   "carrusel": [
+    {
+     "etiqueta": "El pase",
+     "titular": "Compra y contrato hasta 2029",
+     "texto": "Habría acuerdo con el jugador y con el club mendocino, que pedía **vender la ficha**. No trascendió el monto. El vínculo iría hasta **diciembre de 2029**."
+    },
+    {
+     "etiqueta": "El jugador",
+     "titular": "Newell’s ya lo había buscado",
+     "texto": "Está en Mendoza desde **mediados de 2024** y pasó por Agropecuario, Central Córdoba de Santiago y Audax Italiano. En **agosto**, con Kudelka como DT, no se dio."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-river-arce-precio-pausa",
+   "cat": "deporte",
+   "volanta": "RIVER",
+   "titulo": "River quiere a Álex Arce, pero el precio frena la negociación",
+   "resumen": "Independiente Rivadavia pide unos 7 millones de dólares por el goleador paraguayo. Lo cuenta un medio partidario; no hay oferta oficial informada.",
+   "fuente": "Soy del Millo",
+   "url": "https://soydelmillo.com/mercado-de-pases/2026/12/25/river-quiere-alex-arce-goles-driussi-beltran-borre/",
+   "fecha": "2026-12-25T19:21:00-03:00",
+   "tanda": "2026-12-25-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Pagarías 7 millones de dólares por un 9 de 31 años?",
+    "datoLocal": "Juega en el mismo equipo que Gonzalo Ríos, el volante que está cerca de Newell’s.",
+    "ideaNota": "Encuesta en la peatonal: qué delantero del fútbol argentino se llevaría cada hincha a su club"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://soydelmillo.com/wp-content/uploads/2026/12/independiente-rivadavia-precio-alex-arce-river-7-millones.jpg",
+     "fuente": "Wikimedia Commons (vía Soy del Millo)",
+     "credito": "Bryan Berlin / CC BY-SA 4.0 (recortada)",
+     "licencia": "libre",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/2a18b08e-023d-4aed-9e9c-ca8804c483b5.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/22173516/arce-1920x1080.webp",
+     "fuente": "Bolavip",
+     "credito": "Getty / Bolavip",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/11/24212616/Arce-Getty-1200x740.webp",
+     "fuente": "Bolavip",
+     "credito": "Getty / Bolavip",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    }
+   ],
+   "carruselBajada": "Mirá los números del goleador",
+   "carrusel": [
+    {
+     "etiqueta": "Sus goles",
+     "titular": "Un 2026 a puro festejo",
+     "texto": "Hizo **20 goles en 35 partidos** en el año, y **nueve** fueron en la Copa Libertadores. Tiene contrato con el club mendocino hasta **diciembre de 2028**."
+    },
+    {
+     "etiqueta": "El freno",
+     "titular": "River preguntó y puso pausa",
+     "texto": "Los mendocinos tienen el **90% del pase**. Según el sitio, River sondeó y se detuvo por el valor, aunque podría **volver a llamar**. Otra opción es Luciano Gondou."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-dybala-oriana-navidad-gia",
+   "cat": "noticias-am",
+   "volanta": "DYBALA",
+   "titulo": "Dybala y Oriana Sabatini: así fue la primera Navidad con Gia",
+   "resumen": "La pareja mostró el festejo con su beba, nacida en marzo, y le tapó la cara con un corazón para cuidar su privacidad.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/oriana-sabatini-y-paulo-dybala-celebraron-su-primera-navidad-junto-a-su-hija-gia/",
+   "fecha": "2026-12-25T20:10:00-03:00",
+   "tanda": "2026-12-25-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Mostrás la cara de tus hijos en las redes o preferís cuidarla?",
+    "datoLocal": "El debate toca a cualquier familia: subir o no fotos de los chicos en las Fiestas.",
+    "ideaNota": "Consultar a una especialista rosarina sobre los cuidados al publicar fotos de chicos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/670f939cc8a803b9d94d7c00c70e7147/adjuntos/368/imagenes/100/779/0100779271/1200x675/smart/oriana-sabatini-y-paulo-dybala-compartieron-su-postal-navidena-junto-su-bebe-los-amo-toda-mi-alma-1.jpg",
+     "fuente": "Los Andes",
+     "credito": "Instagram @orianasabatini / Los Andes",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/OVUOW2MZH5EUJBEYV7UYG4SG2Q.jpg?auth=5e52b550f53070303ce1dba2ab805d056b00a93507bc600d2afc4df1e2361fbb&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Instagram / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-dybala-oriana-navidad-gia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: geralt / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá la foto de toda la familia",
+   "carrusel": [
+    {
+     "etiqueta": "El posteo",
+     "titular": "Un mensaje de ida y vuelta",
+     "texto": "Oriana le dedicó unas líneas de amor a su familia y **Paulo** le contestó con las mismas palabras. También comentaron los tenistas **Schwartzman** y **Coria**."
+    },
+    {
+     "etiqueta": "La abuela",
+     "titular": "El debut de Catherine Fulop",
+     "texto": "La actriz vivió su **primera Navidad como abuela** y compartió una foto con sus hijas, **Ova Sabatini**, Dybala y la nena."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-china-zaira-navidades",
+   "cat": "noticias-am",
+   "volanta": "FAMOSOS",
+   "titulo": "China Suárez, embarazada con Icardi; Zaira, sin Wanda: sus Navidades",
+   "resumen": "La actriz festejó con el futbolista y sus tres hijos. Zaira Nara brindó en la Patagonia con Jakob von Plessen, con quien volvió tras cuatro años.",
+   "fuente": "Noticias Argentinas",
+   "url": "https://noticiasargentinas.com/espectaculos/del-embarazo-de-la-china-suarez-a-zaira-nara-sin-wanda--las-controversiales-navidades_a6b2ee81254cba3ee11efd853",
+   "fecha": "2026-12-25T19:15:00-03:00",
+   "tanda": "2026-12-25-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Con quién pasaste la Navidad vos?",
+    "datoLocal": "No hay vínculo directo con Rosario en la nota. Wanda, la hermana de Zaira, pasó la fecha en Uruguay.",
+    "ideaNota": "Salir a preguntar cómo se reparten las Fiestas las familias ensambladas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/daccb74c-0397-41da-9bcd-0e60a391f386.jpg?width=1200&height=1600",
+     "fuente": "Cadena 3",
+     "credito": "Instagram / Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.paparazzi.com.ar/wp-content/uploads/2026/12/Mauro-Icardi-en-una-tierna-postal-besando-la-pancita-de-la-China-Suarez-y-a-la-espera-de-su-bebe-juntos-Instagram-768x1024-1.png.webp",
+     "fuente": "Paparazzi",
+     "credito": "Instagram / Paparazzi",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-china-zaira-navidades-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: OleksandrPidvalnyi / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo festejó cada una",
+   "carrusel": [
+    {
+     "etiqueta": "La China",
+     "titular": "A la espera de otro bebé",
+     "texto": "Recibió la Navidad con **Mauro Icardi** y sus tres hijos. En las fotos hay varias dedicadas al **embarazo**, el primero de la pareja."
+    },
+    {
+     "etiqueta": "Zaira",
+     "titular": "Reencuentro en la Patagonia",
+     "texto": "Eligió **San Martín de los Andes** para estar con sus hijos y **Jakob von Plessen**. Se habían separado hace **cuatro años** y se reconciliaron."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-pity-alvarez-traslado-imac",
+   "cat": "ahora",
+   "volanta": "PITY ÁLVAREZ",
+   "titulo": "Pity Álvarez empeoró y lo pasaron a un centro de alta complejidad",
+   "resumen": "Sus abogados dijeron que el cuadro se agravó. Salió del Hospital Tornú rumbo a una clínica de Almagro y no hay parte médico oficial.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/25/se-agravo-la-salud-de-pity-alvarez-lo-trasladaron-a-un-centro-de-alta-complejidad/",
+   "fecha": "2026-12-25T19:49:00-03:00",
+   "tanda": "2026-12-25-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué canción de Pity te acompaña desde siempre?",
+    "datoLocal": "No se difundió un diagnóstico: conviene chequear si hay parte médico antes de publicar.",
+    "ideaNota": "Hablar con músicos rosarinos sobre la influencia de Viejas Locas e Intoxicados"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/d044d571691ddc3cc1777bb13c9f142f/adjuntos/326/imagenes/000/418/0000418752/1200x675/smart/pity-alvarez-.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/00147f35756e0225379b8dc439134b97/adjuntos/150/imagenes/043/681/0043681561/1200x675/smart/pity-alvarez-permanecera-un-psquiatrico-castelar.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/7f745e458c2c0217d0aaa2f05259d5d8/adjuntos/150/imagenes/043/619/0043619867/pity-alvarez-juzgado.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/DNNSY26K5BEXHLQAYMH5CULIFQ.jpg?auth=af9acb93621c4d071374cc27c0ce9ed284b0362481ee78ca70709a96ec875ed0&smart=true&width=1200&height=867&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-pity-alvarez-internado-tornu-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe hasta ahora",
+   "carrusel": [
+    {
+     "etiqueta": "El traslado",
+     "titular": "Del Tornú a una clínica de Almagro",
+     "texto": "Se descompensó la noche del **23** y pasó la Nochebuena en terapia intensiva. Ahora está en el **IMAC**, un instituto de alta complejidad."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Cumple arresto domiciliario",
+     "texto": "En noviembre lo condenaron a **12 años de prisión** por el homicidio de **Cristian Díaz**, ocurrido en 2018 en Villa Lugano."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-indagatorias-abo-26-chicos",
+   "cat": "noticias",
+   "volanta": "DERECHOS HUMANOS",
+   "titulo": "Dictadura: indagarán a 13 represores por 26 chicos cautivos",
+   "resumen": "El juez federal Daniel Rafecas los citó por los menores que estuvieron en los centros clandestinos Atlético, Banco y Olimpo.",
+   "fuente": "Página 12",
+   "url": "https://www.pagina12.com.ar/2026/12/25/indagaran-a-trece-represores-por-los-ninos-cautivos-en-los-campos-de-concentracion/",
+   "fecha": "2026-12-25T14:09:00-03:00",
+   "tanda": "2026-12-25-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué sabés de los sitios de memoria de tu ciudad?",
+    "datoLocal": "El caso es de Buenos Aires. Las declaraciones empiezan el 16 de febrero.",
+    "ideaNota": "Visitar el Museo de la Memoria de Rosario y conversar sobre las infancias en la dictadura"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.pagina12.com.ar/resizer/v2/GE3WKM3CGIYTAOJRGRRDMZRUGQ.jpg?quality=75&auth=975f1878b60964a390199b80103781ff8baf050eb4d8feb30dd469b57f12ceca&width=3000",
+     "fuente": "Página 12",
+     "credito": "Página 12",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-indagatorias-abo-26-chicos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué investiga la Justicia",
+   "carrusel": [
+    {
+     "etiqueta": "Los citados",
+     "titular": "Ya tenían condenas",
+     "texto": "Los trece ya fueron **condenados** por su actuación en esos centros. Son de la Policía Federal, el Servicio Penitenciario, Gendarmería y el **Batallón 601**."
+    },
+    {
+     "etiqueta": "El expediente",
+     "titular": "Un pedido que viene de 2024",
+     "texto": "Los fiscales **Rívolo** y **Ramos** reclamaron investigar estos casos en **julio de 2024**. Entre las víctimas hay cuatro hermanos de una misma familia."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-newells-pretemporada-sabado-berizzo",
    "cat": "deporte",
@@ -1771,128 +2145,6 @@
    ]
   },
   {
-   "id": "2026-12-25-hantavirus-neuquen-terapia",
-   "cat": "noticias",
-   "volanta": "SALUD",
-   "titulo": "Sospecha de hantavirus en Neuquén: un joven, en estado crítico",
-   "resumen": "Los primeros análisis dieron reactivos y falta la confirmación por PCR. Hay tres contactos aislados y 15 trabajadores de salud en seguimiento.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/alerta-hantavirus-un-hombre-fue-internado-terapia-intensiva-neuquen-y-permanece-estado-critico-n258072",
-   "fecha": "2026-12-25T16:05:00-03:00",
-   "tanda": "2026-12-25-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vas a la Patagonia este verano? ¿Qué cuidados tomás?",
-    "datoLocal": "Si viajás a la cordillera, ventilá media hora las cabañas cerradas antes de entrar.",
-    "ideaNota": "Consultar a un infectólogo rosarino qué cuidados tener al viajar a la Patagonia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/ce77ce5da19a64054ff73902dea82264/adjuntos/326/imagenes/000/382/0000382552/1200x675/smart/hantavirus.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/2878e591e0790adc3d3ac88eb130dfb9/adjuntos/326/imagenes/000/379/0000379288/790x0/smart/hantavirus.png",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-hantavirus-neuquen-terapia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: fotoblend / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo prevenirlo si viajás",
-   "carrusel": [
-    {
-     "etiqueta": "El caso",
-     "titular": "Lo trasladaron en avión sanitario",
-     "texto": "Empezó con fiebre y falta de aire el **19 de diciembre**. Lo llevaron de **San Martín de los Andes** a la capital, asistido con **ECMO**."
-    },
-    {
-     "etiqueta": "Prevención",
-     "titular": "Ventilar, tapar y no barrer",
-     "texto": "Abrí los ambientes cerrados **30 minutos** antes de entrar, cubrite **nariz y boca** y limpiá con **lavandina diluida**, sin barrer."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-la-plata-parricidio-nochebuena",
-   "cat": "noticias",
-   "volanta": "LA PLATA",
-   "titulo": "Discusión fatal en Nochebuena: detuvieron a un joven por parricidio",
-   "resumen": "La víctima tenía 64 años y el acusado, su hijo, 25. Pasó en una casa del barrio San Carlos, en La Plata.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/25/parricidio-en-la-plata-discutio-con-su-padre-en-nochebuena-lo-mato-a-punaladas-y-quedo-detenido/",
-   "fecha": "2026-12-25T12:27:00-03:00",
-   "tanda": "2026-12-25-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hay suficiente ayuda para las familias en crisis? Te leemos",
-    "datoLocal": "En Rosario, la línea municipal gratuita 107 escucha y acompaña todo el año.",
-    "ideaNota": "Contar cómo trabaja la línea 107 de Rosario durante las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/5CI6K2TMHVAARO44WOXJ2ZVZJE.png?auth=e3707b6c8097834e5ac60d60ab7c79e8c4a0222966a149505f0dbd6788faab58&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.laplata1.com/adjuntos/1200/2026/12/110730_3ac10cf8b2c447a4ae687eb32acb2fd3.png.jpg",
-     "fuente": "La Plata 1",
-     "credito": "La Plata 1",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/c38899f67184f6900cca0742f7c57af1/adjuntos/150/imagenes/043/855/0043855591/1200x675/948x556:968x576/policia-cientifica.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-la-plata-parricidio-nochebuena-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GlauchauCity / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué dice la investigación",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Vecinos escucharon una discusión",
-     "texto": "La Policía llegó por un llamado al **911** y encontró al hombre muerto en el patio de una casa de **calle 49**. El hijo fue **detenido en el lugar**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Homicidio agravado por el vínculo",
-     "texto": "Investiga la **UFI 16**, del fiscal **Álvaro Garganta**. Peritos deberán evaluar la **salud mental** del acusado. El motivo no está claro."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-messi-antonela-navidad-rosario",
    "cat": "viral",
    "volanta": "ROSARIO",
@@ -2153,120 +2405,6 @@
    ]
   },
   {
-   "id": "2026-12-25-peaton-grave-ruta-168-la-guardia",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Navidad: un joven de 27 años, grave tras ser atropellado en la 168",
-   "resumen": "Lo embistió una camioneta cerca de La Guardia, a las 3:50. Está internado en el Hospital Cullen, con pronóstico reservado.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://airedesantafe.com.ar/policiales/grave-accidente-santa-fe-un-peaton-esta-grave-ser-atropellado-una-camioneta-cerca-la-guardia-n681345",
-   "fecha": "2026-12-25T13:48:00-03:00",
-   "tanda": "2026-12-25-1421",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hacen falta más pasarelas en las rutas de la región?",
-    "datoLocal": "Fue en el empalme de las rutas 1 y 168, en el carril que va de Santa Fe a Paraná.",
-    "ideaNota": "Recorrer los cruces peatonales de Circunvalación y ver si la gente usa las pasarelas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/7a3c29c86c64ee587f54d71a8d48f6ea/adjuntos/268/imagenes/003/982/0003982474/1200x675/smart/ruta-168-la-guardia.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/2abdc307aea41150f11e5e721ab159c1/adjuntos/268/imagenes/003/963/0003963241/1200x0/smart/hospital-cullen-gresca-barrio-candioti-avellaneda-y-cordoba-vias-cuatro-heridos.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-peaton-grave-ruta-168-la-guardia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlexDE / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe del choque",
-   "carrusel": [
-    {
-     "etiqueta": "La víctima",
-     "titular": "Tuvieron que operarlo",
-     "texto": "Sufrió un **traumatismo de cráneo grave** y varias fracturas. Habría intentado cruzar la ruta junto a otro joven, de **18 años**, sin usar la **pasarela**."
-    },
-    {
-     "etiqueta": "El conductor",
-     "titular": "Se habría ido y después volvió",
-     "texto": "Manejaba una **Amarok** y tiene **64 años**. Que se retiró y regresó figura en el parte policial, pero **no está confirmado**. La causa es por **lesiones culposas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-milei-video-navidad-inflacion-2027",
-   "cat": "ahora",
-   "volanta": "POLÍTICA",
-   "titulo": "Milei grabó un saludo de Navidad con la mira puesta en 2027",
-   "resumen": "Dijo que la inflación va camino a su final y que arranca el año más importante de la historia del país.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/25/en-su-saludo-por-navidad-milei-dijo-que-la-inflacion-se-aproxima-a-su-inevitable-final-y-realizo-un-arenga-con-tono-electoral/",
-   "fecha": "2026-12-25T11:33:00-03:00",
-   "tanda": "2026-12-25-1421",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le pedís al 2027 para tu bolsillo?",
-    "datoLocal": "La nota no menciona anuncios para Santa Fe. Es un mensaje político de cara a un año con elecciones.",
-    "ideaNota": "Preguntar en la peatonal qué esperan los rosarinos de la economía en 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/WNVSDK7DPRFRHI5OHG3774AQUM.jpg?auth=5e501792fe6d6e3b9fa3b0166b26c228cc0af9decea44735264644b11d91e448&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/3053ab1152461bb2d00f3f27af27a408/adjuntos/239/imagenes/043/850/0043850464/javier-milei-cadena-nacional-fin-2026.jpeg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito (cadena nacional del 22/12)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-milei-video-navidad-inflacion-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jorono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dijo en el video",
-   "carrusel": [
-    {
-     "etiqueta": "El mensaje",
-     "titular": "Inflación, seguridad e inversiones",
-     "texto": "Aseguró que los homicidios están en su **nivel más bajo** desde que hay registro y que el país atrae **inversiones**. La nota **no trae cifras** que lo respalden."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Un cierre con tono de campaña",
-     "texto": "Agradeció el apoyo y dijo que el esfuerzo **“no puede ser en vano”**. El único viaje confirmado es al **Foro de Davos**, a comienzos de 2027."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-edificio-centro-sin-luz-navidad",
    "cat": "noticias",
    "volanta": "SIN LUZ",
@@ -2328,152 +2466,6 @@
      "etiqueta": "Los vecinos",
      "titular": "Adultos mayores que no pueden bajar",
      "texto": "Algunos no salieron de su casa y otros durmieron en la **planta baja**, con vecinos. La comida se guarda en las pocas **heladeras** que andan. Este viernes seguían **esperando respuesta**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-balance-alcoholemia-navidad-rosario",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "Manejaba con 2,39 de alcohol: el balance de la Navidad en Rosario",
-   "resumen": "Hubo seis positivos de alcoholemia y uno por cocaína en los controles. Salud registró un herido leve por pirotecnia en toda la ciudad.",
-   "fuente": "Municipalidad de Rosario",
-   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761218/title/La-Municipalidad-traz%C3%B3-un-balance-positivo-sobre-los-controles-de-Navidad-en-Rosario-",
-   "fecha": "2026-12-25T12:12:00-03:00",
-   "tanda": "2026-12-25-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te pararon en un control esta Navidad? ¿Cómo fue?",
-    "datoLocal": "El registro más alto fue en Pellegrini y Entre Ríos. También hubo operativos en la costanera, La Florida, Parque Field y plaza Buratovich.",
-    "ideaNota": "Pedirle a la Municipalidad los números de Navidad de los últimos años y comparar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamss5li1pq61ids6q51s0vv097.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Secretaría de Control / Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamstca971i16o5qi1hrhaj5m.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Secretaría de Control / Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamstca81j9eaoa8t3123afl.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Secretaría de Control / Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamsuj7aue9tkhr061j0s1hqhr.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Secretaría de Control / Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/1db77ad2-cc81-42f0-9d20-1f5246e06d57.jpg?width=1200&height=723",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    }
-   ],
-   "carruselBajada": "Mirá los números que dejó la noche",
-   "carrusel": [
-    {
-     "etiqueta": "Los controles",
-     "titular": "Seis autos fueron al corralón",
-     "texto": "La marca más alta fue de **2,39 g/l**, en **Pellegrini y Entre Ríos**: la Policía detectó el caso y llamó a los inspectores. Otro conductor dio positivo por **cocaína**."
-    },
-    {
-     "etiqueta": "Las fiestas",
-     "titular": "39 intervenciones en la noche",
-     "texto": "Algunas fueron por **ruidos molestos**. Hubo inspecciones en el **Autódromo**, el **Hipódromo** y la **Playa de la Música**. El municipio dijo que no hubo grandes inconvenientes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-pity-alvarez-internado-tornu",
-   "cat": "ahora",
-   "volanta": "PITY ÁLVAREZ",
-   "titulo": "Pity Álvarez pasó la Navidad internado de urgencia en el Tornú",
-   "resumen": "El músico se descompensó y lo llevaron al hospital porteño. Según Infobae, tuvo una crisis hipertensiva y está estable y consciente.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/25/internaron-de-urgencia-a-pity-alvarez-en-el-hospital-tornu-tras-sufrir-un-brote-psiquiatrico/",
-   "fecha": "2026-12-25T12:45:00-03:00",
-   "tanda": "2026-12-25-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema de Viejas Locas o Intoxicados te marcó?",
-    "datoLocal": "No hay parte médico citado en las notas y los medios difieren sobre el cuadro: conviene chequear antes de publicar.",
-    "ideaNota": "Hablar con músicos rosarinos sobre la influencia de Viejas Locas e Intoxicados"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/6CUXKT5TVFBTHF4TGS76K4LBRA.jpeg?auth=23855c685643fec6d6bc7d93f64d242f9c255a00aa6913db583c7fde1d94ab90&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Maximiliano Luna / Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/IFGwFoXtR2lRmirlRe693a_Fo5Dz7FB6ZMFqIA0fg3U/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTk1LzAwMDE5OTUxODUuanBn",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/uj_ogG3ujSIvG-7jyP7ozYJ3srRPf-HdUmrhuC5H33U/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzkzNjQ2MTQwNzg1LTRsaXVnbC5qcGc",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/T0XDRNCFZBNDru8aUFHCrCg50vIeoZ0Lw_JoS6Naon0/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTg4LzAwMDE5ODg1NjIuanBn",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-pity-alvarez-internado-tornu-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe de su salud",
-   "carrusel": [
-    {
-     "etiqueta": "La salud",
-     "titular": "Medicación y observación",
-     "texto": "Ingresó al **Hospital Tornú**, en Buenos Aires, por una descompensación. Infobae habla de una **crisis hipertensiva** y de un cuadro **estable**. Ya había estado ahí en septiembre."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Condenado en noviembre",
-     "texto": "Recibió **12 años de prisión** por el homicidio de **Cristian Díaz**, ocurrido en **2018** en Villa Lugano. El tribunal dispuso arresto domiciliario al finalizar su internación psiquiátrica."
     }
    ]
   },
