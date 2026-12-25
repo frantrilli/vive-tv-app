@@ -1,7 +1,381 @@
 {
- "actualizado": "2026-12-25T09:19:06-03:00",
- "tanda": "2026-12-25-0919",
+ "actualizado": "2026-12-25T10:19:42-03:00",
+ "tanda": "2026-12-25-1019",
  "items": [
+  {
+   "id": "2026-12-25-atn-inundaciones-provincias",
+   "cat": "noticias",
+   "volanta": "INUNDACIONES",
+   "titulo": "Casi $20.000 millones por el agua: Santa Fe no está en esta tanda",
+   "resumen": "Nación mandó fondos a Córdoba, Formosa, Misiones, Chaco y Corrientes. Santa Fe ya había cobrado $4.000 millones el 9 de diciembre.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
+   "fecha": "2026-12-25T09:55:00-03:00",
+   "tanda": "2026-12-25-1019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En qué obra contra el agua pondrías esa plata?",
+    "datoLocal": "Santa Fe quedó afuera del último reparto, pero acumula $12.000 millones en ATN durante 2026.",
+    "ideaNota": "Preguntarle a la Provincia en qué se usaron los $4.000 millones que llegaron el 9 de diciembre"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/HCU73RRL5VB4NH6CGPRJID46CM.JPG?auth=2b2eed9e29014fc4266e61cb2d967a950f7f1e23a8ff4f7269fdcf02733b4c1a&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Mauricio Garin / Reuters",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/de6fdd19-8576-453b-aed8-32f885c9cf0d.jpg?width=1200&height=900",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-atn-inundaciones-provincias-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: elluisx / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto recibió cada provincia",
+   "carrusel": [
+    {
+     "etiqueta": "El reparto",
+     "titular": "Córdoba, la que más recibió",
+     "texto": "Le tocaron **$5.000 millones**. Formosa, Misiones y Chaco recibieron **$4.000 millones** cada una, y Corrientes, **$2.500 millones**."
+    },
+    {
+     "etiqueta": "Santa Fe",
+     "titular": "Lo que ya había llegado",
+     "texto": "La provincia cobró **$4.000 millones** el 9 de diciembre y suma **$12.000 millones** en el año. En total, Nación repartió **$32.500 millones** este mes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-rayo-villa-dominguez-entre-rios",
+   "cat": "alerta",
+   "volanta": "ENTRE RÍOS",
+   "titulo": "Murió un hombre en una chacra: creen que lo alcanzó un rayo",
+   "resumen": "José María Romero tenía 48 años. La tormenta lo sorprendió la tarde del 24 en un campo de Villa Domínguez, cerca de Villaguay.",
+   "fuente": "El Once",
+   "url": "https://www.elonce.com/policiales/tragedia-en-villa-dominguez-un-hombre-de-48-anos-murio-tras-ser-alcanzado-por-un-rayo.htm",
+   "fecha": "2026-12-25T09:31:00-03:00",
+   "tanda": "2026-12-25-1019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hacés cuando te agarra una tormenta al aire libre?",
+    "datoLocal": "Rosario también tiene alerta amarilla por tormentas para este viernes 25.",
+    "ideaNota": "Consultar a Protección Civil de Rosario qué hacer si una tormenta eléctrica te sorprende en la costa o en un parque"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/05/08/m_1778236251_46168.webp",
+     "fuente": "El Once",
+     "credito": "El Once",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn3.r2820.com/s3i233/2026/12/r2820/images/02/91/69/2916928_37b3f0b5c3521f136e10fd7a07a61166bcfaf6aa2ba8e45ff2d75a8071f0d8da/lg.webp?_v=v3-45",
+     "fuente": "R2820",
+     "credito": "R2820",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-rayo-villa-dominguez-entre-rios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: eyeonicimages / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe hasta ahora",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "La tormenta lo encontró en el campo",
+     "texto": "Fue en un establecimiento rural en el acceso a **Villa Domínguez**, departamento Villaguay. La víctima es **José María Romero**, de 48 años."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "Una descarga eléctrica",
+     "texto": "El médico policial habló de un **paro cardiorrespiratorio** por una descarga. Cerca había un **caballo muerto**. La hipótesis inicial es que fue un rayo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-tren-sarmiento-paro-muerte-trabajador",
+   "cat": "ahora",
+   "volanta": "BUENOS AIRES",
+   "titulo": "Navidad sin tren Sarmiento: paro por la muerte de un trabajador",
+   "resumen": "El ramal Once-Moreno amaneció parado por una medida gremial. La vuelta se esperaba cerca de las 10, sin horario oficial confirmado.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/25/no-funciona-el-ferrocarril-sarmiento-por-una-medida-gremial/",
+   "fecha": "2026-12-25T09:12:00-03:00",
+   "tanda": "2026-12-25-1019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te quedaste alguna vez sin transporte en plena fiesta?",
+    "datoLocal": "Si sos rosarino y estás pasando las fiestas en Buenos Aires, chequeá el servicio antes de ir a Once.",
+    "ideaNota": "Hablar con ferroviarios de Rosario sobre las condiciones de seguridad en los talleres"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/JXD7VRFLBFH6PHA4AA3GLLEE7E.jpg?auth=07ea96a45674ce0d4c2a707e5429cb0e738179eb46a1db7ada19a7a6928951d6&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/PFZRPP3OXJHPRDGP3FPD3WPKCY.jpg?auth=7cad1b308702dfc946712b6b42e1a5e70a0c217c210ab2243a45c4c6c35e05c0&smart=true&width=1200&height=678&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Canal 26",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/LSBZR7AYBRCWHDALA3IM2UYSA4.jpg?auth=4d584ee84a5dc3cd16ec07bbd5f574a6561f44c7aa454ab15c2476301ee1d687&smart=true&width=1200&height=900&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Reddit / Canal 26",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/4455f768-fa1e-4e02-8cde-1ce1d86c1abb.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-tren-sarmiento-paro-muerte-trabajador-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: wal_172619 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué frenó el servicio",
+   "carrusel": [
+    {
+     "etiqueta": "El motivo",
+     "titular": "Una muerte en los talleres",
+     "texto": "Según fuentes gremiales, un trabajador murió en los **talleres de la línea**. Por eso sus compañeros frenaron el ramal **Once-Moreno**."
+    },
+    {
+     "etiqueta": "El servicio",
+     "titular": "Sin hora oficial de regreso",
+     "texto": "Los trenes iban a circular con **horario de feriado**. Los gremios calculaban la vuelta **cerca de las 10**, pero la empresa no lo había confirmado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-avellaneda-motociclista-asesinado",
+   "cat": "noticias",
+   "volanta": "INSEGURIDAD",
+   "titulo": "Iba en moto en la mañana de Navidad y lo mataron para robársela",
+   "resumen": "La víctima tenía 60 años. Dos asaltantes le cerraron el paso en Avellaneda, provincia de Buenos Aires, y le dispararon por la espalda.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/avellaneda-asesinaron-balazos-un-hombre-60-anos-que-se-resistio-un-robo-n258044",
+   "fecha": "2026-12-25T09:48:00-03:00",
+   "tanda": "2026-12-25-1019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cambiaste tus horarios o recorridos en moto por miedo a un robo?",
+    "datoLocal": "El hecho fue en la ciudad bonaerense de Avellaneda, no en la avenida Avellaneda de Rosario.",
+    "ideaNota": "Preguntarles a motociclistas y repartidores rosarinos en qué zonas y horarios se sienten más expuestos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/28bf11c87c0b83b7015af976cdd37680/adjuntos/326/imagenes/000/418/0000418571/1200x675/smart/avellaneda.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/7fd8ba9e-3255-4d6b-a1b2-e7542bdf9de0.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Captura TN / Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-avellaneda-motociclista-asesinado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: fjaka / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué investiga la Policía",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Lo cruzaron poco antes de las 6",
+     "texto": "Venía desde **Gerli** hacia Capital. En **Hipólito Yrigoyen y Cordero** lo interceptaron dos personas en otra moto. Murió a pocos metros."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Buscan a los dos atacantes",
+     "texto": "Huyeron con **la moto de la víctima**. Los peritos revisan **impactos en persianas** y esperan las imágenes de las **cámaras de la zona**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-navidad-solidaria-plaza-congreso",
+   "cat": "noticias",
+   "volanta": "SOLIDARIDAD",
+   "titulo": "Una mesa para miles: así fue la Nochebuena frente al Congreso",
+   "resumen": "La cena solidaria cumplió diez ediciones. Los organizadores calcularon unas 5.000 personas, muchas de ellas en situación de calle.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/actualidad/navidad-solidaria-en-congreso-comida-y-afecto-para-miles-de-personas-muchas-en-situacion-de-calle-ayMjK9W2OnSK",
+   "fecha": "2026-12-24T23:36:00-03:00",
+   "tanda": "2026-12-25-1019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a alguien que haya cocinado para otros esta Navidad?",
+    "datoLocal": "En Rosario también hubo una Navidad solidaria para quienes no tenían dónde pasarla.",
+    "ideaNota": "Contar la historia de los voluntarios rosarinos que pasaron la Nochebuena sirviendo mesas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/6e0379b3a3cf-captura-de-pantalla-2026-12-24-225028.jpg",
+     "fuente": "Perfil",
+     "credito": "Pablo Cuarterolo / Perfil",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariopampero.com/2026/12/navidad-solidaria-frente-al-congreso-reunio-a-mas-de-5-000-personas.webp",
+     "fuente": "Diario Pampero",
+     "credito": "Diario Pampero",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/4c232e7d6293-whatsapp-image-2026-12-24-at-213809.jpg",
+     "fuente": "Perfil",
+     "credito": "Pablo Cuarterolo / Perfil",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/401350a7c15a-whatsapp-image-2026-12-24-at-213807.jpg",
+     "fuente": "Perfil",
+     "credito": "Pablo Cuarterolo / Perfil",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-navidad-solidaria-plaza-congreso-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 139904 / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá cómo se armó la mesa gigante",
+   "carrusel": [
+    {
+     "etiqueta": "La cena",
+     "titular": "Tres platos y brindis en la plaza",
+     "texto": "La organizaron el **MTE y la UTEP**. Hubo parrillas para más de **3.000 pollos**, música en vivo y unos **700 juguetes** para los chicos."
+    },
+    {
+     "etiqueta": "En números",
+     "titular": "Cada año se suma más gente",
+     "texto": "Según el MTE, en 2023 fueron **2.500 personas**; en 2024, unas **4.000**, y en 2025, cerca de **5.000**. También hubo peluquería y postas de salud."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-cerdo-consumo-record-navidad",
+   "cat": "noticias",
+   "volanta": "CONSUMO",
+   "titulo": "El cerdo le gana terreno a la vaca: consumo récord en el país",
+   "resumen": "El promedio anualizado llegó a 20,78 kilos por persona en octubre. El precio ayuda: asarlo sale bastante menos que un corte vacuno.",
+   "fuente": "El Argentino",
+   "url": "https://elargentino.com.ar/comunidad/sociedad/25/12/2026/el-cerdo-se-gano-un-lugar-en-la-mesa-navidena-con-un-consumo-record/",
+   "fecha": "2026-12-25T08:22:00-03:00",
+   "tanda": "2026-12-25-1019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hubo anoche en tu parrilla: vaca, cerdo o pollo?",
+    "datoLocal": "Para el bolsillo: un asado de cerdo cuesta en promedio 45,5% menos que uno vacuno, según la Federación Porcina.",
+    "ideaNota": "Recorrer carnicerías de Rosario y comparar cuánto sale un asado de cerdo y uno de vaca"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/73804a92d494-el-consumo-de-carne-de-cerdo-casi-se-triplico-en-los-ultimos-20-anos-2293163.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/2302f6fa-7daf-4643-a0a5-03d81e2db95b.jpg?width=1200&height=820",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-cerdo-consumo-record-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jdblack / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto creció en veinte años",
+   "carrusel": [
+    {
+     "etiqueta": "El salto",
+     "titular": "De 6 a más de 20 kilos",
+     "texto": "En 2005 se comían **6,22 kilos** por persona al año. En 2025 fueron **18,9** y en octubre de 2026 el dato anualizado marcó **20,78**."
+    },
+    {
+     "etiqueta": "El bolsillo",
+     "titular": "La carne vacuna, en baja",
+     "texto": "El consumo vacuno cayó **10,9%** entre enero y noviembre. En noviembre, sus cortes costaban **45,4% más** que un año antes."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-achuras-control-alcoholemia",
    "cat": "viral",
@@ -619,63 +993,6 @@
    ]
   },
   {
-   "id": "2026-12-25-papa-leon-misa-nochebuena",
-   "cat": "noticias",
-   "volanta": "NAVIDAD",
-   "titulo": "León XIV en Nochebuena: un pedido de paz ante 6.000 fieles",
-   "resumen": "El Papa encabezó la misa en la Basílica de San Pedro y sostuvo que las guerras no son un destino inevitable. Este viernes da la bendición Urbi et Orbi.",
-   "fuente": "Canal 26",
-   "url": "https://www.canal26.com/internacionales/2026/12/25/el-papa-leon-xiv-celebro-la-misa-de-nochebuena-en-el-vaticano-que-esta-paz-de-la-navidad-crezca-y-se-extienda-hoy-por-todo-el-mundo/",
-   "fecha": "2026-12-25T00:22:00-03:00",
-   "tanda": "2026-12-25-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué pedirías vos para esta Navidad?",
-    "datoLocal": "La bendición Urbi et Orbi estaba prevista para las 8 de la mañana, hora argentina.",
-    "ideaNota": "Ir a una misa de Navidad en la Catedral de Rosario y preguntar qué pidió la gente"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/X7UVRRTLYFAMTECN2VLEJLXIR4.jpeg?auth=9c6bf876923cde9578f399ae371b7030c9d78611796b97de3a6733e1bc537f20&smart=true&width=1200&height=675&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Reuters / Canal 26",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images.euronews.com/articles/stories/10/04/81/08/1200x675_cmsv2_acba85d6-4376-5b7f-ae80-af9cc8921319-10048108.jpg",
-     "fuente": "Euronews",
-     "credito": "AP Photo / Euronews",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Le%C3%B3n_XIV_visita_C%C3%B3rdoba%2C_Argentina_%2821%29.jpg/1280px-Le%C3%B3n_XIV_visita_C%C3%B3rdoba%2C_Argentina_%2821%29.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Gedankenstuecke / CC BY-SA 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé cómo fue la ceremonia",
-   "carrusel": [
-    {
-     "etiqueta": "La misa",
-     "titular": "Diez chicos abrieron la ceremonia",
-     "texto": "Niños de distintos países, entre ellos **Perú**, **Ecuador** y Vietnam, participaron de la procesión inicial. Antes, el Papa saludó a unas **4.000 personas** en la plaza."
-    },
-    {
-     "etiqueta": "El mensaje",
-     "titular": "Servir a los que más sufren",
-     "texto": "León XIV llamó a superar las **injusticias** y a ponerse al servicio de quienes están heridos y humillados. Es su **segunda** Navidad desde que fue elegido, en **mayo de 2025**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-liebre-exportacion-caida",
    "cat": "noticias",
    "volanta": "CAMPO",
@@ -1152,185 +1469,6 @@
      "etiqueta": "La respuesta",
      "titular": "“Lo prefería así”",
      "texto": "Dalma le dijo a **PrimiciasYa** que se **turnaban** para no coincidir. Según ella, quien manejaba el ingreso tenía trato con su tía y **no con ella**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-camila-giorgi-vuelve",
-   "cat": "deporte",
-   "volanta": "TENIS",
-   "titulo": "Camila Giorgi vuelve al tenis en enero, a tres meses de ser mamá",
-   "resumen": "La italiana, que se instaló en Buenos Aires tras dejar el circuito en 2024, confirmó su regreso al WTA Tour. La va a entrenar su marido.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/tenis/vuelve-al-circuito-femenino-despues-de-ser-madre-y-casi-tres-anos-despues-de-anunciar-su-retiro-nid24122026/",
-   "fecha": "2026-12-24T17:34:00-03:00",
-   "tanda": "2026-12-24-2316",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Volviste a algo que habías dejado? Contanos qué te animó",
-    "datoLocal": "La nota no menciona un vínculo con Rosario. El lazo argentino: vivió en Buenos Aires y su papá, Sergio, combatió en Malvinas.",
-    "ideaNota": "Hablar con tenistas y profes de clubes rosarinos que volvieron a competir después de ser madres"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/camila-giorgi-regresa-al-wta-tour-a-casi-tres-7ZQNJA44G5GBNFYIMIXLVCJCN4.jpg?auth=d24265a8a95e5d0137fe35cd0a6326868fd1256642feb0e6e925955747f12ad8&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "@camila_giorgi_official / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://photoresources.wtatennis.com/wta/photo/2026/11/16/939df386-59b0-415e-a07c-219aff1ba31e/GettyImages-1234702142.jpg",
-     "fuente": "WTA",
-     "credito": "Minas Panagiotakis / Getty Images / WTA",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Camila_Giorgi_vs_Johanna_Konta_-_14602063923.jpg/1280px-Camila_Giorgi_vs_Johanna_Konta_-_14602063923.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Tim Schofield / CC BY 2.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé cómo prepara la vuelta",
-   "carrusel": [
-    {
-     "etiqueta": "El regreso",
-     "titular": "Tres meses después del parto",
-     "texto": "Magnus, su hijo, nació el **19 de septiembre**. Ella cumple **35 años** la semana que viene y todavía arma el calendario junto a su marido, el extenista **Andreas Pasutti**."
-    },
-    {
-     "etiqueta": "Su carrera",
-     "titular": "Cuatro títulos y un puesto 26",
-     "texto": "Su gran golpe fue el **WTA 1000 de Montreal**, en 2021. En **2018** llegó a cuartos de Wimbledon y alcanzó el **26°** lugar del ranking."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-colo-barco-segundo-hijo",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "El Colo Barco será papá otra vez: lo contó en plena Nochebuena",
-   "resumen": "El futbolista y Yaz Jáureguy esperan su segundo hijo. Mostraron la ecografía junto al arbolito, con pijamas navideños.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/ratingcero/somos-cuatro-valentin-barco-confirmo-que-espera-otro-hijo-junto-yaz-jaureguy-n258038",
-   "fecha": "2026-12-24T19:37:00-03:00",
-   "tanda": "2026-12-24-2217",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Recibiste una noticia así en una Nochebuena? Contanos",
-    "datoLocal": "Las notas no mencionan un vínculo con Rosario. Barco tiene 22 años, juega en el Chelsea y podría cambiar de club en enero.",
-    "ideaNota": "Juntar historias de familias rosarinas que anunciaron un embarazo en las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/1e30e1bfb2fdb246a6a1eda9de5c1b54/adjuntos/326/imagenes/000/418/0000418552/1200x675/smart/colo-barco-y-flia.png",
-     "fuente": "C5N",
-     "credito": "Instagram de Valentín Barco y Yaz Jáureguy / C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/OJAVYRYHGRCAPMWJUF3LE66I5I.JPG?auth=547c563547b8bcf4b0de277f70abbe0d42379942d9b6df115fc3583eda906308&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "REUTERS / Tony O Brien",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/d485e7fc929664f00454efc0891c88f6/adjuntos/326/imagenes/000/304/0000304952/790x0/smart/valentin-colo-barco-yaz-jaureguy.jpg",
-     "fuente": "C5N",
-     "credito": "Instagram / C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-colo-barco-segundo-hijo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: MedicalPrudens / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo dieron la noticia",
-   "carrusel": [
-    {
-     "etiqueta": "El anuncio",
-     "titular": "“Nuestro mejor regalo”",
-     "texto": "Lo publicaron juntos en **Instagram**. En las fotos también aparece su hija **Gemma**, que nació el **28 de marzo de 2025** en Estrasburgo."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Su futuro en el Chelsea, en duda",
-     "texto": "Llegó al club inglés en **agosto** y podría irse a préstamo en **enero**. El **Napoli** suena como destino, pero no hay nada confirmado."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-plazo-fijo-dolar-tercer-ano",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "El plazo fijo le ganó al dólar otra vez, pero no a la inflación",
-   "resumen": "Quien renovó mes a mes durante 2026 sacó 11,7% en dólares, según GMA Capital. Contra los precios, en cambio, perdió 1,2%.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/las-tasas-en-pesos-le-volvieron-a-ganar-al-dolar-por-tercer-ano-consecutivo-nid24122026/",
-   "fecha": "2026-12-24T17:00:00-03:00",
-   "tanda": "2026-12-24-2217",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Si te sobra algo del aguinaldo, ¿plazo fijo, dólares o gastarlo?",
-    "datoLocal": "Para el ahorrista: el dólar oficial subió 11,8% en doce meses y la inflación acumulada a noviembre fue de 28,3%.",
-    "ideaNota": "Preguntar en la peatonal Córdoba qué hace la gente con sus ahorros a fin de año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elmonterizo.com/storage/articles/266931.webp",
-     "fuente": "El Monterizo",
-     "credito": "El Monterizo",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/05ce58508ee9-0.jpg",
-     "fuente": "Perfil",
-     "credito": "Cedoc Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-plazo-fijo-dolar-tercer-ano-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: elluisx / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números del año",
-   "carrusel": [
-    {
-     "etiqueta": "La racha",
-     "titular": "Tercer año seguido arriba del dólar",
-     "texto": "No pasaba desde **2015-2017**. Desde que asumió Milei, la estrategia de quedarse en pesos acumula **96%** de ganancia en dólares."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "2027 viene con más dudas",
-     "texto": "GMA Capital espera calma en el **primer semestre** y más presión sobre el dólar en el **segundo**, por las elecciones. Es una proyección, no un hecho."
     }
    ]
   },
@@ -1861,71 +1999,6 @@
    ]
   },
   {
-   "id": "2026-12-24-karadagian-serie-pelicula",
-   "cat": "noticias-am",
-   "volanta": "TITANES",
-   "titulo": "Vuelve Karadagian: preparan una serie y una película animada",
-   "resumen": "La productora Zeppelin Studio contará la vida del creador de Titanes en el Ring y llevará a sus personajes al cine. Los dos estrenos están previstos para 2027.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/espectaculos/cine/la-leyenda-continua-se-viene-una-serie-sobre-la-vida-de-martin-karadagian-el-creador-de-titanes-en-nid24122026/",
-   "fecha": "2026-12-24T17:22:00-03:00",
-   "tanda": "2026-12-24-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién era tu titán favorito?",
-    "datoLocal": "La película animada está pensada para los cines argentinos. Todavía no se anunciaron elenco, voces ni plataforma.",
-    "ideaNota": "Juntar recuerdos, figuritas y discos de Titanes en el Ring entre coleccionistas rosarinos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/MRSKRIQWNJBIZHCT2L6SNHH2I4.jpg?quality=75&auth=a0414b416cc5b61c3fa9b6283290e8ffbbfe870259e64005a39b46ceebff0371&width=1337",
-     "fuente": "Página 12",
-     "credito": "Redes sociales / Página 12",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://escribiendocine-s3.cdn.net.ar/s3i233/2026/12/escribiendocine/images/02/91/48/2914874_c712236a1e7ee3102a246a48535502c69697361bd81c04fb4ea891d63104a5a3/lg.webp?_v=v3-80",
-     "fuente": "EscribiendoCine",
-     "credito": "Zeppelin Studio",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/martin-VRABLJDQCJACRNOYAS3KBN4OWM.jpg?auth=c73257f5de5d373aca0b863029d8d76715847042823c4959c0fd1a17ec66e792&width=1200&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Archivo / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-karadagian-serie-pelicula-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: u_u6pzrdgu0x / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo serán los dos proyectos",
-   "carrusel": [
-    {
-     "etiqueta": "La serie",
-     "titular": "La vida del hombre detrás del campeón",
-     "texto": "Se llama, por ahora, **“Titán, la historia de Martín Karadagian”**. El guion es de **Leonel D’Agostino**."
-    },
-    {
-     "etiqueta": "La película",
-     "titular": "Los titanes, en versión animada",
-     "texto": "La escribe **Nicolás Zacman** y la dirección artística es de **Cielo Salviolo**. También planean shows de **lucha con público**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-espeleta-olimpico-avioneta",
    "cat": "noticias",
    "volanta": "NARCOTRÁFICO",
@@ -2101,71 +2174,6 @@
      "etiqueta": "El mercado",
      "titular": "Los que tienen pretendientes",
      "texto": "Por **Guch** aparecen Racing y Vitória; por **Regiardo**, Independiente; y por **Gómez Mattar**, un club inglés. También podría salir Reinatti."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-malvinas-burnham-navidad",
-   "cat": "noticias",
-   "volanta": "MALVINAS",
-   "titulo": "Malvinas: el mensaje navideño del premier británico a los isleños",
-   "resumen": "Andy Burnham reiteró que las islas seguirán bajo dominio británico mientras sus habitantes lo quieran. Es su primer saludo de Navidad como primer ministro.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/24/el-mensaje-del-primer-ministro-del-reino-unido-a-los-habitantes-de-las-islas-malvinas-por-navidad-seguiran-siendo-britanicas-mientras-ustedes-lo-deseen/",
-   "fecha": "2026-12-24T17:27:00-03:00",
-   "tanda": "2026-12-24-1819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo te cayó el mensaje del primer ministro británico?",
-    "datoLocal": "El saludo también fue para las tropas instaladas en las islas. La Argentina mantiene su reclamo de soberanía.",
-    "ideaNota": "Conversar con veteranos de Malvinas de Rosario sobre el mensaje"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/2535fc5d3ccd510131f155e8fa96172f/adjuntos/326/imagenes/000/418/0000418499/1200x675/smart/andy-burnham-saludo-navidad-24-12-26.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://buenosairesherald.com/wp-content/uploads/2026/09/Andy-Burnham.jpg",
-     "fuente": "Buenos Aires Herald",
-     "credito": "Buenos Aires Herald",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/9235f93d856f9056c66608aa6f366d6c/adjuntos/326/imagenes/000/417/0000417597/790x0/smart/las-islas-malvinas.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-malvinas-burnham-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: u_z3u7n7e7 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé el contexto de la tensión",
-   "carrusel": [
-    {
-     "etiqueta": "El mensaje",
-     "titular": "Un saludo con definición política",
-     "texto": "**Burnham** les habló a los isleños y a las **tropas**, y prometió nuevas **obras de infraestructura**."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Una relación con varios frentes",
-     "texto": "Hay una **denuncia penal argentina** por un avión que aterrizó en las islas el **9 de noviembre** y una disputa por el proyecto petrolero **Sea Lion**."
     }
    ]
   },
