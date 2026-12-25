@@ -1,7 +1,170 @@
 {
- "actualizado": "2026-12-25T06:19:15-03:00",
- "tanda": "2026-12-25-0619",
+ "actualizado": "2026-12-25T07:20:05-03:00",
+ "tanda": "2026-12-25-0720",
  "items": [
+  {
+   "id": "2026-12-24-soja-segunda-atraso-lluvias",
+   "cat": "noticias",
+   "volanta": "CAMPO",
+   "titulo": "Tanta lluvia frenó la soja: el mayor atraso en cinco años",
+   "resumen": "Falta sembrar el 42% de la soja de segunda en la región núcleo, unas 670 mil hectáreas. El dato es de la Bolsa de Comercio de Rosario.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/agro/los-excesos-hidricos-provocan-el-mayor-atraso-la-siembra-soja-segunda-cinco-anos-n10299392.html",
+   "fecha": "2026-12-24T17:15:00-03:00",
+   "tanda": "2026-12-25-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está el campo en tu zona? Mandanos tu foto",
+    "datoLocal": "En el sur santafesino, Bigand reporta plantas muertas por asfixia, y en María Susana hay lotes que se tienen que volver a sembrar.",
+    "ideaNota": "Visitar un campo cerca de Rosario y que un productor muestre cómo quedó el lote"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/7ee31655d5deda585845025ef4b522c4/adjuntos/203/imagenes/103/582/0103582084/642x0/smart/soja-cultivo.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-24-soja-segunda-atraso-lluvias-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: geralt / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://services.meteored.com/img/article/las-lluvias-no-dan-tregua-y-la-ventana-de-siembra-de-soja-se-cierra-el-campo-argentino-enfrenta-su-semana-mas-critica-1763816067869_1280.jpg",
+     "fuente": "Meteored",
+     "credito": "Bolsa de Cereales de Buenos Aires / Meteored",
+     "licencia": "medio",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá dónde llovió más",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Cayeron 80 milímetros en una semana",
+     "texto": "El promedio regional fue de **80,2 mm** en siete días. En **Gödeken** se juntaron **199 mm**, en Irigoyen 175 y en Pujato 141. La siembra avanzó apenas 8 puntos."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Se necesita una tregua del clima",
+     "texto": "El tiempo mejoraría entre la noche del **viernes 25** y la madrugada del sábado. En Pergamino calculan que al menos un **20%** se sembrará en **enero**, con menos rinde."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-papa-leon-misa-nochebuena",
+   "cat": "noticias",
+   "volanta": "NAVIDAD",
+   "titulo": "León XIV en Nochebuena: un pedido de paz ante 6.000 fieles",
+   "resumen": "El Papa encabezó la misa en la Basílica de San Pedro y sostuvo que las guerras no son un destino inevitable. Este viernes da la bendición Urbi et Orbi.",
+   "fuente": "Canal 26",
+   "url": "https://www.canal26.com/internacionales/2026/12/25/el-papa-leon-xiv-celebro-la-misa-de-nochebuena-en-el-vaticano-que-esta-paz-de-la-navidad-crezca-y-se-extienda-hoy-por-todo-el-mundo/",
+   "fecha": "2026-12-25T00:22:00-03:00",
+   "tanda": "2026-12-25-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué pedirías vos para esta Navidad?",
+    "datoLocal": "La bendición Urbi et Orbi estaba prevista para las 8 de la mañana, hora argentina.",
+    "ideaNota": "Ir a una misa de Navidad en la Catedral de Rosario y preguntar qué pidió la gente"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/X7UVRRTLYFAMTECN2VLEJLXIR4.jpeg?auth=9c6bf876923cde9578f399ae371b7030c9d78611796b97de3a6733e1bc537f20&smart=true&width=1200&height=675&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Reuters / Canal 26",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images.euronews.com/articles/stories/10/04/81/08/1200x675_cmsv2_acba85d6-4376-5b7f-ae80-af9cc8921319-10048108.jpg",
+     "fuente": "Euronews",
+     "credito": "AP Photo / Euronews",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Le%C3%B3n_XIV_visita_C%C3%B3rdoba%2C_Argentina_%2821%29.jpg/1280px-Le%C3%B3n_XIV_visita_C%C3%B3rdoba%2C_Argentina_%2821%29.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Gedankenstuecke / CC BY-SA 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Conocé cómo fue la ceremonia",
+   "carrusel": [
+    {
+     "etiqueta": "La misa",
+     "titular": "Diez chicos abrieron la ceremonia",
+     "texto": "Niños de distintos países, entre ellos **Perú**, **Ecuador** y Vietnam, participaron de la procesión inicial. Antes, el Papa saludó a unas **4.000 personas** en la plaza."
+    },
+    {
+     "etiqueta": "El mensaje",
+     "titular": "Servir a los que más sufren",
+     "texto": "León XIV llamó a superar las **injusticias** y a ponerse al servicio de quienes están heridos y humillados. Es su **segunda** Navidad desde que fue elegido, en **mayo de 2025**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-liebre-exportacion-caida",
+   "cat": "noticias",
+   "volanta": "CAMPO",
+   "titulo": "De plaga a negocio en crisis: qué pasa con la liebre",
+   "resumen": "La faena cayó casi 60% en una década y se exporta mucho menos. La especie llegó en 1888, cuando soltaron cuatro parejas en una estancia santafesina.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/agro/la-produccion-carne-liebre-esta-crisis-plaga-agricola-negocio-exportador-n10299400.html",
+   "fecha": "2026-12-25T06:15:00-03:00",
+   "tanda": "2026-12-25-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Probaste alguna vez la carne de liebre?",
+    "datoLocal": "Santa Fe tiene uno de los pocos frigoríficos que la procesan para vender afuera: hay seis en Buenos Aires y uno en Chubut.",
+    "ideaNota": "Preguntar en restaurantes y carnicerías de Rosario si alguien vende o cocina liebre"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/1f177c2986eab2c072222a758dc8fcec/adjuntos/203/imagenes/103/611/0103611713/1200x675/smart/liebre.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-liebre-exportacion-caida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: SvenZiegler / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué hay menos",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "De un millón a menos de la mitad",
+     "texto": "En 2015 se faenaron **1.168.273** liebres; en 2025, poco más de **475.000**. Las exportaciones bajaron de 2.068 toneladas en 2015 a **771** en 2024."
+    },
+    {
+     "etiqueta": "Las causas",
+     "titular": "Caza y campos sin refugio",
+     "texto": "Francisco Pescio, docente de la **UBA**, plantea dos **hipótesis**: demasiada caza y cultivos que les quitan refugio. Nadie sabe cuántas quedan, porque **faltan censos**."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-alerta-navidad-todo-el-dia",
    "cat": "alerta",
@@ -609,79 +772,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "2027 viene con más dudas",
      "texto": "GMA Capital espera calma en el **primer semestre** y más presión sobre el dólar en el **segundo**, por las elecciones. Es una proyección, no un hecho."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-buen-pastor-cena-nochebuena",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "Nochebuena compartida: 600 porciones de asado para no cenar solo",
-   "resumen": "La parroquia del Buen Pastor armó otra vez su gran mesa navideña para personas en situación de calle, familias que la pasan mal y gente sola.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/viva-la-radio-rosario/navidad-solidaria-en-rosario-no-le-cambiamos-la-vida-le-cambiamos-una-noche_624764",
-   "fecha": "2026-12-24T18:15:00-03:00",
-   "tanda": "2026-12-24-2118",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien que esta noche cocina para otros? Etiquetalo",
-    "datoLocal": "La cena de este año se mudó a un predio municipal en Gálvez y Buenos Aires, a una cuadra del lugar de siempre.",
-    "ideaNota": "Volver el 25 a la parroquia y contar cómo salió la noche con voluntarios y comensales"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/597d6236-3421-4a90-976a-1aff88d62a57.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/asado-de-nochebuena.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/4c2ae250-d27c-451e-97f4-711f29685200.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/Nochebuena-solidaria-en-Rosario-preparan-un-asado-para-600-personas-en-el-Buen-Pastor.webp",
-     "fuente": "Rosario la Ciudad",
-     "credito": "Rosario la Ciudad",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-buen-pastor-cena-nochebuena-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: webandi / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo es la noche del Buen Pastor",
-   "carrusel": [
-    {
-     "etiqueta": "La mesa",
-     "titular": "Música, baile y comida al aire libre",
-     "texto": "La recepción estaba prevista desde las **20** en Gálvez y Buenos Aires. Colaboran voluntarios de varias organizaciones y el refugio **Sol de Noche**."
-    },
-    {
-     "etiqueta": "Por qué lo hacen",
-     "titular": "“Le cambiamos una noche”",
-     "texto": "Así lo resume el sacerdote **Gonzalo Caroni**. Según contó, el año pasado fueron unas **500 personas** y por eso esta vez prepararon más comida."
     }
    ]
   },
@@ -2114,63 +2204,6 @@
    ]
   },
   {
-   "id": "2026-12-24-controles-rutas-santa-fe-navidad",
-   "cat": "ahora",
-   "volanta": "RUTAS",
-   "titulo": "¿Manejás esta noche? Controles en las rutas de Santa Fe",
-   "resumen": "La Provincia montó operativos de alcoholemia, velocidad y papeles para hoy y mañana. Se repiten el 31 de diciembre y el 1 de enero.",
-   "fuente": "UNO Santa Fe",
-   "url": "https://www.unosantafe.com.ar/santa-fe/santa-fe-refuerza-los-controles-las-rutas-navidad-y-ano-nuevo-n10299404.html",
-   "fecha": "2026-12-24T12:50:00-03:00",
-   "tanda": "2026-12-24-1621",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién es el conductor designado en tu familia?",
-    "datoLocal": "Los puestos están en los principales corredores de la provincia. No se difundió en qué rutas ni a qué hora.",
-    "ideaNota": "Acompañar un control a la salida de Rosario y mostrar qué piden"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a1fab08894f8fd1a6ee4c7e41e33e7e4/adjuntos/204/imagenes/103/611/0103611781/1200x675/smart/d8d523f0-cc8a-49f8-9804-da7325cff077.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "Gobierno de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/56270.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-controles-rutas-santa-fe-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: miguelrd68 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué papeles tenés que llevar",
-   "carrusel": [
-    {
-     "etiqueta": "En la guantera",
-     "titular": "Sirven los documentos digitales",
-     "texto": "**DNI**, licencia, seguro, tarjeta verde y **RTO**. La licencia puede ser **digital**. Sumá matafuego y balizas; si tenés GNC, su autorización."
-    },
-    {
-     "etiqueta": "Qué miran",
-     "titular": "No es solo la alcoholemia",
-     "texto": "También revisan **velocidad**, cinturón, casco y **cantidad de pasajeros**. El estado de las rutas se informa en X, en **@RedSegVial**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-benito-auto-reparado-taller",
    "cat": "viral",
    "volanta": "ROSARIO",
@@ -2403,79 +2436,6 @@
      "etiqueta": "El 31",
      "titular": "Depende de cada entidad",
      "texto": "El Central **invitó** a bancos y casas de cambio a sumarse al asueto. Si lo hacen, serían **cuatro días** sin sucursales. La operatoria **digital** seguiría funcionando."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-colecta-incendio-italia-9-de-julio",
-   "cat": "noticias",
-   "volanta": "SOLIDARIDAD",
-   "titulo": "Incendio en Italia y 9 de Julio: colecta para una familia",
-   "resumen": "Ana, Darío y su hijo Enzo viven justo arriba de donde empezó el fuego. Sus vecinos juntan plata para los gastos urgentes.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/lanzaron-una-colecta-para-una-familia-del-edificio-del-centro-que-se-incendio-el-lunes-20261224-0012.html",
-   "fecha": "2026-12-24T09:13:00-03:00",
-   "tanda": "2026-12-24-1221",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Podés dar una mano? Compartilo para que llegue a más gente",
-    "datoLocal": "Pasó en el centro de Rosario, en un edificio de ocho pisos de Italia y 9 de Julio. Se ayuda por transferencia al alias ANAPAIVA.85.",
-    "ideaNota": "Visitar a la familia, mostrar cómo quedó el departamento y contar qué les falta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798114146831/sites/rosario3/img/2026/12/24/befunky-collage_-26-.jpg_674070907.jpg",
-     "fuente": "Rosario3",
-     "credito": "Gentileza de la familia / Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/b0375b14043e619e199f336f2114a441/adjuntos/203/imagenes/103/606/0103606641/1200x675/smart/fuga-gas.jpg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/76a0951829bb5d4dc5b38f6ef7a6f882/adjuntos/203/imagenes/103/606/0103606642/642x0/smart/fuga-gas01.jpg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/d3ceedbe894f89ba3ae3e9a3655b030e/adjuntos/203/imagenes/103/606/0103606643/642x0/smart/fuga-gas02.jpg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-colecta-incendio-italia-9-de-julio-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Hinnerwaeldler / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó y cómo ayudar",
-   "carrusel": [
-    {
-     "etiqueta": "Los daños",
-     "titular": "El calor arruinó el primer piso",
-     "texto": "El fuego empezó el **lunes 21** en el acceso a la cochera y llegó al gabinete de gas. En el departamento se cayeron revoques y quedaron **artefactos inutilizados**."
-    },
-    {
-     "etiqueta": "Cómo ayudar",
-     "titular": "Un alias para colaborar",
-     "texto": "El alias es **ANAPAIVA.85**, a nombre de **Ana Beatriz Paiva** (Banco Macro). La idea es cubrir lo urgente hasta que se defina si responde el **seguro**."
     }
    ]
   },
