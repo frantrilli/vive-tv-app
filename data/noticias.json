@@ -1,7 +1,414 @@
 {
- "actualizado": "2026-12-25T10:19:42-03:00",
- "tanda": "2026-12-25-1019",
+ "actualizado": "2026-12-25T11:20:23-03:00",
+ "tanda": "2026-12-25-1120",
  "items": [
+  {
+   "id": "2026-12-25-rosario-centro-vacio-navidad",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "El día después: así amaneció el centro de Rosario en Navidad",
+   "resumen": "Persianas bajas, casi nadie en las peatonales y muy pocos autos. La postal contrasta con el ritmo de compras de los días previos.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://cadena3.com/noticia/sociedad/rosario-amanecio-con-calles-tranquilas-y-poco-movimiento-en-navidad_624857",
+   "fecha": "2026-12-25T10:15:00-03:00",
+   "tanda": "2026-12-25-1120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está tu barrio esta Navidad? Mandanos una foto",
+    "datoLocal": "Los colectivos circulan con frecuencia de feriado y sigue la alerta amarilla por tormentas durante todo el viernes.",
+    "ideaNota": "Salir con la cámara por las peatonales y la costanera y hablar con quienes trabajan en Navidad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/4aa17533-f7ec-461f-a0ae-b89c5508800b.jpg?width=1200&height=723",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/492ac8ab34e674f51f6ff4e482f72454/adjuntos/203/imagenes/102/109/0102109041/1200x675/smart/image-2024-12-31t155731816jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital (31/12/2024)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-rosario-centro-vacio-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlarconAudiovisual / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá cómo está la ciudad hoy",
+   "carrusel": [
+    {
+     "etiqueta": "La postal",
+     "titular": "Las peatonales, casi desiertas",
+     "texto": "Hasta el **miércoles** se llenaban de gente comprando regalos. Este **viernes 25** los locales del microcentro no abrieron y en algunas zonas casi no pasaban autos."
+    },
+    {
+     "etiqueta": "Para salir",
+     "titular": "Colectivos con horario de feriado",
+     "texto": "El transporte urbano funciona con **frecuencias de feriado**. Si vas a moverte, mirá el cielo: rige una **alerta amarilla** por tormentas todo el día en Rosario y la región."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-alerta-naranja-entre-rios",
+   "cat": "alerta",
+   "volanta": "CLIMA",
+   "titulo": "Alerta naranja en Entre Ríos: qué nivel le toca a Rosario",
+   "resumen": "El aviso más fuerte abarca el este entrerriano, con hasta 120 milímetros. El centro y el sur de Santa Fe siguen en amarillo.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/clima/navidad-bajo-alerta-naranja-y-amarilla-por-tormentas-en-ocho-provincias-las-zonas-afectadas_624824",
+   "fecha": "2026-12-25T08:21:00-03:00",
+   "tanda": "2026-12-25-1120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés planes de viajar a Entre Ríos este fin de semana?",
+    "datoLocal": "Rosario está en la zona amarilla: se esperan de 40 a 70 milímetros y ráfagas de hasta 90 km/h.",
+    "ideaNota": "Consultar a Protección Civil cómo se prepara la ciudad y hablar con quienes cruzan el puente a Victoria"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://entremediosweb.com/wp-content/uploads/2026/12/alerta-naranja-tormentas-parana-entre-rios-navidad-1024x640.jpg",
+     "fuente": "Entremediosweb",
+     "credito": "Entremediosweb",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/a036169c-76ed-4978-90db-07f06c432f57.jpg?width=1200&height=900",
+     "fuente": "Cadena 3",
+     "credito": "Daniel Cáceres / Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-alerta-naranja-entre-rios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Felix-Mittermeier / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se espera en cada zona",
+   "carrusel": [
+    {
+     "etiqueta": "Nivel naranja",
+     "titular": "El este entrerriano, lo más complicado",
+     "texto": "Cerca del **río Uruguay** podrían caer entre **70 y 120 milímetros**, con ráfagas de más de **100 km/h**. Es el pronóstico del Servicio Meteorológico difundido a las 6:23."
+    },
+    {
+     "etiqueta": "Nivel amarillo",
+     "titular": "Santa Fe, entre las provincias con aviso",
+     "texto": "En el **centro y el sur** santafesino se prevén de **40 a 70 milímetros** y viento de hasta **90 km/h**. En total hay **ocho provincias** con algún nivel de alerta."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-vuelco-villa-elisa-adolescente",
+   "cat": "noticias",
+   "volanta": "ENTRE RÍOS",
+   "titulo": "Un chico de 17 años murió en un vuelco en la madrugada de Navidad",
+   "resumen": "Iba con dos familiares por la ruta 130, cerca de Villa Elisa. Ellos quedaron internados y todavía se investiga por qué volcó el auto.",
+   "fuente": "Estación Plus",
+   "url": "https://estacionplus.com.ar/contenido/95101/dolor-en-navidad-murio-un-adolescente-tras-un-violento-vuelco-en-entre-rios",
+   "fecha": "2026-12-25T10:59:00-03:00",
+   "tanda": "2026-12-25-1120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hace falta para que haya menos choques en las Fiestas?",
+    "datoLocal": "Si volvés a Rosario por rutas entrerrianas, ojo: hay alertas por tormenta en toda la provincia.",
+    "ideaNota": "Hablar con la Agencia Provincial de Seguridad Vial sobre los controles de regreso del fin de semana largo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://ahora.com.ar/wp-content/uploads/2024/07/Luces-patrullero-Parana-Entre-Rios-Policia.jpg",
+     "fuente": "Ahora",
+     "credito": "Ahora",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.analisisdigital.com.ar/sites/default/files/imagenes/noticiasDigitales/comisaria-15.jpg",
+     "fuente": "Análisis Digital",
+     "credito": "Análisis Digital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-vuelco-villa-elisa-adolescente-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: diegoparra / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe del accidente",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "El auto se fue a la banquina",
+     "texto": "Fue cerca de las **4:30** en el **kilómetro 12**. Según la primera reconstrucción, el Renault Mégane tocó la banquina, cruzó de carril, dio contra el guardarraíl y volcó."
+    },
+    {
+     "etiqueta": "Otra víctima",
+     "titular": "Un peatón, atropellado en la ruta 127",
+     "texto": "Una hora antes, un hombre de **58 años** había muerto embestido por un auto en **San Jaime de la Frontera**. Las circunstancias también están bajo investigación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-controles-alcoholemia-balance-navidad",
+   "cat": "noticias",
+   "volanta": "CONTROLES",
+   "titulo": "Alcoholemia en Navidad: 23 positivos en CABA y un pico de 2,03",
+   "resumen": "La Ciudad hizo 4.511 pruebas entre Nochebuena y la mañana del 25. Además, 17 personas fueron atendidas por heridas con pirotecnia.",
+   "fuente": "Clarín",
+   "url": "https://www.clarin.com/sociedad/navidad-ciudad-23-conductores-alcoholemia-positiva-17-heridos-pirotecnia_0_pNPrFTHtRM.html",
+   "fecha": "2026-12-25T09:53:00-03:00",
+   "tanda": "2026-12-25-1120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te hicieron un control de alcoholemia en estas Fiestas?",
+    "datoLocal": "Son datos de Buenos Aires. El balance de Rosario de esta Navidad no lo encontramos publicado todavía.",
+    "ideaNota": "Pedirle a la Municipalidad y al Heca los números de Rosario: positivos, autos remitidos y heridos por pirotecnia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.clarin.com/img/2026/12/25/S_vfFq4_F_1200x630__1.jpg",
+     "fuente": "Clarín",
+     "credito": "Clarín",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.clarin.com/img/2026/12/25/wnmHxgsy9_720x0__1.jpg",
+     "fuente": "Clarín",
+     "credito": "Clarín",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/YIXU2DE4FZCVHAPBM3VB57MGRQ.jpg?auth=4bbe0157b99dea7070863bfd2025adc18bc25778f159a7dc34b361f71783f327&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-controles-alcoholemia-balance-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: miguelrd68 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la noche",
+   "carrusel": [
+    {
+     "etiqueta": "Al volante",
+     "titular": "Nueve superaron el gramo",
+     "texto": "De los **23 positivos**, 14 dieron entre 0,5 y 0,99 gramos por litro y **nueve pasaron de 1**. A todos les retuvieron la licencia y el vehículo."
+    },
+    {
+     "etiqueta": "Pirotecnia",
+     "titular": "Ojos y quemaduras",
+     "texto": "Hubo **ocho** atendidos en el Santa Lucía, **cinco** en el Lagleyze y **cuatro** en el Hospital de Quemados. El recuento llega hasta las **7 de la mañana** del 25."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-kreiner-asalto-cientifico",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Un físico nuclear denunció que lo golpearon y ataron en su casa",
+   "resumen": "Andrés Kreiner contó que cuatro encapuchados los atacaron a él y a su esposa, la vicerrectora de la UNSAM. No se informaron detenidos.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/ciencia-y-tecnologia/golpearon-y-maniataron-a-un-cientifico-critico-del-ajuste-de-milei-y-lo-llamaron-superkirchnerista-aHKfo7Q1iwRN",
+   "fecha": "2026-12-24T20:03:00-03:00",
+   "tanda": "2026-12-25-1120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué debería investigar primero la Justicia en este caso?",
+    "datoLocal": "La UBA y la UNSAM repudiaron el ataque y pidieron que se investigue.",
+    "ideaNota": "Consultar a investigadores de la UNR y del Conicet Rosario por la repercusión del caso en la comunidad científica"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/44d7540bf373-viernes-28-de-noviembre-de-2025-2026-12-24t183907473.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.fundacionkonex.org/custom/web/data/imagenes/repositorio/2023/06/26/18750/20230626033441c5b0e320851cc00a65cd50d1a1ba41e9.jpg",
+     "fuente": "Fundación Konex",
+     "credito": "Fundación Konex",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-24-kreiner-asalto-cientifico-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué está confirmado y qué no",
+   "carrusel": [
+    {
+     "etiqueta": "La denuncia",
+     "titular": "Más de una hora dentro de la casa",
+     "texto": "Fue el **martes 22**. Según Kreiner, los atacantes exigían dinero, lo llamaron **“superkirchnerista”** y le dijeron que los vigilaban desde hacía **un año**."
+    },
+    {
+     "etiqueta": "Lo que falta saber",
+     "titular": "El motivo no está establecido",
+     "texto": "Las referencias políticas surgen del **relato de la víctima**. Las notas no informan **detenidos** ni precisan si hubo robo. Las universidades reclaman una investigación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-lali-rosemblat-primera-navidad",
+   "cat": "noticias-am",
+   "volanta": "FAMOSOS",
+   "titulo": "Lali y Rosemblat, a las risas en su primera Navidad de casados",
+   "resumen": "La cantante compartió fotos de la cena de Nochebuena con un saludo para sus seguidores, un día después del cruce de Pedro con Milei.",
+   "fuente": "Canal 26",
+   "url": "https://www.canal26.com/espectaculos/2026/12/25/lali-esposito-y-pedro-rosemblat-celebraron-su-primera-navidad-como-matrimonio-y-dejaron-un-mensaje-especial-los-queremos-mucho/",
+   "fecha": "2026-12-25T10:52:00-03:00",
+   "tanda": "2026-12-25-1120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Subiste foto de Nochebuena o la pasaste sin celular?",
+    "datoLocal": "La nota no tiene un dato rosarino. Las fotos están en la cuenta de Instagram de Lali.",
+    "ideaNota": "Armar un álbum con las fotos de Nochebuena que manden los seguidores de Vive TV"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/FAU35AR75NHQTKUTVUM3ZIJZZ4.jpeg?auth=71a2a3e99eac62b5c2b8119dfdd5d1717e6565eb53c8dc8027f91a7899f906e4&smart=true&width=1200&height=1479&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Instagram de Lali Espósito / Canal 26",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/VHTNZIJYXREWDFO7N2GEMJB66I.jpeg?auth=e3fe38dc2a0cf67244dd20f2c569d620c3b085eb79e0d20c1e0ecc725c3ff6f8&smart=true&width=1200&height=1480&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Instagram de Lali Espósito / Canal 26",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-lali-rosemblat-primera-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jplenio / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue la noche de la pareja",
+   "carrusel": [
+    {
+     "etiqueta": "El saludo",
+     "titular": "Unas fotos movidas y un mensaje",
+     "texto": "Pasada la medianoche, Lali escribió **“Los queremos mucho”**. Entre los comentarios apareció el de **Marcela Amado**, la mamá de Pedro, que les dejó su cariño."
+    },
+    {
+     "etiqueta": "La pareja",
+     "titular": "Se casaron hace menos de dos meses",
+     "texto": "La boda fue el **31 de octubre** en una casona de **San Telmo**. Ofició la ceremonia el humorista **Martín Rechimuzzi**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-wanda-nara-navidad-uruguay",
+   "cat": "noticias-am",
+   "volanta": "FAMOSOS",
+   "titulo": "Wanda pasó la Navidad en Uruguay y le puso apodo a Migueles",
+   "resumen": "Estuvo con sus hijos, su mamá y su novio, que se encargó de la parrilla. En las redes lo llamó “mi papito Noel”.",
+   "fuente": "Ciudad Magazine",
+   "url": "https://www.ciudad.com.ar/espectaculos/2026/12/25/wanda-nara-mostro-como-fue-su-navidad-de-lujo-en-uruguay-amor-regalos-y-un-look-rojo-infartante/",
+   "fecha": "2026-12-25T10:03:00-03:00",
+   "tanda": "2026-12-25-1120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "En tu casa, ¿quién se hizo cargo del asado de Nochebuena?",
+    "datoLocal": "La nota no tiene un dato rosarino. Sirve para preguntar por las costumbres de cada familia.",
+    "ideaNota": "Preguntar en la calle quién cocinó en Nochebuena y cuál fue el plato que no falló"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/VQ4YEX5M6JCGPMFSFVXRIKZWGM.jpg?auth=5180564c5a73a1a9c7f43a2704e68bfd811bf0076f70700dba0b952f95b13775&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ciudad.com.ar/resizer/v2/asi-fue-la-navidad-de-wanda-nara-en-uruguay-fotos-de-instagram-KRTYKSKIJ5DURHEUGUWAW5FD7Q.jpg?auth=61ac2e9e8173a73724a4a80c5da36651db6ba7734bebdd708962789d10141e7f&width=767",
+     "fuente": "Ciudad Magazine",
+     "credito": "Instagram de Wanda Nara / Ciudad Magazine",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-wanda-nara-navidad-uruguay-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: monicore / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes estuvieron en la mesa",
+   "carrusel": [
+    {
+     "etiqueta": "La noche",
+     "titular": "Parrilla, velas y moños rojos",
+     "texto": "La cena fue en su casa de la playa. **Martín Migueles** hizo el asado y **Francesca**, hija de Wanda, preparó un postre de **frambuesas con chocolate**."
+    },
+    {
+     "etiqueta": "La ausente",
+     "titular": "Zaira eligió la Patagonia",
+     "texto": "Su hermana no estuvo: viajó a **San Martín de los Andes** con **Jakob von Plessen** y sus hijos. Sí estuvo **Nora Colosimo**, la mamá de las dos."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-atn-inundaciones-provincias",
    "cat": "noticias",
@@ -616,63 +1023,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Dos finales con River a la vista",
      "texto": "En 2027 se medirán por la **Supercopa Argentina** y la **Supercopa Internacional**. Los hinchas ya piden la **Libertadores**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-marchesin-estudiantes",
-   "cat": "deporte",
-   "volanta": "MERCADO",
-   "titulo": "Marchesín deja Boca y tiene todo encaminado con Estudiantes",
-   "resumen": "El arquero de 38 años queda libre el 31 de diciembre. Si se confirma, podría debutar justo contra su ex equipo.",
-   "fuente": "La Gaceta",
-   "url": "https://www.lagaceta.com.ar/nota/1168351/deportes/marchesin-deja-boca-lo-enfrentaria-primera-fecha-apertura-estudiantes.html",
-   "fecha": "2026-12-24T15:04:00-03:00",
-   "tanda": "2026-12-25-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hizo bien Boca en no renovarle a Marchesín?",
-    "datoLocal": "El Apertura arranca en enero: Estudiantes recibe a Boca el 24, en la primera fecha.",
-    "ideaNota": "Armar un repaso de los arqueros que tendrán Newell’s y Central para 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.urgente24.com/p/6b3a1aecec2f1ff73eeaa6fcc15c5fb8/adjuntos/319/imagenes/003/523/0003523316/agustin-marchesin-boca-racing.jpg?2026-12-10-17-17-37",
-     "fuente": "Urgente24",
-     "credito": "Mariano Sánchez / Archivo NA",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://assets.mdzol.com/social/2004398-ceccb8bb7e.jpg",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-24-marchesin-estudiantes-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Los números que dejó en Boca",
-   "carrusel": [
-    {
-     "etiqueta": "Su paso",
-     "titular": "53 partidos y 23 vallas invictas",
-     "texto": "Recibió **40 goles** en **53 partidos**. Una lesión de rodilla lo sacó ocho meses y **Álvaro Montero** se quedó con el arco."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "El contrato, sin confirmar",
-     "texto": "Estudiantes busca arquero tras el retiro de **Muslera**. Unos hablan de un vínculo por **un año** y otros, por **dos**. Todavía no hubo anuncio oficial."
     }
    ]
   },
@@ -1335,71 +1685,6 @@
    ]
   },
   {
-   "id": "2026-12-24-san-lorenzo-cuatro-inhibiciones",
-   "cat": "deporte",
-   "volanta": "SAN LORENZO",
-   "titulo": "San Lorenzo pasa la Navidad con cuatro inhibiciones de la FIFA",
-   "resumen": "Hasta que no las levante, el Ciclón no puede sumar jugadores para 2027. Necesita más de 3 millones de dólares.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/deportes/san-lorenzo-enfrenta-severas-sanciones-de-la-fifa-en-plena-navidad_624793",
-   "fecha": "2026-12-24T23:00:00-03:00",
-   "tanda": "2026-12-25-0016",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Los dirigentes deberían responder con su plata por las deudas de los clubes?",
-    "datoLocal": "La nota no menciona un vínculo con Rosario. El dato clave: con las inhibiciones vigentes, el club no puede incorporar para la temporada 2027.",
-    "ideaNota": "Consultar a Newell’s y a Central si tienen reclamos abiertos en la FIFA antes del mercado de pases"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/20746bf9-76a6-4f57-8eb2-fe4b13871d81.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Agencia NA / Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn.eldestapeweb.com/eldestape/122026/1796748868418/san-lorenzo-crisis-inhibicion-fifa-2027-jpg..jpg?cw=1600&ch=900&ma=4",
-     "fuente": "El Destape",
-     "credito": "El Destape",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Platea_Norte_Nuevo_Gasometro.jpg/1280px-Platea_Norte_Nuevo_Gasometro.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Nicocuervo95 / CC BY-SA 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-24-san-lorenzo-cuatro-inhibiciones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate a quién le debe el club",
-   "carrusel": [
-    {
-     "etiqueta": "Los reclamos",
-     "titular": "Del Torito al pase de Tripichio",
-     "texto": "El uruguayo **Diego “Torito” Rodríguez** reclama **1 millón de dólares** por un plan de pagos incumplido. La **cuarta** sanción es una multa por un trámite del pase de Nicolás Tripichio."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El club va a apelar",
-     "texto": "San Lorenzo busca frenar el reclamo de Rodríguez, sin garantías. En lo político, la oposición **rechazó** gobernar en conjunto hasta las elecciones de **diciembre de 2027**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-dalma-responde-kitty",
    "cat": "noticias-am",
    "volanta": "MARADONA",
@@ -1537,128 +1822,6 @@
    ]
   },
   {
-   "id": "2026-12-24-rosatti-camara-excarcelacion",
-   "cat": "noticias",
-   "volanta": "JUSTICIA",
-   "titulo": "Camioneta de Rosatti: los dos acusados pasan la Navidad presos",
-   "resumen": "La Cámara del Crimen no los excarceló. Están acusados de intentar robar el vehículo oficial del presidente de la Corte, frente a Tribunales.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/politica-y-economia/rechazaron-liberar-acusados-por-intimidaciones-a-rosatti-quien-las-habia-vinculado-con-rosario_624716",
-   "fecha": "2026-12-24T16:12:00-03:00",
-   "tanda": "2026-12-24-2118",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés que fue un robo al voleo o algo más?",
-    "datoLocal": "Rosatti dijo que estos episodios empezaron tras un viaje a Rosario en el que preguntó por el narcotráfico. La causa no probó ese vínculo.",
-    "ideaNota": "Consultar a un especialista en seguridad de Rosario qué se sabe y qué no de esa conexión"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/5d92f236-9b0d-4dba-b5dd-69eaf70494f3.jpg?width=1200&height=776",
-     "fuente": "Cadena 3",
-     "credito": "NA",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/49b88beff87d6cf40da45275a99fe71c/adjuntos/268/imagenes/003/920/0003920601/1200x675/smart/plenario-consejo-la-magistratura-1-rosatti.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-rosatti-camara-excarcelacion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué encontró la investigación",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "Un destornillador y una radio",
-     "texto": "Fue el **17 de diciembre** en Uruguay al 500, en Buenos Aires. Les secuestraron un equipo de radio con antena y llegaron en un auto **radicado en Santa Fe**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Audiencia el 29 de diciembre",
-     "texto": "El expediente ya está en el **Tribunal Oral 8**. Todavía no se estableció que este caso y los anteriores contra Rosatti sean parte de **una misma trama**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-campazzo-fractura-costilla",
-   "cat": "deporte",
-   "volanta": "BÁSQUET",
-   "titulo": "Campazzo se fracturó una costilla y se pierde el clásico español",
-   "resumen": "El Real Madrid confirmó la lesión del base cordobés, pero no dio plazos. Medios deportivos estiman entre tres y seis semanas de baja.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/deportes/el-real-madrid-confirmo-que-facundo-campazzo-sufrio-una-fractura-en-una-costilla_624717",
-   "fecha": "2026-12-24T16:19:00-03:00",
-   "tanda": "2026-12-24-2118",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Llega Facu a la próxima ventana de la Selección?",
-    "datoLocal": "Campazzo apunta a estar en la última ventana de Eliminatorias rumbo al Mundial de Qatar 2027. Argentina ya está clasificada.",
-    "ideaNota": "Hablar con un kinesiólogo deportivo de Rosario sobre cómo se recupera una costilla fracturada"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://okdiario.com/img/2026/12/24/imagen_recortada-2026-12-24t133657.369.jpg",
-     "fuente": "OKDiario",
-     "credito": "Getty",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/059c313e-52d4-4d80-8191-fe32bbf9db7e.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Real Madrid",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.analisisdigital.com.ar/sites/default/files/imagenes/noticiasDigitales/campazzo.jpg",
-     "fuente": "Análisis Digital",
-     "credito": "Análisis Digital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-campazzo-fractura-costilla-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tortugamediaservices / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué partidos se pierde",
-   "carrusel": [
-    {
-     "etiqueta": "La lesión",
-     "titular": "Décima costilla izquierda",
-     "texto": "Se habría golpeado el **martes 22** ante Virtus Bolonia por la Euroliga. Ese día jugó **nueve minutos** y terminó expulsado."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Afuera ante Barcelona y Dubái",
-     "texto": "El clásico es el **domingo 27** y el cruce con Dubái, el **martes 29**. Si se cumplen las estimaciones, volvería a comienzos de febrero."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-milei-arbolito-saludos-navidad",
    "cat": "noticias",
    "volanta": "NAVIDAD",
@@ -1727,79 +1890,6 @@
      "etiqueta": "Otro tono",
      "titular": "Kicillof habló de un año difícil",
      "texto": "El gobernador bonaerense definió 2026 como **complejo** y dijo que en **2027** van a trabajar muy duro. Milei pasa la Navidad en la **Quinta de Olivos**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-faustino-oro-dona-olimpia",
-   "cat": "deporte",
-   "volanta": "FAUSTINO ORO",
-   "titulo": "Faustino Oro regala su Olimpia: la estatuilla irá a su club",
-   "resumen": "El ajedrecista de 13 años habló por primera vez de la polémica. Le dará el premio a Torre Blanca y se lo dedica al deporte argentino.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/faustino-oro-rompio-el-silencio-tras-la-rectificacion-de-los-premios-olimpia-que-hara-con-su-nid24122026/",
-   "fecha": "2026-12-24T19:05:00-03:00",
-   "tanda": "2026-12-24-2017",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué te pareció el gesto de Faustino?",
-    "datoLocal": "El premio todavía no está en sus manos: los organizadores prometieron dárselo en los próximos días.",
-    "ideaNota": "Ir a un club de ajedrez de Rosario y preguntarles a los chicos qué harían con un premio así"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/SKTE7AIGTRFBPMJEBXHBTVW7OU.jpg?auth=f9697236e9c9025a4e661e0a33c7c7f9de0e5ea38f16c8bf51e9a2a16eadd2a8&height=630&width=1200&quality=70&smart=true",
-     "fuente": "Canal 26",
-     "credito": "X / @hernansartori",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/23/m_1798057926_305.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/PCBKYKID4VBZXJUKBPHQTHUOJM.webp?auth=73d34451150a670b0ff5a87613bd40c42dff957e7e0a69e0a3c26842481b3be3&smart=true&width=1200&height=720&quality=70",
-     "fuente": "Canal 26",
-     "credito": "NA",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/faustino-oro-se-pronuncio-sobre-la-rectificacion-ADYG5DL34NHJ3BRXZ2SEX3RYGQ.JPG?auth=8722936c17ea7f93aab693c1e37b5ecf058ad2992bca6494a5267d7ecc866298&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Gonzalo Colini / Círculo de Periodistas Deportivos",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-faustino-oro-dona-olimpia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: klimkin / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué escribió Faustino",
-   "carrusel": [
-    {
-     "etiqueta": "Su mensaje",
-     "titular": "Aprender de los errores",
-     "texto": "Lo publicó este jueves en **X**. Comparó lo que pasó con una partida: hay que mirarla como fue. Dijo que valora sobre todo el **reconocimiento de sus pares**."
-    },
-    {
-     "etiqueta": "Cómo se llegó",
-     "titular": "Dos ganadores, un solo anuncio",
-     "texto": "En la gala del **lunes 21** solo subió **Leandro Paredes**. Después, los organizadores admitieron que Faustino también había ganado y hablaron de un error."
     }
    ]
   },
@@ -1922,79 +2012,6 @@
      "etiqueta": "Santa Fe",
      "titular": "Preparan un tercer centro",
      "texto": "Se levanta en **Colastiné Norte** y ya tiene **31 módulos** terminados. En la ciudad hay **329 personas** repartidas en dos centros de asistencia."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-seleccion-amistoso-japon",
-   "cat": "deporte",
-   "volanta": "SELECCIÓN",
-   "titulo": "Japón asoma como rival de Argentina en marzo de 2027",
-   "resumen": "El amistoso estaría acordado, pero todavía no hay sede ni anuncio oficial. Sería parte de la preparación para las Eliminatorias.",
-   "fuente": "MDZ",
-   "url": "https://www.mdzol.com/deportes/2026/12/24/el-destacado-amistoso-que-podria-jugar-la-seleccion-argentina-en-marzo-ante-un-rival-asiatico-2004575.html",
-   "fecha": "2026-12-24T18:00:00-03:00",
-   "tanda": "2026-12-24-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gusta Japón como rival o preferís otro?",
-    "datoLocal": "Las Eliminatorias arrancarían en la segunda mitad de 2027, así que este sería uno de los primeros ensayos del equipo de Scaloni.",
-    "ideaNota": "Preguntar en la calle a quién convocarían para el primer partido del año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/77Ur5n7ojQd_edCj9mXiAVuQp8ybvAssTp0999Lw0t8/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTUwLzAwMDE5NTAwMDguanBn",
-     "fuente": "MDZ",
-     "credito": "@jfa_samuraiblue / MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariopopular.com.ar/p/7e1580fc849e8fa488c02a73c3c7b7d2/adjuntos/143/imagenes/008/270/0008270815/1200x675/smart/argentina_3.jpg",
-     "fuente": "Diario Popular",
-     "credito": "Diario Popular",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/87e30a16541d7f249cc18c0de01b76d6/adjuntos/204/imagenes/103/445/0103445264/seleccion-argentina.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/647c47e5-23de-43ab-9266-4d7b3847fc37.jpg?width=1200&height=818",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-seleccion-amistoso-japon-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 12019 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué eligen Asia",
-   "carrusel": [
-    {
-     "etiqueta": "El rival",
-     "titular": "Un equipo del top 20",
-     "texto": "Japón está **17°** en el ranking FIFA. Sería el rival mejor ubicado que enfrenta Argentina en amistosos en **siete años**."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Los europeos no tienen fechas libres",
-     "texto": "Están ocupados con la **Nations League**. Este partido **no figura** en el acuerdo que firmó la AFA por tres amistosos en Asia."
     }
    ]
   },
@@ -2174,63 +2191,6 @@
      "etiqueta": "El mercado",
      "titular": "Los que tienen pretendientes",
      "texto": "Por **Guch** aparecen Racing y Vitória; por **Regiardo**, Independiente; y por **Gómez Mattar**, un club inglés. También podría salir Reinatti."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-giuliani-huelga-hambre-navidad",
-   "cat": "noticias",
-   "volanta": "VENEZUELA",
-   "titulo": "Giuliani, preso en Venezuela, pasa la Navidad en huelga de hambre",
-   "resumen": "El abogado argentino está incomunicado en la cárcel de Yare II. Su familia no sabe nada de él desde el domingo 20.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/24/german-giuliani-el-argentino-preso-en-venezuela-pasara-la-navidad-en-huelga-de-hambre-e-incomunicado/",
-   "fecha": "2026-12-24T17:25:00-03:00",
-   "tanda": "2026-12-24-1819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué mensaje le mandarías a su familia esta noche?",
-    "datoLocal": "Fue detenido en mayo de 2025 y lo condenaron a 30 años de prisión hace dos semanas, el 10 de diciembre.",
-    "ideaNota": "Contactar a la familia para contar cómo pasa la Nochebuena"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/f74b5a6dd371b744ddd49e169fff35de/adjuntos/296/imagenes/009/686/0009686610/1200x675/smart/abogado-giuliani-preso-venezuela.jpg",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/1391caf4668ed64c7a66701f107e2da3/adjuntos/296/imagenes/009/693/0009693083/1200x675/smart/german-giuliani-1401202.webp",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-giuliani-huelga-hambre-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Ichigo121212 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué está reclamando",
-   "carrusel": [
-    {
-     "etiqueta": "El reclamo",
-     "titular": "Pide su libertad y que revisen las causas",
-     "texto": "También exige que vuelvan las **llamadas, visitas y paquetes**, que fueron suspendidos, y **atención médica** para los detenidos enfermos."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "De la detención a la condena",
-     "texto": "Lo detuvieron el **22 de mayo de 2025**. El **10 de diciembre** recibió una pena de **30 años**. Está preso en el estado Miranda."
     }
    ]
   },
