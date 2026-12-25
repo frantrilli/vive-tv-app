@@ -1,7 +1,72 @@
 {
- "actualizado": "2026-12-24T23:16:49-03:00",
- "tanda": "2026-12-24-2316",
+ "actualizado": "2026-12-25T00:16:42-03:00",
+ "tanda": "2026-12-25-0016",
  "items": [
+  {
+   "id": "2026-12-24-san-lorenzo-cuatro-inhibiciones",
+   "cat": "deporte",
+   "volanta": "SAN LORENZO",
+   "titulo": "San Lorenzo pasa la Navidad con cuatro inhibiciones de la FIFA",
+   "resumen": "Hasta que no las levante, el Ciclón no puede sumar jugadores para 2027. Necesita más de 3 millones de dólares.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/deportes/san-lorenzo-enfrenta-severas-sanciones-de-la-fifa-en-plena-navidad_624793",
+   "fecha": "2026-12-24T23:00:00-03:00",
+   "tanda": "2026-12-25-0016",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Los dirigentes deberían responder con su plata por las deudas de los clubes?",
+    "datoLocal": "La nota no menciona un vínculo con Rosario. El dato clave: con las inhibiciones vigentes, el club no puede incorporar para la temporada 2027.",
+    "ideaNota": "Consultar a Newell’s y a Central si tienen reclamos abiertos en la FIFA antes del mercado de pases"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/20746bf9-76a6-4f57-8eb2-fe4b13871d81.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Agencia NA / Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn.eldestapeweb.com/eldestape/122026/1796748868418/san-lorenzo-crisis-inhibicion-fifa-2027-jpg..jpg?cw=1600&ch=900&ma=4",
+     "fuente": "El Destape",
+     "credito": "El Destape",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Platea_Norte_Nuevo_Gasometro.jpg/1280px-Platea_Norte_Nuevo_Gasometro.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Nicocuervo95 / CC BY-SA 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-24-san-lorenzo-cuatro-inhibiciones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate a quién le debe el club",
+   "carrusel": [
+    {
+     "etiqueta": "Los reclamos",
+     "titular": "Del Torito al pase de Tripichio",
+     "texto": "El uruguayo **Diego “Torito” Rodríguez** reclama **1 millón de dólares** por un plan de pagos incumplido. La **cuarta** sanción es una multa por un trámite del pase de Nicolás Tripichio."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El club va a apelar",
+     "texto": "San Lorenzo busca frenar el reclamo de Rodríguez, sin garantías. En lo político, la oposición **rechazó** gobernar en conjunto hasta las elecciones de **diciembre de 2027**."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-dalma-responde-kitty",
    "cat": "noticias-am",
@@ -1110,63 +1175,6 @@
      "etiqueta": "Los personajes",
      "titular": "Motosierra, guitarra y botellazo",
      "texto": "Están “El Javo” (**Milei**), “La Jefa” (**Cristina Kirchner**) y “El Arquitecto” (**Massa**), entre otros. Por las fiestas sumaron a Papá Noel."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-messi-saludo-eldense",
-   "cat": "deporte",
-   "volanta": "MESSI",
-   "titulo": "Desde Rosario, Messi saludó por Navidad a los hinchas del Eldense",
-   "resumen": "Les deseó felices fiestas a los vecinos de Elda, la ciudad española del club que compró en octubre, y se despidió con un “Nos vemos pronto”.",
-   "fuente": "AgenciaFe",
-   "url": "https://www.agenciafe.com/nota/405377-Messi-sorprendio-con-un-saludo-de-Navidad-para-uno-de-los-clubes-que-compro",
-   "fecha": "2026-12-24T00:00:00-03:00",
-   "tanda": "2026-12-24-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te lo cruzaste a Leo en Rosario en estos días?",
-    "datoLocal": "Messi descansa en la ciudad con su familia. En Rosario también está ligado a Leones, que juega en la Primera C.",
-    "ideaNota": "Recorrer su barrio de la infancia y preguntar cómo se vive tenerlo en la ciudad para las fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.elnacional.cat/uploads/s1/61/19/05/62/messi-samarreta-eldense-foto-cd-eldense-grande.jpeg",
-     "fuente": "El Nacional",
-     "credito": "CD Eldense",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://imagenes.primicias.ec/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c294db468e.r_d.1496-459-4000.jpeg",
-     "fuente": "Primicias",
-     "credito": "EFE / Primicias",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-messi-saludo-eldense-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo le va a su club en España",
-   "carrusel": [
-    {
-     "etiqueta": "El club",
-     "titular": "Juega en la Segunda de España",
-     "texto": "Messi compró el **CD Eldense** el **1 de octubre**. Es el único club profesional europeo del que es dueño."
-    },
-    {
-     "etiqueta": "La campaña",
-     "titular": "Salió de la zona de descenso",
-     "texto": "Desde su llegada ganó **7**, empató **1** y perdió **6**. Pasó del puesto 19 al **15**."
     }
    ]
   },
