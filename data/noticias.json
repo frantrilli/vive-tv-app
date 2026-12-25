@@ -1,7 +1,300 @@
 {
- "actualizado": "2026-12-25T00:16:42-03:00",
- "tanda": "2026-12-25-0016",
+ "actualizado": "2026-12-25T06:19:15-03:00",
+ "tanda": "2026-12-25-0619",
  "items": [
+  {
+   "id": "2026-12-24-alerta-navidad-todo-el-dia",
+   "cat": "alerta",
+   "volanta": "CLIMA",
+   "titulo": "Navidad con alerta amarilla: tormentas y ráfagas de hasta 90 km/h",
+   "resumen": "El Servicio Meteorológico mantiene el aviso para Rosario durante la mañana, la tarde y la noche de este viernes 25. El sábado bajaría la temperatura.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/navidad-con-tormentas-emiten-alerta-para-la-manana-la-tarde-y-la-noche-del-viernes-25-20261224-0069.html",
+   "fecha": "2026-12-24T19:54:00-03:00",
+   "tanda": "2026-12-25-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
+    "datoLocal": "El aviso abarca Rosario, San Lorenzo, Iriondo y Constitución. Se esperan entre 40 y 70 milímetros de lluvia.",
+    "ideaNota": "Recorrer los puntos de la ciudad que suelen anegarse y mostrar cómo están los desagües"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798152850156/sites/rosario3/img/2026/12/24/clima_tiempo_temporal_tormenta_arboles_caidos_calle_inundada-2433.jpg_1825222445.jpg",
+     "fuente": "Rosario3",
+     "credito": "Archivo / Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ea090d4c95e097e0685ca9d75c5db91f/adjuntos/203/imagenes/103/612/0103612818/2026-12-24-clima-by_vbenedetto-78816533.jpg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-24-alerta-navidad-todo-el-dia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: adege / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo sigue el fin de semana",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se espera",
+     "titular": "Mucha agua en poco rato",
+     "texto": "Los acumulados irían de **40 a 70 milímetros**, con valores más altos en algunos puntos. También puede haber **granizo** y mucha actividad eléctrica. La máxima sería de **30 grados**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El sábado afloja",
+     "texto": "Podría llover en las primeras horas del **sábado 26**. Después, el viento del sudoeste despejaría el cielo, con una máxima de **26 grados**. El domingo se esperan **28**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-balacera-manantiales-siete-detenidos",
+   "cat": "noticias",
+   "volanta": "VÍA HONDA",
+   "titulo": "Balacera en la previa de Nochebuena: dos heridos y siete detenidos",
+   "resumen": "Un hombre de 54 años recibió un tiro en la pierna y una mujer de 42 sufrió esquirlas en la cara. Fue el jueves a la siesta, en Manantiales al 3700.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/policiales/balacera-en-via-honda-siete-sospechosos-aprehendidos-tras-un-ataque-que-dejo-dos-heridos-20261224-0067.html",
+   "fecha": "2026-12-24T19:12:00-03:00",
+   "tanda": "2026-12-25-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hace falta para que tu barrio sea más seguro?",
+    "datoLocal": "Pasó cerca de las 13:45 en el sudoeste de Rosario, entre Biedma y pasaje 1801, junto a las vías del Belgrano.",
+    "ideaNota": "Hablar con vecinos e instituciones de Vía Honda sobre cómo pasaron las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798150354188/sites/rosario3/img/2026/03/01/policia_patrullero_1.jpg_1825222445.jpg",
+     "fuente": "Rosario3",
+     "credito": "Archivo / Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/Z7ILCD4BYJHJXAUGTDJVZCELNU.png?auth=b041cce3504a74d54f0bb7881302064242a5118ecf42d88d5aeb78a9c05b185e&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Google Maps / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-24-balacera-manantiales-siete-detenidos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: GlauchauCity / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué encontró la Policía",
+   "carrusel": [
+    {
+     "etiqueta": "Los heridos",
+     "titular": "Fractura de fémur por un disparo",
+     "texto": "Al hombre, **Manuel O.**, lo asistió el **SIES**. La mujer, **Cintia R.**, fue atendida en el hospital **Carrasco** por las esquirlas que recibió en el rostro."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "Un auto secuestrado y ningún arma",
+     "texto": "Los siete aprehendidos son **varones** y quedaron a disposición de Flagrancia. Se llevaron un **Peugeot 208** con una marca que sería de bala. **No** se informó el hallazgo de armas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-camara-federal-cloacas-parana",
+   "cat": "noticias",
+   "volanta": "RÍO PARANÁ",
+   "titulo": "Cloacas al Paraná: la Justicia exige un plan con fechas",
+   "resumen": "La Cámara Federal de Rosario ordenó a Aguas Santafesinas y a la Provincia presentar un cronograma para tratar los líquidos que hoy van al río.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/dano-ambiental-la-camara-federal-rosario-fijo-metas-concretas-el-tratamiento-efluentes-cloacales-n10299443.html",
+   "fecha": "2026-12-24T19:35:00-03:00",
+   "tanda": "2026-12-25-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te metés al río sabiendo que recibe cloacas sin tratar?",
+    "datoLocal": "Los líquidos salen por el Emisario Sur, en Rosario: son unos 350 millones de litros por día sin tratamiento.",
+    "ideaNota": "Consultar a la empresa y a especialistas cuánto costaría y cuánto llevaría una planta de tratamiento"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f5eb2c88dce2db2f0ea128d29f0905ba/adjuntos/203/imagenes/102/780/0102780254/1200x675/1001x490:1021x510/emisario-sur.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c512f10ef12bb903ef673d0d90be1bd0/adjuntos/203/imagenes/100/008/0100008914/1200x675/smart/77801027jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5f4eb4b6f40b5d20435608794d5835ed/adjuntos/203/imagenes/100/977/0100977164/642x0/smart/diariamente-se-vierten-casi-350-millones-litros-liquidos-tratar-al-rio-parana-y-la-demanda-una-planta-depuradora-efluentes-viene-hace-varios-anos.png",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-24-camara-federal-cloacas-parana-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué deberán presentar",
+   "carrusel": [
+    {
+     "etiqueta": "El fallo",
+     "titular": "Etapas, plazos y control",
+     "texto": "El plan debe decir **cuándo empieza y termina** cada etapa y una fecha estimada de puesta en marcha. El **Enress** controlará con informes cada **tres meses**. La sentencia alcanza a la **Nación**."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "2030, una fecha posible",
+     "texto": "La causa nació de un amparo de la asociación **Cuenca Río Paraná**. Su abogado, **Fabián Maggi**, considera razonable llegar a **2030**, pero el tribunal no fijó ese plazo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-jugueterias-rosario-balance-navidad",
+   "cat": "noticias",
+   "volanta": "COMERCIO",
+   "titulo": "Jugueterías: leve repunte en Navidad y furor por el slime",
+   "resumen": "La cámara rosarina del sector informó una suba de entre 4 y 5% frente a 2025. Un comerciante de calle San Luis dice que, contra la inflación, se vendió menos.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/navidad-balance-dispar-y-un-leve-repunte-ventas-las-jugueterias-rosario-n10299478.html",
+   "fecha": "2026-12-24T18:33:00-03:00",
+   "tanda": "2026-12-25-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué trajo Papá Noel a tu casa este año?",
+    "datoLocal": "El ticket promedio en el microcentro fue de 25 a 30 mil pesos. Los Reyes Magos recorren la ciudad este sábado 26.",
+    "ideaNota": "Acompañar el recorrido de los Reyes Magos por el centro y Echesortu y grabar los pedidos de los chicos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a8c0e436c814f643723769b32a7836fe/adjuntos/203/imagenes/101/795/0101795240/2019-08-15-jugueteriajpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Juguetes.jpg",
+     "fuente": "Conclusión",
+     "credito": "Darío Soldani / Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-24-jugueterias-rosario-balance-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JamieHarrington / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá lo más pedido y qué se viene",
+   "carrusel": [
+    {
+     "etiqueta": "Lo más pedido",
+     "titular": "Squishy y fábricas de slime",
+     "texto": "Los squishy costaron entre **10 y 40 mil pesos**; las fábricas de slime, de **39 a 110 mil**. También salieron bloques magnéticos y juegos de mesa. La inflación interanual es del **31,9%**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Los Reyes salen este sábado",
+     "texto": "Arrancan a las **11** en San Martín al 5000. A las **14:30** van al Monumento, de **15 a 17** al centro, de **17:30 a 19** a Echesortu y desde las **19:50** al Portal."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-tucuman-temporal-nochebuena",
+   "cat": "noticias",
+   "volanta": "TUCUMÁN",
+   "titulo": "Tucumán pasó de 51 grados de térmica al granizo en Nochebuena",
+   "resumen": "Una tormenta con viento anegó calles y cortó la luz en la capital provincial, Tafí Viejo y otras localidades.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/sociedad/tucuman-paso-una-navidad-dificil-casi-51-de-termica-fuerte-temporal-calles-anegadas-y-cortes-de-luz-aCV6Q1o2PEoc",
+   "fecha": "2026-12-25T04:01:00-03:00",
+   "tanda": "2026-12-25-0619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te arruinó la mesa navideña alguna tormenta? Contanos",
+    "datoLocal": "La nota no menciona a Rosario. El dato útil: si viajás a Tucumán, las lluvias podrían seguir hasta la noche del sábado.",
+    "ideaNota": "Buscar tucumanos que viven en Rosario y contar cómo pasaron la noche sus familias"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/acfdc8906e82-mixcollage-25-dec-2026-02-32-am-2266.jpg",
+     "fuente": "Perfil",
+     "credito": "Captura / Perfil",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/24/35065_tormenta.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-tucuman-temporal-nochebuena-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: LoraPalner / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo sigue el tiempo allá",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Del horno a la tormenta",
+     "texto": "El termómetro había marcado **43 grados**, con una térmica cercana a **51**. Las tormentas empezaron después de las **20** y la provincia quedó bajo **alerta naranja** hasta la madrugada."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El mal tiempo no se va",
+     "texto": "El aviso bajó a **amarillo** hasta cerca de las **9** de este viernes. Puede llover hasta la noche del **sábado**, y el **domingo** podría volver la inestabilidad."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-san-lorenzo-cuatro-inhibiciones",
    "cat": "deporte",
@@ -724,136 +1017,6 @@
    ]
   },
   {
-   "id": "2026-12-24-rafaela-pirotecnia-amenazas",
-   "cat": "noticias",
-   "volanta": "RAFAELA",
-   "titulo": "Detenido por presuntas amenazas tras un decomiso de pirotecnia",
-   "resumen": "Es un comerciante de Rafaela. Según la denuncia, amenazó de muerte al intendente y a dos empleadas municipales cuando reclamó la mercadería.",
-   "fuente": "Móvil Quique",
-   "url": "https://movilquique.com/regionales/rafaela-detuvieron-comerciante-amenazas-viotti-empleadas-municipales/",
-   "fecha": "2026-12-24T11:17:00-03:00",
-   "tanda": "2026-12-24-2017",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hay que prohibir la pirotecnia con ruido en todos lados?",
-    "datoLocal": "En Rafaela está prohibida la pirotecnia con estruendo. Los controles en los comercios siguen hasta el 31 de diciembre.",
-    "ideaNota": "Preguntar en los barrios de Rosario si esta Nochebuena se escucharon menos petardos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://movilquique.com/wp-content/uploads/2026/12/inspector-rafaela.jpg",
-     "fuente": "Móvil Quique",
-     "credito": "Móvil Quique",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdnartic.ar/njGnzlU6paeYZr3rqQsPKWTisEA=/1200x630/smart/filters:format(jpeg):quality(70)/https://radiorafaela.cdnartic.ar/media/2026/12/mas_decomisos_detectaron_nuevas_infracciones_por_venta_de_pirotecnia_sonora_en_comercios_de_rafaela.webp",
-     "fuente": "Radio Rafaela",
-     "credito": "Radio Rafaela",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://biendespiertos.com/wp-content/uploads/2026/12/l_1767055764.jpg",
-     "fuente": "Bien Despiertos",
-     "credito": "Bien Despiertos",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-rafaela-pirotecnia-amenazas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 26089 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo empezó el conflicto",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Del decomiso a las amenazas",
-     "texto": "El local, en **Pringles al 1600**, no tenía habilitación. El martes a las **19:30** el dueño fue a la oficina municipal y habría dicho que iba a volver armado."
-    },
-    {
-     "etiqueta": "La denuncia",
-     "titular": "Audios al teléfono de Viotti",
-     "texto": "El intendente **Leonardo Viotti** habría recibido mensajes y audios minutos después. El caso está en manos del **Ministerio Público de la Acusación**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-pergolini-rosemblat-milei",
-   "cat": "noticias-am",
-   "volanta": "PERGOLINI",
-   "titulo": "Pergolini, sobre Milei y Rosemblat: “No tengo que opinar”",
-   "resumen": "El conductor de Otro día perdido se metió con ironía en el tema del momento. Lo hizo desde sus vacaciones y con una historia de Instagram.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/ratingcero/el-filoso-comentario-mario-pergolini-la-entrevista-pedro-rosemblat-javier-milei-n258018",
-   "fecha": "2026-12-24T15:31:00-03:00",
-   "tanda": "2026-12-24-2017",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste la entrevista? ¿Qué te dejó?",
-    "datoLocal": "La charla fue el miércoles en la Casa Rosada y un día después seguía sumando reacciones de famosos.",
-    "ideaNota": "Preguntar en la peatonal quién vio la entrevista y con qué momento se quedó"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/70bd577577218457c8788251ac0c3fef/adjuntos/326/imagenes/000/418/0000418427/1200x675/smart/mario-pergolini-2.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://assets.mdzol.com/social/2004533-0796c1c6f8.jpg",
-     "fuente": "MDZ",
-     "credito": "Captura eltrece / MDZ",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ciudad.com.ar/resizer/v2/javier-milei-mario-pergolini-y-pedro-rosemblat-fotos-captura-youtube-gelatina-y-captura-eltrece-VXIL5UQUSRB2FPOZBTLY2YLHIQ.jpg?auth=f52d008e4b2b8229dfd5237a324af6ede2159b9343f1f1d493fdc8f4faa96a89&width=1023",
-     "fuente": "Ciudad Magazine",
-     "credito": "Capturas YouTube Gelatina y eltrece",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-pergolini-rosemblat-milei-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Skratos1983 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué publicó y por qué",
-   "carrusel": [
-    {
-     "etiqueta": "El posteo",
-     "titular": "Una frase y una foto con IA",
-     "texto": "Escribió que **por suerte está de vacaciones**. La acompañó con una imagen suya en blanco y negro, retocada con **inteligencia artificial**."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Un final con cruce por Lali",
-     "texto": "La entrevista terminó tras una discusión por los ataques de **Milei** a **Lali Espósito**. La charla fue en la **Casa Rosada**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-colectivo-alcorta-incendio-pellegrini",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1110,71 +1273,6 @@
      "etiqueta": "La película",
      "titular": "Los titanes, en versión animada",
      "texto": "La escribe **Nicolás Zacman** y la dirección artística es de **Cielo Salviolo**. También planean shows de **lucha con público**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-argentina-stream-fighter",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Políticos a las piñas: el videojuego argentino que se hizo viral",
-   "resumen": "Argentina Stream Fighter es gratis, se juega en la web y se inspira en Street Fighter II. Reúne caricaturas de dirigentes de distintos partidos.",
-   "fuente": "El Once",
-   "url": "https://www.elonce.com/sociedad/crearon-un-videojuego-de-pelea-con-politicos-argentinos-de-milei-a-cristina-kirchner.htm",
-   "fecha": "2026-12-24T12:56:00-03:00",
-   "tanda": "2026-12-24-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué personaje le sumarías al juego?",
-    "datoLocal": "Se puede jugar desde Rosario sin descargar nada, en la compu o en el celular.",
-    "ideaNota": "Armar un minitorneo en la redacción o en la peatonal y filmar las reacciones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pxcdn.lanueva.com/122026/1798138364418.jpg",
-     "fuente": "La Nueva",
-     "credito": "La Nueva",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://culturageek.com.ar/wp-content/uploads/2026/12/Argentina-Stream-Fighter-culturageek.com-4.webp",
-     "fuente": "Cultura Geek",
-     "credito": "Cultura Geek",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/e_1798128301_75666.webp",
-     "fuente": "El Once",
-     "credito": "El Once",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-argentina-stream-fighter-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AndrzejRembowski / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los personajes y sus poderes",
-   "carrusel": [
-    {
-     "etiqueta": "El juego",
-     "titular": "Más de 30.000 peleas en dos semanas",
-     "texto": "Lo creó **Eduardo Labollita** y lo probaron unas **12.000 personas** en ese período. Hay peleas contra la compu, contra un amigo y modo arcade."
-    },
-    {
-     "etiqueta": "Los personajes",
-     "titular": "Motosierra, guitarra y botellazo",
-     "texto": "Están “El Javo” (**Milei**), “La Jefa” (**Cristina Kirchner**) y “El Arquitecto” (**Massa**), entre otros. Por las fiestas sumaron a Papá Noel."
     }
    ]
   },
@@ -1821,71 +1919,6 @@
    ]
   },
   {
-   "id": "2026-12-24-clima-brindis-tormenta-madrugada",
-   "cat": "alerta",
-   "volanta": "NOCHEBUENA",
-   "titulo": "El brindis sería sin lluvia, pero la tormenta volvería a las 2",
-   "resumen": "La meteoróloga Vanessa Balchunas espera una pausa entre la tarde y la noche en Rosario. De madrugada regresarían las lluvias y seguirían buena parte del 25.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/mesa-afuera-pero-condiciones-como-estara-el-tiempo-nochebuena-n10299327.html",
-   "fecha": "2026-12-24T08:18:00-03:00",
-   "tanda": "2026-12-24-1621",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Mesa adentro o mesa afuera? Contanos qué elegiste",
-    "datoLocal": "En Rosario conviene tener un plan bajo techo para después del brindis y para el almuerzo del 25.",
-    "ideaNota": "Recorrer patios y terrazas y mostrar cómo se las arregla cada familia con el pronóstico"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7e95365d86fc5e193e6970fb405fad24/adjuntos/203/imagenes/102/089/0102089310/1200x675/smart/nochebuena-mesa-afuerajpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6be20230d15fcbfc2075548ad93ed322/adjuntos/203/imagenes/102/091/0102091280/642x0/smart/el-fin-semana-largo-tendra-tendra-la-lluvia-y-la-humedad-como-protagonistas.jpg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/lluvia-Rosario.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-clima-brindis-tormenta-madrugada-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Boboshow / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá a qué hora podría llover",
-   "carrusel": [
-    {
-     "etiqueta": "Esta noche",
-     "titular": "Una tregua para la cena",
-     "texto": "El SMN no descarta **tormentas aisladas**, con entre **10% y 40%** de probabilidad de lluvia. La actividad eléctrica podría arrancar cerca de las **2 de la madrugada**."
-    },
-    {
-     "etiqueta": "El 25",
-     "titular": "Almuerzo bajo techo, por las dudas",
-     "texto": "Se esperan lluvias en la madrugada y durante **gran parte del viernes**. Desde el **fin de semana** el tiempo mejoraría y bajarían las máximas."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-extorsion-sitios-encuentros-106-victimas",
    "cat": "noticias",
    "volanta": "POLICIALES",
@@ -2077,71 +2110,6 @@
      "etiqueta": "El debut",
      "titular": "Arranca de visitante en febrero",
      "texto": "El equipo de **Arnaldo Scialle** empezará ante **JJ Urquiza**, casi seguro en la **segunda quincena de febrero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-guardian-100-futbolistas-messi",
-   "cat": "deporte",
-   "volanta": "RANKING",
-   "titulo": "Messi, noveno: los 10 argentinos entre los mejores 100 del año",
-   "resumen": "El diario inglés The Guardian puso primero a Harry Kane. El rosarino es el argentino mejor ubicado y el único del país entre los diez primeros.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/diez-futbolistas-argentinos-los-mejores-100-del-ano-segun-el-ranking-un-diario-ingles-messi-noveno-n10299447.html",
-   "fecha": "2026-12-24T15:20:00-03:00",
-   "tanda": "2026-12-24-1621",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En qué puesto pondrías a Messi en 2026?",
-    "datoLocal": "El mejor argentino de la lista es rosarino. Lautaro Martínez, el segundo, recién aparece en el puesto 23.",
-    "ideaNota": "Pedirles a chicos de una escuelita de fútbol rosarina que armen su propio top 5"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/3S43ZTCFMFAXPMC2VS2KHFWP3E.JPG?auth=52fad750a5a8186464d4e579c5ab49429c96f99d0d18880938c2b32bfa8525fd&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Dylan Martinez",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/129cdfcdfa7c5403bf308adbbc17fd74/adjuntos/203/imagenes/103/442/0103442468/arge.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/NDDWMTARGBGK5HQKFLFFNKXORE.JPG?auth=dadfa9ffd837458b603e822681b3a3d161345e248406e7f182e35b39ad3bd682&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Ivana Maritano",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-guardian-100-futbolistas-messi-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá en qué puesto quedó cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "Los de arriba",
-     "titular": "Kane, Yamal y Mbappé, el podio",
-     "texto": "Los argentinos: **Messi (9)**, Lautaro Martínez (23), **Nico Paz (32)**, Enzo Fernández (37) y **Julián Álvarez (43)**."
-    },
-    {
-     "etiqueta": "Completan",
-     "titular": "Dibu, Cuti y Paredes también están",
-     "texto": "**Emiliano Martínez (54)**, Mac Allister (56), Cuti Romero (70), **Paredes (74)**, de Boca, y **Lisandro Martínez (94)**."
     }
    ]
   },
