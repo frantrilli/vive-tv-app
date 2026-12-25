@@ -1,7 +1,576 @@
 {
- "actualizado": "2026-12-25T12:19:58-03:00",
- "tanda": "2026-12-25-1219",
+ "actualizado": "2026-12-25T13:19:27-03:00",
+ "tanda": "2026-12-25-1319",
  "items": [
+  {
+   "id": "2026-12-25-edificio-centro-sin-luz-navidad",
+   "cat": "noticias",
+   "volanta": "SIN LUZ",
+   "titulo": "Navidad a oscuras en el centro: un edificio lleva más de 36 horas así",
+   "resumen": "En una torre de Buenos Aires al 1400 solo 4 de los 42 departamentos tienen luz. No andan el ascensor ni las bombas de agua, y hay personas electrodependientes.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/vecinos-del-centro-pasaron-navidad-sin-luz-no-hay-agua-no-hay-ascensor_624911",
+   "fecha": "2026-12-25T12:20:00-03:00",
+   "tanda": "2026-12-25-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tuviste cortes de luz estos días? Contanos en qué barrio",
+    "datoLocal": "El problema está en Buenos Aires al 1400, en pleno centro, desde las 21 del miércoles 23.",
+    "ideaNota": "Ir al edificio, hablar con los vecinos mayores y pedirle a la EPE una fecha de reparación"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/1342482f-9758-4a48-9b4a-12f41d8ed2d3.jpg?width=1200&height=723",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/8827d5c2c6607a050565d2157bdce0ce/adjuntos/203/imagenes/102/173/0102173931/1200x675/smart/grupo-electrogenojpg.jpg",
+     "fuente": "La Capital",
+     "credito": "X/@epeoficial",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/7f075b44a22d6cf9a601abe6a42b12d2/adjuntos/203/imagenes/103/604/0103604646/642x0/smart/un-corte-luz-afecta-vecinos-del-centro-y-varios-barrios.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-edificio-centro-sin-luz-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Myriams-Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo pasaron la Nochebuena",
+   "carrusel": [
+    {
+     "etiqueta": "El corte",
+     "titular": "Falló una fase y quedaron a oscuras",
+     "texto": "Empezó el **miércoles 23 a las 21**. En un edificio de **42 departamentos** apenas **4** conservan el servicio. Sin bombas no sube el agua, y el ascensor tampoco funciona."
+    },
+    {
+     "etiqueta": "Los vecinos",
+     "titular": "Adultos mayores que no pueden bajar",
+     "texto": "Algunos no salieron de su casa y otros durmieron en la **planta baja**, con vecinos. La comida se guarda en las pocas **heladeras** que andan. Este viernes seguían **esperando respuesta**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-balance-alcoholemia-navidad-rosario",
+   "cat": "ahora",
+   "volanta": "ROSARIO",
+   "titulo": "Manejaba con 2,39 de alcohol: el balance de la Navidad en Rosario",
+   "resumen": "Hubo seis positivos de alcoholemia y uno por cocaína en los controles. Salud registró un herido leve por pirotecnia en toda la ciudad.",
+   "fuente": "Municipalidad de Rosario",
+   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761218/title/La-Municipalidad-traz%C3%B3-un-balance-positivo-sobre-los-controles-de-Navidad-en-Rosario-",
+   "fecha": "2026-12-25T12:12:00-03:00",
+   "tanda": "2026-12-25-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te pararon en un control esta Navidad? ¿Cómo fue?",
+    "datoLocal": "El registro más alto fue en Pellegrini y Entre Ríos. También hubo operativos en la costanera, La Florida, Parque Field y plaza Buratovich.",
+    "ideaNota": "Pedirle a la Municipalidad los números de Navidad de los últimos años y comparar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamss5li1pq61ids6q51s0vv097.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Secretaría de Control / Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamstca971i16o5qi1hrhaj5m.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Secretaría de Control / Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamstca81j9eaoa8t3123afl.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Secretaría de Control / Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamsuj7aue9tkhr061j0s1hqhr.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Secretaría de Control / Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/1db77ad2-cc81-42f0-9d20-1f5246e06d57.jpg?width=1200&height=723",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    }
+   ],
+   "carruselBajada": "Mirá los números que dejó la noche",
+   "carrusel": [
+    {
+     "etiqueta": "Los controles",
+     "titular": "Seis autos fueron al corralón",
+     "texto": "La marca más alta fue de **2,39 g/l**, en **Pellegrini y Entre Ríos**: la Policía detectó el caso y llamó a los inspectores. Otro conductor dio positivo por **cocaína**."
+    },
+    {
+     "etiqueta": "Las fiestas",
+     "titular": "39 intervenciones en la noche",
+     "texto": "Algunas fueron por **ruidos molestos**. Hubo inspecciones en el **Autódromo**, el **Hipódromo** y la **Playa de la Música**. El municipio dijo que no hubo grandes inconvenientes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-vecino-desarmo-ladron-zona-norte",
+   "cat": "noticias",
+   "volanta": "ZONA NORTE",
+   "titulo": "Le quiso robar con cuchillos, pero el vecino lo desarmó y lo retuvo",
+   "resumen": "Un hombre de 53 años forcejeó con un presunto asaltante de 31, le sacó las armas y esperó a la Policía. Los dos terminaron con raspones.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/se-enfrento-a-un-delincuente-que-intento-robarle-lo-desarmo-y-lo-retuvo-hasta-que-llego-la-policia_624880",
+   "fecha": "2026-12-25T11:21:00-03:00",
+   "tanda": "2026-12-25-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vos qué harías en una situación así?",
+    "datoLocal": "Pasó en Poblet al 2600, zona norte de Rosario, cerca de las 5 de la mañana.",
+    "ideaNota": "Hablar con los vecinos de la cuadra y consultar a un especialista por qué se desaconseja resistir un robo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/arresto-civil--e1798210736614.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/dc26db6f-1411-40e7-bfe0-5db0a1127694.jpg?width=1200&height=723",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-vecino-desarmo-ladron-zona-norte-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo terminó el forcejeo",
+   "carrusel": [
+    {
+     "etiqueta": "El robo",
+     "titular": "Forcejeo a las 5 de la mañana",
+     "texto": "El intento de asalto fue en **Poblet al 2600**. La víctima, de **53 años**, logró desarmar al sospechoso, de **31**, y no lo soltó hasta que llegó el patrullero."
+    },
+    {
+     "etiqueta": "Después",
+     "titular": "Dos cuchillos secuestrados",
+     "texto": "La Policía se llevó **dos cuchillos de cocina** tipo serrucho y detuvo al hombre. Ambos tenían **escoriaciones** y pasaron por un centro de salud."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-choque-perez-las-heras-alem",
+   "cat": "noticias",
+   "volanta": "PÉREZ",
+   "titulo": "Pérez: chocó un auto estacionado, siguió y terminó contra un árbol",
+   "resumen": "El conductor, de 30 años, sufrió un golpe en la cabeza y perdió el conocimiento. Lo asistieron en el lugar y lo llevaron al Hospital Italiano Sur.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/un-hombre-choco-contra-un-auto-estacionado-y-luego-impacto-contra-un-arbol-en-perez_624887",
+   "fecha": "2026-12-25T11:34:00-03:00",
+   "tanda": "2026-12-25-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hacen falta más controles de noche en Pérez?",
+    "datoLocal": "Fue en la esquina de Las Heras y Alem, en Pérez, alrededor de las 2:25 de la madrugada.",
+    "ideaNota": "Consultar el estado del conductor y hablar con el dueño del auto que estaba estacionado"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/4a7c9ab4-02d1-4676-991f-08f2239af89e.jpg?width=1200&height=723",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4cd37052ae852728725ca58ac9f58dec/adjuntos/203/imagenes/102/263/0102263201/1200x675/smart/ambulanciajpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital / Archivo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-choque-perez-las-heras-alem-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: PublicDomainPictures / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó el auto",
+   "carrusel": [
+    {
+     "etiqueta": "El choque",
+     "titular": "Un golpe despertó a la cuadra",
+     "texto": "Un **Fiat Bravo** dio contra la parte trasera de un **Chevrolet Agile** estacionado y después contra un **árbol**. El dueño del Agile estaba en su casa y salió al oír el ruido."
+    },
+    {
+     "etiqueta": "El herido",
+     "titular": "Recuperó la conciencia en el lugar",
+     "texto": "El conductor tuvo **traumatismo de cráneo**. Lo asistió el **SIES** y lo trasladó al **Hospital Italiano Sur**. Todavía se investigan las causas del choque."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-pity-alvarez-internado-tornu",
+   "cat": "ahora",
+   "volanta": "PITY ÁLVAREZ",
+   "titulo": "Pity Álvarez pasó la Navidad internado de urgencia en el Tornú",
+   "resumen": "El músico se descompensó y lo llevaron al hospital porteño. Según Infobae, tuvo una crisis hipertensiva y está estable y consciente.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/25/internaron-de-urgencia-a-pity-alvarez-en-el-hospital-tornu-tras-sufrir-un-brote-psiquiatrico/",
+   "fecha": "2026-12-25T12:45:00-03:00",
+   "tanda": "2026-12-25-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué tema de Viejas Locas o Intoxicados te marcó?",
+    "datoLocal": "No hay parte médico citado en las notas y los medios difieren sobre el cuadro: conviene chequear antes de publicar.",
+    "ideaNota": "Hablar con músicos rosarinos sobre la influencia de Viejas Locas e Intoxicados"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/6CUXKT5TVFBTHF4TGS76K4LBRA.jpeg?auth=23855c685643fec6d6bc7d93f64d242f9c255a00aa6913db583c7fde1d94ab90&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Maximiliano Luna / Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/IFGwFoXtR2lRmirlRe693a_Fo5Dz7FB6ZMFqIA0fg3U/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTk1LzAwMDE5OTUxODUuanBn",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/uj_ogG3ujSIvG-7jyP7ozYJ3srRPf-HdUmrhuC5H33U/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzkzNjQ2MTQwNzg1LTRsaXVnbC5qcGc",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/T0XDRNCFZBNDru8aUFHCrCg50vIeoZ0Lw_JoS6Naon0/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTg4LzAwMDE5ODg1NjIuanBn",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-pity-alvarez-internado-tornu-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe de su salud",
+   "carrusel": [
+    {
+     "etiqueta": "La salud",
+     "titular": "Medicación y observación",
+     "texto": "Ingresó al **Hospital Tornú**, en Buenos Aires, por una descompensación. Infobae habla de una **crisis hipertensiva** y de un cuadro **estable**. Ya había estado ahí en septiembre."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Condenado en noviembre",
+     "texto": "Recibió **12 años de prisión** por el homicidio de **Cristian Díaz**, ocurrido en **2018** en Villa Lugano. El tribunal dispuso arresto domiciliario al finalizar su internación psiquiátrica."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-central-newells-rivales-2027",
+   "cat": "deporte",
+   "volanta": "CENTRAL Y ÑULS",
+   "titulo": "River, Unión y otros viejos conocidos: los reencuentros de 2027",
+   "resumen": "Sin zonas en el torneo, Central y Newell’s vuelven a cruzarse con equipos que no enfrentan por el campeonato desde 2024.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/consecuencia-del-nuevo-formato-central-y-newells-en-2027-volveran-a-jugar-partidos-oficiales-con-rivales-que-hace-mas-de-dos-anos-que-no-enfrentan/",
+   "fecha": "2026-12-24T18:07:00-03:00",
+   "tanda": "2026-12-25-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué partido de 2027 ya tenés marcado en el calendario?",
+    "datoLocal": "Newell’s visita a River el fin de semana del 22 de agosto. Central va a la cancha de Unión el 15 de agosto.",
+    "ideaNota": "Preguntar a hinchas de los dos clubes qué recuerdan del último cruce con cada rival"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/jugar-partidos-oficiales-con-rivales.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/nobriver.webp",
+     "fuente": "El Ciudadano",
+     "credito": "Maxi Failla / El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/547f67ae2f67af47a69ae4af8c87f9a7/adjuntos/203/imagenes/103/435/0103435052/1200x675/smart/almiron-jorge-299-lv.jpg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincentin / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Pablo D. Flores / CC BY-SA 3.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá contra quiénes y cuándo",
+   "carrusel": [
+    {
+     "etiqueta": "Central",
+     "titular": "Tres rivales que no ve desde 2024",
+     "texto": "Son **Defensa y Justicia**, **Central Córdoba** y **Unión**. Al Ferroviario lo visita el **18 de julio** y al Tatengue, el **15 de agosto**. A Deportivo Madryn nunca lo enfrentó."
+    },
+    {
+     "etiqueta": "Newell’s",
+     "titular": "River, después de dos años",
+     "texto": "El último cruce fue **0 a 0** en el Monumental, en **agosto de 2024**. Se verán en Núñez por la **fecha 7 del Clausura**. También vuelve **Sarmiento**, en la fecha 2."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-grinch-detenido-rio-negro",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Detuvieron al Grinch en plena meseta: el video que se hizo viral",
+   "resumen": "Es una parodia: un policía atrapa al personaje, que se llevaba los regalos de Papá Noel. Circuló antes de Nochebuena desde un paraje de Río Negro.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/video-asi-detuvieron-al-grinch-plena-meseta-rio-negro-n258051",
+   "fecha": "2026-12-25T11:41:00-03:00",
+   "tanda": "2026-12-25-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién fue el Grinch de tu familia esta Navidad? Etiquetalo",
+    "datoLocal": "Es un video humorístico, no un procedimiento real. No se informó quién lo filmó.",
+    "ideaNota": "Salir a la peatonal y preguntar quién es el Grinch de cada casa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/3b97761820a5d8965688463ae73b5838/adjuntos/326/imagenes/000/418/0000418598/1200x675/smart/grinch-detenido-rio-negro.png",
+     "fuente": "C5N",
+     "credito": "C5N (captura modificada con IA, según el medio)",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lmcipolletti.com/p/1cbc585ad96dd2d469c43164a3709ff1/adjuntos/198/imagenes/008/470/0008470680/1200x675/smart/el-grinch-detenido-linea-sur.jpg",
+     "fuente": "LM Cipolletti",
+     "credito": "LM Cipolletti",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-grinch-detenido-rio-negro-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mdeluca88 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí cómo atraparon al Grinch",
+   "carrusel": [
+    {
+     "etiqueta": "El video",
+     "titular": "Un operativo muy navideño",
+     "texto": "Papá Noel y el Grinch aparecen en un camino de tierra, hasta que un **policía** reduce al ladrón de regalos. La escena transcurre en **Prahuaniyeu**, un paraje de la **Meseta de Somuncurá**."
+    },
+    {
+     "etiqueta": "El dato",
+     "titular": "A 67 km de Los Menucos",
+     "texto": "El lugar queda al sur de ese pueblo, por la **Ruta 8** de Río Negro. En **Río Grande**, Tierra del Fuego, también hicieron circular un arresto parecido."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-evra-fernet-boca-riquelme",
+   "cat": "deporte",
+   "volanta": "EVRA",
+   "titulo": "Evra extraña la Argentina, culpa al fernet y se ofrece para Boca",
+   "resumen": "El francés grabó un video con la camiseta xeneize tras venir a la despedida de Tevez. En broma, le pidió a Riquelme jugar seis meses.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/deportes/patrice-evra-extrana-argentina-el-problema-el-fernet-y-el-pedido-riquelme-jugar-boca-n258053",
+   "fecha": "2026-12-25T12:37:00-03:00",
+   "tanda": "2026-12-25-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué figura retirada te gustaría ver en Newell’s o Central?",
+    "datoLocal": "El dato para el lector: es un posteo en tono de humor, no una negociación.",
+    "ideaNota": "Preguntar en la calle a qué ídolo extranjero traerían a Rosario por seis meses"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/69fed85f6e8917c3506bf0345bb9d147/adjuntos/326/imagenes/000/418/0000418642/1200x675/smart/evra-boca-2.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.radiogol.com.ar/wp-content/uploads/2026/12/d696a8a0-21f4-11f0-9d38-b324bdc69b32.jpg",
+     "fuente": "Radio Gol",
+     "credito": "Radio Gol",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Patrice_Evra_%2852472689279%29_%28cropped%29.jpg/1280px-Patrice_Evra_%2852472689279%29_%28cropped%29.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Web Summit / CC BY 2.0",
+     "licencia": "libre",
+     "relacion": "protagonista"
+    }
+   ],
+   "carruselBajada": "Enterate qué le pidió a Riquelme",
+   "carrusel": [
+    {
+     "etiqueta": "El video",
+     "titular": "Camiseta de Boca, mate y nostalgia",
+     "texto": "Ya de vuelta en **Dubái**, contó que extraña el país y le agradeció la invitación a **Carlos Tevez**. Entre risas, dijo que el **fernet** le cayó mal al estómago."
+    },
+    {
+     "etiqueta": "El pedido",
+     "titular": "Seis meses en la Bombonera",
+     "texto": "Le habló directo a **Riquelme** para que lo llame y lo sume por **un semestre**. También agradeció a los argentinos porque acá se sintió **como en su casa**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-detenidos-paquete-mercado-libre",
+   "cat": "noticias",
+   "volanta": "MERCADO LIBRE",
+   "titulo": "Cayeron tres personas por la caja sospechosa enviada a Mercado Libre",
+   "resumen": "El paquete había llegado en febrero a un depósito de La Matanza. A uno lo acusan de intimidación pública y estafa; habría un cuarto sospechoso prófugo.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/actualidad/cayo-un-acusado-el-paquete-explosivo-que-llego-un-deposito-mercado-libre-n681318",
+   "fecha": "2026-12-25T08:14:00-03:00",
+   "tanda": "2026-12-25-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te llegó alguna vez un paquete que no pediste?",
+    "datoLocal": "Los investigadores creen que se usaban documentos ajenos para validar cuentas falsas: sirve revisar que nadie haya abierto una a tu nombre.",
+    "ideaNota": "Consultar a un especialista cómo saber si usaron tu DNI para abrir una billetera virtual"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/74d95aa235a63bf414c222d56e3f2104/adjuntos/268/imagenes/003/982/0003982445/1200x675/smart/cayo-acusado-mercado-libre.png",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/7f12882377fbc2cb3f42b1938ac69f2f/adjuntos/268/imagenes/003/982/0003982446/1200x0/smart/cayo-acusado-mercado-libre-1.png",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.quepasaweb.com.ar/wp-content/uploads/2026/12/EXPLOSIVO-LA-MATANZA.jpg.webp",
+     "fuente": "Que Pasa Web",
+     "credito": "Que Pasa Web",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-detenidos-paquete-mercado-libre-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tianya1223 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué encontraron al allanar",
+   "carrusel": [
+    {
+     "etiqueta": "El paquete",
+     "titular": "Un celular, cables y una batería",
+     "texto": "Una empleada vio la caja el **20 de febrero** en **Villa Celina** y llamó al 911. Explosivos la neutralizó y **no hubo heridos**. Según Que Pasa Web, no tenía **carga explosiva**."
+    },
+    {
+     "etiqueta": "Los allanamientos",
+     "titular": "23 DNI y 12 mil dólares",
+     "texto": "También había **ocho celulares** y **14 millones de pesos**, según Que Pasa Web. Sospechan que se usaban documentos ajenos para validar **cuentas falsas** de Mercado Pago."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-auto-incrustado-casa-zona-sur",
    "cat": "viral",
@@ -1142,63 +1711,6 @@
    ]
   },
   {
-   "id": "2026-12-25-cerdo-consumo-record-navidad",
-   "cat": "noticias",
-   "volanta": "CONSUMO",
-   "titulo": "El cerdo le gana terreno a la vaca: consumo récord en el país",
-   "resumen": "El promedio anualizado llegó a 20,78 kilos por persona en octubre. El precio ayuda: asarlo sale bastante menos que un corte vacuno.",
-   "fuente": "El Argentino",
-   "url": "https://elargentino.com.ar/comunidad/sociedad/25/12/2026/el-cerdo-se-gano-un-lugar-en-la-mesa-navidena-con-un-consumo-record/",
-   "fecha": "2026-12-25T08:22:00-03:00",
-   "tanda": "2026-12-25-1019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hubo anoche en tu parrilla: vaca, cerdo o pollo?",
-    "datoLocal": "Para el bolsillo: un asado de cerdo cuesta en promedio 45,5% menos que uno vacuno, según la Federación Porcina.",
-    "ideaNota": "Recorrer carnicerías de Rosario y comparar cuánto sale un asado de cerdo y uno de vaca"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/embedded_image/73804a92d494-el-consumo-de-carne-de-cerdo-casi-se-triplico-en-los-ultimos-20-anos-2293163.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/2302f6fa-7daf-4643-a0a5-03d81e2db95b.jpg?width=1200&height=820",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-cerdo-consumo-record-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jdblack / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto creció en veinte años",
-   "carrusel": [
-    {
-     "etiqueta": "El salto",
-     "titular": "De 6 a más de 20 kilos",
-     "texto": "En 2005 se comían **6,22 kilos** por persona al año. En 2025 fueron **18,9** y en octubre de 2026 el dato anualizado marcó **20,78**."
-    },
-    {
-     "etiqueta": "El bolsillo",
-     "titular": "La carne vacuna, en baja",
-     "texto": "El consumo vacuno cayó **10,9%** entre enero y noviembre. En noviembre, sus cortes costaban **45,4% más** que un año antes."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-achuras-control-alcoholemia",
    "cat": "viral",
    "volanta": "INSÓLITO",
@@ -1317,63 +1829,6 @@
      "etiqueta": "Quién es",
      "titular": "Un defensor con un solo partido",
      "texto": "Llegó desde **Argentinos** en marzo, por unos **US$3,5 millones**. Una lesión de menisco lo frenó: en 2026 jugó apenas **46 minutos** oficiales."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-comodoro-incendios-navidad",
-   "cat": "alerta",
-   "volanta": "COMODORO",
-   "titulo": "Navidad entre llamas: al menos nueve incendios en Comodoro",
-   "resumen": "Los focos de pastizales arrancaron casi juntos después del brindis. Medios locales los vinculan con la pirotecnia; no hay una causa oficial confirmada.",
-   "fuente": "ANBariloche",
-   "url": "https://www.anbariloche.com.ar/noticias/2026/12/25/126234-nueve-incendios-en-navidad-en-comodoro-y-una-advertencia-sobre-el-uso-de-pirotecnia",
-   "fecha": "2026-12-25T08:53:00-03:00",
-   "tanda": "2026-12-25-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hubo mucha pirotecnia en tu barrio anoche?",
-    "datoLocal": "En Rosario el tema también está en la calle: el 24 detuvieron a una mujer por vender pirotecnia en Francia y Seguí.",
-    "ideaNota": "Consultar a Bomberos de Rosario cuántas salidas tuvieron en Nochebuena y si hubo casos por pirotecnia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://assets.abcdiario.com.ar/social/91169-04c0672f7a.jpg",
-     "fuente": "ABC Diario",
-     "credito": "ABC Diario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://anbariloche-s3.cdn.net.ar/s3i233/2026/12/anbariloche/images/02/91/68/2916882_809822f8f6d814563cf9ebb2effb895f9189be6c9e5a19b4f48d3140756a4b8a/lg.webp",
-     "fuente": "ANBariloche",
-     "credito": "ANBariloche",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-comodoro-incendios-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: geralt / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué zonas alcanzó el fuego",
-   "carrusel": [
-    {
-     "etiqueta": "Dónde",
-     "titular": "Del centro a los barrios altos",
-     "texto": "Hubo fuego cerca del **Hospital Regional**, en **Pietrobelli**, San Martín, Km 12 y el centro. El viento lo empujó hacia zonas con casas."
-    },
-    {
-     "etiqueta": "El saldo",
-     "titular": "Bomberos al límite",
-     "texto": "Trabajaron **cinco cuarteles** de voluntarios. ADNSUR informó que también se quemó **una vivienda**. Las notas no mencionan heridos y los vecinos piden **pirotecnia cero**."
     }
    ]
   },
@@ -1815,329 +2270,6 @@
    ]
   },
   {
-   "id": "2026-12-24-jugueterias-rosario-balance-navidad",
-   "cat": "noticias",
-   "volanta": "COMERCIO",
-   "titulo": "Jugueterías: leve repunte en Navidad y furor por el slime",
-   "resumen": "La cámara rosarina del sector informó una suba de entre 4 y 5% frente a 2025. Un comerciante de calle San Luis dice que, contra la inflación, se vendió menos.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/navidad-balance-dispar-y-un-leve-repunte-ventas-las-jugueterias-rosario-n10299478.html",
-   "fecha": "2026-12-24T18:33:00-03:00",
-   "tanda": "2026-12-25-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué trajo Papá Noel a tu casa este año?",
-    "datoLocal": "El ticket promedio en el microcentro fue de 25 a 30 mil pesos. Los Reyes Magos recorren la ciudad este sábado 26.",
-    "ideaNota": "Acompañar el recorrido de los Reyes Magos por el centro y Echesortu y grabar los pedidos de los chicos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a8c0e436c814f643723769b32a7836fe/adjuntos/203/imagenes/101/795/0101795240/2019-08-15-jugueteriajpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Juguetes.jpg",
-     "fuente": "Conclusión",
-     "credito": "Darío Soldani / Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-24-jugueterias-rosario-balance-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: JamieHarrington / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá lo más pedido y qué se viene",
-   "carrusel": [
-    {
-     "etiqueta": "Lo más pedido",
-     "titular": "Squishy y fábricas de slime",
-     "texto": "Los squishy costaron entre **10 y 40 mil pesos**; las fábricas de slime, de **39 a 110 mil**. También salieron bloques magnéticos y juegos de mesa. La inflación interanual es del **31,9%**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Los Reyes salen este sábado",
-     "texto": "Arrancan a las **11** en San Martín al 5000. A las **14:30** van al Monumento, de **15 a 17** al centro, de **17:30 a 19** a Echesortu y desde las **19:50** al Portal."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-tucuman-temporal-nochebuena",
-   "cat": "noticias",
-   "volanta": "TUCUMÁN",
-   "titulo": "Tucumán pasó de 51 grados de térmica al granizo en Nochebuena",
-   "resumen": "Una tormenta con viento anegó calles y cortó la luz en la capital provincial, Tafí Viejo y otras localidades.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/sociedad/tucuman-paso-una-navidad-dificil-casi-51-de-termica-fuerte-temporal-calles-anegadas-y-cortes-de-luz-aCV6Q1o2PEoc",
-   "fecha": "2026-12-25T04:01:00-03:00",
-   "tanda": "2026-12-25-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te arruinó la mesa navideña alguna tormenta? Contanos",
-    "datoLocal": "La nota no menciona a Rosario. El dato útil: si viajás a Tucumán, las lluvias podrían seguir hasta la noche del sábado.",
-    "ideaNota": "Buscar tucumanos que viven en Rosario y contar cómo pasaron la noche sus familias"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/acfdc8906e82-mixcollage-25-dec-2026-02-32-am-2266.jpg",
-     "fuente": "Perfil",
-     "credito": "Captura / Perfil",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/24/35065_tormenta.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-tucuman-temporal-nochebuena-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: LoraPalner / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo sigue el tiempo allá",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Del horno a la tormenta",
-     "texto": "El termómetro había marcado **43 grados**, con una térmica cercana a **51**. Las tormentas empezaron después de las **20** y la provincia quedó bajo **alerta naranja** hasta la madrugada."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El mal tiempo no se va",
-     "texto": "El aviso bajó a **amarillo** hasta cerca de las **9** de este viernes. Puede llover hasta la noche del **sábado**, y el **domingo** podría volver la inestabilidad."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-dalma-responde-kitty",
-   "cat": "noticias-am",
-   "volanta": "MARADONA",
-   "titulo": "Dalma le contestó a su tía Kitty por las visitas a Diego",
-   "resumen": "La hija de Maradona dijo que evitaba cruzarse con esa parte de la familia y que más de una vez no la dejaron entrar a ver a su papá.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/ratingcero/dalma-maradona-le-respondio-su-tia-cuando-ella-estaba-yo-no-estaba-y-lo-preferia-asi-n258039",
-   "fecha": "2026-12-24T19:57:00-03:00",
-   "tanda": "2026-12-24-2316",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Las peleas de familia se hablan en público o puertas adentro?",
-    "datoLocal": "La nota no menciona un vínculo con Rosario. El cruce llega días después del fallo por la muerte de Diego, ocurrida el 25 de noviembre de 2020.",
-    "ideaNota": "Preguntar en la calle a hinchas rosarinos cómo viven las peleas de la familia Maradona tras el fallo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/f4d7e07329dd59260a2adaf81e017297/adjuntos/326/imagenes/000/402/0000402628/790x0/smart/dalma-maradona.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/06dc13d13b4aed28868bb54828475fdd/adjuntos/296/imagenes/009/867/0009867182/1200x675/smart/dalma-maradona.jpg",
-     "fuente": "A24",
-     "credito": "A24 / PrimiciasYa",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/7ff43d5077b4fbe5411444c827745b5a/adjuntos/326/imagenes/000/414/0000414028/790x0/smart/diego-maradona-su-hija-dalma-la-bombonera.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/8bd9cab4143bae0d9cffba5575f4d4a7/adjuntos/326/imagenes/000/418/0000418203/790x0/smart/diego-maradona-y-rita-maradona.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-dalma-responde-kitty-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo empezó el cruce",
-   "carrusel": [
-    {
-     "etiqueta": "El origen",
-     "titular": "Kitty habló primero, por radio",
-     "texto": "Rita “Kitty” Maradona dijo en **Radio La Red** que nunca vio a Dalma acompañar a Diego. También contó que el vínculo se había roto **antes de su muerte**."
-    },
-    {
-     "etiqueta": "La respuesta",
-     "titular": "“Lo prefería así”",
-     "texto": "Dalma le dijo a **PrimiciasYa** que se **turnaban** para no coincidir. Según ella, quien manejaba el ingreso tenía trato con su tía y **no con ella**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-pablo-pacheco-scarso-viral",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "De 2.715 a 136 mil seguidores: el regalo navideño de un futbolista",
-   "resumen": "Pablo Pacheco juega en la Liga Tucumana. Un creador de contenido pidió que lo siguieran y en un día su cuenta de Instagram explotó.",
-   "fuente": "Contexto Tucumán",
-   "url": "https://www.contextotucuman.com/nota/432381/de-2-715-a-136-000-seguidores-en-un-dia-la-navidad-viral-de-un-futbolista-tucumano.html",
-   "fecha": "2026-12-24T19:59:00-03:00",
-   "tanda": "2026-12-24-2118",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A qué jugador de tu club de barrio harías famoso?",
-    "datoLocal": "Pacheco es mediocampista de Jorge Newbery de Aguilares, en Tucumán, y su equipo está por jugar la final del Clausura de su liga.",
-    "ideaNota": "Buscar al futbolista menos conocido de la Rosarina y pedirle a la audiencia que lo siga"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://gnnoticias.com.ar/images/2026/12/24/pablopacheco_large.jpg",
-     "fuente": "GN Noticias",
-     "credito": "GN Noticias",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/24/36943_pablo_pacheco.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-pablo-pacheco-scarso-viral-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/reel/DhTTyNdvjyI/",
-    "plataforma": "Instagram",
-    "autor": "@elscarso",
-    "credito": "Video: @elscarso en Instagram",
-    "nota": "Reel original que lanzó la campaña, insertado en la nota de Contexto Tucumán. Incluye goles del jugador: revisar el origen de esas imágenes"
-   },
-   "carruselBajada": "Conocé quién es Pablo Pacheco",
-   "carrusel": [
-    {
-     "etiqueta": "El empujón",
-     "titular": "La idea fue de El Scarso",
-     "texto": "**Valentín Scarsini** cerró con él su serie sobre futbolistas poco conocidos. Antes había impulsado al neozelandés **Tim Payne**, que pasó los cinco millones."
-    },
-    {
-     "etiqueta": "Su historia",
-     "titular": "Venía de un año muy duro",
-     "texto": "El jugador contó que una **inundación** le hizo perder todo. Después del boom, les agradeció a sus nuevos seguidores con un **saludo navideño**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-milei-arbolito-saludos-navidad",
-   "cat": "noticias",
-   "volanta": "NAVIDAD",
-   "titulo": "Un arbolito hecho con matemática: así saludó Milei por Navidad",
-   "resumen": "El Presidente publicó en X una animación en la que una curva se transforma en árbol. Otros dirigentes usaron el saludo para hablar de 2027.",
-   "fuente": "Diario Río Negro",
-   "url": "https://www.rionegro.com.ar/sociedad/navidad-politica-milei-compartio-un-saludo-animado-bullrich-acelero-hacia-2027-y-macri-marco-el-lugar-del-pro-4848617/",
-   "fecha": "2026-12-24T19:55:00-03:00",
-   "tanda": "2026-12-24-2118",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le pedirías a la dirigencia para 2027?",
-    "datoLocal": "El año que viene es electoral, y varios mensajes navideños ya lo dejaron entrever.",
-    "ideaNota": "Salir a la calle a pedirles a los rosarinos su propio deseo de Navidad para los políticos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/b4568346bd272876f3aef13bb5154a07/adjuntos/296/imagenes/009/868/0009868500/1200x675/smart/milei-arbolito.png",
-     "fuente": "A24",
-     "credito": "X / @JMilei",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Javier-Milei-fin-de-ano.jpeg?w=920&h=520&crop=1",
-     "fuente": "Diario Río Negro",
-     "credito": "Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/a87b0493b80c-javier-milei-utilizando-su-celular-20240328-1777590.jpg",
-     "fuente": "Perfil",
-     "credito": "NA",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-milei-arbolito-saludos-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Kranich17 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://x.com/JMilei/status/2136212351661617565",
-    "plataforma": "X",
-    "autor": "@JMilei",
-    "credito": "Video: @JMilei en X",
-    "nota": "Publicación original del saludo, insertada en la nota de Diario Río Negro"
-   },
-   "carruselBajada": "Mirá qué dijeron los demás dirigentes",
-   "carrusel": [
-    {
-     "etiqueta": "Con la mira en 2027",
-     "titular": "Bullrich: “Todos los motores en marcha”",
-     "texto": "La frase salió en un video con humor junto a su marido, **Guillermo Yanco**. No anunció ninguna **candidatura**."
-    },
-    {
-     "etiqueta": "Otro tono",
-     "titular": "Kicillof habló de un año difícil",
-     "texto": "El gobernador bonaerense definió 2026 como **complejo** y dijo que en **2027** van a trabajar muy duro. Milei pasa la Navidad en la **Quinta de Olivos**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-colectivo-alcorta-incendio-pellegrini",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -2321,120 +2453,6 @@
      "etiqueta": "La causa",
      "titular": "Seis meses de investigación",
      "texto": "Hay **siete detenidos**, entre ellos dos pilotos bolivianos. Interviene la **Justicia federal**. La nota no incluye la versión de las defensas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-entradas-futbol-afa-2027",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Ir a la cancha en 2027: la general de Primera se va a $60.000",
-   "resumen": "La AFA aprobó una suba del 50% para la máxima categoría. También aumentan el ascenso y el futsal; la nota no precisa desde qué fecha rige.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/deportes/afa-aumento-el-precio-de-las-entradas-generales-para-2027-pid2575586",
-   "fecha": "2026-12-24T17:33:00-03:00",
-   "tanda": "2026-12-24-1819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto pagarías como máximo por una popular?",
-    "datoLocal": "En Primera, los jubilados pagarían $30.000 y los menores $15.000. En la Primera C, donde juegan Central Córdoba y Argentino, la general pasa a $35.000.",
-    "ideaNota": "Preguntar a hinchas de Central, Newell’s y Central Córdoba si van a poder seguir yendo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Screenshot-2026-12-24-173305-6b2d8184c2067.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797625809216/sites/rosario3/img/2025/11/13/entrada_nob_coloso.jpg_506286608.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-entradas-futbol-afa-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tookapic / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los precios de cada categoría",
-   "carrusel": [
-    {
-     "etiqueta": "Primera",
-     "titular": "Cuánto sale la popular",
-     "texto": "La general llega a **$60.000**. Jubilados y pensionados: **$30.000**. Menores: **$15.000**."
-    },
-    {
-     "etiqueta": "El resto",
-     "titular": "El ascenso y el futsal también suben",
-     "texto": "Primera Nacional: **$45.000**. Primera C: de $24.000 a **$35.000**. Futsal: de $15.000 a **$25.000**. El fútbol femenino queda en $35.000."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-newells-vuelve-lunes-berizzo",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Newell’s vuelve el lunes: primer contacto del plantel con Berizzo",
-   "resumen": "Pasada la Navidad, los jugadores retoman el trabajo con el nuevo técnico. Por ahora hay un solo refuerzo, Lorenzo Faravelli, y varios nombres que podrían irse.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/horas-despues-del-brindis-newells-comenzara-pensar-el-inicio-una-nueva-temporada-n10299456.html",
-   "fecha": "2026-12-24T17:34:00-03:00",
-   "tanda": "2026-12-24-1819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué puesto tiene que reforzar sí o sí la Lepra?",
-    "datoLocal": "El regreso es el lunes 28, una semana antes que Central, que arranca el 4 de enero en Arroyo Seco.",
-    "ideaNota": "Estar en el primer entrenamiento y pedirles a los hinchas su once ideal"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/336287013f745c049179aca8f21e0e53/adjuntos/203/imagenes/103/608/0103608060/1200x675/smart/faravelli_berizzo.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/IMG_7355.JPG-1024x684-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-newells-vuelve-lunes-berizzo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KEREM_TASER / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate quiénes podrían irse",
-   "carrusel": [
-    {
-     "etiqueta": "El regreso",
-     "titular": "Berizzo se presenta ante el grupo",
-     "texto": "El plantel vuelve el **lunes**. Viene de quedar afuera de los playoffs del Clausura ante **Gimnasia**, en La Plata."
-    },
-    {
-     "etiqueta": "El mercado",
-     "titular": "Los que tienen pretendientes",
-     "texto": "Por **Guch** aparecen Racing y Vitória; por **Regiardo**, Independiente; y por **Gómez Mattar**, un club inglés. También podría salir Reinatti."
     }
    ]
   }
