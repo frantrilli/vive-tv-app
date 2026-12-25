@@ -1,7 +1,137 @@
 {
- "actualizado": "2026-12-24T22:17:09-03:00",
- "tanda": "2026-12-24-2217",
+ "actualizado": "2026-12-24T23:16:49-03:00",
+ "tanda": "2026-12-24-2316",
  "items": [
+  {
+   "id": "2026-12-24-dalma-responde-kitty",
+   "cat": "noticias-am",
+   "volanta": "MARADONA",
+   "titulo": "Dalma le contestó a su tía Kitty por las visitas a Diego",
+   "resumen": "La hija de Maradona dijo que evitaba cruzarse con esa parte de la familia y que más de una vez no la dejaron entrar a ver a su papá.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/ratingcero/dalma-maradona-le-respondio-su-tia-cuando-ella-estaba-yo-no-estaba-y-lo-preferia-asi-n258039",
+   "fecha": "2026-12-24T19:57:00-03:00",
+   "tanda": "2026-12-24-2316",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Las peleas de familia se hablan en público o puertas adentro?",
+    "datoLocal": "La nota no menciona un vínculo con Rosario. El cruce llega días después del fallo por la muerte de Diego, ocurrida el 25 de noviembre de 2020.",
+    "ideaNota": "Preguntar en la calle a hinchas rosarinos cómo viven las peleas de la familia Maradona tras el fallo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/f4d7e07329dd59260a2adaf81e017297/adjuntos/326/imagenes/000/402/0000402628/790x0/smart/dalma-maradona.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/06dc13d13b4aed28868bb54828475fdd/adjuntos/296/imagenes/009/867/0009867182/1200x675/smart/dalma-maradona.jpg",
+     "fuente": "A24",
+     "credito": "A24 / PrimiciasYa",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/7ff43d5077b4fbe5411444c827745b5a/adjuntos/326/imagenes/000/414/0000414028/790x0/smart/diego-maradona-su-hija-dalma-la-bombonera.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/8bd9cab4143bae0d9cffba5575f4d4a7/adjuntos/326/imagenes/000/418/0000418203/790x0/smart/diego-maradona-y-rita-maradona.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-24/2026-12-24-dalma-responde-kitty-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo empezó el cruce",
+   "carrusel": [
+    {
+     "etiqueta": "El origen",
+     "titular": "Kitty habló primero, por radio",
+     "texto": "Rita “Kitty” Maradona dijo en **Radio La Red** que nunca vio a Dalma acompañar a Diego. También contó que el vínculo se había roto **antes de su muerte**."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "“Lo prefería así”",
+     "texto": "Dalma le dijo a **PrimiciasYa** que se **turnaban** para no coincidir. Según ella, quien manejaba el ingreso tenía trato con su tía y **no con ella**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-camila-giorgi-vuelve",
+   "cat": "deporte",
+   "volanta": "TENIS",
+   "titulo": "Camila Giorgi vuelve al tenis en enero, a tres meses de ser mamá",
+   "resumen": "La italiana, que se instaló en Buenos Aires tras dejar el circuito en 2024, confirmó su regreso al WTA Tour. La va a entrenar su marido.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/tenis/vuelve-al-circuito-femenino-despues-de-ser-madre-y-casi-tres-anos-despues-de-anunciar-su-retiro-nid24122026/",
+   "fecha": "2026-12-24T17:34:00-03:00",
+   "tanda": "2026-12-24-2316",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Volviste a algo que habías dejado? Contanos qué te animó",
+    "datoLocal": "La nota no menciona un vínculo con Rosario. El lazo argentino: vivió en Buenos Aires y su papá, Sergio, combatió en Malvinas.",
+    "ideaNota": "Hablar con tenistas y profes de clubes rosarinos que volvieron a competir después de ser madres"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/camila-giorgi-regresa-al-wta-tour-a-casi-tres-7ZQNJA44G5GBNFYIMIXLVCJCN4.jpg?auth=d24265a8a95e5d0137fe35cd0a6326868fd1256642feb0e6e925955747f12ad8&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "@camila_giorgi_official / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://photoresources.wtatennis.com/wta/photo/2026/11/16/939df386-59b0-415e-a07c-219aff1ba31e/GettyImages-1234702142.jpg",
+     "fuente": "WTA",
+     "credito": "Minas Panagiotakis / Getty Images / WTA",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Camila_Giorgi_vs_Johanna_Konta_-_14602063923.jpg/1280px-Camila_Giorgi_vs_Johanna_Konta_-_14602063923.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Tim Schofield / CC BY 2.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Conocé cómo prepara la vuelta",
+   "carrusel": [
+    {
+     "etiqueta": "El regreso",
+     "titular": "Tres meses después del parto",
+     "texto": "Magnus, su hijo, nació el **19 de septiembre**. Ella cumple **35 años** la semana que viene y todavía arma el calendario junto a su marido, el extenista **Andreas Pasutti**."
+    },
+    {
+     "etiqueta": "Su carrera",
+     "titular": "Cuatro títulos y un puesto 26",
+     "texto": "Su gran golpe fue el **WTA 1000 de Montreal**, en 2021. En **2018** llegó a cuartos de Wimbledon y alcanzó el **26°** lugar del ranking."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-colo-barco-segundo-hijo",
    "cat": "deporte",
@@ -590,71 +720,6 @@
      "etiqueta": "La denuncia",
      "titular": "Audios al teléfono de Viotti",
      "texto": "El intendente **Leonardo Viotti** habría recibido mensajes y audios minutos después. El caso está en manos del **Ministerio Público de la Acusación**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-algodonera-avellaneda-pago",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Algodonera Avellaneda: 488 extrabajadores empiezan a cobrar",
-   "resumen": "La Justicia de Reconquista habilitó el primer pago tras la quiebra. No todos reciben lo mismo: en la hilandería será poco más de un tercio.",
-   "fuente": "El Monterizo",
-   "url": "https://elmonterizo.com/algodonera-avellaneda-los-488-extrabajadores-cobran-desde-hoy-pero-no-todos-el-100",
-   "fecha": "2026-12-24T07:11:00-03:00",
-   "tanda": "2026-12-24-2017",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alguna vez te quedaron debiendo una indemnización? Contanos",
-    "datoLocal": "El norte santafesino es el más afectado: los exempleados de la planta de Reconquista cobran el 36,70% como adelanto.",
-    "ideaNota": "Hablar con extrabajadores de la hilandería sobre cómo pasan las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elmonterizo.com/storage/articles/266193.webp",
-     "fuente": "El Monterizo",
-     "credito": "El Monterizo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/11/17/uUEwY6q9m_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/23/FbvXwtjgC_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Archivo El Litoral",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-algodonera-avellaneda-pago-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: medyamen2 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto cobra cada grupo",
-   "carrusel": [
-    {
-     "etiqueta": "Los pagos",
-     "titular": "Quiénes cobran todo y quiénes no",
-     "texto": "Los de las desmotadoras de **Bandera** y **General Pinedo** reciben el **100%**. Los de Reconquista y Buenos Aires, el **36,70%** a cuenta."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Falta que entre el 70%",
-     "texto": "La plata sale de la venta de las desmotadoras por **US$9.072.000**. Resta cobrar el **70%**. La EPE reclama más de **$7.400 millones**."
     }
    ]
   },
@@ -1744,55 +1809,6 @@
      "etiqueta": "El podio",
      "titular": "Tarragona y Silba, con 19",
      "texto": "**Cristian Tarragona** (Unión) los hizo en 35 partidos y **Luis Silba** (Deportivo Madryn), en 40. Cuarto quedó **Ignacio Lago**, de Colón, con 17."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-chaco-directivos-escuela-bullying",
-   "cat": "noticias",
-   "volanta": "JUSTICIA",
-   "titulo": "Bullying en Chaco: imputan a cinco autoridades de una escuela",
-   "resumen": "La causa investiga la muerte de Denisse Agüero, una alumna cuya familia había denunciado acoso escolar. Les atribuyen presunto incumplimiento de sus deberes.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/actualidad/chaco-imputan-cinco-directivos-el-caso-bullying-y-suicidio-denisse-aguero-n681255",
-   "fecha": "2026-12-24T14:20:00-03:00",
-   "tanda": "2026-12-24-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo actúa la escuela de tus hijos ante el acoso?",
-    "datoLocal": "El caso reabre una pregunta para cualquier familia: qué tiene que hacer una escuela cuando recibe una denuncia de acoso.",
-    "ideaNota": "Consultar a especialistas de Rosario cómo detectar el bullying y dónde pedir ayuda"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/aula-vacia-escuela-primaria-archivo-1-1.jpg",
-     "fuente": "El Argentino",
-     "credito": "El Argentino",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-chaco-directivos-escuela-bullying-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stux / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué investiga la fiscalía",
-   "carrusel": [
-    {
-     "etiqueta": "La imputación",
-     "titular": "Del supervisor a una preceptora",
-     "texto": "La medida alcanza también a la **directora**, la **vicedirectora** y la **jefa de preceptores** de la Escuela 31. Solo la directora aceptó **declarar**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "También hay dos menores imputados",
-     "texto": "La familia había hecho **denuncias reiteradas**. La investigación está en la **Fiscalía N° 2** y todavía no hay condenas."
     }
    ]
   },
