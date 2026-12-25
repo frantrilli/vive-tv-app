@@ -1,7 +1,422 @@
 {
- "actualizado": "2026-12-25T11:20:23-03:00",
- "tanda": "2026-12-25-1120",
+ "actualizado": "2026-12-25T12:19:58-03:00",
+ "tanda": "2026-12-25-1219",
  "items": [
+  {
+   "id": "2026-12-25-auto-incrustado-casa-zona-sur",
+   "cat": "viral",
+   "volanta": "ZONA SUR",
+   "titulo": "Navidad con un auto metido en el porche: el conductor no estaba",
+   "resumen": "La dueña de casa, de 77 años, oyó un estruendo y se encontró un Renault Megane contra el frente. No se informaron heridos y buscan saber quién manejaba.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/impactante-accidente-el-sur-santa-fe-un-auto-se-incrusto-contra-una-casa-y-el-conductor-huyo-n681328",
+   "fecha": "2026-12-25T11:24:00-03:00",
+   "tanda": "2026-12-25-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te pasó algo así en tu cuadra? Contanos",
+    "datoLocal": "Fue en Omar Carrasco al 4600, esquina Estado de Israel, en la zona sur de Rosario.",
+    "ideaNota": "Ir a la esquina, hablar con la dueña de la casa y preguntar a los vecinos si se maneja rápido en esa zona"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/34d309fe124567587f6fa4c4aeec8526/adjuntos/268/imagenes/003/982/0003982459/1200x675/smart/accidente-rosario.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/cb3289c6d6762f3996b002643eb4ec8a/adjuntos/268/imagenes/003/982/0003982460/1200x0/smart/accidente-rosario-1.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Conclusion-2.png",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-auto-incrustado-casa-zona-sur-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: NettoFigueiredo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó el frente de la casa",
+   "carrusel": [
+    {
+     "etiqueta": "El choque",
+     "titular": "Un estruendo a las 8:50",
+     "texto": "El auto rompió la reja y parte de la mampostería del porche en **Omar Carrasco al 4600**. Adentro estaba la dueña, de **77 años**. Cuando llegó la policía, en el coche **no había nadie**."
+    },
+    {
+     "etiqueta": "Lo que falta saber",
+     "titular": "Quién iba al volante",
+     "texto": "El **Megane gris** quedó secuestrado y a las **9:40** se pidió una grúa para sacarlo. Interviene la **Comisaría 21ª**. Por ahora no se conocen ni la causa ni la identidad del conductor."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-heca-sin-heridos-pirotecnia",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Nochebuena sin quemados por pirotecnia en la guardia del Heca",
+   "resumen": "El hospital no tuvo ingresos por fuegos artificiales. Sí atendió algunos accidentes de tránsito, todos con heridas leves.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/el-heca-no-recibio-heridos-por-pirotecnia-durante-los-festejos-de-nochebuena_624888",
+   "fecha": "2026-12-25T11:48:00-03:00",
+   "tanda": "2026-12-25-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En tu barrio hubo menos pirotecnia que otros años?",
+    "datoLocal": "El dato es de la guardia del Heca, entre la noche del jueves y las primeras horas del viernes. No incluye a otros hospitales.",
+    "ideaNota": "Hablar con la guardia del Heca y consultar al Vilela para completar el balance de la noche"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/de08748d-5956-450f-a22c-deaf62642694.jpg?width=1200&height=723",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/1566e6f5-df99-4cb4-a9cb-55c0d39263ee.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-heca-sin-heridos-pirotecnia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: nck_gsl / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fue la noche en la guardia",
+   "carrusel": [
+    {
+     "etiqueta": "El balance",
+     "titular": "Cero ingresos por pirotecnia",
+     "texto": "La guardia del **Clemente Álvarez** no recibió a **nadie** lastimado por fuegos artificiales. Antes de las Fiestas, el hospital había salido a dar consejos de **prevención**."
+    },
+    {
+     "etiqueta": "El tránsito",
+     "titular": "Choques, pero con heridas leves",
+     "texto": "Durante la madrugada del **25** llegaron personas por **accidentes de tránsito**. Ninguna tenía lesiones de gravedad. El dato abarca desde la noche del **jueves**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-parana-rosario-pronostico-5-enero",
+   "cat": "noticias",
+   "volanta": "EL RÍO",
+   "titulo": "El Paraná sigue en 5,01 en Rosario y le pusieron fecha al pico",
+   "resumen": "El río se mantiene un centímetro arriba de la marca de alerta. El INA calcula 5,15 metros para el 5 de enero; la evacuación arranca en 5,30.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/el-parana-se-mantiene-un-centimetro-por-encima-del-nivel-de-alerta-en-rosario_624868",
+   "fecha": "2026-12-25T10:43:00-03:00",
+   "tanda": "2026-12-25-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís cerca del río? Mandanos cómo lo ves hoy",
+    "datoLocal": "Protección Civil informó que no hay evacuados ni autoevacuados en el departamento Rosario.",
+    "ideaNota": "Recorrer la costa y las islas y preguntar a pescadores y vecinos cómo se preparan para enero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/b9e5a7dd-9d3e-433b-b1bc-be569f7925b3.jpg?width=1200&height=723",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-2-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-8-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-parana-rosario-pronostico-5-enero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlarconAudiovisual / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto falta para la evacuación",
+   "carrusel": [
+    {
+     "etiqueta": "Hoy",
+     "titular": "A 29 centímetros de evacuar",
+     "texto": "Prefectura midió **5,01 metros** a las 8 de la mañana en el puerto. El alerta empieza en **5** y la evacuación en **5,30**. En el departamento no hay **evacuados**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Seguiría subiendo hasta enero",
+     "texto": "El **Instituto Nacional del Agua** proyecta **5,15 metros** para el **5 de enero**. Son 14 centímetros más que hoy y quedaría a 15 del nivel de evacuación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-rio-santa-fe-5-59-evacuacion",
+   "cat": "alerta",
+   "volanta": "SANTA FE",
+   "titulo": "El río llegó a 5,59 en Santa Fe: a 11 centímetros de evacuación",
+   "resumen": "Subió dos centímetros en la madrugada de Navidad. Hay 329 personas alojadas en los centros de asistencia de la capital provincial.",
+   "fuente": "AgenciaFe",
+   "url": "https://agenciafe.com/nota/405412-La-altura-del-rio-llego-a-559-metros-en-Santa-Fe-quedo-a-11-centimetros-del-nivel-de-evacuacion",
+   "fecha": "2026-12-25T06:00:00-03:00",
+   "tanda": "2026-12-25-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o amigos en la zona afectada?",
+    "datoLocal": "En Rosario el río está en 5,01 metros, a 29 centímetros de su propio nivel de evacuación.",
+    "ideaNota": "Viajar a Alto Verde y contar cómo pasan las Fiestas las familias que dejaron su casa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://agenciafe.com/data/img_cont/img_imagenes/la-altura-del-rio-llego-a-5-59-metros-en-santa-fe-quedo-a-11-centimetros-del-nivel-de-evac-276094.webp",
+     "fuente": "AgenciaFe",
+     "credito": "AgenciaFe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/57685e25bc45f4a33ffecc2794712ea1/adjuntos/268/imagenes/003/977/0003977161/1200x0/smart/hidrometro-crecida-rio-parana-puerto-santa-fe-13-11-2026-554-metros.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/03/u206eGRIW_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "MCSF / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-rio-santa-fe-5-59-evacuacion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: HomeroPaz / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo están los evacuados",
+   "carrusel": [
+    {
+     "etiqueta": "La medición",
+     "titular": "Dos centímetros en seis horas",
+     "texto": "A medianoche marcaba **5,57 metros** y a las 6 ya estaba en **5,59**. En el puerto santafesino el alerta es a los 5,30 y la evacuación a los **5,70**."
+    },
+    {
+     "etiqueta": "Las familias",
+     "titular": "132 chicos lejos de su casa",
+     "texto": "En Alto Verde hay **284 personas** y en Colastiné Sur, **45**. De ese total, **132 son menores**. Un tercer centro, en Colastiné Norte, ya tiene 31 módulos terminados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-choque-autopista-rosario-cordoba-carcarana",
+   "cat": "noticias",
+   "volanta": "AUTOPISTA",
+   "titulo": "Choque en la autopista a Córdoba: una nena de 7 años, en el Vilela",
+   "resumen": "Una Chevrolet Tracker y un camión chocaron cerca de Carcarañá en la tarde del 24. Hubo cuatro heridos y la mamá de la nena quedó internada en el Heca, estable.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/siniestro-en-autopista-rosario-cordoba-nena-de-7-anos-fue-derivada-al-vilela-y-la-mama-al-heca_624774",
+   "fecha": "2026-12-24T19:32:00-03:00",
+   "tanda": "2026-12-25-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué cambiarías de la autopista Rosario-Córdoba?",
+    "datoLocal": "Fue en el kilómetro 335, en jurisdicción de Carcarañá. Las dos pacientes derivadas están en hospitales de Rosario.",
+    "ideaNota": "Consultar al Vilela y al Heca cómo evolucionan y hablar con los bomberos de Carcarañá"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/48addd8e-dc99-44be-ae68-4eb648b69e42.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/1566e6f5-df99-4cb4-a9cb-55c0d39263ee.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-choque-autopista-rosario-cordoba-carcarana-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jonbonsilver / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fue el choque",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Una camioneta y un camión",
+     "texto": "Fue un choque por alcance, cerca de las **18:10** del jueves, en el **kilómetro 335**. Hubo **cuatro heridos**, dos de ellos menores. El camionero no tuvo lesiones."
+    },
+    {
+     "etiqueta": "Los traslados",
+     "titular": "Madre e hija, a Rosario",
+     "texto": "La nena fue llevada al **Vilela** y su mamá al **Heca**, donde está **estable**. La mano quedó cortada durante el operativo y todavía se investigan las causas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-nadalich-barra-independiente-detenido",
+   "cat": "deporte",
+   "volanta": "INDEPENDIENTE",
+   "titulo": "Cayó el jefe de la barra de Independiente por un robo en Liniers",
+   "resumen": "Mario Nadalich fue detenido horas antes de Nochebuena junto con otras cinco personas. Los acusan de un asalto en el que usaron ropa de enfermeros.",
+   "fuente": "El Liberal",
+   "url": "https://www.elliberal.com.ar/nota/102225/2026/12/se-disfrazaron-de-enfermeros-para-robar-y-detuvieron-al-jefe-de-la-barra-de-independiente",
+   "fecha": "2026-12-25T11:47:00-03:00",
+   "tanda": "2026-12-25-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hay que hacer para sacar a las barras de la cancha?",
+    "datoLocal": "La causa no tiene que ver con el fútbol: es por robo y privación ilegítima de la libertad. Los seis están acusados, sin condena.",
+    "ideaNota": "Preguntar a hinchas de Newell’s y Central qué piensan del peso de las barras en los clubes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/25/trim/720/410/mario-nadalich-2380540.png",
+     "fuente": "442 / Perfil",
+     "credito": "Redes sociales / 442",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-nadalich-barra-independiente-detenido-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué lo acusan",
+   "carrusel": [
+    {
+     "etiqueta": "La causa",
+     "titular": "Barbijos y ropa de enfermeros",
+     "texto": "El asalto fue el **8 de octubre** en una casa de **Liniers**. Según la investigación, cuatro entraron, ataron y golpearon a las víctimas, y otros **dos** los apoyaban desde afuera."
+    },
+    {
+     "etiqueta": "La interna",
+     "titular": "Líder de la tribuna desde 2018",
+     "texto": "La detención llega en plena **pelea por el control** de la barra, tras el cambio de dirigencia. Entre los **seis detenidos** también hay un **familiar** de Nadalich."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-river-saludo-navidad-dos-copas",
+   "cat": "deporte",
+   "volanta": "RIVER",
+   "titulo": "River saludó con sus dos copas, una de ellas ganada a Central",
+   "resumen": "Los trofeos del Clausura y del Trofeo de Campeones posaron junto al arbolito del Monumental. El Clausura lo había definido por penales ante el Canalla.",
+   "fuente": "El Argentino",
+   "url": "https://elargentino.com.ar/deportes/25/12/2026/river-brindo-con-sus-dos-copas-que-todos-los-diciembres-nos-encuentren-asi/",
+   "fecha": "2026-12-25T08:23:00-03:00",
+   "tanda": "2026-12-25-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Hinchas de Central: ¿qué copa le piden al 2027?",
+    "datoLocal": "Una de las copas de la foto es la del Clausura, que River le ganó por penales a Rosario Central.",
+    "ideaNota": "Salir a preguntarles a los hinchas canallas qué le piden al 2027 después de esa final"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1798204017035/river-festejo-jpg..jpg?cw=1200&ch=630",
+     "fuente": "Mejor Informado",
+     "credito": "Instagram River Plate Club",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/e3cdad53b81c34a76de6d8877cfabee1/adjuntos/326/imagenes/000/416/0000416652/790x0/smart/river-plate-campeon-del-trofeo-campeones-2026-goleo-4-0-belgrano-cordoba.jpg",
+     "fuente": "C5N",
+     "credito": "Instagram @riverplate / C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-river-saludo-navidad-dos-copas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: TanteTati / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué ganó y qué se viene en enero",
+   "carrusel": [
+    {
+     "etiqueta": "Las copas",
+     "titular": "Dos títulos en un mes",
+     "texto": "En diciembre River ganó el **Clausura**, por penales contra **Central**, y el **Trofeo de Campeones**, con un **4 a 0** a Belgrano el día 19 en Córdoba."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Messi, en el Monumental",
+     "texto": "El plantel vuelve el **4 de enero**. El **19** juega un amistoso con el **Inter Miami** de Messi y el fin de semana del 24 debuta en el Apertura ante **Gimnasia**."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-rosario-centro-vacio-navidad",
    "cat": "noticias",
@@ -1221,177 +1636,6 @@
    ]
   },
   {
-   "id": "2026-12-24-ciervo-axis-jabali-delta",
-   "cat": "noticias",
-   "volanta": "DELTA",
-   "titulo": "Ciervos, jabalíes y hasta búfalos: qué vieron en el Delta",
-   "resumen": "El Inta puso cámaras trampa en 69 puntos del Bajo Delta bonaerense. El ciervo axis apareció en casi la mitad y el jabalí, en cuatro de cada diez.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/estudio-en-el-delta-del-parana-alerta-por-una-amplia-y-rapida-expansion-del-ciervo-axis-y-el-jabali-20261224-0054.html",
-   "fecha": "2026-12-24T16:25:00-03:00",
-   "tanda": "2026-12-25-0818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste alguno de estos animales en las islas?",
-    "datoLocal": "El relevamiento se hizo en la parte bonaerense del Delta, río abajo de Rosario. No incluye las islas frente a la ciudad.",
-    "ideaNota": "Cruzar a la isla y preguntarles a pescadores y puesteros si ya vieron ciervos o jabalíes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://bichosdecampo.com/wp-content/uploads/2026/02/plagas-en-el-delta-del-parana-bajo-2.jpg",
-     "fuente": "Bichos de Campo",
-     "credito": "Cámara trampa del Inta / Bichos de Campo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://bichosdecampo.com/wp-content/uploads/2026/02/plagas-en-el-delta-del-parana-bajo-3.jpg",
-     "fuente": "Bichos de Campo",
-     "credito": "Cámara trampa del Inta / Bichos de Campo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798140324029/sites/rosario3/img/2026/12/24/ciervo_jabali_1.jpg_815021172.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-24-ciervo-axis-jabali-delta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: sarangib / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí qué grabaron las cámaras",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Invasores que ganan terreno",
-     "texto": "El **ciervo axis** ocupa el **49%** de los sitios y el **jabalí**, el **39%**. Al ciervo lo detectaron por primera vez en 2007 y al jabalí en 2016."
-    },
-    {
-     "etiqueta": "El problema",
-     "titular": "Comen pasto y rompen el suelo",
-     "texto": "Los jabalíes **remueven la tierra** y los ciervos consumen **forraje**. También hay daños en plantaciones. Los científicos piden un **plan de contención**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-soja-segunda-atraso-lluvias",
-   "cat": "noticias",
-   "volanta": "CAMPO",
-   "titulo": "Tanta lluvia frenó la soja: el mayor atraso en cinco años",
-   "resumen": "Falta sembrar el 42% de la soja de segunda en la región núcleo, unas 670 mil hectáreas. El dato es de la Bolsa de Comercio de Rosario.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/agro/los-excesos-hidricos-provocan-el-mayor-atraso-la-siembra-soja-segunda-cinco-anos-n10299392.html",
-   "fecha": "2026-12-24T17:15:00-03:00",
-   "tanda": "2026-12-25-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está el campo en tu zona? Mandanos tu foto",
-    "datoLocal": "En el sur santafesino, Bigand reporta plantas muertas por asfixia, y en María Susana hay lotes que se tienen que volver a sembrar.",
-    "ideaNota": "Visitar un campo cerca de Rosario y que un productor muestre cómo quedó el lote"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7ee31655d5deda585845025ef4b522c4/adjuntos/203/imagenes/103/582/0103582084/642x0/smart/soja-cultivo.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-24-soja-segunda-atraso-lluvias-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: geralt / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://services.meteored.com/img/article/las-lluvias-no-dan-tregua-y-la-ventana-de-siembra-de-soja-se-cierra-el-campo-argentino-enfrenta-su-semana-mas-critica-1763816067869_1280.jpg",
-     "fuente": "Meteored",
-     "credito": "Bolsa de Cereales de Buenos Aires / Meteored",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá dónde llovió más",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Cayeron 80 milímetros en una semana",
-     "texto": "El promedio regional fue de **80,2 mm** en siete días. En **Gödeken** se juntaron **199 mm**, en Irigoyen 175 y en Pujato 141. La siembra avanzó apenas 8 puntos."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Se necesita una tregua del clima",
-     "texto": "El tiempo mejoraría entre la noche del **viernes 25** y la madrugada del sábado. En Pergamino calculan que al menos un **20%** se sembrará en **enero**, con menos rinde."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-liebre-exportacion-caida",
-   "cat": "noticias",
-   "volanta": "CAMPO",
-   "titulo": "De plaga a negocio en crisis: qué pasa con la liebre",
-   "resumen": "La faena cayó casi 60% en una década y se exporta mucho menos. La especie llegó en 1888, cuando soltaron cuatro parejas en una estancia santafesina.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/agro/la-produccion-carne-liebre-esta-crisis-plaga-agricola-negocio-exportador-n10299400.html",
-   "fecha": "2026-12-25T06:15:00-03:00",
-   "tanda": "2026-12-25-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Probaste alguna vez la carne de liebre?",
-    "datoLocal": "Santa Fe tiene uno de los pocos frigoríficos que la procesan para vender afuera: hay seis en Buenos Aires y uno en Chubut.",
-    "ideaNota": "Preguntar en restaurantes y carnicerías de Rosario si alguien vende o cocina liebre"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/1f177c2986eab2c072222a758dc8fcec/adjuntos/203/imagenes/103/611/0103611713/1200x675/smart/liebre.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-liebre-exportacion-caida-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: SvenZiegler / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué hay menos",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "De un millón a menos de la mitad",
-     "texto": "En 2015 se faenaron **1.168.273** liebres; en 2025, poco más de **475.000**. Las exportaciones bajaron de 2.068 toneladas en 2015 a **771** en 2024."
-    },
-    {
-     "etiqueta": "Las causas",
-     "titular": "Caza y campos sin refugio",
-     "texto": "Francisco Pescio, docente de la **UBA**, plantea dos **hipótesis**: demasiada caza y cultivos que les quitan refugio. Nadie sabe cuántas quedan, porque **faltan censos**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-alerta-navidad-todo-el-dia",
    "cat": "alerta",
    "volanta": "CLIMA",
@@ -2191,274 +2435,6 @@
      "etiqueta": "El mercado",
      "titular": "Los que tienen pretendientes",
      "texto": "Por **Guch** aparecen Racing y Vitória; por **Regiardo**, Independiente; y por **Gómez Mattar**, un club inglés. También podría salir Reinatti."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-pirotecnia-francia-segui",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Vendía pirotecnia en Bella Vista y terminó en la comisaría",
-   "resumen": "La mujer, de 55 años, tenía la mercadería a la venta en Francia y bulevar Seguí. Una denuncia llevó a la policía al lugar este jueves al mediodía.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/una-mujer-fue-detenida-vender-pirotecnia-francia-y-segui-n10299461.html",
-   "fecha": "2026-12-24T16:59:00-03:00",
-   "tanda": "2026-12-24-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En tu barrio se escucha pirotecnia? Contanos desde dónde nos leés",
-    "datoLocal": "Vender pirotecnia en la calle está prohibido en Rosario. El operativo fue en barrio Bella Vista.",
-    "ideaNota": "Hablar con familias de personas con autismo y con dueños de mascotas sobre cómo pasan la noche"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/625e7112b48f4dd233f2ea302b5d6bd8/adjuntos/203/imagenes/103/612/0103612443/2026-12-24-pirotecnia.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1767009239901/sites/rosario3/img/2025/12/29/explosivos.jpg_726409100.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1767009262467/sites/rosario3/img/2025/12/29/explosivos2.jpg_674070907.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-pirotecnia-francia-segui-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Till_Frers_Photography / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá todo lo que le secuestraron",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "La denunciaron cerca de las 12",
-     "texto": "Dos móviles de la **Brigada de Explosivos** retiraron el material. A la vendedora la llevaron a la **comisaría 21ª** por una infracción al Código de Convivencia."
-    },
-    {
-     "etiqueta": "Lo secuestrado",
-     "titular": "De los fosforitos a un globo aerostático",
-     "texto": "Había **100 cajas de estallidos**, **20 de fosforitos**, bases y candelas de 25 tiros, cañitas voladoras, petardos y hasta un globo aerostático."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-kiosquera-acoso-rioja-1400",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Kiosquera denunció un ataque sexual: “Nadie se quiso meter”",
-   "resumen": "Ocurrió cerca de las 22 en Rioja al 1400, en pleno centro. La empleada estaba sola, pidió ayuda a los gritos y asegura que nadie intervino.",
-   "fuente": "RosarioPlus",
-   "url": "https://www.rosarioplus.com/actualidad/seguridad/acoso-a-una-empleada-de-un-kiosco-en-rosario--se-masturbo-frente-a-ella-y-la-toco_a6b2d6f7a81a7620217218cc9",
-   "fecha": "2026-12-24T16:17:00-03:00",
-   "tanda": "2026-12-24-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué harías si escuchás a alguien pedir ayuda desde un local?",
-    "datoLocal": "Fue en Rioja casi Corrientes. La joven dice que el mismo hombre habría hecho algo similar en otros comercios de la zona.",
-    "ideaNota": "Recorrer los kioscos nocturnos del centro y preguntar cómo se cuidan quienes atienden solas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798126754346/sites/rosario3/img/2026/12/24/acoso.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Cámara de seguridad del local / Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/joven-masturbacion-kiosco.jpeg",
-     "fuente": "Versión Rosario",
-     "credito": "Cámara de seguridad / Versión Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-kiosquera-acoso-rioja-1400-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WebTechExperts / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué contó la empleada",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "Entró como un cliente más",
-     "texto": "El hombre pasó detrás del mostrador, cometió **actos obscenos** frente a la joven y le agarró el **brazo**. Ella le dio mercadería para que se fuera."
-    },
-    {
-     "etiqueta": "La respuesta",
-     "titular": "Qué le habría dicho la policía",
-     "texto": "Según la víctima, los agentes le explicaron que **no podían hacer nada** porque se trataría de un **paciente psiquiátrico**. Es su versión de lo ocurrido."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-barco-ciudad-rosario-pruebas",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "El Barco Ciudad de Rosario, a días de probar sus motores",
-   "resumen": "La primera prueba sería en tierra, en la última semana del año. Después viene la inspección y, ya en 2027, el regreso al agua. Todavía no hay fecha.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/el-barco-ciudad-rosario-enciende-motores-2027-n10299444.html",
-   "fecha": "2026-12-24T15:49:00-03:00",
-   "tanda": "2026-12-24-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te subiste alguna vez al Ciudad de Rosario? Mandanos tu foto",
-    "datoLocal": "La Terminal Fluvial ya le guarda una dársena. La obra se hace en el astillero Fluvimar, en la zona del Mangrullo.",
-    "ideaNota": "Visitar el astillero y juntar recuerdos de rosarinos que viajaron en el barco"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6403dc8debb8ceba899eacfb42c85859/adjuntos/203/imagenes/103/532/0103532834/1200x675/smart/barcociudad22.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f601df48cdc451df5e3e66802896036a/adjuntos/203/imagenes/103/344/0103344004/642x0/smart/chapa-y-pintura-nuevo-el-barco-ciudad-rosario-es-sometido-una-reparacion-integral-y-profunda-el-astillero-fluvimar-promente-anclarlo-la-terminal-fluvial-noviembre.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariotimes.com/wp-content/uploads/2026/11/barco-ciudad-rosario-16112026in1.webp",
-     "fuente": "Rosario Times",
-     "credito": "Rosario Times",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c19519efd983ce5d26821dc0a6b5547d/adjuntos/203/imagenes/007/355/0007355927/642x0/smart/nave-insignia-como-anos-anteriores-la-caravana-sera-encabezada-el-barco-ciudad-rosario-foto-sebastian-suarez-meccia9.jpg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-barco-ciudad-rosario-pruebas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AnnaD15n3y / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo avanza la restauración",
-   "carrusel": [
-    {
-     "etiqueta": "La obra",
-     "titular": "Motores, hélices y chapa a nuevo",
-     "texto": "Lleva más de **5 toneladas** de perfiles de acero y **310 m²** de chapa naval. Las dos hélices de bronce, de **45 kilos** cada una, son nuevas."
-    },
-    {
-     "etiqueta": "La demora",
-     "titular": "Por qué no llegó a tiempo",
-     "texto": "Faltaban planos para Prefectura, hubo que rehacer el **revestimiento** y las hélices viejas estaban **fisuradas**. Tiene lugar para **335 personas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-ponce-newells-berizzo",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Berizzo quiere la vuelta de Ezequiel Ponce a Newell’s",
-   "resumen": "El delantero de 29 años juega en Elche y, según RedBoing, ya habló con el DT. Por ahora es un interés: no hay anuncio del club.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/berizzo-busca-repatriar-a-un-delantero-de-la-casa-con-presente-en-europa/",
-   "fecha": "2026-12-24T16:56:00-03:00",
-   "tanda": "2026-12-24-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Leprosos: ¿les gusta la vuelta de Ponce?",
-    "datoLocal": "Sería el segundo refuerzo de Newell’s para 2027, después de Faravelli.",
-    "ideaNota": "Preguntar en el Parque a los hinchas qué puesto hay que reforzar primero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/ezequiel-ponce-newells-1024x742-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "Fotobaires / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/ponce-elche-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/newells-ezequiel-ponce-1024x749-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "Fotobaires / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/IMG_7356.JPG-1024x684-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-ponce-newells-berizzo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KEREM_TASER / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los números del delantero",
-   "carrusel": [
-    {
-     "etiqueta": "Su historia",
-     "titular": "Debutó en la Lepra con 16 años",
-     "texto": "Jugó **33 partidos** y metió **5 goles** antes de que lo comprara la **Roma** en 2015. Después pasó por Granada, Lille, AEK y Spartak de Moscú."
-    },
-    {
-     "etiqueta": "Su presente",
-     "titular": "Contrato en España hasta junio",
-     "texto": "Volvió a Elche en **agosto** y su vínculo vence en **junio de 2027**. En 2026 sumó **5 goles en 28 partidos** entre Houston Dynamo y Elche."
     }
    ]
   }
