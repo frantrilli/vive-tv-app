@@ -1,7 +1,266 @@
 {
- "actualizado": "2026-12-25T07:20:05-03:00",
- "tanda": "2026-12-25-0720",
+ "actualizado": "2026-12-25T08:18:39-03:00",
+ "tanda": "2026-12-25-0818",
  "items": [
+  {
+   "id": "2026-12-24-unr-gratis-florida-alem",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "La Florida y Parque Alem, gratis para la comunidad de la UNR",
+   "resumen": "Alumnos, docentes y no docentes entran sin pagar de lunes a viernes durante el verano. La universidad renovó el acuerdo con la Municipalidad.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/estudiantes-docentes-y-no-docentes-de-la-unr-podran-acceder-gratis-a-la-florida-y-a-las-piletas-del-parque-alem-20261224-0064.html",
+   "fecha": "2026-12-24T18:33:00-03:00",
+   "tanda": "2026-12-25-0818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Playa o pileta? ¿Dónde pasás el verano en Rosario?",
+    "datoLocal": "La entrada general cuesta $5.500 en La Florida y $6.000 en las piletas del Parque Alem, desde los 8 años.",
+    "ideaNota": "Acompañar a un grupo de estudiantes a La Florida y mostrar cómo se usa el beneficio en la puerta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosariotimes.com/wp-content/uploads/2025/02/piletas-parque-alemn-rosario-13012025in1.webp",
+     "fuente": "Rosario Times",
+     "credito": "Rosario Times",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798148007325/sites/rosario3/img/2026/12/24/florida.jpg_726409099.jpg",
+     "fuente": "Rosario3",
+     "credito": "Alan Monzón / Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/bc1e825f4b8d0ec09408fd79c0e2e153/adjuntos/203/imagenes/102/069/0102069206/1200x675/smart/balneario-la-floridajpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-24-unr-gratis-florida-alem-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: StockSnap / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/reel/DhVaLSyqyxj/",
+    "plataforma": "Instagram",
+    "autor": "@f.bartolacci",
+    "credito": "Video: @f.bartolacci en Instagram",
+    "nota": "Reel del rector de la UNR, insertado en la nota de Rosario3"
+   },
+   "carruselBajada": "Mirá qué días y qué papeles llevar",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo funciona",
+     "titular": "De lunes a jueves, con acompañante",
+     "texto": "Cada persona de la UNR puede sumar **un acompañante gratis** de **lunes a jueves**. El **viernes** entra sola. No corre los sábados, domingos ni feriados."
+    },
+    {
+     "etiqueta": "Qué llevar",
+     "titular": "Un papel que lo acredite",
+     "texto": "Los estudiantes muestran el **certificado de alumno regular**. Docentes y no docentes, el **recibo de sueldo**. Los dos lugares abren todos los días de **9 a 20**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-bancos-cierran-31-confirmado",
+   "cat": "ahora",
+   "volanta": "BANCOS",
+   "titulo": "Confirmado: los bancos no abren el 31 y vuelven el lunes 4",
+   "resumen": "Las cámaras que agrupan a las entidades adhirieron al asueto del Banco Central. El último día para ir a la ventanilla es el miércoles 30.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/economia/tras-el-reclamo-del-gremio-el-31-diciembre-no-abriran-los-bancos-n10299416.html",
+   "fecha": "2026-12-24T14:48:00-03:00",
+   "tanda": "2026-12-25-0818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Todavía hacés trámites en la ventanilla del banco?",
+    "datoLocal": "Entre el jueves 31 y el domingo 3 no habrá atención en sucursales. Si necesitás la caja, andá hasta el miércoles 30.",
+    "ideaNota": "Recorrer los cajeros del centro el miércoles 30 y mostrar si hay filas y si tienen efectivo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ad4494577d2f300b1effb41d0953eb0c/adjuntos/203/imagenes/101/899/0101899305/1200x675/smart/banco-central-03jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.pagina12.com.ar/resizer/v2/MMZDSZBRGRSGIYZTMQ4GKZJQMM.jpg?smart=true&auth=c3606c9d1b80293fbc9d95f075a627464daa1932854ec9002de7fadf56b10964&width=1200&height=630",
+     "fuente": "Página 12",
+     "credito": "Página 12",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-24-bancos-cierran-31-confirmado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Peggy_Marco / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué va a seguir funcionando",
+   "carrusel": [
+    {
+     "etiqueta": "Qué cierra",
+     "titular": "Cuatro días sin sucursales",
+     "texto": "Se juntan el asueto del **jueves 31**, el feriado del **viernes 1** y el fin de semana. La Bolsa tampoco opera el 31. La medida llegó tras un reclamo del gremio **bancario**."
+    },
+    {
+     "etiqueta": "Qué funciona",
+     "titular": "Cajeros y celular, como siempre",
+     "texto": "Siguen activos los **cajeros automáticos**, el home banking, las apps y las **billeteras virtuales**. La atención en persona se retoma el **lunes 4 de enero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-papa-leon-inteligencia-artificial",
+   "cat": "noticias",
+   "volanta": "VATICANO",
+   "titulo": "El Papa dedicó la misa de Navidad a los riesgos de la IA",
+   "resumen": "León XIV pidió que la tecnología tenga en el centro a las personas y no al negocio. También vinculó las guerras con el desprecio por la dignidad humana.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/mundo/el-papa-leon-xiv-alerta-sobre-la-ia-y-la-dignidad-humana-en-su-mensaje-navideno_624823",
+   "fecha": "2026-12-25T07:57:00-03:00",
+   "tanda": "2026-12-25-0818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿La inteligencia artificial te ayuda o te preocupa?",
+    "datoLocal": "El Papa reclama reglas firmes para una tecnología que ya se usa todos los días en el trabajo, la escuela y el celular.",
+    "ideaNota": "Preguntar en la peatonal para qué usa la gente la inteligencia artificial y qué le da miedo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/5436ddf3-c9cb-4060-b90b-736dff2fda0a.jpg?width=1200&height=799",
+     "fuente": "Cadena 3",
+     "credito": "AP / Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/ZS7DBIYE3JGOJMNDTNQKIFOQAI.jpg?auth=3998bfcfff4d41e97a30e478095466a755cfe605539afa9630cd2617931e83c5&smart=true&width=1200&height=799&quality=70",
+     "fuente": "Canal 26",
+     "credito": "EFE / Canal 26",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/BILWBXOUCRCYHGEHZDX5T7HIIU.jpg?auth=b826d730f183997844744954c10eccbd1858d3f5299923685240f2c7324fb572&smart=true&width=1200&height=675&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Canal 26",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-papa-leon-inteligencia-artificial-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Walkerssk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué les pidió a las empresas",
+   "carrusel": [
+    {
+     "etiqueta": "El planteo",
+     "titular": "Primero la persona, después la ganancia",
+     "texto": "En la **Basílica de San Pedro**, el Papa cuestionó una cultura que premia la **eficiencia** y el éxito individual. La contrastó con la fragilidad del niño Jesús."
+    },
+    {
+     "etiqueta": "El antecedente",
+     "titular": "Ya le dedicó una encíclica",
+     "texto": "En **mayo** publicó **Magnifica Humanitas**, la primera de su papado. Allí reclamó **regular la IA** y que quienes la desarrollan pongan el bien común por delante."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-ciervo-axis-jabali-delta",
+   "cat": "noticias",
+   "volanta": "DELTA",
+   "titulo": "Ciervos, jabalíes y hasta búfalos: qué vieron en el Delta",
+   "resumen": "El Inta puso cámaras trampa en 69 puntos del Bajo Delta bonaerense. El ciervo axis apareció en casi la mitad y el jabalí, en cuatro de cada diez.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/estudio-en-el-delta-del-parana-alerta-por-una-amplia-y-rapida-expansion-del-ciervo-axis-y-el-jabali-20261224-0054.html",
+   "fecha": "2026-12-24T16:25:00-03:00",
+   "tanda": "2026-12-25-0818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste alguno de estos animales en las islas?",
+    "datoLocal": "El relevamiento se hizo en la parte bonaerense del Delta, río abajo de Rosario. No incluye las islas frente a la ciudad.",
+    "ideaNota": "Cruzar a la isla y preguntarles a pescadores y puesteros si ya vieron ciervos o jabalíes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://bichosdecampo.com/wp-content/uploads/2026/02/plagas-en-el-delta-del-parana-bajo-2.jpg",
+     "fuente": "Bichos de Campo",
+     "credito": "Cámara trampa del Inta / Bichos de Campo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://bichosdecampo.com/wp-content/uploads/2026/02/plagas-en-el-delta-del-parana-bajo-3.jpg",
+     "fuente": "Bichos de Campo",
+     "credito": "Cámara trampa del Inta / Bichos de Campo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798140324029/sites/rosario3/img/2026/12/24/ciervo_jabali_1.jpg_815021172.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-24-ciervo-axis-jabali-delta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: sarangib / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí qué grabaron las cámaras",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Invasores que ganan terreno",
+     "texto": "El **ciervo axis** ocupa el **49%** de los sitios y el **jabalí**, el **39%**. Al ciervo lo detectaron por primera vez en 2007 y al jabalí en 2016."
+    },
+    {
+     "etiqueta": "El problema",
+     "titular": "Comen pasto y rompen el suelo",
+     "texto": "Los jabalíes **remueven la tierra** y los ciervos consumen **forraje**. También hay daños en plantaciones. Los científicos piden un **plan de contención**."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-soja-segunda-atraso-lluvias",
    "cat": "noticias",
@@ -2082,63 +2341,6 @@
    ]
   },
   {
-   "id": "2026-12-24-mazzantti-newells-penarol",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Mazzantti, cada vez más lejos de Newell’s: lo vinculan con Peñarol",
-   "resumen": "Newell’s no puede pagar la opción de compra del delantero. En Uruguay aseguran que lo pidió el DT de Peñarol, aunque el club no lo confirmó.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/mazzantti-se-aleja-newells-el-dt-independiente-quiere-verlo-y-afirman-que-jugara-penarol-n10299437.html",
-   "fecha": "2026-12-24T13:57:00-03:00",
-   "tanda": "2026-12-24-1621",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Hinchas de la Lepra: ¿harían el esfuerzo por retenerlo?",
-    "datoLocal": "La opción ronda los 3 millones de dólares y la dirigencia rojinegra buscaba renovar el préstamo.",
-    "ideaNota": "Preguntar a hinchas en el Parque Independencia a quién dejarían y a quién traerían"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/9b6da76a9ea3b8af38bed760dcff87a1/adjuntos/203/imagenes/103/021/0103021089/1200x675/smart/image-2026-03-09t201047023.png",
-     "fuente": "La Capital",
-     "credito": "Prensa Newell’s (CANOB) / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/161e4c785d416b3acee1e421224beb2b/adjuntos/203/imagenes/103/546/0103546838/642x0/smart/walter-mazzantti-llega-convertir-un-gol-y-puede-ser-una-las-cartas-del-triunfo-newells-la-plata.png",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-mazzantti-newells-penarol-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KEREM_TASER / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate quién más lo tiene en la mira",
-   "carrusel": [
-    {
-     "etiqueta": "El freno",
-     "titular": "Una cifra que el club no puede pagar",
-     "texto": "Llegó a préstamo de **Independiente** y comprarlo cuesta unos **3 millones de dólares**. La Lepra intentaba estirar el préstamo."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El Rojo también tiene que decidir",
-     "texto": "**Gustavo Álvarez**, nuevo técnico de Independiente, quiere verlo antes de definir. La versión de **Peñarol** todavía **no es oficial**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-central-cordoba-refuerzos-escalante-raga",
    "cat": "deporte",
    "volanta": "CHARRÚA",
@@ -2306,209 +2508,6 @@
      "etiqueta": "La defensa",
      "titular": "Dice que la compra está en regla",
      "texto": "Sus abogados presentaron **papeles de la compra**, hecha en septiembre. Belloso **no fue citado** a audiencia de formalización y los fiscales no pidieron otras medidas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-ruta-33-agua-ruta-9-cortada",
-   "cat": "alerta",
-   "volanta": "RUTAS",
-   "titulo": "¿Salís a la ruta? Agua en la 33 y corte total en la 9",
-   "resumen": "El problema en la 33 está entre Pujato y Zavalla. La 9 quedó cerrada entre Tortugas y la ruta provincial 15.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-region/en-vispera-navidad-el-agua-complica-el-transito-algunas-zonas-la-region-n10299374.html",
-   "fecha": "2026-12-24T11:25:00-03:00",
-   "tanda": "2026-12-24-1221",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajás hoy para pasar Nochebuena? Contanos cómo está tu ruta",
-    "datoLocal": "El tramo anegado de la ruta 33 está a unos 50 kilómetros de Rosario, cerca del enlace con la A012, y no tenía carteles que avisen.",
-    "ideaNota": "Ir hasta Pujato y Zavalla a mostrar el estado de la calzada y hablar con quienes viajan por las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798118107292/sites/rosario3/img/2026/12/24/agua_acumulada_ruta_33.jpeg_1804594264.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/63a8f63786f03de8a2256e3d6e2a595a/adjuntos/203/imagenes/103/611/0103611494/642x0/smart/ruta-33-inundada.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/resolve/webp_16x9_1080/2026/12/WhatsApp-Image-2026-12-24-at-09-01-00-6b2d342466dee.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-ruta-33-agua-ruta-9-cortada-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: RonaldPlett / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué tramos conviene evitar",
-   "carrusel": [
-    {
-     "etiqueta": "Ruta 33",
-     "titular": "Unos 500 metros bajo el agua",
-     "texto": "Un canal desbordó por el agua que baja de los campos y tapó **ambas manos** entre **Pujato y Zavalla**. Los camiones levantan agua y dejan sin visión a los autos."
-    },
-    {
-     "etiqueta": "Ruta 9",
-     "titular": "Corte total cerca de Tortugas",
-     "texto": "Seguridad Vial de la Provincia informó el cierre entre **Tortugas y la ruta provincial 15** y pide **evitar la zona**. Con más lluvia en el pronóstico, el cuidado es extra al atardecer."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-bancos-31-diciembre-asueto-bcra",
-   "cat": "ahora",
-   "volanta": "BANCOS",
-   "titulo": "Bancos: el 31 podrían cerrar y no reabrir hasta el lunes 4",
-   "resumen": "El Banco Central le dio asueto a su personal el jueves 31 e invitó a las entidades a hacer lo mismo. No es obligatorio.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/el-bcra-dio-asueto-para-el-31-de-diciembre-habra-o-no-bancos-el-ultimo-dia-del-ano-20261224-0025.html",
-   "fecha": "2026-12-24T11:23:00-03:00",
-   "tanda": "2026-12-24-1221",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Está bien que los bancos cierren el 31?",
-    "datoLocal": "Si los bancos adhieren, no habría atención en sucursales del jueves 31 al domingo 3 de enero. Hoy, 24, abren con normalidad.",
-    "ideaNota": "Consultar en las sucursales del centro si van a adherir y preguntarles a los clientes cómo se organizan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798122194214/sites/rosario3/img/2026/12/24/banco_nacion_rosario.jpg_2045344936.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/BPPIW5SZ7FBRPGJE6OPUWJDH2I.png?auth=4852f2bd82549964ce9c894dcdd4d1c477f8c8e76f9b07019a24193b03c76bfd&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Imagen ilustrativa / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/2ZQMG34I4FE2JMPT44XHLQ4X7U.png?auth=fadb1a817997c04eebdec6a325aecb9071272a5f857cce5981622c5877cabd84&smart=true&width=1200&height=669&quality=85",
-     "fuente": "Infobae",
-     "credito": "Imagen ilustrativa / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-bancos-31-diciembre-asueto-bcra-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: SatyaPrem / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué pasa hoy y el jueves 31",
-   "carrusel": [
-    {
-     "etiqueta": "Hoy",
-     "titular": "Este 24 hay atención",
-     "texto": "El Gobierno dio asueto a los estatales, pero **dejó afuera a los bancos**. Es la primera vez desde **2015** que abren un 24 de diciembre, según Infobae. El gremio lo criticó."
-    },
-    {
-     "etiqueta": "El 31",
-     "titular": "Depende de cada entidad",
-     "texto": "El Central **invitó** a bancos y casas de cambio a sumarse al asueto. Si lo hacen, serían **cuatro días** sin sucursales. La operatoria **digital** seguiría funcionando."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-parana-supera-alerta-rosario",
-   "cat": "alerta",
-   "volanta": "PARANÁ",
-   "titulo": "El Paraná pasó la marca de alerta en Rosario: 5,01 metros",
-   "resumen": "Según la medición de Prefectura que publicó RedBoing, el río creció 6 centímetros y superó por uno el nivel de alerta. Quedó a 29 centímetros de la marca de evacuación.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/rio-parana-supero-nivel-alerta-rosario/",
-   "fecha": "2026-12-24T08:52:00-03:00",
-   "tanda": "2026-12-24-0920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo ves el río en tu zona? Mandanos tu foto",
-    "datoLocal": "La medida es frente al puerto de Rosario, donde la alerta es a los 5 metros. La nota no menciona barrios afectados.",
-    "ideaNota": "Ir a la costanera a registrar hasta dónde llega el agua y hablar con pescadores y guarderías"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-8-1024x684.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798052589883/sites/rosario3/img/2026/11/13/crecida_del_paranx.jpg_1411859453.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/819c767f-b061-41fc-8049-548325582fed.webp",
-     "fuente": "El Ciudadano",
-     "credito": "Juan José García / El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-2-1024x684.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
-     "fuente": "Cadena 3",
-     "credito": "Pablo D. Flores / CC BY-SA 2.5",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá hasta dónde podría llegar",
-   "carrusel": [
-    {
-     "etiqueta": "Hoy",
-     "titular": "Un centímetro arriba de la alerta",
-     "texto": "El río venía de marcar **4,95 metros** y ahora está en **5,01**. La alerta es a los **5 metros** y la evacuación, a los **5,30**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "El INA espera más agua en enero",
-     "texto": "El pronóstico previo daba unos **5,15 metros** para el **5 de enero**. Un hidrólogo del instituto estimó un posible pico de **5,35** cerca del día **10**."
     }
    ]
   }
