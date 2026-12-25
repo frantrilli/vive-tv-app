@@ -1,7 +1,484 @@
 {
- "actualizado": "2026-12-25T18:18:59-03:00",
- "tanda": "2026-12-25-1818",
+ "actualizado": "2026-12-25T19:19:37-03:00",
+ "tanda": "2026-12-25-1919",
  "items": [
+  {
+   "id": "2026-12-25-newells-pretemporada-sabado-berizzo",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Empieza la era Berizzo: Newell’s entrena este sábado a las 8",
+   "resumen": "El plantel se junta en Bella Vista para el primer día de pretemporada. Faravelli es, por ahora, el único refuerzo.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/newells-pone-primera-la-pretemporada-del-toto-berizzo-arranca-este-sabado-n10299570.html",
+   "fecha": "2026-12-25T19:02:00-03:00",
+   "tanda": "2026-12-25-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué puesto tiene que reforzar Newell’s antes del debut?",
+    "datoLocal": "La práctica es en el Centro Jorge Griffa, en Bella Vista. El debut en el Apertura será de local ante Barracas Central, el fin de semana del 24 de enero.",
+    "ideaNota": "Ir este sábado a Bella Vista y registrar el primer día de Berizzo con el plantel"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a9605066d70435c17863c67d6f127687/adjuntos/203/imagenes/103/613/0103613647/image-95.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/nobpractica-scaled.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/eduardo-berizzo-fue-presentado-como-entrenador-de-O46UPWQSFRG25FJHGIWYSPYQXM.JPG?auth=d56609c64bda1791c1254d1b9605800b9311a4b9a809a2b39131cc86f0fc020b&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "X @Newells",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/336287013f745c049179aca8f21e0e53/adjuntos/203/imagenes/103/608/0103608060/1200x675/smart/faravelli_berizzo.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-newells-pretemporada-sabado-berizzo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: planet_fox / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes vuelven y las fechas clave",
+   "carrusel": [
+    {
+     "etiqueta": "El plantel",
+     "titular": "Una cara nueva y dos regresos",
+     "texto": "**Lorenzo Faravelli** firmó por dos temporadas. Vuelven de sus préstamos **Faustino Piotti** y **Julián Contrera**. Núñez y Goitea terminan contrato el 31."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "El clásico, a mediados de febrero",
+     "texto": "Según El Ciudadano, el debut es el fin de semana del **24 de enero** ante Barracas y el cruce con Central, el del **14 de febrero**, por la cuarta fecha."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-central-ovando-boca-rechazo",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Boca insistió por Ovando y Central volvió a decir que no",
+   "resumen": "El club tasó al defensor de 19 años en cerca de 10 millones de dólares y no quiere venderlo en el país. Lo cuenta un medio partidario de Boca; no hay palabra oficial.",
+   "fuente": "Yo Xeneize",
+   "url": "https://yoxeneize.com/2026/12/25/fortuna-rosario-central-le-pidio-boca-ignacio-ovando/",
+   "fecha": "2026-12-25T09:42:00-03:00",
+   "tanda": "2026-12-25-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A Ovando hay que venderlo o cuidarlo un año más?",
+    "datoLocal": "Ovando tiene contrato con Central hasta diciembre de 2029 y fue una de las apariciones del equipo de Almirón.",
+    "ideaNota": "Hablar con quienes formaron a Ovando en las inferiores de Central"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2aae46bf5ccfc947c005c26664c05342/adjuntos/203/imagenes/103/609/0103609841/ovando.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/19ffe6945f3beb2d0d0c6f24ae5daf05/adjuntos/203/imagenes/103/609/0103609829/642x0/smart/ignacio-ovando-grita-fuerza-su-primer-gol-la-camiseta-central-frente-instituto.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e1eaa7e67ad3e1457e78d478796e9f96/adjuntos/203/imagenes/103/609/0103609830/642x0/smart/ovando-jugo-la-final-river-al-limite-lo-fisico-y-embargo-fue-uno-los-mejores-del-equipo.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://yoxeneize.com/wp-content/uploads/2026/09/Ovando.webp",
+     "fuente": "Yo Xeneize",
+     "credito": "Yo Xeneize",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-central-ovando-boca-rechazo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los números del pibe de Central",
+   "carrusel": [
+    {
+     "etiqueta": "El jugador",
+     "titular": "Del debut a la vidriera",
+     "texto": "Debutó en **octubre de 2025** y ya suma **49 partidos**, cinco goles y dos asistencias. Scaloni lo llamó como apoyo en la preparación para el Mundial."
+    },
+    {
+     "etiqueta": "El mercado",
+     "titular": "El plan B de Boca",
+     "texto": "Arruabarrena pidió un central y la alternativa es **Francisco Álvarez**, de Argentinos. Boca y Central vienen de cruzarse en la **semifinal del Clausura**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-linea-de-la-costa-todos-los-dias",
+   "cat": "ahora",
+   "volanta": "ROSARIO",
+   "titulo": "A la playa en colectivo: la Línea de la Costa ya sale a diario",
+   "resumen": "Desde este viernes el servicio que une el centro con los balnearios circula todos los días. Sigue así hasta principios de marzo.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/llego-el-verano-la-linea-la-costa-ya-comenzo-funcionar-todos-los-dias-n10299539.html",
+   "fecha": "2026-12-25T15:28:00-03:00",
+   "tanda": "2026-12-25-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vas a la costa en colectivo, en auto o en bici?",
+    "datoLocal": "Sale a las 8 de Rioja y Belgrano y el último coche parte 21:35 de Costa Alta. El trasbordo con otras líneas urbanas es gratis.",
+    "ideaNota": "Hacer el recorrido completo arriba del colectivo y hablar con los pasajeros"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9a61e183af8020f1c5ea338f2bae1222/adjuntos/203/imagenes/103/613/0103613344/1200x675/smart/linea-la-cost.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798127733163/sites/rosario3/img/2022/12/06/micro.jpg_25343506.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1766055413182/sites/rosario3/img/2025/12/18/chapuzon.jpg_674070907.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-linea-de-la-costa-todos-los-dias-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlarconAudiovisual / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los horarios y dónde para",
+   "carrusel": [
+    {
+     "etiqueta": "Horarios",
+     "titular": "De 8 de la mañana a 21:35",
+     "texto": "El primero sale a las **8** desde **Rioja y avenida Belgrano**. El último parte a las **21:35** desde Costa Alta. Se puede seguir en vivo por Google Maps."
+    },
+    {
+     "etiqueta": "Dónde te deja",
+     "titular": "Las paradas del verano",
+     "texto": "Pasa por **La Florida**, Rambla Catalunya, las piletas del **Parque Alem**, Costa Alta, el Paseo del Caminante y la Estación Fluvial."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-tucuman-fuga-gas-seis-manzanas",
+   "cat": "alerta",
+   "volanta": "TUCUMÁN",
+   "titulo": "Navidad fuera de casa: evacuaron seis manzanas por una fuga de gas",
+   "resumen": "Se rompió un gasoducto de alta presión en la capital tucumana. La pérdida fue controlada, pero revisan casa por casa antes de habilitar el regreso.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/tucuman-una-fuga-masiva-de-gas-obligo-a-evacuar-seis-manzanas-y-hay-doble-alerta-por-tormentas_625028",
+   "fecha": "2026-12-25T18:52:00-03:00",
+   "tanda": "2026-12-25-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Sabés qué hacer si sentís olor a gas en tu cuadra?",
+    "datoLocal": "No hubo impacto en Rosario. Sirve como recordatorio: ante olor a gas en la calle, no prender fuego ni artefactos y avisar a la empresa.",
+    "ideaNota": "Consultar a Litoral Gas y a Bomberos qué hacer ante una fuga en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/67c972c8-4c5a-4420-b21b-a0e76dc0570f.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/25/88901_gasodc.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lv12.com.ar/p/b894b752a1b66ec58add78864851fda8/adjuntos/261/imagenes/002/073/0002073980/1200x675/smart/image.png",
+     "fuente": "LV12",
+     "credito": "LV12",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-tucuman-fuga-gas-seis-manzanas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ArtisticOperations / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/reel/DhX6PcYx13B/",
+    "plataforma": "Instagram",
+    "autor": "@policiadetucuman",
+    "credito": "Video: Policía de Tucumán (@policiadetucuman) en Instagram",
+    "nota": "Insertado en la nota de La Gaceta: el momento de la fuga, difundido por la Policía. No pudimos abrirlo para revisarlo"
+   },
+   "carruselBajada": "Enterate cómo la detectaron",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo empezó",
+     "titular": "La vieron por las cámaras",
+     "texto": "El aviso entró a las **5:23**: la Policía detectó la pérdida por las cámaras de **Colón y Roca**. Cortaron la luz y cerraron un radio de **200 metros**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Regreso con inspección previa",
+     "texto": "**Naturgy** revisará las casas antes de reconectar el servicio. La causa se investiga. Para el sábado a la mañana rige **alerta naranja** por lluvias."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-papa-noel-runner-tucuman",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "El Papá Noel runner de Tucumán volvió a correr, y ya van siete",
+   "resumen": "José Ruiz Hidalgo salió otra vez a trotar disfrazado en plena madrugada de Navidad. Empezó en la pandemia y sus videos ya son un clásico.",
+   "fuente": "La Gaceta",
+   "url": "https://www.lagaceta.com.ar/nota/1168454/sociedad/por-septimo-ano-consecutivo-papa-noel-runner-tucumano-no-falto-cita-navidena-volvio-salir-trotar.html",
+   "fecha": "2026-12-25T12:22:00-03:00",
+   "tanda": "2026-12-25-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te animás a salir a correr después del brindis?",
+    "datoLocal": "En Rosario la costanera y el Parque Independencia son los clásicos para salir a trotar: ¿habrá un Papá Noel runner local?",
+    "ideaNota": "Buscar en la costanera a quienes salieron a correr en Navidad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2024/12/26/91554_4.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán (video de 2024)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-papa-noel-runner-tucuman-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: USA-Reiseblogger / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/reel/DhW9ZD0hAER/",
+    "plataforma": "Instagram",
+    "autor": "@bentanu",
+    "credito": "Video: Benjamín Tannuré Godward (@bentanu) en Instagram",
+    "nota": "Insertado en la nota de La Gaceta, que lo acredita como autor del video. No pudimos abrirlo para revisarlo"
+   },
+   "carruselBajada": "Conocé al corredor del gorro rojo",
+   "carrusel": [
+    {
+     "etiqueta": "Quién es",
+     "titular": "Químico, runner y salsero",
+     "texto": "**José Ruiz Hidalgo** arrancó en **2020**, cuando las restricciones por la pandemia cambiaron los festejos. Desde entonces no faltó ninguna Navidad."
+    },
+    {
+     "etiqueta": "El ritual",
+     "titular": "Cinco kilómetros y muchas fotos",
+     "texto": "En 2024 contó que sale cerca de las **23:45** y hace unos **5 kilómetros**: saluda, posa con vecinos y frena a mirar los fuegos artificiales."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-sancor-camara-rafaela-juez-venta",
+   "cat": "noticias",
+   "volanta": "SANCOR",
+   "titulo": "SanCor: el juez sigue y se destraba la venta de seis plantas",
+   "resumen": "La Cámara de Rafaela rechazó apartar a Marcelo Gelcich, que lleva la quiebra de la láctea. Las plantas y marcas salen con una base de US$52,1 millones.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/pulseada-por-sancor-la-justicia-rechazo-un-pedido-para-recusar-al-juez-y-sigue-una-millonaria-venta-nid25122026/",
+   "fecha": "2026-12-25T15:19:00-03:00",
+   "tanda": "2026-12-25-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué producto de SanCor no faltaba en tu casa?",
+    "datoLocal": "El fallo es de la Justicia santafesina: lo firmó la Sala II de la Cámara de Apelación de Rafaela.",
+    "ideaNota": "Hablar con tamberos y extrabajadores de la región sobre el futuro de la marca"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://bichosdecampo.com/wp-content/uploads/2026/11/sancor-planta-devoto.jpeg",
+     "fuente": "Bichos de Campo",
+     "credito": "Bichos de Campo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/f78eed1d89a9-sancor-2261804.jpg",
+     "fuente": "Perfil",
+     "credito": "Cedoc",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/548a01985aaa-sancor-1955914.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-sancor-camara-rafaela-juez-venta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: wernerdetjen / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes compraron los pliegos",
+   "carrusel": [
+    {
+     "etiqueta": "El planteo",
+     "titular": "Una empresa pidió correr al juez",
+     "texto": "**Fidulac** cuestionó su imparcialidad por el trato a los oferentes. Para la Cámara, **no se probaron** los motivos que exige la ley para apartarlo."
+    },
+    {
+     "etiqueta": "Los interesados",
+     "titular": "Diez compraron el pliego",
+     "texto": "Figuran **SanCor Seguros**, Punta del Agua, **Milkaut**, La Tarantela, La Tonadita y L3N, ligada a Adecoagro. Quedan recursos pendientes sobre otros puntos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-trece-clubes-cambio-dt-2027",
+   "cat": "deporte",
+   "volanta": "PRIMERA",
+   "titulo": "Trece de 30: los clubes de Primera que arrancan 2027 con otro DT",
+   "resumen": "Casi la mitad de la Liga Profesional cambió de entrenador. Kudelka dejó Newell’s y fue a Talleres; su lugar lo tomó Berizzo.",
+   "fuente": "A24",
+   "url": "https://www.a24.com/deportes/movimientos-el-futbol-argentino-13-clubes-la-liga-profesional-cambiaron-tecnico-n1629432",
+   "fecha": "2026-12-25T07:49:00-03:00",
+   "tanda": "2026-12-25-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál de los nuevos técnicos te ilusiona más?",
+    "datoLocal": "Newell’s cambió a Kudelka por Berizzo. Central, en cambio, sigue con Jorge Almirón.",
+    "ideaNota": "Preguntar en la peatonal a hinchas de los dos clubes si confían en su técnico"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/19/59/1959c6fa3de75d8ec9e888af4f7b0fdc2c888e69.jpeg",
+     "fuente": "El Gráfico",
+     "credito": "@RacingClub",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/frank-kudelka-vuelve-a-talleres-tras-su-salida-de-7WPWPNJHTVAQHDYOATGVGRX2ZQ.jpg?auth=28562df406bb77c42bfe4e76a150a25ef18edeeaed61761046ed455e7fe82113&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Talleres",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/c153f8387aebf507e243cad40eb07d10/adjuntos/150/imagenes/042/444/0042444701/610x0/smart/gustavo-quinterosjpg.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/fcaba716127010b6ca76221e868d1211/adjuntos/268/imagenes/003/981/0003981865/1200x675/smart/dabove-dt.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-trece-clubes-cambio-dt-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tomas_workman0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quién agarró cada equipo",
+   "carrusel": [
+    {
+     "etiqueta": "Los grandes",
+     "titular": "Guillermo a Racing, Álvarez al Rojo",
+     "texto": "**Barros Schelotto** va a Racing, **Gustavo Álvarez** a Independiente y Quinteros a Vélez. Vivas dirige Tigre, Biscay Huracán y Orsi-Gómez, Platense."
+    },
+    {
+     "etiqueta": "El resto",
+     "titular": "Troglio, Kudelka y un caso abierto",
+     "texto": "**Troglio** va a Atlético Tucumán, Matheu a Banfield y **Kudelka** a Talleres. En Unión, Aire de Santa Fe da por hecho a **Dabove**; faltaba el anuncio oficial."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-vojvoda-renovo-fortaleza-2027",
    "cat": "deporte",
@@ -446,96 +923,6 @@
      "etiqueta": "La causa",
      "titular": "Pasó a ser por lesiones graves",
      "texto": "La Policía llegó tras un aviso del **centro de monitoreo**. Un médico policial evaluó las heridas y se **agravó la acusación**. Declararon testigos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-totoras-buscan-debora-juarez",
-   "cat": "noticias",
-   "volanta": "REGIÓN",
-   "titulo": "Buscan a Débora Juárez, de 35 años: falta de su casa en Totoras",
-   "resumen": "La Fiscalía Regional 2 pidió ayuda para encontrarla. El último contacto con ella fue el 23 de diciembre.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/busqueda-de-paradero-en-totoras-piden-ayuda-para-encontrar-a-debora-juarez-de-35-anos/",
-   "fecha": "2026-12-24T19:19:00-03:00",
-   "tanda": "2026-12-25-1718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿La viste o tenés algún dato? Avisá al 911 y compartí",
-    "datoLocal": "Vive en Lavalle al 1200, en Totoras. Cualquier información se recibe en el 911.",
-    "ideaNota": "Consultar a la Fiscalía Regional 2 si hay novedades y hablar con la familia, si acepta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/PORTADAS-WEB-13-2.png",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    }
-   ],
-   "carruselBajada": "Mirá cómo reconocerla y a quién avisar",
-   "carrusel": [
-    {
-     "etiqueta": "La búsqueda",
-     "titular": "Se fue de su casa y no se sabe más",
-     "texto": "Se llama **Débora Gisel Juárez** y tiene 35 años. Se ausentó de su domicilio de **Lavalle al 1200**, en Totoras. El último contacto fue el **23 de diciembre**."
-    },
-    {
-     "etiqueta": "Cómo ayudar",
-     "titular": "Cómo es y dónde avisar",
-     "texto": "Mide **1,58 m**, es delgada, de tez blanca y pelo negro. Si la viste, llamá al **911** o escribí a las redes de la Fiscalía Regional 2."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-prefecto-pistola-horno-pizza",
-   "cat": "viral",
-   "volanta": "SANTA FE",
-   "titulo": "Prendió el horno para la pizza y se olvidó de que adentro había un arma",
-   "resumen": "Un cabo primero de Prefectura, de 32 años, había guardado su pistola en la cocina de su casa de la ciudad de Santa Fe. El calor hizo detonar varios tiros y no hubo heridos.",
-   "fuente": "AgenciaFe",
-   "url": "https://www.agenciafe.com/nota/405409-Santa-Fe-un-prefecto-dejo-su-pistola-en-el-horno-lo-prendio-para-calentar-una-pizza-y-se-escucharon-varios-disparos",
-   "fecha": "2026-12-25T00:00:00-03:00",
-   "tanda": "2026-12-25-1718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué es lo más insólito que te olvidaste adentro del horno?",
-    "datoLocal": "Fue en Quintana al 2032, barrio Sargento Cabral, en la ciudad de Santa Fe.",
-    "ideaNota": "Consultar a un especialista cómo se guarda un arma de forma segura en una casa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/m_1798125984_53899.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-prefecto-pistola-horno-pizza-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: px_steven_be / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo terminó la cena",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Salió al kiosco y sonaron los tiros",
-     "texto": "El hombre puso a calentar la comida y fue hasta un **kiosco**. A la vuelta escuchó **varias detonaciones**: la pistola estaba en el compartimento de abajo del **horno**."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Le secuestraron el arma",
-     "texto": "Él mismo llamó al **911**. Por orden de la fiscal María Laura Martí hubo pericias y se llevaron la **Beretta** reglamentaria y **dos cargadores** más. Nadie resultó herido."
     }
    ]
   },
@@ -1644,71 +2031,6 @@
    ]
   },
   {
-   "id": "2026-12-25-excusas-alcoholemia-navidad-ansv",
-   "cat": "viral",
-   "volanta": "CONTROLES",
-   "titulo": "“Cobrame el acarreo”: las excusas en los controles de Navidad",
-   "resumen": "Hasta el mediodía hubo 118 alcoholemias positivas en más de 10 mil controles en el país. Algunos conductores salieron con respuestas insólitas.",
-   "fuente": "El Sol",
-   "url": "https://www.elsol.com.ar/el-pais/las-insolitas-excusas-de-los-conductores-alcoholizados-durante-los-controles-de-navidad/",
-   "fecha": "2026-12-25T14:10:00-03:00",
-   "tanda": "2026-12-25-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál es la excusa más insólita que escuchaste en un control?",
-    "datoLocal": "Son datos de todo el país, de la Agencia Nacional de Seguridad Vial: hubo 118 licencias retenidas.",
-    "ideaNota": "Pedirles a los inspectores de Rosario las excusas que más escuchan en los controles"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/8bf4459d965997afea6ad38eb28eeaa9/adjuntos/239/imagenes/041/230/0041230350/1200x675/smart/01-01-2024_se_realizan_controles_de_alcoholemiajpg.jpg",
-     "fuente": "Ámbito",
-     "credito": "Télam",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/da45ad07-6c5f-45ab-9db7-e612bca03f3b.jpg?width=1200&height=772",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamstca81j9eaoa8t3123afl.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Secretaría de Control / Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-excusas-alcoholemia-navidad-ansv-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué contestaron los conductores",
-   "carrusel": [
-    {
-     "etiqueta": "Las respuestas",
-     "titular": "Del enojo al “¿no brindaste?”",
-     "texto": "En Buenos Aires, uno pidió que le cobraran **el acarreo**. Otro les reprochó a los agentes no haber brindado. Un tercero dijo que tomó la última copa a las **22:30**."
-    },
-    {
-     "etiqueta": "Los números",
-     "titular": "Dos casos pasaron los 3 g/l",
-     "texto": "Los más altos fueron en la **Panamericana**, por encima de lo que mide el equipo. En Santo Tomé, Corrientes, hubo uno de **2,71** y en Gaiman, Chubut, de **2,01**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-funes-mori-baile-bts-navidad",
    "cat": "viral",
    "volanta": "VIRAL",
@@ -1827,185 +2149,6 @@
      "etiqueta": "El motivo",
      "titular": "El Chupino se salió de su cauce",
      "texto": "El corte es **total** entre **Clason y San Genaro**. La Agencia Provincial de Seguridad Vial lo informó este viernes y pidió manejar con precaución y respetar las indicaciones."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-camioneta-incendio-circunvalacion-san-martin",
-   "cat": "noticias",
-   "volanta": "CIRCUNVALACIÓN",
-   "titulo": "Una camioneta ardió en Circunvalación en plena mañana de Navidad",
-   "resumen": "El fuego empezó en la cabina de una Chevrolet S10 y llegó a la caja. Fue cerca de San Martín y nadie salió herido.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/se-incendio-una-camioneta-en-avenida-circunvalacion-y-san-martin-no-hubo-heridos/",
-   "fecha": "2026-12-25T12:22:00-03:00",
-   "tanda": "2026-12-25-1421",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Llevás matafuegos en el auto? ¿Sabés usarlo?",
-    "datoLocal": "Fue en la banquina de Circunvalación, mano sur-norte, entre San Martín y Ayacucho.",
-    "ideaNota": "Pedirles a los Bomberos Zapadores consejos para actuar si se prende fuego el auto"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/5abd675b-25cb-4b2d-9f54-834f5b0309cf.jpeg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5e2f1692a2b430f0fd4d51561e15f1c5/adjuntos/203/imagenes/103/246/0103246554/circunvalacion-incendio.jpg",
-     "fuente": "La Capital",
-     "credito": "Telefe Rosario (otro incendio, junio de 2026)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-camioneta-incendio-circunvalacion-san-martin-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ReinhardThrainer / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó la camioneta",
-   "carrusel": [
-    {
-     "etiqueta": "El incendio",
-     "titular": "Las llamas, a las 6:26",
-     "texto": "La camioneta estaba en la **banquina**. Los bomberos usaron una línea de **alta presión** para enfriar lo que seguía encendido. **No hubo heridos**."
-    },
-    {
-     "etiqueta": "Los daños",
-     "titular": "La cabina, lo más afectado",
-     "texto": "Se quemaron los **asientos**, los paneles, el **parabrisas**, la luneta y la madera de la caja. La nota no dice qué originó el fuego."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-techos-regalos-navidad-santa-fe",
-   "cat": "viral",
-   "volanta": "INSÓLITO",
-   "titulo": "Papá Noel no era: huyó por los techos con regalos de Navidad",
-   "resumen": "Una vecina de Santa Fe lo vio arriba de su casa y llamó al 911. Lo detuvieron con cinco paquetes envueltos y un iPhone roto.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/insolita-persecucion-santa-fe-escapo-los-techos-barrio-sur-regalos-navidad-y-fue-detenido-n681336",
-   "fecha": "2026-12-25T12:23:00-03:00",
-   "tanda": "2026-12-25-1421",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué fue lo más raro que te pasó en una Nochebuena?",
-    "datoLocal": "Ocurrió en la capital provincial, en 9 de Julio al 1300, barrio Sur, la tarde del 24.",
-    "ideaNota": "Juntar anécdotas insólitas de Nochebuena de vecinos de Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/7a58ee15add8d8632f5089ea22509213/adjuntos/268/imagenes/003/982/0003982463/1200x675/smart/robo-regalos-barrio-sur.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://agenciafe.com/data/img_cont/img_imagenes/aprehendieron-a-un-hombre-tras-una-persecucion-por-los-techos-en-el-sur-bagggg-276096.webp",
-     "fuente": "AgenciaFe",
-     "credito": "AgenciaFe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-techos-regalos-navidad-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá lo que llevaba encima",
-   "carrusel": [
-    {
-     "etiqueta": "La persecución",
-     "titular": "De techo en techo por barrio Sur",
-     "texto": "La vecina, de **65 años**, dio aviso. Cuando la Policía le ordenó parar, el hombre siguió por las casas linderas. Lo alcanzaron cerca de **Entre Ríos al 2900**."
-    },
-    {
-     "etiqueta": "El botín",
-     "titular": "Regalos, bolsas y un celular",
-     "texto": "Tiene **44 años**. Le encontraron **cinco paquetes navideños**, bolsas, una caja de iPhone y un teléfono dañado. La mujer notó que le **faltaban cosas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-robo-campo-andino-nochebuena",
-   "cat": "noticias",
-   "volanta": "LA REGIÓN",
-   "titulo": "Volvió de la Nochebuena y le habían vaciado la casa de campo",
-   "resumen": "Fue en Campo Andino, cerca de Laguna Paiva. Se llevaron cinco armas, joyas y US$7.000, según El Litoral. No hay detenidos.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/robo-millonario-campo-andino-se-llevaron-armas-joyas-y-dolares-nochebuena-n681340",
-   "fecha": "2026-12-25T12:52:00-03:00",
-   "tanda": "2026-12-25-1421",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Dejás a alguien cuidando tu casa cuando salís en las Fiestas?",
-    "datoLocal": "Es una zona rural a unos 15 kilómetros de Laguna Paiva, en el centro de la provincia.",
-    "ideaNota": "Pedirle a un especialista en seguridad consejos para dejar la casa sola en Año Nuevo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/164334fd95378c04d8b9ffd313f14717/adjuntos/268/imagenes/003/982/0003982466/1200x0/smart/campo-andino.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/25/qcsKefb2a_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/25/xW2hZOdC2_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-robo-campo-andino-nochebuena-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: hannahalkadi / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo actuaron",
-   "carrusel": [
-    {
-     "etiqueta": "El robo",
-     "titular": "Rompieron las cámaras",
-     "texto": "También cortaron los **cables de la vigilancia**. Faltan **cinco armas** con municiones, alianzas de oro, anillos, herramientas y hasta un **juego de ollas**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Un camino casi intransitable",
-     "texto": "La denuncia la hizo el cuidador, de **72 años**. La lluvia complicó la **ruta 80 S** y demoró a los investigadores. Se investiga como **robo calificado**."
     }
    ]
   },
@@ -2331,71 +2474,6 @@
      "etiqueta": "La causa",
      "titular": "Condenado en noviembre",
      "texto": "Recibió **12 años de prisión** por el homicidio de **Cristian Díaz**, ocurrido en **2018** en Villa Lugano. El tribunal dispuso arresto domiciliario al finalizar su internación psiquiátrica."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-auto-incrustado-casa-zona-sur",
-   "cat": "viral",
-   "volanta": "ZONA SUR",
-   "titulo": "Navidad con un auto metido en el porche: el conductor no estaba",
-   "resumen": "La dueña de casa, de 77 años, oyó un estruendo y se encontró un Renault Megane contra el frente. No se informaron heridos y buscan saber quién manejaba.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/impactante-accidente-el-sur-santa-fe-un-auto-se-incrusto-contra-una-casa-y-el-conductor-huyo-n681328",
-   "fecha": "2026-12-25T11:24:00-03:00",
-   "tanda": "2026-12-25-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te pasó algo así en tu cuadra? Contanos",
-    "datoLocal": "Fue en Omar Carrasco al 4600, esquina Estado de Israel, en la zona sur de Rosario.",
-    "ideaNota": "Ir a la esquina, hablar con la dueña de la casa y preguntar a los vecinos si se maneja rápido en esa zona"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/34d309fe124567587f6fa4c4aeec8526/adjuntos/268/imagenes/003/982/0003982459/1200x675/smart/accidente-rosario.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/cb3289c6d6762f3996b002643eb4ec8a/adjuntos/268/imagenes/003/982/0003982460/1200x0/smart/accidente-rosario-1.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Conclusion-2.png",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-auto-incrustado-casa-zona-sur-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: NettoFigueiredo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó el frente de la casa",
-   "carrusel": [
-    {
-     "etiqueta": "El choque",
-     "titular": "Un estruendo a las 8:50",
-     "texto": "El auto rompió la reja y parte de la mampostería del porche en **Omar Carrasco al 4600**. Adentro estaba la dueña, de **77 años**. Cuando llegó la policía, en el coche **no había nadie**."
-    },
-    {
-     "etiqueta": "Lo que falta saber",
-     "titular": "Quién iba al volante",
-     "texto": "El **Megane gris** quedó secuestrado y a las **9:40** se pidió una grúa para sacarlo. Interviene la **Comisaría 21ª**. Por ahora no se conocen ni la causa ni la identidad del conductor."
     }
    ]
   },
