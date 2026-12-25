@@ -1,7 +1,601 @@
 {
- "actualizado": "2026-12-25T13:19:27-03:00",
- "tanda": "2026-12-25-1319",
+ "actualizado": "2026-12-25T14:21:23-03:00",
+ "tanda": "2026-12-25-1421",
  "items": [
+  {
+   "id": "2026-12-25-ruta-34-cortada-clason-san-genaro",
+   "cat": "alerta",
+   "volanta": "RUTA 34",
+   "titulo": "Ruta 34 cortada por el agua: por dónde desviarse",
+   "resumen": "Se desbordó el arroyo El Chupino y no se puede pasar entre Clason y San Genaro. Seguridad Vial de la Provincia marcó dos desvíos.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/santa-fe-corte-total-la-ruta-nacional-34-el-desborde-un-arroyo-clason-y-san-genaro-n681341",
+   "fecha": "2026-12-25T12:43:00-03:00",
+   "tanda": "2026-12-25-1421",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estás en la ruta este finde? Contanos cómo la encontraste",
+    "datoLocal": "Le toca a quien viaja desde Rosario hacia el norte por la 34: hay que salir a la altura de Totoras.",
+    "ideaNota": "Ir hasta Totoras y mostrar cómo está el desvío y qué dicen los camioneros"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/82b64e292a9b50f9ef9a4cab0ed3fd76/adjuntos/268/imagenes/003/982/0003982464/1200x675/smart/corte-ruta-34.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "APSV",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiorafaela.cdnartic.ar/media/2025/02/corte_ruta_34_totoras.jpg",
+     "fuente": "Radio Rafaela",
+     "credito": "Radio Rafaela (febrero de 2025)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-ruta-34-cortada-clason-san-genaro-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: sandid / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los dos desvíos",
+   "carrusel": [
+    {
+     "etiqueta": "Los desvíos",
+     "titular": "Por dónde hay que salir",
+     "texto": "Si vas hacia el **sur**, el desvío es por la **ruta provincial 65**, en San Genaro. Si vas hacia el **norte**, por la **ruta provincial 91**, en Totoras."
+    },
+    {
+     "etiqueta": "El motivo",
+     "titular": "El Chupino se salió de su cauce",
+     "texto": "El corte es **total** entre **Clason y San Genaro**. La Agencia Provincial de Seguridad Vial lo informó este viernes y pidió manejar con precaución y respetar las indicaciones."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-camioneta-incendio-circunvalacion-san-martin",
+   "cat": "noticias",
+   "volanta": "CIRCUNVALACIÓN",
+   "titulo": "Una camioneta ardió en Circunvalación en plena mañana de Navidad",
+   "resumen": "El fuego empezó en la cabina de una Chevrolet S10 y llegó a la caja. Fue cerca de San Martín y nadie salió herido.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/se-incendio-una-camioneta-en-avenida-circunvalacion-y-san-martin-no-hubo-heridos/",
+   "fecha": "2026-12-25T12:22:00-03:00",
+   "tanda": "2026-12-25-1421",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Llevás matafuegos en el auto? ¿Sabés usarlo?",
+    "datoLocal": "Fue en la banquina de Circunvalación, mano sur-norte, entre San Martín y Ayacucho.",
+    "ideaNota": "Pedirles a los Bomberos Zapadores consejos para actuar si se prende fuego el auto"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/5abd675b-25cb-4b2d-9f54-834f5b0309cf.jpeg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5e2f1692a2b430f0fd4d51561e15f1c5/adjuntos/203/imagenes/103/246/0103246554/circunvalacion-incendio.jpg",
+     "fuente": "La Capital",
+     "credito": "Telefe Rosario (otro incendio, junio de 2026)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-camioneta-incendio-circunvalacion-san-martin-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ReinhardThrainer / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó la camioneta",
+   "carrusel": [
+    {
+     "etiqueta": "El incendio",
+     "titular": "Las llamas, a las 6:26",
+     "texto": "La camioneta estaba en la **banquina**. Los bomberos usaron una línea de **alta presión** para enfriar lo que seguía encendido. **No hubo heridos**."
+    },
+    {
+     "etiqueta": "Los daños",
+     "titular": "La cabina, lo más afectado",
+     "texto": "Se quemaron los **asientos**, los paneles, el **parabrisas**, la luneta y la madera de la caja. La nota no dice qué originó el fuego."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-evadio-corte-lagos-segui-detenido",
+   "cat": "noticias",
+   "volanta": "ZONA SUR",
+   "titulo": "Esquivó un corte policial en Lagos y Seguí y terminó detenido",
+   "resumen": "Un hombre de 38 años eludió el vallado por un choque, no quiso identificarse y rechazó la alcoholemia, según el parte policial.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/detuvieron-a-un-automovilista-que-intento-evadir-un-corte-policial-por-un-accidente_624923",
+   "fecha": "2026-12-25T12:52:00-03:00",
+   "tanda": "2026-12-25-1421",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué sanción le pondrías a quien se niega al control de alcoholemia?",
+    "datoLocal": "Pasó a las 4:30 en Ovidio Lagos y bulevar Seguí. El corte era por un choque en Seguí y Callao.",
+    "ideaNota": "Consultar al municipio qué multa le corresponde a quien se niega a soplar la pipeta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/5fd1b7cb-f702-4af5-abc6-39f84cb21b63.jpg?width=1200&height=723",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kamstca81j9eaoa8t3123afl.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Secretaría de Control / Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-evadio-corte-lagos-segui-detenido-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: MagnusGuenther / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fue la secuencia",
+   "carrusel": [
+    {
+     "etiqueta": "El conductor",
+     "titular": "Sin papeles y al corralón",
+     "texto": "Iba en un **Renault Mégane**. Quiso irse y desobedeció a los agentes, dice el parte. Como no tenía la **documentación**, el auto fue al **corralón municipal**."
+    },
+    {
+     "etiqueta": "El choque previo",
+     "titular": "Una motociclista lastimada",
+     "texto": "El tránsito estaba cortado por un choque entre un **auto y una moto**. Una mujer de **33 años** fue llevada al **Hospital Carrasco** con golpes en las dos rodillas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-vidriera-concesionaria-mitre-500",
+   "cat": "noticias",
+   "volanta": "CENTRO",
+   "titulo": "Rompieron la vidriera de una concesionaria en Mitre al 500",
+   "resumen": "Un testigo de 72 años contó que un hombre tiró un pedazo de madera contra el local. La Policía detuvo a un sospechoso a pocas cuadras.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/detuvieron-a-un-hombre-por-danar-la-vidriera-de-una-concesionaria-en-pleno-centro_624894",
+   "fecha": "2026-12-25T12:01:00-03:00",
+   "tanda": "2026-12-25-1421",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo ves la seguridad en el centro de noche?",
+    "datoLocal": "Fue a la 1:25 de la madrugada de Navidad, en Mitre al 500. La detención fue en Córdoba al 1200.",
+    "ideaNota": "Preguntarles a los comerciantes del centro cómo cuidan sus locales en las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/bf85b49d-0483-467b-8f69-68eedf924793.jpg?width=1200&height=723",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/4aa17533-f7ec-461f-a0ae-b89c5508800b.jpg?width=1200&height=723",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario (el centro, este viernes)",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-vidriera-concesionaria-mitre-500-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: kirahoffmann / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo lo encontraron",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "Un trozo de madera contra el vidrio",
+     "texto": "El aviso llegó cerca de la **1:25**. Fueron agentes de la **Brigada de Orden Urbano**, y un testigo de **72 años** les describió lo que había visto."
+    },
+    {
+     "etiqueta": "La detención",
+     "titular": "Lo ubicaron en Córdoba al 1200",
+     "texto": "El acusado tiene **32 años**. Lo encontraron cuando patrullaban la zona, a **pocas cuadras** del local. La nota no menciona un motivo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-techos-regalos-navidad-santa-fe",
+   "cat": "viral",
+   "volanta": "INSÓLITO",
+   "titulo": "Papá Noel no era: huyó por los techos con regalos de Navidad",
+   "resumen": "Una vecina de Santa Fe lo vio arriba de su casa y llamó al 911. Lo detuvieron con cinco paquetes envueltos y un iPhone roto.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/insolita-persecucion-santa-fe-escapo-los-techos-barrio-sur-regalos-navidad-y-fue-detenido-n681336",
+   "fecha": "2026-12-25T12:23:00-03:00",
+   "tanda": "2026-12-25-1421",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué fue lo más raro que te pasó en una Nochebuena?",
+    "datoLocal": "Ocurrió en la capital provincial, en 9 de Julio al 1300, barrio Sur, la tarde del 24.",
+    "ideaNota": "Juntar anécdotas insólitas de Nochebuena de vecinos de Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/7a58ee15add8d8632f5089ea22509213/adjuntos/268/imagenes/003/982/0003982463/1200x675/smart/robo-regalos-barrio-sur.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://agenciafe.com/data/img_cont/img_imagenes/aprehendieron-a-un-hombre-tras-una-persecucion-por-los-techos-en-el-sur-bagggg-276096.webp",
+     "fuente": "AgenciaFe",
+     "credito": "AgenciaFe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-techos-regalos-navidad-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá lo que llevaba encima",
+   "carrusel": [
+    {
+     "etiqueta": "La persecución",
+     "titular": "De techo en techo por barrio Sur",
+     "texto": "La vecina, de **65 años**, dio aviso. Cuando la Policía le ordenó parar, el hombre siguió por las casas linderas. Lo alcanzaron cerca de **Entre Ríos al 2900**."
+    },
+    {
+     "etiqueta": "El botín",
+     "titular": "Regalos, bolsas y un celular",
+     "texto": "Tiene **44 años**. Le encontraron **cinco paquetes navideños**, bolsas, una caja de iPhone y un teléfono dañado. La mujer notó que le **faltaban cosas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-robo-campo-andino-nochebuena",
+   "cat": "noticias",
+   "volanta": "LA REGIÓN",
+   "titulo": "Volvió de la Nochebuena y le habían vaciado la casa de campo",
+   "resumen": "Fue en Campo Andino, cerca de Laguna Paiva. Se llevaron cinco armas, joyas y US$7.000, según El Litoral. No hay detenidos.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/robo-millonario-campo-andino-se-llevaron-armas-joyas-y-dolares-nochebuena-n681340",
+   "fecha": "2026-12-25T12:52:00-03:00",
+   "tanda": "2026-12-25-1421",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Dejás a alguien cuidando tu casa cuando salís en las Fiestas?",
+    "datoLocal": "Es una zona rural a unos 15 kilómetros de Laguna Paiva, en el centro de la provincia.",
+    "ideaNota": "Pedirle a un especialista en seguridad consejos para dejar la casa sola en Año Nuevo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/164334fd95378c04d8b9ffd313f14717/adjuntos/268/imagenes/003/982/0003982466/1200x0/smart/campo-andino.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/25/qcsKefb2a_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/25/xW2hZOdC2_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-robo-campo-andino-nochebuena-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: hannahalkadi / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo actuaron",
+   "carrusel": [
+    {
+     "etiqueta": "El robo",
+     "titular": "Rompieron las cámaras",
+     "texto": "También cortaron los **cables de la vigilancia**. Faltan **cinco armas** con municiones, alianzas de oro, anillos, herramientas y hasta un **juego de ollas**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Un camino casi intransitable",
+     "texto": "La denuncia la hizo el cuidador, de **72 años**. La lluvia complicó la **ruta 80 S** y demoró a los investigadores. Se investiga como **robo calificado**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-peaton-grave-ruta-168-la-guardia",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Navidad: un joven de 27 años, grave tras ser atropellado en la 168",
+   "resumen": "Lo embistió una camioneta cerca de La Guardia, a las 3:50. Está internado en el Hospital Cullen, con pronóstico reservado.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://airedesantafe.com.ar/policiales/grave-accidente-santa-fe-un-peaton-esta-grave-ser-atropellado-una-camioneta-cerca-la-guardia-n681345",
+   "fecha": "2026-12-25T13:48:00-03:00",
+   "tanda": "2026-12-25-1421",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hacen falta más pasarelas en las rutas de la región?",
+    "datoLocal": "Fue en el empalme de las rutas 1 y 168, en el carril que va de Santa Fe a Paraná.",
+    "ideaNota": "Recorrer los cruces peatonales de Circunvalación y ver si la gente usa las pasarelas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/7a3c29c86c64ee587f54d71a8d48f6ea/adjuntos/268/imagenes/003/982/0003982474/1200x675/smart/ruta-168-la-guardia.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/2abdc307aea41150f11e5e721ab159c1/adjuntos/268/imagenes/003/963/0003963241/1200x0/smart/hospital-cullen-gresca-barrio-candioti-avellaneda-y-cordoba-vias-cuatro-heridos.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-peaton-grave-ruta-168-la-guardia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlexDE / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe del choque",
+   "carrusel": [
+    {
+     "etiqueta": "La víctima",
+     "titular": "Tuvieron que operarlo",
+     "texto": "Sufrió un **traumatismo de cráneo grave** y varias fracturas. Habría intentado cruzar la ruta junto a otro joven, de **18 años**, sin usar la **pasarela**."
+    },
+    {
+     "etiqueta": "El conductor",
+     "titular": "Se habría ido y después volvió",
+     "texto": "Manejaba una **Amarok** y tiene **64 años**. Que se retiró y regresó figura en el parte policial, pero **no está confirmado**. La causa es por **lesiones culposas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-formosa-navidad-rio-paraguay-964",
+   "cat": "alerta",
+   "volanta": "INUNDACIONES",
+   "titulo": "Formosa, bajo el agua: el río está 1,34 metros arriba de evacuación",
+   "resumen": "El Paraguay llegó a 9,64 metros en la capital. En Clorinda pasó el récord de 1983 y más de 2.000 familias dejaron su casa.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/25/formosa-vive-una-navidad-bajo-el-agua-el-rio-llego-a-960-metros-y-mas-de-2-mil-familias-continuan-lejos-de-sus-hogares/",
+   "fecha": "2026-12-25T04:31:00-03:00",
+   "tanda": "2026-12-25-1421",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué donarías para las familias inundadas?",
+    "datoLocal": "El Paraguay desemboca en el Paraná, que en Rosario está en 5,01 metros, un centímetro sobre el nivel de alerta.",
+    "ideaNota": "Consultar a un hidrólogo cuánto tarda en sentirse en Rosario la crecida del Paraguay"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/6817ab6d336c11fc320c818c5299cb4e/adjuntos/296/imagenes/009/868/0009868272/1200x675/smart/formosa.jpeg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/14743b595c3cca10157d4bc218a07467/adjuntos/296/imagenes/009/868/0009868279/1200x675/smart/paaguay.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariopopular.com.ar/p/715f23b6645e364f996e79458785b797/adjuntos/143/imagenes/008/271/0008271073/1140x0/smart/image.png",
+     "fuente": "Diario Popular",
+     "credito": "Diario Popular",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-formosa-navidad-rio-paraguay-964-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 12019 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la crecida",
+   "carrusel": [
+    {
+     "etiqueta": "La crecida",
+     "titular": "Clorinda superó la marca de 1983",
+     "texto": "El agua llegó ahí a **9,24 metros**; el récord era **9,22**. El municipio contó **1.278 familias evacuadas**, sin sumar a las que se fueron por su cuenta."
+    },
+    {
+     "etiqueta": "La defensa",
+     "titular": "Miles de bolsas y más lluvia",
+     "texto": "Los vecinos llenaron más de **15.000 bolsas de arena** y hay **diez escuelas** usadas como refugio. Se esperan tormentas entre el **sábado y el martes**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-mateo-del-blanco-boca",
+   "cat": "deporte",
+   "volanta": "BOCA",
+   "titulo": "Brilló en Unión, juega en Francia y Boca lo quiere de vuelta",
+   "resumen": "Mateo Del Blanco, lateral de 23 años, aceptaría volver al país. Falta el acuerdo con el Estrasburgo, que escucharía un préstamo.",
+   "fuente": "MDZ",
+   "url": "https://www.mdzol.com/deportes/2026/12/25/boca-avanza-fuerte-por-un-refuerzo-de-una-liga-top-de-europa-ya-tiene-el-si-del-jugador-2004635.html",
+   "fecha": "2026-12-25T13:16:00-03:00",
+   "tanda": "2026-12-25-1421",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo querías en Central o en Newell’s?",
+    "datoLocal": "Llegaría para pelear el puesto con Lautaro Blanco, surgido en Rosario Central.",
+    "ideaNota": "Preguntarles a hinchas de Central y Newell’s qué lateral izquierdo traerían"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/HWlm6gWJnG4FUE2ZkUrNm7V4cXu6fJ6F-5pGq6iqCGY/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk2ODM0MjEwNTg5LTI2dHFmOS5qcGVn",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://mendozatoday.com.ar/files/image/400/400013/6b1c2d04bee0f_992_558!.jpg?s=f5e9400a472b75aeead8a6e14f2ce0eb&d=1797008914",
+     "fuente": "Mendoza Today",
+     "credito": "Mendoza Today",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/wg5BNUFqPp3OCtjWFgzRoZGL4m6WdOQUM9wHUFXNphs/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTM4LzAwMDE5MzgzOTAuSlBH",
+     "fuente": "MDZ",
+     "credito": "FotoBaires / MDZ",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-mateo-del-blanco-boca-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los detalles del pase",
+   "carrusel": [
+    {
+     "etiqueta": "El jugador",
+     "titular": "Se fue de Unión hace seis meses",
+     "texto": "El Estrasburgo pagó **2.850.000 euros** por todo su pase y lo tiene atado hasta **diciembre de 2028**. En Francia viene sumando **pocos minutos**."
+    },
+    {
+     "etiqueta": "La negociación",
+     "titular": "Boca prefiere que venga a préstamo",
+     "texto": "No quiere gastar mucho en un suplente, aunque la **compra** no está descartada. El dato del **sí del jugador** lo dio el periodista **Emiliano Raddi**. Todavía no hay firma."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-milei-video-navidad-inflacion-2027",
+   "cat": "ahora",
+   "volanta": "POLÍTICA",
+   "titulo": "Milei grabó un saludo de Navidad con la mira puesta en 2027",
+   "resumen": "Dijo que la inflación va camino a su final y que arranca el año más importante de la historia del país.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/25/en-su-saludo-por-navidad-milei-dijo-que-la-inflacion-se-aproxima-a-su-inevitable-final-y-realizo-un-arenga-con-tono-electoral/",
+   "fecha": "2026-12-25T11:33:00-03:00",
+   "tanda": "2026-12-25-1421",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué le pedís al 2027 para tu bolsillo?",
+    "datoLocal": "La nota no menciona anuncios para Santa Fe. Es un mensaje político de cara a un año con elecciones.",
+    "ideaNota": "Preguntar en la peatonal qué esperan los rosarinos de la economía en 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/WNVSDK7DPRFRHI5OHG3774AQUM.jpg?auth=5e501792fe6d6e3b9fa3b0166b26c228cc0af9decea44735264644b11d91e448&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/3053ab1152461bb2d00f3f27af27a408/adjuntos/239/imagenes/043/850/0043850464/javier-milei-cadena-nacional-fin-2026.jpeg",
+     "fuente": "Ámbito",
+     "credito": "Ámbito (cadena nacional del 22/12)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-milei-video-navidad-inflacion-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jorono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dijo en el video",
+   "carrusel": [
+    {
+     "etiqueta": "El mensaje",
+     "titular": "Inflación, seguridad e inversiones",
+     "texto": "Aseguró que los homicidios están en su **nivel más bajo** desde que hay registro y que el país atrae **inversiones**. La nota **no trae cifras** que lo respalden."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Un cierre con tono de campaña",
+     "texto": "Agradeció el apoyo y dijo que el esfuerzo **“no puede ser en vano”**. El único viaje confirmado es al **Foro de Davos**, a comienzos de 2027."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-edificio-centro-sin-luz-navidad",
    "cat": "noticias",
@@ -930,63 +1524,6 @@
    ]
   },
   {
-   "id": "2026-12-25-river-saludo-navidad-dos-copas",
-   "cat": "deporte",
-   "volanta": "RIVER",
-   "titulo": "River saludó con sus dos copas, una de ellas ganada a Central",
-   "resumen": "Los trofeos del Clausura y del Trofeo de Campeones posaron junto al arbolito del Monumental. El Clausura lo había definido por penales ante el Canalla.",
-   "fuente": "El Argentino",
-   "url": "https://elargentino.com.ar/deportes/25/12/2026/river-brindo-con-sus-dos-copas-que-todos-los-diciembres-nos-encuentren-asi/",
-   "fecha": "2026-12-25T08:23:00-03:00",
-   "tanda": "2026-12-25-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Hinchas de Central: ¿qué copa le piden al 2027?",
-    "datoLocal": "Una de las copas de la foto es la del Clausura, que River le ganó por penales a Rosario Central.",
-    "ideaNota": "Salir a preguntarles a los hinchas canallas qué le piden al 2027 después de esa final"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1798204017035/river-festejo-jpg..jpg?cw=1200&ch=630",
-     "fuente": "Mejor Informado",
-     "credito": "Instagram River Plate Club",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/e3cdad53b81c34a76de6d8877cfabee1/adjuntos/326/imagenes/000/416/0000416652/790x0/smart/river-plate-campeon-del-trofeo-campeones-2026-goleo-4-0-belgrano-cordoba.jpg",
-     "fuente": "C5N",
-     "credito": "Instagram @riverplate / C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-river-saludo-navidad-dos-copas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: TanteTati / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué ganó y qué se viene en enero",
-   "carrusel": [
-    {
-     "etiqueta": "Las copas",
-     "titular": "Dos títulos en un mes",
-     "texto": "En diciembre River ganó el **Clausura**, por penales contra **Central**, y el **Trofeo de Campeones**, con un **4 a 0** a Belgrano el día 19 en Córdoba."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Messi, en el Monumental",
-     "texto": "El plantel vuelve el **4 de enero**. El **19** juega un amistoso con el **Inter Miami** de Messi y el fin de semana del 24 debuta en el Apertura ante **Gimnasia**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-rosario-centro-vacio-navidad",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1097,185 +1634,6 @@
      "etiqueta": "Nivel amarillo",
      "titular": "Santa Fe, entre las provincias con aviso",
      "texto": "En el **centro y el sur** santafesino se prevén de **40 a 70 milímetros** y viento de hasta **90 km/h**. En total hay **ocho provincias** con algún nivel de alerta."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-vuelco-villa-elisa-adolescente",
-   "cat": "noticias",
-   "volanta": "ENTRE RÍOS",
-   "titulo": "Un chico de 17 años murió en un vuelco en la madrugada de Navidad",
-   "resumen": "Iba con dos familiares por la ruta 130, cerca de Villa Elisa. Ellos quedaron internados y todavía se investiga por qué volcó el auto.",
-   "fuente": "Estación Plus",
-   "url": "https://estacionplus.com.ar/contenido/95101/dolor-en-navidad-murio-un-adolescente-tras-un-violento-vuelco-en-entre-rios",
-   "fecha": "2026-12-25T10:59:00-03:00",
-   "tanda": "2026-12-25-1120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hace falta para que haya menos choques en las Fiestas?",
-    "datoLocal": "Si volvés a Rosario por rutas entrerrianas, ojo: hay alertas por tormenta en toda la provincia.",
-    "ideaNota": "Hablar con la Agencia Provincial de Seguridad Vial sobre los controles de regreso del fin de semana largo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://ahora.com.ar/wp-content/uploads/2024/07/Luces-patrullero-Parana-Entre-Rios-Policia.jpg",
-     "fuente": "Ahora",
-     "credito": "Ahora",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.analisisdigital.com.ar/sites/default/files/imagenes/noticiasDigitales/comisaria-15.jpg",
-     "fuente": "Análisis Digital",
-     "credito": "Análisis Digital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-vuelco-villa-elisa-adolescente-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: diegoparra / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe del accidente",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "El auto se fue a la banquina",
-     "texto": "Fue cerca de las **4:30** en el **kilómetro 12**. Según la primera reconstrucción, el Renault Mégane tocó la banquina, cruzó de carril, dio contra el guardarraíl y volcó."
-    },
-    {
-     "etiqueta": "Otra víctima",
-     "titular": "Un peatón, atropellado en la ruta 127",
-     "texto": "Una hora antes, un hombre de **58 años** había muerto embestido por un auto en **San Jaime de la Frontera**. Las circunstancias también están bajo investigación."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-controles-alcoholemia-balance-navidad",
-   "cat": "noticias",
-   "volanta": "CONTROLES",
-   "titulo": "Alcoholemia en Navidad: 23 positivos en CABA y un pico de 2,03",
-   "resumen": "La Ciudad hizo 4.511 pruebas entre Nochebuena y la mañana del 25. Además, 17 personas fueron atendidas por heridas con pirotecnia.",
-   "fuente": "Clarín",
-   "url": "https://www.clarin.com/sociedad/navidad-ciudad-23-conductores-alcoholemia-positiva-17-heridos-pirotecnia_0_pNPrFTHtRM.html",
-   "fecha": "2026-12-25T09:53:00-03:00",
-   "tanda": "2026-12-25-1120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te hicieron un control de alcoholemia en estas Fiestas?",
-    "datoLocal": "Son datos de Buenos Aires. El balance de Rosario de esta Navidad no lo encontramos publicado todavía.",
-    "ideaNota": "Pedirle a la Municipalidad y al Heca los números de Rosario: positivos, autos remitidos y heridos por pirotecnia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.clarin.com/img/2026/12/25/S_vfFq4_F_1200x630__1.jpg",
-     "fuente": "Clarín",
-     "credito": "Clarín",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.clarin.com/img/2026/12/25/wnmHxgsy9_720x0__1.jpg",
-     "fuente": "Clarín",
-     "credito": "Clarín",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/YIXU2DE4FZCVHAPBM3VB57MGRQ.jpg?auth=4bbe0157b99dea7070863bfd2025adc18bc25778f159a7dc34b361f71783f327&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-controles-alcoholemia-balance-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: miguelrd68 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la noche",
-   "carrusel": [
-    {
-     "etiqueta": "Al volante",
-     "titular": "Nueve superaron el gramo",
-     "texto": "De los **23 positivos**, 14 dieron entre 0,5 y 0,99 gramos por litro y **nueve pasaron de 1**. A todos les retuvieron la licencia y el vehículo."
-    },
-    {
-     "etiqueta": "Pirotecnia",
-     "titular": "Ojos y quemaduras",
-     "texto": "Hubo **ocho** atendidos en el Santa Lucía, **cinco** en el Lagleyze y **cuatro** en el Hospital de Quemados. El recuento llega hasta las **7 de la mañana** del 25."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-kreiner-asalto-cientifico",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Un físico nuclear denunció que lo golpearon y ataron en su casa",
-   "resumen": "Andrés Kreiner contó que cuatro encapuchados los atacaron a él y a su esposa, la vicerrectora de la UNSAM. No se informaron detenidos.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/ciencia-y-tecnologia/golpearon-y-maniataron-a-un-cientifico-critico-del-ajuste-de-milei-y-lo-llamaron-superkirchnerista-aHKfo7Q1iwRN",
-   "fecha": "2026-12-24T20:03:00-03:00",
-   "tanda": "2026-12-25-1120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué debería investigar primero la Justicia en este caso?",
-    "datoLocal": "La UBA y la UNSAM repudiaron el ataque y pidieron que se investigue.",
-    "ideaNota": "Consultar a investigadores de la UNR y del Conicet Rosario por la repercusión del caso en la comunidad científica"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/44d7540bf373-viernes-28-de-noviembre-de-2025-2026-12-24t183907473.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.fundacionkonex.org/custom/web/data/imagenes/repositorio/2023/06/26/18750/20230626033441c5b0e320851cc00a65cd50d1a1ba41e9.jpg",
-     "fuente": "Fundación Konex",
-     "credito": "Fundación Konex",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-24-kreiner-asalto-cientifico-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué está confirmado y qué no",
-   "carrusel": [
-    {
-     "etiqueta": "La denuncia",
-     "titular": "Más de una hora dentro de la casa",
-     "texto": "Fue el **martes 22**. Según Kreiner, los atacantes exigían dinero, lo llamaron **“superkirchnerista”** y le dijeron que los vigilaban desde hacía **un año**."
-    },
-    {
-     "etiqueta": "Lo que falta saber",
-     "titular": "El motivo no está establecido",
-     "texto": "Las referencias políticas surgen del **relato de la víctima**. Las notas no informan **detenidos** ni precisan si hubo robo. Las universidades reclaman una investigación."
     }
    ]
   },
@@ -1833,70 +2191,6 @@
    ]
   },
   {
-   "id": "2026-12-25-boca-arbol-tres-titulos",
-   "cat": "deporte",
-   "volanta": "BOCA",
-   "titulo": "Tres copas al pie del árbol: el saludo navideño de Boca",
-   "resumen": "El club repasó en un video los títulos que ganó en 2026 y cerró con una canción de la hinchada que carga a River.",
-   "fuente": "El Argentino",
-   "url": "https://elargentino.com.ar/deportes/25/12/2026/boca-puso-sus-tres-titulos-de-2026-al-pie-del-arbol-para-saludar-a-los-hinchas/",
-   "fecha": "2026-12-25T08:23:00-03:00",
-   "tanda": "2026-12-25-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le pedís a tu club para 2027?",
-    "datoLocal": "Boca y River se volverán a cruzar en 2027 por dos copas nacionales; todavía no hay fecha ni sede.",
-    "ideaNota": "Salir a preguntar a hinchas de Central y Newell’s qué pondrían ellos al pie del árbol"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/boca-puso-sus-tres-t-tulos-de-2026-al-pie-del-rbol-para-saludar-a-los-hinchas.jpg",
-     "fuente": "El Argentino",
-     "credito": "El Argentino",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-boca-arbol-tres-titulos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.urgente24.com/p/319e68efa919db8795aad1cf798764cb/adjuntos/319/imagenes/003/524/0003524713/1200x0/647x76:667x96/rodolfo-arruabarrena-entrenador-boca-juniors.png",
-     "fuente": "Urgente24",
-     "credito": "X @BocaJrsOficial",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    }
-   ],
-   "video": {
-    "url": "https://x.com/BocaJrsOficial/status/2136182624146092197",
-    "plataforma": "X",
-    "autor": "@BocaJrsOficial",
-    "credito": "Video: @BocaJrsOficial en X",
-    "nota": "Post oficial del club, insertado en la nota de Diario Popular"
-   },
-   "carruselBajada": "Mirá qué ganó y qué se viene en 2027",
-   "carrusel": [
-    {
-     "etiqueta": "Los títulos",
-     "titular": "Un 2026 con tres festejos",
-     "texto": "Boca fue primero en la **tabla anual**, le ganó 3 a 0 a Platense la **Copa Argentina** y 2 a 0 a Atlético Mineiro la **Copa Sudamericana**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Dos finales con River a la vista",
-     "texto": "En 2027 se medirán por la **Supercopa Argentina** y la **Supercopa Internacional**. Los hinchas ya piden la **Libertadores**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-unr-gratis-florida-alem",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -2026,71 +2320,6 @@
    ]
   },
   {
-   "id": "2026-12-25-papa-leon-inteligencia-artificial",
-   "cat": "noticias",
-   "volanta": "VATICANO",
-   "titulo": "El Papa dedicó la misa de Navidad a los riesgos de la IA",
-   "resumen": "León XIV pidió que la tecnología tenga en el centro a las personas y no al negocio. También vinculó las guerras con el desprecio por la dignidad humana.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/mundo/el-papa-leon-xiv-alerta-sobre-la-ia-y-la-dignidad-humana-en-su-mensaje-navideno_624823",
-   "fecha": "2026-12-25T07:57:00-03:00",
-   "tanda": "2026-12-25-0818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿La inteligencia artificial te ayuda o te preocupa?",
-    "datoLocal": "El Papa reclama reglas firmes para una tecnología que ya se usa todos los días en el trabajo, la escuela y el celular.",
-    "ideaNota": "Preguntar en la peatonal para qué usa la gente la inteligencia artificial y qué le da miedo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/5436ddf3-c9cb-4060-b90b-736dff2fda0a.jpg?width=1200&height=799",
-     "fuente": "Cadena 3",
-     "credito": "AP / Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/ZS7DBIYE3JGOJMNDTNQKIFOQAI.jpg?auth=3998bfcfff4d41e97a30e478095466a755cfe605539afa9630cd2617931e83c5&smart=true&width=1200&height=799&quality=70",
-     "fuente": "Canal 26",
-     "credito": "EFE / Canal 26",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/BILWBXOUCRCYHGEHZDX5T7HIIU.jpg?auth=b826d730f183997844744954c10eccbd1858d3f5299923685240f2c7324fb572&smart=true&width=1200&height=675&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Canal 26",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-papa-leon-inteligencia-artificial-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Walkerssk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué les pidió a las empresas",
-   "carrusel": [
-    {
-     "etiqueta": "El planteo",
-     "titular": "Primero la persona, después la ganancia",
-     "texto": "En la **Basílica de San Pedro**, el Papa cuestionó una cultura que premia la **eficiencia** y el éxito individual. La contrastó con la fragilidad del niño Jesús."
-    },
-    {
-     "etiqueta": "El antecedente",
-     "titular": "Ya le dedicó una encíclica",
-     "texto": "En **mayo** publicó **Magnifica Humanitas**, la primera de su papado. Allí reclamó **regular la IA** y que quienes la desarrollan pongan el bien común por delante."
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-alerta-navidad-todo-el-dia",
    "cat": "alerta",
    "volanta": "CLIMA",
@@ -2201,258 +2430,6 @@
      "etiqueta": "La investigación",
      "titular": "Un auto secuestrado y ningún arma",
      "texto": "Los siete aprehendidos son **varones** y quedaron a disposición de Flagrancia. Se llevaron un **Peugeot 208** con una marca que sería de bala. **No** se informó el hallazgo de armas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-camara-federal-cloacas-parana",
-   "cat": "noticias",
-   "volanta": "RÍO PARANÁ",
-   "titulo": "Cloacas al Paraná: la Justicia exige un plan con fechas",
-   "resumen": "La Cámara Federal de Rosario ordenó a Aguas Santafesinas y a la Provincia presentar un cronograma para tratar los líquidos que hoy van al río.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/dano-ambiental-la-camara-federal-rosario-fijo-metas-concretas-el-tratamiento-efluentes-cloacales-n10299443.html",
-   "fecha": "2026-12-24T19:35:00-03:00",
-   "tanda": "2026-12-25-0619",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te metés al río sabiendo que recibe cloacas sin tratar?",
-    "datoLocal": "Los líquidos salen por el Emisario Sur, en Rosario: son unos 350 millones de litros por día sin tratamiento.",
-    "ideaNota": "Consultar a la empresa y a especialistas cuánto costaría y cuánto llevaría una planta de tratamiento"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f5eb2c88dce2db2f0ea128d29f0905ba/adjuntos/203/imagenes/102/780/0102780254/1200x675/1001x490:1021x510/emisario-sur.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c512f10ef12bb903ef673d0d90be1bd0/adjuntos/203/imagenes/100/008/0100008914/1200x675/smart/77801027jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5f4eb4b6f40b5d20435608794d5835ed/adjuntos/203/imagenes/100/977/0100977164/642x0/smart/diariamente-se-vierten-casi-350-millones-litros-liquidos-tratar-al-rio-parana-y-la-demanda-una-planta-depuradora-efluentes-viene-hace-varios-anos.png",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-24-camara-federal-cloacas-parana-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué deberán presentar",
-   "carrusel": [
-    {
-     "etiqueta": "El fallo",
-     "titular": "Etapas, plazos y control",
-     "texto": "El plan debe decir **cuándo empieza y termina** cada etapa y una fecha estimada de puesta en marcha. El **Enress** controlará con informes cada **tres meses**. La sentencia alcanza a la **Nación**."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "2030, una fecha posible",
-     "texto": "La causa nació de un amparo de la asociación **Cuenca Río Paraná**. Su abogado, **Fabián Maggi**, considera razonable llegar a **2030**, pero el tribunal no fijó ese plazo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-colectivo-alcorta-incendio-pellegrini",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Ardió un colectivo con pasajeros en Pellegrini y Ovidio Lagos",
-   "resumen": "Era un interurbano de la empresa Alcorta. El fuego destrozó la parte de atrás, donde está el motor, y no hubo heridos de consideración.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/sociedad/se-incendio-un-colectivo-en-rosario--las-llamas-destruyeron-la-parte-trasera_a6b2d949281a76202172537f9",
-   "fecha": "2026-12-24T18:55:00-03:00",
-   "tanda": "2026-12-24-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajás en interurbanos? Contanos en qué estado están",
-    "datoLocal": "Fue sobre Ovidio Lagos, entre Montevideo y Pellegrini. Los pasajeros iban hacia Peyrano y Santa Teresa.",
-    "ideaNota": "Hablar con usuarios de interurbanos en la Terminal y pedirle a la empresa el estado de su flota"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/0ab23384-5161-4035-b199-f5bcf982a40d.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elmonterizo.com/storage/articles/266913.webp",
-     "fuente": "El Monterizo",
-     "credito": "El Monterizo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Alcorta-bus.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-colectivo-alcorta-incendio-pellegrini-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: automatic6517 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó la unidad",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Humo atrás y evacuación rápida",
-     "texto": "Fue cerca de las **16**. Según testigos, el fuego empezó a la altura de **Montevideo** y el coche frenó casi en Pellegrini. Actuaron Zapadores y Voluntarios."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Falta saber cómo empezó",
-     "texto": "La causa **no está confirmada**: la definirá una pericia. El Sies asistió a **uno de los conductores**. Los pasajeros siguieron viaje en otra unidad."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-evacuados-inundaciones-navidad",
-   "cat": "alerta",
-   "volanta": "INUNDACIONES",
-   "titulo": "Navidad lejos de casa: hay casi 10 mil evacuados en el país",
-   "resumen": "Formosa, Corrientes y Chaco concentran la mayor parte. En la ciudad de Santa Fe, 329 personas pasan la Nochebuena en centros de asistencia.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/sociedad/casi-10-mil-personas-pasaran-la-navidad-evacuadas-por-las-inundaciones-en-argentina_a6b2d932a81a76202172523ba",
-   "fecha": "2026-12-24T18:53:00-03:00",
-   "tanda": "2026-12-24-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué mensaje les dejarías a las familias evacuadas?",
-    "datoLocal": "En la capital provincial hay 197 adultos y 132 menores alojados por la crecida del Paraná, el mismo río que en Rosario ya pasó el nivel de alerta.",
-    "ideaNota": "Averiguar qué organizaciones de Rosario juntan donaciones para el Litoral y cómo sumarse"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://diarioelnorte.com.ar/wp-content/uploads/2026/12/image-1460-146.webp",
-     "fuente": "Diario El Norte",
-     "credito": "Diario El Norte",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.diariovenado.com.ar/uploads/2026/12/2ec105919d3f8f35.jpg",
-     "fuente": "Diario Venado",
-     "credito": "Gentileza / Diario Venado",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-evacuados-inundaciones-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: j_lloa / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la situación en cada provincia",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Las provincias más golpeadas",
-     "texto": "Formosa: unas **4.000 personas**, según el intendente de Clorinda. Corrientes: **2.660**. Chaco: **2.253**. Misiones informó 523 el día 15."
-    },
-    {
-     "etiqueta": "Santa Fe",
-     "titular": "Preparan un tercer centro",
-     "texto": "Se levanta en **Colastiné Norte** y ya tiene **31 módulos** terminados. En la ciudad hay **329 personas** repartidas en dos centros de asistencia."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-espeleta-olimpico-avioneta",
-   "cat": "noticias",
-   "volanta": "NARCOTRÁFICO",
-   "titulo": "Un exolímpico de raíces rosarinas, preso por la avioneta con cocaína",
-   "resumen": "Carlos Espeleta, de 41 años, compitió en pesas en Beijing 2008. Es uno de los siete detenidos por el cargamento hallado en Piquillín, Córdoba; también cayó su padre.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/un-exdeportista-olimpico-rosarino-fue-detenido-una-causa-narcotrafico-cordoba-n10299460.html",
-   "fecha": "2026-12-24T17:27:00-03:00",
-   "tanda": "2026-12-24-1819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te acordabas de su paso por los Juegos Olímpicos?",
-    "datoLocal": "Según los investigadores, la familia tiene raíces en Rosario y el domicilio que figuraba en Marcos Juárez era temporario.",
-    "ideaNota": "Buscar a entrenadores y compañeros del levantamiento de pesas rosarino que lo conocieron"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/cae65b0db5216cc85b31c3a53fd74920/adjuntos/203/imagenes/103/612/0103612465/image-73.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/avion-bolivia-con-cocaina-cordoba.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/avioneta-piquillin.avif",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-24/2026-12-24-espeleta-olimpico-avioneta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pezibear / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué encontraron en el operativo",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "La avioneta había salido de Bolivia",
-     "texto": "En el Cessna 206 había unos **450 panes de cocaína**, cerca de **480 kilos**. También secuestraron tres camionetas, un dron y antenas satelitales."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Seis meses de investigación",
-     "texto": "Hay **siete detenidos**, entre ellos dos pilotos bolivianos. Interviene la **Justicia federal**. La nota no incluye la versión de las defensas."
     }
    ]
   }
