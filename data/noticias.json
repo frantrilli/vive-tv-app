@@ -1,7 +1,373 @@
 {
- "actualizado": "2026-12-26T10:20:03-03:00",
- "tanda": "2026-12-26-1020",
+ "actualizado": "2026-12-26T11:19:08-03:00",
+ "tanda": "2026-12-26-1119",
  "items": [
+  {
+   "id": "2026-12-26-gordo-lauty-crimen-via-honda",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Crimen de Vía Honda: un llamado al 911 terminó con un detenido",
+   "resumen": "Un hombre de 25 años, apodado “Gordo Lauty”, fue arrestado en la tarde de Navidad en Centeno al 3700. Tenía pedido de captura por el homicidio de Daniel Espíndola; todavía falta que la Justicia defina su situación.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/detenido-navidad-cayo-el-gordo-lauty-buscado-el-crimen-un-joven-via-honda-n10299600.html",
+   "fecha": "2026-12-26T08:59:00-03:00",
+   "tanda": "2026-12-26-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Llamaste alguna vez al 911? Contanos cómo te respondieron",
+    "datoLocal": "La detención fue en Centeno al 3700, cerca de barrio Alvear. El crimen había sido el 23 en la zona de Espinosa y Cerrillos, en Vía Honda.",
+    "ideaNota": "Volver a Vía Honda y preguntarles a los vecinos cómo siguen después del crimen"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2cca8bd09ba78d7e558617627a43b988/adjuntos/203/imagenes/103/614/0103614074/gordo-lauty.jpg",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5ce4f446d91d9da177738fdeaf33a06c/adjuntos/203/imagenes/101/944/0101944478/1200x675/smart/hecajpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital (Hospital Clemente Álvarez)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/09/policia-santa-fe.jpeg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo dieron con el sospechoso",
+   "carrusel": [
+    {
+     "etiqueta": "La detención",
+     "titular": "Cayó en plena tarde de Navidad",
+     "texto": "Fue el viernes 25, cerca de las **15.30**. El Comando Radioeléctrico confirmó que tenía una **orden de detención** vigente y lo llevó a la **comisaría 21ª**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Qué investiga la fiscal Vigo",
+     "texto": "A Espíndola le dispararon por la espalda el **miércoles 23** a la noche y murió en el **Heca**. El detenido es sospechoso: no hay condena ni culpabilidad probada."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-santo-tome-agua-assa-convenio",
+   "cat": "noticias",
+   "volanta": "SANTO TOMÉ",
+   "titulo": "Santo Tomé le pasa el agua y las cloacas a Aguas Santafesinas",
+   "resumen": "El Municipio, la Provincia y ASSA firman el convenio el martes 29. Habrá seis meses de transición y el traspaso definitivo está previsto para el 1 de julio de 2027.",
+   "fuente": "UNO Santa Fe",
+   "url": "https://www.unosantafe.com.ar/santa-fe/santo-tome-el-martes-firmaran-el-convenio-que-assa-asuma-el-servicio-agua-potable-y-cloacas-2027-n10299560.html",
+   "fecha": "2026-12-25T17:28:00-03:00",
+   "tanda": "2026-12-26-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo es el servicio de agua en tu barrio? Contanos",
+    "datoLocal": "ASSA es la misma empresa que presta el servicio en Rosario. Santo Tomé pasaría a ser la ciudad número 16 que atiende en la provincia.",
+    "ideaNota": "Preguntarles a vecinos de Rosario cómo evalúan la presión y la calidad del agua este verano"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/22fd24887dd5deaa484a939cc95d1be3/adjuntos/204/imagenes/103/431/0103431190/642x0/smart/assa-agua-santo-tome.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/0500e571ff647826d5e56f4e1c81aef3/adjuntos/268/imagenes/003/981/0003981908/1200x0/smart/santo-tome-reclamo-agua.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/f64efbb8593098789d353fb36c1b7d7f/adjuntos/268/imagenes/003/931/0003931428/1200x0/smart/obras-agua-potable-santo-tome-2.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-santo-tome-agua-assa-convenio-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: InfoTimisoara / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los plazos y cuánta plata hace falta",
+   "carrusel": [
+    {
+     "etiqueta": "Los plazos",
+     "titular": "Nada cambia de un día para otro",
+     "texto": "La transición arranca el **1 de enero** y dura **seis meses**. Hasta el traspaso, la titularidad del servicio sigue en manos del Municipio, con asistencia técnica de ASSA."
+    },
+    {
+     "etiqueta": "Los números",
+     "titular": "Deuda e inversión, sobre la mesa",
+     "texto": "La deuda municipal con la empresa ronda los **$6.000 millones**. Para mejorar la red harían falta entre **$6.000 y $9.000 millones** en tres años, según la titular de ASSA."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-arbol-camioneta-siete-jefes",
+   "cat": "viral",
+   "volanta": "SANTA FE",
+   "titulo": "Sobremesa de Navidad: un árbol aplastó la camioneta de las visitas",
+   "resumen": "Pasó el 25 a la tarde en Pedro Ferré al 700, barrio 7 Jefes. No había nadie adentro y una cámara de seguridad registró la caída.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/sobremesa-navidena-el-olvido-santa-fe-un-arbol-gran-tamano-cayo-una-camioneta-barrio-7-jefes-n681358",
+   "fecha": "2026-12-25T18:03:00-03:00",
+   "tanda": "2026-12-26-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hay un árbol en tu cuadra que te preocupa? Mandanos la foto",
+    "datoLocal": "Fue en la ciudad de Santa Fe. Un vecino asegura que habían avisado del riesgo y que nadie fue a cortarlo.",
+    "ideaNota": "Recorrer barrios de Rosario con vecinos que reclaman por árboles en mal estado"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/adjuntos/268/imagenes/003/982/0003982485.gif",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Cámara de seguridad / Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/7a6698e7135ba9d37cf86ff6cbce3e16/adjuntos/268/imagenes/003/982/0003982486/1200x0/smart/caida-arbol-pedro-ferre-700-santa-fe-navidad.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-arbol-camioneta-siete-jefes-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Jan-Mallander / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué reclaman los vecinos",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Cayó cerca de las 15",
+     "texto": "Los dueños de la camioneta estaban **visitando a familiares**. El árbol, que sería un **fresno**, también arrastró cables y dejó torcida una columna de servicios."
+    },
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Ahora miran a otro árbol",
+     "texto": "Vecinos piden que revisen **otro ejemplar grande** de la zona, que ya perdió parte de la copa con las tormentas. La calle estuvo **cortada** mientras retiraban los restos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-clorinda-autoevacuacion-932",
+   "cat": "alerta",
+   "volanta": "INUNDACIONES",
+   "titulo": "Clorinda: el río llegó a 9,32 metros y piden irse a zonas altas",
+   "resumen": "La Municipalidad les pidió a los vecinos que se autoevacúen a casas de familiares o amigos. Ya hay 1.233 familias fuera de sus hogares y se esperan más lluvias.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/26/luego-de-que-el-rio-paraguay-registrara-una-crecida-historica-pidieron-a-las-familias-de-clorinda-que-se-autoevacuen/",
+   "fecha": "2026-12-26T03:35:00-03:00",
+   "tanda": "2026-12-26-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te sumarías a una colecta para los inundados del norte?",
+    "datoLocal": "En el mismo relevamiento, el Paraná figura en 5,03 metros en Rosario. En Santa Fe hay 335 personas alojadas en Alto Verde y Colastiné Sur.",
+    "ideaNota": "Averiguar qué organizaciones de Rosario juntan donaciones para el Litoral y qué hace falta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/5TCJITB6WZEZDFDP4BWYZDYHS4.jpeg?auth=160f2d22fa4c636ba4df021c61c81117650019de5ffbacaba806d379f94463d6&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/AAM7EY5HNJGO7GOVTVVYMMCUTM.jpg?auth=5fc3448f92a1dc899426e585e015c34f28db304c79c5af6fedc46cb823f65cab&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Facebook: Emilio Cad Roa / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/24/37944_etwyeay.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TC2W5VBXNFHUVLHP6A6UC3TXYY.jpg?auth=4340ad1ab34d89f771ea2629ba9f953e10fd85afa7bf1d13fd8cc1bf459b0a5e&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Facebook: Gladys Capriotti / Infobae (costanera de Rosario)",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-clorinda-autoevacuacion-932-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: distelAPPArath / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo está el agua en el Litoral",
+   "carrusel": [
+    {
+     "etiqueta": "Clorinda",
+     "titular": "Contra el agua, bolsas y bombas",
+     "texto": "El Paraguay superó los **9,30 metros de 1983**. La ciudad resiste con más de **15.000 bolsas de arena**, terraplenes reforzados y dos bombas de gran capacidad."
+    },
+    {
+     "etiqueta": "El Litoral",
+     "titular": "También hay evacuados en otras zonas",
+     "texto": "En **Corrientes** son más de **1.000** los vecinos que dejaron su casa. En **Concordia** salieron seis familias el viernes y hay restricciones en la Costanera."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-craneo-casa-madre-barrelier",
+   "cat": "noticias",
+   "volanta": "CÓRDOBA",
+   "titulo": "Un presunto cráneo en Córdoba: qué se sabe y qué falta confirmar",
+   "resumen": "Apareció el miércoles en la casa de la madre de Claudio Barrelier, acusado del femicidio de Agostina Vega. No está confirmado que sea humano ni que tenga relación con esa causa.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/actualidad/claudio-barrelier-hallan-presunto-craneo-la-casa-su-madre-cordoba-n681295",
+   "fecha": "2026-12-26T10:00:00-03:00",
+   "tanda": "2026-12-26-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Venís siguiendo el caso de Agostina Vega? Dejanos tu mensaje",
+    "datoLocal": "El caso conmovió a todo el país: Agostina tenía 14 años y fue asesinada en mayo. La causa ya está elevada a juicio.",
+    "ideaNota": "Consultar a un antropólogo forense de Rosario cómo se determina el origen de un resto óseo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://hoydia.com.ar/wp-content/uploads/2026/12/Hallaron-restos-oseos-en-la-casa-de-la-madre-de-Barrelier-optimized.jpg",
+     "fuente": "Hoy Día Córdoba",
+     "credito": "El Doce / Mateo Lago",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/68fc7c06dfb6-policia-de-cordoba-2290104.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil (Policía de Córdoba)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-craneo-casa-madre-barrelier-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: PublicDomainPictures / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé la hipótesis que se investiga",
+   "carrusel": [
+    {
+     "etiqueta": "El hallazgo",
+     "titular": "Estaba en el patio de adelante",
+     "texto": "La casa queda en **Alta Córdoba** y el aviso llegó por el **911**. Trabajaron la Policía Científica y la fiscalía, que revisan cámaras y entrevistan a vecinos."
+    },
+    {
+     "etiqueta": "La hipótesis",
+     "titular": "Los restos tendrían barniz",
+     "texto": "Eso abre la posibilidad, **sin confirmar**, de que hayan sido material de **estudio de medicina**. Las pericias deben establecer origen y antigüedad."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-entrenador-rugby-cordoba-domiciliaria",
+   "cat": "noticias",
+   "volanta": "CÓRDOBA",
+   "titulo": "Golpiza en una pizzería: el entrenador de rugby sigue preso",
+   "resumen": "La Justicia de Córdoba no le concedió la prisión domiciliaria. Está acusado de atacar a un médico porque creyó que había mirado a su pareja.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/rechazaron-la-domiciliaria-al-entrenador-de-rugby-acusado-de-golpear-a-un-hombre-en-una-pizzeria-de-cordoba/",
+   "fecha": "2026-12-26T04:37:00-03:00",
+   "tanda": "2026-12-26-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hay que hacer para frenar estas reacciones violentas?",
+    "datoLocal": "La víctima sufrió una fractura en la zona del ojo izquierdo y podría necesitar una cirugía.",
+    "ideaNota": "Hablar con clubes de rugby de Rosario sobre cómo trabajan la violencia fuera de la cancha"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/11/16/63692_wetw4y43y.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Cámara de seguridad / Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/68fc7c06dfb6-policia-de-cordoba-2290104.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil (Policía de Córdoba)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-entrenador-rugby-cordoba-domiciliaria-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: qimono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo sigue la causa",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "Fue el 6 de noviembre",
+     "texto": "Ocurrió en una pizzería del barrio **Docta**. El acusado está detenido desde el **11 de noviembre** y su club lo apartó del cargo y lo suspendió como socio."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Tres delitos y otra denuncia",
+     "texto": "Le imputan **lesiones graves, amenazas y violación de domicilio**. Se sumó una denuncia por una presunta agresión de **2024**, que él niega. La querella quiere ir a juicio."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-auto-barrera-ferroviaria-avellaneda",
    "cat": "noticias",
@@ -888,71 +1254,6 @@
    ]
   },
   {
-   "id": "2026-12-25-trump-cena-escudo-americas-milei",
-   "cat": "noticias",
-   "volanta": "TRUMP Y MILEI",
-   "titulo": "Trump invitó a 14 presidentes y solo tres le confirmaron",
-   "resumen": "La cena del Escudo de las Américas es el martes en Mar-a-Lago. Milei todavía no respondió: el viaje no está en su agenda y podría ir el canciller Pablo Quirno.",
-   "fuente": "Ámbito",
-   "url": "https://www.ambito.com/mundo/desplante-presidentes-la-convocatoria-donald-trump-reunion-del-escudo-las-americas-mar-a-lago-n6359772",
-   "fecha": "2026-12-25T21:37:00-03:00",
-   "tanda": "2026-12-26-0818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Milei tiene que viajar a la cena con Trump o quedarse en el país?",
-    "datoLocal": "La cita es el martes 29 de diciembre a las 18, en Florida. La alianza se armó para coordinar acciones contra el narcotráfico y el crimen organizado.",
-    "ideaNota": "Preguntar en la peatonal Córdoba si el Presidente debería viajar antes de fin de año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/4f1c801cdc10f0f6e710d6a29e6371f4/adjuntos/239/imagenes/043/573/0043573420/1200x675/smart/trump-escudo-las-americas.jpeg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/deec8fc5f64204d369134664d97a9c29/adjuntos/239/imagenes/043/217/0043217497/730x0/smart/trump-lideres-latinoamericanos-milei.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.baenegocios.com/files/image/363/363947/6b2ea8e46ad78_992_558!.jpg",
-     "fuente": "BAE Negocios",
-     "credito": "BAE Negocios",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-25-trump-cena-escudo-americas-milei-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 12019 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes van y quiénes no",
-   "carrusel": [
-    {
-     "etiqueta": "Los que van",
-     "titular": "Panamá, Dominicana y Honduras",
-     "texto": "Dijeron que sí **José Raúl Mulino**, **Luis Abinader** y **Nasry Asfura**. Colombia, Ecuador, Perú, Paraguay y Costa Rica avisaron que sus presidentes **no viajan**."
-    },
-    {
-     "etiqueta": "Los que faltan",
-     "titular": "Milei, entre los que no contestaron",
-     "texto": "Tampoco definieron **Chile, Bolivia, El Salvador**, Guyana y Trinidad y Tobago. **Milei** ya estuvo este mes en Estados Unidos, por la cumbre del G20."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-villa-de-soto-policia-rescate-nina",
    "cat": "viral",
    "volanta": "CÓRDOBA",
@@ -1619,71 +1920,6 @@
    ]
   },
   {
-   "id": "2026-12-25-icardi-navidad-hijas-ia",
-   "cat": "noticias-am",
-   "volanta": "ICARDI",
-   "titulo": "Icardi pasó Navidad sin sus hijas y posteó una foto hecha con IA",
-   "resumen": "Francesca e Isabella estuvieron en Punta del Este con Wanda Nara. El delantero rosarino les dedicó un mensaje y sumó una imagen artificial en la que aparece abrazado a las dos.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/26/mauro-icardi-paso-navidad-sin-sus-hijas-y-les-dedico-un-fuerte-posteo-con-una-foto-creada-por-ia-mis-dos-princesas/",
-   "fecha": "2026-12-25T21:39:00-03:00",
-   "tanda": "2026-12-26-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Usarías la inteligencia artificial para “juntarte” en una foto con quien está lejos?",
-    "datoLocal": "Icardi nació en Rosario. El festejo fue en su casa, con la China Suárez y parte de las dos familias.",
-    "ideaNota": "Salir a preguntar a la peatonal a quién sumarían con IA a la foto de estas Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/MEKTUUPKWNH2PDBCVR47PVMCZA.jpg?auth=e96283c65dd22bd0e7592a865c2d6b40a8f0318ec11474222111d8c797986a69&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram @mauroicardi",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/B4GEOJD7JZHE5ICHLIGB3P6FAQ.png?auth=43e762514a4e77e2186260424b862c62161ad6c5ef694788392e7ce03343a744&smart=true&width=1200&height=900&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram @mauroicardi",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/6dbc46737676c996238d5dab7fe30d62/adjuntos/326/imagenes/000/418/0000418821/1200x675/smart/icardi-china-suarez.png",
-     "fuente": "C5N",
-     "credito": "Instagram @mauroicardi",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/74830a465912b16f7b69bd7607278aea/adjuntos/326/imagenes/000/418/0000418823/790x0/smart/la-china-suarez-e-icardi-la-dulce-espera.jpg",
-     "fuente": "C5N",
-     "credito": "Instagram @mauroicardi",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    }
-   ],
-   "carruselBajada": "Conocé qué escribió para sus hijas",
-   "carrusel": [
-    {
-     "etiqueta": "El mensaje",
-     "titular": "Agradecer, extrañar y soñar",
-     "texto": "En **Instagram** repasó una Navidad de emociones cruzadas: el **embarazo** de la China Suárez y la distancia con sus **dos hijas mayores**."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Una Navidad en dos casas",
-     "texto": "Las chicas viajaron con **Wanda Nara** con **autorización judicial**. La pareja espera su **primer hijo** en común."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-san-bernardo-golpiza-detenido",
    "cat": "noticias",
    "volanta": "LA COSTA",
@@ -1806,71 +2042,6 @@
    ]
   },
   {
-   "id": "2026-12-25-milei-extraordinarias-febrero",
-   "cat": "noticias",
-   "volanta": "CONGRESO",
-   "titulo": "El Gobierno piensa en febrero para volver a abrir el Congreso",
-   "resumen": "La idea oficial es llamar a sesiones extraordinarias antes de que arranquen las campañas provinciales. En el verano, Milei tendría recorridas por Neuquén y Chubut y un viaje a Davos.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/politica/milei-ya-tiene-recorridas-campana-programadas-y-evalua-el-proximo-llamado-extraordinarias-febrero-n258106",
-   "fecha": "2026-12-25T22:58:00-03:00",
-   "tanda": "2026-12-25-2318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema debería tratar primero el Congreso en 2027?",
-    "datoLocal": "La nota no menciona una visita a Rosario: las recorridas previstas son por Neuquén y Chubut, y Córdoba aparece como posibilidad.",
-    "ideaNota": "Consultar a diputados y senadores por Santa Fe qué temas quieren que se traten en febrero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/e500e00189259a13f7a97177125b926a/adjuntos/326/imagenes/000/418/0000418819/1200x675/smart/milei-gabinete.avif",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Milei.jpeg?w=920&h=520&crop=1",
-     "fuente": "Diario Río Negro",
-     "credito": "Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-milei-extraordinarias-febrero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 139904 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/8902403c8529daf4d7d9fd9155521dd0/adjuntos/326/imagenes/000/369/0000369599/790x0/smart/javier-milei-y-donald-trump.jfif",
-     "fuente": "C5N",
-     "credito": "X (@OPRArgentina)",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Enterate qué leyes quiere tratar",
-   "carrusel": [
-    {
-     "etiqueta": "Los temas",
-     "titular": "Qué leyes están en carpeta",
-     "texto": "Figuran la **ley Malvinas**, el **acuerdo comercial con Estados Unidos**, cambios en el **mercado de capitales** y otro régimen para inversiones. El llamado todavía no es oficial."
-    },
-    {
-     "etiqueta": "El verano",
-     "titular": "La agenda presidencial de enero",
-     "texto": "Milei viajaría al foro de **Davos del 18 al 22 de enero**. También planea actos en **Neuquén y Chubut**, y podría pasar por Córdoba."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-maciel-adolescente-grave",
    "cat": "noticias",
    "volanta": "MACIEL",
@@ -1924,79 +2095,6 @@
      "etiqueta": "La investigación",
      "titular": "Todavía no hay detenidos",
      "texto": "Lo habrían golpeado con **una botella u otro objeto contundente**, pero no está confirmado. Tampoco se identificó a **los autores**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-tini-de-paul-primera-navidad-casados",
-   "cat": "noticias-am",
-   "volanta": "TINI Y DE PAUL",
-   "titulo": "Tini y De Paul, con gorro de Papá Noel en su primera Navidad casados",
-   "resumen": "A días de la boda, se quedaron en Buenos Aires y festejaron en la casa de ella, junto a los hijos del futbolista.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/ratingcero/tini-stoessel-y-rodrigo-paul-publicaron-fotos-ineditas-su-primera-navidad-casados-n258091",
-   "fecha": "2026-12-25T20:17:00-03:00",
-   "tanda": "2026-12-25-2121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Luna de miel enseguida o primero las fiestas en familia?",
-    "datoLocal": "Messi, compañero de De Paul en el Inter Miami, bailó en el casamiento y pasó la Navidad en Rosario.",
-    "ideaNota": "Preguntarles a recién casados de Rosario cómo se repartieron la primera Navidad entre las dos familias"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/5189a585a7a69704203a7e6b88436513/adjuntos/150/imagenes/043/856/0043856420/de-paul-tini-stoessel.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Instagram @tinistoessel",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/106eb5ee21a93d525236854d768e103a/adjuntos/326/imagenes/000/418/0000418793/790x0/smart/rodrigo-paul-tini-stoessel.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/J3M5MG2WT5C7BA5AGCLTKUY46Q.png?auth=9cffea6ee3aa0c11d01be0c8083cd83eb3423c69f0782c550d3d44b364e591eb&smart=true&width=350&height=467&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TW3MXDJ5HJFYLG2F3D4RBYIPW4.png?auth=a82041b24677c382ebc9ae6672cede35916dc5fe2c80b63c533b54e3a0eb1496&smart=true&width=350&height=467&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-tini-de-paul-primera-navidad-casados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: OleksandrPidvalnyi / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo la pasaron",
-   "carrusel": [
-    {
-     "etiqueta": "La noche",
-     "titular": "Selfies y un amigo con peluca",
-     "texto": "Subieron a **Instagram** una selfie con gorros navideños. En otra imagen, De Paul posa con un amigo de **peluca y anteojos de sol**. Estuvieron **Francesca y Bautista**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "La luna de miel tendrá que esperar",
-     "texto": "El viaje quedó **postergado** por los compromisos del mediocampista con el **Inter Miami**. Eligieron pasar **Nochebuena y Navidad** en la Argentina."
     }
    ]
   },
@@ -2143,55 +2241,6 @@
      "etiqueta": "La causa",
      "titular": "Cumple arresto domiciliario",
      "texto": "En noviembre lo condenaron a **12 años de prisión** por el homicidio de **Cristian Díaz**, ocurrido en 2018 en Villa Lugano."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-indagatorias-abo-26-chicos",
-   "cat": "noticias",
-   "volanta": "DERECHOS HUMANOS",
-   "titulo": "Dictadura: indagarán a 13 represores por 26 chicos cautivos",
-   "resumen": "El juez federal Daniel Rafecas los citó por los menores que estuvieron en los centros clandestinos Atlético, Banco y Olimpo.",
-   "fuente": "Página 12",
-   "url": "https://www.pagina12.com.ar/2026/12/25/indagaran-a-trece-represores-por-los-ninos-cautivos-en-los-campos-de-concentracion/",
-   "fecha": "2026-12-25T14:09:00-03:00",
-   "tanda": "2026-12-25-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué sabés de los sitios de memoria de tu ciudad?",
-    "datoLocal": "El caso es de Buenos Aires. Las declaraciones empiezan el 16 de febrero.",
-    "ideaNota": "Visitar el Museo de la Memoria de Rosario y conversar sobre las infancias en la dictadura"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/GE3WKM3CGIYTAOJRGRRDMZRUGQ.jpg?quality=75&auth=975f1878b60964a390199b80103781ff8baf050eb4d8feb30dd469b57f12ceca&width=3000",
-     "fuente": "Página 12",
-     "credito": "Página 12",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-indagatorias-abo-26-chicos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué investiga la Justicia",
-   "carrusel": [
-    {
-     "etiqueta": "Los citados",
-     "titular": "Ya tenían condenas",
-     "texto": "Los trece ya fueron **condenados** por su actuación en esos centros. Son de la Policía Federal, el Servicio Penitenciario, Gendarmería y el **Batallón 601**."
-    },
-    {
-     "etiqueta": "El expediente",
-     "titular": "Un pedido que viene de 2024",
-     "texto": "Los fiscales **Rívolo** y **Ramos** reclamaron investigar estos casos en **julio de 2024**. Entre las víctimas hay cuatro hermanos de una misma familia."
     }
    ]
   },
@@ -2379,71 +2428,6 @@
      "etiqueta": "La causa",
      "titular": "Lo detuvieron junto a las vías",
      "texto": "El sospechoso, de **20 años**, cayó cerca de las **20.30**. La carátula provisoria es **lesiones graves y daño por incendio**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-santo-tome-intento-femicidio-quemaduras",
-   "cat": "noticias",
-   "volanta": "SANTO TOMÉ",
-   "titulo": "Investigan un intento de femicidio en Navidad: dos internados",
-   "resumen": "Una mujer sufrió quemaduras en el rostro y el pecho. El hombre señalado como agresor está crítico y quedó aprehendido.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/investigan-un-intento-femicidio-santo-tome-el-sospechoso-tiene-el-70-del-cuerpo-quemado-y-esta-grave-n681343",
-   "fecha": "2026-12-25T13:27:00-03:00",
-   "tanda": "2026-12-25-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sabés a quién llamar ante la violencia de género? La línea 144 es gratis",
-    "datoLocal": "Pasó en barrio Las Vegas, en Santo Tomé. Ante violencia de género se puede llamar gratis al 144.",
-    "ideaNota": "Mostrar cómo funciona la atención por violencia de género en Rosario durante las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/07d971cfe3886c2eb748bde7e6d6ac10/adjuntos/268/imagenes/003/943/0003943713/1200x675/smart/hospital-cullen-107-1.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/10/02/PqZKFZ_8B_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2025/05/19/FtzuWYmpI_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-santo-tome-intento-femicidio-quemaduras-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlexDE / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué investiga la fiscalía",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Los dos están en el hospital Cullen",
-     "texto": "Ella tiene quemado el **15%** del cuerpo. Él, cerca del **70%**, y está en terapia intensiva. Fue de madrugada, en **barrio Las Vegas**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Falta saber cómo empezó el fuego",
-     "texto": "El fiscal **Andrés Marchi** ordenó la aprehensión y peritajes en el lugar. La madre de la mujer volverá a declarar. Línea **144**, gratis."
     }
    ]
   },
