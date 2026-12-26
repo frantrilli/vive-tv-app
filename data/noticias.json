@@ -1,7 +1,357 @@
 {
- "actualizado": "2026-12-25T21:21:09-03:00",
- "tanda": "2026-12-25-2121",
+ "actualizado": "2026-12-25T22:19:06-03:00",
+ "tanda": "2026-12-25-2219",
  "items": [
+  {
+   "id": "2026-12-25-maciel-adolescente-grave",
+   "cat": "noticias",
+   "volanta": "MACIEL",
+   "titulo": "Un chico de 17 años está en coma tras un ataque en Navidad",
+   "resumen": "Lo golpearon de madrugada en el predio del ferrocarril de Maciel. Está en terapia intensiva en el hospital Eva Perón de Baigorria y no hay detenidos.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/navidad-violenta-en-maciel-atacaron-a-un-adolescente-y-pelea-por-su-vida-en-terapia-intensiva/",
+   "fecha": "2026-12-25T22:04:00-03:00",
+   "tanda": "2026-12-25-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué harías para que las fiestas en la calle sean más seguras?",
+    "datoLocal": "Maciel está a unos 70 kilómetros al norte de Rosario. El chico está internado en el Eva Perón, en Granadero Baigorria.",
+    "ideaNota": "Hablar con vecinos y autoridades de Maciel sobre los controles en los festejos del predio ferroviario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/hospital-eva-peron.jpg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elmonterizo.com/storage/articles/267680.webp",
+     "fuente": "El Monterizo",
+     "credito": "El Monterizo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-maciel-adolescente-grave-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlexDE / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe del ataque",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo está",
+     "titular": "Operado y con respirador",
+     "texto": "Tiene un **traumatismo de cráneo grave**. Primero lo atendieron en San Lorenzo y después lo derivaron a **Baigorria**. El pronóstico es reservado."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "Todavía no hay detenidos",
+     "texto": "Lo habrían golpeado con **una botella u otro objeto contundente**, pero no está confirmado. Tampoco se identificó a **los autores**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-traslasierra-tormenta",
+   "cat": "alerta",
+   "volanta": "CÓRDOBA",
+   "titulo": "Temporal en Traslasierra: árboles y postes caídos en Mina Clavero",
+   "resumen": "Hubo ráfagas fuertes y granizo desde las 19:30 del viernes. Una mujer de 30 años se golpeó la cabeza con una ventana y la llevaron al hospital, fuera de riesgo.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/fuerte-tormenta-en-traslasierra-cayeron-arboles-postes-y-una-mujer-resulto-herida_625032",
+   "fecha": "2026-12-25T21:19:00-03:00",
+   "tanda": "2026-12-25-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estás de vacaciones en las sierras? Contanos cómo está todo",
+    "datoLocal": "Si viajás a Traslasierra este fin de semana: hubo daños en Mina Clavero, Cura Brochero, Panaholma y San Lorenzo.",
+    "ideaNota": "Contactar a rosarinos que estén de vacaciones en Mina Clavero y pedirles videos de cómo amaneció"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/7130e449-e21a-44f4-a144-604fa89d3ed2.jpg?width=1200&height=674",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/652181f5-8df7-4b04-9dbd-27005149bbb9.jpg?width=1200&height=674",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-traslasierra-tormenta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Jan-Mallander / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedaron las calles",
+   "carrusel": [
+    {
+     "etiqueta": "Los daños",
+     "titular": "Mina Clavero y Brochero, lo peor",
+     "texto": "En Mina Clavero cayeron **postes en bulevar Democracia** y árboles en varias calles. En **Cura Brochero** también hubo postes dañados."
+    },
+    {
+     "etiqueta": "El río",
+     "titular": "Esperan una crecida leve",
+     "texto": "Para el río Mina Clavero se preveía **un aumento leve**, por debajo del **nivel 1**. Gran parte de Córdoba estaba en alerta naranja."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-google-anuncios-apuestas",
+   "cat": "noticias",
+   "volanta": "APUESTAS",
+   "titulo": "Google ya no acepta publicidad de apuestas online en Argentina",
+   "resumen": "La empresa dio de baja los permisos que tenían las casas de apuestas y no recibirá pedidos nuevos. Llega días después de la ley contra la ludopatía.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/tecno/2026/12/25/tras-la-sancion-de-la-nueva-ley-contra-la-ludopatia-en-argentina-google-prohibio-los-anuncios-de-apuestas-online/",
+   "fecha": "2026-12-25T20:14:00-03:00",
+   "tanda": "2026-12-25-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece que sirve para frenar las apuestas entre los pibes?",
+    "datoLocal": "Santa Fe era una de las seis jurisdicciones con operadores que podían anunciar en Google.",
+    "ideaNota": "Preguntar en escuelas y clubes de Rosario cuánto ven publicidad de apuestas los adolescentes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/S4PSTAGGWZGJHLAW5NOBJW5LHM.JPG?auth=91f2c81f2a8cf135771f122f19dd6cb7d8f069add398942279dca237c74cc782&smart=true&width=350&height=263&quality=85",
+     "fuente": "Infobae",
+     "credito": "Aleksandra Michalska / Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn.tiempodesanjuan.com/tiemposj/062026/1780433631231.png?cw=1200&ch=630",
+     "fuente": "Tiempo de San Juan",
+     "credito": "Tiempo de San Juan",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-google-anuncios-apuestas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: besteonlinecasinos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué cambia desde ahora",
+   "carrusel": [
+    {
+     "etiqueta": "La medida",
+     "titular": "También alcanza a los afiliados",
+     "texto": "Quedan afuera los **casinos online**, las apuestas deportivas, los afiliados y los **comparadores**. Google habló de cambios regulatorios, sin nombrar la ley."
+    },
+    {
+     "etiqueta": "La ley",
+     "titular": "Qué dice la 27.834",
+     "texto": "Se publicó el **21 de diciembre** y prohíbe la publicidad y el patrocinio del juego online. El Gobierno tiene **120 días** para reglamentarla."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-paso-2027-santa-fe",
+   "cat": "noticias",
+   "volanta": "ELECCIONES 2027",
+   "titulo": "Cuatro provincias no tendrán PASO en 2027; Santa Fe las mantiene",
+   "resumen": "Mendoza y Santa Cruz se sumaron a Entre Ríos y Chaco. Los santafesinos votarán en las primarias del 18 de abril y en las generales del 13 de junio.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/politica/paso-mendoza-santacruz-elecciones-entrerios-chaco-alfredocornejo-claudiovidal-maximilianopullaro-santafe-primarias-rogeliofrigerio-codigoelectoral-leandrozdero-2027_0_hnvrZzOwUg.html",
+   "fecha": "2026-12-25T19:53:00-03:00",
+   "tanda": "2026-12-25-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿PASO sí o PASO no? Contanos por qué",
+    "datoLocal": "Rosario va a las urnas el 18 de abril y el 13 de junio para elegir gobernador, legisladores y autoridades locales.",
+    "ideaNota": "Salir a la peatonal a preguntar si la gente sabe cuándo se vota y qué piensa de las PASO"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/10/06/5oqCmE3th_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Flavio Raina / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/a3c9c5e32e79-pullaro1.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/25/wU5cHgWQW_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gentileza Los Andes / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-paso-2027-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: planet_fox / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá las fechas para votar acá",
+   "carrusel": [
+    {
+     "etiqueta": "Santa Fe",
+     "titular": "Dos domingos para anotar",
+     "texto": "Las primarias son el **18 de abril** y las generales, el **13 de junio de 2027**. Se eligen gobernador, vice, legisladores y autoridades locales."
+    },
+    {
+     "etiqueta": "Las otras",
+     "titular": "Quiénes las sacaron",
+     "texto": "**Entre Ríos, Chaco, Mendoza y Santa Cruz** no tendrán primarias. En **Catamarca** hay un proyecto para eliminarlas, todavía sin aprobar."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-amba-alerta-naranja",
+   "cat": "alerta",
+   "volanta": "BUENOS AIRES",
+   "titulo": "Buenos Aires pasó a alerta naranja después de una tarde de diluvio",
+   "resumen": "El Servicio Meteorológico subió el nivel del aviso para el AMBA por la noche del viernes. El sábado mejora, con máxima de hasta 30 grados.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/a-que-hora-se-van-las-lluvias-y-tormentas-del-area-metropolitana-buenos-aires-sigue-el-alerta-naranja-n258089",
+   "fecha": "2026-12-25T19:14:00-03:00",
+   "tanda": "2026-12-25-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajás a Buenos Aires este finde? ¿Cómo estaba la ruta?",
+    "datoLocal": "El sur de Santa Fe también entró en la zona naranja. Si viajás a Buenos Aires, el sábado y el domingo se esperan sin tormentas.",
+    "ideaNota": "Consultar en la Terminal Mariano Moreno si hubo demoras en los micros desde y hacia Buenos Aires"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/ecc0ea70180ea61648ee529ede138a4e/adjuntos/326/imagenes/000/418/0000418787/1200x675/smart/lluvias-amba.avif",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/lluvia-en-la-ciudad-de-buenos-YNF2H5GTP5BBFL7T2UEASQ436Y.JPG?auth=999ec44ad78880ccfe7fa32ee7c3477c3ee6631ef82a1d6b7b9547f45b33eb1f&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Pilar Camacho / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-amba-alerta-naranja-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: xusenru / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuándo mejora el tiempo",
+   "carrusel": [
+    {
+     "etiqueta": "Esta noche",
+     "titular": "Lluvia en poco tiempo y granizo",
+     "texto": "Pueden caer entre **40 y 70 milímetros**, con ráfagas de hasta **90 km/h**. En las zonas naranjas el Servicio Meteorológico prevé valores más altos."
+    },
+    {
+     "etiqueta": "El finde",
+     "titular": "Sale el sol en Buenos Aires",
+     "texto": "El sábado va de **18 a 30 grados**, con baja chance de lluvia. El domingo sigue **estable y seco**, con hasta 29 grados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-afa-computadora-faroni",
+   "cat": "noticias",
+   "volanta": "AFA",
+   "titulo": "Revisan una computadora de Faroni, a un año del allanamiento",
+   "resumen": "La Justicia busca datos sobre el dinero que manejó TourProdEnter, la firma que recaudaba fondos de la AFA. La fiscal pidió copia de todo.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/politica/peritan-una-computadora-de-javier-faroni-secuestrada-hace-un-ano-que-puede-ser-clave-para-las-causas-nid25122026/",
+   "fecha": "2026-12-25T19:17:00-03:00",
+   "tanda": "2026-12-25-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que esta causa va a llegar a fondo?",
+    "datoLocal": "La investigación sigue la plata de la AFA, la casa madre a la que están afiliados Central y Newell’s.",
+    "ideaNota": "Consultar a dirigentes y socios de los clubes rosarinos qué esperan de la investigación sobre la AFA"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/pablo-toviggino-y-claudio-chiqui-ODRWEUGYMFDDFLHFQLRRG37ALE.jpg?auth=e25e40b093ccb8c138d222acfb2645b33740ee2068d7663ff889500d9cbb947b&width=420&height=315&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "@natyponcefotos / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/la-casa-de-javier-faroni-que-fue-allanada-en-ZIP3WLCII5C4LMYXYAAYYDOGCI.jpg?auth=9910e3bed790ff01d16453993a7f6f4737b546978bbb4678c4f0e11718d7a7a3&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-afa-computadora-faroni-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pasja1000 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué busca la Justicia",
+   "carrusel": [
+    {
+     "etiqueta": "El peritaje",
+     "titular": "Un problema técnico la demoró",
+     "texto": "La secuestraron el **30 de diciembre de 2025** en Nordelta, entre **16 dispositivos**. En su momento no se pudo extraer la información."
+    },
+    {
+     "etiqueta": "La plata",
+     "titular": "Las cifras que publicó La Nación",
+     "texto": "La firma habría recaudado al menos **US$300 millones** de la AFA. El diario detectó **US$57 millones** en diez sociedades sospechosas."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-rosario-alerta-naranja-noche",
    "cat": "alerta",
@@ -1172,62 +1522,6 @@
    ]
   },
   {
-   "id": "2026-12-25-papa-noel-runner-tucuman",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "El Papá Noel runner de Tucumán volvió a correr, y ya van siete",
-   "resumen": "José Ruiz Hidalgo salió otra vez a trotar disfrazado en plena madrugada de Navidad. Empezó en la pandemia y sus videos ya son un clásico.",
-   "fuente": "La Gaceta",
-   "url": "https://www.lagaceta.com.ar/nota/1168454/sociedad/por-septimo-ano-consecutivo-papa-noel-runner-tucumano-no-falto-cita-navidena-volvio-salir-trotar.html",
-   "fecha": "2026-12-25T12:22:00-03:00",
-   "tanda": "2026-12-25-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te animás a salir a correr después del brindis?",
-    "datoLocal": "En Rosario la costanera y el Parque Independencia son los clásicos para salir a trotar: ¿habrá un Papá Noel runner local?",
-    "ideaNota": "Buscar en la costanera a quienes salieron a correr en Navidad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2024/12/26/91554_4.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán (video de 2024)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-papa-noel-runner-tucuman-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: USA-Reiseblogger / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/reel/DhW9ZD0hAER/",
-    "plataforma": "Instagram",
-    "autor": "@bentanu",
-    "credito": "Video: Benjamín Tannuré Godward (@bentanu) en Instagram",
-    "nota": "Insertado en la nota de La Gaceta, que lo acredita como autor del video. No pudimos abrirlo para revisarlo"
-   },
-   "carruselBajada": "Conocé al corredor del gorro rojo",
-   "carrusel": [
-    {
-     "etiqueta": "Quién es",
-     "titular": "Químico, runner y salsero",
-     "texto": "**José Ruiz Hidalgo** arrancó en **2020**, cuando las restricciones por la pandemia cambiaron los festejos. Desde entonces no faltó ninguna Navidad."
-    },
-    {
-     "etiqueta": "El ritual",
-     "titular": "Cinco kilómetros y muchas fotos",
-     "texto": "En 2024 contó que sale cerca de las **23:45** y hace unos **5 kilómetros**: saluda, posa con vecinos y frena a mirar los fuegos artificiales."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-sancor-camara-rafaela-juez-venta",
    "cat": "noticias",
    "volanta": "SANCOR",
@@ -1557,250 +1851,6 @@
      "etiqueta": "El fallo",
      "titular": "Por qué lo condenaron",
      "texto": "El tribunal de San Isidro le dio **4 años** por **homicidio culposo**. Entendió que faltó a su deber de cuidado con una pauta sobre los enfermeros, y que no la corrigió."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-river-cena-navidad-socios-monumental",
-   "cat": "viral",
-   "volanta": "GESTO",
-   "titulo": "River puso la mesa en el Monumental para socios en un mal momento",
-   "resumen": "Hubo recorrida por el museo, cena y brindis de Nochebuena. El Beto Alonso apareció de sorpresa.",
-   "fuente": "MDZ",
-   "url": "https://www.mdzol.com/deportes/2026/12/25/river-abrio-las-puertas-del-monumental-en-navidad-y-sorprendio-a-un-grupo-de-socios-2004682.html",
-   "fecha": "2026-12-25T16:57:00-03:00",
-   "tanda": "2026-12-25-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gustaría que Newell’s y Central hicieran algo así?",
-    "datoLocal": "La iniciativa fue para socios de River que atraviesan una situación difícil, en Buenos Aires.",
-    "ideaNota": "Preguntar en Newell’s y Central qué acciones hacen para socios que pasan solos las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/6Sv9lFz5Z60xL9RbWg39lKExJ9IgiyGTwm6dgHF6u3k/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4MjI4NjMwMDgxLXR2YWU3Ni5qcGc",
-     "fuente": "MDZ",
-     "credito": "Captura de video / MDZ",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/a5ce1a59-9f71-4401-84cb-51f5f226e2c6.jpg?width=1200&height=675",
-     "fuente": "Cadena 3",
-     "credito": "NA / Redes sociales",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/92e82a22ef4d4f8376cfd86ae75ec768/adjuntos/326/imagenes/000/249/0000249418/1200x675/smart/hinchas-river.png",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-river-cena-navidad-socios-monumental-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jplenio / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue la noche en la cancha",
-   "carrusel": [
-    {
-     "etiqueta": "La noche",
-     "titular": "Del museo a la mesa navideña",
-     "texto": "Los invitados entraron por el **museo del club** y vieron, entre otras piezas, **dos Copas Libertadores**. Los recibieron los vices **Ballotta y Taratuty**."
-    },
-    {
-     "etiqueta": "La sorpresa",
-     "titular": "Un ídolo entre los invitados",
-     "texto": "**Norberto “Beto” Alonso** llegó sin aviso y se llevó los aplausos. El club compartió el encuentro en sus **redes**, con la idea de River como familia."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-punta-del-este-balacera-rambla",
-   "cat": "noticias",
-   "volanta": "URUGUAY",
-   "titulo": "Balacera a la salida de los boliches en Punta del Este: un muerto",
-   "resumen": "La víctima tenía 24 años. Otros dos jóvenes, de 18 y 20, fueron heridos en la rambla, cerca del puerto. Hay dos detenidos.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/el-mundo/horror-en-punta-del-este-una-balacera-en-la-rambla-dejo-un-muerto-y-dos-heridos-en-pleno-inicio-de-nid25122026/",
-   "fecha": "2026-12-25T11:28:00-03:00",
-   "tanda": "2026-12-25-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Pensás viajar a Uruguay este verano?",
-    "datoLocal": "Fue en la rambla Artigas y la calle 17, zona de salida nocturna, en pleno arranque de la temporada.",
-    "ideaNota": "Hablar con rosarinos que veranean en Punta del Este sobre cómo se vive la seguridad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/144abde23a78d84c01d010a09aecd655/adjuntos/268/imagenes/003/982/0003982477/1200x0/smart/punta-del-este-1.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/d55dc3897622540b3f150cd0e0436c79/adjuntos/268/imagenes/003/982/0003982476/1200x675/smart/punta-del-este.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/el-puerto-de-punta-del-5F6UXBSDK5B5HBACYSL4ZMRXF4.JPG?auth=5832f382c1f89dca2ef3d83e9b6e851651cffa4a2db2964988e6cd14c39de205&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Domitila Dellacha",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-punta-del-este-balacera-rambla-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 3345557 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe del ataque",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "Tiros en la madrugada de Navidad",
-     "texto": "El aviso al 911 entró a las **5.18**. El joven de **24 años** tenía dos balazos en la espalda y murió mientras lo operaban."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Dos detenidos y un motivo sin aclarar",
-     "texto": "La policía frenó un auto a las **6.05** y detuvo a dos jóvenes de **19 y 21 años**. Se revisan cámaras y **no se sabe** por qué dispararon."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-villa-gesell-agresion-copa-amiga",
-   "cat": "noticias",
-   "volanta": "VILLA GESELL",
-   "titulo": "Salieron a festejar Navidad y una terminó detenida por herir a la otra",
-   "resumen": "Una mujer de 32 años está acusada de atacar con una copa a su amiga, de 30, en un bar. La causa es por lesiones graves.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/detuvieron-una-mujer-que-le-corto-la-cara-una-copa-una-amiga-discutir-un-hombre-n258073",
-   "fecha": "2026-12-25T17:41:00-03:00",
-   "tanda": "2026-12-25-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hace falta más control en los bares durante las Fiestas?",
-    "datoLocal": "Pasó en un resto-bar de Paseo 105 y avenida 2, en pleno centro de Villa Gesell.",
-    "ideaNota": "Consultar a bares de Pichincha cómo previenen y manejan las peleas entre clientes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/815da22828bf7c92fc27018e5ddb0e0e/adjuntos/326/imagenes/000/416/0000416859/790x0/smart/policia-mar-del-plata-2.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-villa-gesell-agresion-copa-amiga-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: servcemil / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo sigue la causa",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "Una discusión a las 4.30",
-     "texto": "Las dos amigas discutieron **por un hombre**. La víctima recibió cortes en la cara, necesitó **varios puntos** y fue atendida enseguida."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Pasó a ser por lesiones graves",
-     "texto": "La Policía llegó tras un aviso del **centro de monitoreo**. Un médico policial evaluó las heridas y se **agravó la acusación**. Declararon testigos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-maru-botana-colapinto-comentario",
-   "cat": "viral",
-   "volanta": "FARÁNDULA",
-   "titulo": "Dos palabras de Maru Botana a Colapinto reavivaron los rumores",
-   "resumen": "La cocinera escribió “Faltó cocinar” en un posteo del piloto. Desde septiembre las redes lo vinculan con Sofía Solá, su hija; no hay un romance confirmado.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/el-comentario-de-maru-botana-a-colapinto-que-alimenta-los-rumores-de-romance-con-su-hija/",
-   "fecha": "2026-12-25T16:38:00-03:00",
-   "tanda": "2026-12-25-1718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gusta la pareja o son puras ganas de las redes?",
-    "datoLocal": "En el mismo posteo, Colapinto contó su charla con el rosarino Lionel Messi en la despedida de Tevez.",
-    "ideaNota": "Salir a la peatonal a preguntar qué plato le cocinarían a Colapinto"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/c72a82b57c13c6b4184354313ff8cf29357aa834.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-16.38.17.jpeg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798144151266/sites/rosario3/img/2026/12/24/maru_hija_colapinto.jpg_726409972.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-maru-botana-colapinto-comentario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Photoshoot4You / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué respondió Sofía",
-   "carrusel": [
-    {
-     "etiqueta": "El comentario",
-     "titular": "Un guiño con más de 100 me gusta",
-     "texto": "Colapinto repasó sus días en el país: **bici**, fútbol en la **Bombonera** y mates con su **abuela Rosa**. Maru Botana comentó ahí, con un emoji enamorado."
-    },
-    {
-     "etiqueta": "Los rumores",
-     "titular": "Todo empezó con unos me gusta",
-     "texto": "En **septiembre** notaron que el piloto reaccionaba a las fotos de **Sofía Solá**. Ella se lo tomó con humor y dijo que no entendía nada. **Nadie confirmó** una relación."
     }
    ]
   },
@@ -2515,71 +2565,6 @@
      "etiqueta": "Lo que viene",
      "titular": "Seguiría subiendo hasta enero",
      "texto": "El **Instituto Nacional del Agua** proyecta **5,15 metros** para el **5 de enero**. Son 14 centímetros más que hoy y quedaría a 15 del nivel de evacuación."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-rio-santa-fe-5-59-evacuacion",
-   "cat": "alerta",
-   "volanta": "SANTA FE",
-   "titulo": "El río llegó a 5,59 en Santa Fe: a 11 centímetros de evacuación",
-   "resumen": "Subió dos centímetros en la madrugada de Navidad. Hay 329 personas alojadas en los centros de asistencia de la capital provincial.",
-   "fuente": "AgenciaFe",
-   "url": "https://agenciafe.com/nota/405412-La-altura-del-rio-llego-a-559-metros-en-Santa-Fe-quedo-a-11-centimetros-del-nivel-de-evacuacion",
-   "fecha": "2026-12-25T06:00:00-03:00",
-   "tanda": "2026-12-25-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia o amigos en la zona afectada?",
-    "datoLocal": "En Rosario el río está en 5,01 metros, a 29 centímetros de su propio nivel de evacuación.",
-    "ideaNota": "Viajar a Alto Verde y contar cómo pasan las Fiestas las familias que dejaron su casa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://agenciafe.com/data/img_cont/img_imagenes/la-altura-del-rio-llego-a-5-59-metros-en-santa-fe-quedo-a-11-centimetros-del-nivel-de-evac-276094.webp",
-     "fuente": "AgenciaFe",
-     "credito": "AgenciaFe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/57685e25bc45f4a33ffecc2794712ea1/adjuntos/268/imagenes/003/977/0003977161/1200x0/smart/hidrometro-crecida-rio-parana-puerto-santa-fe-13-11-2026-554-metros.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/03/u206eGRIW_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "MCSF / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-rio-santa-fe-5-59-evacuacion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: HomeroPaz / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo están los evacuados",
-   "carrusel": [
-    {
-     "etiqueta": "La medición",
-     "titular": "Dos centímetros en seis horas",
-     "texto": "A medianoche marcaba **5,57 metros** y a las 6 ya estaba en **5,59**. En el puerto santafesino el alerta es a los 5,30 y la evacuación a los **5,70**."
-    },
-    {
-     "etiqueta": "Las familias",
-     "titular": "132 chicos lejos de su casa",
-     "texto": "En Alto Verde hay **284 personas** y en Colastiné Sur, **45**. De ese total, **132 son menores**. Un tercer centro, en Colastiné Norte, ya tiene 31 módulos terminados."
     }
    ]
   }
