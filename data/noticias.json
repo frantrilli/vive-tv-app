@@ -1,7 +1,324 @@
 {
- "actualizado": "2026-12-26T07:18:45-03:00",
- "tanda": "2026-12-26-0718",
+ "actualizado": "2026-12-26T08:18:33-03:00",
+ "tanda": "2026-12-26-0818",
  "items": [
+  {
+   "id": "2026-12-25-perez-fuga-amoniaco-ruta-14",
+   "cat": "alerta",
+   "volanta": "PÉREZ",
+   "titulo": "Una fuga de amoníaco en Pérez obligó a cortar la ruta 14",
+   "resumen": "Los Bomberos Voluntarios trabajaron el viernes a la noche en el cruce con Roque Pérez y pidieron a los vecinos que no salieran. Hasta la última actualización que vimos, no se sabía de dónde venía el gas ni si ya estaba controlado.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/cortaron-la-ruta-14-por-una-fuga-de-amoniaco-en-perez-piden-a-los-vecinos-que-permanezcan-en-sus-casas-20261225-0031.html",
+   "fecha": "2026-12-25T21:49:00-03:00",
+   "tanda": "2026-12-26-0818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís en Pérez? Contanos si sentiste el olor y cómo está la zona ahora",
+    "datoLocal": "El corte fue total en la ruta 14 a la altura de Roque Pérez, al oeste de Rosario. Antes de publicar, confirmá con Bomberos de Pérez si la ruta ya se habilitó.",
+    "ideaNota": "Ir al cruce de la ruta 14 y Roque Pérez y hablar con los bomberos y los vecinos sobre el origen de la fuga"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798246766536/sites/rosario3/img/2026/12/25/ruta_14_y_roque_perez.jpg_2045344936.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3 (el cruce de la ruta 14 y Roque Pérez)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1741903663969/sites/rosario3/img/2025/03/13/camiion_amoniaco.jpg_1756841869.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3 (archivo: otra fuga, en zona oeste de Rosario, marzo de 2025)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-25-perez-fuga-amoniaco-ruta-14-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: automatic6517 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué hacer ante una fuga así",
+   "carrusel": [
+    {
+     "etiqueta": "Si estás en casa",
+     "titular": "Cerrá todo y apagá la ventilación",
+     "texto": "**Puertas y ventanas cerradas**. Apagá ventiladores, aires y todo equipo que tome aire de afuera. **No salgas** hasta que lo indiquen las autoridades."
+    },
+    {
+     "etiqueta": "Si estás en la calle",
+     "titular": "Alejate sin cruzar la nube",
+     "texto": "Caminá en sentido **perpendicular al viento** hasta un lugar seguro. **No te acerques** a sacar fotos ni a filmar: el amoníaco irrita y es corrosivo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-tucuman-alerta-roja-calles-inundadas",
+   "cat": "alerta",
+   "volanta": "TEMPORAL",
+   "titulo": "Otra vez Tucumán: calles inundadas y árboles caídos",
+   "resumen": "La tormenta volvió a pegar en la madrugada del sábado, dos días después del temporal de Nochebuena. Hay alertas en 10 provincias y el norte de Santa Fe está en nivel naranja.",
+   "fuente": "La Gaceta",
+   "url": "https://www.lagaceta.com.ar/nota/1168551/sociedad/tucuman-continua-bajo-alerta-roja-fuertes-lluvias-rafagas-viento-golpean-provincia.html",
+   "fecha": "2026-12-26T07:50:00-03:00",
+   "tanda": "2026-12-26-0818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia en Tucumán o en el norte santafesino? Contanos cómo están",
+    "datoLocal": "La alerta naranja alcanza solo al norte de la provincia de Santa Fe: se esperan entre 40 y 100 milímetros, con ráfagas de más de 90 km/h. Si viajás para ese lado, revisá las rutas antes.",
+    "ideaNota": "Hablar con rosarinos que estén de vacaciones en el norte y pedirles videos propios de la tormenta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elmonterizo.com/storage/articles/267809.webp",
+     "fuente": "El Monterizo",
+     "credito": "El Monterizo",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.eltucumano.com/fotos/cache/notas/2026/12/25/818x460_261225183110_20073.jpg",
+     "fuente": "El Tucumano",
+     "credito": "Municipalidad de San Miguel de Tucumán (imagen ilustrativa)",
+     "licencia": "oficial",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/b4e07f84-6d6d-4214-a30d-81a878e42553.jpg?width=1200&height=798",
+     "fuente": "Cadena 3",
+     "credito": "NA / Archivo",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-tucuman-alerta-roja-calles-inundadas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AllThingsCoastal / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá las zonas y hasta cuándo sigue",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "El agua volvió antes del amanecer",
+     "texto": "Empezó **después de las 5**. Hubo calles anegadas en la **capital y Yerba Buena**, y árboles y postes caídos en el Gran San Miguel. Se espera que afloje hacia la noche."
+    },
+    {
+     "etiqueta": "El mapa",
+     "titular": "Rojo en tres provincias",
+     "texto": "**Tucumán, Salta y Jujuy** tienen sectores en rojo, con hasta **150 milímetros** previstos. El **norte de Santa Fe**, Chaco, Corrientes y Santiago del Estero, en naranja."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-rutas-nacionales-santa-fe-concesiones",
+   "cat": "noticias",
+   "volanta": "RUTAS",
+   "titulo": "Qué rutas de Santa Fe pasaron a privados y cuáles siguen en Nación",
+   "resumen": "La autopista a Córdoba, la 33, la 34, la 19 y parte de la 11 figuran entre las concesionadas. El tramo de la 11 entre Rosario y Nelson sigue a cargo de Vialidad Nacional.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/el-nuevo-mapa-rutas-nacionales-santa-fe-cuales-fueron-concesionadas-y-cuales-siguen-cargo-nacion-n680984",
+   "fecha": "2026-12-26T07:08:00-03:00",
+   "tanda": "2026-12-26-0818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál es la ruta en peor estado que te toca usar?",
+    "datoLocal": "Entre las concesionadas están Circunvalación (A008), las autopistas a Buenos Aires y a Córdoba, la 34 desde Rosario y la 33 hasta Zavalla. El mantenimiento de la A012 se definió por convenio con la Provincia.",
+    "ideaNota": "Recorrer la 33 y la 34 a la salida de Rosario y mostrar cómo está el asfalto hoy"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/d1399216e47243ceb014264e42393af7/adjuntos/268/imagenes/003/982/0003982467/1200x675/smart/rutas-nacionales-santa-fe.jpeg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/72934a42241bdef0cf9601264f155d58/adjuntos/203/imagenes/102/441/0102441555/1200x675/smart/autopista-rosario-cordobajpg.jpg",
+     "fuente": "La Capital",
+     "credito": "Silvina Salinas / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.puntobiz.com.ar/puntobiz/112018/1617332098142.jpg",
+     "fuente": "Punto Biz",
+     "credito": "Punto Biz",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-rutas-nacionales-santa-fe-concesiones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: EugenioAlbrecht / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé quién se ocupa de cada ruta",
+   "carrusel": [
+    {
+     "etiqueta": "Concesionadas",
+     "titular": "Las que pasaron a manos privadas",
+     "texto": "**Autopistas a Buenos Aires y Córdoba**, Circunvalación, la **33** hasta Zavalla, la **34**, la 19, la 11 desde Nelson al norte y los tramos santafesinos de la 7 y la 8."
+    },
+    {
+     "etiqueta": "Siguen en Nación",
+     "titular": "Las que mantiene Vialidad Nacional",
+     "texto": "La **11 entre Rosario y Nelson**, la **168**, la 178, la 95, la 98, la A007, la A009 y la 1V09. En la provincia habrá **ocho peajes nuevos** en cuatro rutas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-trump-cena-escudo-americas-milei",
+   "cat": "noticias",
+   "volanta": "TRUMP Y MILEI",
+   "titulo": "Trump invitó a 14 presidentes y solo tres le confirmaron",
+   "resumen": "La cena del Escudo de las Américas es el martes en Mar-a-Lago. Milei todavía no respondió: el viaje no está en su agenda y podría ir el canciller Pablo Quirno.",
+   "fuente": "Ámbito",
+   "url": "https://www.ambito.com/mundo/desplante-presidentes-la-convocatoria-donald-trump-reunion-del-escudo-las-americas-mar-a-lago-n6359772",
+   "fecha": "2026-12-25T21:37:00-03:00",
+   "tanda": "2026-12-26-0818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Milei tiene que viajar a la cena con Trump o quedarse en el país?",
+    "datoLocal": "La cita es el martes 29 de diciembre a las 18, en Florida. La alianza se armó para coordinar acciones contra el narcotráfico y el crimen organizado.",
+    "ideaNota": "Preguntar en la peatonal Córdoba si el Presidente debería viajar antes de fin de año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/4f1c801cdc10f0f6e710d6a29e6371f4/adjuntos/239/imagenes/043/573/0043573420/1200x675/smart/trump-escudo-las-americas.jpeg",
+     "fuente": "Ámbito",
+     "credito": "Ámbito",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/deec8fc5f64204d369134664d97a9c29/adjuntos/239/imagenes/043/217/0043217497/730x0/smart/trump-lideres-latinoamericanos-milei.jpg",
+     "fuente": "Ámbito",
+     "credito": "Ámbito",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.baenegocios.com/files/image/363/363947/6b2ea8e46ad78_992_558!.jpg",
+     "fuente": "BAE Negocios",
+     "credito": "BAE Negocios",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-25-trump-cena-escudo-americas-milei-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 12019 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes van y quiénes no",
+   "carrusel": [
+    {
+     "etiqueta": "Los que van",
+     "titular": "Panamá, Dominicana y Honduras",
+     "texto": "Dijeron que sí **José Raúl Mulino**, **Luis Abinader** y **Nasry Asfura**. Colombia, Ecuador, Perú, Paraguay y Costa Rica avisaron que sus presidentes **no viajan**."
+    },
+    {
+     "etiqueta": "Los que faltan",
+     "titular": "Milei, entre los que no contestaron",
+     "texto": "Tampoco definieron **Chile, Bolivia, El Salvador**, Guyana y Trinidad y Tobago. **Milei** ya estuvo este mes en Estados Unidos, por la cumbre del G20."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-villa-de-soto-policia-rescate-nina",
+   "cat": "viral",
+   "volanta": "CÓRDOBA",
+   "titulo": "Una nena de 8 años no podía salir del río y un policía se tiró",
+   "resumen": "Fue el viernes a la tarde en el río San Guillermo, cerca del camping La Toma, en Villa de Soto. Un servicio médico la revisó y está bien.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/un-policia-se-arrojo-al-rio-para-rescatar-a-una-nina-de-8-anos-en-villa-de-soto_625062",
+   "fecha": "2026-12-26T08:07:00-03:00",
+   "tanda": "2026-12-26-0818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué cuidados tenés con los chicos cuando van al río?",
+    "datoLocal": "Si vas a las sierras este verano: en el río, los chicos tienen que estar siempre con un adulto cerca, aunque el agua parezca tranquila.",
+    "ideaNota": "Hablar con guardavidas de La Florida sobre cómo prevenir accidentes con chicos en el agua"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/61ff31a9-7f71-4131-8ead-65580061ae0c.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Policía de Córdoba",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.cadena3.com/admin/playerswf/fotos/ARCHI_895084.jpg",
+     "fuente": "Cadena 3",
+     "credito": "Agencia Córdoba Turismo (balneario La Toma)",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.cadena3.com/admin/playerswf/fotos/ARCHI_895082.jpg",
+     "fuente": "Cadena 3",
+     "credito": "villadesoto.gob.ar (balneario La Toma)",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-villa-de-soto-policia-rescate-nina-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: EstherCastro / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fue el rescate",
+   "carrusel": [
+    {
+     "etiqueta": "El rescate",
+     "titular": "No lograba mantenerse a flote",
+     "texto": "La nena, de **8 años**, corría riesgo de ahogarse. Un **policía** entró al agua, llegó hasta ella y la llevó a un lugar seguro."
+    },
+    {
+     "etiqueta": "Cómo está",
+     "titular": "La revisaron y está bien",
+     "texto": "Un **servicio de emergencias** la atendió después del susto y comprobó que estaba **en buen estado de salud**."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-central-balance-refuerzos",
    "cat": "deporte",
@@ -913,71 +1230,6 @@
    ]
   },
   {
-   "id": "2026-12-25-alerta-roja-norte",
-   "cat": "alerta",
-   "volanta": "ALERTA ROJA",
-   "titulo": "Alerta roja en el norte: tormentas en Salta, Jujuy y Tucumán",
-   "resumen": "El Servicio Meteorológico subió al nivel máximo el aviso por tormentas para la madrugada y la mañana del sábado. Pueden caer entre 100 y 150 milímetros, con ráfagas y granizo.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/alerta-roja-llego-el-nino-salta-y-parte-del-norte-y-anticiparon-tormentas-severas-rafagas-y-posible-granizo-n258105",
-   "fecha": "2026-12-25T22:51:00-03:00",
-   "tanda": "2026-12-25-2318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia o amigos en el norte? Contanos cómo están pasando la noche",
-    "datoLocal": "Si viajás al norte este sábado, chequeá las rutas antes de salir. En la ciudad de Salta, el teléfono municipal de emergencias es el 105.",
-    "ideaNota": "Hablar con rosarinos que estén de vacaciones en Salta, Jujuy o Tucumán y pedirles videos de la tormenta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.todojujuy.com/p/84fee3580f4527cdb8cf8e682ab1b821/adjuntos/227/imagenes/003/495/0003495872/790x0/smart/temporal-salta.jpg",
-     "fuente": "Todo Jujuy",
-     "credito": "Todo Jujuy (temporal de Nochebuena en Salta)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.todojujuy.com/p/2a6460360a7a507a78da5762ee374dd5/adjuntos/227/imagenes/003/495/0003495873/790x0/smart/granizo-cafayate.jpg",
-     "fuente": "Todo Jujuy",
-     "credito": "Todo Jujuy (granizo en Cafayate, Nochebuena)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/208265d28eb238d962a73d0b12db2196/adjuntos/326/imagenes/000/418/0000418820/1200x675/smart/alerta-roja-salta-capital-1.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-alerta-roja-norte-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ELG21 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las zonas y los horarios críticos",
-   "carrusel": [
-    {
-     "etiqueta": "Las zonas",
-     "titular": "Tres provincias en el nivel máximo",
-     "texto": "El aviso abarca **Tucumán**, el **centro de Salta** y el **centro-este de Jujuy**. En la capital salteña el mayor riesgo empieza a la **1 de la madrugada**."
-    },
-    {
-     "etiqueta": "Lo que pasó",
-     "titular": "Venían de una Nochebuena difícil",
-     "texto": "La noche del 24 ya hubo **techos volados, granizo y calles inundadas** en Salta. **Rosario de Lerma** y **Cafayate** estuvieron entre los lugares más golpeados."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-milei-extraordinarias-febrero",
    "cat": "noticias",
    "volanta": "CONGRESO",
@@ -1172,63 +1424,6 @@
    ]
   },
   {
-   "id": "2026-12-25-google-anuncios-apuestas",
-   "cat": "noticias",
-   "volanta": "APUESTAS",
-   "titulo": "Google ya no acepta publicidad de apuestas online en Argentina",
-   "resumen": "La empresa dio de baja los permisos que tenían las casas de apuestas y no recibirá pedidos nuevos. Llega días después de la ley contra la ludopatía.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/tecno/2026/12/25/tras-la-sancion-de-la-nueva-ley-contra-la-ludopatia-en-argentina-google-prohibio-los-anuncios-de-apuestas-online/",
-   "fecha": "2026-12-25T20:14:00-03:00",
-   "tanda": "2026-12-25-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece que sirve para frenar las apuestas entre los pibes?",
-    "datoLocal": "Santa Fe era una de las seis jurisdicciones con operadores que podían anunciar en Google.",
-    "ideaNota": "Preguntar en escuelas y clubes de Rosario cuánto ven publicidad de apuestas los adolescentes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/S4PSTAGGWZGJHLAW5NOBJW5LHM.JPG?auth=91f2c81f2a8cf135771f122f19dd6cb7d8f069add398942279dca237c74cc782&smart=true&width=350&height=263&quality=85",
-     "fuente": "Infobae",
-     "credito": "Aleksandra Michalska / Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn.tiempodesanjuan.com/tiemposj/062026/1780433631231.png?cw=1200&ch=630",
-     "fuente": "Tiempo de San Juan",
-     "credito": "Tiempo de San Juan",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-google-anuncios-apuestas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: besteonlinecasinos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué cambia desde ahora",
-   "carrusel": [
-    {
-     "etiqueta": "La medida",
-     "titular": "También alcanza a los afiliados",
-     "texto": "Quedan afuera los **casinos online**, las apuestas deportivas, los afiliados y los **comparadores**. Google habló de cambios regulatorios, sin nombrar la ley."
-    },
-    {
-     "etiqueta": "La ley",
-     "titular": "Qué dice la 27.834",
-     "texto": "Se publicó el **21 de diciembre** y prohíbe la publicidad y el patrocinio del juego online. El Gobierno tiene **120 días** para reglamentarla."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-paso-2027-santa-fe",
    "cat": "noticias",
    "volanta": "ELECCIONES 2027",
@@ -1290,63 +1485,6 @@
      "etiqueta": "Las otras",
      "titular": "Quiénes las sacaron",
      "texto": "**Entre Ríos, Chaco, Mendoza y Santa Cruz** no tendrán primarias. En **Catamarca** hay un proyecto para eliminarlas, todavía sin aprobar."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-afa-computadora-faroni",
-   "cat": "noticias",
-   "volanta": "AFA",
-   "titulo": "Revisan una computadora de Faroni, a un año del allanamiento",
-   "resumen": "La Justicia busca datos sobre el dinero que manejó TourProdEnter, la firma que recaudaba fondos de la AFA. La fiscal pidió copia de todo.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/politica/peritan-una-computadora-de-javier-faroni-secuestrada-hace-un-ano-que-puede-ser-clave-para-las-causas-nid25122026/",
-   "fecha": "2026-12-25T19:17:00-03:00",
-   "tanda": "2026-12-25-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés que esta causa va a llegar a fondo?",
-    "datoLocal": "La investigación sigue la plata de la AFA, la casa madre a la que están afiliados Central y Newell’s.",
-    "ideaNota": "Consultar a dirigentes y socios de los clubes rosarinos qué esperan de la investigación sobre la AFA"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/pablo-toviggino-y-claudio-chiqui-ODRWEUGYMFDDFLHFQLRRG37ALE.jpg?auth=e25e40b093ccb8c138d222acfb2645b33740ee2068d7663ff889500d9cbb947b&width=420&height=315&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "@natyponcefotos / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-casa-de-javier-faroni-que-fue-allanada-en-ZIP3WLCII5C4LMYXYAAYYDOGCI.jpg?auth=9910e3bed790ff01d16453993a7f6f4737b546978bbb4678c4f0e11718d7a7a3&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-afa-computadora-faroni-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pasja1000 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué busca la Justicia",
-   "carrusel": [
-    {
-     "etiqueta": "El peritaje",
-     "titular": "Un problema técnico la demoró",
-     "texto": "La secuestraron el **30 de diciembre de 2025** en Nordelta, entre **16 dispositivos**. En su momento no se pudo extraer la información."
-    },
-    {
-     "etiqueta": "La plata",
-     "titular": "Las cifras que publicó La Nación",
-     "texto": "La firma habría recaudado al menos **US$300 millones** de la AFA. El diario detectó **US$57 millones** en diez sociedades sospechosas."
     }
    ]
   },
@@ -1757,71 +1895,6 @@
    ]
   },
   {
-   "id": "2026-12-25-river-arce-precio-pausa",
-   "cat": "deporte",
-   "volanta": "RIVER",
-   "titulo": "River quiere a Álex Arce, pero el precio frena la negociación",
-   "resumen": "Independiente Rivadavia pide unos 7 millones de dólares por el goleador paraguayo. Lo cuenta un medio partidario; no hay oferta oficial informada.",
-   "fuente": "Soy del Millo",
-   "url": "https://soydelmillo.com/mercado-de-pases/2026/12/25/river-quiere-alex-arce-goles-driussi-beltran-borre/",
-   "fecha": "2026-12-25T19:21:00-03:00",
-   "tanda": "2026-12-25-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Pagarías 7 millones de dólares por un 9 de 31 años?",
-    "datoLocal": "Juega en el mismo equipo que Gonzalo Ríos, el volante que está cerca de Newell’s.",
-    "ideaNota": "Encuesta en la peatonal: qué delantero del fútbol argentino se llevaría cada hincha a su club"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://soydelmillo.com/wp-content/uploads/2026/12/independiente-rivadavia-precio-alex-arce-river-7-millones.jpg",
-     "fuente": "Wikimedia Commons (vía Soy del Millo)",
-     "credito": "Bryan Berlin / CC BY-SA 4.0 (recortada)",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/2a18b08e-023d-4aed-9e9c-ca8804c483b5.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/22173516/arce-1920x1080.webp",
-     "fuente": "Bolavip",
-     "credito": "Getty / Bolavip",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/11/24212616/Arce-Getty-1200x740.webp",
-     "fuente": "Bolavip",
-     "credito": "Getty / Bolavip",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    }
-   ],
-   "carruselBajada": "Mirá los números del goleador",
-   "carrusel": [
-    {
-     "etiqueta": "Sus goles",
-     "titular": "Un 2026 a puro festejo",
-     "texto": "Hizo **20 goles en 35 partidos** en el año, y **nueve** fueron en la Copa Libertadores. Tiene contrato con el club mendocino hasta **diciembre de 2028**."
-    },
-    {
-     "etiqueta": "El freno",
-     "titular": "River preguntó y puso pausa",
-     "texto": "Los mendocinos tienen el **90% del pase**. Según el sitio, River sondeó y se detuvo por el valor, aunque podría **volver a llamar**. Otra opción es Luciano Gondou."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-pity-alvarez-traslado-imac",
    "cat": "ahora",
    "volanta": "PITY ÁLVAREZ",
@@ -2078,71 +2151,6 @@
      "etiqueta": "Dónde te deja",
      "titular": "Las paradas del verano",
      "texto": "Pasa por **La Florida**, Rambla Catalunya, las piletas del **Parque Alem**, Costa Alta, el Paseo del Caminante y la Estación Fluvial."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-sancor-camara-rafaela-juez-venta",
-   "cat": "noticias",
-   "volanta": "SANCOR",
-   "titulo": "SanCor: el juez sigue y se destraba la venta de seis plantas",
-   "resumen": "La Cámara de Rafaela rechazó apartar a Marcelo Gelcich, que lleva la quiebra de la láctea. Las plantas y marcas salen con una base de US$52,1 millones.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/pulseada-por-sancor-la-justicia-rechazo-un-pedido-para-recusar-al-juez-y-sigue-una-millonaria-venta-nid25122026/",
-   "fecha": "2026-12-25T15:19:00-03:00",
-   "tanda": "2026-12-25-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué producto de SanCor no faltaba en tu casa?",
-    "datoLocal": "El fallo es de la Justicia santafesina: lo firmó la Sala II de la Cámara de Apelación de Rafaela.",
-    "ideaNota": "Hablar con tamberos y extrabajadores de la región sobre el futuro de la marca"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://bichosdecampo.com/wp-content/uploads/2026/11/sancor-planta-devoto.jpeg",
-     "fuente": "Bichos de Campo",
-     "credito": "Bichos de Campo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/f78eed1d89a9-sancor-2261804.jpg",
-     "fuente": "Perfil",
-     "credito": "Cedoc",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/embedded_image/548a01985aaa-sancor-1955914.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-sancor-camara-rafaela-juez-venta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: wernerdetjen / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes compraron los pliegos",
-   "carrusel": [
-    {
-     "etiqueta": "El planteo",
-     "titular": "Una empresa pidió correr al juez",
-     "texto": "**Fidulac** cuestionó su imparcialidad por el trato a los oferentes. Para la Cámara, **no se probaron** los motivos que exige la ley para apartarlo."
-    },
-    {
-     "etiqueta": "Los interesados",
-     "titular": "Diez compraron el pliego",
-     "texto": "Figuran **SanCor Seguros**, Punta del Agua, **Milkaut**, La Tarantela, La Tonadita y L3N, ligada a Adecoagro. Quedan recursos pendientes sobre otros puntos."
     }
    ]
   },
