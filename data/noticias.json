@@ -1,7 +1,593 @@
 {
- "actualizado": "2026-12-26T18:21:22-03:00",
- "tanda": "2026-12-26-1821",
+ "actualizado": "2026-12-26T19:20:47-03:00",
+ "tanda": "2026-12-26-1920",
  "items": [
+  {
+   "id": "2026-12-26-salmain-pedido-juicio-cautelar",
+   "cat": "noticias",
+   "volanta": "SALMAIN",
+   "titulo": "Quieren juzgar al exjuez Salmain por una cautelar de USD 10 millones",
+   "resumen": "La fiscalía federal pidió llevar a juicio oral al exmagistrado rosarino, a un abogado y a un escribano. Él niega las acusaciones.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/piden-juicio-oral-para-el-exjuez-salmain-por-la-cautelar-de-usd-10-millones/",
+   "fecha": "2026-12-26T18:50:00-03:00",
+   "tanda": "2026-12-26-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que esta causa puede cambiar algo en la Justicia de Rosario?",
+    "datoLocal": "El expediente pasó por el Juzgado Federal N° 1 de Rosario y el juicio se haría en el Tribunal Oral Federal de la ciudad.",
+    "ideaNota": "Pedirle a un abogado penalista de Rosario que explique qué es una cautelar y qué pasa después de este pedido"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/08/6a0dfcd410e50.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/QAMQU6WPSBFJXPI4XK7O3I7DEA.jpg?auth=610c4d2b1ea7d03ba77e2d8924120038efc7483ded0778c86c880e0426ed0d1c&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Consejo de la Magistratura / Infobae",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/LUIBLE2K4FGZRM5LMOROM57WHU.jpg?auth=c93198cdd0b79230a104a3a368d9f4e178b1254267cfdffdf62876b46bfe36e5&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-salmain-pedido-juicio-cautelar-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: qimono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué lo acusan y qué sigue",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "Dólares al exterior y una presunta coima",
+     "texto": "La cautelar de **diciembre de 2023** habilitó comprar hasta **USD 10 millones** y girarlos afuera. A cambio, según la fiscalía, se habrían pedido entre **USD 180.000 y 200.000**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Ahora tiene que definir un juez",
+     "texto": "Los otros acusados son **Fernando Whpei**, que declaró como colaborador, y **Santiago Busaniche**. Salmain está con **arresto domiciliario** y rechaza los cargos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-caruana-evaluacion-vecinal-edificios",
+   "cat": "noticias",
+   "volanta": "URBANISMO",
+   "titulo": "¿Y si los vecinos pudieran frenar una torre? El plan para Rosario",
+   "resumen": "Un proyecto del concejal Leonardo Caruana propone consultar al barrio antes de aprobar grandes desarrollos. Con un 67% en contra, la obra no avanzaría.",
+   "fuente": "Página 12",
+   "url": "https://www.pagina12.com.ar/2026/12/26/elconcejal-caruana-propone-que-los-vecinos-puedan-frenar-grandes-desarrollos/",
+   "fecha": "2026-12-26T16:14:00-03:00",
+   "tanda": "2026-12-26-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Los vecinos deberían poder frenar una obra grande en su barrio?",
+    "datoLocal": "Se convocaría a quienes viven a 250, 500 o 750 metros de la obra, según el tamaño del proyecto.",
+    "ideaNota": "Recorrer un barrio con obras grandes y preguntar a los vecinos si los consultaron"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.pagina12.com.ar/resizer/v2/PBKINL3UVVBAPML4PJU5INEMTA.jpg?quality=75&auth=d5997bc38bcc0c720925452eeb9457758046651c8ff1575dcce9ae3faf9c3c86&width=1024",
+     "fuente": "Página 12",
+     "credito": "Prensa Concejo",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf-1BbCNuVoQHhbAHsMqlnefpRzg6QawKQ8aT0dSAWiLdJOF5Afa3Kkub5k9R_mvgbi2yGzcYBaQorxtIXs-SFQRNF86yfHH56TOeXLMlVliH1khSzZ7TvOycB_XWY9am5CkYDqEzTNDKWZFNgnujwi5tCmnlH2VoJkDDfTgN8CrMZY98Zk_bRbfZcIzW1/s1600/image.png",
+     "fuente": "RosariNoticias",
+     "credito": "RosariNoticias",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-caruana-evaluacion-vecinal-edificios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: analogicus / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá a qué obras alcanzaría",
+   "carrusel": [
+    {
+     "etiqueta": "Qué obras",
+     "titular": "Solo para los proyectos más grandes",
+     "texto": "Regiría para terrenos de más de **5.000 m²** o con más de **7.500 m²** cubiertos. Por ahora es un **proyecto**: todavía no está aprobado."
+    },
+    {
+     "etiqueta": "Cómo sería",
+     "titular": "Reunión, consulta y hasta tres intentos",
+     "texto": "Habría una reunión presencial y una consulta de al menos **10 días hábiles**. Si el **67%** de los convocados se opone, el desarrollador podría corregir el plan hasta **tres veces**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-gol-en-contra-notts-county",
+   "cat": "viral",
+   "volanta": "INSÓLITO",
+   "titulo": "Le pegó en la espalda al rival y terminó en el gol más insólito",
+   "resumen": "Pasó en la tercera división inglesa: el arquero de Cambridge sacó, la pelota rebotó en un delantero y un compañero la metió de taco en su propio arco.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/26/la-polemica-en-inglaterra-que-da-la-vuelta-al-mundo-el-arquero-saco-pego-en-la-espalda-de-un-rival-y-termino-en-un-insolito-gol-en-contra/",
+   "fecha": "2026-12-26T16:51:00-03:00",
+   "tanda": "2026-12-26-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo cobrabas o era tiro libre para el arquero?",
+    "datoLocal": "La regla 12 sanciona con tiro libre indirecto a quien le impide al arquero soltar la pelota: por eso se discute si el gol valía.",
+    "ideaNota": "Mostrarle la jugada a un árbitro de la Liga Rosarina y preguntarle qué hubiera cobrado"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://s.yimg.com/lo/mysterio/api/481d703035f552df6579e372841deb51880b606e16da06f49dbeaf2c1a636b28/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2Fd4d63e1f0f5b2f0efe98dc03d41525dd.jpg_up.jpg",
+     "fuente": "Yahoo Sports",
+     "credito": "The Telegraph / Yahoo Sports",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/QXX5GRJX2VE53HN4GJ6ZFXFURM.jpg?auth=56084deb882536c5abf07f822e4a3e3f620996b20018690a699520b66812b944&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-gol-en-contra-notts-county-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue la jugada paso a paso",
+   "carrusel": [
+    {
+     "etiqueta": "La jugada",
+     "titular": "Del saque al taco en contra",
+     "texto": "A los **37 minutos**, el arquero **Jake Eastwood** le dio en la espalda a Luka Smyth. Siguió la jugada, hubo rebote y **Liam Bennett** la mandó a su propio arco."
+    },
+    {
+     "etiqueta": "La polémica",
+     "titular": "El árbitro dejó seguir",
+     "texto": "Notts County le ganó **2-0** a Cambridge. El técnico **Neil Harris** reclamó que había falta sobre su arquero; el juez **Jamie Robinson** convalidó el gol."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-runa-ciudadano-transferir-auto-online",
+   "cat": "ahora",
+   "volanta": "AUTOS USADOS",
+   "titulo": "Vender el auto sin pisar el Registro: qué cambia desde enero",
+   "resumen": "Con RUNA Ciudadano, la transferencia de usados entre particulares se podrá hacer desde el celular y con un arancel más bajo.",
+   "fuente": "Elonce",
+   "url": "https://www.elonce.com/sociedad/las-transferencias-remotas-de-autos-comenzaran-en-enero-como-evitar-comprar-un-vehiculo-clonado.htm",
+   "fecha": "2026-12-26T08:20:00-03:00",
+   "tanda": "2026-12-26-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te animás a comprar un usado haciendo todo por el celular?",
+    "datoLocal": "Por un auto de $20 millones, el arancel nacional baja de $200.000 a $160.000. Sellos, patentes y multas se pagan aparte.",
+    "ideaNota": "Ir a una agencia de usados de Rosario y armar una lista de qué revisar antes de comprar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/26/m_1798284140_47694.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.16valvulas.com.ar/wp-content/uploads/2026/12/dnrpa.jpg",
+     "fuente": "16 Válvulas",
+     "credito": "16 Válvulas",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-runa-ciudadano-transferir-auto-online-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: danfador / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cuánto se paga y qué revisar",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo funciona",
+     "titular": "Identidad validada con el celular",
+     "texto": "Pide **DNI, foto y datos biométricos**. El arancel pasa del **1% al 0,8%** del valor del vehículo. Al principio será solo para los que **no tengan prenda**."
+    },
+    {
+     "etiqueta": "Ojo con esto",
+     "titular": "La verificación policial será opcional",
+     "texto": "Un especialista estima que hay unos **80.000 autos clonados** en el país. Aconseja pedir igual la **verificación física** y no compartir claves ni validaciones con nadie."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-salario-minimo-enero-2027",
+   "cat": "ahora",
+   "volanta": "SALARIO MÍNIMO",
+   "titulo": "El salario mínimo sube a $414.200 en enero: cómo sigue hasta abril",
+   "resumen": "Son $7.800 más que en diciembre. El cronograma ya fijado lo lleva a $437.000 en abril.",
+   "fuente": "Elonce",
+   "url": "https://www.elonce.com/economia/el-salario-minimo-aumentara-en-enero-de-2027-cuanto-se-cobrara-por-mes-y-por-hora.htm",
+   "fecha": "2026-12-26T07:33:00-03:00",
+   "tanda": "2026-12-26-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto debería ser hoy el salario mínimo para vos?",
+    "datoLocal": "También se mueve la prestación por desempleo de Anses: desde enero va de $207.100 a $414.200.",
+    "ideaNota": "Salir a la peatonal a preguntar para cuántos días alcanza el salario mínimo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/11/e_1796999258_19177.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/11/10/e_1794323846_90720.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-salario-minimo-enero-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: elluisx / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los montos mes por mes",
+   "carrusel": [
+    {
+     "etiqueta": "Enero",
+     "titular": "Un aumento del 1,92%",
+     "texto": "Quien cobra por mes pasa de $406.400 a **$414.200**. La hora queda en **$2.071**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Tres subas más, ya definidas",
+     "texto": "Febrero: **$422.000**. Marzo: **$429.600**. Abril: **$437.000**. Entre diciembre y abril, la suba acumulada es del **7,53%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-mar-del-plata-robo-caja-fuerte",
+   "cat": "noticias",
+   "volanta": "MAR DEL PLATA",
+   "titulo": "Voltearon el portón con una camioneta y huyeron con la caja fuerte",
+   "resumen": "El golpe fue en Navidad en una casa cercana al puerto marplatense y duró menos de dos minutos. Hay tres detenidos.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/videos-de-un-golpe-fugaz-en-navidad-entraron-por-la-fuerza-a-un-garage-y-robaron-una-caja-fuerte-con-10-mil-dolares/",
+   "fecha": "2026-12-26T16:59:00-03:00",
+   "tanda": "2026-12-26-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué cuidados tomás cuando dejás la casa sola en las fiestas?",
+    "datoLocal": "La casa queda en Gaboto al 3200, en Mar del Plata, uno de los destinos clásicos de las vacaciones.",
+    "ideaNota": "Consultar a un especialista en seguridad sobre cómo dejar la casa cuando uno se va de vacaciones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/4G4AER3KAVHLHMXK3ZHZ6WSLZM.jpeg?auth=11f300a2212754b0f2c85affbb2fbaa1caf000deb7b9283bc8c83008b94cd042&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.0223.com.ar/f/122026/1798287560725.jpeg?&cw=600&ch=365",
+     "fuente": "0223",
+     "credito": "0223",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-mar-del-plata-robo-caja-fuerte-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AbsolutVision / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo cayeron tres de ellos",
+   "carrusel": [
+    {
+     "etiqueta": "El golpe",
+     "titular": "Menos de dos minutos",
+     "texto": "Una **Amarok** embistió el portón del garage. La banda, de **al menos nueve** personas, se llevó una caja fuerte con **10.000 dólares**, un pasaporte y una escritura."
+    },
+    {
+     "etiqueta": "La persecución",
+     "titular": "Seis kilómetros detrás de un Cruze",
+     "texto": "La Policía detuvo a **tres hombres de 26, 27 y 29 años**. En la casa donde se escondieron había una camioneta **Nivus** robada días antes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-giuliani-denuncia-maduro-justicia-argentina",
+   "cat": "noticias",
+   "volanta": "GIULIANI",
+   "titulo": "Denuncian a Maduro en la Argentina por el caso Giuliani",
+   "resumen": "Un abogado pidió que la Justicia federal investigue presuntas torturas y desaparición forzada del argentino preso en Venezuela.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/26/denunciaron-ante-la-justicia-argentina-a-nicolas-maduro-y-a-delcy-rodriguez-por-la-detencion-de-german-giuliani-en-venezuela/",
+   "fecha": "2026-12-26T18:53:00-03:00",
+   "tanda": "2026-12-26-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué más debería hacer la Argentina por Giuliani?",
+    "datoLocal": "La denuncia pide que se actúe durante la feria de enero para saber cómo está de salud.",
+    "ideaNota": "Entrevistar a un docente de Derecho Internacional de la UNR sobre qué puede hacer la Justicia argentina"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/01/609911_landscape.jpg",
+     "fuente": "iProfesional",
+     "credito": "iProfesional",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/PWEWC2GKFJH6XKFGNP2PROWESM.jpg?auth=f1eac8d8525675bf011dccc5c624f89d47fb4bb753f002ca37547a695b523ccc&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-giuliani-denuncia-maduro-justicia-argentina-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué pide la denuncia",
+   "carrusel": [
+    {
+     "etiqueta": "La denuncia",
+     "titular": "También apunta a Rodríguez y a Cabello",
+     "texto": "La presentó el abogado **Jorge Monastersky** contra **Nicolás Maduro, Delcy Rodríguez y Diosdado Cabello**. Falta que se definan el juzgado y la fiscalía."
+    },
+    {
+     "etiqueta": "El caso",
+     "titular": "Condenado a 30 años",
+     "texto": "Giuliani está detenido desde el **22 de mayo de 2025**. Este mes lo condenaron a **30 años** y quedó afuera de un indulto que alcanzó a **1.007 personas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-san-martin-de-los-andes-ricardo-arteaga",
+   "cat": "noticias",
+   "volanta": "NEUQUÉN",
+   "titulo": "Había salido a sacar fotos en Nochebuena y lo hallaron sin vida",
+   "resumen": "Ricardo Arteaga tenía 65 años y era buscado en San Martín de los Andes. Una autopsia deberá establecer qué le pasó.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/26/hallaron-muerto-a-un-hombre-que-habia-salido-a-fotografiar-una-zona-turistica-de-san-martin-de-los-andes/",
+   "fecha": "2026-12-26T16:30:00-03:00",
+   "tanda": "2026-12-26-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Avisás a alguien tu recorrido cuando salís a caminar solo?",
+    "datoLocal": "Ese día había alerta amarilla por viento, con ráfagas que podían pasar los 90 km/h en la zona.",
+    "ideaNota": "Hablar con un guía de montaña sobre qué hay que avisar y llevar antes de salir a un sendero en vacaciones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/4ZQSNGR5K5DQXLEP6RUHYOCFUE.jpg?auth=4274f4da14cb85b0a6075f83c03e493cefae44e104f180cc6a1968dd999e9bf2&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/74751933-ada7-4438-944e-18cf43c3ec36.jpg?width=1200&height=758",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-san-martin-de-los-andes-ricardo-arteaga-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: alefacal / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Conocé cómo fue la búsqueda",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se sabe",
+     "titular": "Salió el 24 a la tarde y no volvió",
+     "texto": "Dejó su casa a las **15.30 del 24** en una Renault Oroch blanca, rumbo a la zona de **Arrayanes** y el Mirador del Policía. Lo encontraron **este sábado**."
+    },
+    {
+     "etiqueta": "La búsqueda",
+     "titular": "Drones, bomberos y brigadas del parque",
+     "texto": "Participaron **36 policías**, **15 bomberos voluntarios** y cinco cuadrillas del Parque Nacional Lanín. La **causa de la muerte** todavía no se conoce."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-lebron-contra-bronny-nba",
+   "cat": "deporte",
+   "volanta": "NBA",
+   "titulo": "LeBron jugó contra su hijo y la NBA vivió algo que nunca había pasado",
+   "resumen": "Fue el primer cruce entre un padre y un hijo en la historia de la liga. Ganaron los 76ers de LeBron por 126 a 104 ante los Lakers de Bronny.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/26/lebron-james-hizo-historia-en-la-nba-al-enfrentar-a-su-hijo-el-tiro-que-fallo-ante-la-marca-de-bronny/",
+   "fecha": "2026-12-26T07:16:00-03:00",
+   "tanda": "2026-12-26-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Jugaste alguna vez en contra de tu viejo o de tu hijo? ¿Quién ganó?",
+    "datoLocal": "LeBron tiene 41 años y Bronny, 22. En 2024 habían compartido equipo en los Lakers.",
+    "ideaNota": "Buscar en clubes de básquet de Rosario a padres e hijos que se hayan enfrentado en la cancha"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/bc683aa7-afc8-42ad-adc3-adf9d34d31a5.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2249346114_large_cropped.jpg?w=1120&h=630",
+     "fuente": "Bleacher Report",
+     "credito": "Mark Blinch / NBAE vía Getty Images",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-lebron-contra-bronny-nba-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tortugamediaservices / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quién ganó el duelo familiar",
+   "carrusel": [
+    {
+     "etiqueta": "El cruce",
+     "titular": "Bronny lo marcó y LeBron falló",
+     "texto": "En el **último cuarto**, el hijo defendió al padre y LeBron erró un tiro en suspensión. Se jugó en **Los Ángeles**, en la noche de **Navidad**."
+    },
+    {
+     "etiqueta": "Los números",
+     "titular": "24 puntos contra 7",
+     "texto": "LeBron sumó **24 puntos, 12 rebotes y 6 asistencias**. Bronny estuvo **6 minutos** en cancha y anotó **7 puntos**, sin errar un tiro de campo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-river-se-muda-predio-cantilo",
+   "cat": "deporte",
+   "volanta": "RIVER",
+   "titulo": "River deja Ezeiza: la Primera entrenará a un kilómetro del Monumental",
+   "resumen": "El plantel de Leonardo Ponzio se muda en enero al predio Cantilo. El River Camp quedará para juveniles, infantiles y fútbol femenino.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/26/tras-varios-anos-el-plantel-de-river-plate-tendra-un-nuevo-centro-de-operaciones-donde-esta-ubicado-y-cuales-son-los-motivos-del-cambio/",
+   "fecha": "2026-12-26T01:33:00-03:00",
+   "tanda": "2026-12-26-1920",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Entrenar cerca de la cancha le cambia algo a un equipo?",
+    "datoLocal": "El predio nuevo tiene 7,3 hectáreas y seis canchas reglamentarias.",
+    "ideaNota": "Comparar los predios donde entrenan Newell’s y Central: canchas, distancia al estadio y obras"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/KFCYIKL7PVDVTP672QJ7QGXE4I.jpg?auth=31fe0d7a3b490b81945f23f95e75e9bb34f72f5ce9f5d25c72c557d13cc8eacd&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/8fdd62bf2ee52932807d49d2802d17d4/adjuntos/296/imagenes/009/864/0009864301/1200x675/smart/image.png",
+     "fuente": "A24",
+     "credito": "A24 (render del predio)",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/12/18091326/Diseno-sin-titulo-2026-12-18T091500.074-1200x740.webp",
+     "fuente": "La Página Millonaria",
+     "credito": "Prensa River",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-river-se-muda-predio-cantilo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: derJani / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo es el predio nuevo",
+   "carrusel": [
+    {
+     "etiqueta": "La mudanza",
+     "titular": "Desde los primeros días de enero",
+     "texto": "El cambio lo definieron el **cuerpo técnico de Ponzio** y la dirigencia. Allí harán la **pretemporada** y el trabajo diario de **2027**."
+    },
+    {
+     "etiqueta": "El lugar",
+     "titular": "Seis canchas y un edificio propio",
+     "texto": "Ocupa **7,3 hectáreas**, con **seis canchas** y un edificio central de **5.000 m²** cubiertos."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-messi-goleador-argentino-2026",
    "cat": "deporte",
@@ -1292,185 +1878,6 @@
    ]
   },
   {
-   "id": "2026-12-26-papa-noel-argentino-laponia",
-   "cat": "viral",
-   "volanta": "INSÓLITO",
-   "titulo": "Se postuló por LinkedIn y hoy es Papá Noel en Laponia",
-   "resumen": "Francisco Lahti es argentino, hijo de un finlandés, y trabaja en la aldea de Santa Claus de Rovaniemi. Antes fue periodista y cantante.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/actualidad/de-san-juan-la-nieve-laponia-el-argentino-que-se-postulo-linkedin-y-termino-haciendo-papa-noel-finlandia-n681423",
-   "fecha": "2026-12-26T14:50:00-03:00",
-   "tanda": "2026-12-26-1617",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te irías a trabajar de Papá Noel con 30 grados bajo cero?",
-    "datoLocal": "Mientras acá la Navidad fue con calor y tormentas, él la pasó en la nieve: contó 8 grados bajo cero durante una entrevista.",
-    "ideaNota": "Entrevistar a los Papá Noel de los shoppings y barrios de Rosario: cómo se vive el traje en pleno verano"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/3344910a4c60ea8a2ea791724e9ab957/adjuntos/268/imagenes/003/982/0003982558/1200x675/smart/papa-noel-finlandia.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/495ff844-2b78-4a26-a231-53776fc660e0.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://telesolweb-proxy.sapiamedios.com/storage/v1/render/image/public/articles/articles/f4525c0f-2b12-4543-a7d2-0ec214efb621.webp?width=1200&height=630&resize=cover&quality=80",
-     "fuente": "TeleSol Diario",
-     "credito": "TeleSol Diario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-papa-noel-argentino-laponia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pasja1000 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo llegó hasta la nieve",
-   "carrusel": [
-    {
-     "etiqueta": "La historia",
-     "titular": "De Quequén y San Juan a Rovaniemi",
-     "texto": "Nació en **Quequén** e hizo carrera en **San Juan**. Según contó a Cadena 3, se postuló en **julio** y lo convocaron para empezar en **octubre**."
-    },
-    {
-     "etiqueta": "El trabajo",
-     "titular": "Noche polar y mucho frío",
-     "texto": "La aldea abre de **10 a 18** en temporada alta. El año pasado, para esta época, el termómetro llegó a **30 grados bajo cero**, le dijo a Cadena 3."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-nena-dije-villa-carlos-paz",
-   "cat": "noticias",
-   "volanta": "CÓRDOBA",
-   "titulo": "Se ahogaba con un dije de plata y la salvó un policía en Carlos Paz",
-   "resumen": "La nena tiene un año y diez meses. El agente llegó por un aviso de emergencia y logró que expulsara el objeto. Los médicos la encontraron bien.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/dramatico-rescate-de-una-nena-que-se-atraganto-con-un-dije-en-villa-carlos-paz_625152",
-   "fecha": "2026-12-26T13:25:00-03:00",
-   "tanda": "2026-12-26-1617",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sabés qué hacer si un chico se atraganta? ¿Hiciste algún curso?",
-    "datoLocal": "Pasó en uno de los destinos de verano cercanos a Rosario. Sirve para recordar que los objetos chicos no van al alcance de los bebés.",
-    "ideaNota": "Pedirle a un instructor de primeros auxilios que muestre paso a paso la maniobra para bebés"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/4f466764-95df-40c4-a094-a8c81651e0be.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-nena-dije-villa-carlos-paz-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlexDE / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo fue el rescate",
-   "carrusel": [
-    {
-     "etiqueta": "El rescate",
-     "titular": "Todo pasó en una casa de Villa del Lago",
-     "texto": "Fue este **sábado a la mañana** en Scarlatti al **70**. El policía notó que tenía tapadas las vías respiratorias y le hizo **maniobras de desobstrucción**."
-    },
-    {
-     "etiqueta": "Cómo está",
-     "titular": "Los médicos confirmaron que está bien",
-     "texto": "El agente la mantuvo **estable** hasta que llegó el servicio de emergencias, que comprobó su **buen estado de salud**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-river-mas-convocante-mundo-2026",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "River fue otra vez el club que más gente llevó a la cancha en el mundo",
-   "resumen": "Promedió 85.018 espectadores por partido, según Transfermarkt, y lidera la tabla por cuarto año seguido. Borussia Dortmund quedó segundo.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/deportes/river-plate-se-consagro-como-el-club-mas-convocante-del-mundo-por-cuarto-ano-seguido_625150",
-   "fecha": "2026-12-26T12:11:00-03:00",
-   "tanda": "2026-12-26-1617",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hinchada llena más la cancha en Rosario?",
-    "datoLocal": "Entre los diez primeros que publicaron los medios no hay otro club argentino: ni Central ni Newell’s figuran.",
-    "ideaNota": "Averiguar cuánta gente promediaron el Gigante y el Coloso en 2026 y compararlo con su capacidad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/e81a9b56-b64f-4db8-bab1-bd9f70ac47db.jpg?width=1200&height=716",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://lamaquinariver.com/wp-content/uploads/2026/12/Fiesta-Estadio-Monumental.jpg",
-     "fuente": "La Máquina River",
-     "credito": "La Máquina River",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.365scores.com/es/news/wp-content/uploads/2026/09/GettyImages-2293442129-1024x686.jpg",
-     "fuente": "365Scores",
-     "credito": "Getty Images",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-river-mas-convocante-mundo-2026-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá a qué gigantes dejó atrás",
-   "carrusel": [
-    {
-     "etiqueta": "El podio",
-     "titular": "Dortmund e Inter vienen atrás",
-     "texto": "El Dortmund pasó los **81.000** de promedio e Inter llegó a **75.407**. Los siguen Bayern Múnich, con **75.000**, y Milan, con **74.842**."
-    },
-    {
-     "etiqueta": "El dato",
-     "titular": "Un Monumental siempre lleno",
-     "texto": "El promedio es igual a la **capacidad del estadio**. Según MDZ, sale de **16 partidos**. Real Madrid aparece séptimo, con **72.434**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-uber-nochebuena-precios-rosario",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1658,193 +2065,6 @@
    ]
   },
   {
-   "id": "2026-12-26-atn-inundaciones-reclamo-1-2-billones",
-   "cat": "noticias",
-   "volanta": "INUNDACIONES",
-   "titulo": "Piden repartir $1,2 billones entre las provincias por las crecidas",
-   "resumen": "El reclamo es de Unión por la Patria y apunta a la mitad de los ATN sin distribuir. Según Infobae, Nación no prevé por ahora ampliar los envíos.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/26/se-abre-un-conflicto-politico-por-el-nino-la-oposicion-reclama-fondos-millonarios-y-el-gobierno-monitorea-la-situacion-en-las-provincias/",
-   "fecha": "2026-12-26T14:53:00-03:00",
-   "tanda": "2026-12-26-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En qué obra contra las inundaciones pondrías la plata primero?",
-    "datoLocal": "Santa Fe es una de las cinco provincias con pedidos de ayuda pendientes, que suman $202.000 millones. El diputado santafesino Germán Martínez es uno de los que firma el reclamo.",
-    "ideaNota": "Preguntar en la Provincia cuánta ayuda pidió por la crecida y cuánta llegó"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/fddf9fa52129-1365-x-766-8.jpg",
-     "fuente": "Perfil",
-     "credito": "NA / Perfil",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.pausa.com.ar/wp-content/uploads/2026/12/image-40.jpg",
-     "fuente": "Pausa",
-     "credito": "Pausa (Paso de la Patria, Corrientes)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/formosa_inundaciones.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano (Formosa)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/12/german-martinez-1.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano (Germán Martínez, archivo)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-atn-inundaciones-reclamo-1-2-billones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: distelAPPArath / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánta plata hay en juego",
-   "carrusel": [
-    {
-     "etiqueta": "El fondo",
-     "titular": "Más de $2 billones sin repartir",
-     "texto": "A fines de octubre el saldo era de unos **$2,39 billones**. El **22 de diciembre** Nación giró **$19.500 millones** a cinco provincias; Santa Fe no estuvo en ese envío."
-    },
-    {
-     "etiqueta": "La crecida",
-     "titular": "Más de 9.000 evacuados en el país",
-     "texto": "**Formosa, Chaco y Corrientes** son las más golpeadas. El bloque también critica el decreto que sacó **9 de las 11** áreas de gestión del Instituto Nacional del Agua."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-femicidio-san-jose-entre-rios",
-   "cat": "noticias",
-   "volanta": "ENTRE RÍOS",
-   "titulo": "San José: mataron a una mujer de 34 años y detuvieron a su expareja",
-   "resumen": "Fue en la mañana de este sábado, en su casa. La Policía lo investiga como femicidio y había medidas cautelares vigentes.",
-   "fuente": "ElOnce",
-   "url": "https://www.elonce.com/policiales/femicidio-identificaron-a-la-victima-secuestraron-un-cuchillo-y-revelaron-detalles-del-crimen.htm",
-   "fecha": "2026-12-26T14:48:00-03:00",
-   "tanda": "2026-12-26-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué debería cambiar para que las medidas de protección se cumplan?",
-    "datoLocal": "Si vos o alguien que conocés vive una situación de violencia de género, podés pedir ayuda en la Línea 144; ante una emergencia, llamá al 911.",
-    "ideaNota": "Consultar en Rosario cómo se controla que se cumplan las medidas de restricción"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/26/m_1798308138_76626.webp",
-     "fuente": "ElOnce",
-     "credito": "ElOnce (comisaría La Picada)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/4e403189-13fc-4521-b039-da25c7ff1d00.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 (comisaría de San José)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-femicidio-san-jose-entre-rios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: geralt / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué investiga la Justicia",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "El aviso llegó a la comisaría a las 6:15",
-     "texto": "La actual pareja contó que el ex **irrumpió en la casa** y hubo una discusión. La Policía detuvo en el lugar a un hombre de **37 años** y secuestró un cuchillo."
-    },
-    {
-     "etiqueta": "El antecedente",
-     "titular": "Ya había estado preso por violencia",
-     "texto": "Según El Diario, fue por **violencia de género** contra la misma mujer. La **autopsia** y las pericias todavía están pendientes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-rayo-siete-vacas-entre-rios",
-   "cat": "viral",
-   "volanta": "ENTRE RÍOS",
-   "titulo": "Un rayo mató a siete vacas que buscaron refugio bajo un árbol",
-   "resumen": "Pasó el miércoles a la noche en un campo de Estación Herrera, durante una tormenta. Los animales estaban debajo de un espinillo.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/un-rayo-cayo-sobre-siete-vacas-que-estaban-bajo-un-arbol-en-entre-rios-murieron-todas-nid26122026/",
-   "fecha": "2026-12-26T13:05:00-03:00",
-   "tanda": "2026-12-26-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te agarró alguna vez una tormenta eléctrica al aire libre? ¿Qué hiciste?",
-    "datoLocal": "Vale para la isla, el parque o la costa: ante rayos, nunca hay que quedarse debajo de un árbol aislado.",
-    "ideaNota": "Hablar con Protección Civil sobre qué hacer si una tormenta te sorprende en la playa o en la isla"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/las-siete-vacas-murieron-por-la-descarga-ahora-JTLE7R6GZ5ESRPA7KXQPXALGIE.webp?auth=c605ef237bf6ea490bb76725251e51557e88ea57bb8c5fdaaf1f3b5af4996cb4&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Ahora Entre Ríos / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2024/10/16/m_1729080143_97581.webp",
-     "fuente": "ElOnce",
-     "credito": "ElOnce (archivo)",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-rayo-siete-vacas-entre-rios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Nordseher / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo cuidarte de los rayos",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "La descarga cayó sobre el espinillo",
-     "texto": "Fue en el **departamento Uruguay**. Según ElOnce, **seis** animales murieron en el acto y otro, muy lastimado, tuvo que ser **sacrificado**."
-    },
-    {
-     "etiqueta": "Para cuidarse",
-     "titular": "Lejos de árboles y postes",
-     "texto": "Lo más seguro es entrar a un **lugar cerrado** o a un **auto con techo de metal**. Si no hay dónde, agachate con los **pies juntos**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-pity-alvarez-estable-imac",
    "cat": "ahora",
    "volanta": "SALUD",
@@ -1971,144 +2191,6 @@
      "etiqueta": "Los nombres",
      "titular": "Un expolicía y un exjefe comunal",
      "texto": "Fuentes judiciales señalan como jefe a **Martín Mansilla**, ex Antinarcóticos. También está imputado **Walter Sola**, de Villa Saralegui. Todavía **no hay condena**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-depositos-dolares-record",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "Dólares en el banco: el nivel más alto desde la convertibilidad",
-   "resumen": "Los depósitos privados pasaron los US$ 45.000 millones, según datos del Banco Central. En 23 días hábiles sumaron US$ 2.347 millones.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/politica-y-economia/los-depositos-privados-en-dolares-alcanzaron-su-nivel-mas-alto-desde-la-convertibilidad_625154",
-   "fecha": "2026-12-26T14:03:00-03:00",
-   "tanda": "2026-12-26-1417",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Si te sobra algo del aguinaldo, ¿lo guardás en pesos o en dólares?",
-    "datoLocal": "Una parte del medio aguinaldo se usó para comprar dólares, según la consultora Analytica. También influye cómo tributan los saldos al 31 de diciembre.",
-    "ideaNota": "Preguntar en la peatonal Córdoba qué hizo la gente con el aguinaldo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f86ed0cf-a1a4-440c-b71a-6f9c0d0a4d7c.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-suba-del-billete-desperto-el-apetito-y-mucho-GFZSW2Y3OJFZDIULW2CSPC2F44.JPG?auth=a3b09e967e9fe5ca09a4b2cee673c8ec897e1fc24c72c286af96c4dcb588a0ea&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Shutterstock / La Nación",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://canciller-app.tadevel-cdn.com/hostname/elcanciller.com/api/v1/image/article/6b2fced74d49c7e62e573992/facebook?v=111b707465cdea194f574574b57e9c93&s=ee4593bfca03ba191dc3f20fd27f936c",
-     "fuente": "El Canciller",
-     "credito": "Foto: NA",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-depositos-dolares-record-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pasja1000 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de por qué suben",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "US$ 8.300 millones más en el año",
-     "texto": "El 16 de noviembre había **US$ 42.939 millones** y ahora son **US$ 45.286 millones**. La suba frente al cierre de 2025 es de **US$ 8.300 millones**."
-    },
-    {
-     "etiqueta": "Las razones",
-     "titular": "Aguinaldo, cobertura e impuestos",
-     "texto": "Pesan el **aguinaldo**, la búsqueda de cobertura y **Bienes Personales**. El crédito en dólares, en cambio, lleva **tres meses** casi sin moverse."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-itati-evacuados-crecida",
-   "cat": "alerta",
-   "volanta": "EL LITORAL",
-   "titulo": "Itatí, bajo el agua: el Paraná superó la marca de 1998",
-   "resumen": "El río tocó los 8,98 metros en la localidad correntina y hay cerca de 400 personas fuera de sus casas. En el barrio Ibiray quedaron aisladas unas 250.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/actualidad/la-crecida-del-rio-parana-golpea-fuerza-corrientes-itati-tiene-casi-400-evacuados-y-barrios-agua-n681399",
-   "fecha": "2026-12-26T11:27:00-03:00",
-   "tanda": "2026-12-26-1417",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia o amigos en la zona inundada? Contanos cómo están",
-    "datoLocal": "Es el mismo río que tiene a Rosario en alerta. Si tenías reserva en Paso de la Patria, consultá antes de viajar: se cancelaron miles.",
-    "ideaNota": "Buscar rosarinos con familia en Corrientes y averiguar si en la ciudad se juntan donaciones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/71f0399ad7cb4b1cdb040291cd083bb5/adjuntos/268/imagenes/003/982/0003982510/978x0/smart/itati.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/108484f073b815aa6db6e0c631490636/adjuntos/268/imagenes/003/982/0003982515/931x0/smart/image.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe (Paso de la Patria)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.diariopanorama.com/fotos/notas/2026/12/26/corrientes-bajo-agua-577470-094612.jpg",
-     "fuente": "Diario Panorama",
-     "credito": "Diario Panorama",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/21/-KPiuTyhg_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-itati-evacuados-crecida-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Schwoaze / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá hasta dónde llegó el río",
-   "carrusel": [
-    {
-     "etiqueta": "Itatí",
-     "titular": "Más alto que en la gran creciente",
-     "texto": "En 1998 el agua había llegado a **8,31 metros**. Esta vez el pico fue de **8,98** y después bajó apenas, a **8,81**. Se esperan más lluvias."
-    },
-    {
-     "etiqueta": "Alrededores",
-     "titular": "Paso de la Patria, muy golpeada",
-     "texto": "El periodista local **Esteban Brítez** calcula que cerca del **70%** del pueblo está inundado. Algunos vecinos se quedan en los **techos** por miedo a los robos."
     }
    ]
   },
@@ -2255,104 +2337,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Pausa corta y vuelta en enero",
      "texto": "Entrenan hasta el **miércoles 30** y regresan el **sábado 2 de enero** a la tarde. Ese día se suma Contrera; Salcedo y Ramírez tienen permiso hasta el **lunes 4**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-san-cristobal-monoxido-grupo-electrogeno",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "San Cristóbal: dos muertos por monóxido durante un corte de luz",
-   "resumen": "Una mujer de 64 años y un hombre de 75 fueron hallados sin vida en su casa. La principal hipótesis apunta a un grupo electrógeno que funcionaba adentro.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/tragedia-san-cristobal-dos-personas-murieron-inhalacion-monoxido-carbono-n681416",
-   "fecha": "2026-12-26T12:19:00-03:00",
-   "tanda": "2026-12-26-1318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Usás generador cuando se corta la luz? ¿Dónde lo ponés?",
-    "datoLocal": "Pasó en el norte de la provincia, pero sirve de alerta para cualquier casa: el generador va siempre afuera, porque el monóxido no se ve ni se huele.",
-    "ideaNota": "Hablar con bomberos de Rosario sobre cómo usar un generador sin riesgo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/dbe00dd6241645fd8ef7f086b9a6cc92/adjuntos/268/imagenes/003/939/0003939923/1200x675/smart/san-cristobal-santa-fe.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-san-cristobal-monoxido-grupo-electrogeno-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: is463940 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué se investiga en la casa",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "Una madre y sus hijos, internados",
-     "texto": "En la vivienda de **Juan B. Justo al 1200** también había una mujer con **dos hijos menores**. Los llevaron al SAMCo y, según la policía, están **estables**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Falta la pericia técnica",
-     "texto": "El oeste de la ciudad estaba **sin luz** y habrían prendido el equipo dentro de la casa. Trabaja la **PDI** y se esperaba a los **Zapadores** para confirmar el origen."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-esperanza-balneario-crecida-salado",
-   "cat": "alerta",
-   "volanta": "CRECIDA",
-   "titulo": "El Salado entró al camping de Esperanza y se frenó la temporada",
-   "resumen": "El municipio cerró el balneario de manera preventiva hasta que baje el río. No hay evacuados, pero siguen de cerca unas 20 casas de fin de semana.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/en-esperanza-clausuraron-el-balneario-municipal-la-crecida-del-rio-salado-n681417",
-   "fecha": "2026-12-26T13:06:00-03:00",
-   "tanda": "2026-12-26-1318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenías planeada una escapada a un camping de la provincia?",
-    "datoLocal": "Si pensabas ir a Esperanza estos días, el balneario y camping municipal está cerrado y sin fecha de reapertura.",
-    "ideaNota": "Relevar qué balnearios y campings cerca de Rosario están abiertos con el río alto"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/4380ca0ee1916bdb905ca85fc8dcf12c/adjuntos/268/imagenes/003/982/0003982550/1200x675/smart/balneario-esperanza.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-esperanza-balneario-crecida-salado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 652234 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué zonas están en la mira",
-   "carrusel": [
-    {
-     "etiqueta": "El cierre",
-     "titular": "Víboras y riesgo eléctrico",
-     "texto": "El intendente **Rodrigo Müller** explicó que el agua ya ocupó parte del predio y que preocupan las **víboras** y la electricidad. Reabrirá cuando el río **se normalice**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Los barrios bajo control",
-     "texto": "Vigilan **Villa Balneario** y cerca de **20 casas** próximas al río. La ciudad viene de un temporal que tiró **más de 80 árboles** y voló techos."
     }
    ]
   },
