@@ -1,7 +1,209 @@
 {
- "actualizado": "2026-12-25T22:19:06-03:00",
- "tanda": "2026-12-25-2219",
+ "actualizado": "2026-12-25T23:18:29-03:00",
+ "tanda": "2026-12-25-2318",
  "items": [
+  {
+   "id": "2026-12-25-alerta-roja-norte",
+   "cat": "alerta",
+   "volanta": "ALERTA ROJA",
+   "titulo": "Alerta roja en el norte: tormentas en Salta, Jujuy y Tucumán",
+   "resumen": "El Servicio Meteorológico subió al nivel máximo el aviso por tormentas para la madrugada y la mañana del sábado. Pueden caer entre 100 y 150 milímetros, con ráfagas y granizo.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/alerta-roja-llego-el-nino-salta-y-parte-del-norte-y-anticiparon-tormentas-severas-rafagas-y-posible-granizo-n258105",
+   "fecha": "2026-12-25T22:51:00-03:00",
+   "tanda": "2026-12-25-2318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o amigos en el norte? Contanos cómo están pasando la noche",
+    "datoLocal": "Si viajás al norte este sábado, chequeá las rutas antes de salir. En la ciudad de Salta, el teléfono municipal de emergencias es el 105.",
+    "ideaNota": "Hablar con rosarinos que estén de vacaciones en Salta, Jujuy o Tucumán y pedirles videos de la tormenta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.todojujuy.com/p/84fee3580f4527cdb8cf8e682ab1b821/adjuntos/227/imagenes/003/495/0003495872/790x0/smart/temporal-salta.jpg",
+     "fuente": "Todo Jujuy",
+     "credito": "Todo Jujuy (temporal de Nochebuena en Salta)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.todojujuy.com/p/2a6460360a7a507a78da5762ee374dd5/adjuntos/227/imagenes/003/495/0003495873/790x0/smart/granizo-cafayate.jpg",
+     "fuente": "Todo Jujuy",
+     "credito": "Todo Jujuy (granizo en Cafayate, Nochebuena)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/208265d28eb238d962a73d0b12db2196/adjuntos/326/imagenes/000/418/0000418820/1200x675/smart/alerta-roja-salta-capital-1.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-alerta-roja-norte-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ELG21 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá las zonas y los horarios críticos",
+   "carrusel": [
+    {
+     "etiqueta": "Las zonas",
+     "titular": "Tres provincias en el nivel máximo",
+     "texto": "El aviso abarca **Tucumán**, el **centro de Salta** y el **centro-este de Jujuy**. En la capital salteña el mayor riesgo empieza a la **1 de la madrugada**."
+    },
+    {
+     "etiqueta": "Lo que pasó",
+     "titular": "Venían de una Nochebuena difícil",
+     "texto": "La noche del 24 ya hubo **techos volados, granizo y calles inundadas** en Salta. **Rosario de Lerma** y **Cafayate** estuvieron entre los lugares más golpeados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-milei-extraordinarias-febrero",
+   "cat": "noticias",
+   "volanta": "CONGRESO",
+   "titulo": "El Gobierno piensa en febrero para volver a abrir el Congreso",
+   "resumen": "La idea oficial es llamar a sesiones extraordinarias antes de que arranquen las campañas provinciales. En el verano, Milei tendría recorridas por Neuquén y Chubut y un viaje a Davos.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/politica/milei-ya-tiene-recorridas-campana-programadas-y-evalua-el-proximo-llamado-extraordinarias-febrero-n258106",
+   "fecha": "2026-12-25T22:58:00-03:00",
+   "tanda": "2026-12-25-2318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué tema debería tratar primero el Congreso en 2027?",
+    "datoLocal": "La nota no menciona una visita a Rosario: las recorridas previstas son por Neuquén y Chubut, y Córdoba aparece como posibilidad.",
+    "ideaNota": "Consultar a diputados y senadores por Santa Fe qué temas quieren que se traten en febrero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/e500e00189259a13f7a97177125b926a/adjuntos/326/imagenes/000/418/0000418819/1200x675/smart/milei-gabinete.avif",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Milei.jpeg?w=920&h=520&crop=1",
+     "fuente": "Diario Río Negro",
+     "credito": "Diario Río Negro",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-milei-extraordinarias-febrero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 139904 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/8902403c8529daf4d7d9fd9155521dd0/adjuntos/326/imagenes/000/369/0000369599/790x0/smart/javier-milei-y-donald-trump.jfif",
+     "fuente": "C5N",
+     "credito": "X (@OPRArgentina)",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Enterate qué leyes quiere tratar",
+   "carrusel": [
+    {
+     "etiqueta": "Los temas",
+     "titular": "Qué leyes están en carpeta",
+     "texto": "Figuran la **ley Malvinas**, el **acuerdo comercial con Estados Unidos**, cambios en el **mercado de capitales** y otro régimen para inversiones. El llamado todavía no es oficial."
+    },
+    {
+     "etiqueta": "El verano",
+     "titular": "La agenda presidencial de enero",
+     "texto": "Milei viajaría al foro de **Davos del 18 al 22 de enero**. También planea actos en **Neuquén y Chubut**, y podría pasar por Córdoba."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-klusener-retiro",
+   "cat": "deporte",
+   "volanta": "RETIRO",
+   "titulo": "Klusener se retiró a los 43 y suena para el Talleres de Kudelka",
+   "resumen": "El goleador del ascenso cerró en Navidad una carrera de 22 años, con un paso por Atlético de Rafaela. Podría trabajar con el exentrenador de Newell’s, aunque el club no lo confirmó.",
+   "fuente": "Cba24n",
+   "url": "https://www.cba24n.com.ar/deportes/futbol/liga-argentina/gonzalo-klusener-anuncio-su-retiro-y-dejo-abierta-la-puerta-para-una-vuelta-a-la-t_a6b2f1a16dfedaf15ab23917f",
+   "fecha": "2026-12-25T22:38:00-03:00",
+   "tanda": "2026-12-25-2318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué goleador del ascenso no te olvidás más?",
+    "datoLocal": "Jugó en dos clubes santafesinos: Ben Hur, en 2007, y Atlético de Rafaela, en 2017-18. Ahora suena para trabajar con Kudelka, que viene de dirigir a Newell’s.",
+    "ideaNota": "Juntar a hinchas y exfutbolistas de la región para armar el equipo ideal de goleadores del ascenso"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/gonzalo-klusener-se-retiro-del-futbol-y-asoma-su-regreso-a-talleres-GCCJPAVTNBD6RKACDOQ6656ZJY.jpg?auth=4181059269719c40dffb89bb6fccb009350d348f313a28d94916ed7d44df6f16&width=767",
+     "fuente": "ElDoce",
+     "credito": "ElDoce",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariouno.com.ar/p/6a45b5eae00223084eeb291f17ebafba/adjuntos/298/imagenes/009/703/0009703702/1200x0/smart/gonzalo-klusener.jpg",
+     "fuente": "Diario UNO",
+     "credito": "Cristian Ortiz / Prensa FADEP",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/todo-indica-que-klusener-volvera-a-la-t-tras-confirmar-su-retiro-del-futbol-6L2M7KH5W5CH7AJ3AM3LC5QSQI.jpg?auth=f0cab66d7d96a50263104a3ec4eb7f48a226525bcf26fa95bad60d7fd7c284c4&width=767",
+     "fuente": "ElDoce",
+     "credito": "ElDoce",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariouno.com.ar/p/971c5c821b10a78e180a41d59aa2d0b8/adjuntos/298/imagenes/009/206/0009206731/1200x0/smart/klusener-2jpg.jpg",
+     "fuente": "Diario UNO",
+     "credito": "Axel Lloret / Diario UNO",
+     "licencia": "medio",
+     "relacion": "archivo"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/reel/DhYnfBXtWK1/",
+    "plataforma": "Instagram",
+    "autor": "@gonzaloklusener",
+    "credito": "Video: @gonzaloklusener en Instagram",
+    "nota": "Insertado en la nota de ElDoce: es el reel del propio jugador"
+   },
+   "carruselBajada": "Mirá los números de su carrera",
+   "carrusel": [
+    {
+     "etiqueta": "Su historia",
+     "titular": "Ídolo en Talleres, goles en el ascenso",
+     "texto": "En la T hizo **50 goles en 98 partidos** y logró **dos ascensos**, según Cba24n. Se despidió en FADEP de Mendoza, con **4 goles en 24 partidos** en 2026."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Su nombre suena para volver a la T",
+     "texto": "Medios cordobeses lo ubican en el cuerpo técnico de **Frank Kudelka**, que volvió a Talleres tras irse de Newell’s. **Falta el anuncio oficial**."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-maciel-adolescente-grave",
    "cat": "noticias",
@@ -1729,185 +1931,6 @@
      "etiqueta": "El pase",
      "titular": "Contrato hasta 2030",
      "texto": "Lo adelantó el periodista **César Luis Merlo**: firmaría hasta **junio de 2030**. Sería el **primer argentino** en llegar al Eldense desde que lo compró Messi."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-pauny-tractores-sueldos-atrasados",
-   "cat": "noticias",
-   "volanta": "CAMPO",
-   "titulo": "Armaron dos tractores y con esa venta cobraron parte del sueldo",
-   "resumen": "Son los 417 operarios de Pauny, en Las Varillas, Córdoba. Recibieron $263.500 cada uno y pasaron la Navidad con la planta tomada.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/25/una-fabrica-de-maquinaria-agricola-vendio-2-tractores-que-fabricaron-sus-trabajadores-para-pagarles-parte-de-los-sueldos-atrasados/",
-   "fecha": "2026-12-25T15:12:00-03:00",
-   "tanda": "2026-12-25-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está el trabajo en las fábricas de tu zona?",
-    "datoLocal": "La crisis del sector toca cerca: la nota también menciona dificultades en Vassalli, la fábrica de cosechadoras de Firmat.",
-    "ideaNota": "Ir a Firmat y hablar con trabajadores de Vassalli sobre cómo cierran el año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/d40d4ba1-99c6-4ca7-a054-a3f61f88eb31.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://canalc.com.ar/wp-content/uploads/2026/11/Tractor-Pauny.jpg",
-     "fuente": "Canal C",
-     "credito": "Canal C",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-pauny-tractores-sueldos-atrasados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Alexas_Fotos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto cobraron y qué deben",
-   "carrusel": [
-    {
-     "etiqueta": "El acuerdo",
-     "titular": "Terminaron las máquinas ellos mismos",
-     "texto": "Las compró la firma **Maqvial** y cada trabajador cobró **$263.500**. Según Infobae, llevan **más de tres meses** sin recibir el sueldo completo."
-    },
-    {
-     "etiqueta": "La crisis",
-     "titular": "Cheques rechazados y futuro abierto",
-     "texto": "La empresa acumula **325 cheques rechazados** por más de **$2.449 millones**. Analiza sumar inversores, ir a un concurso preventivo o vender toda la firma."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-carlos-diaz-psicologo-maradona-chats",
-   "cat": "noticias",
-   "volanta": "MARADONA",
-   "titulo": "El psicólogo de Diego mostró chats y cuestionó su condena",
-   "resumen": "Carlos Díaz recibió 4 años de prisión por la muerte de Maradona. Publicó mensajes de un grupo de WhatsApp y sostuvo que el fallo fue mediático.",
-   "fuente": "Noticias Argentinas",
-   "url": "https://noticiasargentinas.com/sociedad/carlos-diaz-defendio-su-trabajo-como-psicologo-de-maradona-y-cuestiono-el-fallo---fue-mediatico-_a6b2ec6fe54cba3ee11ee9d00",
-   "fecha": "2026-12-25T17:24:00-03:00",
-   "tanda": "2026-12-25-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece que se hizo justicia por Diego?",
-    "datoLocal": "La condena todavía no está firme: Díaz espera que la revisen instancias superiores.",
-    "ideaNota": "Consultar a un penalista rosarino sobre qué puede pasar con las apelaciones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/CFMJJGU4IRCXNB4DCR6LNWC7GY.JPG?auth=8ce7deb67e9e6fcf53be0c2055b6472bef974c97a24a7008f50fd04ae8ddca41&smart=true&width=1000&quality=85",
-     "fuente": "Infobae",
-     "credito": "Agustín Marcarian / Reuters",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/3CXKFYU3XZFNLKMHE4ELZ5QX6A.jpg?auth=2479f384a32e18397d87ffadc64ebdcab1ab363105498b91143c769334799c12&smart=true&width=1000&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/SSAKT2LND5D3RCGWL3XIQPHLBU.JPG?auth=010818c4c76c37aff85e7fcc8f5b5a64d4c803a8cbc4c82a1a605491521c2afd&smart=true&width=1000&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-carlos-diaz-psicologo-maradona-chats-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dicen él y los jueces",
-   "carrusel": [
-    {
-     "etiqueta": "Su defensa",
-     "titular": "Qué mostró Carlos Díaz",
-     "texto": "Difundió capturas de un grupo con **la familia y los médicos**. Afirma que solo **compartía ideas** y que no tenía autoridad sobre los enfermeros."
-    },
-    {
-     "etiqueta": "El fallo",
-     "titular": "Por qué lo condenaron",
-     "texto": "El tribunal de San Isidro le dio **4 años** por **homicidio culposo**. Entendió que faltó a su deber de cuidado con una pauta sobre los enfermeros, y que no la corrigió."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-libra-milei-pedido-investigacion",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "$LIBRA: piden investigar lo que dijo Milei en la nota con Rosemblat",
-   "resumen": "El abogado Gregorio Dalbón se presentó ante la Procuraduría de Investigaciones Administrativas. En Diputados anuncian que ampliarán un pedido de juicio político.",
-   "fuente": "La Gaceta",
-   "url": "https://www.lagaceta.com.ar/nota/1168445/politica/causa-libra-denuncian-milei-haber-admitido-compromiso-para-promocionar-criptomoneda.html",
-   "fecha": "2026-12-25T11:27:00-03:00",
-   "tanda": "2026-12-25-1718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste la entrevista completa? ¿Qué te pareció?",
-    "datoLocal": "El sobreseimiento de Milei en la causa, dictado en octubre, todavía no está firme.",
-    "ideaNota": "Pedirle a un abogado penalista de Rosario que explique qué puede pasar con la causa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/f84a09b331cf2038e9a1b188d6fe7fd6/adjuntos/326/imagenes/000/418/0000418024/790x0/smart/javier-milei-pedro-rosemblat.jpeg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/1c7cd436cb1eaa98bddf5cf63b8383d5/adjuntos/326/imagenes/000/407/0000407528/790x0/smart/javier-milei.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-libra-milei-pedido-investigacion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WorldSpectrum / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué dijo y qué puede pasar",
-   "carrusel": [
-    {
-     "etiqueta": "Qué dijo",
-     "titular": "La frase que originó el pedido",
-     "texto": "El Presidente contó en la entrevista del **23 de diciembre** que se había comprometido a hacer el posteo, y nombró a **Davis** y **Novelli**, impulsores de la cripto."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "La Justicia y el Congreso",
-     "texto": "Milei fue **sobreseído en octubre**, sin fallo firme. Dalbón quiere que citen a **Rosemblat** como testigo. El diputado Paulón prevé ampliar su proyecto el **lunes 28**."
     }
    ]
   },
