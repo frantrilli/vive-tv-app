@@ -1,7 +1,477 @@
 {
- "actualizado": "2026-12-26T13:18:54-03:00",
- "tanda": "2026-12-26-1318",
+ "actualizado": "2026-12-26T14:17:40-03:00",
+ "tanda": "2026-12-26-1417",
  "items": [
+  {
+   "id": "2026-12-26-motociclistas-mitad-fallecidos-2026",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Casi la mitad de los muertos en el tránsito en 2026 iba en moto",
+   "resumen": "Es el balance preliminar de la Agencia Provincial de Seguridad Vial. La mayoría eran varones de 15 a 35 años y muchos viajaban sin casco. En Rosario lo usa cerca del 80%.",
+   "fuente": "Versión Rosario",
+   "url": "https://www.versionrosario.com.ar/casi-la-mitad-de-los-fallecidos-en-accidentes-de-transito-en-2026-eran-motociclistas/",
+   "fecha": "2026-12-26T11:57:00-03:00",
+   "tanda": "2026-12-26-1417",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ves más o menos gente con casco en tu barrio?",
+    "datoLocal": "En Rosario, el uso del casco ronda el 80%, según el secretario Carlos Torres. Los choques fatales en moto se dan sobre todo en zonas urbanas.",
+    "ideaNota": "Pararse en una esquina con mucho tránsito y contar cuántos motociclistas pasan con casco y cuántos sin"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/2a82145a3c5acb828531b0879d030024/adjuntos/268/imagenes/003/976/0003976010/1200x0/smart/accidente-blas-parera-larrea-dos-motos.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/3e2572c8b0a0f38a8c8cc7960a24a931/adjuntos/268/imagenes/003/938/0003938932/1200x0/smart/accidente-moto-colectivo-san-lorenzo.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/21bd8b2f0fbf36fd6996fce053fc8314/adjuntos/268/imagenes/003/953/0003953519/1200x0/smart/accidente-aristobulo-del-valle-y-risso-chocaron-una-camioneta-y-una-moto.png",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-motociclistas-mitad-fallecidos-2026-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Surprising_Media / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes son las víctimas",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Un total parecido al de 2025",
+     "texto": "La Provincia calcula que el año cerrará con una cifra cercana a los **356 muertos** de 2025. El dato es **provisorio**: consolidarlo puede llevar algunos meses."
+    },
+    {
+     "etiqueta": "Las causas",
+     "titular": "El factor humano pesa más que todo",
+     "texto": "Según Carlos Torres, **8 o 9 de cada 10** siniestros se explican por lo que hace quien maneja: **celular**, alcohol, velocidad y sobrepasos indebidos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-parana-santa-fe-5-67-evacuacion",
+   "cat": "alerta",
+   "volanta": "LA CRECIDA",
+   "titulo": "El Paraná llegó a 5,67 en Santa Fe: faltan 3 cm para evacuación",
+   "resumen": "El río subió otros 3 centímetros entre las 6 y las 12 de este sábado en el puerto de la capital provincial. El Salado también creció con fuerza en Recreo.",
+   "fuente": "UNO Santa Fe",
+   "url": "https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-santa-fe-el-rio-llego-567-metros-y-quedo-solo-tres-centimetros-del-nivel-evacuacion-n10299643.html",
+   "fecha": "2026-12-26T13:52:00-03:00",
+   "tanda": "2026-12-26-1417",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís cerca del río? Mandanos una foto de cómo está hoy el Paraná",
+    "datoLocal": "En Rosario el último dato publicado es de 5,01 metros, apenas arriba del alerta. El INA proyecta 5,15 para el 5 de enero; la evacuación acá se fija en 5,30.",
+    "ideaNota": "Recorrer la costa central y el Remanso Valerio para mostrar hasta dónde llegó el agua"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a6fa16524cbc934300902a8e7953eacd/adjuntos/204/imagenes/103/496/0103496674/crecida-rio-parana.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ac3bac489ac491323ad29f7e2fabbb50/adjuntos/204/imagenes/103/607/0103607231/rio-parana-karina-moya-santa-fe-fotografas.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/9765f3a4ff11351c5d210b08fb224733/adjuntos/268/imagenes/003/977/0003977622/1200x0/smart/kayak-laguna-setubal-santa-fe.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe (laguna Setúbal)",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/819c767f-b061-41fc-8049-548325582fed.webp",
+     "fuente": "El Ciudadano",
+     "credito": "Juan José García / El Ciudadano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-parana-santa-fe-5-64-evacuacion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Peggychoucair / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto subió en seis horas",
+   "carrusel": [
+    {
+     "etiqueta": "El río hoy",
+     "titular": "De 5,64 a 5,67 en una mañana",
+     "texto": "La evacuación arranca en **5,70 metros**. En Recreo, el Salado trepó **51 centímetros** durante la jornada y llegó a **4,52**."
+    },
+    {
+     "etiqueta": "La ciudad",
+     "titular": "329 personas en centros municipales",
+     "texto": "Son **284** en Alto Verde y **45** en Colastiné Sur, y **132** son menores. El viernes no hubo ingresos nuevos y las estaciones de bombeo estaban operativas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-prision-preventiva-banda-avionetas",
+   "cat": "noticias",
+   "volanta": "NARCOTRÁFICO",
+   "titulo": "Avionetas con cocaína: los diez detenidos seguirán presos",
+   "resumen": "El juez federal Walter Rodríguez les dictó la prisión preventiva. Entre los imputados hay un exjefe antinarcóticos de la Policía de Santa Fe y un expresidente comunal.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/prision-preventiva-los-10-detenidos-la-banda-que-traia-cocaina-avionetas-n681419",
+   "fecha": "2026-12-26T13:39:00-03:00",
+   "tanda": "2026-12-26-1417",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué controles te parece que faltan en las rutas y pistas de la provincia?",
+    "datoLocal": "Uno de los trece allanamientos fue en Roldán, a pocos kilómetros de Rosario. Los otros, en Santa Fe, Laguna Paiva, Esperanza, Huanqueros y San Justo.",
+    "ideaNota": "Consultar a un especialista cómo se controlan las pistas rurales en la provincia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.cfin.com.ar/wp-content/uploads/2026/12/pdi-narcotrafico-cocaina1-1024x615.jpeg",
+     "fuente": "CFIN",
+     "credito": "CFIN",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/d5c0e488467cef01b5e87d0e1eca2a50/adjuntos/204/imagenes/103/611/0103611362/642x0/smart/01.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "PDI Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/288cf571dd523dd764aabed7ac57110e/adjuntos/204/imagenes/103/611/0103611342/642x0/smart/3db37f65-d0be-4e92-90be-6e1ee245aa3a.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a6634ee4cc35c411cdeaa99598a8c8f3/adjuntos/204/imagenes/103/611/0103611358/642x0/smart/03.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "PDI Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-prision-preventiva-banda-avionetas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: InsightPhotography / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué los acusan",
+   "carrusel": [
+    {
+     "etiqueta": "La causa",
+     "titular": "910 kilos de cocaína secuestrados",
+     "texto": "El fiscal **Roberto Salúm** los acusa de asociación ilícita, contrabando agravado con aeronaves y tráfico. Hubo **trece allanamientos** de la PDI y Gendarmería."
+    },
+    {
+     "etiqueta": "Los nombres",
+     "titular": "Un expolicía y un exjefe comunal",
+     "texto": "Fuentes judiciales señalan como jefe a **Martín Mansilla**, ex Antinarcóticos. También está imputado **Walter Sola**, de Villa Saralegui. Todavía **no hay condena**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-jimena-baron-trasplante-rinon",
+   "cat": "noticias-am",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "Jimena Barón contó que le trasplantaron un riñón",
+   "resumen": "La operación fue el 21 de diciembre en la Fundación Favaloro. La artista reveló que atravesaba el problema de salud en privado desde hacía tres años y dijo que está muy bien.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/espectaculos/tras-la-preocupacion-por-su-salud-jimena-baron-confirmo-que-recibio-un-trasplante-de-rinon_625126",
+   "fecha": "2026-12-26T13:56:00-03:00",
+   "tanda": "2026-12-26-1417",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le dejás un mensaje de fuerza a Jimena?",
+    "datoLocal": "La donante fue Mari, niñera de la familia según La Gaceta. Es una buena puerta para hablar de la donación de órganos entre personas vivas.",
+    "ideaNota": "Consultar a un nefrólogo de Rosario cómo es donar un riñón en vida y quiénes pueden hacerlo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/jimena-baron-se-sometio-a-un-trasplante-de-rinon-RW4GOQYTF5AEFAQA2OL7W2W6ZY.png?auth=4080969f0cbd0030616d102c3898cb2b2fbc9138e0e61927c3ce2b4dca61f5a8&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Instagram @jmena",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/959eaa68-dfb6-4bd1-9a45-e0c0c0248fd1.jpg?width=1200&height=667",
+     "fuente": "Cadena 3",
+     "credito": "Agencia NA / redes sociales",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/8d4779753e13362245b9ce5915304f74/adjuntos/268/imagenes/003/982/0003982549/1200x675/smart/jimena-baron.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-jimena-baron-trasplante-rinon-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: sasint / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/p/Dha0jDvmALW/",
+    "plataforma": "Instagram",
+    "autor": "@jmena",
+    "credito": "Instagram: @jmena",
+    "nota": "Posteo original insertado en la nota de Cadena 3. Es una galería de fotos; no confirmamos que tenga video"
+   },
+   "carruselBajada": "Conocé quién fue la donante",
+   "carrusel": [
+    {
+     "etiqueta": "La donante",
+     "titular": "Mari, alguien muy cercana",
+     "texto": "Barón la presentó solo como **Mari**: “El 21 de diciembre Mari me salvó la vida”. **La Gaceta** la identifica como una **niñera de la familia**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Una pausa en las redes",
+     "texto": "Tiene **39 años**, agradeció al equipo de la **Favaloro** y avisó que se aleja de las redes para recuperarse. Su hermano Federico había dejado un reality por su internación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-camioneta-pileta-ruta-e55",
+   "cat": "viral",
+   "volanta": "CÓRDOBA",
+   "titulo": "Chocó en la ruta y la camioneta terminó en una pileta",
+   "resumen": "Fue el viernes a la noche en la ruta E-55, a la altura de Valle del Sol. Entre los dos vehículos viajaban siete personas y solo una sufrió heridas leves.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/una-camioneta-choco-contra-un-auto-y-termino-dentro-de-la-pileta-de-un-complejo_625151",
+   "fecha": "2026-12-26T13:20:00-03:00",
+   "tanda": "2026-12-26-1417",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál fue el choque más insólito que viste?",
+    "datoLocal": "Fue en el kilómetro 9,5 de la E-55, en Córdoba. Si viajás para ese lado en las vacaciones, tené en cuenta ese tramo.",
+    "ideaNota": "Armar una placa con consejos para manejar en las sierras durante el verano"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/6fd5751f-de93-4c9d-bf44-ce9cda292c22.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Foto: Policía",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-camioneta-pileta-ruta-e55-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Aquilatin / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue la secuencia",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Un auto, un árbol y al agua",
+     "texto": "Una **Toyota Hilux** impactó contra un **Fiat Linea**, después dio contra un árbol y cayó en la pileta de un **complejo de eventos**."
+    },
+    {
+     "etiqueta": "Los ocupantes",
+     "titular": "Siete personas, dos menores",
+     "texto": "El acompañante de la camioneta tuvo **heridas leves** y lo atendieron en el lugar. El resto salió **ileso**. La Policía investiga cómo ocurrió."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-depositos-dolares-record",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "Dólares en el banco: el nivel más alto desde la convertibilidad",
+   "resumen": "Los depósitos privados pasaron los US$ 45.000 millones, según datos del Banco Central. En 23 días hábiles sumaron US$ 2.347 millones.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/politica-y-economia/los-depositos-privados-en-dolares-alcanzaron-su-nivel-mas-alto-desde-la-convertibilidad_625154",
+   "fecha": "2026-12-26T14:03:00-03:00",
+   "tanda": "2026-12-26-1417",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Si te sobra algo del aguinaldo, ¿lo guardás en pesos o en dólares?",
+    "datoLocal": "Una parte del medio aguinaldo se usó para comprar dólares, según la consultora Analytica. También influye cómo tributan los saldos al 31 de diciembre.",
+    "ideaNota": "Preguntar en la peatonal Córdoba qué hizo la gente con el aguinaldo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/f86ed0cf-a1a4-440c-b71a-6f9c0d0a4d7c.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/la-suba-del-billete-desperto-el-apetito-y-mucho-GFZSW2Y3OJFZDIULW2CSPC2F44.JPG?auth=a3b09e967e9fe5ca09a4b2cee673c8ec897e1fc24c72c286af96c4dcb588a0ea&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Shutterstock / La Nación",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://canciller-app.tadevel-cdn.com/hostname/elcanciller.com/api/v1/image/article/6b2fced74d49c7e62e573992/facebook?v=111b707465cdea194f574574b57e9c93&s=ee4593bfca03ba191dc3f20fd27f936c",
+     "fuente": "El Canciller",
+     "credito": "Foto: NA",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-depositos-dolares-record-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pasja1000 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de por qué suben",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "US$ 8.300 millones más en el año",
+     "texto": "El 16 de noviembre había **US$ 42.939 millones** y ahora son **US$ 45.286 millones**. La suba frente al cierre de 2025 es de **US$ 8.300 millones**."
+    },
+    {
+     "etiqueta": "Las razones",
+     "titular": "Aguinaldo, cobertura e impuestos",
+     "texto": "Pesan el **aguinaldo**, la búsqueda de cobertura y **Bienes Personales**. El crédito en dólares, en cambio, lleva **tres meses** casi sin moverse."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-itati-evacuados-crecida",
+   "cat": "alerta",
+   "volanta": "EL LITORAL",
+   "titulo": "Itatí, bajo el agua: el Paraná superó la marca de 1998",
+   "resumen": "El río tocó los 8,98 metros en la localidad correntina y hay cerca de 400 personas fuera de sus casas. En el barrio Ibiray quedaron aisladas unas 250.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/actualidad/la-crecida-del-rio-parana-golpea-fuerza-corrientes-itati-tiene-casi-400-evacuados-y-barrios-agua-n681399",
+   "fecha": "2026-12-26T11:27:00-03:00",
+   "tanda": "2026-12-26-1417",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o amigos en la zona inundada? Contanos cómo están",
+    "datoLocal": "Es el mismo río que tiene a Rosario en alerta. Si tenías reserva en Paso de la Patria, consultá antes de viajar: se cancelaron miles.",
+    "ideaNota": "Buscar rosarinos con familia en Corrientes y averiguar si en la ciudad se juntan donaciones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/71f0399ad7cb4b1cdb040291cd083bb5/adjuntos/268/imagenes/003/982/0003982510/978x0/smart/itati.png",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/108484f073b815aa6db6e0c631490636/adjuntos/268/imagenes/003/982/0003982515/931x0/smart/image.png",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe (Paso de la Patria)",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.diariopanorama.com/fotos/notas/2026/12/26/corrientes-bajo-agua-577470-094612.jpg",
+     "fuente": "Diario Panorama",
+     "credito": "Diario Panorama",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/21/-KPiuTyhg_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-itati-evacuados-crecida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Schwoaze / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá hasta dónde llegó el río",
+   "carrusel": [
+    {
+     "etiqueta": "Itatí",
+     "titular": "Más alto que en la gran creciente",
+     "texto": "En 1998 el agua había llegado a **8,31 metros**. Esta vez el pico fue de **8,98** y después bajó apenas, a **8,81**. Se esperan más lluvias."
+    },
+    {
+     "etiqueta": "Alrededores",
+     "titular": "Paso de la Patria, muy golpeada",
+     "texto": "El periodista local **Esteban Brítez** calcula que cerca del **70%** del pueblo está inundado. Algunos vecinos se quedan en los **techos** por miedo a los robos."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-agua-norte-noroeste-buzos-acueducto",
    "cat": "ahora",
@@ -243,63 +713,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Los barrios bajo control",
      "texto": "Vigilan **Villa Balneario** y cerca de **20 casas** próximas al río. La ciudad viene de un temporal que tiró **más de 80 árboles** y voló techos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-jimena-baron-internada-favaloro",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Jimena Barón está internada en la Favaloro: no hay parte médico",
-   "resumen": "La cantante y actriz ingresó el viernes. Periodistas de espectáculos hablan de una operación delicada, pero ni ella ni la clínica informaron el motivo.",
-   "fuente": "La Gaceta",
-   "url": "https://www.lagaceta.com.ar/nota/1168577/espectaculos/internaron-jimena-baron-clinica-favaloro-trascendio-debera-ser-operada.html",
-   "fecha": "2026-12-26T12:25:00-03:00",
-   "tanda": "2026-12-26-1318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le dejás un mensaje de fuerza a Jimena?",
-    "datoLocal": "Es uno de los temas del día en los portales de espectáculos. Por ahora no hay diagnóstico confirmado: conviene esperar la palabra oficial.",
-    "ideaNota": "Seguir el parte oficial y actualizar la placa solo con información confirmada"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/8d4779753e13362245b9ce5915304f74/adjuntos/268/imagenes/003/982/0003982549/1200x675/smart/jimena-baron.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2025/11/12/trim/950/534/jimena-baron-2136589.jpg",
-     "fuente": "Exitoína",
-     "credito": "Exitoína / Perfil (redes)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-jimena-baron-internada-favaloro-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mspark0 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de lo que está confirmado",
-   "carrusel": [
-    {
-     "etiqueta": "Lo que se sabe",
-     "titular": "Internada desde el viernes",
-     "texto": "Tiene **39 años** y está en la **Clínica Favaloro**. La noticia empezó a circular en redes y después la confirmó la periodista **Fernanda Iglesias**."
-    },
-    {
-     "etiqueta": "La familia",
-     "titular": "Su hermano dejó un reality",
-     "texto": "**Fede Barón** abandonó “Atrapados” por la salud de su hermana. El **motivo de la internación** no se informó y la operación, por ahora, es un trascendido."
     }
    ]
   },
@@ -1003,71 +1416,6 @@
    ]
   },
   {
-   "id": "2026-12-26-parana-santa-fe-5-64-evacuacion",
-   "cat": "alerta",
-   "volanta": "LA CRECIDA",
-   "titulo": "El Paraná marca 5,64 en Santa Fe: a 6 cm del nivel de evacuación",
-   "resumen": "El río sigue en suba en el puerto de la capital provincial, donde ya hay 329 personas en centros municipales. En Rosario también supera los 5 metros.",
-   "fuente": "UNO Santa Fe",
-   "url": "https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-santa-fe-el-rio-esta-seis-centimetros-del-nivel-evacuacion-n10299607.html",
-   "fecha": "2026-12-26T09:21:00-03:00",
-   "tanda": "2026-12-26-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís cerca del río? Mandanos una foto de cómo está hoy el Paraná",
-    "datoLocal": "En Rosario el Paraná también está arriba de los 5 metros. El Instituto Nacional del Agua espera niveles altos hasta los últimos días del año.",
-    "ideaNota": "Recorrer la costa central y el Remanso Valerio para mostrar hasta dónde llegó el agua"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ac3bac489ac491323ad29f7e2fabbb50/adjuntos/204/imagenes/103/607/0103607231/rio-parana-karina-moya-santa-fe-fotografas.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/9765f3a4ff11351c5d210b08fb224733/adjuntos/268/imagenes/003/977/0003977622/1200x0/smart/kayak-laguna-setubal-santa-fe.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe (laguna Setúbal)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/819c767f-b061-41fc-8049-548325582fed.webp",
-     "fuente": "El Ciudadano",
-     "credito": "Juan José García / El Ciudadano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-parana-santa-fe-5-64-evacuacion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Peggychoucair / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la crecida",
-   "carrusel": [
-    {
-     "etiqueta": "El río hoy",
-     "titular": "Subió 40 cm en los últimos días",
-     "texto": "El puerto de Santa Fe midió **5,64 metros**. La alerta corre desde 5,30 y la evacuación, desde **5,70**. El Salado también crece: está en 4,01 en Recreo."
-    },
-    {
-     "etiqueta": "La ciudad",
-     "titular": "329 personas fuera de sus casas",
-     "texto": "Hay **284** en Alto Verde y **45** en Colastiné Sur; 132 son menores. El municipio tiene **80 bombas** instaladas y atiende consultas en el 0800 777 5000."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-papa-noel-paramotor-el-trebol",
    "cat": "viral",
    "volanta": "VIRAL",
@@ -1136,63 +1484,6 @@
      "etiqueta": "El vuelo",
      "titular": "Remeras que caían del cielo",
      "texto": "Pasó por **Landeta** y **El Trébol**, y soltó remeras con pequeños paracaídas. En 2027 piensa ampliar el recorrido a **otros pueblos**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-propuesta-casamiento-lluvia-santa-fe",
-   "cat": "viral",
-   "volanta": "SANTA FE",
-   "titulo": "Se arrodilló bajo el diluvio y le pidió casamiento en Navidad",
-   "resumen": "Leo sorprendió a Selena en la vereda, el mismo día en que ella cumplía años. Están juntos hace unos diez años y ya piensan en la fecha.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/propuesta-navidad-un-santafesino-le-propuso-matrimonio-su-novia-la-lluvia-n681360",
-   "fecha": "2026-12-25T18:45:00-03:00",
-   "tanda": "2026-12-26-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál fue la propuesta más loca que te hicieron o que viste?",
-    "datoLocal": "Son de la ciudad de Santa Fe: él es mecánico y ella, profesora de folclore. Se casarían en octubre o noviembre de 2027.",
-    "ideaNota": "Salir a la peatonal a juntar historias de pedidos de casamiento de parejas rosarinas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/4d07d906ee05dee1abc787f53dde8ba1/adjuntos/268/imagenes/003/982/0003982488/1200x0/smart/navidad-propuesta-la-lluvia.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/22/ze2R7JZJX_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Flavio Raina / El Litoral (temporal en Santa Fe, 22 de diciembre)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-propuesta-casamiento-lluvia-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Horacio30 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la historia de Leo y Selena",
-   "carrusel": [
-    {
-     "etiqueta": "El momento",
-     "titular": "Empapados y a puro llanto",
-     "texto": "Esperaban a los padres de él en la casa de la **suegra** cuando Leo se arrodilló. Selena sospechaba algo, pero no así. Dijo que **sí**, entre lágrimas."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Boda, casa y motorhome",
-     "texto": "Quieren casarse en **octubre o noviembre**, construir su casa y recorrer el país en un **colectivo** hecho motorhome. En la familia ya hay **cinco gatos**."
     }
    ]
   },
@@ -1384,71 +1675,6 @@
    ]
   },
   {
-   "id": "2026-12-26-milei-iglesias-olivos-navidad",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "Milei abrió Olivos en Navidad: el primer invitado fue Iglesias",
-   "resumen": "El embajador ante Bélgica y la Unión Europea se llevó un libro del Presidente, dedicado. Después salió a respaldar su reelección en redes.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/26/quien-fue-el-primer-invitado-que-recibio-javier-milei-en-la-quinta-de-olivos-durante-navidad/",
-   "fecha": "2026-12-26T08:30:00-03:00",
-   "tanda": "2026-12-26-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema le plantearías al Presidente si te invitara a Olivos?",
-    "datoLocal": "No hubo anuncios que cambien algo en Rosario: hablaron del panorama político y económico y de 2027, año electoral.",
-    "ideaNota": "Preguntar en la peatonal qué temas quieren los rosarinos en la agenda de 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/25/0iWPY6jO__1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "@FerIglesias / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/01/26/trim/1280/720/fernando-iglesias-2175428.jpg",
-     "fuente": "Perfil",
-     "credito": "CEDOC / Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/14/po4DDZPaz_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Reuters / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-milei-iglesias-olivos-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: SamuelFJohanns / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué hablaron en Olivos",
-   "carrusel": [
-    {
-     "etiqueta": "La visita",
-     "titular": "Economía, política y un regalo",
-     "texto": "Milei le firmó un ejemplar de **“La moral como política de Estado”**. Repasaron la situación del país y las perspectivas para **2027**."
-    },
-    {
-     "etiqueta": "En las redes",
-     "titular": "El mensaje que compartió Milei",
-     "texto": "**Iglesias** contó el encuentro en X y el Presidente lo reposteó con la sigla **MAGA**, asociada a Donald Trump. El embajador apoyó un segundo mandato."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-newells-real-madrid-preventa",
    "cat": "deporte",
    "volanta": "NEWELL’S",
@@ -1632,71 +1858,6 @@
      "etiqueta": "Lo que falta saber",
      "titular": "El origen, sin precisiones",
      "texto": "La ruta **14** siguió cortada unos minutos más después del control. Los reportes no detallan **dónde empezó** la fuga ni por qué."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-tucuman-alerta-roja-calles-inundadas",
-   "cat": "alerta",
-   "volanta": "TEMPORAL",
-   "titulo": "Otra vez Tucumán: calles inundadas y árboles caídos",
-   "resumen": "La tormenta volvió a pegar en la madrugada del sábado, dos días después del temporal de Nochebuena. Hay alertas en 10 provincias y el norte de Santa Fe está en nivel naranja.",
-   "fuente": "La Gaceta",
-   "url": "https://www.lagaceta.com.ar/nota/1168551/sociedad/tucuman-continua-bajo-alerta-roja-fuertes-lluvias-rafagas-viento-golpean-provincia.html",
-   "fecha": "2026-12-26T07:50:00-03:00",
-   "tanda": "2026-12-26-0818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia en Tucumán o en el norte santafesino? Contanos cómo están",
-    "datoLocal": "La alerta naranja alcanza solo al norte de la provincia de Santa Fe: se esperan entre 40 y 100 milímetros, con ráfagas de más de 90 km/h. Si viajás para ese lado, revisá las rutas antes.",
-    "ideaNota": "Hablar con rosarinos que estén de vacaciones en el norte y pedirles videos propios de la tormenta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elmonterizo.com/storage/articles/267809.webp",
-     "fuente": "El Monterizo",
-     "credito": "El Monterizo",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.eltucumano.com/fotos/cache/notas/2026/12/25/818x460_261225183110_20073.jpg",
-     "fuente": "El Tucumano",
-     "credito": "Municipalidad de San Miguel de Tucumán (imagen ilustrativa)",
-     "licencia": "oficial",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/b4e07f84-6d6d-4214-a30d-81a878e42553.jpg?width=1200&height=798",
-     "fuente": "Cadena 3",
-     "credito": "NA / Archivo",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-tucuman-alerta-roja-calles-inundadas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AllThingsCoastal / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las zonas y hasta cuándo sigue",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "El agua volvió antes del amanecer",
-     "texto": "Empezó **después de las 5**. Hubo calles anegadas en la **capital y Yerba Buena**, y árboles y postes caídos en el Gran San Miguel. Se espera que afloje hacia la noche."
-    },
-    {
-     "etiqueta": "El mapa",
-     "titular": "Rojo en tres provincias",
-     "texto": "**Tucumán, Salta y Jujuy** tienen sectores en rojo, con hasta **150 milímetros** previstos. El **norte de Santa Fe**, Chaco, Corrientes y Santiago del Estero, en naranja."
     }
    ]
   },
@@ -2253,63 +2414,6 @@
    ]
   },
   {
-   "id": "2026-12-26-san-bernardo-golpiza-detenido",
-   "cat": "noticias",
-   "volanta": "LA COSTA",
-   "titulo": "Golpiza en San Bernardo: un detenido y otro joven prófugo",
-   "resumen": "La víctima, de 23 años, quedó inconsciente en plena avenida el sábado 19. Ya recibió el alta. Por el ataque cayó un joven de su misma edad en Mar de Ajó y buscan a otro de 18.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/golpearon-a-un-joven-en-san-bernardo-hasta-dejarlo-inconsciente-hay-un-detenido-y-buscan-a-un-sospechoso/",
-   "fecha": "2026-12-26T04:58:00-03:00",
-   "tanda": "2026-12-26-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué habría que cambiar para que salir de noche en la costa sea más seguro?",
-    "datoLocal": "Las notas no mencionan a rosarinos involucrados. El dato útil si viajás: fue sobre la avenida San Bernardo, entre Salta y Tucumán.",
-    "ideaNota": "Hablar con familias y grupos de jóvenes rosarinos que veranean en la costa sobre cómo se cuidan de noche"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pxcdn.0223.com.ar/f/122026/1798226783951.jpeg?&cw=600&ch=365",
-     "fuente": "0223",
-     "credito": "0223 (el detenido, con el rostro tapado)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/7KZYAWG4NRF2DGDIXCGX3AN6HQ.png?auth=23f7888ba5b02b9314596b592b0e184e9691105fa0e0485251193a581749463f&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae (zona del ataque)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://telegrafo.com.ar/wp-content/uploads/San-Bernardo-cayo-uno-de-los-acusados-por-una-violenta-golpiza.jpeg",
-     "fuente": "El Telégrafo",
-     "credito": "El Telégrafo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    }
-   ],
-   "carruselBajada": "Enterate cómo sigue la causa",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "Lo desmayaron en la avenida",
-     "texto": "Un grupo lo interceptó y le pegó hasta dejarlo **inconsciente**. Sufrió un **corte en el labio** y sus amigos lo llevaron a un centro de salud. El motivo **no está claro**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Lesiones agravadas",
-     "texto": "La policía hizo **dos allanamientos** y secuestró un celular. El sospechoso de **18 años** tiene pedido de captura. Investiga el fiscal **Gustavo Mascioli**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-maciel-adolescente-grave",
    "cat": "noticias",
    "volanta": "MACIEL",
@@ -2509,71 +2613,6 @@
      "etiqueta": "La causa",
      "titular": "Cumple arresto domiciliario",
      "texto": "En noviembre lo condenaron a **12 años de prisión** por el homicidio de **Cristian Díaz**, ocurrido en 2018 en Villa Lugano."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-linea-de-la-costa-todos-los-dias",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "A la playa en colectivo: la Línea de la Costa ya sale a diario",
-   "resumen": "Desde este viernes el servicio que une el centro con los balnearios circula todos los días. Sigue así hasta principios de marzo.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/llego-el-verano-la-linea-la-costa-ya-comenzo-funcionar-todos-los-dias-n10299539.html",
-   "fecha": "2026-12-25T15:28:00-03:00",
-   "tanda": "2026-12-25-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vas a la costa en colectivo, en auto o en bici?",
-    "datoLocal": "Sale a las 8 de Rioja y Belgrano y el último coche parte 21:35 de Costa Alta. El trasbordo con otras líneas urbanas es gratis.",
-    "ideaNota": "Hacer el recorrido completo arriba del colectivo y hablar con los pasajeros"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/9a61e183af8020f1c5ea338f2bae1222/adjuntos/203/imagenes/103/613/0103613344/1200x675/smart/linea-la-cost.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798127733163/sites/rosario3/img/2022/12/06/micro.jpg_25343506.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1766055413182/sites/rosario3/img/2025/12/18/chapuzon.jpg_674070907.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-linea-de-la-costa-todos-los-dias-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlarconAudiovisual / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los horarios y dónde para",
-   "carrusel": [
-    {
-     "etiqueta": "Horarios",
-     "titular": "De 8 de la mañana a 21:35",
-     "texto": "El primero sale a las **8** desde **Rioja y avenida Belgrano**. El último parte a las **21:35** desde Costa Alta. Se puede seguir en vivo por Google Maps."
-    },
-    {
-     "etiqueta": "Dónde te deja",
-     "titular": "Las paradas del verano",
-     "texto": "Pasa por **La Florida**, Rambla Catalunya, las piletas del **Parque Alem**, Costa Alta, el Paseo del Caminante y la Estación Fluvial."
     }
    ]
   }
