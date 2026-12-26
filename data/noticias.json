@@ -1,7 +1,388 @@
 {
- "actualizado": "2026-12-26T15:19:13-03:00",
- "tanda": "2026-12-26-1519",
+ "actualizado": "2026-12-26T16:17:44-03:00",
+ "tanda": "2026-12-26-1617",
  "items": [
+  {
+   "id": "2026-12-26-muertes-viales-departamento-rosario-motos",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Rosario: hubo motos en más de la mitad de las muertes viales de 2026",
+   "resumen": "El Observatorio Vial provincial registra 76 víctimas en el departamento, y en 41 casos participó una moto. Son números provisorios, con datos hasta el 23 de diciembre.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/mas-de-la-mitad-de-las-muertes-viales-del-departamento-rosario-en-2026-involucro-motos_625163",
+   "fecha": "2026-12-26T15:16:00-03:00",
+   "tanda": "2026-12-26-1617",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál es la esquina más peligrosa de tu barrio para andar en moto?",
+    "datoLocal": "De las 76 muertes, 44 fueron en la ciudad de Rosario y 32 en el resto del departamento.",
+    "ideaNota": "Recorrer con motociclistas y repartidores las esquinas que ellos consideran más peligrosas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/a4b3fc0e-e78f-4060-8d01-8bdfdefd0809.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/2a82145a3c5acb828531b0879d030024/adjuntos/268/imagenes/003/976/0003976010/1200x0/smart/accidente-blas-parera-larrea-dos-motos.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/3e2572c8b0a0f38a8c8cc7960a24a931/adjuntos/268/imagenes/003/938/0003938932/1200x0/smart/accidente-moto-colectivo-san-lorenzo.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-muertes-viales-departamento-rosario-motos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: OfotoRay / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números del departamento",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Un quinto de las muertes de la provincia",
+     "texto": "Santa Fe suma **363** registros en el año y el departamento Rosario concentra cerca del **21%**. Lo sigue La Capital, con **45**."
+    },
+    {
+     "etiqueta": "Las víctimas",
+     "titular": "Mayoría de varones y muchos jóvenes",
+     "texto": "Eran **67 varones** y **9 mujeres**. De los 69 casos con edad conocida, **38** tenían menos de 40 años. En 2025 el departamento había cerrado con **97** muertes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-coccaro-no-termino-primera-practica",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Cóccaro volvió a Newell’s, pero no pudo completar la primera práctica",
+   "resumen": "El delantero uruguayo sintió otra vez la sobrecarga en los gemelos que arrastró todo el año. Tiene contrato vigente, aunque se habla de su salida.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/newells-pretemporada-coccaro-no-pudo-terminar-el-primer-dia-trabajos-fisicos-n10299651.html",
+   "fecha": "2026-12-26T14:57:00-03:00",
+   "tanda": "2026-12-26-1617",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo esperarías a Cóccaro o buscarías otro nueve?",
+    "datoLocal": "El plantel de Berizzo entrena de mañana en Bella Vista hasta el miércoles 30 y vuelve el 2 de enero.",
+    "ideaNota": "Consultar a un kinesiólogo deportivo qué es el estrés tibial y cuánto tarda en curarse"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5e95a4c30f7ae72a37f459dc9bd2683e/adjuntos/203/imagenes/102/983/0102983313/1200x675/smart/image-8.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a8fd878dcc8481a28a42f3b64dd7bcec/adjuntos/203/imagenes/103/087/0103087053/642x0/smart/matias-coccaro-se-tiro-solo-al-piso-y-debio-ser-sustituido-newells-una-nueva-lesion-muscular.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ee94cc5e58c9e42b19834b0211aaef1d/adjuntos/203/imagenes/103/614/0103614946/prete.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/08/coccaro-vs-banfield-declaraciones-1024x675.jpg",
+     "fuente": "RedBoing",
+     "credito": "Fotobaires",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-coccaro-vuelve-newells-ramirez-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: derJani / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué lesión arrastra el Zorro",
+   "carrusel": [
+    {
+     "etiqueta": "La lesión",
+     "titular": "Un problema que viene de todo el año",
+     "texto": "La sobrecarga en los **gemelos** está asociada a un síndrome de **estrés tibial** en las dos piernas. Apareció de nuevo en el **primer día** de trabajos físicos."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Práctica hasta el 30 y vuelta el 2",
+     "texto": "El plantel descansa el **31 y el 1°**. Habría amistosos en Rosario con **Unión** (9 de enero) y **Sarmiento** (16), todavía sin confirmación oficial."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-jeronimo-bosia-imitacion-milei-viral",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Quién es Jerónimo Bosia, el actor que explotó imitando a Milei",
+   "resumen": "Su parodia del Presidente circuló con fuerza entre el 24 y el 25, después de la entrevista de Pedro Rosemblat en la Casa Rosada. Antes había sido Ringo Bonavena en una serie.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/quien-es-jeronimo-bosia-el-actor-que-hizo-estallar-las-redes-sociales-luego-de-su-disparatada-imitacion-de-javier-milei/",
+   "fecha": "2026-12-26T11:35:00-03:00",
+   "tanda": "2026-12-26-1617",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué famoso te sale imitar? Mandanos tu video",
+    "datoLocal": "El viral nacional de esta Navidad, contado por un medio rosarino. La nota no menciona funciones del actor en la ciudad.",
+    "ideaNota": "Buscar imitadores rosarinos y grabarlos en la peatonal con sus mejores personajes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Jenonimo.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0315%2Fr1144990_1296x729_16%2D9.jpg",
+     "fuente": "ESPN",
+     "credito": "Prensa / ESPN",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-jeronimo-bosia-imitacion-milei-viral-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JESHOOTS-com / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/reel/DhVWbJOhj1k/",
+    "plataforma": "Instagram",
+    "autor": "@jeronimogiocondobosia",
+    "credito": "Video: @jeronimogiocondobosia en Instagram",
+    "nota": "Insertado en la nota de El Ciudadano: es el reel de la cuenta del propio actor"
+   },
+   "carruselBajada": "Conocé al actor detrás del viral",
+   "carrusel": [
+    {
+     "etiqueta": "El video",
+     "titular": "Pan dulce o gelatina en Nochebuena",
+     "texto": "Con lentes de contacto **celestes** y las muletillas del Presidente, arma un debate absurdo sobre el **postre de Nochebuena**."
+    },
+    {
+     "etiqueta": "Su carrera",
+     "titular": "De las tiras a ser Bonavena",
+     "texto": "Tiene **30 años** y actúa desde los **17**. Pasó por Simona y 100 días para enamorarse, y en **2023** protagonizó Ringo, gloria y muerte."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-papa-noel-argentino-laponia",
+   "cat": "viral",
+   "volanta": "INSÓLITO",
+   "titulo": "Se postuló por LinkedIn y hoy es Papá Noel en Laponia",
+   "resumen": "Francisco Lahti es argentino, hijo de un finlandés, y trabaja en la aldea de Santa Claus de Rovaniemi. Antes fue periodista y cantante.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/actualidad/de-san-juan-la-nieve-laponia-el-argentino-que-se-postulo-linkedin-y-termino-haciendo-papa-noel-finlandia-n681423",
+   "fecha": "2026-12-26T14:50:00-03:00",
+   "tanda": "2026-12-26-1617",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te irías a trabajar de Papá Noel con 30 grados bajo cero?",
+    "datoLocal": "Mientras acá la Navidad fue con calor y tormentas, él la pasó en la nieve: contó 8 grados bajo cero durante una entrevista.",
+    "ideaNota": "Entrevistar a los Papá Noel de los shoppings y barrios de Rosario: cómo se vive el traje en pleno verano"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/3344910a4c60ea8a2ea791724e9ab957/adjuntos/268/imagenes/003/982/0003982558/1200x675/smart/papa-noel-finlandia.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/495ff844-2b78-4a26-a231-53776fc660e0.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://telesolweb-proxy.sapiamedios.com/storage/v1/render/image/public/articles/articles/f4525c0f-2b12-4543-a7d2-0ec214efb621.webp?width=1200&height=630&resize=cover&quality=80",
+     "fuente": "TeleSol Diario",
+     "credito": "TeleSol Diario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-papa-noel-argentino-laponia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pasja1000 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo llegó hasta la nieve",
+   "carrusel": [
+    {
+     "etiqueta": "La historia",
+     "titular": "De Quequén y San Juan a Rovaniemi",
+     "texto": "Nació en **Quequén** e hizo carrera en **San Juan**. Según contó a Cadena 3, se postuló en **julio** y lo convocaron para empezar en **octubre**."
+    },
+    {
+     "etiqueta": "El trabajo",
+     "titular": "Noche polar y mucho frío",
+     "texto": "La aldea abre de **10 a 18** en temporada alta. El año pasado, para esta época, el termómetro llegó a **30 grados bajo cero**, le dijo a Cadena 3."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-nena-dije-villa-carlos-paz",
+   "cat": "noticias",
+   "volanta": "CÓRDOBA",
+   "titulo": "Se ahogaba con un dije de plata y la salvó un policía en Carlos Paz",
+   "resumen": "La nena tiene un año y diez meses. El agente llegó por un aviso de emergencia y logró que expulsara el objeto. Los médicos la encontraron bien.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/dramatico-rescate-de-una-nena-que-se-atraganto-con-un-dije-en-villa-carlos-paz_625152",
+   "fecha": "2026-12-26T13:25:00-03:00",
+   "tanda": "2026-12-26-1617",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Sabés qué hacer si un chico se atraganta? ¿Hiciste algún curso?",
+    "datoLocal": "Pasó en uno de los destinos de verano cercanos a Rosario. Sirve para recordar que los objetos chicos no van al alcance de los bebés.",
+    "ideaNota": "Pedirle a un instructor de primeros auxilios que muestre paso a paso la maniobra para bebés"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/4f466764-95df-40c4-a094-a8c81651e0be.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-nena-dije-villa-carlos-paz-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlexDE / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo fue el rescate",
+   "carrusel": [
+    {
+     "etiqueta": "El rescate",
+     "titular": "Todo pasó en una casa de Villa del Lago",
+     "texto": "Fue este **sábado a la mañana** en Scarlatti al **70**. El policía notó que tenía tapadas las vías respiratorias y le hizo **maniobras de desobstrucción**."
+    },
+    {
+     "etiqueta": "Cómo está",
+     "titular": "Los médicos confirmaron que está bien",
+     "texto": "El agente la mantuvo **estable** hasta que llegó el servicio de emergencias, que comprobó su **buen estado de salud**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-river-mas-convocante-mundo-2026",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "River fue otra vez el club que más gente llevó a la cancha en el mundo",
+   "resumen": "Promedió 85.018 espectadores por partido, según Transfermarkt, y lidera la tabla por cuarto año seguido. Borussia Dortmund quedó segundo.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/deportes/river-plate-se-consagro-como-el-club-mas-convocante-del-mundo-por-cuarto-ano-seguido_625150",
+   "fecha": "2026-12-26T12:11:00-03:00",
+   "tanda": "2026-12-26-1617",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hinchada llena más la cancha en Rosario?",
+    "datoLocal": "Entre los diez primeros que publicaron los medios no hay otro club argentino: ni Central ni Newell’s figuran.",
+    "ideaNota": "Averiguar cuánta gente promediaron el Gigante y el Coloso en 2026 y compararlo con su capacidad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/e81a9b56-b64f-4db8-bab1-bd9f70ac47db.jpg?width=1200&height=716",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://lamaquinariver.com/wp-content/uploads/2026/12/Fiesta-Estadio-Monumental.jpg",
+     "fuente": "La Máquina River",
+     "credito": "La Máquina River",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.365scores.com/es/news/wp-content/uploads/2026/09/GettyImages-2293442129-1024x686.jpg",
+     "fuente": "365Scores",
+     "credito": "Getty Images",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-river-mas-convocante-mundo-2026-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá a qué gigantes dejó atrás",
+   "carrusel": [
+    {
+     "etiqueta": "El podio",
+     "titular": "Dortmund e Inter vienen atrás",
+     "texto": "El Dortmund pasó los **81.000** de promedio e Inter llegó a **75.407**. Los siguen Bayern Múnich, con **75.000**, y Milan, con **74.842**."
+    },
+    {
+     "etiqueta": "El dato",
+     "titular": "Un Monumental siempre lleno",
+     "texto": "El promedio es igual a la **capacidad del estadio**. Según MDZ, sale de **16 partidos**. Real Madrid aparece séptimo, con **72.434**."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-uber-nochebuena-precios-rosario",
    "cat": "noticias",
@@ -559,71 +940,6 @@
      "etiqueta": "La causa",
      "titular": "Su condena todavía no está firme",
      "texto": "El **20 de noviembre** le dieron **12 años** por el crimen de Cristian Díaz, en 2018. Los abogados preparan **recursos** contra la sentencia."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-motociclistas-mitad-fallecidos-2026",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Casi la mitad de los muertos en el tránsito en 2026 iba en moto",
-   "resumen": "Es el balance preliminar de la Agencia Provincial de Seguridad Vial. La mayoría eran varones de 15 a 35 años y muchos viajaban sin casco. En Rosario lo usa cerca del 80%.",
-   "fuente": "Versión Rosario",
-   "url": "https://www.versionrosario.com.ar/casi-la-mitad-de-los-fallecidos-en-accidentes-de-transito-en-2026-eran-motociclistas/",
-   "fecha": "2026-12-26T11:57:00-03:00",
-   "tanda": "2026-12-26-1417",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ves más o menos gente con casco en tu barrio?",
-    "datoLocal": "En Rosario, el uso del casco ronda el 80%, según el secretario Carlos Torres. Los choques fatales en moto se dan sobre todo en zonas urbanas.",
-    "ideaNota": "Pararse en una esquina con mucho tránsito y contar cuántos motociclistas pasan con casco y cuántos sin"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/2a82145a3c5acb828531b0879d030024/adjuntos/268/imagenes/003/976/0003976010/1200x0/smart/accidente-blas-parera-larrea-dos-motos.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/3e2572c8b0a0f38a8c8cc7960a24a931/adjuntos/268/imagenes/003/938/0003938932/1200x0/smart/accidente-moto-colectivo-san-lorenzo.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/21bd8b2f0fbf36fd6996fce053fc8314/adjuntos/268/imagenes/003/953/0003953519/1200x0/smart/accidente-aristobulo-del-valle-y-risso-chocaron-una-camioneta-y-una-moto.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-motociclistas-mitad-fallecidos-2026-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Surprising_Media / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes son las víctimas",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Un total parecido al de 2025",
-     "texto": "La Provincia calcula que el año cerrará con una cifra cercana a los **356 muertos** de 2025. El dato es **provisorio**: consolidarlo puede llevar algunos meses."
-    },
-    {
-     "etiqueta": "Las causas",
-     "titular": "El factor humano pesa más que todo",
-     "texto": "Según Carlos Torres, **8 o 9 de cada 10** siniestros se explican por lo que hace quien maneja: **celular**, alcohol, velocidad y sobrepasos indebidos."
     }
    ]
   },
@@ -1407,79 +1723,6 @@
    ]
   },
   {
-   "id": "2026-12-26-coccaro-vuelve-newells-ramirez",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Cóccaro armó las valijas, pero volvió a entrenar con Newell’s",
-   "resumen": "El uruguayo se presentó este sábado en el Centro Griffa, en el arranque del ciclo Berizzo, aunque su salida parecía cerrada. El que no fue es Juan Ignacio Ramírez, que negocia su rescisión.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/el-zorro-esta-coccaro-volvio-a-entrenar-en-newells-y-ramirez-negocia-su-salida/",
-   "fecha": "2026-12-26T11:17:00-03:00",
-   "tanda": "2026-12-26-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gustaría que Cóccaro siga en Newell’s?",
-    "datoLocal": "El delantero tiene contrato hasta diciembre de 2028 y, según trascendió, el club le debe plata. Su continuidad no está confirmada.",
-    "ideaNota": "Preguntarles a los hinchas en el Parque Independencia si se quedarían con el Zorro"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/08/coccaro-vs-banfield-declaraciones-1024x675.jpg",
-     "fuente": "RedBoing",
-     "credito": "Fotobaires",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/10/coccaro-vs-gimnasia-de-mendoza-1024x918.jpg",
-     "fuente": "RedBoing",
-     "credito": "Fotobaires",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/41b8dd19-c32c-4dae-901e-475e1a49806b.jpg?width=1200&height=847",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/09/gol-coccaro-clasico-1024x819.jpeg",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-coccaro-vuelve-newells-ramirez-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: derJani / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó la situación de los dos",
-   "carrusel": [
-    {
-     "etiqueta": "El Zorro",
-     "titular": "De la despedida al entrenamiento",
-     "texto": "El 18 de diciembre se supo que se iría con el pase en su poder, por una **deuda del club**. Suma **6 goles en 24 partidos** y tiene contrato hasta **diciembre de 2028**."
-    },
-    {
-     "etiqueta": "El otro caso",
-     "titular": "Ramírez no arrancó la pretemporada",
-     "texto": "El Colo jugó **67 partidos** y metió **15 goles** en Newell’s. Ahora discute la **rescisión** de su contrato. Lo de Cóccaro tampoco está definido."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-pdi-balance-2026-santa-fe",
    "cat": "noticias",
    "volanta": "SEGURIDAD",
@@ -2114,87 +2357,6 @@
    ]
   },
   {
-   "id": "2026-12-26-central-balance-refuerzos",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Cinco refuerzos bajo la lupa: qué le dejó a Central el mercado",
-   "resumen": "De los cinco que llegaron a mitad de año, Alan Rodríguez fue el que más jugó. Axel Werner terminó como arquero titular y Tomás Badaloni no pudo hacer goles.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/central-frente-un-nuevo-mercado-pases-como-les-fue-los-ultimos-que-llegaron-como-refuerzos-n10299264.html",
-   "fecha": "2026-12-26T06:30:00-03:00",
-   "tanda": "2026-12-26-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál fue el mejor refuerzo de Central en este semestre?",
-    "datoLocal": "Central tiene que rearmar el plantel para 2027. Badaloni había llegado para ocupar el lugar de Alejo Veliz y cerró el semestre sin goles en 10 partidos.",
-    "ideaNota": "Preguntarles a los hinchas en Arroyito qué puesto hay que reforzar primero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/4d320f5bf981b29348ddcd311a0aa085/adjuntos/203/imagenes/103/610/0103610449/alan2lv.jpeg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/22a94545522b36334e1fed583756353d/adjuntos/203/imagenes/103/610/0103610420/642x0/smart/wernercml.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/82c3f8a7121c4b922181f273719df7d0/adjuntos/203/imagenes/103/610/0103610421/642x0/smart/cervissm.jpg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c094c2be52a2b64421c3662b9f8d31d1/adjuntos/203/imagenes/103/610/0103610423/642x0/smart/badalonilv.jpg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/dcfecc2687bf3ee1cdb107f8fc7ee972/adjuntos/203/imagenes/103/610/0103610422/642x0/smart/zaracho.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-central-balance-refuerzos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: phillipkofler / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "Los que sumaron",
-     "titular": "Rodríguez y Werner, los que más rindieron",
-     "texto": "**Alan Rodríguez** jugó **15 de los 23 partidos** e hizo un gol, ante Barracas Central. **Werner** jugó seis y se quedó con el arco en el tramo final, pese a una lesión de rodilla."
-    },
-    {
-     "etiqueta": "Los que quedaron en deuda",
-     "titular": "Badaloni, Cervi y Zaracho, con poco",
-     "texto": "**Badaloni**: 10 partidos, tres de titular y **ningún gol**. **Cervi** sufrió una lesión larga y jugó ocho. **Zaracho** estuvo en seis y arrancó en uno solo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-newells-extremos-berizzo",
    "cat": "deporte",
    "volanta": "NEWELL’S",
@@ -2341,136 +2503,6 @@
    ]
   },
   {
-   "id": "2026-12-26-leche-precio-tambos",
-   "cat": "noticias",
-   "volanta": "TAMBOS",
-   "titulo": "La leche le deja al tambero el peor precio real en diez años",
-   "resumen": "Un informe de Crea ubica lo que cobra el productor 21,4% por debajo del promedio de la década. En el centro de Santa Fe, hay tambos que reciben menos de lo que gastan.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/agro/el-precio-la-leche-al-productor-toco-un-piso-diez-anos-y-achica-el-margen-los-tambos-n10299381.html",
-   "fecha": "2026-12-26T06:15:00-03:00",
-   "tanda": "2026-12-26-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto pagás el litro de leche en tu barrio?",
-    "datoLocal": "Un tambo del centro santafesino necesitaba en octubre unos $580 por litro para cubrir sus costos.",
-    "ideaNota": "Comparar el precio de la leche en góndolas de Rosario con lo que cobra un tambero de la región"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/261c3e10cedee61490920b46dafa6ddd/adjuntos/203/imagenes/100/140/0100140694/1200x675/smart/tambojpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/09/09/oqQza5tH__870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/09/09/3H6EKk4z4_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-leche-precio-tambos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Ehrecke / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto cuesta producir un litro",
-   "carrusel": [
-    {
-     "etiqueta": "Los costos",
-     "titular": "Más litros para pagar lo mismo",
-     "texto": "En noviembre, el tambero necesitó **55% más litros** que el promedio de diez años para comprar gasoil y **27% más** para pagar un trabajador. La baja del precio arrancó en **julio de 2024**."
-    },
-    {
-     "etiqueta": "El mercado",
-     "titular": "Se exporta más, pero el consumo no despega",
-     "texto": "Los envíos al exterior marcaron un **récord en volumen** entre enero y octubre, aunque a precios más bajos. Las ventas internas subieron **0,2%** en un año y siguen por debajo de **2023**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-reto-marron-piletas-rosario",
-   "cat": "viral",
-   "volanta": "PILETAS",
-   "titulo": "“Reto marrón”: el desafío viral que preocupa a clubes de Rosario",
-   "resumen": "Regatas, Gimnasia y Esgrima y el Club Bancario avisaron a sus socios que habrá sanciones para quien ensucie las piletas a propósito. No está confirmado que los episodios registrados tengan que ver con el desafío.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/25/que-es-el-reto-marron-el-desafio-viral-que-encendio-las-alarmas-en-varios-clubes-de-rosario/",
-   "fecha": "2026-12-25T18:09:00-03:00",
-   "tanda": "2026-12-26-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué sanción le pondrías a quien ensucia la pileta a propósito?",
-    "datoLocal": "Regatas cerró un tiempo su pileta recreativa para limpiarla y desinfectarla. Gimnasia y Esgrima suma análisis periódicos del agua y el Bancario mandó una advertencia a sus socios.",
-    "ideaNota": "Visitar piletas de clubes rosarinos y mostrar cómo se controla y se desinfecta el agua"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.diariopopular.com.ar/p/4aef8b4584cdbfa9fc95b70498a56cc8/adjuntos/143/imagenes/008/271/0008271113/1200x675/smart/sin-titulo81.jpg",
-     "fuente": "Diario Popular",
-     "credito": "Diario Popular",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TORUJOKR4NBDDGKR3WJJJDWJUY.png?auth=21733a433c5d0bd256e044b9ac5dd819ef75ee5446324d1106edd44829f49ddf&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/24/m_1798098354_96558.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-25-reto-marron-piletas-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: PublicDomainPictures / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué decidió cada club",
-   "carrusel": [
-    {
-     "etiqueta": "Qué es",
-     "titular": "Ensuciar la pileta para que la cierren",
-     "texto": "El desafío circula entre **adolescentes** y ya se había visto en **España**. En **Regatas** hubo tres casos el año pasado y otro días atrás, que el club considera **accidental**."
-    },
-    {
-     "etiqueta": "Las sanciones",
-     "titular": "De perder la pileta a la expulsión",
-     "texto": "**Regatas** puede prohibir la pileta por **el resto de la temporada**. En **Gimnasia y Esgrima**, el estatuto llega hasta la **expulsión**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-maciel-adolescente-grave",
    "cat": "noticias",
    "volanta": "MACIEL",
@@ -2524,79 +2556,6 @@
      "etiqueta": "La investigación",
      "titular": "Todavía no hay detenidos",
      "texto": "Lo habrían golpeado con **una botella u otro objeto contundente**, pero no está confirmado. Tampoco se identificó a **los autores**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-newells-gonzalo-rios-refuerzo",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Newell’s tiene casi listo a Gonzalo Ríos, su segundo refuerzo",
-   "resumen": "El volante ofensivo de 27 años dejaría Independiente Rivadavia para firmar por tres temporadas. Falta el anuncio oficial.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/segundo-refuerzo-newells-esta-cerca-abrochar-la-incorporacion-del-volante-gonzalo-rios-n10299579.html",
-   "fecha": "2026-12-25T19:24:00-03:00",
-   "tanda": "2026-12-25-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gusta Ríos para el Newell’s de Berizzo?",
-    "datoLocal": "La pretemporada empieza este sábado a las 8 en Bella Vista. La otra cara nueva es Lorenzo Faravelli.",
-    "ideaNota": "Preguntarles a los hinchas en Bella Vista qué esperan de Ríos y qué puesto falta cubrir"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f38896e094e5d313d754c05eaf7a38d8/adjuntos/203/imagenes/103/613/0103613880/642x0/smart/gonzalo_rios.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariouno.com.ar/p/c53cf2eb9431cb2dedc97e8e93e92308/adjuntos/298/imagenes/009/807/0009807842/1200x0/smart/gonzalo-rios-1.jpeg",
-     "fuente": "Diario UNO",
-     "credito": "Axel Lloret / Diario UNO",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariouno.com.ar/p/06ff3ffd05849c7f70cda4ef49b41c9c/adjuntos/298/imagenes/009/807/0009807872/1200x0/smart/gonzalo-rios-2.jpeg",
-     "fuente": "Diario UNO",
-     "credito": "Axel Lloret / Diario UNO",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariouno.com.ar/p/be1b5672158dbe7317971ac5876ab460/adjuntos/298/imagenes/009/807/0009807875/1200x0/smart/rios-3.jpeg",
-     "fuente": "Diario UNO",
-     "credito": "Axel Lloret / Diario UNO",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-newells-gonzalo-rios-refuerzo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KEREM_TASER / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé de dónde viene el volante",
-   "carrusel": [
-    {
-     "etiqueta": "El pase",
-     "titular": "Compra y contrato hasta 2029",
-     "texto": "Habría acuerdo con el jugador y con el club mendocino, que pedía **vender la ficha**. No trascendió el monto. El vínculo iría hasta **diciembre de 2029**."
-    },
-    {
-     "etiqueta": "El jugador",
-     "titular": "Newell’s ya lo había buscado",
-     "texto": "Está en Mendoza desde **mediados de 2024** y pasó por Agropecuario, Central Córdoba de Santiago y Audax Italiano. En **agosto**, con Kudelka como DT, no se dio."
     }
    ]
   }
