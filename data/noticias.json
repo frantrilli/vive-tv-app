@@ -1,7 +1,462 @@
 {
- "actualizado": "2026-12-26T19:20:47-03:00",
- "tanda": "2026-12-26-1920",
+ "actualizado": "2026-12-26T20:21:14-03:00",
+ "tanda": "2026-12-26-2021",
  "items": [
+  {
+   "id": "2026-12-26-carta-nena-messi-inundacion",
+   "cat": "viral",
+   "volanta": "PARA LEO",
+   "titulo": "Tiene 11 años y le escribió a Messi: su pueblo está bajo el agua",
+   "resumen": "Antonella vive en Paso de la Patria, Corrientes. En una carta que su mamá subió a Facebook pide colchones, comida y pañales para los vecinos inundados.",
+   "fuente": "Rosario La Ciudad",
+   "url": "https://rosariolaciudad.com.ar/carta-nena-messi-paso-de-la-patria-inundaciones",
+   "fecha": "2026-12-26T19:49:00-03:00",
+   "tanda": "2026-12-26-2021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué le dirías a Antonella? ¿Sumarías una donación?",
+    "datoLocal": "Al cierre de la nota no había una colecta en Rosario para ese pueblo. Se puede ayudar por transferencia a Cáritas Corrientes o a los Bomberos Voluntarios de Paso de la Patria.",
+    "ideaNota": "Buscar un club, escuela o parroquia de Rosario que quiera juntar donaciones y contar cómo se organiza"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/XX78ruzM.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/9e46c04ef779a0278f2b38c306776679/adjuntos/150/imagenes/043/856/0043856819/inundaciones-corrientes.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/Corrientes-enfrento-su-Navidad-mas-dificil-debido-a-las-inundaciones-1.webp",
+     "fuente": "Rosario La Ciudad",
+     "credito": "Rosario La Ciudad",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/a5f67b67-beaf-4027-be49-ecb3efa77e82.jpg?width=1200&height=843",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-carta-nena-messi-inundacion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: trilemedia / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué pide y cómo ayudar",
+   "carrusel": [
+    {
+     "etiqueta": "El pedido",
+     "titular": "Ni camisetas ni plata: cosas para vivir",
+     "texto": "Pide **colchones**, alimentos no perecederos, **agua mineral** y pañales para bebés y adultos. Cerca del **80%** del pueblo está inundado, según la nota."
+    },
+    {
+     "etiqueta": "Hasta ahora",
+     "titular": "Messi todavía no respondió en público",
+     "texto": "El Paraná llegó allí a **8,67 metros** el 24 de diciembre, cuando la evacuación empieza en **7**. Se esperaba que siguiera subiendo hasta el **29 o 30**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-subas-enero-prepagas-alquileres",
+   "cat": "ahora",
+   "volanta": "BOLSILLO",
+   "titulo": "Enero viene con subas: prepagas, gas y alquileres, uno por uno",
+   "resumen": "Las cuotas de la medicina privada aumentan hasta 2,95% y los alquileres atados al ICL se ajustan 31,81% anual. La suba de impuestos a los combustibles se pateó a febrero.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/economia/aumentos-de-enero-2027-suben-las-prepagas-la-luz-el-gas-los-impuestos-y-las-expensas-ampDe1c1idHz",
+   "fecha": "2026-12-26T17:08:00-03:00",
+   "tanda": "2026-12-26-2021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué gasto te pega más fuerte en el arranque del año?",
+    "datoLocal": "El ajuste de luz y de colectivos que detalla la nota es para Buenos Aires. A un rosarino le tocan las prepagas y los alquileres que se actualizan por ICL.",
+    "ideaNota": "Preguntar en la peatonal Córdoba qué gasto van a recortar en enero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/8d2f9c9047be-1365-x-766-12.jpg",
+     "fuente": "Perfil",
+     "credito": "CEDOC / Perfil",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/dc8a9b5e2a6bd1ca493a7b10d8844dbc/adjuntos/326/imagenes/000/324/0000324223/790x0/smart/prepagas.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://noticias.mitelefe.com/media/cache/post16x9/2026/12/servicios-6b3013387035a.jpg",
+     "fuente": "Telefe Noticias",
+     "credito": "Telefe Noticias",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-subas-enero-prepagas-alquileres-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Gadini / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto sube cada cosa",
+   "carrusel": [
+    {
+     "etiqueta": "Prepagas y gas",
+     "titular": "De 1,77% a 2,95%, según la empresa",
+     "texto": "**Medicus** aplica **2,95%**; Galeno y Sancor Salud, 2%; **OSDE** y Swiss Medical, 1,8%. En gas se estima **2,13%** promedio, pero falta la resolución."
+    },
+    {
+     "etiqueta": "Alquiler y nafta",
+     "titular": "El contrato anual sube casi un 32%",
+     "texto": "Con índice **ICL**, el ajuste es de **6,02%** trimestral, 13,14% semestral y **31,81%** anual. El impuesto a los combustibles recién se mueve el **1 de febrero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-gesell-botellazo-busca-testigos",
+   "cat": "noticias",
+   "volanta": "VILLA GESELL",
+   "titulo": "44 puntos en la cara por un botellazo: busca testigos del ataque",
+   "resumen": "Martina Cantale, de 30 años, contó que una desconocida la agredió en un bar en la madrugada de Navidad. La acusada fue detenida y la causa pasó a lesiones graves.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/hablo-la-joven-que-sufrio-un-grave-ataque-de-una-mujer-en-un-bar-de-villa-gesell-agradezco-no-estar-ciega/",
+   "fecha": "2026-12-26T18:21:00-03:00",
+   "tanda": "2026-12-26-2021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te sentís seguro cuando salís de noche en la costa?",
+    "datoLocal": "Si estuviste esa madrugada en el bar Sutton 212, de Paseo 105 y avenida 2, tu testimonio puede servir: la víctima pide que se contacten con ella.",
+    "ideaNota": "Hablar con dueños de bares de Pichincha sobre cómo actúan ante una agresión adentro del local"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/fb772c77-dca2-482e-9f30-b4f32f3570d0.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Captura de video / Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.0223.com.ar/f/122026/1798309548459.jpg?&cw=600&ch=365",
+     "fuente": "0223",
+     "credito": "0223",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-gesell-botellazo-busca-testigos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Timbigger / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué pasó y qué pide",
+   "carrusel": [
+    {
+     "etiqueta": "Su relato",
+     "titular": "“Agradezco no estar ciega”",
+     "texto": "Ocurrió cerca de las **4:30** del viernes 25. Dice que no conocía a la mujer, de **32 años**, y negó una pelea entre amigas. El corte quedó a **un centímetro** del ojo."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Teme que la acusada quede libre",
+     "texto": "El expediente empezó como lesiones leves y pasó a **graves**. El bar informó que entregó las **grabaciones** a la fiscalía y presentó a **dos testigos**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-pilar-joven-atropellada-segundo-detenido",
+   "cat": "noticias",
+   "volanta": "PILAR",
+   "titulo": "Se entregó el segundo acusado por la muerte de una joven en Pilar",
+   "resumen": "Pamela Platese, de 23 años, murió atropellada en la mañana de Navidad. La camioneta escapó y volcó en la Panamericana. Investigan si fue intencional.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/operativo-pilar-detuvieron-al-profugo-que-atropello-y-mato-una-joven-la-panamericana-n258148",
+   "fecha": "2026-12-26T19:21:00-03:00",
+   "tanda": "2026-12-26-2021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué harías para que haya menos muertes en la calle en las fiestas?",
+    "datoLocal": "La nota no tiene un vínculo con Rosario. El dato clave: los dos ocupantes de la camioneta ya están a disposición de la Justicia.",
+    "ideaNota": "Consultar a familiares de víctimas de tránsito de Rosario qué cambió en los controles de las fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-utilitario-tras-el-accidente-juanca-rodriguez-L54TW5HLWFEK7KWRZY6K2SJJ7M.png?auth=f69dd5ccc89241d761e7a617797a1fb7821425b2e304dfab1b811b139d915c85&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Juanca Rodríguez / Pilar a Diario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/1192dc1c3f42-proyecto-nuevo-2026-12-26t132925747.jpg",
+     "fuente": "Perfil",
+     "credito": "Captura / Perfil",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/uno-de-los-carteles-que-se-levantaron-durante-el-HTEOZ7ROPBEBHHJDEG4NEIO7RI.png?auth=01984bf086c6a9a1f46dd9057bbc6f2dbaa184ee801f84384ce51a0c5f297395&width=420&height=299&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "LN+",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-pilar-joven-atropellada-segundo-detenido-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlexDE / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué se sabe hasta ahora",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "Los embistieron y siguieron de largo",
+     "texto": "Fue el viernes a las **8:30** en **La Lonja**. El novio, de **20 años**, sufrió fracturas y está fuera de peligro. La Kangoo volcó en el **km 50** de la Panamericana."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Hay dos detenidos, de 18 y 26 años",
+     "texto": "El segundo se presentó este sábado a las **16:18** con su abogado. El novio declaró que los chocaron **a propósito** tras una discusión; eso **no está confirmado**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-exportaciones-eeuu-supera-china",
+   "cat": "noticias",
+   "volanta": "COMERCIO",
+   "titulo": "Estados Unidos le sacó a China el primer lugar en exportaciones",
+   "resumen": "Pasó a ser el principal comprador de productos argentinos en 2026, según un informe de la Universidad Austral y el CARI. Empujaron el petróleo y la carne.",
+   "fuente": "MDZ",
+   "url": "https://www.mdzol.com/economia/2026/12/26/estados-unidos-desplazo-a-china-como-principal-destino-de-las-exportaciones-argentinas-en-2026-2004767.html",
+   "fecha": "2026-12-26T16:11:00-03:00",
+   "tanda": "2026-12-26-2021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece una buena noticia vender más a Estados Unidos que a China?",
+    "datoLocal": "La harina de soja, un producto fuerte de la agroindustria de nuestra región, perdió el primer puesto entre lo que más vende el país: ahora lo tiene el petróleo crudo.",
+    "ideaNota": "Consultar en la Bolsa de Comercio de Rosario qué significa este cambio para los puertos de la zona"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/MM5VWpJDp0gjlwzf8jeiJZclPsa3kJpam4MoROqqVuA/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTczLzAwMDE5NzM5OTguanBn",
+     "fuente": "MDZ",
+     "credito": "EFE / MDZ",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://noticias.mitelefe.com/media/cache/post16x9/2026/12/Vaca-muerta-6b3017887b146.jpg",
+     "fuente": "Telefe Noticias",
+     "credito": "Telefe Noticias",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-exportaciones-eeuu-supera-china-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: hannahlmyers / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué vende hoy la Argentina",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Ventas por más de USD 87.000 millones",
+     "texto": "Entre enero y octubre se exportaron **USD 87.328 millones**, un **22,1%** más que un año antes. El saldo a favor fue de **USD 24.567,8 millones**."
+    },
+    {
+     "etiqueta": "Qué cambió",
+     "titular": "La carne voló y el crudo pasó a la soja",
+     "texto": "La carne vacuna a Estados Unidos saltó de **USD 292 a 758 millones**. El **petróleo** superó por primera vez a la **harina de soja** como producto más exportado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-milei-rubio-video-cuba",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "Milei difundió un video de Rubio contra el gobierno de Cuba",
+   "resumen": "El Presidente lo compartió en sus redes con la frase “Desenmascarando comunistas”, en plena tensión entre Washington y La Habana.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/informacion-general/milei-respaldo-a-estados-unidos-en-medio-de-la-tension-con-el-gobierno-cubano-pid2575693",
+   "fecha": "2026-12-26T19:52:00-03:00",
+   "tanda": "2026-12-26-2021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Argentina debería tomar posición en este conflicto?",
+    "datoLocal": "La nota no menciona un impacto en Rosario. El dato útil: Trump dijo que en dos semanas define si ordena una intervención militar en la isla.",
+    "ideaNota": "Buscar cubanos que viven en Rosario y preguntarles cómo están sus familias"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://neuquenalinstante-s3.cdn.net.ar/s3i233/2026/12/neuquenalinstante2/images/02/91/77/2917701_b50a9317fe03c19c486717805a2dcbb625a714b921e3a2ba54c452debb9b5584/lg.webp?_v=v3-68",
+     "fuente": "Neuquén al Instante",
+     "credito": "Neuquén al Instante",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/5ec091a0-dda4-48be-ba55-275828f5aa88.jpg?width=1200&height=799",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/4478eb004f30-arenga-de-javier-milei-en-rosario.jpg",
+     "fuente": "Perfil",
+     "credito": "Prensa La Libertad Avanza",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-milei-rubio-video-cuba-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Falkenpost / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué dice cada parte",
+   "carrusel": [
+    {
+     "etiqueta": "El video",
+     "titular": "Rubio culpa a la dirigencia cubana",
+     "texto": "Le atribuye los apagones de hasta **22 horas** y niega que se deban al bloqueo petrolero. Ofrece **USD 100 millones** en alimentos y medicamentos."
+    },
+    {
+     "etiqueta": "Del otro lado",
+     "titular": "La Habana apunta a las sanciones",
+     "texto": "El gobierno cubano responsabiliza a **Estados Unidos** por la crisis y refuerza su preparación militar. **Trump** anticipó que decidirá en **dos semanas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-donnarumma-blooper-newcastle-rulli",
+   "cat": "deporte",
+   "volanta": "BLOOPER",
+   "titulo": "Otro regalo de Donnarumma, y Rulli espera en el banco del City",
+   "resumen": "El arquero italiano le dio la pelota a un rival y Newcastle lo empató. El Manchester City igual ganó 2 a 1 en el Boxing Day.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/futbol/otro-insolito-blooper-de-donnarumma-le-regalo-la-pelota-al-newcastle-y-termino-en-gol_625199",
+   "fecha": "2026-12-26T18:52:00-03:00",
+   "tanda": "2026-12-26-2021",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le darías el arco a Rulli?",
+    "datoLocal": "El suplente de Donnarumma es argentino: Gerónimo Rulli llegó al City en agosto y sigue esperando su oportunidad.",
+    "ideaNota": "Preguntar a arqueros de inferiores de la ciudad si conviene salir jugando desde el arco"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://assets.goal.com/images/v3/getty-2311822204/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2311822204.jpg",
+     "fuente": "Goal",
+     "credito": "Getty Images / Goal",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3031f5afea9.r_d.1294-842-4000.jpeg",
+     "fuente": "El Tiempo",
+     "credito": "AFP / El Tiempo",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c1151ed7-8eb8-4b73-ad3b-cd8c81f4ad9b.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_149,w_3450,h_1940/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01mat53a65hqfykh5zqy.jpg",
+     "fuente": "Sports Illustrated",
+     "credito": "Ian MacNicol / Getty Images",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-donnarumma-blooper-newcastle-rulli-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: phillipkofler / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue el error",
+   "carrusel": [
+    {
+     "etiqueta": "La jugada",
+     "titular": "Sin presión, se la entregó a Murphy",
+     "texto": "Iban **41 minutos** y el City ganaba 1 a 0 con gol de Haaland. **Jacob Murphy** la recibió de regalo y definió por arriba. A los **44**, **Doku** puso el 2 a 1."
+    },
+    {
+     "etiqueta": "El debate",
+     "titular": "El técnico lo banca",
+     "texto": "**Enzo Maresca** le restó importancia al error. Para Cadena 3 ya son **seis** los fallos que terminaron en gol en esta Premier, la cifra más alta de la liga."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-salmain-pedido-juicio-cautelar",
    "cat": "noticias",
@@ -463,128 +918,6 @@
      "etiqueta": "La búsqueda",
      "titular": "Drones, bomberos y brigadas del parque",
      "texto": "Participaron **36 policías**, **15 bomberos voluntarios** y cinco cuadrillas del Parque Nacional Lanín. La **causa de la muerte** todavía no se conoce."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-lebron-contra-bronny-nba",
-   "cat": "deporte",
-   "volanta": "NBA",
-   "titulo": "LeBron jugó contra su hijo y la NBA vivió algo que nunca había pasado",
-   "resumen": "Fue el primer cruce entre un padre y un hijo en la historia de la liga. Ganaron los 76ers de LeBron por 126 a 104 ante los Lakers de Bronny.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/26/lebron-james-hizo-historia-en-la-nba-al-enfrentar-a-su-hijo-el-tiro-que-fallo-ante-la-marca-de-bronny/",
-   "fecha": "2026-12-26T07:16:00-03:00",
-   "tanda": "2026-12-26-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Jugaste alguna vez en contra de tu viejo o de tu hijo? ¿Quién ganó?",
-    "datoLocal": "LeBron tiene 41 años y Bronny, 22. En 2024 habían compartido equipo en los Lakers.",
-    "ideaNota": "Buscar en clubes de básquet de Rosario a padres e hijos que se hayan enfrentado en la cancha"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/bc683aa7-afc8-42ad-adc3-adf9d34d31a5.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2249346114_large_cropped.jpg?w=1120&h=630",
-     "fuente": "Bleacher Report",
-     "credito": "Mark Blinch / NBAE vía Getty Images",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-lebron-contra-bronny-nba-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tortugamediaservices / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quién ganó el duelo familiar",
-   "carrusel": [
-    {
-     "etiqueta": "El cruce",
-     "titular": "Bronny lo marcó y LeBron falló",
-     "texto": "En el **último cuarto**, el hijo defendió al padre y LeBron erró un tiro en suspensión. Se jugó en **Los Ángeles**, en la noche de **Navidad**."
-    },
-    {
-     "etiqueta": "Los números",
-     "titular": "24 puntos contra 7",
-     "texto": "LeBron sumó **24 puntos, 12 rebotes y 6 asistencias**. Bronny estuvo **6 minutos** en cancha y anotó **7 puntos**, sin errar un tiro de campo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-river-se-muda-predio-cantilo",
-   "cat": "deporte",
-   "volanta": "RIVER",
-   "titulo": "River deja Ezeiza: la Primera entrenará a un kilómetro del Monumental",
-   "resumen": "El plantel de Leonardo Ponzio se muda en enero al predio Cantilo. El River Camp quedará para juveniles, infantiles y fútbol femenino.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/26/tras-varios-anos-el-plantel-de-river-plate-tendra-un-nuevo-centro-de-operaciones-donde-esta-ubicado-y-cuales-son-los-motivos-del-cambio/",
-   "fecha": "2026-12-26T01:33:00-03:00",
-   "tanda": "2026-12-26-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Entrenar cerca de la cancha le cambia algo a un equipo?",
-    "datoLocal": "El predio nuevo tiene 7,3 hectáreas y seis canchas reglamentarias.",
-    "ideaNota": "Comparar los predios donde entrenan Newell’s y Central: canchas, distancia al estadio y obras"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/KFCYIKL7PVDVTP672QJ7QGXE4I.jpg?auth=31fe0d7a3b490b81945f23f95e75e9bb34f72f5ce9f5d25c72c557d13cc8eacd&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/8fdd62bf2ee52932807d49d2802d17d4/adjuntos/296/imagenes/009/864/0009864301/1200x675/smart/image.png",
-     "fuente": "A24",
-     "credito": "A24 (render del predio)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/12/18091326/Diseno-sin-titulo-2026-12-18T091500.074-1200x740.webp",
-     "fuente": "La Página Millonaria",
-     "credito": "Prensa River",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-river-se-muda-predio-cantilo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: derJani / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo es el predio nuevo",
-   "carrusel": [
-    {
-     "etiqueta": "La mudanza",
-     "titular": "Desde los primeros días de enero",
-     "texto": "El cambio lo definieron el **cuerpo técnico de Ponzio** y la dirigencia. Allí harán la **pretemporada** y el trabajo diario de **2027**."
-    },
-    {
-     "etiqueta": "El lugar",
-     "titular": "Seis canchas y un edificio propio",
-     "texto": "Ocupa **7,3 hectáreas**, con **seis canchas** y un edificio central de **5.000 m²** cubiertos."
     }
    ]
   },
@@ -1075,63 +1408,6 @@
    ]
   },
   {
-   "id": "2026-12-26-pigue-geriatrico-control-remoto",
-   "cat": "noticias",
-   "volanta": "INSÓLITO",
-   "titulo": "Pelea por el control remoto en un geriátrico: hubo un herido",
-   "resumen": "Un hombre de 79 años atacó con un cuchillo a otro de 77 en Pigüé, el mediodía de Navidad. Las heridas fueron leves y la víctima ya tiene el alta.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/un-hombre-de-79-anos-apunalo-a-otro-de-77-en-un-geriatrico-por-una-discusion-por-el-control-remoto_625185",
-   "fecha": "2026-12-26T17:55:00-03:00",
-   "tanda": "2026-12-26-1821",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién maneja el control remoto en tu casa?",
-    "datoLocal": "Fue en Pigüé, en el sudoeste bonaerense. La víctima fue atendida en el hospital y le dieron el alta.",
-    "ideaNota": "Visitar un hogar de adultos mayores de Rosario y contar cómo organizan la convivencia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pxcdn.lanueva.com/122026/1798241996106.jpg?&cw=600&ch=365",
-     "fuente": "La Nueva",
-     "credito": "La Nueva (patrullero, archivo)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/6fb5c325c81a824f2359175da3eeda34/adjuntos/296/imagenes/009/868/0009868978/1200x675/smart/persona-frente-banner-policial.jpg",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-pigue-geriatrico-control-remoto-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tookapic / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo terminó la discusión",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Una discusión por la tele",
-     "texto": "Fue el **25 de diciembre** cerca de las **13**, en un hogar de ancianos. Los dos residentes discutieron por el **control remoto** y uno sacó un cuchillo."
-    },
-    {
-     "etiqueta": "Cómo sigue",
-     "titular": "Lesiones leves y una causa abierta",
-     "texto": "El herido tuvo cortes **superficiales** y recibió el **alta**. El otro hombre fue aprehendido y la causa es por **lesiones leves**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-remanso-valerio-balde-cocaina",
    "cat": "noticias",
    "volanta": "BAIGORRIA",
@@ -1185,71 +1461,6 @@
      "etiqueta": "Lo secuestrado",
      "titular": "Droga fraccionada, plata y notas",
      "texto": "En el balde había **cocaína fraccionada**, **dinero en efectivo** y anotaciones. La nota no precisa la cantidad. El hombre quedó a disposición de la **Fiscalía**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-sauce-viejo-vuelos-florianopolis",
-   "cat": "ahora",
-   "volanta": "VERANO",
-   "titulo": "De Santa Fe a Florianópolis: salió el primer vuelo de la temporada",
-   "resumen": "El avión despegó de Sauce Viejo este sábado a las 9:40 con 50 pasajeros. Habrá 28 frecuencias a Brasil y a Isla Margarita durante el verano.",
-   "fuente": "UNO Santa Fe",
-   "url": "https://www.unosantafe.com.ar/santa-fe/el-aeropuerto-sauce-viejo-inicio-los-vuelos-internacionales-verano-habra-28-frecuencias-y-tres-destinos-n10299634.html",
-   "fecha": "2026-12-26T12:38:00-03:00",
-   "tanda": "2026-12-26-1721",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajarías hasta Sauce Viejo para volar directo a la playa?",
-    "datoLocal": "Es otra opción de la provincia para volar a la playa, además del aeropuerto de Rosario. Los pasajes se venden por agencias de viaje.",
-    "ideaNota": "Comparar en agencias rosarinas cuánto sale ir a Florianópolis desde Rosario y desde Sauce Viejo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e0b7c17c60de0a9b9d1c4525cc000cfd/adjuntos/204/imagenes/103/614/0103614681/aeropuerto-sauce-viejo-primer-vuelo-brasil.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "Gentileza / UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/Aeropuerto-Sauce-Viejo-VUELO-BRASIL-FLORIANOPOLIS-2.jpeg",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/Aeropuerto-Sauce-Viejo-VUELO-BRASIL-FLORIANOPOLIS-4-1024x683.jpeg",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-sauce-viejo-vuelos-florianopolis-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ThePixelman / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los tres destinos del verano",
-   "carrusel": [
-    {
-     "etiqueta": "Los destinos",
-     "titular": "Dos playas de Brasil y una de Venezuela",
-     "texto": "Los vuelos van a **Florianópolis**, **Cabo Frío** e **Isla Margarita**. Calculan unos **2.000 pasajeros** en toda la temporada."
-    },
-    {
-     "etiqueta": "El aeropuerto",
-     "titular": "Es su primer verano internacional",
-     "texto": "La ANAC le dio la certificación en **noviembre de 2024**. El vuelo de hoy lo hizo **Joy Airlines**, y ya buscan más rutas y aerolíneas para **2027**."
     }
    ]
   },
@@ -1432,128 +1643,6 @@
    ]
   },
   {
-   "id": "2026-12-26-cosachov-descargo-condena-maradona",
-   "cat": "noticias",
-   "volanta": "CASO MARADONA",
-   "titulo": "Cosachov habló tras la condena y espera que se dé vuelta el fallo",
-   "resumen": "La psiquiatra de Diego usó sus historias de Instagram para hablar por primera vez desde la sentencia. Le dieron 9 años de prisión, pero la condena no está firme.",
-   "fuente": "El Día",
-   "url": "https://www.eldia.com/policiales/este-fallo-es-totalmente-injusto-cosachov-rompio-el-silencio-tras-ser-condenada-por-la-muerte-de-maradona-policiales_1798308578",
-   "fecha": "2026-12-26T15:09:00-03:00",
-   "tanda": "2026-12-26-1721",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parecieron justas las condenas por la muerte de Diego?",
-    "datoLocal": "Maradona jugó en Newell’s en 1993. El fallo salió el 22 de diciembre en San Isidro y todavía se puede apelar.",
-    "ideaNota": "Salir a la calle a preguntar cómo se recibió el fallo en la ciudad donde Diego jugó en 1993"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/bb81a2e9e723a0fb98b78e67350fa1e5/adjuntos/296/imagenes/009/869/0009869019/1200x675/smart/cosachov-caso-maradona.jpg",
-     "fuente": "A24",
-     "credito": "Reuters",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn1.eldia.com/122026/1798308624117.webp",
-     "fuente": "El Día",
-     "credito": "El Día",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/204323e3-1495-475e-b4da-b60784c3b3f6.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 / NA",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-cosachov-descargo-condena-maradona-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué puede pasar ahora",
-   "carrusel": [
-    {
-     "etiqueta": "Su descargo",
-     "titular": "“Este fallo es totalmente injusto”",
-     "texto": "Contó que recibió **agravios** y que la afectaron en lo personal y lo profesional. También dijo que le preocupa el **precedente** para otros médicos."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Las condenas se pueden apelar",
-     "texto": "A **Luque** le dieron **10 años** y a **Forlini**, **8**. Los tres tienen que entregar el **pasaporte** y no pueden salir del país."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-murio-julio-duplaa-tango",
-   "cat": "noticias-am",
-   "volanta": "DESPEDIDA",
-   "titulo": "Murió Julio Dupláa, milonguero y papá de Nancy Dupláa",
-   "resumen": "Tenía 89 años y era una figura del tango en Villa Urquiza. La familia lo despidió en redes; no se informó la causa de la muerte.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/26/murio-julio-el-papa-de-nancy-duplaa-a-los-89-anos/",
-   "fecha": "2026-12-26T15:50:00-03:00",
-   "tanda": "2026-12-26-1721",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién te enseñó a bailar tango en tu familia?",
-    "datoLocal": "No hay un vínculo con Rosario en las notas. El dato útil: dejó un libro, Apenas un milonguero.",
-    "ideaNota": "Visitar una milonga rosarina y charlar con los bailarines de más edad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/611f0172-f13a-4e52-afac-9fcfc9d6364e.jpg?width=1200&height=787",
-     "fuente": "Cadena 3",
-     "credito": "Redes / NA",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn.eldestapeweb.com/eldestape/122026/1798311853700.jpg?&cw=1600&ch=900",
-     "fuente": "El Destape",
-     "credito": "El Destape",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-murio-julio-duplaa-tango-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Bernard-Verougstraete / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé su historia en la milonga",
-   "carrusel": [
-    {
-     "etiqueta": "Quién era",
-     "titular": "Más de 60 años en el tango",
-     "texto": "Fue bailarín y docente, y presidió la **Asociación de Maestros, Bailarines y Coreógrafos**. En **2017** la Legislatura porteña lo distinguió por su aporte a la **cultura**."
-    },
-    {
-     "etiqueta": "El adiós",
-     "titular": "Su nieto Luca dio la noticia",
-     "texto": "**Luca Martin** lo contó en Instagram y **Nancy** compartió sus historias. También lo saludaron **Pablo Echarri** y Matías Martin."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-mac-allister-gol-hull-liverpool",
    "cat": "deporte",
    "volanta": "PREMIER",
@@ -1615,63 +1704,6 @@
      "etiqueta": "El empate",
      "titular": "Egan lo igualó a la hora de juego",
      "texto": "El defensor llegó solo a un centro de **Sorba Thomas**. Liverpool sigue **cuarto**, con cinco puntos más que Hull, que está **octavo**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-pratto-sport-boys-peru",
-   "cat": "deporte",
-   "volanta": "MERCADO",
-   "titulo": "Pratto sigue a los 38: jugará en Sport Boys de Perú",
-   "resumen": "El Oso firmó por un año y el club lo presentó con un video de sus goles a Boca en la final de 2018. Pero Sport Boys todavía pelea su licencia para 2027.",
-   "fuente": "La Página Millonaria",
-   "url": "https://lapaginamillonaria.com/river-plate/ex-river-lucas-pratto-fue-presentado-como-nuevo-refuerzo-de-sport-boys-un-video-destacando-sus-goles-en-la-final-de-la-libertadores-2018-vs-boca",
-   "fecha": "2026-12-26T11:16:00-03:00",
-   "tanda": "2026-12-26-1721",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué delantero veterano te gustaría ver en el fútbol rosarino?",
-    "datoLocal": "No hay un vínculo rosarino en la nota. El dato a seguir: el fallo del TAS por la licencia del club se espera entre el 10 y el 15 de enero.",
-    "ideaNota": "Repasar qué ex Newell’s y ex Central siguen jugando con más de 38 años"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/0af7f86a-48f8-46ab-a622-3d07e2d63c91.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 / NA",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://ahora.com.pe/api/uploads/images/2026/12/acbfca4e3f29.jpg",
-     "fuente": "Ahora (Perú)",
-     "credito": "Ahora (plantel de Sport Boys)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-pratto-sport-boys-peru-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KEREM_TASER / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué hay suspenso",
-   "carrusel": [
-    {
-     "etiqueta": "El fichaje",
-     "titular": "Viene de ganar dos copas en Chile",
-     "texto": "Con **Coquimbo Unido** se quedó con la **Supercopa** y la **Copa de la Liga**. En River había jugado **109 partidos**, con 26 goles."
-    },
-    {
-     "etiqueta": "La duda",
-     "titular": "El club espera un fallo del TAS",
-     "texto": "La liga peruana le **negó la licencia 2027** por un requisito ligado a **deudas tributarias**. La respuesta llegaría entre el **10 y el 15 de enero**."
     }
    ]
   },
@@ -1975,6 +2007,14 @@
      "credito": "Policía de Santa Fe",
      "licencia": "oficial",
      "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-fuga-control-funes-fisherton-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: diegoparra / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
     }
    ],
    "carruselBajada": "Mirá dónde terminó la escapada",
