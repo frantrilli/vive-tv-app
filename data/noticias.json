@@ -1,7 +1,381 @@
 {
- "actualizado": "2026-12-26T12:19:21-03:00",
- "tanda": "2026-12-26-1219",
+ "actualizado": "2026-12-26T13:18:54-03:00",
+ "tanda": "2026-12-26-1318",
  "items": [
+  {
+   "id": "2026-12-26-agua-norte-noroeste-buzos-acueducto",
+   "cat": "ahora",
+   "volanta": "ROSARIO",
+   "titulo": "Buzos en la toma del Paraná: norte y noroeste, con poca agua",
+   "resumen": "Aguas Santafesinas frenó el bombeo este sábado, de 8 a 12, para revisar el ingreso del acueducto en Baigorria. La presión se recupera de a poco y algunas casas pueden tardar más.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/manana-de-sabado-con-poca-agua-en-el-norte-y-noroeste-de-rosario-a-que-se-debio-el-corte/",
+   "fecha": "2026-12-26T13:10:00-03:00",
+   "tanda": "2026-12-26-1318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ya te volvió el agua? Contanos desde qué barrio",
+    "datoLocal": "Alcanza al norte y noroeste de Rosario, sobre todo a casas sin tanque. También estaban avisadas Baigorria, Bermúdez y San Lorenzo. Reclamos por WhatsApp: 341 695 0008.",
+    "ideaNota": "Recorrer la zona norte y preguntar a los vecinos cuándo les volvió la presión"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pregon.me/wp-content/uploads/2026/12/planta-potabilizadora.jpg",
+     "fuente": "Pregón",
+     "credito": "Pregón",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://static.wixstatic.com/media/27dad6_66b2085666704e698b0454540b007d14~mv2.jpg",
+     "fuente": "El Ojo Informativo",
+     "credito": "El Ojo Informativo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/10/aguas_arroyitas.jpg_815021172.jpg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/09/aguas-santafesinas-cortes-servicio-1024x614.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-agua-norte-noroeste-buzos-acueducto-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Jana / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cuándo vuelve la presión",
+   "carrusel": [
+    {
+     "etiqueta": "Por qué",
+     "titular": "Revisión bajo el agua",
+     "texto": "Los buzos tenían que inspeccionar la **reja y la cámara** por donde entra el agua del río. Para hacerlo había que parar el bombeo, programado de **8 a 12**."
+    },
+    {
+     "etiqueta": "Qué hacer",
+     "titular": "Si sale turbia, dejala correr",
+     "texto": "El servicio vuelve **en forma gradual**. Si la canilla larga agua turbia, dejala abierta unos minutos. Consultas por WhatsApp al **341 695 0008**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-newells-berizzo-primera-practica",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Berizzo ya trabaja en Newell’s: 33 jugadores en su primera práctica",
+   "resumen": "El DT arrancó la pretemporada este sábado en el Centro Griffa, con Faravelli entre los presentes. El grupo entrena hasta el miércoles 30 y retoma el 2 de enero.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/deportes/berizzo-inicio-su-ciclo-en-newells-con-33-futbolistas-en-el-primer-dia-de-pretemporada_625147",
+   "fecha": "2026-12-26T13:04:00-03:00",
+   "tanda": "2026-12-26-1318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué le pedís a la Lepra de Berizzo para 2027?",
+    "datoLocal": "Newell’s se entrena en el Centro Griffa, en Bella Vista. Contrera se suma el 2 de enero; Salcedo y Ramírez, con licencia hasta el lunes 4.",
+    "ideaNota": "Preguntar a hinchas en el Parque qué equipo esperan ver con Berizzo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/berizzo-newells-pretemporada-2-1024x683.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/pretemporada-newells-2027-1024x683.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/85384d8d-51ad-40ef-b769-1fb028c69ed9.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/faravelli-newells-1-1024x683.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-newells-berizzo-primera-practica-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: garten-gg / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes estuvieron y quiénes faltan",
+   "carrusel": [
+    {
+     "etiqueta": "El arranque",
+     "titular": "Faravelli y Cóccaro, en el grupo",
+     "texto": "El presidente Ignacio Boero presentó al DT ante el plantel. Entre los **33 futbolistas** estuvieron **Faravelli**, Cóccaro, Regiardo, Escobar y Soñora."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Pausa corta y vuelta en enero",
+     "texto": "Entrenan hasta el **miércoles 30** y regresan el **sábado 2 de enero** a la tarde. Ese día se suma Contrera; Salcedo y Ramírez tienen permiso hasta el **lunes 4**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-san-cristobal-monoxido-grupo-electrogeno",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "San Cristóbal: dos muertos por monóxido durante un corte de luz",
+   "resumen": "Una mujer de 64 años y un hombre de 75 fueron hallados sin vida en su casa. La principal hipótesis apunta a un grupo electrógeno que funcionaba adentro.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/tragedia-san-cristobal-dos-personas-murieron-inhalacion-monoxido-carbono-n681416",
+   "fecha": "2026-12-26T12:19:00-03:00",
+   "tanda": "2026-12-26-1318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Usás generador cuando se corta la luz? ¿Dónde lo ponés?",
+    "datoLocal": "Pasó en el norte de la provincia, pero sirve de alerta para cualquier casa: el generador va siempre afuera, porque el monóxido no se ve ni se huele.",
+    "ideaNota": "Hablar con bomberos de Rosario sobre cómo usar un generador sin riesgo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/dbe00dd6241645fd8ef7f086b9a6cc92/adjuntos/268/imagenes/003/939/0003939923/1200x675/smart/san-cristobal-santa-fe.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-san-cristobal-monoxido-grupo-electrogeno-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: is463940 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué se investiga en la casa",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "Una madre y sus hijos, internados",
+     "texto": "En la vivienda de **Juan B. Justo al 1200** también había una mujer con **dos hijos menores**. Los llevaron al SAMCo y, según la policía, están **estables**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Falta la pericia técnica",
+     "texto": "El oeste de la ciudad estaba **sin luz** y habrían prendido el equipo dentro de la casa. Trabaja la **PDI** y se esperaba a los **Zapadores** para confirmar el origen."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-esperanza-balneario-crecida-salado",
+   "cat": "alerta",
+   "volanta": "CRECIDA",
+   "titulo": "El Salado entró al camping de Esperanza y se frenó la temporada",
+   "resumen": "El municipio cerró el balneario de manera preventiva hasta que baje el río. No hay evacuados, pero siguen de cerca unas 20 casas de fin de semana.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/en-esperanza-clausuraron-el-balneario-municipal-la-crecida-del-rio-salado-n681417",
+   "fecha": "2026-12-26T13:06:00-03:00",
+   "tanda": "2026-12-26-1318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenías planeada una escapada a un camping de la provincia?",
+    "datoLocal": "Si pensabas ir a Esperanza estos días, el balneario y camping municipal está cerrado y sin fecha de reapertura.",
+    "ideaNota": "Relevar qué balnearios y campings cerca de Rosario están abiertos con el río alto"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/4380ca0ee1916bdb905ca85fc8dcf12c/adjuntos/268/imagenes/003/982/0003982550/1200x675/smart/balneario-esperanza.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-esperanza-balneario-crecida-salado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 652234 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué zonas están en la mira",
+   "carrusel": [
+    {
+     "etiqueta": "El cierre",
+     "titular": "Víboras y riesgo eléctrico",
+     "texto": "El intendente **Rodrigo Müller** explicó que el agua ya ocupó parte del predio y que preocupan las **víboras** y la electricidad. Reabrirá cuando el río **se normalice**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Los barrios bajo control",
+     "texto": "Vigilan **Villa Balneario** y cerca de **20 casas** próximas al río. La ciudad viene de un temporal que tiró **más de 80 árboles** y voló techos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-jimena-baron-internada-favaloro",
+   "cat": "noticias-am",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "Jimena Barón está internada en la Favaloro: no hay parte médico",
+   "resumen": "La cantante y actriz ingresó el viernes. Periodistas de espectáculos hablan de una operación delicada, pero ni ella ni la clínica informaron el motivo.",
+   "fuente": "La Gaceta",
+   "url": "https://www.lagaceta.com.ar/nota/1168577/espectaculos/internaron-jimena-baron-clinica-favaloro-trascendio-debera-ser-operada.html",
+   "fecha": "2026-12-26T12:25:00-03:00",
+   "tanda": "2026-12-26-1318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le dejás un mensaje de fuerza a Jimena?",
+    "datoLocal": "Es uno de los temas del día en los portales de espectáculos. Por ahora no hay diagnóstico confirmado: conviene esperar la palabra oficial.",
+    "ideaNota": "Seguir el parte oficial y actualizar la placa solo con información confirmada"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/8d4779753e13362245b9ce5915304f74/adjuntos/268/imagenes/003/982/0003982549/1200x675/smart/jimena-baron.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2025/11/12/trim/950/534/jimena-baron-2136589.jpg",
+     "fuente": "Exitoína",
+     "credito": "Exitoína / Perfil (redes)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-jimena-baron-internada-favaloro-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mspark0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de lo que está confirmado",
+   "carrusel": [
+    {
+     "etiqueta": "Lo que se sabe",
+     "titular": "Internada desde el viernes",
+     "texto": "Tiene **39 años** y está en la **Clínica Favaloro**. La noticia empezó a circular en redes y después la confirmó la periodista **Fernanda Iglesias**."
+    },
+    {
+     "etiqueta": "La familia",
+     "titular": "Su hermano dejó un reality",
+     "texto": "**Fede Barón** abandonó “Atrapados” por la salud de su hermana. El **motivo de la internación** no se informó y la operación, por ahora, es un trascendido."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-kreiner-llois-asalto-cientifico-conicet",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Un físico del Conicet asaltado sospecha un trasfondo político",
+   "resumen": "Andrés Kreiner y su esposa, Ana María Llois, fueron maniatados en su casa el martes 22. Contó que lo llamaron “super-kirchnerista”; el móvil no está confirmado.",
+   "fuente": "Página 12 / Cadena 3",
+   "url": "https://www.pagina12.com.ar/2026/12/26/violento-y-sospechoso-asalto-a-un-investigador-del-conicet-que-denuncia-el-cientificidio/",
+   "fecha": "2026-12-26T00:35:00-03:00",
+   "tanda": "2026-12-26-1318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué creés que tiene que investigar la Justicia en este caso?",
+    "datoLocal": "Kreiner es investigador del Conicet y de la CNEA, y Llois es vicerrectora de la Unsam. El Conicet también tiene institutos y científicos en Rosario.",
+    "ideaNota": "Consultar a investigadores del Conicet Rosario cómo recibieron la noticia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.pagina12.com.ar/resizer/v2/CBMJVDH2GBEUJFRONJQJGCFDLU.jpg?smart=true&auth=65991603cbac2e4fb80923135f41883bcaba535b2172b48e503e1ee7af9a41de&width=1200&height=630",
+     "fuente": "Página 12",
+     "credito": "Página 12",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://static.eldiario.es/clip/7b8abd38-b8d6-4938-bdc1-567ad4657a0f_16-9-discover-aspect-ratio_default_0.jpg",
+     "fuente": "elDiarioAR",
+     "credito": "elDiarioAR",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/082d3eea-5f66-4d3b-bc9f-538814eeff7c.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.zonanortediario.com.ar/wp-content/uploads/2026/12/image-204.png",
+     "fuente": "Zona Norte Diario",
+     "credito": "Zona Norte Diario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-kreiner-llois-asalto-cientifico-conicet-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé el relato del científico",
+   "carrusel": [
+    {
+     "etiqueta": "El asalto",
+     "titular": "Cuatro encapuchados en el desayuno",
+     "texto": "Según su relato, entraron entre las **6.30 y las 7**, lo golpearon, exigieron plata y se quedaron **más de una hora**. Le dijeron que lo habían vigilado **un año**."
+    },
+    {
+     "etiqueta": "Las reacciones",
+     "titular": "Repudio de universidades",
+     "texto": "Kreiner había criticado el **ajuste en el área nuclear**. Universidades y la **CIC bonaerense** repudiaron el ataque. Si hubo motivación política, **está por probarse**."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-taller-riobamba-7400-incendio",
    "cat": "noticias",
@@ -259,71 +633,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Sin pistas sobre el tirador",
      "texto": "Le hicieron una **microcirugía** en el antebrazo y le dieron el **alta**. Hizo la denuncia en la **Seccional 8ª**. No se determinó de dónde vino el disparo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-pedro-capo-fito-paez-gran-rex",
-   "cat": "noticias-am",
-   "volanta": "MÚSICA",
-   "titulo": "Pedro Capó, fan de Fito: el dueto que se cayó por el covid",
-   "resumen": "El puertorriqueño contó que Páez lo había invitado a cantar “Al lado del camino” y que se contagió el mismo día. Vuelve al país en marzo y dice que todavía sueña con ese cruce.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/26/pedro-capo-el-hombre-detras-de-los-hits-de-ricky-martin-que-se-enamoro-del-rock-argentino-fito-paez-fue-mi-inspiracion/",
-   "fecha": "2026-12-26T02:00:00-03:00",
-   "tanda": "2026-12-26-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema de Fito te gustaría que canten juntos?",
-    "datoLocal": "El rosarino Fito Páez es una de sus grandes influencias: escuchaba “Circo Beat” en casete a los 12 o 13 años. No hay fecha anunciada en Rosario en las notas consultadas.",
-    "ideaNota": "Salir a la peatonal a preguntar qué disco de Fito marcó a cada uno"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/BCHVK4VFZBHSREQNM4BFFX2BVI.jpg?auth=55dc27d998c031b9713fc27f4a57d89a39d7533627c1d35fd569f195ec603e41&smart=true&width=1200&height=900&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/EK6CYRZJ6RFJVD32ZNWH6PQRGQ.jpg?auth=683fd600a185ce3cd7bfa301135f9afad72abd6afb81ab754fc556a0c45f469b&smart=true&width=1200&height=900&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://indiehoy.com/wp-content/uploads/2013/11/Teatro_Gran_Rex_Avenida_Corrientes-scaled.jpg",
-     "fuente": "Indie Hoy",
-     "credito": "Indie Hoy (Teatro Gran Rex)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-pedro-capo-fito-paez-gran-rex-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la historia y las fechas",
-   "carrusel": [
-    {
-     "etiqueta": "El vínculo",
-     "titular": "“Circo Beat”, en casete y al sol",
-     "texto": "Capó descubrió a Fito de chico. También nombra a **Soda Stereo** y **Los Fabulosos Cadillacs**. Es autor de “La Mordidita”, el éxito de **Ricky Martin**."
-    },
-    {
-     "etiqueta": "Los shows",
-     "titular": "Tres paradas en la Argentina",
-     "texto": "Presenta “Fulanito” el **17 de marzo** en el **Gran Rex**. La agenda de Indie Hoy suma Córdoba el **19** y Mendoza el **21**, con sede a confirmar."
     }
    ]
   },
@@ -633,63 +942,6 @@
      "etiqueta": "La hipótesis",
      "titular": "Los restos tendrían barniz",
      "texto": "Eso abre la posibilidad, **sin confirmar**, de que hayan sido material de **estudio de medicina**. Las pericias deben establecer origen y antigüedad."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-entrenador-rugby-cordoba-domiciliaria",
-   "cat": "noticias",
-   "volanta": "CÓRDOBA",
-   "titulo": "Golpiza en una pizzería: el entrenador de rugby sigue preso",
-   "resumen": "La Justicia de Córdoba no le concedió la prisión domiciliaria. Está acusado de atacar a un médico porque creyó que había mirado a su pareja.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/rechazaron-la-domiciliaria-al-entrenador-de-rugby-acusado-de-golpear-a-un-hombre-en-una-pizzeria-de-cordoba/",
-   "fecha": "2026-12-26T04:37:00-03:00",
-   "tanda": "2026-12-26-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hay que hacer para frenar estas reacciones violentas?",
-    "datoLocal": "La víctima sufrió una fractura en la zona del ojo izquierdo y podría necesitar una cirugía.",
-    "ideaNota": "Hablar con clubes de rugby de Rosario sobre cómo trabajan la violencia fuera de la cancha"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/11/16/63692_wetw4y43y.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Cámara de seguridad / Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/68fc7c06dfb6-policia-de-cordoba-2290104.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil (Policía de Córdoba)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-entrenador-rugby-cordoba-domiciliaria-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo sigue la causa",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "Fue el 6 de noviembre",
-     "texto": "Ocurrió en una pizzería del barrio **Docta**. El acusado está detenido desde el **11 de noviembre** y su club lo apartó del cargo y lo suspendió como socio."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Tres delitos y otra denuncia",
-     "texto": "Le imputan **lesiones graves, amenazas y violación de domicilio**. Se sumó una denuncia por una presunta agresión de **2024**, que él niega. La querella quiere ir a juicio."
     }
    ]
   },
@@ -1936,63 +2188,6 @@
    ]
   },
   {
-   "id": "2026-12-26-cordoba-apagon-masivo",
-   "cat": "noticias",
-   "volanta": "APAGÓN",
-   "titulo": "Córdoba capital, a oscuras en la noche de Navidad",
-   "resumen": "Cerca de las 23 del viernes se cortó la luz en decenas de barrios cordobeses. La empresa EPEC lo atribuyó a una falla de alta tensión y dijo que ya la resolvió, con una vuelta gradual del servicio.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/una-falla-de-alta-tension-provoco-un-apagon-masivo-en-cordoba_625045",
-   "fecha": "2026-12-26T00:13:00-03:00",
-   "tanda": "2026-12-26-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se te cortó la luz en estas Fiestas? Contanos en qué barrio",
-    "datoLocal": "El corte fue en la ciudad de Córdoba. Las notas no mencionan problemas en Rosario ni en la red de la EPE.",
-    "ideaNota": "Preguntarle a la EPE cómo está la red de Rosario para el verano y qué barrios tuvieron más cortes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/apagon-masivo-en-cordoba-mateo-lago-PID2BQ5ELVEVXMSIBJ75U2VX6Y.jpg?auth=ef9da9df6c98b9f69c2e3f8f24cb8ef076c19423233c2b2138b9ef33f26aa95a&width=767",
-     "fuente": "ElDoce",
-     "credito": "Mateo Lago / ElDoce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://canalc.com.ar/wp-content/uploads/2026/12/Cordoba-luz-cortada.png",
-     "fuente": "Canal C",
-     "credito": "Canal C",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-cordoba-apagon-masivo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Boyan_Chen / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué barrios se quedaron sin luz",
-   "carrusel": [
-    {
-     "etiqueta": "El corte",
-     "titular": "Del Centro a Villa Belgrano",
-     "texto": "La luz se fue minutos antes de las **23**. Hubo reclamos en el **Centro**, Nueva Córdoba, Güemes, Alberdi, Alta Córdoba y **Villa Belgrano**, entre otros barrios."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Falló la alta tensión",
-     "texto": "Según **EPEC**, el problema alcanzó a **varias estaciones transformadoras**. Antes de la **medianoche** algunos vecinos ya contaban que había vuelto la luz."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-cgt-sola-paro-24-horas",
    "cat": "noticias",
    "volanta": "CGT",
@@ -2111,71 +2306,6 @@
      "etiqueta": "La causa",
      "titular": "Lesiones agravadas",
      "texto": "La policía hizo **dos allanamientos** y secuestró un celular. El sospechoso de **18 años** tiene pedido de captura. Investiga el fiscal **Gustavo Mascioli**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-tasas-boletas-fallo",
-   "cat": "noticias",
-   "volanta": "BOLETAS",
-   "titulo": "Tasas municipales en la boleta de luz: un fallo contra Nación",
-   "resumen": "Un juez federal de Córdoba le dio la razón a la cooperativa eléctrica de Morteros y declaró inconstitucional la norma que prohíbe sumar tasas locales a las facturas. Vale solo para ese caso y se puede apelar.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/politica-y-economia/declaran-inconstitucional-la-norma-del-gobierno-que-prohibe-incluir-tasas-municipales-en-las-boletas_625039",
-   "fecha": "2026-12-25T22:10:00-03:00",
-   "tanda": "2026-12-26-0019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Querés que las tasas municipales vengan en la boleta de luz o aparte?",
-    "datoLocal": "El fallo no cambia por ahora las facturas de Rosario. Según una nota de La Capital de 2025, la boleta de la EPE incluía una cuota de alumbrado público del 6% del consumo básico y dos retenciones por ordenanza, del 0,60% y el 1,80%.",
-    "ideaNota": "Pedirles a vecinos sus boletas de la EPE y explicar, renglón por renglón, qué se paga además de la luz"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/F3ZUGPPBNZHU5IKFFXHQVKYKXQ.jpg?auth=4193cc98ff559da4ba3cbea3101f9ef7a66c8c85858e3e2ee53301a626684684&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae (sede de la cooperativa de Morteros)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/0256526f17e6c31742144b02ffe02db7/adjuntos/203/imagenes/102/526/0102526965/1200x675/smart/imageepejpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital (boletas de la EPE)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/FQ7FKV3F3BFG7KJZ2JKYL3OZ3M.jpg?auth=b20b02b00be4bacd3884153b81c73fa88bdfd176691cfe2f886d589fd53824db&smart=true&width=1200&height=740&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae (juez federal Vaca Narvaja)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-25-tasas-boletas-fallo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Daniel_B_photos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate a quién alcanza el fallo",
-   "carrusel": [
-    {
-     "etiqueta": "El fallo",
-     "titular": "Por qué ganó la cooperativa",
-     "texto": "El juez **Miguel Vaca Narvaja** entendió que la distribución eléctrica depende de las **provincias**. Por eso no le aplicó a la cooperativa la **resolución 267/2024**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "No rige para todo el país",
-     "texto": "El Estado todavía **puede apelar**. Otros tribunales fallaron en sentidos opuestos: en **Pergamino** se cuestionó la norma y en **Misiones** se la validó."
     }
    ]
   },
@@ -2444,136 +2574,6 @@
      "etiqueta": "Dónde te deja",
      "titular": "Las paradas del verano",
      "texto": "Pasa por **La Florida**, Rambla Catalunya, las piletas del **Parque Alem**, Costa Alta, el Paseo del Caminante y la Estación Fluvial."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-empalme-villa-constitucion-quemado-heca",
-   "cat": "noticias",
-   "volanta": "REGIÓN",
-   "titulo": "Pelea familiar y fuego en Empalme: un hombre está grave en el Heca",
-   "resumen": "Tiene quemaduras en el 60% del cuerpo y pronóstico reservado. Por el ataque detuvieron a un familiar de 20 años.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/empalme-villa-constitucion-un-hombre-pelea-su-vida-el-heca-y-detuvieron-un-joven-20-anos-n10299537.html",
-   "fecha": "2026-12-25T15:11:00-03:00",
-   "tanda": "2026-12-25-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué se puede hacer cuando una pelea familiar escala? Te leemos",
-    "datoLocal": "La víctima fue trasladada desde Empalme Villa Constitución al Heca, en Rosario.",
-    "ideaNota": "Consultar en el Heca cuántos pacientes quemados reciben de la región"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ee9ea45aeb0894ca3fd06bc25264f0f7/adjuntos/203/imagenes/103/613/0103613343/1200x675/smart/quemado-empalme-v-consittucion.png",
-     "fuente": "La Capital",
-     "credito": "Policía de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/09/heca.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica (Heca)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-empalme-villa-constitucion-quemado-heca-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: FFBretzfeld / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué se sabe del caso",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Todo empezó antes de la cena",
-     "texto": "Fue cerca de las **19.50** del 24, en Empalme Villa Constitución. La víctima sufrió quemaduras en el **60% del cuerpo** y está en estado **crítico**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Lo detuvieron junto a las vías",
-     "texto": "El sospechoso, de **20 años**, cayó cerca de las **20.30**. La carátula provisoria es **lesiones graves y daño por incendio**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-messi-antonela-navidad-rosario",
-   "cat": "viral",
-   "volanta": "ROSARIO",
-   "titulo": "Messi pasó la Navidad en Rosario: las fotos que subió Antonela",
-   "resumen": "Antonela Roccuzzo mostró en Instagram el festejo con Leo y sus tres hijos. La mesa tenía cascanueces con el nombre de cada uno.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/25/las-fotos-del-festejo-navideno-de-lionel-messi-antonella-roccuzzo-y-sus-tres-hijos-el-detalle-en-la-decoracion/",
-   "fecha": "2026-12-25T14:35:00-03:00",
-   "tanda": "2026-12-25-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te cruzaste alguna vez con Messi en Rosario? Contanos dónde",
-    "datoLocal": "Messi se queda en la ciudad hasta el 3 de enero, cuando vuelve a Miami.",
-    "ideaNota": "Preguntar en la peatonal qué harían si se encuentran a Messi estos días en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/lionel-messi-hizo-una-pausa-para-celebrar-la-navidad-en-familia-en-rosario-EM3RZTZ3UFHFRKX3CSYTXY7K3Q.jpeg?auth=3b3a2bf8925706b28f757430b159a8e9d784f0523f4c222dcbf65d79adbe9f46&width=1023",
-     "fuente": "ElDoce",
-     "credito": "Instagram @antonelaroccuzzo",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/LYMPVMASSVC3BMD43UMS2PWP2Y.png?auth=c2bd26a54d5b86756b1c604442494dc7fb975bd4252ce40daa3a443b60d55eea&smart=true&width=1000&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram @antonelaroccuzzo",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/STS6MAZJGZFM7EARR5XRM5T6BI.png?auth=cdcbf1593537a1d448fd36fb5d7e0387daa5f633fcac9676047d5ec0de9c993c&smart=true&width=1000&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram @antonelaroccuzzo",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/el-look-de-anto-para-las-fiestas-UXZWK4RLNZHJBPYWS67IAOBOVU.jpeg?auth=a6e0c7a428a6f17f7309fc82e55587f32eb7b591c392a40738ed2371cf875637&width=767",
-     "fuente": "ElDoce",
-     "credito": "Instagram @antonelaroccuzzo",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-messi-antonela-navidad-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ChiemSeherin / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá hasta cuándo se queda en Rosario",
-   "carrusel": [
-    {
-     "etiqueta": "El festejo",
-     "titular": "Rojo, dorado y un detalle con nombres",
-     "texto": "Fueron **siete fotos** con un “Feliz Navidad”. En la mesa, cada integrante tenía un **cascanueces con su nombre**. Thiago, Mateo y Ciro posaron **junto al árbol**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Se queda hasta el 3 de enero",
-     "texto": "Messi pasa las Fiestas en **Rosario** y vuelve a Miami el **3 de enero**. El **19 de enero** jugará un amistoso contra River en el Monumental, con Inter Miami."
     }
    ]
   }
