@@ -1,7 +1,364 @@
 {
- "actualizado": "2026-12-26T06:20:49-03:00",
- "tanda": "2026-12-26-0620",
+ "actualizado": "2026-12-26T07:18:45-03:00",
+ "tanda": "2026-12-26-0718",
  "items": [
+  {
+   "id": "2026-12-26-central-balance-refuerzos",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Cinco refuerzos bajo la lupa: qué le dejó a Central el mercado",
+   "resumen": "De los cinco que llegaron a mitad de año, Alan Rodríguez fue el que más jugó. Axel Werner terminó como arquero titular y Tomás Badaloni no pudo hacer goles.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/central-frente-un-nuevo-mercado-pases-como-les-fue-los-ultimos-que-llegaron-como-refuerzos-n10299264.html",
+   "fecha": "2026-12-26T06:30:00-03:00",
+   "tanda": "2026-12-26-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál fue el mejor refuerzo de Central en este semestre?",
+    "datoLocal": "Central tiene que rearmar el plantel para 2027. Badaloni había llegado para ocupar el lugar de Alejo Veliz y cerró el semestre sin goles en 10 partidos.",
+    "ideaNota": "Preguntarles a los hinchas en Arroyito qué puesto hay que reforzar primero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4d320f5bf981b29348ddcd311a0aa085/adjuntos/203/imagenes/103/610/0103610449/alan2lv.jpeg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/22a94545522b36334e1fed583756353d/adjuntos/203/imagenes/103/610/0103610420/642x0/smart/wernercml.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/82c3f8a7121c4b922181f273719df7d0/adjuntos/203/imagenes/103/610/0103610421/642x0/smart/cervissm.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c094c2be52a2b64421c3662b9f8d31d1/adjuntos/203/imagenes/103/610/0103610423/642x0/smart/badalonilv.jpg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/dcfecc2687bf3ee1cdb107f8fc7ee972/adjuntos/203/imagenes/103/610/0103610422/642x0/smart/zaracho.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-central-balance-refuerzos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: phillipkofler / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de cada uno",
+   "carrusel": [
+    {
+     "etiqueta": "Los que sumaron",
+     "titular": "Rodríguez y Werner, los que más rindieron",
+     "texto": "**Alan Rodríguez** jugó **15 de los 23 partidos** e hizo un gol, ante Barracas Central. **Werner** jugó seis y se quedó con el arco en el tramo final, pese a una lesión de rodilla."
+    },
+    {
+     "etiqueta": "Los que quedaron en deuda",
+     "titular": "Badaloni, Cervi y Zaracho, con poco",
+     "texto": "**Badaloni**: 10 partidos, tres de titular y **ningún gol**. **Cervi** sufrió una lesión larga y jugó ocho. **Zaracho** estuvo en seis y arrancó en uno solo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-newells-extremos-berizzo",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Berizzo necesita extremos: los dos nombres que sigue Newell’s",
+   "resumen": "El equipo del Toto ataca por las bandas y hoy cuenta con apenas dos jugadores para ese puesto. Aparecen Guido Mainero, de Platense, y Carlos Rotondi, surgido en el club y hoy en Cruz Azul. No hay nada cerrado.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/newells-busca-extremos-la-clave-ofensiva-berizzo-n10299578.html",
+   "fecha": "2026-12-26T06:10:00-03:00",
+   "tanda": "2026-12-26-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A quién traerías: Rotondi o Mainero?",
+    "datoLocal": "Hoy los extremos del plantel son Santiago Solari y el juvenil Thomás Ríos. Mateo García está lesionado y volvería a mediados de 2027.",
+    "ideaNota": "Ir a la pretemporada en Bella Vista y consultar por los refuerzos que faltan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/8296bc72357497f2ee31317670b40fd4/adjuntos/203/imagenes/103/613/0103613843/image-96.png",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/nobpractica-scaled.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6b969348611afbc08d55bbf891280382/adjuntos/203/imagenes/103/610/0103610510/rotondi.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/be8bf8e34c6aeec2e84849be66b0ed79/adjuntos/203/imagenes/103/562/0103562810/642x0/smart/walter-mazzantti-se-escapa-martinez-y-steimbach-el-cruce-newells-y-gimnasia-los-octavos-final.png",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-newells-extremos-berizzo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: derJani / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé a los dos candidatos",
+   "carrusel": [
+    {
+     "etiqueta": "Los apuntados",
+     "titular": "Rotondi es caro y Mainero tiene contrato",
+     "texto": "**Rotondi**, de 29 años, lleva **30 goles** en Cruz Azul y se habla de una cláusula de **US$ 11 millones**; Boca también lo mira. **Mainero** hizo cinco goles en 45 partidos este año."
+    },
+    {
+     "etiqueta": "Los que se irían",
+     "titular": "Mazzantti y Núñez, cerca de la salida",
+     "texto": "A **Walter Núñez** se le termina el contrato el **31 de diciembre** y el club no pagaría **US$ 1,5 millones** por el 70% del pase. **Mazzantti** es de Independiente y lo busca Peñarol."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-molinos-fenix-peatonal-cordoba",
+   "cat": "noticias-am",
+   "volanta": "HISTORIA",
+   "titulo": "Parece un banco, pero era de un molino: la joya de Córdoba 1437",
+   "resumen": "En la peatonal está la antigua sede de Molinos Fénix, con un ave fénix tallada en lo alto. Ahí la firma montó un laboratorio para controlar sus harinas, el primero de una empresa rosarina según La Capital.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/agro/parece-un-banco-pero-fue-el-primer-molino-levantar-su-propio-laboratorio-plena-peatonal-cordoba-n10299272.html",
+   "fecha": "2026-12-26T06:15:00-03:00",
+   "tanda": "2026-12-26-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alguna vez miraste para arriba en la peatonal? ¿Qué edificio te sorprendió?",
+    "datoLocal": "El edificio está en Córdoba 1437, en pleno centro. Se lo reconoce por el frente de granito negro y el ave con las alas abiertas.",
+    "ideaNota": "Recorrer la peatonal Córdoba mostrando los detalles que nadie mira en las fachadas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/241913793bb1b1f6c45e2a760fa6acb7/adjuntos/203/imagenes/103/610/0103610211/642x0/smart/molinos-fenix-detalle-cupula.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2bf15cfc0792cbf9f4a6796b604b8d1c/adjuntos/203/imagenes/103/613/0103613995/1200x675/smart/molinos-fenix-1.png",
+     "fuente": "La Capital",
+     "credito": "Rosario en el recuerdo / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/0c43381c6d4b9be0c406ba34de3e691b/adjuntos/203/imagenes/103/610/0103610210/642x0/smart/palacio-fuentes.jpeg",
+     "fuente": "La Capital",
+     "credito": "AGN / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/312868341d427a90058ea6f2eeebe550/adjuntos/203/imagenes/103/610/0103610209/642x0/smart/bcr.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-molinos-fenix-peatonal-cordoba-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí qué había adentro",
+   "carrusel": [
+    {
+     "etiqueta": "El origen",
+     "titular": "Todo empezó con un molino en Casilda",
+     "texto": "El alemán **Emilio Werner** alquiló su primer molino en **1889** y lo compró dos años después. Era de Carlos Casado. Más tarde sumó plantas en **Venado Tuerto**, Villa María y Río Cuarto."
+    },
+    {
+     "etiqueta": "El laboratorio",
+     "titular": "Harina bajo control en pleno centro",
+     "texto": "En la sede de **Córdoba 1437** medían la humedad, el **gluten** y la fuerza de cada harina. Se vendía en la ciudad y también en **Brasil, Paraguay y Bolivia**. No se hallaron fotos del laboratorio."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-leche-precio-tambos",
+   "cat": "noticias",
+   "volanta": "TAMBOS",
+   "titulo": "La leche le deja al tambero el peor precio real en diez años",
+   "resumen": "Un informe de Crea ubica lo que cobra el productor 21,4% por debajo del promedio de la década. En el centro de Santa Fe, hay tambos que reciben menos de lo que gastan.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/agro/el-precio-la-leche-al-productor-toco-un-piso-diez-anos-y-achica-el-margen-los-tambos-n10299381.html",
+   "fecha": "2026-12-26T06:15:00-03:00",
+   "tanda": "2026-12-26-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto pagás el litro de leche en tu barrio?",
+    "datoLocal": "Un tambo del centro santafesino necesitaba en octubre unos $580 por litro para cubrir sus costos.",
+    "ideaNota": "Comparar el precio de la leche en góndolas de Rosario con lo que cobra un tambero de la región"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/261c3e10cedee61490920b46dafa6ddd/adjuntos/203/imagenes/100/140/0100140694/1200x675/smart/tambojpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/09/09/oqQza5tH__870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/09/09/3H6EKk4z4_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-leche-precio-tambos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Ehrecke / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto cuesta producir un litro",
+   "carrusel": [
+    {
+     "etiqueta": "Los costos",
+     "titular": "Más litros para pagar lo mismo",
+     "texto": "En noviembre, el tambero necesitó **55% más litros** que el promedio de diez años para comprar gasoil y **27% más** para pagar un trabajador. La baja del precio arrancó en **julio de 2024**."
+    },
+    {
+     "etiqueta": "El mercado",
+     "titular": "Se exporta más, pero el consumo no despega",
+     "texto": "Los envíos al exterior marcaron un **récord en volumen** entre enero y octubre, aunque a precios más bajos. Las ventas internas subieron **0,2%** en un año y siguen por debajo de **2023**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-ensenada-ataque-adolescente",
+   "cat": "noticias",
+   "volanta": "ENSENADA",
+   "titulo": "Le fracturaron el cráneo a un chico de 14 para robarle el celular",
+   "resumen": "Lo atacó otro adolescente en Ensenada, según contaron sus amigos, y ahora deben operarlo. La familia dijo que está fuera de peligro. Las notas consultadas no informan detenidos.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/conmocion-ensenada-el-brutal-ataque-un-chico-14-anos-no-se-merece-lo-que-le-paso-n258103",
+   "fecha": "2026-12-25T22:17:00-03:00",
+   "tanda": "2026-12-26-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hablás con tus hijos sobre qué hacer si les quieren robar?",
+    "datoLocal": "Pasó en Ensenada, provincia de Buenos Aires, y no hay un vínculo con Rosario en las notas. Su club y otros de la zona salieron a respaldarlo.",
+    "ideaNota": "Consultar a un especialista cómo hablar con adolescentes sobre robos y violencia en la calle"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.0221.com.ar/p/186814b7d78298b01fb563d60134550e/adjuntos/357/imagenes/100/176/0100176993/1200x630/smart/guardia-hospital-ninosjpg.jpg",
+     "fuente": "0221",
+     "credito": "0221",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elmonterizo.com/storage/articles/266021.webp",
+     "fuente": "El Monterizo",
+     "credito": "Captura del video de un vecino / El Monterizo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn1.eldia.com/122026/1798147560613.jpeg?&cw=1200&ch=630",
+     "fuente": "El Día",
+     "credito": "El Día",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-25-ensenada-ataque-adolescente-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Parentingupstream / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo está y qué se sabe",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "Estaba sentado en la vereda con dos amigas",
+     "texto": "Fue en la madrugada del **domingo**, frente a la **Secundaria N° 1**. Según un compañero, recibió un **rodillazo en la cara** y más golpes en el piso. Un vecino filmó parte de la escena."
+    },
+    {
+     "etiqueta": "Cómo sigue",
+     "titular": "Lo tienen que operar",
+     "texto": "Está en el **Hospital de Niños de La Plata** y le pondrían una **placa y tornillos**. El agresor tendría **15 años**, según El Monterizo. Sus amigos piden que se revisen las cámaras."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-reto-marron-piletas-rosario",
    "cat": "viral",
@@ -815,63 +1172,6 @@
    ]
   },
   {
-   "id": "2026-12-25-traslasierra-tormenta",
-   "cat": "alerta",
-   "volanta": "CÓRDOBA",
-   "titulo": "Temporal en Traslasierra: árboles y postes caídos en Mina Clavero",
-   "resumen": "Hubo ráfagas fuertes y granizo desde las 19:30 del viernes. Una mujer de 30 años se golpeó la cabeza con una ventana y la llevaron al hospital, fuera de riesgo.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/fuerte-tormenta-en-traslasierra-cayeron-arboles-postes-y-una-mujer-resulto-herida_625032",
-   "fecha": "2026-12-25T21:19:00-03:00",
-   "tanda": "2026-12-25-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Estás de vacaciones en las sierras? Contanos cómo está todo",
-    "datoLocal": "Si viajás a Traslasierra este fin de semana: hubo daños en Mina Clavero, Cura Brochero, Panaholma y San Lorenzo.",
-    "ideaNota": "Contactar a rosarinos que estén de vacaciones en Mina Clavero y pedirles videos de cómo amaneció"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/7130e449-e21a-44f4-a144-604fa89d3ed2.jpg?width=1200&height=674",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/652181f5-8df7-4b04-9dbd-27005149bbb9.jpg?width=1200&height=674",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-traslasierra-tormenta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Jan-Mallander / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedaron las calles",
-   "carrusel": [
-    {
-     "etiqueta": "Los daños",
-     "titular": "Mina Clavero y Brochero, lo peor",
-     "texto": "En Mina Clavero cayeron **postes en bulevar Democracia** y árboles en varias calles. En **Cura Brochero** también hubo postes dañados."
-    },
-    {
-     "etiqueta": "El río",
-     "titular": "Esperan una crecida leve",
-     "texto": "Para el río Mina Clavero se preveía **un aumento leve**, por debajo del **nivel 1**. Gran parte de Córdoba estaba en alerta naranja."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-google-anuncios-apuestas",
    "cat": "noticias",
    "volanta": "APUESTAS",
@@ -1051,63 +1351,6 @@
    ]
   },
   {
-   "id": "2026-12-25-rosario-alerta-naranja-noche",
-   "cat": "alerta",
-   "volanta": "ROSARIO",
-   "titulo": "Rosario, en alerta naranja esta noche: el sábado ya mejora",
-   "resumen": "El Servicio Meteorológico renovó el aviso por tormentas para la noche del viernes. Para el sábado no hay alertas en la ciudad, aunque puede llover de madrugada.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/se-renovo-el-alerta-naranja-tormentas-rosario-cuando-mejora-el-tiempo-n10299594.html",
-   "fecha": "2026-12-25T20:50:00-03:00",
-   "tanda": "2026-12-25-2121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
-    "datoLocal": "El naranja también alcanza a los departamentos San Lorenzo, Constitución e Iriondo. General López y Caseros están en amarillo.",
-    "ideaNota": "Recorrer los barrios que suelen anegarse y mostrar cómo amanecen el sábado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/63e828c0ae98f090776c7c61678e3cff/adjuntos/203/imagenes/102/233/0102233716/642x0/smart/lluvia-tormenta-alerta-amarillo.png",
-     "fuente": "La Capital",
-     "credito": "Héctor Rio / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/7a874291-02e6-4a20-a0dc-70741890d88d.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-rosario-alerta-naranja-noche-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ELG21 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo sigue el tiempo",
-   "carrusel": [
-    {
-     "etiqueta": "Qué significa",
-     "titular": "Un nivel más que el amarillo",
-     "texto": "El naranja prevé tormentas **fuertes a severas**, con granizo, ráfagas que pueden pasar los **100 km/h** y entre **70 y 180 milímetros** en las zonas alcanzadas."
-    },
-    {
-     "etiqueta": "El sábado",
-     "titular": "De la lluvia al cielo despejado",
-     "texto": "De madrugada hay entre **10 y 40%** de probabilidad de lluvia y ráfagas de hasta **59 km/h**. A la tarde se despeja, con máxima de **26 grados**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-rosario-limpieza-navidad-recoleccion",
    "cat": "ahora",
    "volanta": "ROSARIO",
@@ -1226,55 +1469,6 @@
      "etiqueta": "Por qué pasó",
      "titular": "El lago alto frenó el desagüe",
      "texto": "En la zona conocida como **La Olla** el agua no podía salir porque el **lago Salto Grande** está más alto que lo habitual. Bajó cuando paró de llover y **sigue la alerta**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-oncativo-motociclista-autopista-634",
-   "cat": "noticias",
-   "volanta": "AUTOPISTA",
-   "titulo": "Murió un motociclista en la autopista Rosario-Córdoba",
-   "resumen": "Fue el viernes a la tarde a la altura de Oncativo, en Córdoba. Se habría despistado solo; la Policía todavía investiga qué pasó.",
-   "fuente": "ElDoce",
-   "url": "https://eldoce.tv/actualidad/2026/12/25/murio-un-motociclista-tras-despistarse-en-la-autopista-cordoba-rosario/",
-   "fecha": "2026-12-25T20:06:00-03:00",
-   "tanda": "2026-12-25-2121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le mejorarías a la autopista a Córdoba?",
-    "datoLocal": "Es la ruta que usan muchos rosarinos para ir a las sierras en estas fechas. No se informó quién era la víctima ni de dónde venía.",
-    "ideaNota": "Consultar en Rosario qué controles y qué asistencia hay para motos en la autopista durante el recambio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/despisto-y-murio-en-la-autopista-cordoba-rosario-a-la-altura-de-oncativo-prensa-policia-2LVJP7OEZNFZLHRAXZNUQQQLSU.jpg?auth=0325f064902a2db50834ca717bc524e1a2f5f9c54eb23508e4795277d2587199&width=767",
-     "fuente": "ElDoce",
-     "credito": "Prensa Policía de Córdoba",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-oncativo-motociclista-autopista-634-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: egoexisto / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de lo que se sabe",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "En el kilómetro 634",
-     "texto": "El hombre, mayor de edad, iba en una **Yamaha FZ**. Según la primera versión, **perdió el control** y cayó sobre el asfalto en jurisdicción de **Oncativo**."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "La causa no está confirmada",
-     "texto": "Un llamado alertó a la comisaría local. Cuando llegó la ambulancia ya **había fallecido**. No se difundieron **su nombre ni su edad**."
     }
    ]
   },
@@ -1628,63 +1822,6 @@
    ]
   },
   {
-   "id": "2026-12-25-dybala-oriana-navidad-gia",
-   "cat": "noticias-am",
-   "volanta": "DYBALA",
-   "titulo": "Dybala y Oriana Sabatini: así fue la primera Navidad con Gia",
-   "resumen": "La pareja mostró el festejo con su beba, nacida en marzo, y le tapó la cara con un corazón para cuidar su privacidad.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/oriana-sabatini-y-paulo-dybala-celebraron-su-primera-navidad-junto-a-su-hija-gia/",
-   "fecha": "2026-12-25T20:10:00-03:00",
-   "tanda": "2026-12-25-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Mostrás la cara de tus hijos en las redes o preferís cuidarla?",
-    "datoLocal": "El debate toca a cualquier familia: subir o no fotos de los chicos en las Fiestas.",
-    "ideaNota": "Consultar a una especialista rosarina sobre los cuidados al publicar fotos de chicos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/670f939cc8a803b9d94d7c00c70e7147/adjuntos/368/imagenes/100/779/0100779271/1200x675/smart/oriana-sabatini-y-paulo-dybala-compartieron-su-postal-navidena-junto-su-bebe-los-amo-toda-mi-alma-1.jpg",
-     "fuente": "Los Andes",
-     "credito": "Instagram @orianasabatini / Los Andes",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/OVUOW2MZH5EUJBEYV7UYG4SG2Q.jpg?auth=5e52b550f53070303ce1dba2ab805d056b00a93507bc600d2afc4df1e2361fbb&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-dybala-oriana-navidad-gia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: geralt / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá la foto de toda la familia",
-   "carrusel": [
-    {
-     "etiqueta": "El posteo",
-     "titular": "Un mensaje de ida y vuelta",
-     "texto": "Oriana le dedicó unas líneas de amor a su familia y **Paulo** le contestó con las mismas palabras. También comentaron los tenistas **Schwartzman** y **Coria**."
-    },
-    {
-     "etiqueta": "La abuela",
-     "titular": "El debut de Catherine Fulop",
-     "texto": "La actriz vivió su **primera Navidad como abuela** y compartió una foto con sus hijas, **Ova Sabatini**, Dybala y la nena."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-pity-alvarez-traslado-imac",
    "cat": "ahora",
    "volanta": "PITY ÁLVAREZ",
@@ -1941,78 +2078,6 @@
      "etiqueta": "Dónde te deja",
      "titular": "Las paradas del verano",
      "texto": "Pasa por **La Florida**, Rambla Catalunya, las piletas del **Parque Alem**, Costa Alta, el Paseo del Caminante y la Estación Fluvial."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-tucuman-fuga-gas-seis-manzanas",
-   "cat": "alerta",
-   "volanta": "TUCUMÁN",
-   "titulo": "Navidad fuera de casa: evacuaron seis manzanas por una fuga de gas",
-   "resumen": "Se rompió un gasoducto de alta presión en la capital tucumana. La pérdida fue controlada, pero revisan casa por casa antes de habilitar el regreso.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/tucuman-una-fuga-masiva-de-gas-obligo-a-evacuar-seis-manzanas-y-hay-doble-alerta-por-tormentas_625028",
-   "fecha": "2026-12-25T18:52:00-03:00",
-   "tanda": "2026-12-25-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sabés qué hacer si sentís olor a gas en tu cuadra?",
-    "datoLocal": "No hubo impacto en Rosario. Sirve como recordatorio: ante olor a gas en la calle, no prender fuego ni artefactos y avisar a la empresa.",
-    "ideaNota": "Consultar a Litoral Gas y a Bomberos qué hacer ante una fuga en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/67c972c8-4c5a-4420-b21b-a0e76dc0570f.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/25/88901_gasodc.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lv12.com.ar/p/b894b752a1b66ec58add78864851fda8/adjuntos/261/imagenes/002/073/0002073980/1200x675/smart/image.png",
-     "fuente": "LV12",
-     "credito": "LV12",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-tucuman-fuga-gas-seis-manzanas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ArtisticOperations / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/reel/DhX6PcYx13B/",
-    "plataforma": "Instagram",
-    "autor": "@policiadetucuman",
-    "credito": "Video: Policía de Tucumán (@policiadetucuman) en Instagram",
-    "nota": "Insertado en la nota de La Gaceta: el momento de la fuga, difundido por la Policía. No pudimos abrirlo para revisarlo"
-   },
-   "carruselBajada": "Enterate cómo la detectaron",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo empezó",
-     "titular": "La vieron por las cámaras",
-     "texto": "El aviso entró a las **5:23**: la Policía detectó la pérdida por las cámaras de **Colón y Roca**. Cortaron la luz y cerraron un radio de **200 metros**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Regreso con inspección previa",
-     "texto": "**Naturgy** revisará las casas antes de reconectar el servicio. La causa se investiga. Para el sábado a la mañana rige **alerta naranja** por lluvias."
     }
    ]
   },
