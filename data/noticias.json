@@ -1,7 +1,567 @@
 {
- "actualizado": "2026-12-26T14:17:40-03:00",
- "tanda": "2026-12-26-1417",
+ "actualizado": "2026-12-26T15:19:13-03:00",
+ "tanda": "2026-12-26-1519",
  "items": [
+  {
+   "id": "2026-12-26-uber-nochebuena-precios-rosario",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Del Monumento a la Terminal: Uber llegó a $31.000 en Nochebuena",
+   "resumen": "La tarde anterior, el mismo viaje costaba entre 8.300 y 10.800 pesos. El Municipio admitió precios altos en el pico de demanda y desde el PJ hablan de dumping.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/uber-navidad-un-pico-demanda-rosario-y-quejas-dumping-n10299642.html",
+   "fecha": "2026-12-26T13:57:00-03:00",
+   "tanda": "2026-12-26-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto pagaste para moverte en Nochebuena? Contanos el recorrido",
+    "datoLocal": "El mismo trayecto en taxi, calculado con la app Movi Plus, no pasa de $10.000. Sirve tenerlo a mano para la noche de Año Nuevo.",
+    "ideaNota": "Comparar en vivo el mismo viaje en taxi, Uber y Didi, un día común y la noche del 31"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a6154aaae5653a5ceb795df54d6459da/adjuntos/203/imagenes/102/945/0102945606/1200x675/smart/uber.png",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/7a1b145b59647b9001181f4c29c19cee/adjuntos/203/imagenes/102/684/0102684301/642x0/smart/los-taxistas-pidieron-ayer-un-aumento-tarifa-que-regiria-partir-marzo.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital / Archivo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/86d631ff6d855853813950e42fcf3093/adjuntos/203/imagenes/102/030/0102030067/1200x675/smart/whatsapp-image-2024-11-21-at-201730jpeg.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-uber-nochebuena-precios-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: taxipartner / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto cambió el precio en un día",
+   "carrusel": [
+    {
+     "etiqueta": "Los precios",
+     "titular": "El mismo viaje, el 24 a las 21",
+     "texto": "Uber pedía entre **$28.000 y $31.000** y Didi, unos **$20.500**, según la cuenta @PreciosRosario2. La tarde del 23, Didi costaba **$6.600**."
+    },
+    {
+     "etiqueta": "El debate",
+     "titular": "Pico de demanda o dumping",
+     "texto": "Sebastián Chale dijo que, pasado el pico, del Monumento a Avellaneda y Mendoza salía **$5.695**. Eduardo Toniolli acusa a Uber de **dumping** y de subir tarifas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-fuga-control-funes-fisherton",
+   "cat": "noticias",
+   "volanta": "FUNES",
+   "titulo": "Esquivó un control en Funes y lo frenaron casi 4 km después",
+   "resumen": "Un hombre de 45 años no quiso mostrar los papeles del auto en la exruta 9 y escapó. Terminó detenido cerca de Fisherton, la noche de Navidad.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/navidad-la-comisaria-se-escapo-un-control-funes-y-lo-arrestaron-fisherton-n10299620.html",
+   "fecha": "2026-12-26T11:42:00-03:00",
+   "tanda": "2026-12-26-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te pararon en algún control estas Fiestas? ¿Cómo fue?",
+    "datoLocal": "La fuga arrancó en la zona de la exruta 9 y Salto Grande y terminó en Casacuberta al 8800, ya en Rosario.",
+    "ideaNota": "Acompañar un operativo de control en el ingreso a Rosario durante el fin de semana de Año Nuevo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ed39b96c833736bc43d5be11043388d6/adjuntos/203/imagenes/103/614/0103614504/detenido-casacuberta-8800-1.jpg",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/940f09a71e803c35bba57dc7210c56e3/adjuntos/203/imagenes/103/614/0103614474/detenido-casacuberta-8800-2.jpeg?2026-12-26-11-14-09",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    }
+   ],
+   "carruselBajada": "Mirá dónde terminó la escapada",
+   "carrusel": [
+    {
+     "etiqueta": "La fuga",
+     "titular": "De la exruta 9 a Casacuberta al 8800",
+     "texto": "Iba en un **Chevrolet Onix**. Lo alcanzaron después de las **23 del viernes**, tras casi **4 kilómetros** de recorrido."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Quedó en la comisaría 23ª",
+     "texto": "Lo arrestaron por **desobediencia** y **resistencia a la autoridad**. La nota lo identifica como Julio M., sin dar el apellido."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-segunda-yegua-pozo-molino-blanco",
+   "cat": "viral",
+   "volanta": "ZONA SUR",
+   "titulo": "Otra yegua en un pozo: segundo rescate en doce horas en Rosario",
+   "resumen": "Esta vez fue en Molino Blanco, cerca del Saladillo. La sacaron tras unas dos horas de trabajo y el veterinario la encontró en muy buen estado.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/otra-yegua-quedo-atrapada-un-pozo-12-horas-un-rescate-casi-identico-rosario-n10299605.html",
+   "fecha": "2026-12-26T10:11:00-03:00",
+   "tanda": "2026-12-26-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hay pozos sin tapar en tu barrio? Mandanos la foto y la dirección",
+    "datoLocal": "Pasó en Ayacucho al 6700. Es el segundo caso casi igual en la ciudad en apenas doce horas.",
+    "ideaNota": "Hablar con la Brigada Ecológica y los bomberos sobre cómo se saca a un animal de un pozo sin lastimarlo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/yegua-pozo-zona-sur-e1798235676228.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/1513058817691986e703c99914dd77ac/adjuntos/203/imagenes/103/614/0103614158/rescate-yegua-ayacucho-6700-1.jpeg",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4ed4bedc0da449996b6037b7ff3ed3ad/adjuntos/203/imagenes/103/614/0103614221/rescate-yegua-ayacucho-6700-3.jpeg",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a018618d3303000c3cde60a1943b0c8f/adjuntos/203/imagenes/103/614/0103614179/rescate-yegua-ayacucho-6700-4.jpeg?2026-12-26-09-35-12",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-segunda-yegua-pozo-molino-blanco-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Oliver_Seitz / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo la sacaron del pozo",
+   "carrusel": [
+    {
+     "etiqueta": "El rescate",
+     "titular": "Dos horas de trabajo el viernes",
+     "texto": "Había caído a más de **tres metros**. Trabajaron bomberos **Voluntarios y Zapadores**, la Policía y la Brigada Ecológica, desde las **12:30**."
+    },
+    {
+     "etiqueta": "Cómo está",
+     "titular": "Una lesión leve y de vuelta a casa",
+     "texto": "Tenía una **pequeña herida** en la parte trasera. Le dieron **antiinflamatorios y antibióticos**, y volvió con su dueño."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-atn-inundaciones-reclamo-1-2-billones",
+   "cat": "noticias",
+   "volanta": "INUNDACIONES",
+   "titulo": "Piden repartir $1,2 billones entre las provincias por las crecidas",
+   "resumen": "El reclamo es de Unión por la Patria y apunta a la mitad de los ATN sin distribuir. Según Infobae, Nación no prevé por ahora ampliar los envíos.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/26/se-abre-un-conflicto-politico-por-el-nino-la-oposicion-reclama-fondos-millonarios-y-el-gobierno-monitorea-la-situacion-en-las-provincias/",
+   "fecha": "2026-12-26T14:53:00-03:00",
+   "tanda": "2026-12-26-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En qué obra contra las inundaciones pondrías la plata primero?",
+    "datoLocal": "Santa Fe es una de las cinco provincias con pedidos de ayuda pendientes, que suman $202.000 millones. El diputado santafesino Germán Martínez es uno de los que firma el reclamo.",
+    "ideaNota": "Preguntar en la Provincia cuánta ayuda pidió por la crecida y cuánta llegó"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/fddf9fa52129-1365-x-766-8.jpg",
+     "fuente": "Perfil",
+     "credito": "NA / Perfil",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.pausa.com.ar/wp-content/uploads/2026/12/image-40.jpg",
+     "fuente": "Pausa",
+     "credito": "Pausa (Paso de la Patria, Corrientes)",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/formosa_inundaciones.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano (Formosa)",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/12/german-martinez-1.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano (Germán Martínez, archivo)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-atn-inundaciones-reclamo-1-2-billones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: distelAPPArath / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánta plata hay en juego",
+   "carrusel": [
+    {
+     "etiqueta": "El fondo",
+     "titular": "Más de $2 billones sin repartir",
+     "texto": "A fines de octubre el saldo era de unos **$2,39 billones**. El **22 de diciembre** Nación giró **$19.500 millones** a cinco provincias; Santa Fe no estuvo en ese envío."
+    },
+    {
+     "etiqueta": "La crecida",
+     "titular": "Más de 9.000 evacuados en el país",
+     "texto": "**Formosa, Chaco y Corrientes** son las más golpeadas. El bloque también critica el decreto que sacó **9 de las 11** áreas de gestión del Instituto Nacional del Agua."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-femicidio-san-jose-entre-rios",
+   "cat": "noticias",
+   "volanta": "ENTRE RÍOS",
+   "titulo": "San José: mataron a una mujer de 34 años y detuvieron a su expareja",
+   "resumen": "Fue en la mañana de este sábado, en su casa. La Policía lo investiga como femicidio y había medidas cautelares vigentes.",
+   "fuente": "ElOnce",
+   "url": "https://www.elonce.com/policiales/femicidio-identificaron-a-la-victima-secuestraron-un-cuchillo-y-revelaron-detalles-del-crimen.htm",
+   "fecha": "2026-12-26T14:48:00-03:00",
+   "tanda": "2026-12-26-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué debería cambiar para que las medidas de protección se cumplan?",
+    "datoLocal": "Si vos o alguien que conocés vive una situación de violencia de género, podés pedir ayuda en la Línea 144; ante una emergencia, llamá al 911.",
+    "ideaNota": "Consultar en Rosario cómo se controla que se cumplan las medidas de restricción"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/26/m_1798308138_76626.webp",
+     "fuente": "ElOnce",
+     "credito": "ElOnce (comisaría La Picada)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/4e403189-13fc-4521-b039-da25c7ff1d00.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 (comisaría de San José)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-femicidio-san-jose-entre-rios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: geralt / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué investiga la Justicia",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "El aviso llegó a la comisaría a las 6:15",
+     "texto": "La actual pareja contó que el ex **irrumpió en la casa** y hubo una discusión. La Policía detuvo en el lugar a un hombre de **37 años** y secuestró un cuchillo."
+    },
+    {
+     "etiqueta": "El antecedente",
+     "titular": "Ya había estado preso por violencia",
+     "texto": "Según El Diario, fue por **violencia de género** contra la misma mujer. La **autopsia** y las pericias todavía están pendientes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-camion-salmon-ruta-40-neuquen",
+   "cat": "viral",
+   "volanta": "NEUQUÉN",
+   "titulo": "Volcó un camión con salmón y 500 personas se llevaron la carga",
+   "resumen": "Fue en la Ruta 40, entre Zapala y Las Lajas. La Policía tiró al aire, pero quedó superada y decidió no intervenir para evitar heridos.",
+   "fuente": "Mejor Informado",
+   "url": "https://www.mejorinformado.com/neuquen/no-dejaron-caja-500-personas-llevaron-salmon-camion-volcado-ruta-40_1798298091",
+   "fecha": "2026-12-26T12:17:00-03:00",
+   "tanda": "2026-12-26-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Si vuelca un camión con comida, ¿está bien llevársela?",
+    "datoLocal": "Ojo con el pescado que pierde la cadena de frío: comerlo puede hacer mal, aunque parezca en buen estado.",
+    "ideaNota": "Preguntar en la peatonal qué haría la gente y consultar a un abogado si llevarse la carga es delito"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1798298178762/salmon-jpeg..jpeg?cw=1200&ch=630",
+     "fuente": "Mejor Informado",
+     "credito": "Zapala Noticias",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/26/noticiasnqn/images/30/36/303689_13aa3156f68a6472224e3e6001025d3b205e73579f21c2ed134dbd6ce7e4a1ea/lg.webp",
+     "fuente": "NoticiasNQN",
+     "credito": "FM Patagonia / NoticiasNQN",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lmneuquen.com/p/fb8558e67dc51c72d9e6980c8e57dbd9/adjuntos/195/imagenes/008/471/0008471021/770x0/smart/vuelco-camion-pescado.jpg",
+     "fuente": "LM Neuquén",
+     "credito": "FM Patagonia / LM Neuquén",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-camion-salmon-ruta-40-neuquen-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: PublicDomainPictures / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó el camión",
+   "carrusel": [
+    {
+     "etiqueta": "El vuelco",
+     "titular": "Cayó siete metros junto al puente",
+     "texto": "Era un camión con acoplado, de **bandera brasileña**. Quedó cerca del puente **Covunco Pavia**. No hubo heridos y no se conoce la causa."
+    },
+    {
+     "etiqueta": "El saqueo",
+     "titular": "No quedó ni una caja",
+     "texto": "La estimación de **más de 500 personas** es de la Policía de la zona. Los agentes también usaron **armas menos letales**, pero no pudieron frenarlos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-rayo-siete-vacas-entre-rios",
+   "cat": "viral",
+   "volanta": "ENTRE RÍOS",
+   "titulo": "Un rayo mató a siete vacas que buscaron refugio bajo un árbol",
+   "resumen": "Pasó el miércoles a la noche en un campo de Estación Herrera, durante una tormenta. Los animales estaban debajo de un espinillo.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/un-rayo-cayo-sobre-siete-vacas-que-estaban-bajo-un-arbol-en-entre-rios-murieron-todas-nid26122026/",
+   "fecha": "2026-12-26T13:05:00-03:00",
+   "tanda": "2026-12-26-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te agarró alguna vez una tormenta eléctrica al aire libre? ¿Qué hiciste?",
+    "datoLocal": "Vale para la isla, el parque o la costa: ante rayos, nunca hay que quedarse debajo de un árbol aislado.",
+    "ideaNota": "Hablar con Protección Civil sobre qué hacer si una tormenta te sorprende en la playa o en la isla"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/las-siete-vacas-murieron-por-la-descarga-ahora-JTLE7R6GZ5ESRPA7KXQPXALGIE.webp?auth=c605ef237bf6ea490bb76725251e51557e88ea57bb8c5fdaaf1f3b5af4996cb4&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Ahora Entre Ríos / La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2024/10/16/m_1729080143_97581.webp",
+     "fuente": "ElOnce",
+     "credito": "ElOnce (archivo)",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-rayo-siete-vacas-entre-rios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Nordseher / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo cuidarte de los rayos",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "La descarga cayó sobre el espinillo",
+     "texto": "Fue en el **departamento Uruguay**. Según ElOnce, **seis** animales murieron en el acto y otro, muy lastimado, tuvo que ser **sacrificado**."
+    },
+    {
+     "etiqueta": "Para cuidarse",
+     "titular": "Lejos de árboles y postes",
+     "texto": "Lo más seguro es entrar a un **lugar cerrado** o a un **auto con techo de metal**. Si no hay dónde, agachate con los **pies juntos**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-pablo-pacheco-aguilares-viral",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "De 2.715 a 161.000 seguidores: el futbolista tucumano del momento",
+   "resumen": "Pablo Pacheco juega en Jorge Newbery de Aguilares y era casi un desconocido. El influencer El Scarso pidió que lo siguieran como regalo de Navidad y explotó.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/de-2-715-a-161-000-seguidores-en-horas-el-futbolista-tucumano-que-revoluciono-las-redes/",
+   "fecha": "2026-12-25T21:56:00-03:00",
+   "tanda": "2026-12-26-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué jugador de tu club de barrio merece hacerse famoso? Etiquetalo",
+    "datoLocal": "La movida se puede copiar acá: los clubes de barrio y las ligas de la región están llenos de historias como esta.",
+    "ideaNota": "Buscar al Pablo Pacheco rosarino: un jugador de la liga local que trabaje y entrene, y contar su día"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/PORTADAS-WEB-2026-12-25T215223.645.png",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/4f2e83bedcbad226aa77966bcd54999f/adjuntos/326/imagenes/000/384/0000384429/790x0/smart/tim-payne.jpg",
+     "fuente": "C5N",
+     "credito": "C5N (Tim Payne y El Scarso)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-pablo-pacheco-aguilares-viral-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/reel/DhTTyNdvjyI/",
+    "plataforma": "Instagram",
+    "autor": "@elscarso",
+    "credito": "Video: @elscarso en Instagram",
+    "nota": "Insertado en la nota de Radiofónica: es el reel original del influencer"
+   },
+   "carruselBajada": "Conocé la historia detrás del viral",
+   "carrusel": [
+    {
+     "etiqueta": "Quién es",
+     "titular": "Trabaja en la Municipalidad y juega",
+     "texto": "Tiene **26 años**, pasó de chico por **San Lorenzo** y vive con su familia. Este año el agua entró a su casa y sus compañeros lo ayudaron a limpiar."
+    },
+    {
+     "etiqueta": "El antecedente",
+     "titular": "Ya lo había hecho con Tim Payne",
+     "texto": "El Scarso hizo conocido al defensor **neozelandés**, que pasó de 4.715 a más de **5 millones** de seguidores."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-pity-alvarez-estable-imac",
+   "cat": "ahora",
+   "volanta": "SALUD",
+   "titulo": "Pity Álvarez sigue internado y está estable, según sus abogados",
+   "resumen": "La defensa dijo que sigue su evolución con preocupación. No informó el diagnóstico ni cuánto tiempo más estará en la clínica de Almagro.",
+   "fuente": "Infobae",
+   "url": "https://infobae.com/sociedad/policiales/2026/12/26/pity-alvarez-sigue-internado-en-un-centro-de-alta-complejidad-seguimos-con-preocupacion-su-evolucion-dicen-sus-abogados",
+   "fecha": "2026-12-26T15:02:00-03:00",
+   "tanda": "2026-12-26-1519",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué canción de Viejas Locas o Intoxicados te marcó?",
+    "datoLocal": "Es una de las voces más escuchadas del rock barrial. El dato de su salud viene de sus abogados, no de un parte médico.",
+    "ideaNota": "Juntar en Rosario a fans de Viejas Locas e Intoxicados y que cuenten su recuerdo de un recital"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/6CUXKT5TVFBTHF4TGS76K4LBRA.jpeg?auth=23855c685643fec6d6bc7d93f64d242f9c255a00aa6913db583c7fde1d94ab90&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Maximiliano Luna / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b2ff4360ff5a9b20c21ce2a/facebook?v=206e00f6ab4ca73004f00859adda0aa1&s=75a96bbeeadd86c5d37619782e1f54e5",
+     "fuente": "Noticias Argentinas",
+     "credito": "Juan Vargas / NA (el IMAC)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-pity-alvarez-estable-imac-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe de su salud",
+   "carrusel": [
+    {
+     "etiqueta": "La internación",
+     "titular": "Está en el IMAC, en Almagro",
+     "texto": "Lo trasladaron desde el **Hospital Tornú** después de una **descompensación**. Antes estaba en una clínica de **Castelar**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Su condena todavía no está firme",
+     "texto": "El **20 de noviembre** le dieron **12 años** por el crimen de Cristian Díaz, en 2018. Los abogados preparan **recursos** contra la sentencia."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-motociclistas-mitad-fallecidos-2026",
    "cat": "noticias",
@@ -1107,128 +1667,6 @@
    ]
   },
   {
-   "id": "2026-12-26-santo-tome-agua-assa-convenio",
-   "cat": "noticias",
-   "volanta": "SANTO TOMÉ",
-   "titulo": "Santo Tomé le pasa el agua y las cloacas a Aguas Santafesinas",
-   "resumen": "El Municipio, la Provincia y ASSA firman el convenio el martes 29. Habrá seis meses de transición y el traspaso definitivo está previsto para el 1 de julio de 2027.",
-   "fuente": "UNO Santa Fe",
-   "url": "https://www.unosantafe.com.ar/santa-fe/santo-tome-el-martes-firmaran-el-convenio-que-assa-asuma-el-servicio-agua-potable-y-cloacas-2027-n10299560.html",
-   "fecha": "2026-12-25T17:28:00-03:00",
-   "tanda": "2026-12-26-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo es el servicio de agua en tu barrio? Contanos",
-    "datoLocal": "ASSA es la misma empresa que presta el servicio en Rosario. Santo Tomé pasaría a ser la ciudad número 16 que atiende en la provincia.",
-    "ideaNota": "Preguntarles a vecinos de Rosario cómo evalúan la presión y la calidad del agua este verano"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/22fd24887dd5deaa484a939cc95d1be3/adjuntos/204/imagenes/103/431/0103431190/642x0/smart/assa-agua-santo-tome.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/0500e571ff647826d5e56f4e1c81aef3/adjuntos/268/imagenes/003/981/0003981908/1200x0/smart/santo-tome-reclamo-agua.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/f64efbb8593098789d353fb36c1b7d7f/adjuntos/268/imagenes/003/931/0003931428/1200x0/smart/obras-agua-potable-santo-tome-2.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-santo-tome-agua-assa-convenio-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: InfoTimisoara / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los plazos y cuánta plata hace falta",
-   "carrusel": [
-    {
-     "etiqueta": "Los plazos",
-     "titular": "Nada cambia de un día para otro",
-     "texto": "La transición arranca el **1 de enero** y dura **seis meses**. Hasta el traspaso, la titularidad del servicio sigue en manos del Municipio, con asistencia técnica de ASSA."
-    },
-    {
-     "etiqueta": "Los números",
-     "titular": "Deuda e inversión, sobre la mesa",
-     "texto": "La deuda municipal con la empresa ronda los **$6.000 millones**. Para mejorar la red harían falta entre **$6.000 y $9.000 millones** en tres años, según la titular de ASSA."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-arbol-camioneta-siete-jefes",
-   "cat": "viral",
-   "volanta": "SANTA FE",
-   "titulo": "Sobremesa de Navidad: un árbol aplastó la camioneta de las visitas",
-   "resumen": "Pasó el 25 a la tarde en Pedro Ferré al 700, barrio 7 Jefes. No había nadie adentro y una cámara de seguridad registró la caída.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/sobremesa-navidena-el-olvido-santa-fe-un-arbol-gran-tamano-cayo-una-camioneta-barrio-7-jefes-n681358",
-   "fecha": "2026-12-25T18:03:00-03:00",
-   "tanda": "2026-12-26-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hay un árbol en tu cuadra que te preocupa? Mandanos la foto",
-    "datoLocal": "Fue en la ciudad de Santa Fe. Un vecino asegura que habían avisado del riesgo y que nadie fue a cortarlo.",
-    "ideaNota": "Recorrer barrios de Rosario con vecinos que reclaman por árboles en mal estado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/adjuntos/268/imagenes/003/982/0003982485.gif",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Cámara de seguridad / Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/7a6698e7135ba9d37cf86ff6cbce3e16/adjuntos/268/imagenes/003/982/0003982486/1200x0/smart/caida-arbol-pedro-ferre-700-santa-fe-navidad.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-arbol-camioneta-siete-jefes-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Jan-Mallander / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué reclaman los vecinos",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Cayó cerca de las 15",
-     "texto": "Los dueños de la camioneta estaban **visitando a familiares**. El árbol, que sería un **fresno**, también arrastró cables y dejó torcida una columna de servicios."
-    },
-    {
-     "etiqueta": "El reclamo",
-     "titular": "Ahora miran a otro árbol",
-     "texto": "Vecinos piden que revisen **otro ejemplar grande** de la zona, que ya perdió parte de la copa con las tormentas. La calle estuvo **cortada** mientras retiraban los restos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-clorinda-autoevacuacion-932",
    "cat": "alerta",
    "volanta": "INUNDACIONES",
@@ -1416,135 +1854,6 @@
    ]
   },
   {
-   "id": "2026-12-26-papa-noel-paramotor-el-trebol",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Papá Noel llegó volando a El Trébol, con reno luminoso y todo",
-   "resumen": "Juan Viganoni, un entrerriano que vive en Landeta, se disfrazó y salió en paramotor. Desde el aire tiró remeras y un amigo lo filmó con un dron.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/despego-luces-y-un-reno-alambre-asi-fue-el-vuelo-papa-noel-el-trebol-n681356",
-   "fecha": "2026-12-25T17:22:00-03:00",
-   "tanda": "2026-12-26-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué harías si ves pasar a Papá Noel volando arriba de tu casa?",
-    "datoLocal": "Pasó acá cerca: Landeta y El Trébol, en el centro-oeste santafesino. El año que viene quiere sumar más pueblos.",
-    "ideaNota": "Entrevistar a Viganoni y pedirle las imágenes del vuelo desde adentro del trineo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/84b862a94e30005cef13acd7400c962c/adjuntos/268/imagenes/003/982/0003982484/1200x675/smart/parapente-el-trebol.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.elentrerios.com/galeria/fotos/2026/12/23/l_1798013870_378957.webp",
-     "fuente": "El Entre Ríos",
-     "credito": "El Entre Ríos",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.elentrerios.com/galeria/fotos-emb/2026/12/23/e_1798013845_948427.jpg",
-     "fuente": "El Entre Ríos",
-     "credito": "El Entre Ríos",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-papa-noel-paramotor-el-trebol-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: hannesjordaan1 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/p/DhJ0rYklq7s/",
-    "plataforma": "Instagram",
-    "autor": "@juan_viganoni",
-    "credito": "Video: @juan_viganoni en Instagram",
-    "nota": "Publicación del propio protagonista, insertada en la nota de FM Laser Catriel"
-   },
-   "carruselBajada": "Descubrí cómo armó el trineo volador",
-   "carrusel": [
-    {
-     "etiqueta": "El trineo",
-     "titular": "Lo armó con su papá y un amigo",
-     "texto": "Le sumó luces y un **reno de alambre** a su paramotor. Practica desde hace poco **más de dos meses** y antes del debut hizo una prueba en San Justo, Entre Ríos."
-    },
-    {
-     "etiqueta": "El vuelo",
-     "titular": "Remeras que caían del cielo",
-     "texto": "Pasó por **Landeta** y **El Trébol**, y soltó remeras con pequeños paracaídas. En 2027 piensa ampliar el recorrido a **otros pueblos**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-mellizos-lanus-robo-camioneta-abuela",
-   "cat": "noticias",
-   "volanta": "LANÚS",
-   "titulo": "Tienen 9 años y su abuela los llevó a la comisaría por un robo",
-   "resumen": "Son dos mellizos señalados por el asalto en banda a una mujer a la que le sacaron la camioneta. Ya están con sus padres; buscan a otros tres chicos.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/sucesos/lanus-mellizos-asalto-robo-menores-camioneta-abuela-comisaria-video-nietos_0_aGxFvnMApg.html",
-   "fecha": "2026-12-26T08:24:00-03:00",
-   "tanda": "2026-12-26-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué harías en el lugar de la abuela?",
-    "datoLocal": "No hay vínculo con Rosario en la nota. El caso lo sigue una fiscalía de Responsabilidad Penal Juvenil de Avellaneda-Lanús.",
-    "ideaNota": "Consultar a especialistas en niñez de Rosario cómo se interviene cuando los acusados tienen menos de 10 años"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/24/g0KOL4Xb3_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Cámara de seguridad / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elconurbano.com.ar/wp-content/uploads/2026/12/LADRONES.png",
-     "fuente": "El Conurbano",
-     "credito": "Cámara de seguridad / El Conurbano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-mellizos-lanus-robo-camioneta-abuela-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: diegoparra / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo sigue la causa",
-   "carrusel": [
-    {
-     "etiqueta": "El robo",
-     "titular": "Cinco contra una conductora",
-     "texto": "Fue el **miércoles 23** a la noche, cerca de la cancha de Lanús. **Dos** habrían estado armados. Una cámara registró cómo se fueron con la camioneta."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Tres adolescentes, buscados",
-     "texto": "Los mellizos pasaron por una **revisión médica** y volvieron con sus padres. Los otros tres, de **14 y 15 años**, ya estarían identificados."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-santa-fe-319-mm-diciembre",
    "cat": "noticias",
    "volanta": "LLUVIAS",
@@ -1606,71 +1915,6 @@
      "etiqueta": "El récord",
      "titular": "La marca a superar es de 2006",
      "texto": "Aquel diciembre cerró con **367 mm**: faltan **47,8**. Hay pronóstico de lluvia para el **miércoles 30** y menos chances para el 31."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-presti-malvinas-f16-submarinos",
-   "cat": "noticias",
-   "volanta": "DEFENSA",
-   "titulo": "Presti: F-16, submarinos y el reclamo por Malvinas",
-   "resumen": "El ministro de Defensa afirma que ahora hay medidas concretas por la soberanía. También habló de sueldos militares y de las compras que vienen.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/26/carlos-presti-es-la-primera-vez-que-veo-acciones-concretas-para-defender-la-soberania-de-las-islas-malvinas/",
-   "fecha": "2026-12-26T02:02:00-03:00",
-   "tanda": "2026-12-26-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En qué tendría que invertir primero el país en materia de Defensa?",
-    "datoLocal": "No hay un anuncio para Rosario. Los sueldos militares subieron 12,22% desde agosto y llegarían a cerca de 32% con enero.",
-    "ideaNota": "Hablar con veteranos de Malvinas de Rosario sobre qué esperan del reclamo de soberanía"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/SBHUXQ4UTNATRA4QDFUU6A6FQA.jpg?auth=d625714a0c2f3335a8d8277905541e5cbf208e56562a7c6ddc7c6ed8f81f279b&smart=true&width=350&height=197&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/6bbcebab5573a724c7e09a3fc57c1549/adjuntos/150/imagenes/043/277/0043277044/610x0/860x343:880x363/carlos-presti.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.argentina.gob.ar/sites/default/files/jura_jefe_del_ejercito_2025_5.jpg",
-     "fuente": "Ministerio de Defensa",
-     "credito": "Ministerio de Defensa / argentina.gob.ar",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-presti-malvinas-f16-submarinos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WikiImages / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué compras se vienen",
-   "carrusel": [
-    {
-     "etiqueta": "Las compras",
-     "titular": "Faltan 12 aviones F-16",
-     "texto": "Ya hay **12 F-16** en el país y el plan es recibir **otros 12 en 2027**. También se evalúan **tres submarinos**: esa decisión queda en manos del Presidente."
-    },
-    {
-     "etiqueta": "El sur",
-     "titular": "La base de Ushuaia, en licitación",
-     "texto": "Presti aclaró que será **naval** y no compartida con Estados Unidos. Sobre **Chile**, negó que haya tensión y calificó de muy buena la relación militar."
     }
    ]
   },
@@ -1805,63 +2049,6 @@
    ]
   },
   {
-   "id": "2026-12-26-perez-fuga-amoniaco-controlada",
-   "cat": "noticias",
-   "volanta": "PÉREZ",
-   "titulo": "Pérez: controlaron la fuga de amoníaco y no hubo heridos",
-   "resumen": "Los bomberos frenaron el escape con ayuda de operadores de la planta. Ya no corren las restricciones, aunque no se informó de dónde salió el gas.",
-   "fuente": "Diario El Norte",
-   "url": "https://diarioelnorte.com.ar/alarma-por-una-fuga-de-amoniaco-en-una-localidad-santafesina-cortaron-una-ruta-y-evacuaron-preventivamente-la-zona/",
-   "fecha": "2026-12-26T08:17:00-03:00",
-   "tanda": "2026-12-26-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Si vivís en Pérez, ¿cómo te enteraste de la fuga y qué hiciste?",
-    "datoLocal": "Se levantaron las restricciones para circular por la zona de la ruta 14 y Roque Pérez, y los vecinos ya no tienen que quedarse encerrados.",
-    "ideaNota": "Preguntarles a los Bomberos Voluntarios y al municipio de Pérez de qué planta salió el gas y qué falló"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798246766536/sites/rosario3/img/2026/12/25/ruta_14_y_roque_perez.jpg_2045344936.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3 (el cruce de la ruta 14 y Roque Pérez)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1741903663969/sites/rosario3/img/2025/03/13/camiion_amoniaco.jpg_1756841869.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3 (archivo: otra fuga, en zona oeste de Rosario, marzo de 2025)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-25-perez-fuga-amoniaco-ruta-14-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: automatic6517 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo terminó el operativo",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo terminó",
-     "titular": "El escape quedó controlado",
-     "texto": "Trabajaron **Bomberos Voluntarios** de Pérez y personal de la planta. **No hubo heridos** y se dejaron sin efecto las recomendaciones a los vecinos."
-    },
-    {
-     "etiqueta": "Lo que falta saber",
-     "titular": "El origen, sin precisiones",
-     "texto": "La ruta **14** siguió cortada unos minutos más después del control. Los reportes no detallan **dónde empezó** la fuga ni por qué."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-rutas-nacionales-santa-fe-concesiones",
    "cat": "noticias",
    "volanta": "RUTAS",
@@ -1923,71 +2110,6 @@
      "etiqueta": "Siguen en Nación",
      "titular": "Las que mantiene Vialidad Nacional",
      "texto": "La **11 entre Rosario y Nelson**, la **168**, la 178, la 95, la 98, la A007, la A009 y la 1V09. En la provincia habrá **ocho peajes nuevos** en cuatro rutas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-villa-de-soto-policia-rescate-nina",
-   "cat": "viral",
-   "volanta": "CÓRDOBA",
-   "titulo": "Una nena de 8 años no podía salir del río y un policía se tiró",
-   "resumen": "Fue el viernes a la tarde en el río San Guillermo, cerca del camping La Toma, en Villa de Soto. Un servicio médico la revisó y está bien.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/un-policia-se-arrojo-al-rio-para-rescatar-a-una-nina-de-8-anos-en-villa-de-soto_625062",
-   "fecha": "2026-12-26T08:07:00-03:00",
-   "tanda": "2026-12-26-0818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué cuidados tenés con los chicos cuando van al río?",
-    "datoLocal": "Si vas a las sierras este verano: en el río, los chicos tienen que estar siempre con un adulto cerca, aunque el agua parezca tranquila.",
-    "ideaNota": "Hablar con guardavidas de La Florida sobre cómo prevenir accidentes con chicos en el agua"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/61ff31a9-7f71-4131-8ead-65580061ae0c.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Policía de Córdoba",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.cadena3.com/admin/playerswf/fotos/ARCHI_895084.jpg",
-     "fuente": "Cadena 3",
-     "credito": "Agencia Córdoba Turismo (balneario La Toma)",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.cadena3.com/admin/playerswf/fotos/ARCHI_895082.jpg",
-     "fuente": "Cadena 3",
-     "credito": "villadesoto.gob.ar (balneario La Toma)",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-villa-de-soto-policia-rescate-nina-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: EstherCastro / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo fue el rescate",
-   "carrusel": [
-    {
-     "etiqueta": "El rescate",
-     "titular": "No lograba mantenerse a flote",
-     "texto": "La nena, de **8 años**, corría riesgo de ahogarse. Un **policía** entró al agua, llegó hasta ella y la llevó a un lugar seguro."
-    },
-    {
-     "etiqueta": "Cómo está",
-     "titular": "La revisaron y está bien",
-     "texto": "Un **servicio de emergencias** la atendió después del susto y comprobó que estaba **en buen estado de salud**."
     }
    ]
   },
@@ -2349,71 +2471,6 @@
    ]
   },
   {
-   "id": "2026-12-26-cgt-sola-paro-24-horas",
-   "cat": "noticias",
-   "volanta": "CGT",
-   "titulo": "La CGT duda del paro de 24 horas y el martes va a ver al Gobierno",
-   "resumen": "Jorge Sola, uno de los jefes de la central obrera, dijo que esa medida quizás ya no sea la más eficaz y que prefiere asambleas en los lugares de trabajo. El 29 de diciembre se reúnen con la ministra Sandra Pettovello.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/26/jorge-sola-co-secretario-de-la-cgt-debemos-revisar-muchas-cosas-quizas-un-paro-de-24-horas-hoy-no-sea-la-herramienta-mas-eficaz/",
-   "fecha": "2026-12-26T02:05:00-03:00",
-   "tanda": "2026-12-26-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sirve hoy un paro general o hay que buscar otra forma de reclamo?",
-    "datoLocal": "La entrevista no trae datos de Rosario. Lo que se discute alcanza a todo trabajador registrado: paritarias, empleo formal y obras sociales.",
-    "ideaNota": "Consultar a gremios rosarinos si harían asambleas en lugar de paros y qué le pedirían al Gobierno"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/4LB3WYQYL5BNPCXIH3AWVH6L5I.JPG?auth=533b49dfe4f66341c97a61226cbe5a88b459140ad29cbd5a70f8f52478cd6644&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae (Jorge Sola)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.revistalider.com/wp-content/uploads/2026/12/IMG_20261221_152432-convertido-a-grande.jpeg",
-     "fuente": "Revista Líder",
-     "credito": "Revista Líder (conferencia de la CGT del 21/12)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-15-181124.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión (dirigentes de la CGT)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/RKFWDMWYD5HFJAXBQRCG37NUUQ.jpg?auth=2d35b868b95b395b04c57a1153ac1ac951ed48bc20de9910972a3d8dafcc1d6d&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae (marcha por las obras sociales)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé qué va a pedir la central obrera",
-   "carrusel": [
-    {
-     "etiqueta": "El reclamo",
-     "titular": "Empleo y paritarias sin techo",
-     "texto": "La CGT dice que se perdieron **57.000 puestos formales** desde la **reforma laboral**. También quiere que el Gobierno **no intervenga** en los aumentos por paritaria."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Un 2027 con más conflicto",
-     "texto": "Sola espera **más conflictividad social** el año próximo. Cree que hoy el enojo se expresa **en las redes** más que en la calle. La reunión es el **martes 29**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-maciel-adolescente-grave",
    "cat": "noticias",
    "volanta": "MACIEL",
@@ -2540,79 +2597,6 @@
      "etiqueta": "El jugador",
      "titular": "Newell’s ya lo había buscado",
      "texto": "Está en Mendoza desde **mediados de 2024** y pasó por Agropecuario, Central Córdoba de Santiago y Audax Italiano. En **agosto**, con Kudelka como DT, no se dio."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-pity-alvarez-traslado-imac",
-   "cat": "ahora",
-   "volanta": "PITY ÁLVAREZ",
-   "titulo": "Pity Álvarez empeoró y lo pasaron a un centro de alta complejidad",
-   "resumen": "Sus abogados dijeron que el cuadro se agravó. Salió del Hospital Tornú rumbo a una clínica de Almagro y no hay parte médico oficial.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/25/se-agravo-la-salud-de-pity-alvarez-lo-trasladaron-a-un-centro-de-alta-complejidad/",
-   "fecha": "2026-12-25T19:49:00-03:00",
-   "tanda": "2026-12-25-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué canción de Pity te acompaña desde siempre?",
-    "datoLocal": "No se difundió un diagnóstico: conviene chequear si hay parte médico antes de publicar.",
-    "ideaNota": "Hablar con músicos rosarinos sobre la influencia de Viejas Locas e Intoxicados"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/d044d571691ddc3cc1777bb13c9f142f/adjuntos/326/imagenes/000/418/0000418752/1200x675/smart/pity-alvarez-.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/00147f35756e0225379b8dc439134b97/adjuntos/150/imagenes/043/681/0043681561/1200x675/smart/pity-alvarez-permanecera-un-psquiatrico-castelar.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/7f745e458c2c0217d0aaa2f05259d5d8/adjuntos/150/imagenes/043/619/0043619867/pity-alvarez-juzgado.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/DNNSY26K5BEXHLQAYMH5CULIFQ.jpg?auth=af9acb93621c4d071374cc27c0ce9ed284b0362481ee78ca70709a96ec875ed0&smart=true&width=1200&height=867&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-pity-alvarez-internado-tornu-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe hasta ahora",
-   "carrusel": [
-    {
-     "etiqueta": "El traslado",
-     "titular": "Del Tornú a una clínica de Almagro",
-     "texto": "Se descompensó la noche del **23** y pasó la Nochebuena en terapia intensiva. Ahora está en el **IMAC**, un instituto de alta complejidad."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Cumple arresto domiciliario",
-     "texto": "En noviembre lo condenaron a **12 años de prisión** por el homicidio de **Cristian Díaz**, ocurrido en 2018 en Villa Lugano."
     }
    ]
   }
