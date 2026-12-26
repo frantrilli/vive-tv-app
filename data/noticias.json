@@ -1,7 +1,332 @@
 {
- "actualizado": "2026-12-26T11:19:08-03:00",
- "tanda": "2026-12-26-1119",
+ "actualizado": "2026-12-26T12:19:21-03:00",
+ "tanda": "2026-12-26-1219",
  "items": [
+  {
+   "id": "2026-12-26-taller-riobamba-7400-incendio",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Ardió un taller en Riobamba al 7400: hubo que forzar el portón",
+   "resumen": "Fue el sábado cerca de las 6.20, en la zona oeste. Los Zapadores encontraron el local cerrado y lleno de humo; el parte no menciona heridos y no se sabe cómo empezó.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/incendio-en-un-taller-mecanico-de-rosario-los-bomberos-debieron-forzar-el-ingreso_625120",
+   "fecha": "2026-12-26T11:55:00-03:00",
+   "tanda": "2026-12-26-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís por la zona? Contanos si viste el humo",
+    "datoLocal": "Pasó en Riobamba al 7400, en la zona oeste, en un taller conocido como “Robertito”.",
+    "ideaNota": "Ir al taller, hablar con el dueño y mostrar qué se perdió y cómo piensa volver a trabajar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/d780fe08-f228-46ea-bfe8-1e94ebf0e2ae.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-taller-riobamba-7400-incendio-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Matthias_Groeneveld / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/fc8bd0929742e7831661113e26fc274f/adjuntos/203/imagenes/102/904/0102904776/1200x675/smart/bomberos-zapadores-equipamiento.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital (Bomberos Zapadores)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Enterate de qué se quemó adentro",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "Mucho humo y nadie en el lugar",
+     "texto": "La dotación llegó cerca de las **6.20** y abrió el portón a la fuerza. El foco estaba en una **estantería metálica** y ahí concentraron el trabajo."
+    },
+    {
+     "etiqueta": "Los daños",
+     "titular": "Pintura, autopartes y herramientas",
+     "texto": "Se quemaron latas de pintura, autopartes y **seis cajones plásticos**. Paredes y techo quedaron con **hollín**. La causa todavía **no se determinó**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-coccaro-vuelve-newells-ramirez",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Cóccaro armó las valijas, pero volvió a entrenar con Newell’s",
+   "resumen": "El uruguayo se presentó este sábado en el Centro Griffa, en el arranque del ciclo Berizzo, aunque su salida parecía cerrada. El que no fue es Juan Ignacio Ramírez, que negocia su rescisión.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/el-zorro-esta-coccaro-volvio-a-entrenar-en-newells-y-ramirez-negocia-su-salida/",
+   "fecha": "2026-12-26T11:17:00-03:00",
+   "tanda": "2026-12-26-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gustaría que Cóccaro siga en Newell’s?",
+    "datoLocal": "El delantero tiene contrato hasta diciembre de 2028 y, según trascendió, el club le debe plata. Su continuidad no está confirmada.",
+    "ideaNota": "Preguntarles a los hinchas en el Parque Independencia si se quedarían con el Zorro"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/08/coccaro-vs-banfield-declaraciones-1024x675.jpg",
+     "fuente": "RedBoing",
+     "credito": "Fotobaires",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/10/coccaro-vs-gimnasia-de-mendoza-1024x918.jpg",
+     "fuente": "RedBoing",
+     "credito": "Fotobaires",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/41b8dd19-c32c-4dae-901e-475e1a49806b.jpg?width=1200&height=847",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/09/gol-coccaro-clasico-1024x819.jpeg",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-coccaro-vuelve-newells-ramirez-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: derJani / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó la situación de los dos",
+   "carrusel": [
+    {
+     "etiqueta": "El Zorro",
+     "titular": "De la despedida al entrenamiento",
+     "texto": "El 18 de diciembre se supo que se iría con el pase en su poder, por una **deuda del club**. Suma **6 goles en 24 partidos** y tiene contrato hasta **diciembre de 2028**."
+    },
+    {
+     "etiqueta": "El otro caso",
+     "titular": "Ramírez no arrancó la pretemporada",
+     "texto": "El Colo jugó **67 partidos** y metió **15 goles** en Newell’s. Ahora discute la **rescisión** de su contrato. Lo de Cóccaro tampoco está definido."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-pdi-balance-2026-santa-fe",
+   "cat": "noticias",
+   "volanta": "SEGURIDAD",
+   "titulo": "La PDI sacó 666 armas de la calle en 2026: 144 fueron en Rosario",
+   "resumen": "La Policía de Investigaciones hizo 6.659 procedimientos en la provincia hasta el 21 de diciembre. Más de la mitad de los celulares secuestrados salieron de operativos en Rosario.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/la-pdi-de-santa-fe-sumo-6-659-operativos-en-2026-y-secuestro-666-armas-de-fuego-pid2575664",
+   "fecha": "2026-12-26T11:33:00-03:00",
+   "tanda": "2026-12-26-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Notaste algún cambio en la seguridad de tu barrio este año?",
+    "datoLocal": "En Rosario hubo 1.881 procedimientos, 173 detenidos, 144 armas y 1.750 celulares secuestrados. Son datos del balance oficial de la fuerza.",
+    "ideaNota": "Recorrer tres barrios y preguntar si los números oficiales coinciden con lo que se vive en la calle"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-26-110125-6b2fd01e91d89.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lt10.com.ar/multimedia/in1798293997421.jpeg",
+     "fuente": "LT10",
+     "credito": "LT10",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/09/30/7C3Ra8ikP_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral / Archivo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/11/16/dguqvxBV6_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral / Archivo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-pdi-balance-2026-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: fsHH / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de Rosario",
+   "carrusel": [
+    {
+     "etiqueta": "En Rosario",
+     "titular": "Casi cinco allanamientos por día",
+     "texto": "Fueron **1.730 allanamientos**, con **173 detenidos**. También secuestraron **4.265 municiones**, 79 autos y camiones, 88 motos y casi 118 millones de pesos."
+    },
+    {
+     "etiqueta": "En la provincia",
+     "titular": "1.608 detenidos y una IA en las causas",
+     "texto": "Hubo **5.027 allanamientos** en total. La fuerza sumó **Lince**, un sistema de inteligencia artificial que cruza registros de **cámaras** para ubicar sospechosos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-bala-perdida-guadalupe-santa-fe",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Miraba los fuegos en la vereda y una bala perdida le dio en el brazo",
+   "resumen": "Un hombre de 54 años fue herido a los 20 minutos de Navidad en barrio Guadalupe, en la capital provincial. Lo operaron en el Cullen y ya tiene el alta; no se sabe quién disparó.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/santa-fe-salio-festejar-la-navidad-la-vereda-y-termino-herido-una-bala-perdida-barrio-guadalupe-n681413",
+   "fecha": "2026-12-26T12:03:00-03:00",
+   "tanda": "2026-12-26-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Escuchaste tiros en tu barrio durante la Nochebuena?",
+    "datoLocal": "Pasó cerca de Matheu al 400, en la ciudad de Santa Fe. La misma Navidad, otra bala perdida hirió a un chico de 14 años en Granadero Baigorria.",
+    "ideaNota": "Hablar con un médico de guardia sobre las heridas por disparos al aire en las fiestas, antes de Año Nuevo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/220beef0c9d299d06f3c224a2e2acba6/adjuntos/268/imagenes/001/576/0001576021/1200x675/smart/fuegos-artificiales-najpg.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-bala-perdida-guadalupe-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: nck_gsl / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/10/07/L2UveUWGL_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral (Hospital Cullen)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Conocé cómo está y qué se investiga",
+   "carrusel": [
+    {
+     "etiqueta": "El momento",
+     "titular": "Un golpe en el brazo y sangre",
+     "texto": "Eran cerca de las **0.20** del viernes 25. Estaba con su familia cuando sintió el impacto en el **brazo izquierdo**. Al ver sangre, fue en su auto al **hospital Cullen**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Sin pistas sobre el tirador",
+     "texto": "Le hicieron una **microcirugía** en el antebrazo y le dieron el **alta**. Hizo la denuncia en la **Seccional 8ª**. No se determinó de dónde vino el disparo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-pedro-capo-fito-paez-gran-rex",
+   "cat": "noticias-am",
+   "volanta": "MÚSICA",
+   "titulo": "Pedro Capó, fan de Fito: el dueto que se cayó por el covid",
+   "resumen": "El puertorriqueño contó que Páez lo había invitado a cantar “Al lado del camino” y que se contagió el mismo día. Vuelve al país en marzo y dice que todavía sueña con ese cruce.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/26/pedro-capo-el-hombre-detras-de-los-hits-de-ricky-martin-que-se-enamoro-del-rock-argentino-fito-paez-fue-mi-inspiracion/",
+   "fecha": "2026-12-26T02:00:00-03:00",
+   "tanda": "2026-12-26-1219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué tema de Fito te gustaría que canten juntos?",
+    "datoLocal": "El rosarino Fito Páez es una de sus grandes influencias: escuchaba “Circo Beat” en casete a los 12 o 13 años. No hay fecha anunciada en Rosario en las notas consultadas.",
+    "ideaNota": "Salir a la peatonal a preguntar qué disco de Fito marcó a cada uno"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/BCHVK4VFZBHSREQNM4BFFX2BVI.jpg?auth=55dc27d998c031b9713fc27f4a57d89a39d7533627c1d35fd569f195ec603e41&smart=true&width=1200&height=900&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/EK6CYRZJ6RFJVD32ZNWH6PQRGQ.jpg?auth=683fd600a185ce3cd7bfa301135f9afad72abd6afb81ab754fc556a0c45f469b&smart=true&width=1200&height=900&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://indiehoy.com/wp-content/uploads/2013/11/Teatro_Gran_Rex_Avenida_Corrientes-scaled.jpg",
+     "fuente": "Indie Hoy",
+     "credito": "Indie Hoy (Teatro Gran Rex)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-pedro-capo-fito-paez-gran-rex-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé la historia y las fechas",
+   "carrusel": [
+    {
+     "etiqueta": "El vínculo",
+     "titular": "“Circo Beat”, en casete y al sol",
+     "texto": "Capó descubrió a Fito de chico. También nombra a **Soda Stereo** y **Los Fabulosos Cadillacs**. Es autor de “La Mordidita”, el éxito de **Ricky Martin**."
+    },
+    {
+     "etiqueta": "Los shows",
+     "titular": "Tres paradas en la Argentina",
+     "texto": "Presenta “Fulanito” el **17 de marzo** en el **Gran Rex**. La agenda de Indie Hoy suma Córdoba el **19** y Mendoza el **21**, con sede a confirmar."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-gordo-lauty-crimen-via-honda",
    "cat": "noticias",
@@ -738,71 +1063,6 @@
      "etiqueta": "El récord",
      "titular": "La marca a superar es de 2006",
      "texto": "Aquel diciembre cerró con **367 mm**: faltan **47,8**. Hay pronóstico de lluvia para el **miércoles 30** y menos chances para el 31."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-kilometros-central-newells-2027",
-   "cat": "deporte",
-   "volanta": "LA LIGA 2027",
-   "titulo": "Central viajará 645 km más que Newell’s: los números del 2027",
-   "resumen": "El Canalla sumará 11.711 kilómetros y la Lepra, 11.066, ida y vuelta y en línea recta. Todavía falta agregar los viajes de Central por la Libertadores.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/los-viajes-que-les-esperan-a-central-y-newells-cuantos-kilometros-recorreran-en-2027-20261224-0031.html",
-   "fecha": "2026-12-25T12:00:00-03:00",
-   "tanda": "2026-12-26-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A cuál de estas canchas te animás a seguir a tu equipo?",
-    "datoLocal": "Los dos equipos rosarinos quedaron en la mitad del ranking de kilómetros. El clásico de ida es el 14 de febrero en el Coloso.",
-    "ideaNota": "Hablar con hinchas que siguen a Central y a Newell’s a todos lados y calcular cuánto cuesta cada viaje"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798126235564/sites/rosario3/img/2026/12/24/central_nob.jpg_2045344936.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797894886678/sites/rosario3/img/2026/12/21/berizzo.jpg_674994428.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c624c67d-46ee-4772-80d2-13d4d0037c89.jpg?width=1200&height=673",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 (estadio de Atlético Tucumán)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-kilometros-central-newells-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: alexman89 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los viajes más largos de cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "Los más largos",
-     "titular": "Madryn y Tucumán, los extremos",
-     "texto": "Central irá a **Puerto Madryn**: unos **2.070 km** entre ida y vuelta. Para Newell’s, lo más lejos será **Tucumán**, con cerca de 1.670."
-    },
-    {
-     "etiqueta": "El ranking",
-     "titular": "Muy lejos del que más viaja",
-     "texto": "Central está **13°** y Newell’s, **16°**. Arriba de todo aparece **Deportivo Madryn**, con 34.977 kilómetros, unas tres veces lo de Central."
     }
    ]
   },
@@ -1611,71 +1871,6 @@
    ]
   },
   {
-   "id": "2026-12-25-ensenada-ataque-adolescente",
-   "cat": "noticias",
-   "volanta": "ENSENADA",
-   "titulo": "Le fracturaron el cráneo a un chico de 14 para robarle el celular",
-   "resumen": "Lo atacó otro adolescente en Ensenada, según contaron sus amigos, y ahora deben operarlo. La familia dijo que está fuera de peligro. Las notas consultadas no informan detenidos.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/conmocion-ensenada-el-brutal-ataque-un-chico-14-anos-no-se-merece-lo-que-le-paso-n258103",
-   "fecha": "2026-12-25T22:17:00-03:00",
-   "tanda": "2026-12-26-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hablás con tus hijos sobre qué hacer si les quieren robar?",
-    "datoLocal": "Pasó en Ensenada, provincia de Buenos Aires, y no hay un vínculo con Rosario en las notas. Su club y otros de la zona salieron a respaldarlo.",
-    "ideaNota": "Consultar a un especialista cómo hablar con adolescentes sobre robos y violencia en la calle"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.0221.com.ar/p/186814b7d78298b01fb563d60134550e/adjuntos/357/imagenes/100/176/0100176993/1200x630/smart/guardia-hospital-ninosjpg.jpg",
-     "fuente": "0221",
-     "credito": "0221",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elmonterizo.com/storage/articles/266021.webp",
-     "fuente": "El Monterizo",
-     "credito": "Captura del video de un vecino / El Monterizo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn1.eldia.com/122026/1798147560613.jpeg?&cw=1200&ch=630",
-     "fuente": "El Día",
-     "credito": "El Día",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-25-ensenada-ataque-adolescente-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Parentingupstream / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo está y qué se sabe",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "Estaba sentado en la vereda con dos amigas",
-     "texto": "Fue en la madrugada del **domingo**, frente a la **Secundaria N° 1**. Según un compañero, recibió un **rodillazo en la cara** y más golpes en el piso. Un vecino filmó parte de la escena."
-    },
-    {
-     "etiqueta": "Cómo sigue",
-     "titular": "Lo tienen que operar",
-     "texto": "Está en el **Hospital de Niños de La Plata** y le pondrían una **placa y tornillos**. El agresor tendría **15 años**, según El Monterizo. Sus amigos piden que se revisen las cámaras."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-reto-marron-piletas-rosario",
    "cat": "viral",
    "volanta": "PILETAS",
@@ -1859,63 +2054,6 @@
      "etiqueta": "Lo que viene",
      "titular": "Un 2027 con más conflicto",
      "texto": "Sola espera **más conflictividad social** el año próximo. Cree que hoy el enojo se expresa **en las redes** más que en la calle. La reunión es el **martes 29**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-eclipse-6-febrero-2027-rosario",
-   "cat": "noticias",
-   "volanta": "ECLIPSE",
-   "titulo": "Un eclipse tapará el 74% del Sol en Rosario el 6 de febrero",
-   "resumen": "El punto máximo en la ciudad será a las 12.29. El “anillo de fuego” completo se verá en una franja que cruza Chubut, Río Negro, La Pampa y la provincia de Buenos Aires.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/los-cinco-eclipses-del-2027-cuando-seran-y-donde-se-podran-ver-argentina-n257948",
-   "fecha": "2026-12-25T23:31:00-03:00",
-   "tanda": "2026-12-26-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajarías para ver el anillo de fuego o lo mirás desde Rosario?",
-    "datoLocal": "En Rosario será parcial: empieza a las 10.43, llega al máximo a las 12.29 y termina a las 14.14, según el cálculo del sitio Orbital Radar. Cae sábado.",
-    "ideaNota": "Hablar con el Complejo Astronómico de Rosario sobre cómo mirarlo sin riesgo y si preparan alguna actividad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://storage.googleapis.com/media-cloud-na/2025/07/eclipse-solar-anular.webp",
-     "fuente": "Noticias Ambientales",
-     "credito": "Noticias Ambientales (eclipse anular)",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/eee6ce130f7c8b50562e9560d93069ee/adjuntos/326/imagenes/000/394/0000394297/790x0/smart/eclipse-solar.jpg",
-     "fuente": "C5N",
-     "credito": "Freepik / C5N",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-25-eclipse-6-febrero-2027-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: artbyrandy / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá a qué hora será y cómo verlo",
-   "carrusel": [
-    {
-     "etiqueta": "Dónde se ve",
-     "titular": "El anillo pasa por la costa",
-     "texto": "Se verá completo en lugares como **Esquel, Las Grutas, Viedma, Tandil y Villa Gesell**. En el resto del país será **parcial**: en Buenos Aires tapará casi el **82%**."
-    },
-    {
-     "etiqueta": "Cuidado",
-     "titular": "Nunca lo mires sin filtro",
-     "texto": "Hacen falta anteojos con filtro solar certificado **ISO 12312-2**. Otra opción es **proyectar la imagen** o seguirlo por una **transmisión en vivo**."
     }
    ]
   },
@@ -2310,71 +2448,6 @@
    ]
   },
   {
-   "id": "2026-12-25-yegua-pozo-vicente-medina",
-   "cat": "viral",
-   "volanta": "ROSARIO",
-   "titulo": "Una yegua cayó a un pozo en Nochebuena y la sacaron sana y salva",
-   "resumen": "Estaba a cuatro metros de profundidad en Vicente Medina al 6900. El rescate llevó unas dos horas, con la Brigada Ecológica y Rescate Animal.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/rescate-nochebuena-sacaron-una-yegua-un-pozo-4-metros-profundidad-n10299520.html",
-   "fecha": "2026-12-25T12:20:00-03:00",
-   "tanda": "2026-12-25-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste pozos abiertos en tu barrio? Contanos dónde",
-    "datoLocal": "Pasó en Vicente Medina al 6900, en la zona sudoeste de Rosario.",
-    "ideaNota": "Visitar a la yegua y hablar con el dueño y los rescatistas de la Brigada Ecológica"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/71e4d0b4e44604be5dc3a55b6cefe01e/adjuntos/203/imagenes/103/613/0103613200/1200x675/smart/yegua-pozo.png",
-     "fuente": "La Capital",
-     "credito": "Policía de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c761451b4f95dae426eb1284488743b2/adjuntos/203/imagenes/103/613/0103613201/642x0/smart/yegua-rescatada.png",
-     "fuente": "La Capital",
-     "credito": "Policía de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798214164176/sites/rosario3/img/2026/12/25/whatsapp_image_2026-12-25_at_10-29-39_am_-1-.jpeg_1976770126.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Policía de Santa Fe / Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-yegua-pozo-vicente-medina-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: lilianecaliste / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue el rescate",
-   "carrusel": [
-    {
-     "etiqueta": "El rescate",
-     "titular": "El 911 sonó a las 21.45",
-     "texto": "Alertaron que había un animal atrapado en un pozo de **4 metros**. La Brigada Ecológica trabajó unas **dos horas** con maniobras no invasivas hasta sacarla."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El dueño tiene 15 días",
-     "texto": "La yegua quedó con un **acta de resguardo judicial**. Al propietario le dieron **15 días** para poner en regla la documentación sanitaria del animal."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-empalme-villa-constitucion-quemado-heca",
    "cat": "noticias",
    "volanta": "REGIÓN",
@@ -2501,71 +2574,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Se queda hasta el 3 de enero",
      "texto": "Messi pasa las Fiestas en **Rosario** y vuelve a Miami el **3 de enero**. El **19 de enero** jugará un amistoso contra River en el Monumental, con Inter Miami."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-bala-perdida-baigorria-14-anos",
-   "cat": "noticias",
-   "volanta": "BAIGORRIA",
-   "titulo": "Una bala perdida hirió en la cabeza a un chico de 14 años",
-   "resumen": "Fue cerca de la medianoche de Navidad, en Granadero Baigorria. Lo atendieron en el Hospital Eva Perón y ya tiene el alta.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/policiales/un-adolescente-fue-herido-en-la-cabeza-por-una-bala-perdida-en-baigorria-20261225-0012.html",
-   "fecha": "2026-12-25T13:09:00-03:00",
-   "tanda": "2026-12-25-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Escuchaste tiros en tu barrio durante los festejos?",
-    "datoLocal": "Fue en Granadero Baigorria. En Rosario hubo además un baleado en Matienzo y pasaje 1821.",
-    "ideaNota": "Hablar con médicos del Eva Perón sobre los heridos por tiros al aire en las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798212212559/sites/rosario3/img/2026/01/18/policrinico_eva_perxn_5_1.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "Archivo / Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/09/eva-peron.jpeg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/09/heca.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica (Heca)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-bala-perdida-baigorria-14-anos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: StockSnap / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo está el chico",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Salió al patio y sintió un ardor",
-     "texto": "Según Versión Rosario, el chico volvió del **patio de su casa** con un ardor en la cabeza y su mamá lo llevó al **Eva Perón**. **Se presume** que fue una bala perdida."
-    },
-    {
-     "etiqueta": "La misma noche",
-     "titular": "Otro baleado, en zona oeste",
-     "texto": "A las **5**, un hombre de **28 años** llegó al Heca con un tiro en la **pierna izquierda**. Contó que discutió con varios hombres en Matienzo y pasaje 1821."
     }
    ]
   }
