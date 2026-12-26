@@ -1,7 +1,194 @@
 {
- "actualizado": "2026-12-25T23:18:29-03:00",
- "tanda": "2026-12-25-2318",
+ "actualizado": "2026-12-26T00:19:04-03:00",
+ "tanda": "2026-12-26-0019",
  "items": [
+  {
+   "id": "2026-12-25-tasas-boletas-fallo",
+   "cat": "noticias",
+   "volanta": "BOLETAS",
+   "titulo": "Tasas municipales en la boleta de luz: un fallo contra Nación",
+   "resumen": "Un juez federal de Córdoba le dio la razón a la cooperativa eléctrica de Morteros y declaró inconstitucional la norma que prohíbe sumar tasas locales a las facturas. Vale solo para ese caso y se puede apelar.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/politica-y-economia/declaran-inconstitucional-la-norma-del-gobierno-que-prohibe-incluir-tasas-municipales-en-las-boletas_625039",
+   "fecha": "2026-12-25T22:10:00-03:00",
+   "tanda": "2026-12-26-0019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Querés que las tasas municipales vengan en la boleta de luz o aparte?",
+    "datoLocal": "El fallo no cambia por ahora las facturas de Rosario. Según una nota de La Capital de 2025, la boleta de la EPE incluía una cuota de alumbrado público del 6% del consumo básico y dos retenciones por ordenanza, del 0,60% y el 1,80%.",
+    "ideaNota": "Pedirles a vecinos sus boletas de la EPE y explicar, renglón por renglón, qué se paga además de la luz"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/F3ZUGPPBNZHU5IKFFXHQVKYKXQ.jpg?auth=4193cc98ff559da4ba3cbea3101f9ef7a66c8c85858e3e2ee53301a626684684&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae (sede de la cooperativa de Morteros)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/0256526f17e6c31742144b02ffe02db7/adjuntos/203/imagenes/102/526/0102526965/1200x675/smart/imageepejpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital (boletas de la EPE)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/FQ7FKV3F3BFG7KJZ2JKYL3OZ3M.jpg?auth=b20b02b00be4bacd3884153b81c73fa88bdfd176691cfe2f886d589fd53824db&smart=true&width=1200&height=740&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae (juez federal Vaca Narvaja)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-25-tasas-boletas-fallo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Daniel_B_photos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate a quién alcanza el fallo",
+   "carrusel": [
+    {
+     "etiqueta": "El fallo",
+     "titular": "Por qué ganó la cooperativa",
+     "texto": "El juez **Miguel Vaca Narvaja** entendió que la distribución eléctrica depende de las **provincias**. Por eso no le aplicó a la cooperativa la **resolución 267/2024**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "No rige para todo el país",
+     "texto": "El Estado todavía **puede apelar**. Otros tribunales fallaron en sentidos opuestos: en **Pergamino** se cuestionó la norma y en **Misiones** se la validó."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-pareto-payamedica",
+   "cat": "viral",
+   "volanta": "SOLIDARIA",
+   "titulo": "La Peque Pareto volvió a su hospital, esta vez de payamédica",
+   "resumen": "La campeona olímpica pasó la Navidad con pacientes y personal del Hospital de San Isidro, donde hizo la residencia como traumatóloga. Mostró las fotos en su Instagram.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/deportes/paula-pareto-se-viste-de-payamedica-y-sorprende-en-un-hospital-de-san-isidro-en-navidad_625040",
+   "fecha": "2026-12-25T22:12:00-03:00",
+   "tanda": "2026-12-26-0019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A quién le darías las gracias por trabajar o acompañar en Navidad?",
+    "datoLocal": "La visita fue en San Isidro, provincia de Buenos Aires. La nota no menciona actividades en Rosario.",
+    "ideaNota": "Buscar a los payamédicos que visitan hospitales de Rosario y contar cómo pasaron las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/3b5a1448-67b3-4f19-a6bc-74022c4c95ac.jpg?width=1200&height=1600",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/paula-pareto-al-llegar-al-primer-hospital-zonal-MEMW53SDFVHPTH6KUDZ4DSMBUQ.jpg?auth=e424ff9317d3043e45580f86276b5b2d719380cd389488c16300e2477a44402b&width=900&height=1200&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Instagram @paupareto (campaña médica en Chaco, 2026)",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/la-campeona-olimpica-realizo-un-trabajo-solidario-QLEDAAZWMBDXLJX2266FFUIJXI.jpg?auth=3109c549a972ca3b7d0bc5aa0dcd62ed8036da643b600671b5d6d31d4fd155c4&width=900&height=1200&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Instagram @paupareto (campaña médica en Chaco, 2026)",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Conocé qué contó sobre la visita",
+   "carrusel": [
+    {
+     "etiqueta": "La visita",
+     "titular": "Nariz roja y reencuentros",
+     "texto": "Pareto se sumó al grupo que animó el **Hospital de San Isidro** en **Navidad**. Ahí se formó como **traumatóloga** y volvió a ver a quienes la acompañaron."
+    },
+    {
+     "etiqueta": "Su mensaje",
+     "titular": "Un regalo que no se compra",
+     "texto": "Contó que su mejor recompensa fue **sacar sonrisas** y les deseó feliz Navidad a quienes atraviesan **un momento difícil**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-boxing-day-argentinos",
+   "cat": "deporte",
+   "volanta": "BOXING DAY",
+   "titulo": "Fútbol inglés todo el sábado: a qué hora juegan los argentinos",
+   "resumen": "La Premier League tiene siete partidos este 26 de diciembre. Liverpool, el equipo de Mac Allister, visita a Hull a las 14.30, y el City de Enzo Fernández va a la cancha de Newcastle a las 17.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/futbol/la-agenda-de-la-tv-del-sabado-juegan-alexis-mac-allister-y-enzo-fernandez-por-la-premier-league-nid25122026/",
+   "fecha": "2026-12-25T20:07:00-03:00",
+   "tanda": "2026-12-26-0019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gustaría que el fútbol argentino también se juegue en las Fiestas?",
+    "datoLocal": "Los horarios son de Argentina: el primer partido es a las 9.30 y el último a las 17. Las formaciones todavía no están confirmadas.",
+    "ideaNota": "Preguntar en bares de Pichincha y Pellegrini si pasan la Premier y quiénes van a verla"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/alexis-mac-allister-futbolista-de-liverpool-que-G7N3OXPNKFCIVK4LVFIXHIK52U.JPG?auth=2fc6e8509280c10a1653b2da0a853badd6148dc3101e09d7a9f5c0fe2e2fc0dd&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Henry Nicholls / AFP",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/manchester-city-visita-a-newcastle-en-uno-de-los-DA7T6LVLCNHQFE5TVEGB7WETHM.JPG?auth=66ca3c9165253709860966677bfb85a906635bd81e37eb40456a89c37ea37bc0&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Darren Staples / AFP",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/99bb07c734fc63a9cffd7b4ae700e501/adjuntos/326/imagenes/000/416/0000416056/1200x675/smart/southampton-1085762170.png",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-boxing-day-argentinos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KelvinStuttard / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los siete partidos y sus horarios",
+   "carrusel": [
+    {
+     "etiqueta": "La agenda",
+     "titular": "De la mañana a la tarde",
+     "texto": "**9.30** Aston Villa-Leeds. **12** Everton-Sunderland, Fulham-Brighton, Ipswich-Brentford y Tottenham-Bournemouth. **14.30** Hull-Liverpool. **17** Newcastle-City."
+    },
+    {
+     "etiqueta": "La tradición",
+     "titular": "Por qué se llama Boxing Day",
+     "texto": "No tiene que ver con el **boxeo**. Una de las teorías habla de las **cajas con regalos** que los patrones les daban a sus trabajadores **después de Navidad**."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-alerta-roja-norte",
    "cat": "alerta",
@@ -441,63 +628,6 @@
    ]
   },
   {
-   "id": "2026-12-25-amba-alerta-naranja",
-   "cat": "alerta",
-   "volanta": "BUENOS AIRES",
-   "titulo": "Buenos Aires pasó a alerta naranja después de una tarde de diluvio",
-   "resumen": "El Servicio Meteorológico subió el nivel del aviso para el AMBA por la noche del viernes. El sábado mejora, con máxima de hasta 30 grados.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/a-que-hora-se-van-las-lluvias-y-tormentas-del-area-metropolitana-buenos-aires-sigue-el-alerta-naranja-n258089",
-   "fecha": "2026-12-25T19:14:00-03:00",
-   "tanda": "2026-12-25-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajás a Buenos Aires este finde? ¿Cómo estaba la ruta?",
-    "datoLocal": "El sur de Santa Fe también entró en la zona naranja. Si viajás a Buenos Aires, el sábado y el domingo se esperan sin tormentas.",
-    "ideaNota": "Consultar en la Terminal Mariano Moreno si hubo demoras en los micros desde y hacia Buenos Aires"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/ecc0ea70180ea61648ee529ede138a4e/adjuntos/326/imagenes/000/418/0000418787/1200x675/smart/lluvias-amba.avif",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/lluvia-en-la-ciudad-de-buenos-YNF2H5GTP5BBFL7T2UEASQ436Y.JPG?auth=999ec44ad78880ccfe7fa32ee7c3477c3ee6631ef82a1d6b7b9547f45b33eb1f&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Pilar Camacho / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-amba-alerta-naranja-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: xusenru / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuándo mejora el tiempo",
-   "carrusel": [
-    {
-     "etiqueta": "Esta noche",
-     "titular": "Lluvia en poco tiempo y granizo",
-     "texto": "Pueden caer entre **40 y 70 milímetros**, con ráfagas de hasta **90 km/h**. En las zonas naranjas el Servicio Meteorológico prevé valores más altos."
-    },
-    {
-     "etiqueta": "El finde",
-     "titular": "Sale el sol en Buenos Aires",
-     "texto": "El sábado va de **18 a 30 grados**, con baja chance de lluvia. El domingo sigue **estable y seco**, con hasta 29 grados."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-afa-computadora-faroni",
    "cat": "noticias",
    "volanta": "AFA",
@@ -844,79 +974,6 @@
      "etiqueta": "En Navidad",
      "titular": "Agua en las calles, por un rato",
      "texto": "La lluvia arrancó cerca de la **medianoche** y dejó **anegamientos pasajeros** en varios sectores, menores que los de la **tormenta anterior**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-river-arambarri-osasuna-prestamo",
-   "cat": "deporte",
-   "volanta": "RIVER",
-   "titulo": "Arambarri deja River a los seis meses: acuerdo con el Osasuna",
-   "resumen": "El uruguayo se iría a préstamo hasta mitad de 2027. Queda por definir una sola cláusula y no hay anuncio oficial de los clubes.",
-   "fuente": "Bolavip",
-   "url": "https://bolavip.com/ar/river/river-acordo-la-salida-de-mauro-arambarri-a-osasuna-por-seis-meses-las-condiciones-del-prestamo",
-   "fecha": "2026-12-25T18:02:00-03:00",
-   "tanda": "2026-12-25-2121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál fue el refuerzo más flojo del fútbol argentino en 2026?",
-    "datoLocal": "Es otro de los pases que mueven el mercado mientras Newell’s arranca la pretemporada este sábado en Bella Vista.",
-    "ideaNota": "Preguntar en la peatonal qué refuerzo de 2026 decepcionó más a hinchas de Central y de Newell’s"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/25174230/arambarri-1-1-1200x740.webp",
-     "fuente": "Bolavip",
-     "credito": "Getty / Bolavip",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/09/13143625/Arambarri-River-1-1-e1790780920486-1200x740.webp",
-     "fuente": "La Página Millonaria",
-     "credito": "La Página Millonaria",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/09/14155702/arambarri-3-1920x1080.webp",
-     "fuente": "La Página Millonaria",
-     "credito": "La Página Millonaria",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.urgente24.com/p/9e5c4cad73d39cfc36024a73ff5fc955/adjuntos/319/imagenes/003/526/0003526511/1200x0/smart/diseno-titulo-3.png",
-     "fuente": "Urgente24",
-     "credito": "X @RiverPlate",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-river-arambarri-osasuna-prestamo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los números del pase",
-   "carrusel": [
-    {
-     "etiqueta": "El acuerdo",
-     "titular": "Sin cargo y con opción de compra",
-     "texto": "El préstamo es por **seis meses**. El club español podría comprar la mitad del pase en **2,5 millones de euros**; River había pagado cerca de **6 millones** por la ficha entera."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Discuten cuándo es obligatorio",
-     "texto": "River pide que la compra sea forzosa si Osasuna queda **entre los 15 primeros** de LaLiga. Los españoles quieren que sea **entre los 10**. Jugó apenas **ocho partidos** en Núñez."
     }
    ]
   },
@@ -2458,71 +2515,6 @@
      "etiqueta": "El motivo",
      "titular": "El Chupino se salió de su cauce",
      "texto": "El corte es **total** entre **Clason y San Genaro**. La Agencia Provincial de Seguridad Vial lo informó este viernes y pidió manejar con precaución y respetar las indicaciones."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-edificio-centro-sin-luz-navidad",
-   "cat": "noticias",
-   "volanta": "SIN LUZ",
-   "titulo": "Navidad a oscuras en el centro: un edificio lleva más de 36 horas así",
-   "resumen": "En una torre de Buenos Aires al 1400 solo 4 de los 42 departamentos tienen luz. No andan el ascensor ni las bombas de agua, y hay personas electrodependientes.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/vecinos-del-centro-pasaron-navidad-sin-luz-no-hay-agua-no-hay-ascensor_624911",
-   "fecha": "2026-12-25T12:20:00-03:00",
-   "tanda": "2026-12-25-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tuviste cortes de luz estos días? Contanos en qué barrio",
-    "datoLocal": "El problema está en Buenos Aires al 1400, en pleno centro, desde las 21 del miércoles 23.",
-    "ideaNota": "Ir al edificio, hablar con los vecinos mayores y pedirle a la EPE una fecha de reparación"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/1342482f-9758-4a48-9b4a-12f41d8ed2d3.jpg?width=1200&height=723",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/8827d5c2c6607a050565d2157bdce0ce/adjuntos/203/imagenes/102/173/0102173931/1200x675/smart/grupo-electrogenojpg.jpg",
-     "fuente": "La Capital",
-     "credito": "X/@epeoficial",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7f075b44a22d6cf9a601abe6a42b12d2/adjuntos/203/imagenes/103/604/0103604646/642x0/smart/un-corte-luz-afecta-vecinos-del-centro-y-varios-barrios.jpg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-edificio-centro-sin-luz-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Myriams-Fotos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo pasaron la Nochebuena",
-   "carrusel": [
-    {
-     "etiqueta": "El corte",
-     "titular": "Falló una fase y quedaron a oscuras",
-     "texto": "Empezó el **miércoles 23 a las 21**. En un edificio de **42 departamentos** apenas **4** conservan el servicio. Sin bombas no sube el agua, y el ascensor tampoco funciona."
-    },
-    {
-     "etiqueta": "Los vecinos",
-     "titular": "Adultos mayores que no pueden bajar",
-     "texto": "Algunos no salieron de su casa y otros durmieron en la **planta baja**, con vecinos. La comida se guarda en las pocas **heladeras** que andan. Este viernes seguían **esperando respuesta**."
     }
    ]
   },
