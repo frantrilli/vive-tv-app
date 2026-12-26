@@ -1,7 +1,550 @@
 {
- "actualizado": "2026-12-26T17:21:48-03:00",
- "tanda": "2026-12-26-1721",
+ "actualizado": "2026-12-26T18:21:22-03:00",
+ "tanda": "2026-12-26-1821",
  "items": [
+  {
+   "id": "2026-12-26-messi-goleador-argentino-2026",
+   "cat": "deporte",
+   "volanta": "MESSI",
+   "titulo": "Nadie hizo más: Messi cerró 2026 con 41 goles",
+   "resumen": "El rosarino fue el argentino que más gritó en el año: 30 con Inter Miami y 11 con la Selección. El segundo quedó a 17 goles.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/futbol/messi-fue-el-argentino-mas-goleador-de-2026-convirtio-41-tantos-y-hay-sorpresas-en-el-top-10_625181",
+   "fecha": "2026-12-26T17:21:00-03:00",
+   "tanda": "2026-12-26-1821",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál fue para vos el mejor gol de Messi en 2026?",
+    "datoLocal": "El máximo goleador argentino del año es rosarino y pasó la Navidad en la ciudad con su familia.",
+    "ideaNota": "Salir a la peatonal a pedirles a los rosarinos que elijan su gol de Messi del año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/245ea81e-0c44-4bfd-a069-d68cbaaba771.jpg?width=1200&height=675",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 (archivo)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/26/m_1798319219_66186.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/Nro3duqcCTgUje6mdGI7ZQ5osxprjtYgvtR-toD58wo/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTE3LzAwMDE5MTcxOTguanBlZw",
+     "fuente": "MDZ",
+     "credito": "X @InterMiamiCF / MDZ",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-messi-goleador-argentino-2026-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé quiénes lo siguen en la lista",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "30 en Miami y 11 con la Selección",
+     "texto": "Messi sumó **41 goles** en 2026: **30** con la camiseta de Inter Miami y **11** con la celeste y blanca."
+    },
+    {
+     "etiqueta": "La sorpresa",
+     "titular": "El podio se armó lejos de Europa",
+     "texto": "Segundo quedó **Enrique Triverio**, con **24** en Always Ready de Bolivia. Tercero, **Nazareno Gómez**, con **22** en 32 partidos para Managua FC."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-espeleta-avioneta-operativo-13-minutos",
+   "cat": "noticias",
+   "volanta": "NARCOTRÁFICO",
+   "titulo": "Avioneta y exolímpico rosarino: cómo fueron los 13 minutos",
+   "resumen": "Salieron detalles del operativo en Córdoba en el que cayó Carlos Espeleta, pesista en Beijing 2008. Hay siete detenidos y más de 480 kilos de cocaína secuestrados.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/26/dron-espia-13-minutos-de-operativo-y-un-disparo-a-la-avioneta-con-480-kilos-de-cocaina-los-detalles-de-la-detencion-del-ex-deportista-olimpico-argentino/",
+   "fecha": "2026-12-26T15:48:00-03:00",
+   "tanda": "2026-12-26-1821",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te acordás de haberlo visto competir en Beijing 2008?",
+    "datoLocal": "Espeleta tiene 41 años, es rosarino y compitió en levantamiento de pesas. También está detenido su padre.",
+    "ideaNota": "Hablar con gente del levantamiento de pesas de Rosario sobre la carrera deportiva de Espeleta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/7AIGVDJZBZG3FLDMJDA5MEW7QA.jfif?auth=e854820c9311da66fa16d40fe552c3c5884ee08188854d884a07d09968a62cd5&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Policía de Córdoba",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/CFPNSIQEYNCENKDVBDPPDR2CGE.jfif?auth=cc9d77a395b5fc8c980d1a850c6baba32fd0df049d45d1e3b1ee42bfd6fb3e87&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Policía de Córdoba",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/A2D2OMJK55HTBK3PO2P3ISINJ4.jpg?auth=4c7cb0f7546c940d9c192c26899256b78b4a733872cefa43ec341a9e617adb30&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Policía de Córdoba",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/GFHJWVK24ZBBLGBJAUPJTFAMBM.jpg?auth=e0afbbd64bc092ff7ef814c2baa9e9f8da98743873cf5a49d8234ca9ccc6b15f&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Policía de Córdoba",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-espeleta-avioneta-operativo-13-minutos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: anaterate / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo los siguieron durante meses",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "Seis meses de seguimiento",
+     "texto": "Unos **60 policías** vigilaron al grupo durante **seis meses**. La maniobra final, con un dron y un disparo a la avioneta, duró **13 minutos**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Siete detenidos en Bouwer",
+     "texto": "La Cessna 206 venía de **Bolivia**, según la investigación. Entre los **siete detenidos** hay dos pilotos de ese país. La causa está en la **Justicia federal**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-tierra-santa-incendio-cenaculo",
+   "cat": "ahora",
+   "volanta": "INCENDIO",
+   "titulo": "Tierra Santa: el fuego arrasó el pabellón de La Última Cena",
+   "resumen": "Pasó este sábado a la tarde en el parque temático de la Costanera Norte porteña. Dos empleados recibieron oxígeno por inhalar humo.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/un-gran-incendio-en-tierra-santa-obligo-a-evacuar-el-parque-tematico-en-costanera-norte-nid26122026/",
+   "fecha": "2026-12-26T17:03:00-03:00",
+   "tanda": "2026-12-26-1821",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Fuiste alguna vez a Tierra Santa? Contanos qué recordás",
+    "datoLocal": "El fuego quedó controlado cerca de las 16:45. Si pensabas visitarlo, confirmá antes si está abierto.",
+    "ideaNota": "Juntar fotos y recuerdos de rosarinos que hayan visitado el parque"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/FJ5WEPN4ZJANHGXOWICZGLZS5Q.jpeg?auth=de61fede5d6f26a1207add69c967fad885a1313927f2d929d4b14b297bd2bbf9&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-cenaculo-resulto-RDLYCPH3U5CUZHIKMZQDN3XFFY.jpeg?auth=7076425a328ba2d215b8e718e4cb0c3f9bf5965793ca14084f45b4c45037fdb4&width=1200&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/columnas-de-humo-negro-en-el-parque-tematico-Q2MI4LCLLNADDEJVRUUFCXBW4I.png?auth=b495ec09785bc6becaf1c477c2c57f4881d5816ba8683849e886102945506bd0&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "SAME / La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/a8b394bdbee857e55be4fbe7304690ee/adjuntos/296/imagenes/009/869/0009869023/1200x675/smart/incendio-en-tierra-santa.jpg",
+     "fuente": "A24",
+     "credito": "Captura / A24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-tierra-santa-incendio-cenaculo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 12019 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué quedó en pie tras el fuego",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se quemó",
+     "titular": "Quedó una sola estatua en pie",
+     "texto": "El **Cenáculo**, donde se representa **La Última Cena**, terminó calcinado. Entre las cenizas sobrevivió **una estatua**."
+    },
+    {
+     "etiqueta": "Lo que se sabe",
+     "titular": "Dos trabajadores asistidos",
+     "texto": "Tienen **58 y 64 años** e inhalaron humo. El fuego habría empezado en una **maqueta**. Las causas se investigan y los medios difieren en si había público."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-mari-ninera-dono-rinon-jimena-baron",
+   "cat": "noticias-am",
+   "volanta": "GESTO",
+   "titulo": "Mari, la niñera que le donó un riñón a Jimena Barón",
+   "resumen": "La cuidó desde los cinco años y ahora fue su donante. El trasplante se hizo el 21 de diciembre en la Fundación Favaloro.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/26/mari-la-ninera-de-jimena-baron-que-le-dono-un-rinon-hablo-sobre-la-actriz-el-amor-que-te-tengo-es-como-a-una-hija/",
+   "fecha": "2026-12-26T16:15:00-03:00",
+   "tanda": "2026-12-26-1821",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés una persona que es familia sin ser de tu sangre? Etiquetala",
+    "datoLocal": "La historia vuelve a poner en tema la donación de órganos entre personas vivas.",
+    "ideaNota": "Entrevistar en Rosario a alguien que haya donado un riñón en vida"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/J7VMR6YZCREL7KD4X7V5FIUIZM.jpg?auth=53ac768a58cfb65dd95a8c8fdca5f1fc1f7c5e8ff545ccb6c8c6606a68d9fd11&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/QZBN3BCYOBBFHB2YCYXUGWAPHY.png?auth=6d6c94894589dcc90caa0e9ec2d8667ed55a9f29e7d456856f11146700288fa2&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/9068197b-5022-485e-a177-410fc9cc4675.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-mari-ninera-dono-rinon-jimena-baron-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Engin_Akyurt / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/p/Dha0jDvmALW/",
+    "plataforma": "Instagram",
+    "autor": "@jmena",
+    "credito": "Instagram: @jmena",
+    "nota": "Posteo original insertado en la nota de Cadena 3. Es una galería de fotos; no confirmamos que tenga video"
+   },
+   "carruselBajada": "Conocé la historia que las une",
+   "carrusel": [
+    {
+     "etiqueta": "Quién es",
+     "titular": "Se conocen desde 1992",
+     "texto": "**Mona Trinidad López**, Mari para todos, empezó a cuidarla cuando Jimena tenía **5 años**. Después también ayudó a criar a sus hijos, **Momo y Arturo**."
+    },
+    {
+     "etiqueta": "El trasplante",
+     "titular": "Tres años en silencio",
+     "texto": "Barón convivía desde hacía **tres años** con una enfermedad renal que mantuvo en privado. En **2025** había elegido a Mari como madrina de Arturo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-peces-costanera-corrientes-parana",
+   "cat": "viral",
+   "volanta": "EL PARANÁ",
+   "titulo": "Miles de peces contra la costanera: la postal que dejó la crecida",
+   "resumen": "Se amontonan desde hace más de un mes en Punta San Sebastián, en Corrientes. Un biólogo del Conicet lo explica por la creciente que trajo El Niño.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/26/las-impactantes-imagenes-de-miles-de-peces-nadando-en-la-costanera-de-corrientes-que-significa-para-el-ecosistema-del-rio-parana/",
+   "fecha": "2026-12-26T16:03:00-03:00",
+   "tanda": "2026-12-26-1821",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste algo parecido en la costa de Rosario? Mandanos tu video",
+    "datoLocal": "Es el mismo río que pasa por Rosario, donde el último dato publicado es de 5,01 metros. En Corrientes marca 8,17.",
+    "ideaNota": "Preguntarles a pescadores de la costa rosarina qué cambió con la crecida"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/P4ORYFVSZBG6PML7CLYMJYTJGE.png?auth=732fee17839ed452ef9292745e64b3cf8246323448e2af597a5bcf2757b2123f&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/K5K6FONGQFDMBCAYXRAUNX25KE.jpg?auth=b39c860dd30c2e2564495031f7d3b0e45140fb94d786e2515f7fe17ff5d4525e&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "El Libertador / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/22/2212peces-2379166.jpg",
+     "fuente": "Weekend",
+     "credito": "Weekend / Perfil",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-peces-costanera-corrientes-parana-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: RiyazwithCamera / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí por qué se juntan ahí",
+   "carrusel": [
+    {
+     "etiqueta": "Por qué pasa",
+     "titular": "Primero las mojarras, después el resto",
+     "texto": "Las **mojarras** buscan la orilla y detrás llegan **mandurés y dorados** a comerlas. La crecida les da alimento y favorece la **reproducción**."
+    },
+    {
+     "etiqueta": "El cuidado",
+     "titular": "Mirar sí, pescar no",
+     "texto": "Hay una **veda extraordinaria** desde el **13 de noviembre**, ampliada el 16 de diciembre. También piden no acercar **lanchas**, porque las hélices los lastiman."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-mocoreta-temporal-cola-tornado",
+   "cat": "alerta",
+   "volanta": "TEMPORAL",
+   "titulo": "Mocoretá: creen que una cola de tornado causó los destrozos",
+   "resumen": "La tormenta golpeó de madrugada al sur de Corrientes: cayeron árboles y postes, y parte del pueblo quedó sin luz. Lo del tornado es una estimación del Municipio.",
+   "fuente": "Portal Corrientes",
+   "url": "https://www.portalcorrientes.com.ar/el-temporal-dejo-importantes-danos-en-mocoreta-la-zona-rural-fue-una-de-las-mas-afectadas-y-continuan-los-trabajos-para-restablecer-la-energia/",
+   "fecha": "2026-12-26T09:52:00-03:00",
+   "tanda": "2026-12-26-1821",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo la pasaste con las tormentas de esta semana? Mandanos tu foto",
+    "datoLocal": "Mocoretá queda en el límite con Entre Ríos. Si viajás para esa zona, consultá antes el estado de las rutas.",
+    "ideaNota": "Hablar con un meteorólogo sobre qué es una cola de tornado y si puede pasar en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.portalcorrientes.com.ar/wp-content/uploads/2026/12/1001499308.jpg",
+     "fuente": "Portal Corrientes",
+     "credito": "Portal Corrientes",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://chajarialdia.com.ar/wp-content/uploads/2026/12/1001500273-1170x694.jpg",
+     "fuente": "Chajarí Digital",
+     "credito": "Chajarí Digital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://chajarialdia.com.ar/wp-content/uploads/2026/12/1001500279-1024x576-1.jpg",
+     "fuente": "Chajarí Digital",
+     "credito": "Chajarí Digital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.portalcorrientes.com.ar/wp-content/uploads/2026/12/1001499285-1024x806.jpg",
+     "fuente": "Portal Corrientes",
+     "credito": "Portal Corrientes",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-mocoreta-temporal-cola-tornado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Antranias / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó el parque industrial",
+   "carrusel": [
+    {
+     "etiqueta": "Los daños",
+     "titular": "Un galpón en obra se vino abajo",
+     "texto": "En el **Parque Industrial** se derrumbó un galpón de empaque de frutas y un **aserradero** perdió las chapas. También cayó un **transformador**."
+    },
+    {
+     "etiqueta": "La tormenta",
+     "titular": "62 milímetros en pocas horas",
+     "texto": "Llovieron **62 mm** entre las 3:30 y las 9. La **zona rural** fue la más golpeada. Los reportes de la mañana no mencionaban **viviendas anegadas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-elefantes-marinos-mar-del-plata-fotos",
+   "cat": "viral",
+   "volanta": "MAR DEL PLATA",
+   "titulo": "Una selfie puede costarle la vida: el pedido por Saturnino",
+   "resumen": "Una proteccionista pide que los turistas no se acerquen a los elefantes marinos que descansan en las playas. Recomienda quedarse a entre 20 y 50 metros.",
+   "fuente": "La Noticia 1",
+   "url": "https://www.lanoticia1.com/noticia/por-una-foto-para-las-redes-un-animal-se-puede-morir-el-alerta-de-una-proteccionista-a-los-turistas-en-mar-del-plata",
+   "fecha": "2026-12-26T17:45:00-03:00",
+   "tanda": "2026-12-26-1821",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te acercarías para sacarle una foto o lo mirarías de lejos?",
+    "datoLocal": "Si vas a Mar del Plata este verano y ves uno, avisá a guardavidas, Defensa Civil o Guardaparques.",
+    "ideaNota": "Preguntar a rosarinos que viajan a la costa si saben qué hacer al encontrar un animal en la playa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://bacap.com.ar/wp-content/uploads/2026/12/Saturnino-y-Sebastiana-1024x768.jpg",
+     "fuente": "Bacap",
+     "credito": "@gonzatorreslopez / Bacap",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://bacap.com.ar/wp-content/uploads/2026/12/Saturnino-playa-1024x682.jpeg",
+     "fuente": "Bacap",
+     "credito": "@adicto.al.zoom / Bacap",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://bacap.com.ar/wp-content/uploads/2026/12/Saturnino-en-Varese-1024x682.jpeg",
+     "fuente": "Bacap",
+     "credito": "@adicto.al.zoom / Bacap",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-elefantes-marinos-mar-del-plata-fotos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jodeng / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué hacer si ves uno",
+   "carrusel": [
+    {
+     "etiqueta": "El problema",
+     "titular": "Los molestan cuando descansan",
+     "texto": "La gente se arrima con el **celular**, intenta tocarlos y lleva **perros sueltos**. Si vuelven cansados al agua, corren riesgo de **ahogarse**."
+    },
+    {
+     "etiqueta": "Quién es",
+     "titular": "Saturnino, nacido en la ciudad",
+     "texto": "Nació el **16 de octubre** en la costa marplatense. Hace poco compartió la playa durante **tres días** con **Sebastiana**, una hembra joven."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-pigue-geriatrico-control-remoto",
+   "cat": "noticias",
+   "volanta": "INSÓLITO",
+   "titulo": "Pelea por el control remoto en un geriátrico: hubo un herido",
+   "resumen": "Un hombre de 79 años atacó con un cuchillo a otro de 77 en Pigüé, el mediodía de Navidad. Las heridas fueron leves y la víctima ya tiene el alta.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/un-hombre-de-79-anos-apunalo-a-otro-de-77-en-un-geriatrico-por-una-discusion-por-el-control-remoto_625185",
+   "fecha": "2026-12-26T17:55:00-03:00",
+   "tanda": "2026-12-26-1821",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién maneja el control remoto en tu casa?",
+    "datoLocal": "Fue en Pigüé, en el sudoeste bonaerense. La víctima fue atendida en el hospital y le dieron el alta.",
+    "ideaNota": "Visitar un hogar de adultos mayores de Rosario y contar cómo organizan la convivencia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pxcdn.lanueva.com/122026/1798241996106.jpg?&cw=600&ch=365",
+     "fuente": "La Nueva",
+     "credito": "La Nueva (patrullero, archivo)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/6fb5c325c81a824f2359175da3eeda34/adjuntos/296/imagenes/009/868/0009868978/1200x675/smart/persona-frente-banner-policial.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-pigue-geriatrico-control-remoto-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tookapic / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo terminó la discusión",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Una discusión por la tele",
+     "texto": "Fue el **25 de diciembre** cerca de las **13**, en un hogar de ancianos. Los dos residentes discutieron por el **control remoto** y uno sacó un cuchillo."
+    },
+    {
+     "etiqueta": "Cómo sigue",
+     "titular": "Lesiones leves y una causa abierta",
+     "texto": "El herido tuvo cortes **superficiales** y recibió el **alta**. El otro hombre fue aprehendido y la causa es por **lesiones leves**."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-remanso-valerio-balde-cocaina",
    "cat": "noticias",
@@ -1245,71 +1788,6 @@
    ]
   },
   {
-   "id": "2026-12-26-camion-salmon-ruta-40-neuquen",
-   "cat": "viral",
-   "volanta": "NEUQUÉN",
-   "titulo": "Volcó un camión con salmón y 500 personas se llevaron la carga",
-   "resumen": "Fue en la Ruta 40, entre Zapala y Las Lajas. La Policía tiró al aire, pero quedó superada y decidió no intervenir para evitar heridos.",
-   "fuente": "Mejor Informado",
-   "url": "https://www.mejorinformado.com/neuquen/no-dejaron-caja-500-personas-llevaron-salmon-camion-volcado-ruta-40_1798298091",
-   "fecha": "2026-12-26T12:17:00-03:00",
-   "tanda": "2026-12-26-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Si vuelca un camión con comida, ¿está bien llevársela?",
-    "datoLocal": "Ojo con el pescado que pierde la cadena de frío: comerlo puede hacer mal, aunque parezca en buen estado.",
-    "ideaNota": "Preguntar en la peatonal qué haría la gente y consultar a un abogado si llevarse la carga es delito"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1798298178762/salmon-jpeg..jpeg?cw=1200&ch=630",
-     "fuente": "Mejor Informado",
-     "credito": "Zapala Noticias",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/26/noticiasnqn/images/30/36/303689_13aa3156f68a6472224e3e6001025d3b205e73579f21c2ed134dbd6ce7e4a1ea/lg.webp",
-     "fuente": "NoticiasNQN",
-     "credito": "FM Patagonia / NoticiasNQN",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lmneuquen.com/p/fb8558e67dc51c72d9e6980c8e57dbd9/adjuntos/195/imagenes/008/471/0008471021/770x0/smart/vuelco-camion-pescado.jpg",
-     "fuente": "LM Neuquén",
-     "credito": "FM Patagonia / LM Neuquén",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-camion-salmon-ruta-40-neuquen-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: PublicDomainPictures / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó el camión",
-   "carrusel": [
-    {
-     "etiqueta": "El vuelco",
-     "titular": "Cayó siete metros junto al puente",
-     "texto": "Era un camión con acoplado, de **bandera brasileña**. Quedó cerca del puente **Covunco Pavia**. No hubo heridos y no se conoce la causa."
-    },
-    {
-     "etiqueta": "El saqueo",
-     "titular": "No quedó ni una caja",
-     "texto": "La estimación de **más de 500 personas** es de la Policía de la zona. Los agentes también usaron **armas menos letales**, pero no pudieron frenarlos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-rayo-siete-vacas-entre-rios",
    "cat": "viral",
    "volanta": "ENTRE RÍOS",
@@ -1363,70 +1841,6 @@
      "etiqueta": "Para cuidarse",
      "titular": "Lejos de árboles y postes",
      "texto": "Lo más seguro es entrar a un **lugar cerrado** o a un **auto con techo de metal**. Si no hay dónde, agachate con los **pies juntos**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-pablo-pacheco-aguilares-viral",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "De 2.715 a 161.000 seguidores: el futbolista tucumano del momento",
-   "resumen": "Pablo Pacheco juega en Jorge Newbery de Aguilares y era casi un desconocido. El influencer El Scarso pidió que lo siguieran como regalo de Navidad y explotó.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/de-2-715-a-161-000-seguidores-en-horas-el-futbolista-tucumano-que-revoluciono-las-redes/",
-   "fecha": "2026-12-25T21:56:00-03:00",
-   "tanda": "2026-12-26-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué jugador de tu club de barrio merece hacerse famoso? Etiquetalo",
-    "datoLocal": "La movida se puede copiar acá: los clubes de barrio y las ligas de la región están llenos de historias como esta.",
-    "ideaNota": "Buscar al Pablo Pacheco rosarino: un jugador de la liga local que trabaje y entrene, y contar su día"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/PORTADAS-WEB-2026-12-25T215223.645.png",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/4f2e83bedcbad226aa77966bcd54999f/adjuntos/326/imagenes/000/384/0000384429/790x0/smart/tim-payne.jpg",
-     "fuente": "C5N",
-     "credito": "C5N (Tim Payne y El Scarso)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-pablo-pacheco-aguilares-viral-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/reel/DhTTyNdvjyI/",
-    "plataforma": "Instagram",
-    "autor": "@elscarso",
-    "credito": "Video: @elscarso en Instagram",
-    "nota": "Insertado en la nota de Radiofónica: es el reel original del influencer"
-   },
-   "carruselBajada": "Conocé la historia detrás del viral",
-   "carrusel": [
-    {
-     "etiqueta": "Quién es",
-     "titular": "Trabaja en la Municipalidad y juega",
-     "texto": "Tiene **26 años**, pasó de chico por **San Lorenzo** y vive con su familia. Este año el agua entró a su casa y sus compañeros lo ayudaron a limpiar."
-    },
-    {
-     "etiqueta": "El antecedente",
-     "titular": "Ya lo había hecho con Tim Payne",
-     "texto": "El Scarso hizo conocido al defensor **neozelandés**, que pasó de 4.715 a más de **5 millones** de seguidores."
     }
    ]
   },
@@ -1557,127 +1971,6 @@
      "etiqueta": "Los nombres",
      "titular": "Un expolicía y un exjefe comunal",
      "texto": "Fuentes judiciales señalan como jefe a **Martín Mansilla**, ex Antinarcóticos. También está imputado **Walter Sola**, de Villa Saralegui. Todavía **no hay condena**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-jimena-baron-trasplante-rinon",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Jimena Barón contó que le trasplantaron un riñón",
-   "resumen": "La operación fue el 21 de diciembre en la Fundación Favaloro. La artista reveló que atravesaba el problema de salud en privado desde hacía tres años y dijo que está muy bien.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/espectaculos/tras-la-preocupacion-por-su-salud-jimena-baron-confirmo-que-recibio-un-trasplante-de-rinon_625126",
-   "fecha": "2026-12-26T13:56:00-03:00",
-   "tanda": "2026-12-26-1417",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le dejás un mensaje de fuerza a Jimena?",
-    "datoLocal": "La donante fue Mari, niñera de la familia según La Gaceta. Es una buena puerta para hablar de la donación de órganos entre personas vivas.",
-    "ideaNota": "Consultar a un nefrólogo de Rosario cómo es donar un riñón en vida y quiénes pueden hacerlo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/jimena-baron-se-sometio-a-un-trasplante-de-rinon-RW4GOQYTF5AEFAQA2OL7W2W6ZY.png?auth=4080969f0cbd0030616d102c3898cb2b2fbc9138e0e61927c3ce2b4dca61f5a8&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Instagram @jmena",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/959eaa68-dfb6-4bd1-9a45-e0c0c0248fd1.jpg?width=1200&height=667",
-     "fuente": "Cadena 3",
-     "credito": "Agencia NA / redes sociales",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/8d4779753e13362245b9ce5915304f74/adjuntos/268/imagenes/003/982/0003982549/1200x675/smart/jimena-baron.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-jimena-baron-trasplante-rinon-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: sasint / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/p/Dha0jDvmALW/",
-    "plataforma": "Instagram",
-    "autor": "@jmena",
-    "credito": "Instagram: @jmena",
-    "nota": "Posteo original insertado en la nota de Cadena 3. Es una galería de fotos; no confirmamos que tenga video"
-   },
-   "carruselBajada": "Conocé quién fue la donante",
-   "carrusel": [
-    {
-     "etiqueta": "La donante",
-     "titular": "Mari, alguien muy cercana",
-     "texto": "Barón la presentó solo como **Mari**: “El 21 de diciembre Mari me salvó la vida”. **La Gaceta** la identifica como una **niñera de la familia**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Una pausa en las redes",
-     "texto": "Tiene **39 años**, agradeció al equipo de la **Favaloro** y avisó que se aleja de las redes para recuperarse. Su hermano Federico había dejado un reality por su internación."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-camioneta-pileta-ruta-e55",
-   "cat": "viral",
-   "volanta": "CÓRDOBA",
-   "titulo": "Chocó en la ruta y la camioneta terminó en una pileta",
-   "resumen": "Fue el viernes a la noche en la ruta E-55, a la altura de Valle del Sol. Entre los dos vehículos viajaban siete personas y solo una sufrió heridas leves.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/una-camioneta-choco-contra-un-auto-y-termino-dentro-de-la-pileta-de-un-complejo_625151",
-   "fecha": "2026-12-26T13:20:00-03:00",
-   "tanda": "2026-12-26-1417",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál fue el choque más insólito que viste?",
-    "datoLocal": "Fue en el kilómetro 9,5 de la E-55, en Córdoba. Si viajás para ese lado en las vacaciones, tené en cuenta ese tramo.",
-    "ideaNota": "Armar una placa con consejos para manejar en las sierras durante el verano"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/6fd5751f-de93-4c9d-bf44-ce9cda292c22.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Foto: Policía",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-camioneta-pileta-ruta-e55-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Aquilatin / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue la secuencia",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Un auto, un árbol y al agua",
-     "texto": "Una **Toyota Hilux** impactó contra un **Fiat Linea**, después dio contra un árbol y cayó en la pileta de un **complejo de eventos**."
-    },
-    {
-     "etiqueta": "Los ocupantes",
-     "titular": "Siete personas, dos menores",
-     "texto": "El acompañante de la camioneta tuvo **heridas leves** y lo atendieron en el lugar. El resto salió **ileso**. La Policía investiga cómo ocurrió."
     }
    ]
   },
@@ -2064,79 +2357,6 @@
    ]
   },
   {
-   "id": "2026-12-26-kreiner-llois-asalto-cientifico-conicet",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Un físico del Conicet asaltado sospecha un trasfondo político",
-   "resumen": "Andrés Kreiner y su esposa, Ana María Llois, fueron maniatados en su casa el martes 22. Contó que lo llamaron “super-kirchnerista”; el móvil no está confirmado.",
-   "fuente": "Página 12 / Cadena 3",
-   "url": "https://www.pagina12.com.ar/2026/12/26/violento-y-sospechoso-asalto-a-un-investigador-del-conicet-que-denuncia-el-cientificidio/",
-   "fecha": "2026-12-26T00:35:00-03:00",
-   "tanda": "2026-12-26-1318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué creés que tiene que investigar la Justicia en este caso?",
-    "datoLocal": "Kreiner es investigador del Conicet y de la CNEA, y Llois es vicerrectora de la Unsam. El Conicet también tiene institutos y científicos en Rosario.",
-    "ideaNota": "Consultar a investigadores del Conicet Rosario cómo recibieron la noticia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/CBMJVDH2GBEUJFRONJQJGCFDLU.jpg?smart=true&auth=65991603cbac2e4fb80923135f41883bcaba535b2172b48e503e1ee7af9a41de&width=1200&height=630",
-     "fuente": "Página 12",
-     "credito": "Página 12",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://static.eldiario.es/clip/7b8abd38-b8d6-4938-bdc1-567ad4657a0f_16-9-discover-aspect-ratio_default_0.jpg",
-     "fuente": "elDiarioAR",
-     "credito": "elDiarioAR",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/082d3eea-5f66-4d3b-bc9f-538814eeff7c.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.zonanortediario.com.ar/wp-content/uploads/2026/12/image-204.png",
-     "fuente": "Zona Norte Diario",
-     "credito": "Zona Norte Diario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-kreiner-llois-asalto-cientifico-conicet-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé el relato del científico",
-   "carrusel": [
-    {
-     "etiqueta": "El asalto",
-     "titular": "Cuatro encapuchados en el desayuno",
-     "texto": "Según su relato, entraron entre las **6.30 y las 7**, lo golpearon, exigieron plata y se quedaron **más de una hora**. Le dijeron que lo habían vigilado **un año**."
-    },
-    {
-     "etiqueta": "Las reacciones",
-     "titular": "Repudio de universidades",
-     "texto": "Kreiner había criticado el **ajuste en el área nuclear**. Universidades y la **CIC bonaerense** repudiaron el ataque. Si hubo motivación política, **está por probarse**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-taller-riobamba-7400-incendio",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -2267,63 +2487,6 @@
    ]
   },
   {
-   "id": "2026-12-26-bala-perdida-guadalupe-santa-fe",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Miraba los fuegos en la vereda y una bala perdida le dio en el brazo",
-   "resumen": "Un hombre de 54 años fue herido a los 20 minutos de Navidad en barrio Guadalupe, en la capital provincial. Lo operaron en el Cullen y ya tiene el alta; no se sabe quién disparó.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/santa-fe-salio-festejar-la-navidad-la-vereda-y-termino-herido-una-bala-perdida-barrio-guadalupe-n681413",
-   "fecha": "2026-12-26T12:03:00-03:00",
-   "tanda": "2026-12-26-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Escuchaste tiros en tu barrio durante la Nochebuena?",
-    "datoLocal": "Pasó cerca de Matheu al 400, en la ciudad de Santa Fe. La misma Navidad, otra bala perdida hirió a un chico de 14 años en Granadero Baigorria.",
-    "ideaNota": "Hablar con un médico de guardia sobre las heridas por disparos al aire en las fiestas, antes de Año Nuevo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/220beef0c9d299d06f3c224a2e2acba6/adjuntos/268/imagenes/001/576/0001576021/1200x675/smart/fuegos-artificiales-najpg.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-bala-perdida-guadalupe-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: nck_gsl / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/10/07/L2UveUWGL_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral (Hospital Cullen)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé cómo está y qué se investiga",
-   "carrusel": [
-    {
-     "etiqueta": "El momento",
-     "titular": "Un golpe en el brazo y sangre",
-     "texto": "Eran cerca de las **0.20** del viernes 25. Estaba con su familia cuando sintió el impacto en el **brazo izquierdo**. Al ver sangre, fue en su auto al **hospital Cullen**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Sin pistas sobre el tirador",
-     "texto": "Le hicieron una **microcirugía** en el antebrazo y le dieron el **alta**. Hizo la denuncia en la **Seccional 8ª**. No se determinó de dónde vino el disparo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-gordo-lauty-crimen-via-honda",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -2377,136 +2540,6 @@
      "etiqueta": "La causa",
      "titular": "Qué investiga la fiscal Vigo",
      "texto": "A Espíndola le dispararon por la espalda el **miércoles 23** a la noche y murió en el **Heca**. El detenido es sospechoso: no hay condena ni culpabilidad probada."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-clorinda-autoevacuacion-932",
-   "cat": "alerta",
-   "volanta": "INUNDACIONES",
-   "titulo": "Clorinda: el río llegó a 9,32 metros y piden irse a zonas altas",
-   "resumen": "La Municipalidad les pidió a los vecinos que se autoevacúen a casas de familiares o amigos. Ya hay 1.233 familias fuera de sus hogares y se esperan más lluvias.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/26/luego-de-que-el-rio-paraguay-registrara-una-crecida-historica-pidieron-a-las-familias-de-clorinda-que-se-autoevacuen/",
-   "fecha": "2026-12-26T03:35:00-03:00",
-   "tanda": "2026-12-26-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te sumarías a una colecta para los inundados del norte?",
-    "datoLocal": "En el mismo relevamiento, el Paraná figura en 5,03 metros en Rosario. En Santa Fe hay 335 personas alojadas en Alto Verde y Colastiné Sur.",
-    "ideaNota": "Averiguar qué organizaciones de Rosario juntan donaciones para el Litoral y qué hace falta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/5TCJITB6WZEZDFDP4BWYZDYHS4.jpeg?auth=160f2d22fa4c636ba4df021c61c81117650019de5ffbacaba806d379f94463d6&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/AAM7EY5HNJGO7GOVTVVYMMCUTM.jpg?auth=5fc3448f92a1dc899426e585e015c34f28db304c79c5af6fedc46cb823f65cab&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Facebook: Emilio Cad Roa / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/24/37944_etwyeay.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TC2W5VBXNFHUVLHP6A6UC3TXYY.jpg?auth=4340ad1ab34d89f771ea2629ba9f953e10fd85afa7bf1d13fd8cc1bf459b0a5e&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Facebook: Gladys Capriotti / Infobae (costanera de Rosario)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-clorinda-autoevacuacion-932-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: distelAPPArath / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo está el agua en el Litoral",
-   "carrusel": [
-    {
-     "etiqueta": "Clorinda",
-     "titular": "Contra el agua, bolsas y bombas",
-     "texto": "El Paraguay superó los **9,30 metros de 1983**. La ciudad resiste con más de **15.000 bolsas de arena**, terraplenes reforzados y dos bombas de gran capacidad."
-    },
-    {
-     "etiqueta": "El Litoral",
-     "titular": "También hay evacuados en otras zonas",
-     "texto": "En **Corrientes** son más de **1.000** los vecinos que dejaron su casa. En **Concordia** salieron seis familias el viernes y hay restricciones en la Costanera."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-craneo-casa-madre-barrelier",
-   "cat": "noticias",
-   "volanta": "CÓRDOBA",
-   "titulo": "Un presunto cráneo en Córdoba: qué se sabe y qué falta confirmar",
-   "resumen": "Apareció el miércoles en la casa de la madre de Claudio Barrelier, acusado del femicidio de Agostina Vega. No está confirmado que sea humano ni que tenga relación con esa causa.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/actualidad/claudio-barrelier-hallan-presunto-craneo-la-casa-su-madre-cordoba-n681295",
-   "fecha": "2026-12-26T10:00:00-03:00",
-   "tanda": "2026-12-26-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Venís siguiendo el caso de Agostina Vega? Dejanos tu mensaje",
-    "datoLocal": "El caso conmovió a todo el país: Agostina tenía 14 años y fue asesinada en mayo. La causa ya está elevada a juicio.",
-    "ideaNota": "Consultar a un antropólogo forense de Rosario cómo se determina el origen de un resto óseo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://hoydia.com.ar/wp-content/uploads/2026/12/Hallaron-restos-oseos-en-la-casa-de-la-madre-de-Barrelier-optimized.jpg",
-     "fuente": "Hoy Día Córdoba",
-     "credito": "El Doce / Mateo Lago",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/68fc7c06dfb6-policia-de-cordoba-2290104.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil (Policía de Córdoba)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-craneo-casa-madre-barrelier-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: PublicDomainPictures / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la hipótesis que se investiga",
-   "carrusel": [
-    {
-     "etiqueta": "El hallazgo",
-     "titular": "Estaba en el patio de adelante",
-     "texto": "La casa queda en **Alta Córdoba** y el aviso llegó por el **911**. Trabajaron la Policía Científica y la fiscalía, que revisan cámaras y entrevistan a vecinos."
-    },
-    {
-     "etiqueta": "La hipótesis",
-     "titular": "Los restos tendrían barniz",
-     "texto": "Eso abre la posibilidad, **sin confirmar**, de que hayan sido material de **estudio de medicina**. Las pericias deben establecer origen y antigüedad."
     }
    ]
   }
