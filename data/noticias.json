@@ -1,23 +1,153 @@
 {
- "actualizado": "2026-12-26T08:18:33-03:00",
- "tanda": "2026-12-26-0818",
+ "actualizado": "2026-12-26T09:19:26-03:00",
+ "tanda": "2026-12-26-0919",
  "items": [
   {
-   "id": "2026-12-25-perez-fuga-amoniaco-ruta-14",
-   "cat": "alerta",
-   "volanta": "PÉREZ",
-   "titulo": "Una fuga de amoníaco en Pérez obligó a cortar la ruta 14",
-   "resumen": "Los Bomberos Voluntarios trabajaron el viernes a la noche en el cruce con Roque Pérez y pidieron a los vecinos que no salieran. Hasta la última actualización que vimos, no se sabía de dónde venía el gas ni si ya estaba controlado.",
+   "id": "2026-12-26-newells-real-madrid-preventa",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Newell’s-Real Madrid de leyendas: hoy a las 13 abre la preventa",
+   "resumen": "Arrancan los socios, con populares. El martes 29 las entradas quedan disponibles para todo el público; los precios todavía no se conocen.",
    "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/cortaron-la-ruta-14-por-una-fuga-de-amoniaco-en-perez-piden-a-los-vecinos-que-permanezcan-en-sus-casas-20261225-0031.html",
-   "fecha": "2026-12-25T21:49:00-03:00",
-   "tanda": "2026-12-26-0818",
+   "url": "https://www.rosario3.com/deportes/este-sabado-comienza-la-preventa-de-entradas-para-el-partido-de-leyendas-entre-newells-y-real-madrid-20261226-0001.html",
+   "fecha": "2026-12-26T08:30:00-03:00",
+   "tanda": "2026-12-26-0919",
    "soloRedes": false,
    "primicia": false,
    "angulo": {
-    "pregunta": "¿Vivís en Pérez? Contanos si sentiste el olor y cómo está la zona ahora",
-    "datoLocal": "El corte fue total en la ruta 14 a la altura de Roque Pérez, al oeste de Rosario. Antes de publicar, confirmá con Bomberos de Pérez si la ruta ya se habilitó.",
-    "ideaNota": "Ir al cruce de la ruta 14 y Roque Pérez y hablar con los bomberos y los vecinos sobre el origen de la fuga"
+    "pregunta": "¿Pagarías una entrada para ver a las leyendas del Real Madrid en el Parque?",
+    "datoLocal": "Se compra solo por Autoentrada. Para la preventa hay que ser socio activo, tener la cuota al día y validar con número de socio y DNI.",
+    "ideaNota": "Seguir la apertura de la preventa a las 13 y mostrar precios y demoras apenas aparezcan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1790876669526/sites/rosario3/img/2024/12/06/maxi_2_jpg.jpg_1601074263.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3 (Maxi Rodríguez, archivo)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Sans-titre-2-4.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión (Maxi Rodríguez y Luis Figo)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/newells-cumple-123-anos-y-el-coloso-se-viste-de-fiesta.webp",
+     "fuente": "Rosario la Ciudad",
+     "credito": "Rosario la Ciudad (el Coloso, archivo)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "PitchdGroundhopping / CC BY-SA 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-newells-real-madrid-preventa-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué día te toca comprar",
+   "carrusel": [
+    {
+     "etiqueta": "Cuándo comprar",
+     "titular": "Tres fechas para sacar la entrada",
+     "texto": "**Sábado 26, de 13 a 24**: socios, populares. **Lunes 28**: socios, el resto de los sectores. **Martes 29, desde las 00:01**: venta general."
+    },
+    {
+     "etiqueta": "La noche",
+     "titular": "El 16 de enero, a las 19",
+     "texto": "Será en el **Coloso Marcelo Bielsa**. También habrá presentación del **plantel 2027**, un partido de hinchas, penales y un show."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-tiempo-rosario-sin-alertas",
+   "cat": "ahora",
+   "volanta": "EL TIEMPO",
+   "titulo": "Se fue la tormenta: sol en Rosario y sin lluvia hasta el 31",
+   "resumen": "El sábado llega a 29 grados y ya no hay alertas para la ciudad. El calor aprieta desde el lunes, con el martes como el día más caliente.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/navidad-con-tormentas-emiten-alerta-para-la-manana-la-tarde-y-la-noche-del-viernes-25-20261224-0069.html",
+   "fecha": "2026-12-26T08:41:00-03:00",
+   "tanda": "2026-12-26-0919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Pileta, río o parque? Contanos qué plan armás para este finde",
+    "datoLocal": "Domingo de 16 a 28 grados, ideal para la costanera. Para la noche del 31 no se esperan lluvias, con una máxima de 29 ese día.",
+    "ideaNota": "Salir a la costanera y a La Florida a mostrar cómo se vive el primer fin de semana de sol después de la tormenta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798285301343/sites/rosario3/img/2024/10/28/sol.jpg_815021170.jpg",
+     "fuente": "Rosario3",
+     "credito": "Alan Monzón / Rosario3 (archivo)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/bc1e825f4b8d0ec09408fd79c0e2e153/adjuntos/203/imagenes/102/069/0102069206/1200x675/smart/balneario-la-floridajpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital (La Florida, archivo)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-tiempo-rosario-sin-alertas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlarconAudiovisual / Pixabay (puente Rosario-Victoria)",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá el pronóstico hasta Año Nuevo",
+   "carrusel": [
+    {
+     "etiqueta": "El finde",
+     "titular": "Sol y temperaturas agradables",
+     "texto": "**Sábado**: máxima de **29 grados** y cielo despejado a la tarde. **Domingo**: entre **16 y 28**, sin chances de lluvia."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El martes, el más caluroso",
+     "texto": "Lunes: hasta **31**. Martes: **32**. Miércoles: 30. El jueves **31 de diciembre** iría de 18 a 29, sin lluvias previstas. El pronóstico puede cambiar."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-perez-fuga-amoniaco-controlada",
+   "cat": "noticias",
+   "volanta": "PÉREZ",
+   "titulo": "Pérez: controlaron la fuga de amoníaco y no hubo heridos",
+   "resumen": "Los bomberos frenaron el escape con ayuda de operadores de la planta. Ya no corren las restricciones, aunque no se informó de dónde salió el gas.",
+   "fuente": "Diario El Norte",
+   "url": "https://diarioelnorte.com.ar/alarma-por-una-fuga-de-amoniaco-en-una-localidad-santafesina-cortaron-una-ruta-y-evacuaron-preventivamente-la-zona/",
+   "fecha": "2026-12-26T08:17:00-03:00",
+   "tanda": "2026-12-26-0919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Si vivís en Pérez, ¿cómo te enteraste de la fuga y qué hiciste?",
+    "datoLocal": "Se levantaron las restricciones para circular por la zona de la ruta 14 y Roque Pérez, y los vecinos ya no tienen que quedarse encerrados.",
+    "ideaNota": "Preguntarles a los Bomberos Voluntarios y al municipio de Pérez de qué planta salió el gas y qué falló"
    },
    "media": [
     {
@@ -45,17 +175,17 @@
      "relacion": "ilustrativa"
     }
    ],
-   "carruselBajada": "Mirá qué hacer ante una fuga así",
+   "carruselBajada": "Enterate cómo terminó el operativo",
    "carrusel": [
     {
-     "etiqueta": "Si estás en casa",
-     "titular": "Cerrá todo y apagá la ventilación",
-     "texto": "**Puertas y ventanas cerradas**. Apagá ventiladores, aires y todo equipo que tome aire de afuera. **No salgas** hasta que lo indiquen las autoridades."
+     "etiqueta": "Cómo terminó",
+     "titular": "El escape quedó controlado",
+     "texto": "Trabajaron **Bomberos Voluntarios** de Pérez y personal de la planta. **No hubo heridos** y se dejaron sin efecto las recomendaciones a los vecinos."
     },
     {
-     "etiqueta": "Si estás en la calle",
-     "titular": "Alejate sin cruzar la nube",
-     "texto": "Caminá en sentido **perpendicular al viento** hasta un lugar seguro. **No te acerques** a sacar fotos ni a filmar: el amoníaco irrita y es corrosivo."
+     "etiqueta": "Lo que falta saber",
+     "titular": "El origen, sin precisiones",
+     "texto": "La ruta **14** siguió cortada unos minutos más después del control. Los reportes no detallan **dónde empezó** la fuga ni por qué."
     }
    ]
   },
@@ -1489,63 +1619,6 @@
    ]
   },
   {
-   "id": "2026-12-25-rosario-limpieza-navidad-recoleccion",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "La basura vuelve a recolectarse desde las 0 de este sábado",
-   "resumen": "El viernes no pasaron los camiones por el feriado. Mientras tanto, unos 160 trabajadores limpiaron el microcentro, los parques y las zonas turísticas.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/amplio-operativo-limpieza-toda-la-ciudad-los-festejos-navidad-n10299593.html",
-   "fecha": "2026-12-25T20:45:00-03:00",
-   "tanda": "2026-12-25-2121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo quedó tu cuadra después de Navidad?",
-    "datoLocal": "Los reclamos por higiene se hacen por WhatsApp con el MuniBot, al 341 544 0147.",
-    "ideaNota": "Acompañar a una cuadrilla en Pichincha o La Florida y contar qué encuentran después de una fiesta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f98a468d63dc81ee4ceebcb1df2cd380/adjuntos/203/imagenes/103/613/0103613972/1200x675/smart/unnamed.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/limpieza.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-rosario-limpieza-navidad-recoleccion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: alefukugava / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por dónde pasaron",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "160 personas desde temprano",
-     "texto": "Hubo barrido, vaciado de cestos y recolección en espacios públicos **hasta pasado el mediodía** del viernes. Participaron unos **160 trabajadores**."
-    },
-    {
-     "etiqueta": "Las zonas",
-     "titular": "Del microcentro a La Florida",
-     "texto": "Pasaron por **Pichincha**, la Costa Central, el **Parque de la Independencia**, el Parque Alem, Echesortu, avenidas y accesos, entre otros puntos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-federacion-150-mm-inundacion",
    "cat": "alerta",
    "volanta": "ENTRE RÍOS",
@@ -1672,79 +1745,6 @@
      "etiqueta": "En Navidad",
      "titular": "Agua en las calles, por un rato",
      "texto": "La lluvia arrancó cerca de la **medianoche** y dejó **anegamientos pasajeros** en varios sectores, menores que los de la **tormenta anterior**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-harry-potter-maradona-pelota-tango",
-   "cat": "viral",
-   "volanta": "HARRY POTTER",
-   "titulo": "Maradona se coló en la serie de Harry Potter: los guiños argentinos",
-   "resumen": "El primer capítulo muestra una figurita de Diego en el cuarto del mago y una pelota Tango como la del Mundial 78.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/zoom/los-guinos-argentinos-que-aparecieron-harry-potter-maradona-la-pelota-tango-n10299584.html",
-   "fecha": "2026-12-25T20:00:00-03:00",
-   "tanda": "2026-12-25-2121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ya la viste? ¿Encontraste otro guiño argentino?",
-    "datoLocal": "Hay un rosarino en la promoción: Lionel Messi participó de la campaña internacional de la serie.",
-    "ideaNota": "Buscar en Rosario a un coleccionista que tenga la figurita de Diego del 90 o una Tango original"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/f4a9b17a17b5f3d7a6daf2e560f03dc0/adjuntos/326/imagenes/000/418/0000418795/790x0/smart/image.png",
-     "fuente": "C5N",
-     "credito": "HBO Max / C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/5aa6d2744cd6c5378ef7adfa19019ad8/adjuntos/326/imagenes/000/418/0000418796/790x0/smart/image.png",
-     "fuente": "C5N",
-     "credito": "HBO Max / C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lmneuquen.com/p/3cdcbc503cfd78f5264a3df050fa6b44/adjuntos/195/imagenes/008/217/0008217962/770x0/smart/maradona.jpg",
-     "fuente": "LM Neuquén",
-     "credito": "LM Neuquén",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/ba9ac089d2b438bdaa2a679e743648e0/adjuntos/326/imagenes/000/416/0000416828/harry-potter.jpg",
-     "fuente": "C5N",
-     "credito": "HBO Max / C5N",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-harry-potter-maradona-pelota-tango-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Cristiandel76 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí dónde aparece cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "La figurita",
-     "titular": "Diego, debajo de la escalera",
-     "texto": "En la pieza donde duerme Harry hay una figurita de **Maradona** del álbum del **Mundial 90**. Los fans ya la habían detectado en **abril**, en imágenes del rodaje."
-    },
-    {
-     "etiqueta": "La pelota",
-     "titular": "Una Tango en manos de Voldemort",
-     "texto": "En una escena ambientada en **1981** aparece la **Adidas Tango**, el modelo que se usó en **Argentina 78**. En la historia, es el villano quien se la lleva."
     }
    ]
   },
