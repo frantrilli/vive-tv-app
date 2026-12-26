@@ -1,7 +1,519 @@
 {
- "actualizado": "2026-12-25T20:19:38-03:00",
- "tanda": "2026-12-25-2019",
+ "actualizado": "2026-12-25T21:21:09-03:00",
+ "tanda": "2026-12-25-2121",
  "items": [
+  {
+   "id": "2026-12-25-rosario-alerta-naranja-noche",
+   "cat": "alerta",
+   "volanta": "ROSARIO",
+   "titulo": "Rosario, en alerta naranja esta noche: el sábado ya mejora",
+   "resumen": "El Servicio Meteorológico renovó el aviso por tormentas para la noche del viernes. Para el sábado no hay alertas en la ciudad, aunque puede llover de madrugada.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/se-renovo-el-alerta-naranja-tormentas-rosario-cuando-mejora-el-tiempo-n10299594.html",
+   "fecha": "2026-12-25T20:50:00-03:00",
+   "tanda": "2026-12-25-2121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está el cielo en tu barrio? Mandanos tu foto",
+    "datoLocal": "El naranja también alcanza a los departamentos San Lorenzo, Constitución e Iriondo. General López y Caseros están en amarillo.",
+    "ideaNota": "Recorrer los barrios que suelen anegarse y mostrar cómo amanecen el sábado"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/63e828c0ae98f090776c7c61678e3cff/adjuntos/203/imagenes/102/233/0102233716/642x0/smart/lluvia-tormenta-alerta-amarillo.png",
+     "fuente": "La Capital",
+     "credito": "Héctor Rio / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/7a874291-02e6-4a20-a0dc-70741890d88d.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-rosario-alerta-naranja-noche-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ELG21 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo sigue el tiempo",
+   "carrusel": [
+    {
+     "etiqueta": "Qué significa",
+     "titular": "Un nivel más que el amarillo",
+     "texto": "El naranja prevé tormentas **fuertes a severas**, con granizo, ráfagas que pueden pasar los **100 km/h** y entre **70 y 180 milímetros** en las zonas alcanzadas."
+    },
+    {
+     "etiqueta": "El sábado",
+     "titular": "De la lluvia al cielo despejado",
+     "texto": "De madrugada hay entre **10 y 40%** de probabilidad de lluvia y ráfagas de hasta **59 km/h**. A la tarde se despeja, con máxima de **26 grados**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-rosario-limpieza-navidad-recoleccion",
+   "cat": "ahora",
+   "volanta": "ROSARIO",
+   "titulo": "La basura vuelve a recolectarse desde las 0 de este sábado",
+   "resumen": "El viernes no pasaron los camiones por el feriado. Mientras tanto, unos 160 trabajadores limpiaron el microcentro, los parques y las zonas turísticas.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/amplio-operativo-limpieza-toda-la-ciudad-los-festejos-navidad-n10299593.html",
+   "fecha": "2026-12-25T20:45:00-03:00",
+   "tanda": "2026-12-25-2121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo quedó tu cuadra después de Navidad?",
+    "datoLocal": "Los reclamos por higiene se hacen por WhatsApp con el MuniBot, al 341 544 0147.",
+    "ideaNota": "Acompañar a una cuadrilla en Pichincha o La Florida y contar qué encuentran después de una fiesta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f98a468d63dc81ee4ceebcb1df2cd380/adjuntos/203/imagenes/103/613/0103613972/1200x675/smart/unnamed.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/limpieza.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-rosario-limpieza-navidad-recoleccion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: alefukugava / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por dónde pasaron",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "160 personas desde temprano",
+     "texto": "Hubo barrido, vaciado de cestos y recolección en espacios públicos **hasta pasado el mediodía** del viernes. Participaron unos **160 trabajadores**."
+    },
+    {
+     "etiqueta": "Las zonas",
+     "titular": "Del microcentro a La Florida",
+     "texto": "Pasaron por **Pichincha**, la Costa Central, el **Parque de la Independencia**, el Parque Alem, Echesortu, avenidas y accesos, entre otros puntos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-federacion-150-mm-inundacion",
+   "cat": "alerta",
+   "volanta": "ENTRE RÍOS",
+   "titulo": "Cayeron 150 milímetros en Federación y el agua tapó las calles",
+   "resumen": "La ciudad entrerriana activó su comité de emergencia a las 4 de la mañana de Navidad. Tres familias fueron evacuadas y ya volvieron a sus casas.",
+   "fuente": "Federación al Día",
+   "url": "https://federacionaldia.com.ar/llovio-150-milimetros-y-todo-federacion-fue-un-mar/",
+   "fecha": "2026-12-25T19:47:00-03:00",
+   "tanda": "2026-12-25-2121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenías pensado ir a las termas este fin de semana?",
+    "datoLocal": "Si viajás para esa zona: la reserva Chaviyú está cerrada el sábado 26 y el domingo 27 por trabajos en los caminos.",
+    "ideaNota": "Llamar a complejos termales de Federación y preguntar cómo reciben a los turistas rosarinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://federacionaldia.com.ar/wp-content/uploads/2026/12/937498724_1913204520106156_442353865845587616_n-c793b895-f690-4eaa-ac6e-bb6442b06785.webp",
+     "fuente": "Federación al Día",
+     "credito": "Federación al Día",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://7paginas.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-25-210027.png",
+     "fuente": "7 Páginas",
+     "credito": "7 Páginas",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/25/e_1798205784_57646.webp",
+     "fuente": "Elonce",
+     "credito": "Radio Omega / Elonce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-federacion-150-mm-inundacion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Jan-Mallander / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó la ciudad",
+   "carrusel": [
+    {
+     "etiqueta": "La madrugada",
+     "titular": "Autos atrapados y casas con agua",
+     "texto": "Los bomberos ayudaron a **conductores que quedaron varados**. En el barrio **La Cooperativa** el agua entró en viviendas, y hubo árboles caídos y cables cortados."
+    },
+    {
+     "etiqueta": "Por qué pasó",
+     "titular": "El lago alto frenó el desagüe",
+     "texto": "En la zona conocida como **La Olla** el agua no podía salir porque el **lago Salto Grande** está más alto que lo habitual. Bajó cuando paró de llover y **sigue la alerta**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-oncativo-motociclista-autopista-634",
+   "cat": "noticias",
+   "volanta": "AUTOPISTA",
+   "titulo": "Murió un motociclista en la autopista Rosario-Córdoba",
+   "resumen": "Fue el viernes a la tarde a la altura de Oncativo, en Córdoba. Se habría despistado solo; la Policía todavía investiga qué pasó.",
+   "fuente": "ElDoce",
+   "url": "https://eldoce.tv/actualidad/2026/12/25/murio-un-motociclista-tras-despistarse-en-la-autopista-cordoba-rosario/",
+   "fecha": "2026-12-25T20:06:00-03:00",
+   "tanda": "2026-12-25-2121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué le mejorarías a la autopista a Córdoba?",
+    "datoLocal": "Es la ruta que usan muchos rosarinos para ir a las sierras en estas fechas. No se informó quién era la víctima ni de dónde venía.",
+    "ideaNota": "Consultar en Rosario qué controles y qué asistencia hay para motos en la autopista durante el recambio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/despisto-y-murio-en-la-autopista-cordoba-rosario-a-la-altura-de-oncativo-prensa-policia-2LVJP7OEZNFZLHRAXZNUQQQLSU.jpg?auth=0325f064902a2db50834ca717bc524e1a2f5f9c54eb23508e4795277d2587199&width=767",
+     "fuente": "ElDoce",
+     "credito": "Prensa Policía de Córdoba",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-oncativo-motociclista-autopista-634-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: egoexisto / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de lo que se sabe",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "En el kilómetro 634",
+     "texto": "El hombre, mayor de edad, iba en una **Yamaha FZ**. Según la primera versión, **perdió el control** y cayó sobre el asfalto en jurisdicción de **Oncativo**."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "La causa no está confirmada",
+     "texto": "Un llamado alertó a la comisaría local. Cuando llegó la ambulancia ya **había fallecido**. No se difundieron **su nombre ni su edad**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-santa-fe-277-mm-diciembre",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Santa Fe ya juntó casi el doble de lluvia que un diciembre normal",
+   "resumen": "La capital provincial suma 277 milímetros en el mes, contra un promedio de 142. Solo en la madrugada de Navidad cayeron más de 41.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/futbol-para-ciegos/santa-fe-acumula-277-milimetros-de-lluvia-en-diciembre-casi-el-doble-de-la-media_625004",
+   "fecha": "2026-12-25T17:16:00-03:00",
+   "tanda": "2026-12-25-2121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se te complicó diciembre por la lluvia?",
+    "datoLocal": "El dato es de la ciudad de Santa Fe, no de Rosario, donde el Paraná está en 5,01 metros, apenas arriba del nivel de alerta.",
+    "ideaNota": "Pedir el registro de lluvias de diciembre en Rosario y compararlo con el de otros años"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/89dff384-937a-4419-873d-a2f5ebcb8170.jpg?width=1200&height=757",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/0b200497c8d13c809bbe788de9fb7389/adjuntos/268/imagenes/003/915/0003915517/1200x675/smart/lluvias-pronostico-llueve1.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.cfin.com.ar/wp-content/uploads/2026/12/santafe-anegada.jpg",
+     "fuente": "CFIN",
+     "credito": "CFIN (tormenta del 12 de diciembre)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-santa-fe-277-mm-diciembre-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: trilemedia / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto llovió este mes",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Un 95% arriba del promedio",
+     "texto": "Van **277 milímetros** en diciembre. La media de los últimos **25 años** para todo el mes es de **142**, así que ya casi la duplicó."
+    },
+    {
+     "etiqueta": "En Navidad",
+     "titular": "Agua en las calles, por un rato",
+     "texto": "La lluvia arrancó cerca de la **medianoche** y dejó **anegamientos pasajeros** en varios sectores, menores que los de la **tormenta anterior**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-river-arambarri-osasuna-prestamo",
+   "cat": "deporte",
+   "volanta": "RIVER",
+   "titulo": "Arambarri deja River a los seis meses: acuerdo con el Osasuna",
+   "resumen": "El uruguayo se iría a préstamo hasta mitad de 2027. Queda por definir una sola cláusula y no hay anuncio oficial de los clubes.",
+   "fuente": "Bolavip",
+   "url": "https://bolavip.com/ar/river/river-acordo-la-salida-de-mauro-arambarri-a-osasuna-por-seis-meses-las-condiciones-del-prestamo",
+   "fecha": "2026-12-25T18:02:00-03:00",
+   "tanda": "2026-12-25-2121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál fue el refuerzo más flojo del fútbol argentino en 2026?",
+    "datoLocal": "Es otro de los pases que mueven el mercado mientras Newell’s arranca la pretemporada este sábado en Bella Vista.",
+    "ideaNota": "Preguntar en la peatonal qué refuerzo de 2026 decepcionó más a hinchas de Central y de Newell’s"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/25174230/arambarri-1-1-1200x740.webp",
+     "fuente": "Bolavip",
+     "credito": "Getty / Bolavip",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/09/13143625/Arambarri-River-1-1-e1790780920486-1200x740.webp",
+     "fuente": "La Página Millonaria",
+     "credito": "La Página Millonaria",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/09/14155702/arambarri-3-1920x1080.webp",
+     "fuente": "La Página Millonaria",
+     "credito": "La Página Millonaria",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.urgente24.com/p/9e5c4cad73d39cfc36024a73ff5fc955/adjuntos/319/imagenes/003/526/0003526511/1200x0/smart/diseno-titulo-3.png",
+     "fuente": "Urgente24",
+     "credito": "X @RiverPlate",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-river-arambarri-osasuna-prestamo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los números del pase",
+   "carrusel": [
+    {
+     "etiqueta": "El acuerdo",
+     "titular": "Sin cargo y con opción de compra",
+     "texto": "El préstamo es por **seis meses**. El club español podría comprar la mitad del pase en **2,5 millones de euros**; River había pagado cerca de **6 millones** por la ficha entera."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Discuten cuándo es obligatorio",
+     "texto": "River pide que la compra sea forzosa si Osasuna queda **entre los 15 primeros** de LaLiga. Los españoles quieren que sea **entre los 10**. Jugó apenas **ocho partidos** en Núñez."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-harry-potter-maradona-pelota-tango",
+   "cat": "viral",
+   "volanta": "HARRY POTTER",
+   "titulo": "Maradona se coló en la serie de Harry Potter: los guiños argentinos",
+   "resumen": "El primer capítulo muestra una figurita de Diego en el cuarto del mago y una pelota Tango como la del Mundial 78.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/zoom/los-guinos-argentinos-que-aparecieron-harry-potter-maradona-la-pelota-tango-n10299584.html",
+   "fecha": "2026-12-25T20:00:00-03:00",
+   "tanda": "2026-12-25-2121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ya la viste? ¿Encontraste otro guiño argentino?",
+    "datoLocal": "Hay un rosarino en la promoción: Lionel Messi participó de la campaña internacional de la serie.",
+    "ideaNota": "Buscar en Rosario a un coleccionista que tenga la figurita de Diego del 90 o una Tango original"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/f4a9b17a17b5f3d7a6daf2e560f03dc0/adjuntos/326/imagenes/000/418/0000418795/790x0/smart/image.png",
+     "fuente": "C5N",
+     "credito": "HBO Max / C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/5aa6d2744cd6c5378ef7adfa19019ad8/adjuntos/326/imagenes/000/418/0000418796/790x0/smart/image.png",
+     "fuente": "C5N",
+     "credito": "HBO Max / C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lmneuquen.com/p/3cdcbc503cfd78f5264a3df050fa6b44/adjuntos/195/imagenes/008/217/0008217962/770x0/smart/maradona.jpg",
+     "fuente": "LM Neuquén",
+     "credito": "LM Neuquén",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/ba9ac089d2b438bdaa2a679e743648e0/adjuntos/326/imagenes/000/416/0000416828/harry-potter.jpg",
+     "fuente": "C5N",
+     "credito": "HBO Max / C5N",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-harry-potter-maradona-pelota-tango-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Cristiandel76 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí dónde aparece cada uno",
+   "carrusel": [
+    {
+     "etiqueta": "La figurita",
+     "titular": "Diego, debajo de la escalera",
+     "texto": "En la pieza donde duerme Harry hay una figurita de **Maradona** del álbum del **Mundial 90**. Los fans ya la habían detectado en **abril**, en imágenes del rodaje."
+    },
+    {
+     "etiqueta": "La pelota",
+     "titular": "Una Tango en manos de Voldemort",
+     "texto": "En una escena ambientada en **1981** aparece la **Adidas Tango**, el modelo que se usó en **Argentina 78**. En la historia, es el villano quien se la lleva."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-tini-de-paul-primera-navidad-casados",
+   "cat": "noticias-am",
+   "volanta": "TINI Y DE PAUL",
+   "titulo": "Tini y De Paul, con gorro de Papá Noel en su primera Navidad casados",
+   "resumen": "A días de la boda, se quedaron en Buenos Aires y festejaron en la casa de ella, junto a los hijos del futbolista.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/ratingcero/tini-stoessel-y-rodrigo-paul-publicaron-fotos-ineditas-su-primera-navidad-casados-n258091",
+   "fecha": "2026-12-25T20:17:00-03:00",
+   "tanda": "2026-12-25-2121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Luna de miel enseguida o primero las fiestas en familia?",
+    "datoLocal": "Messi, compañero de De Paul en el Inter Miami, bailó en el casamiento y pasó la Navidad en Rosario.",
+    "ideaNota": "Preguntarles a recién casados de Rosario cómo se repartieron la primera Navidad entre las dos familias"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/5189a585a7a69704203a7e6b88436513/adjuntos/150/imagenes/043/856/0043856420/de-paul-tini-stoessel.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Instagram @tinistoessel",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/106eb5ee21a93d525236854d768e103a/adjuntos/326/imagenes/000/418/0000418793/790x0/smart/rodrigo-paul-tini-stoessel.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/J3M5MG2WT5C7BA5AGCLTKUY46Q.png?auth=9cffea6ee3aa0c11d01be0c8083cd83eb3423c69f0782c550d3d44b364e591eb&smart=true&width=350&height=467&quality=85",
+     "fuente": "Infobae",
+     "credito": "Instagram / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TW3MXDJ5HJFYLG2F3D4RBYIPW4.png?auth=a82041b24677c382ebc9ae6672cede35916dc5fe2c80b63c533b54e3a0eb1496&smart=true&width=350&height=467&quality=85",
+     "fuente": "Infobae",
+     "credito": "Instagram / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-tini-de-paul-primera-navidad-casados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: OleksandrPidvalnyi / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo la pasaron",
+   "carrusel": [
+    {
+     "etiqueta": "La noche",
+     "titular": "Selfies y un amigo con peluca",
+     "texto": "Subieron a **Instagram** una selfie con gorros navideños. En otra imagen, De Paul posa con un amigo de **peluca y anteojos de sol**. Estuvieron **Francesca y Bautista**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "La luna de miel tendrá que esperar",
+     "texto": "El viaje quedó **postergado** por los compromisos del mediocampista con el **Inter Miami**. Eligieron pasar **Nochebuena y Navidad** en la Argentina."
+    }
+   ]
+  },
   {
    "id": "2026-12-25-newells-gonzalo-rios-refuerzo",
    "cat": "deporte",
@@ -781,79 +1293,6 @@
    ]
   },
   {
-   "id": "2026-12-25-trece-clubes-cambio-dt-2027",
-   "cat": "deporte",
-   "volanta": "PRIMERA",
-   "titulo": "Trece de 30: los clubes de Primera que arrancan 2027 con otro DT",
-   "resumen": "Casi la mitad de la Liga Profesional cambió de entrenador. Kudelka dejó Newell’s y fue a Talleres; su lugar lo tomó Berizzo.",
-   "fuente": "A24",
-   "url": "https://www.a24.com/deportes/movimientos-el-futbol-argentino-13-clubes-la-liga-profesional-cambiaron-tecnico-n1629432",
-   "fecha": "2026-12-25T07:49:00-03:00",
-   "tanda": "2026-12-25-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál de los nuevos técnicos te ilusiona más?",
-    "datoLocal": "Newell’s cambió a Kudelka por Berizzo. Central, en cambio, sigue con Jorge Almirón.",
-    "ideaNota": "Preguntar en la peatonal a hinchas de los dos clubes si confían en su técnico"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/19/59/1959c6fa3de75d8ec9e888af4f7b0fdc2c888e69.jpeg",
-     "fuente": "El Gráfico",
-     "credito": "@RacingClub",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/frank-kudelka-vuelve-a-talleres-tras-su-salida-de-7WPWPNJHTVAQHDYOATGVGRX2ZQ.jpg?auth=28562df406bb77c42bfe4e76a150a25ef18edeeaed61761046ed455e7fe82113&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Talleres",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/c153f8387aebf507e243cad40eb07d10/adjuntos/150/imagenes/042/444/0042444701/610x0/smart/gustavo-quinterosjpg.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/fcaba716127010b6ca76221e868d1211/adjuntos/268/imagenes/003/981/0003981865/1200x675/smart/dabove-dt.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-trece-clubes-cambio-dt-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tomas_workman0 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quién agarró cada equipo",
-   "carrusel": [
-    {
-     "etiqueta": "Los grandes",
-     "titular": "Guillermo a Racing, Álvarez al Rojo",
-     "texto": "**Barros Schelotto** va a Racing, **Gustavo Álvarez** a Independiente y Quinteros a Vélez. Vivas dirige Tigre, Biscay Huracán y Orsi-Gómez, Platense."
-    },
-    {
-     "etiqueta": "El resto",
-     "titular": "Troglio, Kudelka y un caso abierto",
-     "texto": "**Troglio** va a Atlético Tucumán, Matheu a Banfield y **Kudelka** a Talleres. En Unión, Aire de Santa Fe da por hecho a **Dabove**; faltaba el anuncio oficial."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-vojvoda-renovo-fortaleza-2027",
    "cat": "deporte",
    "volanta": "EX NEWELL’S",
@@ -1366,71 +1805,6 @@
    ]
   },
   {
-   "id": "2026-12-25-seleccion-navidad-mac-allister-cumple",
-   "cat": "deporte",
-   "volanta": "SELECCIÓN",
-   "titulo": "Mac Allister sopló 28 velitas y la Selección mostró su Navidad",
-   "resumen": "El mediocampista cumple años el 24 y tuvo festejo doble. Paredes, Cuti Romero, Lautaro y Enzo Fernández también compartieron fotos en familia.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/25/los-jugadores-de-la-seleccion-argentina-recibieron-la-navidad-en-familia-las-fotos-y-el-festejo-de-alexis-mac-allister-por-su-cumpleanos/",
-   "fecha": "2026-12-25T10:22:00-03:00",
-   "tanda": "2026-12-25-1718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Con qué jugador de la Selección compartirías la mesa navideña?",
-    "datoLocal": "Mac Allister y Enzo Fernández tienen partido este sábado 26 por la Premier League.",
-    "ideaNota": "Buscar rosarinos que cumplen años el 24 o el 25 y contar cómo festejan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/a2e8ed621a1be61a32cee4981f9eebee/adjuntos/150/imagenes/043/855/0043855799/navidad-jugadores-seleccion.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Instagram de los jugadores / Minuto Uno",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ELIPV76GIFCQPIEBHCQ4LOIK2E.jpg?auth=90cf587fcb79f8c31177a336b5445ef536562dfc552779d012774deaf7a0d57e&smart=true&width=350&height=466&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/WDMNTQQ72BCRVLAOFKIPIDUG4U.jpg?auth=ea4481241725a1f212c9022deb05a4bdf6718148d1c90db8f107bd1e65d4e10b&smart=true&width=350&height=447&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-seleccion-navidad-mac-allister-cumple-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo festejó cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "Doble festejo",
-     "titular": "Torta y brindis en la misma noche",
-     "texto": "**Alexis Mac Allister** cumplió **28 años** en Nochebuena y lo celebró con su pareja, **Ailén Cova**. Este sábado juega con Liverpool ante Hull City."
-    },
-    {
-     "etiqueta": "Los demás",
-     "titular": "Gorros, hijos y mesa familiar",
-     "texto": "**Paredes** posó con Camila Galante y sus tres hijos. **Cuti Romero** apareció con gorro navideño y **Lautaro Martínez** festejó en Italia con su familia."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-libra-milei-pedido-investigacion",
    "cat": "noticias",
    "volanta": "PAÍS",
@@ -1683,128 +2057,6 @@
    ]
   },
   {
-   "id": "2026-12-25-ventas-navidad-came",
-   "cat": "noticias",
-   "volanta": "CONSUMO",
-   "titulo": "Navidad con promos y cuotas, pero las ventas quedaron casi iguales",
-   "resumen": "Los comercios pyme vendieron apenas 0,1% más que en 2025, según CAME. El gasto promedio por compra fue de $65.173.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/25/con-consumidores-cautelosos-que-usaron-mucho-la-tarjeta-las-ventas-de-navidad-subieron-solo-01-cual-fue-el-ticket-promedio/",
-   "fecha": "2026-12-25T13:23:00-03:00",
-   "tanda": "2026-12-25-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto gastaste en regalos esta Navidad?",
-    "datoLocal": "El dato es nacional. En Rosario, las jugueterías habían hablado de un leve repunte.",
-    "ideaNota": "Recorrer la peatonal Córdoba y preguntarles a los comerciantes cómo cerraron la Navidad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/4dba7a284fa6-images-6.jpg",
-     "fuente": "Perfil",
-     "credito": "Cedoc / Perfil",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/XNCCJYH3NNEJHMCSGJRHPL6JLA.jpeg?auth=6bccf001fb05c9e5542fca65995e9d0bdc8b7c21e3561ebaff575c6d76954cdb&smart=true&width=1000&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ITGLNHAL6NCLZO4BWW243T2S5Y.png?auth=454dd7fc3985948d086e2cf963742852ea2d59b1ee38b97607d0300147020a5a&smart=true&width=1000&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-ventas-navidad-came-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: matthiasboeckel / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué se vendió más y qué menos",
-   "carrusel": [
-    {
-     "etiqueta": "Por rubro",
-     "titular": "Más perfumes, menos tecnología",
-     "texto": "Perfumería creció **8,6%** y calzado, **4%**. Audio, video y celulares cayeron **6,1%**; librerías, **4,9%**, y jugueterías, **1,2%**."
-    },
-    {
-     "etiqueta": "El balance",
-     "titular": "La mitad vendió lo que esperaba",
-     "texto": "El **87%** de los locales salió con promociones o cuotas. Al **28,8%** le fue mejor de lo previsto y el **21,5%** quedó por debajo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-encuesta-san-andres-rumbo-pais",
-   "cat": "noticias",
-   "volanta": "ENCUESTA",
-   "titulo": "Dos de cada tres argentinos no están conformes con el rumbo del país",
-   "resumen": "Lo midió la Universidad de San Andrés: 66% de insatisfechos contra 31% de satisfechos. Al 74% la plata le alcanza justo o no le alcanza.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/politica/insatisfaccion-record-66-los-argentinos-ve-un-rumbo-negativo-el-pais-n681351",
-   "fecha": "2026-12-25T15:54:00-03:00",
-   "tanda": "2026-12-25-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Llegás a fin de mes? Contanos cómo cerrás el año",
-    "datoLocal": "Es un sondeo nacional, sin datos propios de Rosario. La falta de trabajo es la mayor preocupación, con 39%.",
-    "ideaNota": "Repetir en la peatonal tres preguntas de la encuesta y comparar las respuestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/450828a20df5859370b4efa85976e041/adjuntos/268/imagenes/003/958/0003958034/1200x675/smart/milei-la-bolsa-comercio-buenos-aires.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/05ce58508ee9-0.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-encuesta-san-andres-rumbo-pais-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Chronomarchie / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la encuesta",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Milei: 35% aprueba, 61% desaprueba",
-     "texto": "El **60%** cree que el país empeoró en un año y el **18%**, que mejoró. Preocupan la falta de trabajo (**39%**) y los bajos salarios (38%)."
-    },
-    {
-     "etiqueta": "Cómo se hizo",
-     "titular": "1.010 casos, por internet",
-     "texto": "Las respuestas se tomaron del **3 al 10 de diciembre** a mayores de 18 años. El margen es de unos **3,15 puntos** hacia arriba o hacia abajo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-navidad-licha-enzo-macallister-rulli",
    "cat": "deporte",
    "volanta": "SELECCIÓN",
@@ -1877,71 +2129,6 @@
    ]
   },
   {
-   "id": "2026-12-25-wanda-nara-anillo-migueles",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Wanda mostró un anillo y un “Sí”: ¿se casa con Migueles?",
-   "resumen": "Las fotos de Navidad que subió a Instagram dispararon las versiones de boda. Por ahora no hay confirmación expresa ni fecha.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/ratingcero/wanda-nara-anuncio-que-se-casa-martin-migueles-el-impresionante-anillo-que-mostro-n258067",
-   "fecha": "2026-12-25T14:52:00-03:00",
-   "tanda": "2026-12-25-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Para vos hay casamiento o es solo un regalo?",
-    "datoLocal": "El posteo es del 25 y ya está entre lo más buscado en Google en Argentina.",
-    "ideaNota": "Preguntar en la peatonal quién se casaría de nuevo y por qué"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/8f18ffa7249ea996eae8adfa083a75c3/adjuntos/268/imagenes/003/982/0003982479/1200x675/smart/wanda-nara-14.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Instagram @wanda_nara",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/6689717ffc05a36f8320a41c1a6ab788/adjuntos/296/imagenes/009/868/0009868722/1200x675/smart/image.png",
-     "fuente": "A24",
-     "credito": "Instagram @wanda_nara",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/065bed763f9459e3a87d30765ee3df90/adjuntos/326/imagenes/000/418/0000418741/790x0/smart/wanda-anillo-2.jpg",
-     "fuente": "C5N",
-     "credito": "Instagram @wanda_nara",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-wanda-nara-anillo-migueles-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá la pista que dejó en las fotos",
-   "carrusel": [
-    {
-     "etiqueta": "La pista",
-     "titular": "Un “Sí” con un corazón rojo",
-     "texto": "Wanda posó con la mano sobre la cara de Migueles y el **anillo** en primer plano. Sumó un **“Sí”** y habló del **mejor regalo** de la Navidad."
-    },
-    {
-     "etiqueta": "Qué se sabe",
-     "titular": "La boda no está confirmada",
-     "texto": "Algunos medios ya hablan de compromiso, pero **ella no lo dijo de forma expresa**. En **marzo**, Migueles le había propuesto casamiento en redes."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-santo-tome-intento-femicidio-quemaduras",
    "cat": "noticias",
    "volanta": "SANTO TOMÉ",
@@ -2003,144 +2190,6 @@
      "etiqueta": "La causa",
      "titular": "Falta saber cómo empezó el fuego",
      "texto": "El fiscal **Andrés Marchi** ordenó la aprehensión y peritajes en el lugar. La madre de la mujer volverá a declarar. Línea **144**, gratis."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-tigre-mercedes-alcoholemia-atrincherado",
-   "cat": "viral",
-   "volanta": "CONTROLES",
-   "titulo": "Dio más de 3 de alcohol y se encerró media hora en su Mercedes",
-   "resumen": "Lo frenaron en la Panamericana, ramal Tigre, en un control de Navidad. El resultado pasó el máximo que puede medir el aparato.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/alcoholemia-positiva-tigre-supero-el-tope-del-aparato-y-se-atrinchero-media-hora-su-mercedes-benz-n258065",
-   "fecha": "2026-12-25T14:39:00-03:00",
-   "tanda": "2026-12-25-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué sanción le pondrías a alguien que maneja así?",
-    "datoLocal": "En Rosario, la medición más alta de esta Navidad fue de 2,39, en Pellegrini y Entre Ríos.",
-    "ideaNota": "Acompañar un control de alcoholemia en Rosario en la noche de Año Nuevo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/741e2dd72f206e8979127d9ce85be185/adjuntos/326/imagenes/000/418/0000418700/alcoholemia-tigre.jpg",
-     "fuente": "C5N",
-     "credito": "ANSV / C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.dib.com.ar/p/a89dce71cef1c24df48a85370b6d8eec/adjuntos/377/imagenes/100/062/0100062705/1000x0/smart/control.jpg",
-     "fuente": "DIB",
-     "credito": "DIB",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn1.eldia.com/122026/1798224785933.jpeg",
-     "fuente": "El Día",
-     "credito": "El Día",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-tigre-mercedes-alcoholemia-atrincherado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: piotrpiotrwojcicki / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo terminó la escena",
-   "carrusel": [
-    {
-     "etiqueta": "El control",
-     "titular": "No quería bajar del auto",
-     "texto": "El conductor pasó los **3 gramos por litro** y se quedó encerrado **más de media hora**. Al final los agentes lo sacaron y **retuvieron el auto**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El caso ya está en la Justicia",
-     "texto": "La provincia de Buenos Aires tiene **Alcohol Cero**, con hasta **18 meses** de suspensión. Los controles de verano arrancan el **1° de enero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-recoleta-kangoo-plaza-juegos",
-   "cat": "noticias",
-   "volanta": "NAVIDAD",
-   "titulo": "Chocó con 2 gramos de alcohol y metió la Kangoo en una plaza",
-   "resumen": "Pasó a las 10.30 en Recoleta. La camioneta quedó contra la reja de los juegos infantiles y el conductor terminó detenido.",
-   "fuente": "Canal 26",
-   "url": "https://www.canal26.com/policiales/2026/12/25/recoleta-manejaba-borracho-choco-contra-una-camioneta-que-se-incrusto-en-una-plaza-con-ninos-y-termino-detenido/",
-   "fecha": "2026-12-25T15:35:00-03:00",
-   "tanda": "2026-12-25-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Harían falta más controles a la mañana, después de las fiestas?",
-    "datoLocal": "El límite porteño es de 0,5 gramos por litro: el conductor lo cuadruplicó.",
-    "ideaNota": "Mostrar qué plazas de Rosario tienen los juegos pegados a la calle y sin protección"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://assets.mdzol.com/social/2004660-9753ee2753.jpg",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/b451433fe3d68fefa3f2890baec8ea18/adjuntos/150/imagenes/043/855/0043855843/610x0/1271x688:1291x708/choque-plaza-recoleta.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/WVTJNUUU3BEVNNOBGTVPP6NE6I.jpg?auth=d22ede325f4586da1dd308e6c0ecd6e2461c4527c7c955e2f38b0e9e5509a8a7&smart=true&width=1200&height=675&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Captura / Canal 26",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/2SNFOQQ6DRCLXDKZCSNTW2QK54.jpg?auth=31069f79d8f1166c43e0a0ddce5536cbb6b3e46e016c4511769879abc664e748&smart=true&width=1200&height=675&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Google Maps / Canal 26",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-recoleta-kangoo-plaza-juegos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá dónde frenó la camioneta",
-   "carrusel": [
-    {
-     "etiqueta": "El choque",
-     "titular": "La reja frenó a la Kangoo",
-     "texto": "Chocó con un Jeep en **Larrea y Peña**, subió a la vereda y entró a la plaza **República del Paraguay**. Quedó contra la **reja de los juegos**."
-    },
-    {
-     "etiqueta": "El resultado",
-     "titular": "Golpes leves y un detenido",
-     "texto": "No hizo falta llevar a nadie al hospital. El test dio **2 gramos por litro** y el conductor dijo que **le fallaron los frenos**, según TN."
     }
    ]
   },
@@ -2279,71 +2328,6 @@
      "etiqueta": "La misma noche",
      "titular": "Otro baleado, en zona oeste",
      "texto": "A las **5**, un hombre de **28 años** llegó al Heca con un tiro en la **pierna izquierda**. Contó que discutió con varios hombres en Matienzo y pasaje 1821."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-funes-mori-baile-bts-navidad",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Funes Mori bailó BTS en Navidad y el video explotó en redes",
-   "resumen": "El defensor, que está por dejar Estudiantes, hizo la coreografía de “Swim” y cerró con un grito para la banda surcoreana.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/25/la-particular-coreografia-del-ex-river-ramiro-funes-mori-al-ritmo-de-bts-el-video-que-es-furor-en-redes-sociales/",
-   "fecha": "2026-12-25T14:20:00-03:00",
-   "tanda": "2026-12-25-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién fue el bailarín de tu Navidad? Etiquetalo",
-    "datoLocal": "No tiene un dato rosarino: es el ex River que queda libre el 31 de diciembre.",
-    "ideaNota": "Juntar a fans rosarinas de BTS para que le pongan puntaje al baile"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/ed5b1ed2-ca24-4cf8-bbff-1097672d95e7.jpg?width=1200&height=841",
-     "fuente": "Cadena 3",
-     "credito": "Instagram / Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/QY4OGRR4YZDC7DGAHKS5HLFX6Y.jpg?auth=7745685adda3fb293ff4d8d047410560d525449b2d8d7faaa8fdf1fc2d58c85e&smart=true&width=1200&quality=85&height=630",
-     "fuente": "Infobae",
-     "credito": "Instagram / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/f165627480ae4d2013432dd83a98b2b4/adjuntos/150/imagenes/043/855/0043855659/funes-mori-bts.jpg",
-     "fuente": "Minutouno",
-     "credito": "Instagram / Minutouno",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-funes-mori-baile-bts-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Ostrovsky / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué pasa con su futuro",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Coreografía completa y un grito final",
-     "texto": "Funes Mori, de **35 años**, siguió los pasos de **“Swim”** y remató con un “Aguante BTS”. El clip se hizo **viral** este viernes."
-    },
-    {
-     "etiqueta": "Su futuro",
-     "titular": "Queda libre el 31 de diciembre",
-     "texto": "**Estudiantes** no le renueva el contrato, que vence el **31**. El defensor, con pasado en **River**, puede elegir club como jugador libre."
     }
    ]
   },
