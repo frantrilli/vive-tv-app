@@ -1,7 +1,575 @@
 {
- "actualizado": "2026-12-26T09:19:26-03:00",
- "tanda": "2026-12-26-0919",
+ "actualizado": "2026-12-26T10:20:03-03:00",
+ "tanda": "2026-12-26-1020",
  "items": [
+  {
+   "id": "2026-12-26-auto-barrera-ferroviaria-avellaneda",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Un auto se llevó puesta la barrera del tren en bulevar Avellaneda",
+   "resumen": "Fue el viernes a la noche, a la altura de Cagancha. El conductor, de 32 años, salió sin heridas y todavía se investiga por qué chocó.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/un-auto-choco-contra-una-barrera-ferroviaria-en-bulevar-avellaneda-y-cagancha_625097",
+   "fecha": "2026-12-26T09:43:00-03:00",
+   "tanda": "2026-12-26-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo ves la seguridad en los pasos a nivel de Rosario? Contanos cuál te preocupa",
+    "datoLocal": "El choque fue en bulevar Avellaneda y Cagancha, zona sudoeste, contra una barrera de Nuevo Central Argentino.",
+    "ideaNota": "Ir al cruce, mostrar cómo quedó la barrera y preguntarles a los vecinos si los choques ahí son frecuentes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/891b11a7-c257-4f49-95a3-e7479f0aa091.jpg?width=1200&height=900",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/da6877db-edd4-4491-a2c2-49ff15694b97.jpg?width=1200&height=671",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario (Avellaneda y las vías, diciembre de 2025)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-auto-barrera-ferroviaria-avellaneda-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pvdv63 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó el auto",
+   "carrusel": [
+    {
+     "etiqueta": "El choque",
+     "titular": "Pasadas las 21 del viernes 25",
+     "texto": "Un **Chevrolet Corsa Classic** negro golpeó la barrera de Nuevo Central Argentino, cerca de las **21:20**. No participó ningún otro vehículo."
+    },
+    {
+     "etiqueta": "Qué se sabe",
+     "titular": "Ileso y sin causa confirmada",
+     "texto": "El conductor, de **32 años**, no necesitó atención médica. Policías que pasaban por la zona encontraron el auto; interviene la **comisaría 21ª**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-parana-santa-fe-5-64-evacuacion",
+   "cat": "alerta",
+   "volanta": "LA CRECIDA",
+   "titulo": "El Paraná marca 5,64 en Santa Fe: a 6 cm del nivel de evacuación",
+   "resumen": "El río sigue en suba en el puerto de la capital provincial, donde ya hay 329 personas en centros municipales. En Rosario también supera los 5 metros.",
+   "fuente": "UNO Santa Fe",
+   "url": "https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-santa-fe-el-rio-esta-seis-centimetros-del-nivel-evacuacion-n10299607.html",
+   "fecha": "2026-12-26T09:21:00-03:00",
+   "tanda": "2026-12-26-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís cerca del río? Mandanos una foto de cómo está hoy el Paraná",
+    "datoLocal": "En Rosario el Paraná también está arriba de los 5 metros. El Instituto Nacional del Agua espera niveles altos hasta los últimos días del año.",
+    "ideaNota": "Recorrer la costa central y el Remanso Valerio para mostrar hasta dónde llegó el agua"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ac3bac489ac491323ad29f7e2fabbb50/adjuntos/204/imagenes/103/607/0103607231/rio-parana-karina-moya-santa-fe-fotografas.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/9765f3a4ff11351c5d210b08fb224733/adjuntos/268/imagenes/003/977/0003977622/1200x0/smart/kayak-laguna-setubal-santa-fe.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe (laguna Setúbal)",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/819c767f-b061-41fc-8049-548325582fed.webp",
+     "fuente": "El Ciudadano",
+     "credito": "Juan José García / El Ciudadano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-parana-santa-fe-5-64-evacuacion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Peggychoucair / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la crecida",
+   "carrusel": [
+    {
+     "etiqueta": "El río hoy",
+     "titular": "Subió 40 cm en los últimos días",
+     "texto": "El puerto de Santa Fe midió **5,64 metros**. La alerta corre desde 5,30 y la evacuación, desde **5,70**. El Salado también crece: está en 4,01 en Recreo."
+    },
+    {
+     "etiqueta": "La ciudad",
+     "titular": "329 personas fuera de sus casas",
+     "texto": "Hay **284** en Alto Verde y **45** en Colastiné Sur; 132 son menores. El municipio tiene **80 bombas** instaladas y atiende consultas en el 0800 777 5000."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-papa-noel-paramotor-el-trebol",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Papá Noel llegó volando a El Trébol, con reno luminoso y todo",
+   "resumen": "Juan Viganoni, un entrerriano que vive en Landeta, se disfrazó y salió en paramotor. Desde el aire tiró remeras y un amigo lo filmó con un dron.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/despego-luces-y-un-reno-alambre-asi-fue-el-vuelo-papa-noel-el-trebol-n681356",
+   "fecha": "2026-12-25T17:22:00-03:00",
+   "tanda": "2026-12-26-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué harías si ves pasar a Papá Noel volando arriba de tu casa?",
+    "datoLocal": "Pasó acá cerca: Landeta y El Trébol, en el centro-oeste santafesino. El año que viene quiere sumar más pueblos.",
+    "ideaNota": "Entrevistar a Viganoni y pedirle las imágenes del vuelo desde adentro del trineo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/84b862a94e30005cef13acd7400c962c/adjuntos/268/imagenes/003/982/0003982484/1200x675/smart/parapente-el-trebol.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.elentrerios.com/galeria/fotos/2026/12/23/l_1798013870_378957.webp",
+     "fuente": "El Entre Ríos",
+     "credito": "El Entre Ríos",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.elentrerios.com/galeria/fotos-emb/2026/12/23/e_1798013845_948427.jpg",
+     "fuente": "El Entre Ríos",
+     "credito": "El Entre Ríos",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-papa-noel-paramotor-el-trebol-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: hannesjordaan1 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/p/DhJ0rYklq7s/",
+    "plataforma": "Instagram",
+    "autor": "@juan_viganoni",
+    "credito": "Video: @juan_viganoni en Instagram",
+    "nota": "Publicación del propio protagonista, insertada en la nota de FM Laser Catriel"
+   },
+   "carruselBajada": "Descubrí cómo armó el trineo volador",
+   "carrusel": [
+    {
+     "etiqueta": "El trineo",
+     "titular": "Lo armó con su papá y un amigo",
+     "texto": "Le sumó luces y un **reno de alambre** a su paramotor. Practica desde hace poco **más de dos meses** y antes del debut hizo una prueba en San Justo, Entre Ríos."
+    },
+    {
+     "etiqueta": "El vuelo",
+     "titular": "Remeras que caían del cielo",
+     "texto": "Pasó por **Landeta** y **El Trébol**, y soltó remeras con pequeños paracaídas. En 2027 piensa ampliar el recorrido a **otros pueblos**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-propuesta-casamiento-lluvia-santa-fe",
+   "cat": "viral",
+   "volanta": "SANTA FE",
+   "titulo": "Se arrodilló bajo el diluvio y le pidió casamiento en Navidad",
+   "resumen": "Leo sorprendió a Selena en la vereda, el mismo día en que ella cumplía años. Están juntos hace unos diez años y ya piensan en la fecha.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/propuesta-navidad-un-santafesino-le-propuso-matrimonio-su-novia-la-lluvia-n681360",
+   "fecha": "2026-12-25T18:45:00-03:00",
+   "tanda": "2026-12-26-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál fue la propuesta más loca que te hicieron o que viste?",
+    "datoLocal": "Son de la ciudad de Santa Fe: él es mecánico y ella, profesora de folclore. Se casarían en octubre o noviembre de 2027.",
+    "ideaNota": "Salir a la peatonal a juntar historias de pedidos de casamiento de parejas rosarinas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/4d07d906ee05dee1abc787f53dde8ba1/adjuntos/268/imagenes/003/982/0003982488/1200x0/smart/navidad-propuesta-la-lluvia.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/22/ze2R7JZJX_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Flavio Raina / El Litoral (temporal en Santa Fe, 22 de diciembre)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-propuesta-casamiento-lluvia-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Horacio30 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé la historia de Leo y Selena",
+   "carrusel": [
+    {
+     "etiqueta": "El momento",
+     "titular": "Empapados y a puro llanto",
+     "texto": "Esperaban a los padres de él en la casa de la **suegra** cuando Leo se arrodilló. Selena sospechaba algo, pero no así. Dijo que **sí**, entre lágrimas."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Boda, casa y motorhome",
+     "texto": "Quieren casarse en **octubre o noviembre**, construir su casa y recorrer el país en un **colectivo** hecho motorhome. En la familia ya hay **cinco gatos**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-mellizos-lanus-robo-camioneta-abuela",
+   "cat": "noticias",
+   "volanta": "LANÚS",
+   "titulo": "Tienen 9 años y su abuela los llevó a la comisaría por un robo",
+   "resumen": "Son dos mellizos señalados por el asalto en banda a una mujer a la que le sacaron la camioneta. Ya están con sus padres; buscan a otros tres chicos.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/sucesos/lanus-mellizos-asalto-robo-menores-camioneta-abuela-comisaria-video-nietos_0_aGxFvnMApg.html",
+   "fecha": "2026-12-26T08:24:00-03:00",
+   "tanda": "2026-12-26-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué harías en el lugar de la abuela?",
+    "datoLocal": "No hay vínculo con Rosario en la nota. El caso lo sigue una fiscalía de Responsabilidad Penal Juvenil de Avellaneda-Lanús.",
+    "ideaNota": "Consultar a especialistas en niñez de Rosario cómo se interviene cuando los acusados tienen menos de 10 años"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/24/g0KOL4Xb3_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Cámara de seguridad / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elconurbano.com.ar/wp-content/uploads/2026/12/LADRONES.png",
+     "fuente": "El Conurbano",
+     "credito": "Cámara de seguridad / El Conurbano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-mellizos-lanus-robo-camioneta-abuela-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: diegoparra / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo sigue la causa",
+   "carrusel": [
+    {
+     "etiqueta": "El robo",
+     "titular": "Cinco contra una conductora",
+     "texto": "Fue el **miércoles 23** a la noche, cerca de la cancha de Lanús. **Dos** habrían estado armados. Una cámara registró cómo se fueron con la camioneta."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Tres adolescentes, buscados",
+     "texto": "Los mellizos pasaron por una **revisión médica** y volvieron con sus padres. Los otros tres, de **14 y 15 años**, ya estarían identificados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-santa-fe-319-mm-diciembre",
+   "cat": "noticias",
+   "volanta": "LLUVIAS",
+   "titulo": "Santa Fe vive su segundo diciembre más lluvioso desde 1901",
+   "resumen": "La capital provincial lleva 319,2 milímetros en el mes. Quedó a menos de 48 del récord, que es de 2006.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/lluvias-santa-fe-cayeron-casi-180-milimetros-seis-dias-la-ciudad-n681393",
+   "fecha": "2026-12-26T08:43:00-03:00",
+   "tanda": "2026-12-26-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te acordás de un diciembre con tanta agua? Contanos cómo lo pasaste",
+    "datoLocal": "El dato es de la ciudad de Santa Fe. Allá volvería a llover el miércoles 30, con entre 10 y 50 milímetros.",
+    "ideaNota": "Pedir los registros de Rosario y comparar este diciembre con el de otros años"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/83817b894c48197fb0ca762d06fe9df0/adjuntos/268/imagenes/003/726/0003726080/1200x675/smart/tiempo-lluvia-clima-ciudad-santa-fe-marzo-_dsc03011_1jpg.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Maiquel Torcatt / Aire Digital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/22/ze2R7JZJX_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Flavio Raina / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/22/4qhn4Pq4m_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Flavio Raina / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-25/2026-12-25-santa-fe-277-mm-diciembre-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: trilemedia / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto llovió día por día",
+   "carrusel": [
+    {
+     "etiqueta": "Día por día",
+     "titular": "Casi 180 milímetros en seis días",
+     "texto": "Del lunes 21 al sábado 26 cayeron **179,1 mm**. El día más bravo fue **Navidad**, con 61,9; el lunes habían sido 52,5."
+    },
+    {
+     "etiqueta": "El récord",
+     "titular": "La marca a superar es de 2006",
+     "texto": "Aquel diciembre cerró con **367 mm**: faltan **47,8**. Hay pronóstico de lluvia para el **miércoles 30** y menos chances para el 31."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-kilometros-central-newells-2027",
+   "cat": "deporte",
+   "volanta": "LA LIGA 2027",
+   "titulo": "Central viajará 645 km más que Newell’s: los números del 2027",
+   "resumen": "El Canalla sumará 11.711 kilómetros y la Lepra, 11.066, ida y vuelta y en línea recta. Todavía falta agregar los viajes de Central por la Libertadores.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/deportes/los-viajes-que-les-esperan-a-central-y-newells-cuantos-kilometros-recorreran-en-2027-20261224-0031.html",
+   "fecha": "2026-12-25T12:00:00-03:00",
+   "tanda": "2026-12-26-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A cuál de estas canchas te animás a seguir a tu equipo?",
+    "datoLocal": "Los dos equipos rosarinos quedaron en la mitad del ranking de kilómetros. El clásico de ida es el 14 de febrero en el Coloso.",
+    "ideaNota": "Hablar con hinchas que siguen a Central y a Newell’s a todos lados y calcular cuánto cuesta cada viaje"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798126235564/sites/rosario3/img/2026/12/24/central_nob.jpg_2045344936.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1797894886678/sites/rosario3/img/2026/12/21/berizzo.jpg_674994428.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c624c67d-46ee-4772-80d2-13d4d0037c89.jpg?width=1200&height=673",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 (estadio de Atlético Tucumán)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-kilometros-central-newells-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: alexman89 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los viajes más largos de cada uno",
+   "carrusel": [
+    {
+     "etiqueta": "Los más largos",
+     "titular": "Madryn y Tucumán, los extremos",
+     "texto": "Central irá a **Puerto Madryn**: unos **2.070 km** entre ida y vuelta. Para Newell’s, lo más lejos será **Tucumán**, con cerca de 1.670."
+    },
+    {
+     "etiqueta": "El ranking",
+     "titular": "Muy lejos del que más viaja",
+     "texto": "Central está **13°** y Newell’s, **16°**. Arriba de todo aparece **Deportivo Madryn**, con 34.977 kilómetros, unas tres veces lo de Central."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-presti-malvinas-f16-submarinos",
+   "cat": "noticias",
+   "volanta": "DEFENSA",
+   "titulo": "Presti: F-16, submarinos y el reclamo por Malvinas",
+   "resumen": "El ministro de Defensa afirma que ahora hay medidas concretas por la soberanía. También habló de sueldos militares y de las compras que vienen.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/26/carlos-presti-es-la-primera-vez-que-veo-acciones-concretas-para-defender-la-soberania-de-las-islas-malvinas/",
+   "fecha": "2026-12-26T02:02:00-03:00",
+   "tanda": "2026-12-26-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En qué tendría que invertir primero el país en materia de Defensa?",
+    "datoLocal": "No hay un anuncio para Rosario. Los sueldos militares subieron 12,22% desde agosto y llegarían a cerca de 32% con enero.",
+    "ideaNota": "Hablar con veteranos de Malvinas de Rosario sobre qué esperan del reclamo de soberanía"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/SBHUXQ4UTNATRA4QDFUU6A6FQA.jpg?auth=d625714a0c2f3335a8d8277905541e5cbf208e56562a7c6ddc7c6ed8f81f279b&smart=true&width=350&height=197&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/6bbcebab5573a724c7e09a3fc57c1549/adjuntos/150/imagenes/043/277/0043277044/610x0/860x343:880x363/carlos-presti.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.argentina.gob.ar/sites/default/files/jura_jefe_del_ejercito_2025_5.jpg",
+     "fuente": "Ministerio de Defensa",
+     "credito": "Ministerio de Defensa / argentina.gob.ar",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-presti-malvinas-f16-submarinos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: WikiImages / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué compras se vienen",
+   "carrusel": [
+    {
+     "etiqueta": "Las compras",
+     "titular": "Faltan 12 aviones F-16",
+     "texto": "Ya hay **12 F-16** en el país y el plan es recibir **otros 12 en 2027**. También se evalúan **tres submarinos**: esa decisión queda en manos del Presidente."
+    },
+    {
+     "etiqueta": "El sur",
+     "titular": "La base de Ushuaia, en licitación",
+     "texto": "Presti aclaró que será **naval** y no compartida con Estados Unidos. Sobre **Chile**, negó que haya tensión y calificó de muy buena la relación militar."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-milei-iglesias-olivos-navidad",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "Milei abrió Olivos en Navidad: el primer invitado fue Iglesias",
+   "resumen": "El embajador ante Bélgica y la Unión Europea se llevó un libro del Presidente, dedicado. Después salió a respaldar su reelección en redes.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/26/quien-fue-el-primer-invitado-que-recibio-javier-milei-en-la-quinta-de-olivos-durante-navidad/",
+   "fecha": "2026-12-26T08:30:00-03:00",
+   "tanda": "2026-12-26-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué tema le plantearías al Presidente si te invitara a Olivos?",
+    "datoLocal": "No hubo anuncios que cambien algo en Rosario: hablaron del panorama político y económico y de 2027, año electoral.",
+    "ideaNota": "Preguntar en la peatonal qué temas quieren los rosarinos en la agenda de 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/25/0iWPY6jO__1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "@FerIglesias / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/01/26/trim/1280/720/fernando-iglesias-2175428.jpg",
+     "fuente": "Perfil",
+     "credito": "CEDOC / Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/14/po4DDZPaz_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Reuters / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-milei-iglesias-olivos-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: SamuelFJohanns / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué hablaron en Olivos",
+   "carrusel": [
+    {
+     "etiqueta": "La visita",
+     "titular": "Economía, política y un regalo",
+     "texto": "Milei le firmó un ejemplar de **“La moral como política de Estado”**. Repasaron la situación del país y las perspectivas para **2027**."
+    },
+    {
+     "etiqueta": "En las redes",
+     "titular": "El mensaje que compartió Milei",
+     "texto": "**Iglesias** contó el encuentro en X y el Presidente lo reposteó con la sigla **MAGA**, asociada a Donald Trump. El embajador apoyó un segundo mandato."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-newells-real-madrid-preventa",
    "cat": "deporte",
@@ -1238,128 +1806,6 @@
    ]
   },
   {
-   "id": "2026-12-25-pareto-payamedica",
-   "cat": "viral",
-   "volanta": "SOLIDARIA",
-   "titulo": "La Peque Pareto volvió a su hospital, esta vez de payamédica",
-   "resumen": "La campeona olímpica pasó la Navidad con pacientes y personal del Hospital de San Isidro, donde hizo la residencia como traumatóloga. Mostró las fotos en su Instagram.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/deportes/paula-pareto-se-viste-de-payamedica-y-sorprende-en-un-hospital-de-san-isidro-en-navidad_625040",
-   "fecha": "2026-12-25T22:12:00-03:00",
-   "tanda": "2026-12-26-0019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A quién le darías las gracias por trabajar o acompañar en Navidad?",
-    "datoLocal": "La visita fue en San Isidro, provincia de Buenos Aires. La nota no menciona actividades en Rosario.",
-    "ideaNota": "Buscar a los payamédicos que visitan hospitales de Rosario y contar cómo pasaron las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/3b5a1448-67b3-4f19-a6bc-74022c4c95ac.jpg?width=1200&height=1600",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/paula-pareto-al-llegar-al-primer-hospital-zonal-MEMW53SDFVHPTH6KUDZ4DSMBUQ.jpg?auth=e424ff9317d3043e45580f86276b5b2d719380cd389488c16300e2477a44402b&width=900&height=1200&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Instagram @paupareto (campaña médica en Chaco, 2026)",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-campeona-olimpica-realizo-un-trabajo-solidario-QLEDAAZWMBDXLJX2266FFUIJXI.jpg?auth=3109c549a972ca3b7d0bc5aa0dcd62ed8036da643b600671b5d6d31d4fd155c4&width=900&height=1200&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Instagram @paupareto (campaña médica en Chaco, 2026)",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé qué contó sobre la visita",
-   "carrusel": [
-    {
-     "etiqueta": "La visita",
-     "titular": "Nariz roja y reencuentros",
-     "texto": "Pareto se sumó al grupo que animó el **Hospital de San Isidro** en **Navidad**. Ahí se formó como **traumatóloga** y volvió a ver a quienes la acompañaron."
-    },
-    {
-     "etiqueta": "Su mensaje",
-     "titular": "Un regalo que no se compra",
-     "texto": "Contó que su mejor recompensa fue **sacar sonrisas** y les deseó feliz Navidad a quienes atraviesan **un momento difícil**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-boxing-day-argentinos",
-   "cat": "deporte",
-   "volanta": "BOXING DAY",
-   "titulo": "Fútbol inglés todo el sábado: a qué hora juegan los argentinos",
-   "resumen": "La Premier League tiene siete partidos este 26 de diciembre. Liverpool, el equipo de Mac Allister, visita a Hull a las 14.30, y el City de Enzo Fernández va a la cancha de Newcastle a las 17.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/futbol/la-agenda-de-la-tv-del-sabado-juegan-alexis-mac-allister-y-enzo-fernandez-por-la-premier-league-nid25122026/",
-   "fecha": "2026-12-25T20:07:00-03:00",
-   "tanda": "2026-12-26-0019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gustaría que el fútbol argentino también se juegue en las Fiestas?",
-    "datoLocal": "Los horarios son de Argentina: el primer partido es a las 9.30 y el último a las 17. Las formaciones todavía no están confirmadas.",
-    "ideaNota": "Preguntar en bares de Pichincha y Pellegrini si pasan la Premier y quiénes van a verla"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/alexis-mac-allister-futbolista-de-liverpool-que-G7N3OXPNKFCIVK4LVFIXHIK52U.JPG?auth=2fc6e8509280c10a1653b2da0a853badd6148dc3101e09d7a9f5c0fe2e2fc0dd&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Henry Nicholls / AFP",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/manchester-city-visita-a-newcastle-en-uno-de-los-DA7T6LVLCNHQFE5TVEGB7WETHM.JPG?auth=66ca3c9165253709860966677bfb85a906635bd81e37eb40456a89c37ea37bc0&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Darren Staples / AFP",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/99bb07c734fc63a9cffd7b4ae700e501/adjuntos/326/imagenes/000/416/0000416056/1200x675/smart/southampton-1085762170.png",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-boxing-day-argentinos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KelvinStuttard / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los siete partidos y sus horarios",
-   "carrusel": [
-    {
-     "etiqueta": "La agenda",
-     "titular": "De la mañana a la tarde",
-     "texto": "**9.30** Aston Villa-Leeds. **12** Everton-Sunderland, Fulham-Brighton, Ipswich-Brentford y Tottenham-Bournemouth. **14.30** Hull-Liverpool. **17** Newcastle-City."
-    },
-    {
-     "etiqueta": "La tradición",
-     "titular": "Por qué se llama Boxing Day",
-     "texto": "No tiene que ver con el **boxeo**. Una de las teorías habla de las **cajas con regalos** que los patrones les daban a sus trabajadores **después de Navidad**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-milei-extraordinarias-febrero",
    "cat": "noticias",
    "volanta": "CONGRESO",
@@ -1425,78 +1871,6 @@
    ]
   },
   {
-   "id": "2026-12-25-klusener-retiro",
-   "cat": "deporte",
-   "volanta": "RETIRO",
-   "titulo": "Klusener se retiró a los 43 y suena para el Talleres de Kudelka",
-   "resumen": "El goleador del ascenso cerró en Navidad una carrera de 22 años, con un paso por Atlético de Rafaela. Podría trabajar con el exentrenador de Newell’s, aunque el club no lo confirmó.",
-   "fuente": "Cba24n",
-   "url": "https://www.cba24n.com.ar/deportes/futbol/liga-argentina/gonzalo-klusener-anuncio-su-retiro-y-dejo-abierta-la-puerta-para-una-vuelta-a-la-t_a6b2f1a16dfedaf15ab23917f",
-   "fecha": "2026-12-25T22:38:00-03:00",
-   "tanda": "2026-12-25-2318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué goleador del ascenso no te olvidás más?",
-    "datoLocal": "Jugó en dos clubes santafesinos: Ben Hur, en 2007, y Atlético de Rafaela, en 2017-18. Ahora suena para trabajar con Kudelka, que viene de dirigir a Newell’s.",
-    "ideaNota": "Juntar a hinchas y exfutbolistas de la región para armar el equipo ideal de goleadores del ascenso"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/gonzalo-klusener-se-retiro-del-futbol-y-asoma-su-regreso-a-talleres-GCCJPAVTNBD6RKACDOQ6656ZJY.jpg?auth=4181059269719c40dffb89bb6fccb009350d348f313a28d94916ed7d44df6f16&width=767",
-     "fuente": "ElDoce",
-     "credito": "ElDoce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariouno.com.ar/p/6a45b5eae00223084eeb291f17ebafba/adjuntos/298/imagenes/009/703/0009703702/1200x0/smart/gonzalo-klusener.jpg",
-     "fuente": "Diario UNO",
-     "credito": "Cristian Ortiz / Prensa FADEP",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/todo-indica-que-klusener-volvera-a-la-t-tras-confirmar-su-retiro-del-futbol-6L2M7KH5W5CH7AJ3AM3LC5QSQI.jpg?auth=f0cab66d7d96a50263104a3ec4eb7f48a226525bcf26fa95bad60d7fd7c284c4&width=767",
-     "fuente": "ElDoce",
-     "credito": "ElDoce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariouno.com.ar/p/971c5c821b10a78e180a41d59aa2d0b8/adjuntos/298/imagenes/009/206/0009206731/1200x0/smart/klusener-2jpg.jpg",
-     "fuente": "Diario UNO",
-     "credito": "Axel Lloret / Diario UNO",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/reel/DhYnfBXtWK1/",
-    "plataforma": "Instagram",
-    "autor": "@gonzaloklusener",
-    "credito": "Video: @gonzaloklusener en Instagram",
-    "nota": "Insertado en la nota de ElDoce: es el reel del propio jugador"
-   },
-   "carruselBajada": "Mirá los números de su carrera",
-   "carrusel": [
-    {
-     "etiqueta": "Su historia",
-     "titular": "Ídolo en Talleres, goles en el ascenso",
-     "texto": "En la T hizo **50 goles en 98 partidos** y logró **dos ascensos**, según Cba24n. Se despidió en FADEP de Mendoza, con **4 goles en 24 partidos** en 2026."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Su nombre suena para volver a la T",
-     "texto": "Medios cordobeses lo ubican en el cuerpo técnico de **Frank Kudelka**, que volvió a Talleres tras irse de Newell’s. **Falta el anuncio oficial**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-25-maciel-adolescente-grave",
    "cat": "noticias",
    "volanta": "MACIEL",
@@ -1550,201 +1924,6 @@
      "etiqueta": "La investigación",
      "titular": "Todavía no hay detenidos",
      "texto": "Lo habrían golpeado con **una botella u otro objeto contundente**, pero no está confirmado. Tampoco se identificó a **los autores**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-paso-2027-santa-fe",
-   "cat": "noticias",
-   "volanta": "ELECCIONES 2027",
-   "titulo": "Cuatro provincias no tendrán PASO en 2027; Santa Fe las mantiene",
-   "resumen": "Mendoza y Santa Cruz se sumaron a Entre Ríos y Chaco. Los santafesinos votarán en las primarias del 18 de abril y en las generales del 13 de junio.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/politica/paso-mendoza-santacruz-elecciones-entrerios-chaco-alfredocornejo-claudiovidal-maximilianopullaro-santafe-primarias-rogeliofrigerio-codigoelectoral-leandrozdero-2027_0_hnvrZzOwUg.html",
-   "fecha": "2026-12-25T19:53:00-03:00",
-   "tanda": "2026-12-25-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿PASO sí o PASO no? Contanos por qué",
-    "datoLocal": "Rosario va a las urnas el 18 de abril y el 13 de junio para elegir gobernador, legisladores y autoridades locales.",
-    "ideaNota": "Salir a la peatonal a preguntar si la gente sabe cuándo se vota y qué piensa de las PASO"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/10/06/5oqCmE3th_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Flavio Raina / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/a3c9c5e32e79-pullaro1.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/25/wU5cHgWQW_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Gentileza Los Andes / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-paso-2027-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: planet_fox / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las fechas para votar acá",
-   "carrusel": [
-    {
-     "etiqueta": "Santa Fe",
-     "titular": "Dos domingos para anotar",
-     "texto": "Las primarias son el **18 de abril** y las generales, el **13 de junio de 2027**. Se eligen gobernador, vice, legisladores y autoridades locales."
-    },
-    {
-     "etiqueta": "Las otras",
-     "titular": "Quiénes las sacaron",
-     "texto": "**Entre Ríos, Chaco, Mendoza y Santa Cruz** no tendrán primarias. En **Catamarca** hay un proyecto para eliminarlas, todavía sin aprobar."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-federacion-150-mm-inundacion",
-   "cat": "alerta",
-   "volanta": "ENTRE RÍOS",
-   "titulo": "Cayeron 150 milímetros en Federación y el agua tapó las calles",
-   "resumen": "La ciudad entrerriana activó su comité de emergencia a las 4 de la mañana de Navidad. Tres familias fueron evacuadas y ya volvieron a sus casas.",
-   "fuente": "Federación al Día",
-   "url": "https://federacionaldia.com.ar/llovio-150-milimetros-y-todo-federacion-fue-un-mar/",
-   "fecha": "2026-12-25T19:47:00-03:00",
-   "tanda": "2026-12-25-2121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenías pensado ir a las termas este fin de semana?",
-    "datoLocal": "Si viajás para esa zona: la reserva Chaviyú está cerrada el sábado 26 y el domingo 27 por trabajos en los caminos.",
-    "ideaNota": "Llamar a complejos termales de Federación y preguntar cómo reciben a los turistas rosarinos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://federacionaldia.com.ar/wp-content/uploads/2026/12/937498724_1913204520106156_442353865845587616_n-c793b895-f690-4eaa-ac6e-bb6442b06785.webp",
-     "fuente": "Federación al Día",
-     "credito": "Federación al Día",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://7paginas.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-25-210027.png",
-     "fuente": "7 Páginas",
-     "credito": "7 Páginas",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/25/e_1798205784_57646.webp",
-     "fuente": "Elonce",
-     "credito": "Radio Omega / Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-federacion-150-mm-inundacion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Jan-Mallander / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó la ciudad",
-   "carrusel": [
-    {
-     "etiqueta": "La madrugada",
-     "titular": "Autos atrapados y casas con agua",
-     "texto": "Los bomberos ayudaron a **conductores que quedaron varados**. En el barrio **La Cooperativa** el agua entró en viviendas, y hubo árboles caídos y cables cortados."
-    },
-    {
-     "etiqueta": "Por qué pasó",
-     "titular": "El lago alto frenó el desagüe",
-     "texto": "En la zona conocida como **La Olla** el agua no podía salir porque el **lago Salto Grande** está más alto que lo habitual. Bajó cuando paró de llover y **sigue la alerta**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-santa-fe-277-mm-diciembre",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Santa Fe ya juntó casi el doble de lluvia que un diciembre normal",
-   "resumen": "La capital provincial suma 277 milímetros en el mes, contra un promedio de 142. Solo en la madrugada de Navidad cayeron más de 41.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/futbol-para-ciegos/santa-fe-acumula-277-milimetros-de-lluvia-en-diciembre-casi-el-doble-de-la-media_625004",
-   "fecha": "2026-12-25T17:16:00-03:00",
-   "tanda": "2026-12-25-2121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se te complicó diciembre por la lluvia?",
-    "datoLocal": "El dato es de la ciudad de Santa Fe, no de Rosario, donde el Paraná está en 5,01 metros, apenas arriba del nivel de alerta.",
-    "ideaNota": "Pedir el registro de lluvias de diciembre en Rosario y compararlo con el de otros años"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/89dff384-937a-4419-873d-a2f5ebcb8170.jpg?width=1200&height=757",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/0b200497c8d13c809bbe788de9fb7389/adjuntos/268/imagenes/003/915/0003915517/1200x675/smart/lluvias-pronostico-llueve1.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.cfin.com.ar/wp-content/uploads/2026/12/santafe-anegada.jpg",
-     "fuente": "CFIN",
-     "credito": "CFIN (tormenta del 12 de diciembre)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-santa-fe-277-mm-diciembre-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: trilemedia / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto llovió este mes",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Un 95% arriba del promedio",
-     "texto": "Van **277 milímetros** en diciembre. La media de los últimos **25 años** para todo el mes es de **142**, así que ya casi la duplicó."
-    },
-    {
-     "etiqueta": "En Navidad",
-     "titular": "Agua en las calles, por un rato",
-     "texto": "La lluvia arrancó cerca de la **medianoche** y dejó **anegamientos pasajeros** en varios sectores, menores que los de la **tormenta anterior**."
     }
    ]
   },
@@ -2013,79 +2192,6 @@
      "etiqueta": "El expediente",
      "titular": "Un pedido que viene de 2024",
      "texto": "Los fiscales **Rívolo** y **Ramos** reclamaron investigar estos casos en **julio de 2024**. Entre las víctimas hay cuatro hermanos de una misma familia."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-newells-pretemporada-sabado-berizzo",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Empieza la era Berizzo: Newell’s entrena este sábado a las 8",
-   "resumen": "El plantel se junta en Bella Vista para el primer día de pretemporada. Faravelli es, por ahora, el único refuerzo.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/newells-pone-primera-la-pretemporada-del-toto-berizzo-arranca-este-sabado-n10299570.html",
-   "fecha": "2026-12-25T19:02:00-03:00",
-   "tanda": "2026-12-25-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué puesto tiene que reforzar Newell’s antes del debut?",
-    "datoLocal": "La práctica es en el Centro Jorge Griffa, en Bella Vista. El debut en el Apertura será de local ante Barracas Central, el fin de semana del 24 de enero.",
-    "ideaNota": "Ir este sábado a Bella Vista y registrar el primer día de Berizzo con el plantel"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a9605066d70435c17863c67d6f127687/adjuntos/203/imagenes/103/613/0103613647/image-95.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/nobpractica-scaled.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/eduardo-berizzo-fue-presentado-como-entrenador-de-O46UPWQSFRG25FJHGIWYSPYQXM.JPG?auth=d56609c64bda1791c1254d1b9605800b9311a4b9a809a2b39131cc86f0fc020b&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "X @Newells",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/336287013f745c049179aca8f21e0e53/adjuntos/203/imagenes/103/608/0103608060/1200x675/smart/faravelli_berizzo.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-newells-pretemporada-sabado-berizzo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: planet_fox / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes vuelven y las fechas clave",
-   "carrusel": [
-    {
-     "etiqueta": "El plantel",
-     "titular": "Una cara nueva y dos regresos",
-     "texto": "**Lorenzo Faravelli** firmó por dos temporadas. Vuelven de sus préstamos **Faustino Piotti** y **Julián Contrera**. Núñez y Goitea terminan contrato el 31."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "El clásico, a mediados de febrero",
-     "texto": "Según El Ciudadano, el debut es el fin de semana del **24 de enero** ante Barracas y el cruce con Central, el del **14 de febrero**, por la cuarta fecha."
     }
    ]
   },
@@ -2476,128 +2582,6 @@
      "etiqueta": "La misma noche",
      "titular": "Otro baleado, en zona oeste",
      "texto": "A las **5**, un hombre de **28 años** llegó al Heca con un tiro en la **pierna izquierda**. Contó que discutió con varios hombres en Matienzo y pasaje 1821."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-ruta-34-cortada-clason-san-genaro",
-   "cat": "alerta",
-   "volanta": "RUTA 34",
-   "titulo": "Ruta 34 cortada por el agua: por dónde desviarse",
-   "resumen": "Se desbordó el arroyo El Chupino y no se puede pasar entre Clason y San Genaro. Seguridad Vial de la Provincia marcó dos desvíos.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/santa-fe-corte-total-la-ruta-nacional-34-el-desborde-un-arroyo-clason-y-san-genaro-n681341",
-   "fecha": "2026-12-25T12:43:00-03:00",
-   "tanda": "2026-12-25-1421",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Estás en la ruta este finde? Contanos cómo la encontraste",
-    "datoLocal": "Le toca a quien viaja desde Rosario hacia el norte por la 34: hay que salir a la altura de Totoras.",
-    "ideaNota": "Ir hasta Totoras y mostrar cómo está el desvío y qué dicen los camioneros"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/82b64e292a9b50f9ef9a4cab0ed3fd76/adjuntos/268/imagenes/003/982/0003982464/1200x675/smart/corte-ruta-34.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "APSV",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiorafaela.cdnartic.ar/media/2025/02/corte_ruta_34_totoras.jpg",
-     "fuente": "Radio Rafaela",
-     "credito": "Radio Rafaela (febrero de 2025)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-ruta-34-cortada-clason-san-genaro-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: sandid / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los dos desvíos",
-   "carrusel": [
-    {
-     "etiqueta": "Los desvíos",
-     "titular": "Por dónde hay que salir",
-     "texto": "Si vas hacia el **sur**, el desvío es por la **ruta provincial 65**, en San Genaro. Si vas hacia el **norte**, por la **ruta provincial 91**, en Totoras."
-    },
-    {
-     "etiqueta": "El motivo",
-     "titular": "El Chupino se salió de su cauce",
-     "texto": "El corte es **total** entre **Clason y San Genaro**. La Agencia Provincial de Seguridad Vial lo informó este viernes y pidió manejar con precaución y respetar las indicaciones."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-parana-rosario-pronostico-5-enero",
-   "cat": "noticias",
-   "volanta": "EL RÍO",
-   "titulo": "El Paraná sigue en 5,01 en Rosario y le pusieron fecha al pico",
-   "resumen": "El río se mantiene un centímetro arriba de la marca de alerta. El INA calcula 5,15 metros para el 5 de enero; la evacuación arranca en 5,30.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/el-parana-se-mantiene-un-centimetro-por-encima-del-nivel-de-alerta-en-rosario_624868",
-   "fecha": "2026-12-25T10:43:00-03:00",
-   "tanda": "2026-12-25-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís cerca del río? Mandanos cómo lo ves hoy",
-    "datoLocal": "Protección Civil informó que no hay evacuados ni autoevacuados en el departamento Rosario.",
-    "ideaNota": "Recorrer la costa y las islas y preguntar a pescadores y vecinos cómo se preparan para enero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/b9e5a7dd-9d3e-433b-b1bc-be569f7925b3.jpg?width=1200&height=723",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-2-1024x684.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-8-1024x684.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-parana-rosario-pronostico-5-enero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlarconAudiovisual / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto falta para la evacuación",
-   "carrusel": [
-    {
-     "etiqueta": "Hoy",
-     "titular": "A 29 centímetros de evacuar",
-     "texto": "Prefectura midió **5,01 metros** a las 8 de la mañana en el puerto. El alerta empieza en **5** y la evacuación en **5,30**. En el departamento no hay **evacuados**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Seguiría subiendo hasta enero",
-     "texto": "El **Instituto Nacional del Agua** proyecta **5,15 metros** para el **5 de enero**. Son 14 centímetros más que hoy y quedaría a 15 del nivel de evacuación."
     }
    ]
   }
