@@ -1,7 +1,551 @@
 {
- "actualizado": "2026-12-26T16:17:44-03:00",
- "tanda": "2026-12-26-1617",
+ "actualizado": "2026-12-26T17:21:48-03:00",
+ "tanda": "2026-12-26-1721",
  "items": [
+  {
+   "id": "2026-12-26-remanso-valerio-balde-cocaina",
+   "cat": "noticias",
+   "volanta": "BAIGORRIA",
+   "titulo": "Remanso Valerio: corrió con un balde y adentro había cocaína",
+   "resumen": "Un hombre de 50 años quedó detenido este sábado a la mañana, tras una persecución corta entre los pasillos del barrio. También secuestraron plata y anotaciones.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/detienen-un-hombre-cocaina-la-zona-del-remanso-valerio-n10299658.html",
+   "fecha": "2026-12-26T16:59:00-03:00",
+   "tanda": "2026-12-26-1721",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hace falta para vivir más tranquilos en tu barrio?",
+    "datoLocal": "Fue en el Remanso Valerio, en Granadero Baigorria, durante un patrullaje del Comando Radioeléctrico de esa ciudad.",
+    "ideaNota": "Hablar con vecinos e instituciones del Remanso Valerio sobre cómo es el día a día en el barrio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6a4d24eb29b3422f5b30f7784dd5fe96/adjuntos/203/imagenes/103/615/0103615152/1200x675/smart/2c0.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/369f3e28-b3e0-4e82-b376-19222934f0a8.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 (patrullero, archivo)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-remanso-valerio-balde-cocaina-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Military_Material / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue la persecución",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "Eran dos y uno salió corriendo",
+     "texto": "La policía les dio la **voz de alto** y uno escapó con un **balde blanco**. Lo dejó tirado entre los pasillos, pero lo alcanzaron enseguida."
+    },
+    {
+     "etiqueta": "Lo secuestrado",
+     "titular": "Droga fraccionada, plata y notas",
+     "texto": "En el balde había **cocaína fraccionada**, **dinero en efectivo** y anotaciones. La nota no precisa la cantidad. El hombre quedó a disposición de la **Fiscalía**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-sauce-viejo-vuelos-florianopolis",
+   "cat": "ahora",
+   "volanta": "VERANO",
+   "titulo": "De Santa Fe a Florianópolis: salió el primer vuelo de la temporada",
+   "resumen": "El avión despegó de Sauce Viejo este sábado a las 9:40 con 50 pasajeros. Habrá 28 frecuencias a Brasil y a Isla Margarita durante el verano.",
+   "fuente": "UNO Santa Fe",
+   "url": "https://www.unosantafe.com.ar/santa-fe/el-aeropuerto-sauce-viejo-inicio-los-vuelos-internacionales-verano-habra-28-frecuencias-y-tres-destinos-n10299634.html",
+   "fecha": "2026-12-26T12:38:00-03:00",
+   "tanda": "2026-12-26-1721",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajarías hasta Sauce Viejo para volar directo a la playa?",
+    "datoLocal": "Es otra opción de la provincia para volar a la playa, además del aeropuerto de Rosario. Los pasajes se venden por agencias de viaje.",
+    "ideaNota": "Comparar en agencias rosarinas cuánto sale ir a Florianópolis desde Rosario y desde Sauce Viejo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e0b7c17c60de0a9b9d1c4525cc000cfd/adjuntos/204/imagenes/103/614/0103614681/aeropuerto-sauce-viejo-primer-vuelo-brasil.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "Gentileza / UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/Aeropuerto-Sauce-Viejo-VUELO-BRASIL-FLORIANOPOLIS-2.jpeg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/Aeropuerto-Sauce-Viejo-VUELO-BRASIL-FLORIANOPOLIS-4-1024x683.jpeg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-sauce-viejo-vuelos-florianopolis-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ThePixelman / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los tres destinos del verano",
+   "carrusel": [
+    {
+     "etiqueta": "Los destinos",
+     "titular": "Dos playas de Brasil y una de Venezuela",
+     "texto": "Los vuelos van a **Florianópolis**, **Cabo Frío** e **Isla Margarita**. Calculan unos **2.000 pasajeros** en toda la temporada."
+    },
+    {
+     "etiqueta": "El aeropuerto",
+     "titular": "Es su primer verano internacional",
+     "texto": "La ANAC le dio la certificación en **noviembre de 2024**. El vuelo de hoy lo hizo **Joy Airlines**, y ya buscan más rutas y aerolíneas para **2027**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-poletti-reunion-parana-monitoreo",
+   "cat": "alerta",
+   "volanta": "LA CRECIDA",
+   "titulo": "Paraná en 5,67: el intendente de Santa Fe mudó su despacho",
+   "resumen": "Juan Pablo Poletti juntó de urgencia a su equipo y ahora trabaja desde el centro de monitoreo. Al mediodía el río estaba a 3 centímetros del nivel de evacuación.",
+   "fuente": "UNO Santa Fe",
+   "url": "https://www.unosantafe.com.ar/santa-fe/el-parana-quedo-al-borde-del-nivel-evacuacion-santa-fe-poletti-convoco-una-reunion-emergencia-y-reforzo-el-monitoreo-n10299667.html",
+   "fecha": "2026-12-26T16:42:00-03:00",
+   "tanda": "2026-12-26-1721",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís cerca del río? Mandanos una foto de cómo está hoy el Paraná",
+    "datoLocal": "En Rosario el último dato publicado es de 5,01 metros, apenas arriba del alerta. La evacuación acá se fija en 5,30.",
+    "ideaNota": "Preguntar en Rosario qué plan hay para la costa y las islas si el río sigue subiendo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/498964a9bdc53ceb94db2edff2d37290/adjuntos/204/imagenes/103/615/0103615188/1200x675/smart/poletti-monitoreo-crecida.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/fcf642e5097c5e5f1032b544d779f58f/adjuntos/204/imagenes/103/615/0103615186/642x0/smart/poletti-monitoreo-crecida-3.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/9765f3a4ff11351c5d210b08fb224733/adjuntos/268/imagenes/003/977/0003977622/1200x0/smart/kayak-laguna-setubal-santa-fe.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe (laguna Setúbal)",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-poletti-reunion-parana-monitoreo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Hermann / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo se prepara la ciudad",
+   "carrusel": [
+    {
+     "etiqueta": "El río",
+     "titular": "Subió 3 centímetros en una mañana",
+     "texto": "Pasó de **5,64** a **5,67 metros** entre las 6 y el mediodía. La evacuación está fijada en **5,70** y el alerta, en 5,30."
+    },
+    {
+     "etiqueta": "El operativo",
+     "titular": "Reunión urgente en Barranquitas Sur",
+     "texto": "Poletti pidió **informes hídricos** al día y repasó las zonas más afectadas. Con el **suelo saturado** y El Niño, el agua podría tardar más en irse."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-pdp-lista-propia-diputados-unidos",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "El PDP va con lista propia a la interna de Unidos",
+   "resumen": "Guillermo Rey Leyes encabezará la nómina de diputados provinciales. La segunda es Natalia Corona, funcionaria de Seguridad que representa al departamento Rosario.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/el-partido-democrata-progresista-ira-lista-propia-diputados-provinciales-la-interna-unidos-n10299668.html",
+   "fecha": "2026-12-26T16:45:00-03:00",
+   "tanda": "2026-12-26-1721",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué tema debería estar primero en la campaña provincial?",
+    "datoLocal": "Natalia Corona, segunda en la lista, es del departamento Rosario y dirige Información Patrimonial en el Ministerio de Justicia y Seguridad.",
+    "ideaNota": "Explicar en un minuto cómo funciona la interna de Unidos y qué se elige en la provincia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/68d10f34ceb96ab99e0f64bb4c4d46b1/adjuntos/203/imagenes/103/615/0103615156/1200x675/smart/whatsapp-image-2026-12-26-at-150019.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital (Guillermo Rey Leyes)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/488a24b042f94b392da8351d8232e4c6/adjuntos/203/imagenes/103/615/0103615157/642x0/smart/whatsapp-image-2026-12-26-at-150019-1.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-pdp-lista-propia-diputados-unidos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: planet_fox / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé quiénes integran la lista",
+   "carrusel": [
+    {
+     "etiqueta": "Los nombres",
+     "titular": "Candidatos de cuatro departamentos",
+     "texto": "**Rey Leyes** es de La Capital y **Corona**, de Rosario. También están **Pablo Miassi**, por Castellanos, y **Silvia Rocha**, por General López."
+    },
+    {
+     "etiqueta": "El motivo",
+     "titular": "Quieren más peso en la coalición",
+     "texto": "Lo resolvió la **Junta Ejecutiva Provincial**. El partido busca reforzar su **identidad** y mostrar a sus presidentes comunales, concejales y funcionarios."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-perro-cody-abrio-regalos-viral",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Cody, el perro que abrió los regalos y juntó 555 mil likes",
+   "resumen": "Encontró los paquetes debajo del arbolito y no paró en el primero. Su dueña lo filmó, lo subió a TikTok y el video ya se compartió más de 84 mil veces.",
+   "fuente": "Diario Panorama",
+   "url": "https://www.diariopanorama.com/noticia/577482/perro-descubrio-regalos-navidad-protagonizo-momento-viral",
+   "fecha": "2026-12-26T11:53:00-03:00",
+   "tanda": "2026-12-26-1721",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tu mascota también hizo lío en Navidad? Mandanos el video",
+    "datoLocal": "No es un caso rosarino, pero sirve para pedirle a la audiencia los videos de sus propias mascotas en las Fiestas.",
+    "ideaNota": "Armar un compilado con las travesuras navideñas de mascotas rosarinas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.diariopanorama.com/fotos/notas/2026/12/26/perro-viral-577482-115120.jpg",
+     "fuente": "Diario Panorama",
+     "credito": "TikTok / Diario Panorama",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-perro-cody-abrio-regalos-viral-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Seaq68 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.tiktok.com/player/v1/7723105309945842964",
+    "plataforma": "TikTok",
+    "autor": "sin identificar",
+    "credito": "Video: TikTok",
+    "nota": "Insertado en la nota de Diario Panorama. Las notas no nombran la cuenta: abrí el video y sumá el usuario al crédito antes de publicar"
+   },
+   "carruselBajada": "Mirá lo que hizo debajo del arbolito",
+   "carrusel": [
+    {
+     "etiqueta": "El video",
+     "titular": "Rompió uno y siguió con el resto",
+     "texto": "**Cody** quedó rodeado de bolsas y papeles mientras desenvolvía. La joven que lo grabó lo presentó como **el más feliz** de la casa."
+    },
+    {
+     "etiqueta": "La repercusión",
+     "titular": "Más de 2.700 comentarios",
+     "texto": "El posteo superó los **555 mil** me gusta y los **84 mil** compartidos. Muchos hicieron chistes con la **cantidad de regalos** que abrió."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-cosachov-descargo-condena-maradona",
+   "cat": "noticias",
+   "volanta": "CASO MARADONA",
+   "titulo": "Cosachov habló tras la condena y espera que se dé vuelta el fallo",
+   "resumen": "La psiquiatra de Diego usó sus historias de Instagram para hablar por primera vez desde la sentencia. Le dieron 9 años de prisión, pero la condena no está firme.",
+   "fuente": "El Día",
+   "url": "https://www.eldia.com/policiales/este-fallo-es-totalmente-injusto-cosachov-rompio-el-silencio-tras-ser-condenada-por-la-muerte-de-maradona-policiales_1798308578",
+   "fecha": "2026-12-26T15:09:00-03:00",
+   "tanda": "2026-12-26-1721",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parecieron justas las condenas por la muerte de Diego?",
+    "datoLocal": "Maradona jugó en Newell’s en 1993. El fallo salió el 22 de diciembre en San Isidro y todavía se puede apelar.",
+    "ideaNota": "Salir a la calle a preguntar cómo se recibió el fallo en la ciudad donde Diego jugó en 1993"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/bb81a2e9e723a0fb98b78e67350fa1e5/adjuntos/296/imagenes/009/869/0009869019/1200x675/smart/cosachov-caso-maradona.jpg",
+     "fuente": "A24",
+     "credito": "Reuters",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn1.eldia.com/122026/1798308624117.webp",
+     "fuente": "El Día",
+     "credito": "El Día",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/204323e3-1495-475e-b4da-b60784c3b3f6.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 / NA",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-cosachov-descargo-condena-maradona-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué puede pasar ahora",
+   "carrusel": [
+    {
+     "etiqueta": "Su descargo",
+     "titular": "“Este fallo es totalmente injusto”",
+     "texto": "Contó que recibió **agravios** y que la afectaron en lo personal y lo profesional. También dijo que le preocupa el **precedente** para otros médicos."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Las condenas se pueden apelar",
+     "texto": "A **Luque** le dieron **10 años** y a **Forlini**, **8**. Los tres tienen que entregar el **pasaporte** y no pueden salir del país."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-murio-julio-duplaa-tango",
+   "cat": "noticias-am",
+   "volanta": "DESPEDIDA",
+   "titulo": "Murió Julio Dupláa, milonguero y papá de Nancy Dupláa",
+   "resumen": "Tenía 89 años y era una figura del tango en Villa Urquiza. La familia lo despidió en redes; no se informó la causa de la muerte.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/26/murio-julio-el-papa-de-nancy-duplaa-a-los-89-anos/",
+   "fecha": "2026-12-26T15:50:00-03:00",
+   "tanda": "2026-12-26-1721",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién te enseñó a bailar tango en tu familia?",
+    "datoLocal": "No hay un vínculo con Rosario en las notas. El dato útil: dejó un libro, Apenas un milonguero.",
+    "ideaNota": "Visitar una milonga rosarina y charlar con los bailarines de más edad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/611f0172-f13a-4e52-afac-9fcfc9d6364e.jpg?width=1200&height=787",
+     "fuente": "Cadena 3",
+     "credito": "Redes / NA",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn.eldestapeweb.com/eldestape/122026/1798311853700.jpg?&cw=1600&ch=900",
+     "fuente": "El Destape",
+     "credito": "El Destape",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-murio-julio-duplaa-tango-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Bernard-Verougstraete / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé su historia en la milonga",
+   "carrusel": [
+    {
+     "etiqueta": "Quién era",
+     "titular": "Más de 60 años en el tango",
+     "texto": "Fue bailarín y docente, y presidió la **Asociación de Maestros, Bailarines y Coreógrafos**. En **2017** la Legislatura porteña lo distinguió por su aporte a la **cultura**."
+    },
+    {
+     "etiqueta": "El adiós",
+     "titular": "Su nieto Luca dio la noticia",
+     "texto": "**Luca Martin** lo contó en Instagram y **Nancy** compartió sus historias. También lo saludaron **Pablo Echarri** y Matías Martin."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-mac-allister-gol-hull-liverpool",
+   "cat": "deporte",
+   "volanta": "PREMIER",
+   "titulo": "Gol de Mac Allister, pero al Liverpool se le escapó en Hull",
+   "resumen": "El argentino metió un cabezazo en el descuento del primer tiempo. En el segundo empató John Egan y fue 1 a 1 en el Boxing Day.",
+   "fuente": "ESPN",
+   "url": "https://www.espn.com.pe/futbol/inglaterra/nota/_/id/17678151/video-gol-alexis-mac-allister-liverpool-vs-hull-city-premier-league-boxing-day",
+   "fecha": "2026-12-26T15:32:00-03:00",
+   "tanda": "2026-12-26-1721",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Mac Allister es titular fijo en tu Selección?",
+    "datoLocal": "Es uno de los mediocampistas de la Selección. Lleva 6 goles en 25 partidos esta temporada.",
+    "ideaNota": "Preguntar en la peatonal por el mediocampo ideal de la Selección"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764372_1296x729_16%2D9.jpg",
+     "fuente": "ESPN",
+     "credito": "ESPN",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images.ctfassets.net/rm6ms1yxue4m/7zAWqHqf8F0Ma442wxNCF6/e3f6f62e5f272df074e77775ce7c699d/Hull_match_report_3_-_26.12.2026.jpg",
+     "fuente": "Liverpool FC",
+     "credito": "Liverpool FC",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://prod-media.beinsports.com/image/1798315203114_21918822-bcfb-4a92-a2bc-706b74f0581b.1080.jpg",
+     "fuente": "beIN Sports",
+     "credito": "beIN Sports (festejo de Egan)",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-mac-allister-gol-hull-liverpool-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue el partido",
+   "carrusel": [
+    {
+     "etiqueta": "El gol",
+     "titular": "Córner de Szoboszlai y cabezazo",
+     "texto": "Fue el **primer gol de córner** del Liverpool en la temporada, después de **112 intentos**. Para Mac Allister es el **sexto** en 25 partidos."
+    },
+    {
+     "etiqueta": "El empate",
+     "titular": "Egan lo igualó a la hora de juego",
+     "texto": "El defensor llegó solo a un centro de **Sorba Thomas**. Liverpool sigue **cuarto**, con cinco puntos más que Hull, que está **octavo**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-pratto-sport-boys-peru",
+   "cat": "deporte",
+   "volanta": "MERCADO",
+   "titulo": "Pratto sigue a los 38: jugará en Sport Boys de Perú",
+   "resumen": "El Oso firmó por un año y el club lo presentó con un video de sus goles a Boca en la final de 2018. Pero Sport Boys todavía pelea su licencia para 2027.",
+   "fuente": "La Página Millonaria",
+   "url": "https://lapaginamillonaria.com/river-plate/ex-river-lucas-pratto-fue-presentado-como-nuevo-refuerzo-de-sport-boys-un-video-destacando-sus-goles-en-la-final-de-la-libertadores-2018-vs-boca",
+   "fecha": "2026-12-26T11:16:00-03:00",
+   "tanda": "2026-12-26-1721",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué delantero veterano te gustaría ver en el fútbol rosarino?",
+    "datoLocal": "No hay un vínculo rosarino en la nota. El dato a seguir: el fallo del TAS por la licencia del club se espera entre el 10 y el 15 de enero.",
+    "ideaNota": "Repasar qué ex Newell’s y ex Central siguen jugando con más de 38 años"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/0af7f86a-48f8-46ab-a622-3d07e2d63c91.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 / NA",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://ahora.com.pe/api/uploads/images/2026/12/acbfca4e3f29.jpg",
+     "fuente": "Ahora (Perú)",
+     "credito": "Ahora (plantel de Sport Boys)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-pratto-sport-boys-peru-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KEREM_TASER / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué hay suspenso",
+   "carrusel": [
+    {
+     "etiqueta": "El fichaje",
+     "titular": "Viene de ganar dos copas en Chile",
+     "texto": "Con **Coquimbo Unido** se quedó con la **Supercopa** y la **Copa de la Liga**. En River había jugado **109 partidos**, con 26 goles."
+    },
+    {
+     "etiqueta": "La duda",
+     "titular": "El club espera un fallo del TAS",
+     "texto": "La liga peruana le **negó la licencia 2027** por un requisito ligado a **deudas tributarias**. La respuesta llegaría entre el **10 y el 15 de enero**."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-muertes-viales-departamento-rosario-motos",
    "cat": "noticias",
@@ -940,79 +1484,6 @@
      "etiqueta": "La causa",
      "titular": "Su condena todavía no está firme",
      "texto": "El **20 de noviembre** le dieron **12 años** por el crimen de Cristian Díaz, en 2018. Los abogados preparan **recursos** contra la sentencia."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-parana-santa-fe-5-67-evacuacion",
-   "cat": "alerta",
-   "volanta": "LA CRECIDA",
-   "titulo": "El Paraná llegó a 5,67 en Santa Fe: faltan 3 cm para evacuación",
-   "resumen": "El río subió otros 3 centímetros entre las 6 y las 12 de este sábado en el puerto de la capital provincial. El Salado también creció con fuerza en Recreo.",
-   "fuente": "UNO Santa Fe",
-   "url": "https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-santa-fe-el-rio-llego-567-metros-y-quedo-solo-tres-centimetros-del-nivel-evacuacion-n10299643.html",
-   "fecha": "2026-12-26T13:52:00-03:00",
-   "tanda": "2026-12-26-1417",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís cerca del río? Mandanos una foto de cómo está hoy el Paraná",
-    "datoLocal": "En Rosario el último dato publicado es de 5,01 metros, apenas arriba del alerta. El INA proyecta 5,15 para el 5 de enero; la evacuación acá se fija en 5,30.",
-    "ideaNota": "Recorrer la costa central y el Remanso Valerio para mostrar hasta dónde llegó el agua"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a6fa16524cbc934300902a8e7953eacd/adjuntos/204/imagenes/103/496/0103496674/crecida-rio-parana.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ac3bac489ac491323ad29f7e2fabbb50/adjuntos/204/imagenes/103/607/0103607231/rio-parana-karina-moya-santa-fe-fotografas.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/9765f3a4ff11351c5d210b08fb224733/adjuntos/268/imagenes/003/977/0003977622/1200x0/smart/kayak-laguna-setubal-santa-fe.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe (laguna Setúbal)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/819c767f-b061-41fc-8049-548325582fed.webp",
-     "fuente": "El Ciudadano",
-     "credito": "Juan José García / El Ciudadano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-parana-santa-fe-5-64-evacuacion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Peggychoucair / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto subió en seis horas",
-   "carrusel": [
-    {
-     "etiqueta": "El río hoy",
-     "titular": "De 5,64 a 5,67 en una mañana",
-     "texto": "La evacuación arranca en **5,70 metros**. En Recreo, el Salado trepó **51 centímetros** durante la jornada y llegó a **4,52**."
-    },
-    {
-     "etiqueta": "La ciudad",
-     "titular": "329 personas en centros municipales",
-     "texto": "Son **284** en Alto Verde y **45** en Colastiné Sur, y **132** son menores. El viernes no hubo ingresos nuevos y las estaciones de bombeo estaban operativas."
     }
    ]
   },
@@ -2036,526 +2507,6 @@
      "etiqueta": "La hipótesis",
      "titular": "Los restos tendrían barniz",
      "texto": "Eso abre la posibilidad, **sin confirmar**, de que hayan sido material de **estudio de medicina**. Las pericias deben establecer origen y antigüedad."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-auto-barrera-ferroviaria-avellaneda",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Un auto se llevó puesta la barrera del tren en bulevar Avellaneda",
-   "resumen": "Fue el viernes a la noche, a la altura de Cagancha. El conductor, de 32 años, salió sin heridas y todavía se investiga por qué chocó.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/un-auto-choco-contra-una-barrera-ferroviaria-en-bulevar-avellaneda-y-cagancha_625097",
-   "fecha": "2026-12-26T09:43:00-03:00",
-   "tanda": "2026-12-26-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo ves la seguridad en los pasos a nivel de Rosario? Contanos cuál te preocupa",
-    "datoLocal": "El choque fue en bulevar Avellaneda y Cagancha, zona sudoeste, contra una barrera de Nuevo Central Argentino.",
-    "ideaNota": "Ir al cruce, mostrar cómo quedó la barrera y preguntarles a los vecinos si los choques ahí son frecuentes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/891b11a7-c257-4f49-95a3-e7479f0aa091.jpg?width=1200&height=900",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/da6877db-edd4-4491-a2c2-49ff15694b97.jpg?width=1200&height=671",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario (Avellaneda y las vías, diciembre de 2025)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-auto-barrera-ferroviaria-avellaneda-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pvdv63 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó el auto",
-   "carrusel": [
-    {
-     "etiqueta": "El choque",
-     "titular": "Pasadas las 21 del viernes 25",
-     "texto": "Un **Chevrolet Corsa Classic** negro golpeó la barrera de Nuevo Central Argentino, cerca de las **21:20**. No participó ningún otro vehículo."
-    },
-    {
-     "etiqueta": "Qué se sabe",
-     "titular": "Ileso y sin causa confirmada",
-     "texto": "El conductor, de **32 años**, no necesitó atención médica. Policías que pasaban por la zona encontraron el auto; interviene la **comisaría 21ª**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-santa-fe-319-mm-diciembre",
-   "cat": "noticias",
-   "volanta": "LLUVIAS",
-   "titulo": "Santa Fe vive su segundo diciembre más lluvioso desde 1901",
-   "resumen": "La capital provincial lleva 319,2 milímetros en el mes. Quedó a menos de 48 del récord, que es de 2006.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/lluvias-santa-fe-cayeron-casi-180-milimetros-seis-dias-la-ciudad-n681393",
-   "fecha": "2026-12-26T08:43:00-03:00",
-   "tanda": "2026-12-26-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te acordás de un diciembre con tanta agua? Contanos cómo lo pasaste",
-    "datoLocal": "El dato es de la ciudad de Santa Fe. Allá volvería a llover el miércoles 30, con entre 10 y 50 milímetros.",
-    "ideaNota": "Pedir los registros de Rosario y comparar este diciembre con el de otros años"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/83817b894c48197fb0ca762d06fe9df0/adjuntos/268/imagenes/003/726/0003726080/1200x675/smart/tiempo-lluvia-clima-ciudad-santa-fe-marzo-_dsc03011_1jpg.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Maiquel Torcatt / Aire Digital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/22/ze2R7JZJX_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Flavio Raina / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/22/4qhn4Pq4m_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Flavio Raina / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-santa-fe-277-mm-diciembre-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: trilemedia / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto llovió día por día",
-   "carrusel": [
-    {
-     "etiqueta": "Día por día",
-     "titular": "Casi 180 milímetros en seis días",
-     "texto": "Del lunes 21 al sábado 26 cayeron **179,1 mm**. El día más bravo fue **Navidad**, con 61,9; el lunes habían sido 52,5."
-    },
-    {
-     "etiqueta": "El récord",
-     "titular": "La marca a superar es de 2006",
-     "texto": "Aquel diciembre cerró con **367 mm**: faltan **47,8**. Hay pronóstico de lluvia para el **miércoles 30** y menos chances para el 31."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-newells-real-madrid-preventa",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Newell’s-Real Madrid de leyendas: hoy a las 13 abre la preventa",
-   "resumen": "Arrancan los socios, con populares. El martes 29 las entradas quedan disponibles para todo el público; los precios todavía no se conocen.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/este-sabado-comienza-la-preventa-de-entradas-para-el-partido-de-leyendas-entre-newells-y-real-madrid-20261226-0001.html",
-   "fecha": "2026-12-26T08:30:00-03:00",
-   "tanda": "2026-12-26-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Pagarías una entrada para ver a las leyendas del Real Madrid en el Parque?",
-    "datoLocal": "Se compra solo por Autoentrada. Para la preventa hay que ser socio activo, tener la cuota al día y validar con número de socio y DNI.",
-    "ideaNota": "Seguir la apertura de la preventa a las 13 y mostrar precios y demoras apenas aparezcan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1790876669526/sites/rosario3/img/2024/12/06/maxi_2_jpg.jpg_1601074263.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3 (Maxi Rodríguez, archivo)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Sans-titre-2-4.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión (Maxi Rodríguez y Luis Figo)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/newells-cumple-123-anos-y-el-coloso-se-viste-de-fiesta.webp",
-     "fuente": "Rosario la Ciudad",
-     "credito": "Rosario la Ciudad (el Coloso, archivo)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Estadio_Marcelo_Bielsa.jpg/1280px-Estadio_Marcelo_Bielsa.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "PitchdGroundhopping / CC BY-SA 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-newells-real-madrid-preventa-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué día te toca comprar",
-   "carrusel": [
-    {
-     "etiqueta": "Cuándo comprar",
-     "titular": "Tres fechas para sacar la entrada",
-     "texto": "**Sábado 26, de 13 a 24**: socios, populares. **Lunes 28**: socios, el resto de los sectores. **Martes 29, desde las 00:01**: venta general."
-    },
-    {
-     "etiqueta": "La noche",
-     "titular": "El 16 de enero, a las 19",
-     "texto": "Será en el **Coloso Marcelo Bielsa**. También habrá presentación del **plantel 2027**, un partido de hinchas, penales y un show."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-tiempo-rosario-sin-alertas",
-   "cat": "ahora",
-   "volanta": "EL TIEMPO",
-   "titulo": "Se fue la tormenta: sol en Rosario y sin lluvia hasta el 31",
-   "resumen": "El sábado llega a 29 grados y ya no hay alertas para la ciudad. El calor aprieta desde el lunes, con el martes como el día más caliente.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/navidad-con-tormentas-emiten-alerta-para-la-manana-la-tarde-y-la-noche-del-viernes-25-20261224-0069.html",
-   "fecha": "2026-12-26T08:41:00-03:00",
-   "tanda": "2026-12-26-0919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Pileta, río o parque? Contanos qué plan armás para este finde",
-    "datoLocal": "Domingo de 16 a 28 grados, ideal para la costanera. Para la noche del 31 no se esperan lluvias, con una máxima de 29 ese día.",
-    "ideaNota": "Salir a la costanera y a La Florida a mostrar cómo se vive el primer fin de semana de sol después de la tormenta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798285301343/sites/rosario3/img/2024/10/28/sol.jpg_815021170.jpg",
-     "fuente": "Rosario3",
-     "credito": "Alan Monzón / Rosario3 (archivo)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/bc1e825f4b8d0ec09408fd79c0e2e153/adjuntos/203/imagenes/102/069/0102069206/1200x675/smart/balneario-la-floridajpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital (La Florida, archivo)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-tiempo-rosario-sin-alertas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlarconAudiovisual / Pixabay (puente Rosario-Victoria)",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá el pronóstico hasta Año Nuevo",
-   "carrusel": [
-    {
-     "etiqueta": "El finde",
-     "titular": "Sol y temperaturas agradables",
-     "texto": "**Sábado**: máxima de **29 grados** y cielo despejado a la tarde. **Domingo**: entre **16 y 28**, sin chances de lluvia."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El martes, el más caluroso",
-     "texto": "Lunes: hasta **31**. Martes: **32**. Miércoles: 30. El jueves **31 de diciembre** iría de 18 a 29, sin lluvias previstas. El pronóstico puede cambiar."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-rutas-nacionales-santa-fe-concesiones",
-   "cat": "noticias",
-   "volanta": "RUTAS",
-   "titulo": "Qué rutas de Santa Fe pasaron a privados y cuáles siguen en Nación",
-   "resumen": "La autopista a Córdoba, la 33, la 34, la 19 y parte de la 11 figuran entre las concesionadas. El tramo de la 11 entre Rosario y Nelson sigue a cargo de Vialidad Nacional.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/el-nuevo-mapa-rutas-nacionales-santa-fe-cuales-fueron-concesionadas-y-cuales-siguen-cargo-nacion-n680984",
-   "fecha": "2026-12-26T07:08:00-03:00",
-   "tanda": "2026-12-26-0818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál es la ruta en peor estado que te toca usar?",
-    "datoLocal": "Entre las concesionadas están Circunvalación (A008), las autopistas a Buenos Aires y a Córdoba, la 34 desde Rosario y la 33 hasta Zavalla. El mantenimiento de la A012 se definió por convenio con la Provincia.",
-    "ideaNota": "Recorrer la 33 y la 34 a la salida de Rosario y mostrar cómo está el asfalto hoy"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/d1399216e47243ceb014264e42393af7/adjuntos/268/imagenes/003/982/0003982467/1200x675/smart/rutas-nacionales-santa-fe.jpeg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/72934a42241bdef0cf9601264f155d58/adjuntos/203/imagenes/102/441/0102441555/1200x675/smart/autopista-rosario-cordobajpg.jpg",
-     "fuente": "La Capital",
-     "credito": "Silvina Salinas / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxcdn.puntobiz.com.ar/puntobiz/112018/1617332098142.jpg",
-     "fuente": "Punto Biz",
-     "credito": "Punto Biz",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-rutas-nacionales-santa-fe-concesiones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: EugenioAlbrecht / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quién se ocupa de cada ruta",
-   "carrusel": [
-    {
-     "etiqueta": "Concesionadas",
-     "titular": "Las que pasaron a manos privadas",
-     "texto": "**Autopistas a Buenos Aires y Córdoba**, Circunvalación, la **33** hasta Zavalla, la **34**, la 19, la 11 desde Nelson al norte y los tramos santafesinos de la 7 y la 8."
-    },
-    {
-     "etiqueta": "Siguen en Nación",
-     "titular": "Las que mantiene Vialidad Nacional",
-     "texto": "La **11 entre Rosario y Nelson**, la **168**, la 178, la 95, la 98, la A007, la A009 y la 1V09. En la provincia habrá **ocho peajes nuevos** en cuatro rutas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-newells-extremos-berizzo",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Berizzo necesita extremos: los dos nombres que sigue Newell’s",
-   "resumen": "El equipo del Toto ataca por las bandas y hoy cuenta con apenas dos jugadores para ese puesto. Aparecen Guido Mainero, de Platense, y Carlos Rotondi, surgido en el club y hoy en Cruz Azul. No hay nada cerrado.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/newells-busca-extremos-la-clave-ofensiva-berizzo-n10299578.html",
-   "fecha": "2026-12-26T06:10:00-03:00",
-   "tanda": "2026-12-26-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A quién traerías: Rotondi o Mainero?",
-    "datoLocal": "Hoy los extremos del plantel son Santiago Solari y el juvenil Thomás Ríos. Mateo García está lesionado y volvería a mediados de 2027.",
-    "ideaNota": "Ir a la pretemporada en Bella Vista y consultar por los refuerzos que faltan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/8296bc72357497f2ee31317670b40fd4/adjuntos/203/imagenes/103/613/0103613843/image-96.png",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/nobpractica-scaled.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6b969348611afbc08d55bbf891280382/adjuntos/203/imagenes/103/610/0103610510/rotondi.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/be8bf8e34c6aeec2e84849be66b0ed79/adjuntos/203/imagenes/103/562/0103562810/642x0/smart/walter-mazzantti-se-escapa-martinez-y-steimbach-el-cruce-newells-y-gimnasia-los-octavos-final.png",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-newells-extremos-berizzo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: derJani / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé a los dos candidatos",
-   "carrusel": [
-    {
-     "etiqueta": "Los apuntados",
-     "titular": "Rotondi es caro y Mainero tiene contrato",
-     "texto": "**Rotondi**, de 29 años, lleva **30 goles** en Cruz Azul y se habla de una cláusula de **US$ 11 millones**; Boca también lo mira. **Mainero** hizo cinco goles en 45 partidos este año."
-    },
-    {
-     "etiqueta": "Los que se irían",
-     "titular": "Mazzantti y Núñez, cerca de la salida",
-     "texto": "A **Walter Núñez** se le termina el contrato el **31 de diciembre** y el club no pagaría **US$ 1,5 millones** por el 70% del pase. **Mazzantti** es de Independiente y lo busca Peñarol."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-molinos-fenix-peatonal-cordoba",
-   "cat": "noticias-am",
-   "volanta": "HISTORIA",
-   "titulo": "Parece un banco, pero era de un molino: la joya de Córdoba 1437",
-   "resumen": "En la peatonal está la antigua sede de Molinos Fénix, con un ave fénix tallada en lo alto. Ahí la firma montó un laboratorio para controlar sus harinas, el primero de una empresa rosarina según La Capital.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/agro/parece-un-banco-pero-fue-el-primer-molino-levantar-su-propio-laboratorio-plena-peatonal-cordoba-n10299272.html",
-   "fecha": "2026-12-26T06:15:00-03:00",
-   "tanda": "2026-12-26-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alguna vez miraste para arriba en la peatonal? ¿Qué edificio te sorprendió?",
-    "datoLocal": "El edificio está en Córdoba 1437, en pleno centro. Se lo reconoce por el frente de granito negro y el ave con las alas abiertas.",
-    "ideaNota": "Recorrer la peatonal Córdoba mostrando los detalles que nadie mira en las fachadas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/241913793bb1b1f6c45e2a760fa6acb7/adjuntos/203/imagenes/103/610/0103610211/642x0/smart/molinos-fenix-detalle-cupula.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2bf15cfc0792cbf9f4a6796b604b8d1c/adjuntos/203/imagenes/103/613/0103613995/1200x675/smart/molinos-fenix-1.png",
-     "fuente": "La Capital",
-     "credito": "Rosario en el recuerdo / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/0c43381c6d4b9be0c406ba34de3e691b/adjuntos/203/imagenes/103/610/0103610210/642x0/smart/palacio-fuentes.jpeg",
-     "fuente": "La Capital",
-     "credito": "AGN / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/312868341d427a90058ea6f2eeebe550/adjuntos/203/imagenes/103/610/0103610209/642x0/smart/bcr.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-molinos-fenix-peatonal-cordoba-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí qué había adentro",
-   "carrusel": [
-    {
-     "etiqueta": "El origen",
-     "titular": "Todo empezó con un molino en Casilda",
-     "texto": "El alemán **Emilio Werner** alquiló su primer molino en **1889** y lo compró dos años después. Era de Carlos Casado. Más tarde sumó plantas en **Venado Tuerto**, Villa María y Río Cuarto."
-    },
-    {
-     "etiqueta": "El laboratorio",
-     "titular": "Harina bajo control en pleno centro",
-     "texto": "En la sede de **Córdoba 1437** medían la humedad, el **gluten** y la fuerza de cada harina. Se vendía en la ciudad y también en **Brasil, Paraguay y Bolivia**. No se hallaron fotos del laboratorio."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25-maciel-adolescente-grave",
-   "cat": "noticias",
-   "volanta": "MACIEL",
-   "titulo": "Un chico de 17 años está en coma tras un ataque en Navidad",
-   "resumen": "Lo golpearon de madrugada en el predio del ferrocarril de Maciel. Está en terapia intensiva en el hospital Eva Perón de Baigorria y no hay detenidos.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/navidad-violenta-en-maciel-atacaron-a-un-adolescente-y-pelea-por-su-vida-en-terapia-intensiva/",
-   "fecha": "2026-12-25T22:04:00-03:00",
-   "tanda": "2026-12-25-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué harías para que las fiestas en la calle sean más seguras?",
-    "datoLocal": "Maciel está a unos 70 kilómetros al norte de Rosario. El chico está internado en el Eva Perón, en Granadero Baigorria.",
-    "ideaNota": "Hablar con vecinos y autoridades de Maciel sobre los controles en los festejos del predio ferroviario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/12/hospital-eva-peron.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elmonterizo.com/storage/articles/267680.webp",
-     "fuente": "El Monterizo",
-     "credito": "El Monterizo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-25/2026-12-25-maciel-adolescente-grave-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlexDE / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe del ataque",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo está",
-     "titular": "Operado y con respirador",
-     "texto": "Tiene un **traumatismo de cráneo grave**. Primero lo atendieron en San Lorenzo y después lo derivaron a **Baigorria**. El pronóstico es reservado."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Todavía no hay detenidos",
-     "texto": "Lo habrían golpeado con **una botella u otro objeto contundente**, pero no está confirmado. Tampoco se identificó a **los autores**."
     }
    ]
   }
