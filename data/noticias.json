@@ -1,7 +1,600 @@
 {
- "actualizado": "2026-12-27T00:19:00-03:00",
- "tanda": "2026-12-27-0019",
+ "actualizado": "2026-12-27T06:23:00-03:00",
+ "tanda": "2026-12-27-0623",
  "items": [
+  {
+   "id": "2026-12-27-tiempo-rosario-domingo",
+   "cat": "ahora",
+   "volanta": "ROSARIO",
+   "titulo": "Último domingo del año a pleno sol: 28 grados y sin lluvia",
+   "resumen": "El Servicio Meteorológico anticipa cielo despejado casi todo el día en Rosario. El calor sube de a poco hasta el martes.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-domingo-muy-agradable-y-pleno-sol-n10299691.html",
+   "fecha": "2026-12-26T19:33:00-03:00",
+   "tanda": "2026-12-27-0623",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué plan tenés para el último domingo del año?",
+    "datoLocal": "En Rosario se esperan 17 grados de mínima y 28 de máxima este domingo, sin lluvia en el pronóstico.",
+    "ideaNota": "Recorrer la costanera y La Florida y preguntar cómo despiden el año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/06093984a46c85bf0808cc98a3d32ab4/adjuntos/203/imagenes/029/295/0029295036/1200x675/smart/soleadojpg.jpg",
+     "fuente": "La Capital",
+     "credito": "Archivo La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kahv9rqmd6ccdiud81l23vf67.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-tiempo-rosario-domingo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Alexas_Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo sigue hasta el martes",
+   "carrusel": [
+    {
+     "etiqueta": "Hoy",
+     "titular": "Entre 17 y 28 grados",
+     "texto": "El cielo va a estar **despejado** casi toda la jornada, con una mínima de **17°** y una máxima de **28°**, según el Servicio Meteorológico."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El calor va subiendo",
+     "texto": "El lunes llegaría a **30°** y el martes a **31°**, con mínimas de 18° y 22°. Para el martes a la tarde y noche se espera que se vaya **nublando**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-gazzani-ultimas-horas",
+   "cat": "noticias",
+   "volanta": "POLICIALES",
+   "titulo": "Ojotas, golosinas y Aperol: las últimas horas prófugo de Gazzani",
+   "resumen": "La Capital reconstruyó cómo cuatro policías rosarinos ubicaron al acusado de liderar Los Menores en Almagro, después de 72 horas de seguimiento.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/captura-matias-gazzani-como-fueron-las-ultimas-horas-del-lider-los-menores-antes-ser-detenido-n10299645.html",
+   "fecha": "2026-12-26T18:03:00-03:00",
+   "tanda": "2026-12-27-0623",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que su caída cambia algo en los barrios de Rosario?",
+    "datoLocal": "La pista salió de celulares secuestrados en allanamientos en Roldán y en barrio 7 de Septiembre.",
+    "ideaNota": "Hablar con vecinos de 7 de Septiembre sobre cómo está el barrio desde la detención"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/21/3RHG1IIPF_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/d468ac34179edb65fb996dc08c7bac71/adjuntos/203/imagenes/103/603/0103603004/1200x675/smart/gazzani-ezeiza1.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/21/myOawfSZ-_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9f924d624baad69f735542e9f488e3ed/adjuntos/203/imagenes/103/615/0103615050/642x0/smart/conf.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-gazzani-ultimas-horas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí cómo dieron con él",
+   "carrusel": [
+    {
+     "etiqueta": "El rastreo",
+     "titular": "Un auto, un hotel y un teléfono",
+     "texto": "Siguieron a allegados que iban en un **VW Polo**, con cámaras y lectores de patentes. Al detenerlos en **Canning**, un celular con charlas con Gazzani llevó a la Capital."
+    },
+    {
+     "etiqueta": "La captura",
+     "titular": "Cayó haciendo las compras",
+     "texto": "Fue el **sábado 19** en un minimarket de **Almagro**. No estaba armado y, según la nota, dijo “perdí”. Por él ofrecían **$70 millones**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-central-creativos-sudamerica",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Di María y Campaz, en el top 10 de los más creativos de Sudamérica",
+   "resumen": "Un ranking del CIES mide quién genera más situaciones de gol. Fideo es el argentino mejor ubicado y Central mete a dos.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/los-top-10-central-di-maria-y-campaz-estan-los-mas-creativos-sudamerica-n10299616.html",
+   "fecha": "2026-12-26T10:42:00-03:00",
+   "tanda": "2026-12-27-0623",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién fue el mejor de Central en 2026: Di María o Campaz?",
+    "datoLocal": "Central es uno de los clubes con dos futbolistas en el top 10 del continente.",
+    "ideaNota": "Preguntar a hinchas canallas en Arroyito con quién se quedan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2aab153b88200a8813ce538600196b29/adjuntos/203/imagenes/102/949/0102949739/aaa4.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/1f3e09ebc9a19478e4c3ff2e766bb33a/adjuntos/203/imagenes/103/310/0103310803/1200x675/smart/image-2026-08-04t130701612.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/348f196fa88a0643cfc2997925e21b29/adjuntos/203/imagenes/103/082/0103082671/equipo.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-central-creativos-sudamerica-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá en qué puesto quedó cada uno",
+   "carrusel": [
+    {
+     "etiqueta": "Los canallas",
+     "titular": "Fideo cuarto, Campaz sexto",
+     "texto": "**Di María** sumó **78,3 puntos** sobre 100 en el índice de creación de ocasiones, hecho por el CIES con la firma Impect. **Campaz** quedó sexto."
+    },
+    {
+     "etiqueta": "El resto",
+     "titular": "Un uruguayo mira a todos de arriba",
+     "texto": "Lidera **Nicolás Quagliatta**, de Melgar de Perú, con **79,5**. El otro argentino entre los diez es **Leonel Flores**, de Boca, de 19 años."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-clasico-gabino-sosa",
+   "cat": "deporte",
+   "volanta": "PRIMERA C",
+   "titulo": "Cambió la sede: el primer clásico será en el Gabino Sosa",
+   "resumen": "AFA dio vuelta la localía de Central Córdoba-Argentino. Se iba a jugar en el Olaeta, en la fecha 8, y ahora le toca recibir al charrúa.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/primera-c-el-primer-clasico-central-cordoba-y-argentino-se-jugara-el-gabino-sosa-n10299660.html",
+   "fecha": "2026-12-26T15:45:00-03:00",
+   "tanda": "2026-12-27-0623",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Charrúa o salaíto? ¿Quién gana el primero?",
+    "datoLocal": "El primer clásico se juega en el Gabino Sosa y el de la segunda rueda, en zona norte.",
+    "ideaNota": "Ir a los dos barrios y mostrar cómo viven el clásico del ascenso"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ca4b7bd6aa500ca7545c3952304b6084/adjuntos/203/imagenes/103/427/0103427688/1200x675/smart/image.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/cbfeeaf9234a83276568055ff4f9190e/adjuntos/203/imagenes/103/399/0103399316/642x0/smart/la-fiesta-del-clasico-el-gabino-sosa-la-hinchada-local-central-cordoba-gran-marco-y-tambien-mucho-publico-argentino.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/09/tribuna-cc.jpg",
+     "fuente": "Conclusión",
+     "credito": "Darío Soldani y César Maiolino / Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/09/tribuna-argen.jpg",
+     "fuente": "Conclusión",
+     "credito": "Darío Soldani y César Maiolino / Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Estadio_Gabino_Sosa_-_CA_Central_Cordoba_-_Rosario_%281%29.jpg/1280px-Estadio_Gabino_Sosa_-_CA_Central_Cordoba_-_Rosario_%281%29.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Robertoe / CC BY-SA 3.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Enterate de por qué lo cambiaron",
+   "carrusel": [
+    {
+     "etiqueta": "El motivo",
+     "titular": "Demasiados partidos afuera",
+     "texto": "**Central Córdoba** pidió revisar el fixture porque le tocaba una seguidilla de visitante, cortada solo en la **fecha 5** ante **Sacachispas**."
+    },
+    {
+     "etiqueta": "La vuelta",
+     "titular": "La revancha, en zona norte",
+     "texto": "**Argentino** será local en la **segunda rueda**. Los dos juegan en zonas distintas: el salaíto en la **A** y el charrúa en la **B**, junto a Leones FC."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-valiosos-ovando",
+   "cat": "deporte",
+   "volanta": "MERCADO",
+   "titulo": "Entre los más caros del país hay un pibe de Central: Ovando",
+   "resumen": "El defensor aparece cuarto entre los jugadores más valiosos del fútbol argentino al cierre de 2026, según Transfermarkt.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/futbol/los-10-jugadores-mas-valiosos-del-futbol-argentino-al-cierre-de-2026-nid26122026/",
+   "fecha": "2026-12-26T15:45:00-03:00",
+   "tanda": "2026-12-27-0623",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo vendés ahora o lo aguantás un año más en Central?",
+    "datoLocal": "Ovando pasó a valer 15 millones de euros, tras sumar 6 millones.",
+    "ideaNota": "Preguntar a los hinchas canallas cuánto pedirían por Ovando"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/20cdad730d364687c5a1b126d0750368/adjuntos/368/imagenes/100/773/0100773336/1000x0/smart/el-defensor-rosario-pidio-el-cambio-los-12-minutos-del-segundo-tiempo-frente-barracas-y-encendio-las-alarmas.png",
+     "fuente": "Los Andes",
+     "credito": "@RosarioCentral",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/ignacio-ovando-de-central-juega-con-la-cabeza-y-EBZD7I22UJH7VFGWUUQ3JBZDRY.JPG?auth=29e56e78c00ac31be1c8810cb46b9e02b8fc19b6c2807c7ae3747c60f938f72a&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Gonzalo Colini / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/tomas-aranda-el-futbolista-mas-cotizado-del-KT73FJ4P45HOHK2NBPXMBOODCE.jpg?auth=6edc85cae9d04854ea2fd1b94b9cba3eed4977c2357c8443d7fbbf4f8cdf3ce3&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Manuel Cortina / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/thiago-almada-y-el-golazo-frente-a-MEGY2AAM2FECROAC4D55XHYRVE.JPG?auth=bfd8158389b7fbecbe8e937e49b974d42db7eb22dd0380a6c146b30de020ad19&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Mario Sar / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    }
+   ],
+   "carruselBajada": "Conocé cuánto valen los de arriba",
+   "carrusel": [
+    {
+     "etiqueta": "El canalla",
+     "titular": "15 millones de euros",
+     "texto": "**Ignacio Ovando** subió **6 millones** y se metió cuarto, en una lista dominada por futbolistas de **Boca y River**."
+    },
+    {
+     "etiqueta": "El podio",
+     "titular": "Aranda, Almada y Flores",
+     "texto": "**Tomás Aranda** (Boca) lidera con **20 millones** de euros. Lo siguen **Thiago Almada** (River), con 18, y **Leonel Flores** (Boca), con 17."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-mirtha-legrand-100",
+   "cat": "noticias-am",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "Cien años de Mirtha: cómo sería la fiesta de la santafesina",
+   "resumen": "La diva nacida en Villa Cañás los cumple el 23 de febrero. En la tele adelantan una gala con unos 100 invitados; no hay anuncio oficial.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/ratingcero/la-mega-fiesta-que-prepara-mirtha-legrand-sus-100-anos-decenas-invitados-y-una-ubicacion-lujo-n258129",
+   "fecha": "2026-12-26T14:52:00-03:00",
+   "tanda": "2026-12-27-0623",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Si te invitara a su mesa, ¿qué le preguntarías a Mirtha?",
+    "datoLocal": "Villa Cañás, en el sur santafesino, inauguró en diciembre un circuito por los lugares de su infancia.",
+    "ideaNota": "Viajar a Villa Cañás y recorrer el circuito de Mirtha con los vecinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/82afb1d0f60b42adb4091bf3338a8b8b/adjuntos/326/imagenes/000/416/0000416416/790x0/smart/mirtha-legrand-2.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.diariopanorama.com/fotos/notas/2026/12/13/mirtha-legrand-576086-092145.jpg",
+     "fuente": "Diario Panorama",
+     "credito": "Diario Panorama",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f1a4dc18cc69828cc324a1e5bac19ba1/adjuntos/203/imagenes/102/214/0102214196/1200x675/smart/mirtha-legrandjpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2023/06/05/pNdJWSbjH_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-mirtha-legrand-100-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: diapicard / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí lo que se sabe del festejo",
+   "carrusel": [
+    {
+     "etiqueta": "La fiesta",
+     "titular": "Un hotel de lujo y 100 invitados",
+     "texto": "Sería en el **Four Seasons** de Buenos Aires, según **Adrián Pallares**. Habría además un salón chico para **20 personas** de su círculo íntimo."
+    },
+    {
+     "etiqueta": "Mientras tanto",
+     "titular": "Verano en Mar del Plata",
+     "texto": "Viajaría **este lunes 28** y tendría dos suites reservadas en el **Costa Galana** hasta el **20 de enero**. La fiesta la organiza su nieto **Nacho Viale**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-caputo-mas-duradero",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "1.113 días: Caputo, el ministro de Economía que más duró en 20 años",
+   "resumen": "Desde Lavagna que nadie aguantaba tanto en el cargo. En el ranking desde 1983 está quinto, con Cavallo primero.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/",
+   "fecha": "2026-12-26T12:23:00-03:00",
+   "tanda": "2026-12-27-0623",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tu bolsillo está mejor, igual o peor que hace tres años?",
+    "datoLocal": "Son datos nacionales: la nota no trae cifras de Rosario. El empleo privado registrado perdió 274.000 puestos desde diciembre de 2023.",
+    "ideaNota": "Preguntar a comerciantes de calle San Luis cómo cierran estos tres años"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://statics.eleconomista.com.ar/2026/04/69de460edbef8.jpg",
+     "fuente": "El Economista",
+     "credito": "El Economista",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.argentina.gob.ar/sites/default/files/2026/06/whatsapp_image_2026-06-09_at_20.43.44.jpeg",
+     "fuente": "Argentina.gob.ar",
+     "credito": "argentina.gob.ar",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-caputo-mas-duradero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pasja1000 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números a favor y en contra",
+   "carrusel": [
+    {
+     "etiqueta": "A favor",
+     "titular": "Menos inflación, cuentas en orden",
+     "texto": "Analytica estima que la inflación pasará de **211,4%** en 2023 a **30,4%** en 2026, y que las cuentas cerrarán con un superávit de **0,1%** del PBI."
+    },
+    {
+     "etiqueta": "En contra",
+     "titular": "El empleo no acompañó",
+     "texto": "Se perdieron **274.000** puestos privados registrados desde diciembre de 2023. Para 2026, la consultora proyecta que la economía crezca apenas **0,4%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-milei-dnu-leyes",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "124 decretos contra 104 leyes: el balance de tres años de Milei",
+   "resumen": "Firmó más DNU que las leyes que sancionó el Congreso, según un observatorio de la Universidad Austral.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/politica/javiermilei-dnu-congreso-universidadaustral-poderejecutivo-leyes-congresodelanacion_0_YtuyeipwZl.html",
+   "fecha": "2026-12-26T20:16:00-03:00",
+   "tanda": "2026-12-27-0623",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Está bien gobernar por decreto o tiene que pasar por el Congreso?",
+    "datoLocal": "Los DNU rigen en todo el país, también en Rosario, desde que se publican y hasta que las dos cámaras los rechacen.",
+    "ideaNota": "Consultar a un constitucionalista de la UNR qué es un DNU y cuándo se puede usar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/2a059869bc29-whatsapp-image-2026-12-22-at-202907.jpg",
+     "fuente": "Perfil",
+     "credito": "CeDoc / Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/22/1CbvXT5wQ_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Presidencia de la Nación",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/26/Ym8iy72-C_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Elekes Andor / CC BY 4.0",
+     "licencia": "libre",
+     "relacion": "protagonista"
+    }
+   ],
+   "carruselBajada": "Enterate de quién firmó más",
+   "carrusel": [
+    {
+     "etiqueta": "El ranking",
+     "titular": "No es el que más DNU firmó",
+     "texto": "Es el **cuarto** desde 1994. Arriba están **Néstor Kirchner** (238), **Alberto Fernández** (179) y **Duhalde** (154)."
+    },
+    {
+     "etiqueta": "El Congreso",
+     "titular": "Seis decretos rechazados",
+     "texto": "Es la primera vez desde **2006** que las dos cámaras voltean decretos: fueron **seis**. El **70/2023** lo rechazó solo el Senado y sigue vigente."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-maxima-busca-mayordomo",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Máxima busca mayordomo: hasta 7.094 euros por mes",
+   "resumen": "La Casa Real de Países Bajos abrió dos búsquedas para sus palacios. También hay un puesto de limpieza en Ámsterdam.",
+   "fuente": "Canal 26",
+   "url": "https://www.canal26.com/economia/2026/12/26/como-trabajar-con-la-reina-maxima-zorreguieta-busca-mayordomo-y-mucama-y-ofrece-sueldos-de-hasta-7000-euros-al-mes/",
+   "fecha": "2026-12-26T17:08:00-03:00",
+   "tanda": "2026-12-27-0623",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te mudarías a La Haya para trabajar en el palacio de Máxima?",
+    "datoLocal": "Los puestos son en La Haya y Ámsterdam. Antes de entrar hay un control de antecedentes.",
+    "ideaNota": "Preguntar en la peatonal quién se animaría y qué sabría hacer en un palacio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/parte-del-personal-del-servicio-real-de-los-6YI2PW7U65CRFKLCWGMY6E73TI.jpg?auth=55077b0e1663d69ed99ad711979881fa1ffc8735deae0129f3303f4263e84ca9&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Casa Real de los Países Bajos",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/la-casa-real-de-los-paises-bajos-esta-buscando-un-KR4C5DCQVZFAJJZEPZTSP7FDSU.jpg?auth=40c45337f488b9e6ce14aa392fe8e28c92b87f5866f02dd21144e659dada9aac&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Casa Real de los Países Bajos",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/UYQI26KPKVFG7HRSNGZRWL3RZA.png?auth=3dfafa4a516b3e99afd197ed602f508046154629b2b42f1d82fb9a98e6879ca3&focal=192%2C86&width=1200&height=675&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Canal 26",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-rey-willem-alexander-y-la-reina-maxima-de-los-HHQ5BLCQKNFDHDLNCVQAX76BLA.jpg?auth=7a4e86d725dfecb209f53fe88ed629755305be5f9063f18ec8e1329235786290&width=1200&height=675&quality=85&smart=true",
+     "fuente": "La Nación",
+     "credito": "Rotapool / Koen van Weel / AP",
+     "licencia": "medio",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Enterate de qué piden y hasta cuándo",
+   "carrusel": [
+    {
+     "etiqueta": "El mayordomo",
+     "titular": "22 personas a cargo",
+     "texto": "Coordina flores, vestuario, platería, bodega y lacayos. Pagan hasta **7.094 euros brutos** por mes y se puede aplicar hasta el **22 de enero**."
+    },
+    {
+     "etiqueta": "La limpieza",
+     "titular": "Otro puesto en Ámsterdam",
+     "texto": "Son **24 horas semanales** en el Palacio Real, por hasta **2.222 euros brutos**. Cierra el **6 de enero**. Los dos contratos son por **un año**."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-video-policia-mochila-20-millones",
    "cat": "viral",
@@ -169,63 +762,6 @@
      "etiqueta": "Lo que falta",
      "titular": "Todavía no hay una causa oficial",
      "texto": "Un vecino asegura que las grietas aparecieron tras la **demolición de al lado**, pero **no está confirmado**. Tampoco se sabe cuánto durará el corte."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-mar-del-plata-crimen-asado-nochebuena",
-   "cat": "noticias",
-   "volanta": "MAR DEL PLATA",
-   "titulo": "Hacía el asado de Nochebuena en la vereda y lo mataron a tiros",
-   "resumen": "Hugo Salvador Arredondo tenía 42 años. Hay un hombre de 45 detenido, que tenía pedido de captura desde junio por otra causa.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/preparaba-el-asado-de-navidad-en-la-vereda-de-su-casa-lo-balearon-en-las-piernas-y-murio-hay-un-detenido/",
-   "fecha": "2026-12-26T15:10:00-03:00",
-   "tanda": "2026-12-27-0019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Seguís festejando en la vereda o ya no te animás?",
-    "datoLocal": "Ocurrió en el barrio General Belgrano, en el oeste de Mar del Plata. No hay vínculo con Rosario en las notas.",
-    "ideaNota": "Recorrer barrios de Rosario antes de Año Nuevo y preguntar quiénes mantienen la mesa en la vereda"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/7ffe8e1b9e8036cf480fdf41393a6116/adjuntos/296/imagenes/009/868/0009868996/1200x675/smart/detenido-2.jpg",
-     "fuente": "A24",
-     "credito": "Policía / A24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/7e551d9ca89c025745eed6e04046ef74/adjuntos/296/imagenes/009/787/0009787001/1200x675/smart/hospital-mar-del-plata.PNG",
-     "fuente": "A24",
-     "credito": "Archivo / A24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-mar-del-plata-crimen-asado-nochebuena-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué se sabe del caso",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "Le dispararon a las dos piernas",
-     "texto": "Fue el **24 de diciembre**, cerca de las **19**. Lo llevaron al Hospital Interzonal y murió unas **dos horas después**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Hubo una discusión previa",
-     "texto": "Medios locales cuentan que víctima y acusado **se cruzaron antes** de los tiros. Interviene la fiscal **Florencia Salas** y la imputación es por **homicidio**."
     }
    ]
   },
@@ -486,112 +1022,6 @@
      "etiqueta": "La respuesta",
      "titular": "Feudale contestó, pero no confirmó",
      "texto": "Le recordó a **Milei** errores en sus discursos y su postura sobre **Malvinas**. A **Laje** le reprochó quedarse en cómo pronunció el apellido de Arendt."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-lanus-mellizos-abuela-comisaria",
-   "cat": "noticias",
-   "volanta": "LANÚS",
-   "titulo": "Vio a sus nietos en el video de un robo y los llevó a la comisaría",
-   "resumen": "Son mellizos de 9 años y habrían participado del asalto a una conductora en Lanús. Por la edad no son punibles y volvieron con sus padres.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/seguridad/dos-mellizos-de-9-anos-fueron-entregados-a-la-policia-por-su-abuela-que-los-reconocio-en-las-nid26122026/",
-   "fecha": "2026-12-26T18:34:00-03:00",
-   "tanda": "2026-12-26-2319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué habrías hecho en el lugar de la abuela?",
-    "datoLocal": "La ley que rige desde septiembre baja la edad de imputabilidad a 14 años. Con 9, la Justicia penal no puede juzgarlos.",
-    "ideaNota": "Hablar con especialistas en niñez de Rosario: qué pasa cuando un chico de esa edad aparece en un delito"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/el-robo-quedo-registrado-por-una-camara-de-ALC6F7HB3FHN3C65H4R5BD4M3Y.jpg?auth=5b96e098b8d5463d39964725aaa79d46fe366253aa8ee8be9e43bb63a7b69b72&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Cámara de seguridad / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-lanus-mellizos-abuela-comisaria-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WebTechExperts / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué dice la ley con esa edad",
-   "carrusel": [
-    {
-     "etiqueta": "El robo",
-     "titular": "Cinco chicos y dos armas",
-     "texto": "Una mujer de **46 años** volvía de un acto escolar cuando la rodearon **cinco chicos**, dos de ellos armados. Se llevaron la camioneta, que después apareció."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Desde los 14 años hay sanción penal",
-     "texto": "La **ley vigente desde septiembre** fija ese piso. La participación de los mellizos es **presunta** y el caso lo lleva la fiscal juvenil **Natalia Milione**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-misiones-condenado-vacaciones-brasil",
-   "cat": "noticias",
-   "volanta": "POLÉMICA",
-   "titulo": "Condenado a 7 años, la Justicia lo dejó irse un mes a Brasil",
-   "resumen": "Un juez de Misiones le dio permiso para vacacionar en Capão da Canoa hasta el 20 de enero. La Fiscalía se había opuesto.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/sucesos/brasil-misiones-libertadcondicional-homicidioengradodetentativa-tribunalpenaldosdeposadas-vacaciones_0_ENLSvZnYmb.html",
-   "fecha": "2026-12-26T10:29:00-03:00",
-   "tanda": "2026-12-26-2319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece bien que un condenado pueda salir de vacaciones?",
-    "datoLocal": "El caso es de Posadas. El permiso se firmó el 18 de diciembre, y las notas no informan cómo lo fundamentó el juez.",
-    "ideaNota": "Consultar a un penalista de Rosario qué puede y qué no puede hacer alguien con libertad condicional"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2022/03/15/4oAarMBg7_1300x655__2.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/RCSUvuQBZod0qMF-9e8Ck1f0O7ZjRGTMmCdONLgthPg/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4MjEzMjMxNDIxLWtmM2Z1by5qcGVn",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-misiones-condenado-vacaciones-brasil-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 1857643 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué le exigió el juez",
-   "carrusel": [
-    {
-     "etiqueta": "La condena",
-     "titular": "Le disparó a un amigo en 2021",
-     "texto": "**Santiago Negrete** baleó en la mandíbula a **Manuel Sánchez**, de 19 años, en Posadas. En 2024 aceptó la pena en un juicio abreviado por **tentativa de homicidio**."
-    },
-    {
-     "etiqueta": "El permiso",
-     "titular": "Treinta días y aviso al volver",
-     "texto": "Va del **20 de diciembre al 20 de enero**. Tiene que avisar apenas regrese, y el tribunal notificó a **Migraciones** y al **Patronato de Liberados**."
     }
    ]
   },
@@ -949,62 +1379,6 @@
      "etiqueta": "Después",
      "titular": "Se llevaron un reloj, una cadenita y aros",
      "texto": "El hermano recibió golpes en la cabeza y la cara y fue atendido por mareos en el **Sanatorio La Trinidad**. A Bernini le lastimaron la piel al sacarle la **cadenita**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-norona-senador-mexicano-ushuaia",
-   "cat": "viral",
-   "volanta": "EN USHUAIA",
-   "titulo": "Un senador mexicano fue increpado por turistas en Ushuaia",
-   "resumen": "Gerardo Fernández Noroña paseaba con su pareja cuando compatriotas le reclamaron por el costo del viaje. El video se hizo viral en México.",
-   "fuente": "ABC Noticias (México)",
-   "url": "https://abcnoticias.mx/nacional/2026/12/26/interceptan-a-norona-en-argentina-y-el-responde-en-redes-299599.html",
-   "fecha": "2026-12-26T21:56:00-03:00",
-   "tanda": "2026-12-26-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Está bien encarar a un político cuando está de vacaciones?",
-    "datoLocal": "Pasó en Ushuaia y no hay un vínculo con Rosario en la nota. El reclamo fue de mexicanos a un senador de su país.",
-    "ideaNota": "Preguntar en la peatonal si le dirían algo a un político que se cruzan en vacaciones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/12/NORONA.jpg",
-     "fuente": "Periódico AM",
-     "credito": "Agencia El Universal / AM",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-norona-senador-mexicano-ushuaia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: azorko / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "video": {
-    "url": "https://x.com/jorgegogdl/status/2136905842876366985",
-    "plataforma": "X",
-    "autor": "@jorgegogdl",
-    "credito": "Video: @jorgegogdl en X",
-    "nota": "Insertado en la nota de Publimetro. No pudimos abrir el post: confirmá que sea el video y que lo grabó esa cuenta antes de usarlo"
-   },
-   "carruselBajada": "Enterate de qué les contestó",
-   "carrusel": [
-    {
-     "etiqueta": "El cruce",
-     "titular": "Le preguntaron cómo pagó el viaje",
-     "texto": "Quienes lo encararon son **turistas mexicanos** y grabaron la discusión. Una nota de Publimetro aclara que el video **no prueba irregularidades** en los gastos."
-    },
-    {
-     "etiqueta": "La respuesta",
-     "titular": "Dijo que son sus días de descanso",
-     "texto": "El senador de **Morena** contó que ya había ido **dos veces** a Ushuaia. También publicó fotos de quienes lo abordaron y los llamó **“odiadores”**."
     }
    ]
   },
@@ -1716,120 +2090,6 @@
    ]
   },
   {
-   "id": "2026-12-26-runa-ciudadano-transferir-auto-online",
-   "cat": "ahora",
-   "volanta": "AUTOS USADOS",
-   "titulo": "Vender el auto sin pisar el Registro: qué cambia desde enero",
-   "resumen": "Con RUNA Ciudadano, la transferencia de usados entre particulares se podrá hacer desde el celular y con un arancel más bajo.",
-   "fuente": "Elonce",
-   "url": "https://www.elonce.com/sociedad/las-transferencias-remotas-de-autos-comenzaran-en-enero-como-evitar-comprar-un-vehiculo-clonado.htm",
-   "fecha": "2026-12-26T08:20:00-03:00",
-   "tanda": "2026-12-26-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te animás a comprar un usado haciendo todo por el celular?",
-    "datoLocal": "Por un auto de $20 millones, el arancel nacional baja de $200.000 a $160.000. Sellos, patentes y multas se pagan aparte.",
-    "ideaNota": "Ir a una agencia de usados de Rosario y armar una lista de qué revisar antes de comprar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/26/m_1798284140_47694.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.16valvulas.com.ar/wp-content/uploads/2026/12/dnrpa.jpg",
-     "fuente": "16 Válvulas",
-     "credito": "16 Válvulas",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-runa-ciudadano-transferir-auto-online-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: danfador / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cuánto se paga y qué revisar",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo funciona",
-     "titular": "Identidad validada con el celular",
-     "texto": "Pide **DNI, foto y datos biométricos**. El arancel pasa del **1% al 0,8%** del valor del vehículo. Al principio será solo para los que **no tengan prenda**."
-    },
-    {
-     "etiqueta": "Ojo con esto",
-     "titular": "La verificación policial será opcional",
-     "texto": "Un especialista estima que hay unos **80.000 autos clonados** en el país. Aconseja pedir igual la **verificación física** y no compartir claves ni validaciones con nadie."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-salario-minimo-enero-2027",
-   "cat": "ahora",
-   "volanta": "SALARIO MÍNIMO",
-   "titulo": "El salario mínimo sube a $414.200 en enero: cómo sigue hasta abril",
-   "resumen": "Son $7.800 más que en diciembre. El cronograma ya fijado lo lleva a $437.000 en abril.",
-   "fuente": "Elonce",
-   "url": "https://www.elonce.com/economia/el-salario-minimo-aumentara-en-enero-de-2027-cuanto-se-cobrara-por-mes-y-por-hora.htm",
-   "fecha": "2026-12-26T07:33:00-03:00",
-   "tanda": "2026-12-26-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto debería ser hoy el salario mínimo para vos?",
-    "datoLocal": "También se mueve la prestación por desempleo de Anses: desde enero va de $207.100 a $414.200.",
-    "ideaNota": "Salir a la peatonal a preguntar para cuántos días alcanza el salario mínimo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/11/e_1796999258_19177.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/11/10/e_1794323846_90720.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-salario-minimo-enero-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: elluisx / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los montos mes por mes",
-   "carrusel": [
-    {
-     "etiqueta": "Enero",
-     "titular": "Un aumento del 1,92%",
-     "texto": "Quien cobra por mes pasa de $406.400 a **$414.200**. La hora queda en **$2.071**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Tres subas más, ya definidas",
-     "texto": "Febrero: **$422.000**. Marzo: **$429.600**. Abril: **$437.000**. Entre diciembre y abril, la suba acumulada es del **7,53%**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-messi-goleador-argentino-2026",
    "cat": "deporte",
    "volanta": "MESSI",
@@ -2235,63 +2495,6 @@
    ]
   },
   {
-   "id": "2026-12-26-pdp-lista-propia-diputados-unidos",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "El PDP va con lista propia a la interna de Unidos",
-   "resumen": "Guillermo Rey Leyes encabezará la nómina de diputados provinciales. La segunda es Natalia Corona, funcionaria de Seguridad que representa al departamento Rosario.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/el-partido-democrata-progresista-ira-lista-propia-diputados-provinciales-la-interna-unidos-n10299668.html",
-   "fecha": "2026-12-26T16:45:00-03:00",
-   "tanda": "2026-12-26-1721",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema debería estar primero en la campaña provincial?",
-    "datoLocal": "Natalia Corona, segunda en la lista, es del departamento Rosario y dirige Información Patrimonial en el Ministerio de Justicia y Seguridad.",
-    "ideaNota": "Explicar en un minuto cómo funciona la interna de Unidos y qué se elige en la provincia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/68d10f34ceb96ab99e0f64bb4c4d46b1/adjuntos/203/imagenes/103/615/0103615156/1200x675/smart/whatsapp-image-2026-12-26-at-150019.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital (Guillermo Rey Leyes)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/488a24b042f94b392da8351d8232e4c6/adjuntos/203/imagenes/103/615/0103615157/642x0/smart/whatsapp-image-2026-12-26-at-150019-1.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-pdp-lista-propia-diputados-unidos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: planet_fox / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quiénes integran la lista",
-   "carrusel": [
-    {
-     "etiqueta": "Los nombres",
-     "titular": "Candidatos de cuatro departamentos",
-     "texto": "**Rey Leyes** es de La Capital y **Corona**, de Rosario. También están **Pablo Miassi**, por Castellanos, y **Silvia Rocha**, por General López."
-    },
-    {
-     "etiqueta": "El motivo",
-     "titular": "Quieren más peso en la coalición",
-     "texto": "Lo resolvió la **Junta Ejecutiva Provincial**. El partido busca reforzar su **identidad** y mostrar a sus presidentes comunales, concejales y funcionarios."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-muertes-viales-departamento-rosario-motos",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -2357,79 +2560,6 @@
    ]
   },
   {
-   "id": "2026-12-26-coccaro-no-termino-primera-practica",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Cóccaro volvió a Newell’s, pero no pudo completar la primera práctica",
-   "resumen": "El delantero uruguayo sintió otra vez la sobrecarga en los gemelos que arrastró todo el año. Tiene contrato vigente, aunque se habla de su salida.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/newells-pretemporada-coccaro-no-pudo-terminar-el-primer-dia-trabajos-fisicos-n10299651.html",
-   "fecha": "2026-12-26T14:57:00-03:00",
-   "tanda": "2026-12-26-1617",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo esperarías a Cóccaro o buscarías otro nueve?",
-    "datoLocal": "El plantel de Berizzo entrena de mañana en Bella Vista hasta el miércoles 30 y vuelve el 2 de enero.",
-    "ideaNota": "Consultar a un kinesiólogo deportivo qué es el estrés tibial y cuánto tarda en curarse"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5e95a4c30f7ae72a37f459dc9bd2683e/adjuntos/203/imagenes/102/983/0102983313/1200x675/smart/image-8.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a8fd878dcc8481a28a42f3b64dd7bcec/adjuntos/203/imagenes/103/087/0103087053/642x0/smart/matias-coccaro-se-tiro-solo-al-piso-y-debio-ser-sustituido-newells-una-nueva-lesion-muscular.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ee94cc5e58c9e42b19834b0211aaef1d/adjuntos/203/imagenes/103/614/0103614946/prete.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/08/coccaro-vs-banfield-declaraciones-1024x675.jpg",
-     "fuente": "RedBoing",
-     "credito": "Fotobaires",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-coccaro-vuelve-newells-ramirez-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: derJani / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué lesión arrastra el Zorro",
-   "carrusel": [
-    {
-     "etiqueta": "La lesión",
-     "titular": "Un problema que viene de todo el año",
-     "texto": "La sobrecarga en los **gemelos** está asociada a un síndrome de **estrés tibial** en las dos piernas. Apareció de nuevo en el **primer día** de trabajos físicos."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Práctica hasta el 30 y vuelta el 2",
-     "texto": "El plantel descansa el **31 y el 1°**. Habría amistosos en Rosario con **Unión** (9 de enero) y **Sarmiento** (16), todavía sin confirmación oficial."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-uber-nochebuena-precios-rosario",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -2491,79 +2621,6 @@
      "etiqueta": "El debate",
      "titular": "Pico de demanda o dumping",
      "texto": "Sebastián Chale dijo que, pasado el pico, del Monumento a Avellaneda y Mendoza salía **$5.695**. Eduardo Toniolli acusa a Uber de **dumping** y de subir tarifas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-segunda-yegua-pozo-molino-blanco",
-   "cat": "viral",
-   "volanta": "ZONA SUR",
-   "titulo": "Otra yegua en un pozo: segundo rescate en doce horas en Rosario",
-   "resumen": "Esta vez fue en Molino Blanco, cerca del Saladillo. La sacaron tras unas dos horas de trabajo y el veterinario la encontró en muy buen estado.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/otra-yegua-quedo-atrapada-un-pozo-12-horas-un-rescate-casi-identico-rosario-n10299605.html",
-   "fecha": "2026-12-26T10:11:00-03:00",
-   "tanda": "2026-12-26-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hay pozos sin tapar en tu barrio? Mandanos la foto y la dirección",
-    "datoLocal": "Pasó en Ayacucho al 6700. Es el segundo caso casi igual en la ciudad en apenas doce horas.",
-    "ideaNota": "Hablar con la Brigada Ecológica y los bomberos sobre cómo se saca a un animal de un pozo sin lastimarlo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/yegua-pozo-zona-sur-e1798235676228.jpg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/1513058817691986e703c99914dd77ac/adjuntos/203/imagenes/103/614/0103614158/rescate-yegua-ayacucho-6700-1.jpeg",
-     "fuente": "La Capital",
-     "credito": "Policía de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/4ed4bedc0da449996b6037b7ff3ed3ad/adjuntos/203/imagenes/103/614/0103614221/rescate-yegua-ayacucho-6700-3.jpeg",
-     "fuente": "La Capital",
-     "credito": "Policía de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a018618d3303000c3cde60a1943b0c8f/adjuntos/203/imagenes/103/614/0103614179/rescate-yegua-ayacucho-6700-4.jpeg?2026-12-26-09-35-12",
-     "fuente": "La Capital",
-     "credito": "Policía de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-segunda-yegua-pozo-molino-blanco-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Oliver_Seitz / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo la sacaron del pozo",
-   "carrusel": [
-    {
-     "etiqueta": "El rescate",
-     "titular": "Dos horas de trabajo el viernes",
-     "texto": "Había caído a más de **tres metros**. Trabajaron bomberos **Voluntarios y Zapadores**, la Policía y la Brigada Ecológica, desde las **12:30**."
-    },
-    {
-     "etiqueta": "Cómo está",
-     "titular": "Una lesión leve y de vuelta a casa",
-     "texto": "Tenía una **pequeña herida** en la parte trasera. Le dieron **antiinflamatorios y antibióticos**, y volvió con su dueño."
     }
    ]
   }
