@@ -1,7 +1,389 @@
 {
- "actualizado": "2026-12-26T20:21:14-03:00",
- "tanda": "2026-12-26-2021",
+ "actualizado": "2026-12-26T21:17:57-03:00",
+ "tanda": "2026-12-26-2117",
  "items": [
+  {
+   "id": "2026-12-26-parana-santa-fe-nivel-evacuacion",
+   "cat": "alerta",
+   "volanta": "LA CRECIDA",
+   "titulo": "El Paraná llegó al nivel de evacuación en Santa Fe: 5,70 metros",
+   "resumen": "El puerto de la capital provincial marcó esa altura a las 18 de este sábado. La Municipalidad asiste a 396 personas en tres centros.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-niveldeevacuacion-municipalidaddesantafe-evacuados_0_mXOHthsIH2.html",
+   "fecha": "2026-12-26T20:54:00-03:00",
+   "tanda": "2026-12-26-2117",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está el río en tu zona? Mandanos tu foto o tu video",
+    "datoLocal": "En Rosario la última marca publicada es de 5,01 metros, del viernes. Acá se evacúa a los 5,30 y el INA calcula 5,15 para el 5 de enero. No hay evacuados en el departamento.",
+    "ideaNota": "Recorrer la costa y las islas frente a Rosario y preguntar cómo se preparan para enero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/23/3UehzakBT_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Fernando Nicola / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://santafe.mitelefe.com/media/cache/post16x9/2026/12/crecida-6b303af6893a0.jpg",
+     "fuente": "Telefe Santa Fe",
+     "credito": "Telefe Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/26/CAfkr4yg4_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/26/i7yyjoX5__870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/1c61e7d557886db8ec814f6a608d77ec/adjuntos/268/imagenes/003/977/0003977258/1200x675/506x264:526x284/13-11-26-laguna-setubal-dsc08979_mth-1200.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Maiquel Torcatt / Aire Digital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-parana-santa-fe-nivel-evacuacion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Noverodus / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto subió y qué pasa en Rosario",
+   "carrusel": [
+    {
+     "etiqueta": "El río",
+     "titular": "Tres centímetros más en una tarde",
+     "texto": "Pasó de **5,67** al mediodía a **5,70 metros** a las 18. No llegaba a esa altura desde **fines de noviembre**, según los registros de Prefectura."
+    },
+    {
+     "etiqueta": "La asistencia",
+     "titular": "284 personas están en Alto Verde",
+     "texto": "Otras **67** están en Colastiné Norte y **45** en Colastiné Sur. Hay **80 bombas** instaladas y 35 puntos de bombeo en marcha."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-neuquen-adolescente-mortero-pirotecnia",
+   "cat": "noticias",
+   "volanta": "NEUQUÉN",
+   "titulo": "Murió un chico de 17 años al explotarle un mortero en Navidad",
+   "resumen": "Fue en la calle, cerca del parque del barrio Belgrano, en la capital neuquina. La pirotecnia está prohibida por ley en toda la provincia.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/sociedad/un-adolescente-de-17-anos-murio-por-la-explosion-de-un-mortero-de-pirotecnia-en-navidad-aQAPr2e1Au5F",
+   "fecha": "2026-12-26T16:16:00-03:00",
+   "tanda": "2026-12-26-2117",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se tendría que prohibir la pirotecnia en todo el país?",
+    "datoLocal": "El caso es de Neuquén, pero faltan pocos días para Año Nuevo. En Rosario, el balance de Navidad dejó un herido leve por pirotecnia.",
+    "ideaNota": "Hablar con médicos del Heca sobre las lesiones por pirotecnia antes de Año Nuevo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/8e662315fdc3c5e387faf0f4608f2816/adjuntos/368/imagenes/100/779/0100779363/1200x675/smart/hospital-neuquen.png",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/2c0fe857b883-1365-x-766-10.jpg",
+     "fuente": "Perfil",
+     "credito": "NA / Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-neuquen-adolescente-mortero-pirotecnia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: DeltaWorks / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué se investiga",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "Llegó al hospital sin signos vitales",
+     "texto": "Sus padres lo llevaron al **Castro Rendón** con heridas graves en el tórax. La Policía se enteró cerca de las **0:15** del viernes 25."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Buscan saber de dónde salió el mortero",
+     "texto": "Secuestraron restos de un **tubo de cartón quemado** que parece de fabricación industrial. Investiga la **Fiscalía de Homicidios**. La ley provincial que lo prohíbe rige desde **2022**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-cuadro-messi-firma-chatgpt",
+   "cat": "viral",
+   "volanta": "EL REGALO",
+   "titulo": "Abrió un cuadro “firmado” por Messi: la firma la hizo ChatGPT",
+   "resumen": "La reacción de un nene al ver su regalo de Navidad explotó en las redes. El propio video aclara que el autógrafo no es real.",
+   "fuente": "Contexto Tucumán",
+   "url": "https://www.contextotucuman.com/nota/432533/uso-chatgpt-para-imitar-la-firma-de-messi-y-sorprender-a-su-hijo-en-navidad-la-increible-reaccion-del-nene-al-recibir-el-regalo-video.html",
+   "fecha": "2026-12-26T14:22:00-03:00",
+   "tanda": "2026-12-26-2117",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le dirías la verdad sobre la firma o lo dejarías soñar?",
+    "datoLocal": "El protagonista del cuadro es el rosarino más famoso. Las notas no dicen en qué ciudad vive la familia.",
+    "ideaNota": "Preguntar en Rosario qué regalo de Messi pidieron los chicos esta Navidad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pxcdn.reduno.com.bo/reduno/122026/1798322044316.webp?extw=jpg&cw=600&ch=365",
+     "fuente": "Red Uno",
+     "credito": "Captura de video de redes / Red Uno",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/26/1210_100.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-cuadro-messi-firma-chatgpt-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: monicore / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué decía el cuadro",
+   "carrusel": [
+    {
+     "etiqueta": "El regalo",
+     "titular": "Messi, la celeste y blanca y “GOAT”",
+     "texto": "El cuadro muestra al capitán con la camiseta de la **Selección** y una dedicatoria: **“Para Santos”**. El nene no podía creer lo que veía."
+    },
+    {
+     "etiqueta": "El truco",
+     "titular": "Papá Noel no consiguió el autógrafo",
+     "texto": "La familia usó **inteligencia artificial** para imitar la firma y lo contó con humor en el video. Se compartió entre el **25 y el 26 de diciembre**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-tagliafico-river-boca-independiente",
+   "cat": "deporte",
+   "volanta": "MERCADO",
+   "titulo": "Tagliafico, el campeón del mundo que quieren River, Boca y el Rojo",
+   "resumen": "Según el periodista Gustavo Yarroch, River corre con ventaja para traer al lateral del Lyon en 2027. No hay nada cerrado y Agüero negó que esté más cerca de Núñez.",
+   "fuente": "Soy del Millo",
+   "url": "https://soydelmillo.com/mercado-de-pases/2026/12/26/river-avanzo-espera-cerrar-refuerzo-estrella-2027-pica-punta",
+   "fecha": "2026-12-26T16:09:00-03:00",
+   "tanda": "2026-12-26-2117",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Dónde lo ves a Tagliafico en 2027?",
+    "datoLocal": "Si vuelve al país, sería otro campeón del mundo para enfrentar a Central y a Newell’s en la Liga.",
+    "ideaNota": "Preguntarles a hinchas de Central y Newell’s qué campeón del mundo traerían"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/42262fdac9258db040243e70c47424e3/adjuntos/150/imagenes/043/839/0043839864/tagliafico.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/fdcd67d37bca1fe8be74f13cf1e48a00/adjuntos/150/imagenes/043/839/0043839859/610x0/700x437:720x457/tagliafico-1.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/7663285465a3017f7c55af6b467534a8/adjuntos/150/imagenes/043/839/0043839858/610x0/1086x662:1106x682/tagliafico-2.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-tagliafico-river-boca-independiente-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué traba su vuelta",
+   "carrusel": [
+    {
+     "etiqueta": "El contrato",
+     "titular": "Tiene vínculo hasta junio de 2027",
+     "texto": "River tendría que arreglar una **salida anticipada** con el Lyon o esperar a que quede libre. Se habla de **enero o junio**, sin fecha acordada."
+    },
+    {
+     "etiqueta": "El presente",
+     "titular": "A los 34, perdió minutos en Francia",
+     "texto": "Jugó **12 partidos** oficiales y 432 minutos en la temporada. River arrancaría enero con unos **12 millones de dólares** para refuerzos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-milei-davos-enero",
+   "cat": "noticias",
+   "volanta": "GOBIERNO",
+   "titulo": "Milei va a Davos en enero: será su cuarta vez seguida",
+   "resumen": "La Casa Rosada confirmó el viaje al foro que se hace en Suiza del 18 al 22. Todavía no hay fecha para su discurso ni lista completa de quiénes lo acompañan.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/politica/casa-rosada-confirmo-que-javier-milei-viajara-al-foro-de-davos-y-define-su-agenda-de-verano-alwZw1m2Jk0r",
+   "fecha": "2026-12-26T16:46:00-03:00",
+   "tanda": "2026-12-26-2117",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué tema te gustaría que lleve el Presidente a Davos?",
+    "datoLocal": "No hay un dato rosarino en la nota. Lo que viene después sí toca a todos: en febrero se esperan sesiones extraordinarias en el Congreso.",
+    "ideaNota": "Consultar a empresarios y exportadores de la región qué esperan del viaje"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/f8ca9200e202-el-presidente-javier-milei-en-davos-21012026-2173084.jpg",
+     "fuente": "Perfil",
+     "credito": "CEDOC / Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/d17aa1476523-milei-y-su-equipo-en-davos-23012026-2174261.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/cebf369f23e0-javier-milei-argentinas-president-arrives-at-bloomberg-house-during-the-world-ec.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-milei-davos-enero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Tuor / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de lo que falta definir",
+   "carrusel": [
+    {
+     "etiqueta": "El viaje",
+     "titular": "Caputo y Quirno irían con él",
+     "texto": "Se da por hecho que viajan el **ministro de Economía** y el **canciller**. Milei ya estuvo en el foro en **2024, 2025 y 2026**."
+    },
+    {
+     "etiqueta": "Después",
+     "titular": "El Congreso vuelve al centro en febrero",
+     "texto": "Queda pendiente el **acuerdo comercial con Estados Unidos**, que se cayó por falta de quórum, y una ley de **soberanía** con media sanción de Diputados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-yanina-latorre-despedida-sqp",
+   "cat": "noticias-am",
+   "volanta": "TELEVISIÓN",
+   "titulo": "Yanina Latorre dejó SQP hasta 2027 y no aseguró su regreso",
+   "resumen": "La conductora se despidió el viernes en América. Desde el lunes el programa queda en manos de Sabrina Rojas.",
+   "fuente": "Exitoína",
+   "url": "https://exitoina.perfil.com/noticias/destacada/yanina-latorre-despidio-sqp-y-revelo-que-hara-ano-proximo-tenemos-equipazo.phtml",
+   "fecha": "2026-12-26T15:57:00-03:00",
+   "tanda": "2026-12-26-2117",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿La querés de vuelta en SQP o preferís a Sabrina Rojas?",
+    "datoLocal": "Si lo mirás desde Rosario, el cambio se ve este lunes: Sabrina Rojas arranca al frente del ciclo de América.",
+    "ideaNota": "Hacer una encuesta en la peatonal sobre los programas de chimentos más vistos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/26/trim/1140/641/yanina-latorre-2380809.jpg",
+     "fuente": "Exitoína",
+     "credito": "América TV / Exitoína",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.pronto.com.ar/social/267894-a9524360d6.jpg",
+     "fuente": "Pronto",
+     "credito": "Pronto",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-yanina-latorre-despedida-sqp-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Skratos1983 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cuándo podría volver",
+   "carrusel": [
+    {
+     "etiqueta": "La despedida",
+     "titular": "Se va de vacaciones, con final abierto",
+     "texto": "Dijo que espera volver en **febrero**, pero que todavía **no está confirmado**. También elogió al equipo que trabaja detrás de cámara."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "Semanas de cambios en la tele",
+     "texto": "La productora Mandarina fue **vendida al Grupo Octubre** y **Ángel de Brito** se fue después de 13 años, sin contrato firmado para 2027."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-carta-nena-messi-inundacion",
    "cat": "viral",
@@ -576,63 +958,6 @@
      "etiqueta": "Cómo sería",
      "titular": "Reunión, consulta y hasta tres intentos",
      "texto": "Habría una reunión presencial y una consulta de al menos **10 días hábiles**. Si el **67%** de los convocados se opone, el desarrollador podría corregir el plan hasta **tres veces**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-gol-en-contra-notts-county",
-   "cat": "viral",
-   "volanta": "INSÓLITO",
-   "titulo": "Le pegó en la espalda al rival y terminó en el gol más insólito",
-   "resumen": "Pasó en la tercera división inglesa: el arquero de Cambridge sacó, la pelota rebotó en un delantero y un compañero la metió de taco en su propio arco.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/26/la-polemica-en-inglaterra-que-da-la-vuelta-al-mundo-el-arquero-saco-pego-en-la-espalda-de-un-rival-y-termino-en-un-insolito-gol-en-contra/",
-   "fecha": "2026-12-26T16:51:00-03:00",
-   "tanda": "2026-12-26-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo cobrabas o era tiro libre para el arquero?",
-    "datoLocal": "La regla 12 sanciona con tiro libre indirecto a quien le impide al arquero soltar la pelota: por eso se discute si el gol valía.",
-    "ideaNota": "Mostrarle la jugada a un árbitro de la Liga Rosarina y preguntarle qué hubiera cobrado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://s.yimg.com/lo/mysterio/api/481d703035f552df6579e372841deb51880b606e16da06f49dbeaf2c1a636b28/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2Fd4d63e1f0f5b2f0efe98dc03d41525dd.jpg_up.jpg",
-     "fuente": "Yahoo Sports",
-     "credito": "The Telegraph / Yahoo Sports",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/QXX5GRJX2VE53HN4GJ6ZFXFURM.jpg?auth=56084deb882536c5abf07f822e4a3e3f620996b20018690a699520b66812b944&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-gol-en-contra-notts-county-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue la jugada paso a paso",
-   "carrusel": [
-    {
-     "etiqueta": "La jugada",
-     "titular": "Del saque al taco en contra",
-     "texto": "A los **37 minutos**, el arquero **Jake Eastwood** le dio en la espalda a Luka Smyth. Siguió la jugada, hubo rebote y **Liam Bennett** la mandó a su propio arco."
-    },
-    {
-     "etiqueta": "La polémica",
-     "titular": "El árbitro dejó seguir",
-     "texto": "Notts County le ganó **2-0** a Cambridge. El técnico **Neil Harris** reclamó que había falta sobre su arquero; el juez **Jamie Robinson** convalidó el gol."
     }
    ]
   },
@@ -1465,71 +1790,6 @@
    ]
   },
   {
-   "id": "2026-12-26-poletti-reunion-parana-monitoreo",
-   "cat": "alerta",
-   "volanta": "LA CRECIDA",
-   "titulo": "Paraná en 5,67: el intendente de Santa Fe mudó su despacho",
-   "resumen": "Juan Pablo Poletti juntó de urgencia a su equipo y ahora trabaja desde el centro de monitoreo. Al mediodía el río estaba a 3 centímetros del nivel de evacuación.",
-   "fuente": "UNO Santa Fe",
-   "url": "https://www.unosantafe.com.ar/santa-fe/el-parana-quedo-al-borde-del-nivel-evacuacion-santa-fe-poletti-convoco-una-reunion-emergencia-y-reforzo-el-monitoreo-n10299667.html",
-   "fecha": "2026-12-26T16:42:00-03:00",
-   "tanda": "2026-12-26-1721",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís cerca del río? Mandanos una foto de cómo está hoy el Paraná",
-    "datoLocal": "En Rosario el último dato publicado es de 5,01 metros, apenas arriba del alerta. La evacuación acá se fija en 5,30.",
-    "ideaNota": "Preguntar en Rosario qué plan hay para la costa y las islas si el río sigue subiendo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/498964a9bdc53ceb94db2edff2d37290/adjuntos/204/imagenes/103/615/0103615188/1200x675/smart/poletti-monitoreo-crecida.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/fcf642e5097c5e5f1032b544d779f58f/adjuntos/204/imagenes/103/615/0103615186/642x0/smart/poletti-monitoreo-crecida-3.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/9765f3a4ff11351c5d210b08fb224733/adjuntos/268/imagenes/003/977/0003977622/1200x0/smart/kayak-laguna-setubal-santa-fe.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe (laguna Setúbal)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-poletti-reunion-parana-monitoreo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Hermann / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo se prepara la ciudad",
-   "carrusel": [
-    {
-     "etiqueta": "El río",
-     "titular": "Subió 3 centímetros en una mañana",
-     "texto": "Pasó de **5,64** a **5,67 metros** entre las 6 y el mediodía. La evacuación está fijada en **5,70** y el alerta, en 5,30."
-    },
-    {
-     "etiqueta": "El operativo",
-     "titular": "Reunión urgente en Barranquitas Sur",
-     "texto": "Poletti pidió **informes hídricos** al día y repasó las zonas más afectadas. Con el **suelo saturado** y El Niño, el agua podría tardar más en irse."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-pdp-lista-propia-diputados-unidos",
    "cat": "noticias",
    "volanta": "POLÍTICA",
@@ -1583,127 +1843,6 @@
      "etiqueta": "El motivo",
      "titular": "Quieren más peso en la coalición",
      "texto": "Lo resolvió la **Junta Ejecutiva Provincial**. El partido busca reforzar su **identidad** y mostrar a sus presidentes comunales, concejales y funcionarios."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-perro-cody-abrio-regalos-viral",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Cody, el perro que abrió los regalos y juntó 555 mil likes",
-   "resumen": "Encontró los paquetes debajo del arbolito y no paró en el primero. Su dueña lo filmó, lo subió a TikTok y el video ya se compartió más de 84 mil veces.",
-   "fuente": "Diario Panorama",
-   "url": "https://www.diariopanorama.com/noticia/577482/perro-descubrio-regalos-navidad-protagonizo-momento-viral",
-   "fecha": "2026-12-26T11:53:00-03:00",
-   "tanda": "2026-12-26-1721",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tu mascota también hizo lío en Navidad? Mandanos el video",
-    "datoLocal": "No es un caso rosarino, pero sirve para pedirle a la audiencia los videos de sus propias mascotas en las Fiestas.",
-    "ideaNota": "Armar un compilado con las travesuras navideñas de mascotas rosarinas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.diariopanorama.com/fotos/notas/2026/12/26/perro-viral-577482-115120.jpg",
-     "fuente": "Diario Panorama",
-     "credito": "TikTok / Diario Panorama",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-perro-cody-abrio-regalos-viral-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Seaq68 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.tiktok.com/player/v1/7723105309945842964",
-    "plataforma": "TikTok",
-    "autor": "sin identificar",
-    "credito": "Video: TikTok",
-    "nota": "Insertado en la nota de Diario Panorama. Las notas no nombran la cuenta: abrí el video y sumá el usuario al crédito antes de publicar"
-   },
-   "carruselBajada": "Mirá lo que hizo debajo del arbolito",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Rompió uno y siguió con el resto",
-     "texto": "**Cody** quedó rodeado de bolsas y papeles mientras desenvolvía. La joven que lo grabó lo presentó como **el más feliz** de la casa."
-    },
-    {
-     "etiqueta": "La repercusión",
-     "titular": "Más de 2.700 comentarios",
-     "texto": "El posteo superó los **555 mil** me gusta y los **84 mil** compartidos. Muchos hicieron chistes con la **cantidad de regalos** que abrió."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-mac-allister-gol-hull-liverpool",
-   "cat": "deporte",
-   "volanta": "PREMIER",
-   "titulo": "Gol de Mac Allister, pero al Liverpool se le escapó en Hull",
-   "resumen": "El argentino metió un cabezazo en el descuento del primer tiempo. En el segundo empató John Egan y fue 1 a 1 en el Boxing Day.",
-   "fuente": "ESPN",
-   "url": "https://www.espn.com.pe/futbol/inglaterra/nota/_/id/17678151/video-gol-alexis-mac-allister-liverpool-vs-hull-city-premier-league-boxing-day",
-   "fecha": "2026-12-26T15:32:00-03:00",
-   "tanda": "2026-12-26-1721",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Mac Allister es titular fijo en tu Selección?",
-    "datoLocal": "Es uno de los mediocampistas de la Selección. Lleva 6 goles en 25 partidos esta temporada.",
-    "ideaNota": "Preguntar en la peatonal por el mediocampo ideal de la Selección"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764372_1296x729_16%2D9.jpg",
-     "fuente": "ESPN",
-     "credito": "ESPN",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images.ctfassets.net/rm6ms1yxue4m/7zAWqHqf8F0Ma442wxNCF6/e3f6f62e5f272df074e77775ce7c699d/Hull_match_report_3_-_26.12.2026.jpg",
-     "fuente": "Liverpool FC",
-     "credito": "Liverpool FC",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://prod-media.beinsports.com/image/1798315203114_21918822-bcfb-4a92-a2bc-706b74f0581b.1080.jpg",
-     "fuente": "beIN Sports",
-     "credito": "beIN Sports (festejo de Egan)",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-mac-allister-gol-hull-liverpool-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue el partido",
-   "carrusel": [
-    {
-     "etiqueta": "El gol",
-     "titular": "Córner de Szoboszlai y cabezazo",
-     "texto": "Fue el **primer gol de córner** del Liverpool en la temporada, después de **112 intentos**. Para Mac Allister es el **sexto** en 25 partidos."
-    },
-    {
-     "etiqueta": "El empate",
-     "titular": "Egan lo igualó a la hora de juego",
-     "texto": "El defensor llegó solo a un centro de **Sorba Thomas**. Liverpool sigue **cuarto**, con cinco puntos más que Hull, que está **octavo**."
     }
    ]
   },
@@ -2377,136 +2516,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Pausa corta y vuelta en enero",
      "texto": "Entrenan hasta el **miércoles 30** y regresan el **sábado 2 de enero** a la tarde. Ese día se suma Contrera; Salcedo y Ramírez tienen permiso hasta el **lunes 4**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-taller-riobamba-7400-incendio",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Ardió un taller en Riobamba al 7400: hubo que forzar el portón",
-   "resumen": "Fue el sábado cerca de las 6.20, en la zona oeste. Los Zapadores encontraron el local cerrado y lleno de humo; el parte no menciona heridos y no se sabe cómo empezó.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/incendio-en-un-taller-mecanico-de-rosario-los-bomberos-debieron-forzar-el-ingreso_625120",
-   "fecha": "2026-12-26T11:55:00-03:00",
-   "tanda": "2026-12-26-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís por la zona? Contanos si viste el humo",
-    "datoLocal": "Pasó en Riobamba al 7400, en la zona oeste, en un taller conocido como “Robertito”.",
-    "ideaNota": "Ir al taller, hablar con el dueño y mostrar qué se perdió y cómo piensa volver a trabajar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/d780fe08-f228-46ea-bfe8-1e94ebf0e2ae.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-taller-riobamba-7400-incendio-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Matthias_Groeneveld / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/fc8bd0929742e7831661113e26fc274f/adjuntos/203/imagenes/102/904/0102904776/1200x675/smart/bomberos-zapadores-equipamiento.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital (Bomberos Zapadores)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Enterate de qué se quemó adentro",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "Mucho humo y nadie en el lugar",
-     "texto": "La dotación llegó cerca de las **6.20** y abrió el portón a la fuerza. El foco estaba en una **estantería metálica** y ahí concentraron el trabajo."
-    },
-    {
-     "etiqueta": "Los daños",
-     "titular": "Pintura, autopartes y herramientas",
-     "texto": "Se quemaron latas de pintura, autopartes y **seis cajones plásticos**. Paredes y techo quedaron con **hollín**. La causa todavía **no se determinó**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-pdi-balance-2026-santa-fe",
-   "cat": "noticias",
-   "volanta": "SEGURIDAD",
-   "titulo": "La PDI sacó 666 armas de la calle en 2026: 144 fueron en Rosario",
-   "resumen": "La Policía de Investigaciones hizo 6.659 procedimientos en la provincia hasta el 21 de diciembre. Más de la mitad de los celulares secuestrados salieron de operativos en Rosario.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/la-pdi-de-santa-fe-sumo-6-659-operativos-en-2026-y-secuestro-666-armas-de-fuego-pid2575664",
-   "fecha": "2026-12-26T11:33:00-03:00",
-   "tanda": "2026-12-26-1219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Notaste algún cambio en la seguridad de tu barrio este año?",
-    "datoLocal": "En Rosario hubo 1.881 procedimientos, 173 detenidos, 144 armas y 1.750 celulares secuestrados. Son datos del balance oficial de la fuerza.",
-    "ideaNota": "Recorrer tres barrios y preguntar si los números oficiales coinciden con lo que se vive en la calle"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-26-110125-6b2fd01e91d89.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lt10.com.ar/multimedia/in1798293997421.jpeg",
-     "fuente": "LT10",
-     "credito": "LT10",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/09/30/7C3Ra8ikP_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral / Archivo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/11/16/dguqvxBV6_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral / Archivo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-pdi-balance-2026-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: fsHH / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de Rosario",
-   "carrusel": [
-    {
-     "etiqueta": "En Rosario",
-     "titular": "Casi cinco allanamientos por día",
-     "texto": "Fueron **1.730 allanamientos**, con **173 detenidos**. También secuestraron **4.265 municiones**, 79 autos y camiones, 88 motos y casi 118 millones de pesos."
-    },
-    {
-     "etiqueta": "En la provincia",
-     "titular": "1.608 detenidos y una IA en las causas",
-     "texto": "Hubo **5.027 allanamientos** en total. La fuerza sumó **Lince**, un sistema de inteligencia artificial que cruza registros de **cámaras** para ubicar sospechosos."
     }
    ]
   },
