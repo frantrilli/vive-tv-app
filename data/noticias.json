@@ -1,7 +1,373 @@
 {
- "actualizado": "2026-12-26T22:19:00-03:00",
- "tanda": "2026-12-26-2219",
+ "actualizado": "2026-12-26T23:19:00-03:00",
+ "tanda": "2026-12-26-2319",
  "items": [
+  {
+   "id": "2026-12-26-san-lorenzo-descarrilo-tren-nca",
+   "cat": "noticias",
+   "volanta": "SAN LORENZO",
+   "titulo": "Tres vagones cisterna volcaron en San Lorenzo: no hubo heridos",
+   "resumen": "El tren de carga de NCA se salió de las vías en la zona de Chile y San Juan. Llevaba restos de aceite y hubo que llamar a una grúa.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/sucesos/san-lorenzo-descarrilamiento-nca-nuevo-central-argentino-vagones-cisterna-accidente-ferroviario-santa-fe-video_0_riAoJkLpSy.html",
+   "fecha": "2026-12-26T17:26:00-03:00",
+   "tanda": "2026-12-26-2319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís cerca de las vías en San Lorenzo? Contanos qué viste",
+    "datoLocal": "Fue en Chile y San Juan, en San Lorenzo. Al cierre de la nota la grúa seguía trabajando para liberar la vía.",
+    "ideaNota": "Ir a Chile y San Juan, mostrar cómo quedó la vía y hablar con quienes viven enfrente"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/26/3UHQnFPNp_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn.jwplayer.com/v2/media/V7EpjRxi/poster.jpg?width=1280",
+     "fuente": "El Litoral",
+     "credito": "Captura de video / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-san-lorenzo-descarrilo-tren-nca-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 12019 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se sabe de la maniobra",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Habría fallado un cambio de vías",
+     "texto": "Los primeros datos apuntan a una **maniobra de cambio de vías** que no se completó bien. Es información preliminar. Los **tres vagones** quedaron volcados."
+    },
+    {
+     "etiqueta": "El antecedente",
+     "titular": "El segundo caso en dos semanas",
+     "texto": "El **12 de diciembre** ya habían descarrilado vagones tanque de la misma empresa **cerca de Casilda**, también sin víctimas. Ahora falta conocer el alcance de los daños."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-newells-oferta-tarragona",
+   "cat": "deporte",
+   "volanta": "MERCADO LEPROSO",
+   "titulo": "Newell’s va por Tarragona, el goleador que se le escapa a Unión",
+   "resumen": "La Lepra le acercó una propuesta formal al delantero de 35 años. Su contrato en Santa Fe vence el 31 de diciembre y este sábado faltó a la vuelta a las prácticas, con aviso.",
+   "fuente": "UNO Santa Fe",
+   "url": "https://www.unosantafe.com.ar/union/alerta-union-newells-presento-una-oferta-cristian-tarragona-n10299655.html",
+   "fecha": "2026-12-26T15:43:00-03:00",
+   "tanda": "2026-12-26-2319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Leprosos: ¿Tarragona es el 9 que necesita Newell’s?",
+    "datoLocal": "Sería el tercer refuerzo del ciclo Berizzo, después de Faravelli y de Gonzalo Ríos, que tiene un acuerdo pero todavía no fue oficializado.",
+    "ideaNota": "Preguntar a hinchas en el Parque Independencia si apostarían por un goleador de 35 años"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/68652e3f250ca4a81c3c93ac1ea38ed0/adjuntos/204/imagenes/103/365/0103365951/tarragonajpg.jpeg",
+     "fuente": "UNO Santa Fe",
+     "credito": "José Busiemi / UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lt10.com.ar/multimedia/in1798310833218.jpeg",
+     "fuente": "LT10",
+     "credito": "LT10",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.radiogol.com.ar/wp-content/uploads/2026/12/cristian-tarragona.avif",
+     "fuente": "Radio Gol",
+     "credito": "Radio Gol",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/62ef8a5d2abe4c200755d6ab64bce54d/adjuntos/205/imagenes/103/615/0103615490/cristian-tarragona.jpg",
+     "fuente": "UNO Entre Ríos",
+     "credito": "UNO Entre Ríos",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-newells-oferta-tarragona-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de su 2026",
+   "carrusel": [
+    {
+     "etiqueta": "El goleador",
+     "titular": "19 goles en 35 partidos",
+     "texto": "Fue el máximo goleador de **Unión** en 2026: **19 goles en 35 partidos**, contando Apertura, Clausura y Copa Argentina."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Todavía no hay nada firmado",
+     "texto": "No trascendieron cifras de la oferta. **Unión** quiere renovarle y su técnico, **Diego Dabove**, pidió que siga. **Independiente** también había preguntado por él."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-rosario-131-plazas-de-bolsillo",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Donde había basura hay plazas: Rosario ya suma 131 de bolsillo",
+   "resumen": "La Municipalidad cerró el año con más de 30.000 metros cuadrados recuperados. Las últimas dos se hicieron sobre Colectora.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/de-microbasurales-a-puntos-de-encuentro-131-espacios-recuperados-para-disfrutar/",
+   "fecha": "2026-12-26T19:54:00-03:00",
+   "tanda": "2026-12-26-2319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué esquina de tu barrio necesita una plaza de bolsillo?",
+    "datoLocal": "Las más nuevas están en Génova y Colectora, y en La República y Colectora, con luces LED, mesas, estación aeróbica y un mural.",
+    "ideaNota": "Volver a varias de las 131 plazas y mostrar si se mantienen limpias, junto con quienes viven al lado"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.pagina12.com.ar/resizer/v2/B2NKGF27LNDWNFHSEHMBHPA2HA.jpg?smart=true&auth=e17ba8c5acf55f62ce480ca4451445ce11e9336f28ce1a4b56d65ca40df37227&width=1200&height=630",
+     "fuente": "Página 12",
+     "credito": "Prensa Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://mascomunidad.org.ar/wp-content/uploads/2026/08/Plazas-de-Bolsillo.-Rosario-Argentina-5-1024x681.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://mascomunidad.org.ar/wp-content/uploads/2026/08/Plazas-de-Bolsillo.-Rosario-Argentina-2-1024x681.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://mascomunidad.org.ar/wp-content/uploads/2026/08/Plazas-de-Bolsillo.-Rosario-Argentina-6-1024x680.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Conocé cuáles son las más nuevas",
+   "carrusel": [
+    {
+     "etiqueta": "El plan",
+     "titular": "La primera se inauguró en 2024",
+     "texto": "Arrancó en **octubre de 2024**. Cada espacio ronda los **300 m²** y el diseño se define con vecinos y vecinales. La número **100** está en Balcarce y Ameghino."
+    },
+    {
+     "etiqueta": "El objetivo",
+     "titular": "Que no vuelva a juntarse basura",
+     "texto": "Buscan terminar con los **basurales crónicos**. Según la secretaria **Vanesa Di Bene**, un lugar deja de ser basural cuando la gente lo usa y lo siente propio."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-milei-debate-laje-feudale",
+   "cat": "ahora",
+   "volanta": "CRUCE EN X",
+   "titulo": "Milei quiere ver un debate entre Laje y Marcela Feudale",
+   "resumen": "Agustín Laje aceptó el desafío y el Presidente lo celebró en X. La locutora respondió con críticas, pero no dijo si iría. No hay fecha ni lugar.",
+   "fuente": "Perfil",
+   "url": "https://www.perfil.com/politica/milei-cito-en-x-la-aceptacion-de-laje-a-debatir-con-feudale-y-escribio-que-seria-un-evento-hermoso-ag9Gs0F9VCKj",
+   "fecha": "2026-12-26T21:09:00-03:00",
+   "tanda": "2026-12-26-2319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Mirarías un debate entre Laje y Feudale?",
+    "datoLocal": "Es el segundo capítulo de la semana: viene después de la entrevista de Milei con Pedro Rosemblat en la Casa Rosada.",
+    "ideaNota": "Preguntar en la peatonal qué dos personas les gustaría ver debatir y sobre qué tema"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/marcela-feudale-javier-milei-y-agustin-L7G2GGAIKFFMFDSPL6YSJV3EJY.jpg?auth=1251bdc1fcfef4b6ff2564e2282525c436d8045e9b7ff2a86caf13067caf250f&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Archivo / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://mendozatoday.com.ar/files/image/400/400867/6b304449640f1_992_558!.png?s=47b0707c3a9f0eb1d3cce7d1ae214d0f&d=1798254000",
+     "fuente": "Mendoza Today",
+     "credito": "Mendoza Today",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/kkcwtcebojd3ljrv4bqq7bah3i-entrevista-de-pedro-KKCWTCEBOJD3LJRV4BQQ7BAH3I.jpg?auth=5cb29a7b66193d97ae1bac12ad6eb682e7045853763ab77e474759df12203968&width=420&height=316&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Santiago Filipuzzi / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-milei-debate-laje-feudale-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tommyyo123 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo empezó el cruce",
+   "carrusel": [
+    {
+     "etiqueta": "El origen",
+     "titular": "Todo empezó por Hannah Arendt",
+     "texto": "Laje cuestionó la lectura que **Feudale** hizo de la filósofa y la llamó “la reidora de Tinelli”. **Sofía Caram** la defendió y lo desafió a debatir."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "Feudale contestó, pero no confirmó",
+     "texto": "Le recordó a **Milei** errores en sus discursos y su postura sobre **Malvinas**. A **Laje** le reprochó quedarse en cómo pronunció el apellido de Arendt."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-lanus-mellizos-abuela-comisaria",
+   "cat": "noticias",
+   "volanta": "LANÚS",
+   "titulo": "Vio a sus nietos en el video de un robo y los llevó a la comisaría",
+   "resumen": "Son mellizos de 9 años y habrían participado del asalto a una conductora en Lanús. Por la edad no son punibles y volvieron con sus padres.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/seguridad/dos-mellizos-de-9-anos-fueron-entregados-a-la-policia-por-su-abuela-que-los-reconocio-en-las-nid26122026/",
+   "fecha": "2026-12-26T18:34:00-03:00",
+   "tanda": "2026-12-26-2319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué habrías hecho en el lugar de la abuela?",
+    "datoLocal": "La ley que rige desde septiembre baja la edad de imputabilidad a 14 años. Con 9, la Justicia penal no puede juzgarlos.",
+    "ideaNota": "Hablar con especialistas en niñez de Rosario: qué pasa cuando un chico de esa edad aparece en un delito"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-robo-quedo-registrado-por-una-camara-de-ALC6F7HB3FHN3C65H4R5BD4M3Y.jpg?auth=5b96e098b8d5463d39964725aaa79d46fe366253aa8ee8be9e43bb63a7b69b72&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Cámara de seguridad / La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-lanus-mellizos-abuela-comisaria-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: WebTechExperts / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué dice la ley con esa edad",
+   "carrusel": [
+    {
+     "etiqueta": "El robo",
+     "titular": "Cinco chicos y dos armas",
+     "texto": "Una mujer de **46 años** volvía de un acto escolar cuando la rodearon **cinco chicos**, dos de ellos armados. Se llevaron la camioneta, que después apareció."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Desde los 14 años hay sanción penal",
+     "texto": "La **ley vigente desde septiembre** fija ese piso. La participación de los mellizos es **presunta** y el caso lo lleva la fiscal juvenil **Natalia Milione**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-misiones-condenado-vacaciones-brasil",
+   "cat": "noticias",
+   "volanta": "POLÉMICA",
+   "titulo": "Condenado a 7 años, la Justicia lo dejó irse un mes a Brasil",
+   "resumen": "Un juez de Misiones le dio permiso para vacacionar en Capão da Canoa hasta el 20 de enero. La Fiscalía se había opuesto.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/sucesos/brasil-misiones-libertadcondicional-homicidioengradodetentativa-tribunalpenaldosdeposadas-vacaciones_0_ENLSvZnYmb.html",
+   "fecha": "2026-12-26T10:29:00-03:00",
+   "tanda": "2026-12-26-2319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece bien que un condenado pueda salir de vacaciones?",
+    "datoLocal": "El caso es de Posadas. El permiso se firmó el 18 de diciembre, y las notas no informan cómo lo fundamentó el juez.",
+    "ideaNota": "Consultar a un penalista de Rosario qué puede y qué no puede hacer alguien con libertad condicional"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2022/03/15/4oAarMBg7_1300x655__2.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/RCSUvuQBZod0qMF-9e8Ck1f0O7ZjRGTMmCdONLgthPg/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4MjEzMjMxNDIxLWtmM2Z1by5qcGVn",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-misiones-condenado-vacaciones-brasil-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 1857643 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué le exigió el juez",
+   "carrusel": [
+    {
+     "etiqueta": "La condena",
+     "titular": "Le disparó a un amigo en 2021",
+     "texto": "**Santiago Negrete** baleó en la mandíbula a **Manuel Sánchez**, de 19 años, en Posadas. En 2024 aceptó la pena en un juicio abreviado por **tentativa de homicidio**."
+    },
+    {
+     "etiqueta": "El permiso",
+     "titular": "Treinta días y aviso al volver",
+     "texto": "Va del **20 de diciembre al 20 de enero**. Tiene que avisar apenas regrese, y el tribunal notificó a **Migraciones** y al **Patronato de Liberados**."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-reconquista-puerto-crecida-parana",
    "cat": "alerta",
@@ -1481,63 +1847,6 @@
    ]
   },
   {
-   "id": "2026-12-26-giuliani-denuncia-maduro-justicia-argentina",
-   "cat": "noticias",
-   "volanta": "GIULIANI",
-   "titulo": "Denuncian a Maduro en la Argentina por el caso Giuliani",
-   "resumen": "Un abogado pidió que la Justicia federal investigue presuntas torturas y desaparición forzada del argentino preso en Venezuela.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/26/denunciaron-ante-la-justicia-argentina-a-nicolas-maduro-y-a-delcy-rodriguez-por-la-detencion-de-german-giuliani-en-venezuela/",
-   "fecha": "2026-12-26T18:53:00-03:00",
-   "tanda": "2026-12-26-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué más debería hacer la Argentina por Giuliani?",
-    "datoLocal": "La denuncia pide que se actúe durante la feria de enero para saber cómo está de salud.",
-    "ideaNota": "Entrevistar a un docente de Derecho Internacional de la UNR sobre qué puede hacer la Justicia argentina"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/01/609911_landscape.jpg",
-     "fuente": "iProfesional",
-     "credito": "iProfesional",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/PWEWC2GKFJH6XKFGNP2PROWESM.jpg?auth=f1eac8d8525675bf011dccc5c624f89d47fb4bb753f002ca37547a695b523ccc&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-giuliani-denuncia-maduro-justicia-argentina-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué pide la denuncia",
-   "carrusel": [
-    {
-     "etiqueta": "La denuncia",
-     "titular": "También apunta a Rodríguez y a Cabello",
-     "texto": "La presentó el abogado **Jorge Monastersky** contra **Nicolás Maduro, Delcy Rodríguez y Diosdado Cabello**. Falta que se definan el juzgado y la fiscalía."
-    },
-    {
-     "etiqueta": "El caso",
-     "titular": "Condenado a 30 años",
-     "texto": "Giuliani está detenido desde el **22 de mayo de 2025**. Este mes lo condenaron a **30 años** y quedó afuera de un indulto que alcanzó a **1.007 personas**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-messi-goleador-argentino-2026",
    "cat": "deporte",
    "volanta": "MESSI",
@@ -2203,63 +2512,6 @@
    ]
   },
   {
-   "id": "2026-12-26-fuga-control-funes-fisherton",
-   "cat": "noticias",
-   "volanta": "FUNES",
-   "titulo": "Esquivó un control en Funes y lo frenaron casi 4 km después",
-   "resumen": "Un hombre de 45 años no quiso mostrar los papeles del auto en la exruta 9 y escapó. Terminó detenido cerca de Fisherton, la noche de Navidad.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/navidad-la-comisaria-se-escapo-un-control-funes-y-lo-arrestaron-fisherton-n10299620.html",
-   "fecha": "2026-12-26T11:42:00-03:00",
-   "tanda": "2026-12-26-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te pararon en algún control estas Fiestas? ¿Cómo fue?",
-    "datoLocal": "La fuga arrancó en la zona de la exruta 9 y Salto Grande y terminó en Casacuberta al 8800, ya en Rosario.",
-    "ideaNota": "Acompañar un operativo de control en el ingreso a Rosario durante el fin de semana de Año Nuevo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ed39b96c833736bc43d5be11043388d6/adjuntos/203/imagenes/103/614/0103614504/detenido-casacuberta-8800-1.jpg",
-     "fuente": "La Capital",
-     "credito": "Policía de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/940f09a71e803c35bba57dc7210c56e3/adjuntos/203/imagenes/103/614/0103614474/detenido-casacuberta-8800-2.jpeg?2026-12-26-11-14-09",
-     "fuente": "La Capital",
-     "credito": "Policía de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-fuga-control-funes-fisherton-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: diegoparra / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá dónde terminó la escapada",
-   "carrusel": [
-    {
-     "etiqueta": "La fuga",
-     "titular": "De la exruta 9 a Casacuberta al 8800",
-     "texto": "Iba en un **Chevrolet Onix**. Lo alcanzaron después de las **23 del viernes**, tras casi **4 kilómetros** de recorrido."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Quedó en la comisaría 23ª",
-     "texto": "Lo arrestaron por **desobediencia** y **resistencia a la autoridad**. La nota lo identifica como Julio M., sin dar el apellido."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-segunda-yegua-pozo-molino-blanco",
    "cat": "viral",
    "volanta": "ZONA SUR",
@@ -2329,282 +2581,6 @@
      "etiqueta": "Cómo está",
      "titular": "Una lesión leve y de vuelta a casa",
      "texto": "Tenía una **pequeña herida** en la parte trasera. Le dieron **antiinflamatorios y antibióticos**, y volvió con su dueño."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-prision-preventiva-banda-avionetas",
-   "cat": "noticias",
-   "volanta": "NARCOTRÁFICO",
-   "titulo": "Avionetas con cocaína: los diez detenidos seguirán presos",
-   "resumen": "El juez federal Walter Rodríguez les dictó la prisión preventiva. Entre los imputados hay un exjefe antinarcóticos de la Policía de Santa Fe y un expresidente comunal.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/prision-preventiva-los-10-detenidos-la-banda-que-traia-cocaina-avionetas-n681419",
-   "fecha": "2026-12-26T13:39:00-03:00",
-   "tanda": "2026-12-26-1417",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué controles te parece que faltan en las rutas y pistas de la provincia?",
-    "datoLocal": "Uno de los trece allanamientos fue en Roldán, a pocos kilómetros de Rosario. Los otros, en Santa Fe, Laguna Paiva, Esperanza, Huanqueros y San Justo.",
-    "ideaNota": "Consultar a un especialista cómo se controlan las pistas rurales en la provincia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.cfin.com.ar/wp-content/uploads/2026/12/pdi-narcotrafico-cocaina1-1024x615.jpeg",
-     "fuente": "CFIN",
-     "credito": "CFIN",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/d5c0e488467cef01b5e87d0e1eca2a50/adjuntos/204/imagenes/103/611/0103611362/642x0/smart/01.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "PDI Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/288cf571dd523dd764aabed7ac57110e/adjuntos/204/imagenes/103/611/0103611342/642x0/smart/3db37f65-d0be-4e92-90be-6e1ee245aa3a.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a6634ee4cc35c411cdeaa99598a8c8f3/adjuntos/204/imagenes/103/611/0103611358/642x0/smart/03.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "PDI Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-prision-preventiva-banda-avionetas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: InsightPhotography / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué los acusan",
-   "carrusel": [
-    {
-     "etiqueta": "La causa",
-     "titular": "910 kilos de cocaína secuestrados",
-     "texto": "El fiscal **Roberto Salúm** los acusa de asociación ilícita, contrabando agravado con aeronaves y tráfico. Hubo **trece allanamientos** de la PDI y Gendarmería."
-    },
-    {
-     "etiqueta": "Los nombres",
-     "titular": "Un expolicía y un exjefe comunal",
-     "texto": "Fuentes judiciales señalan como jefe a **Martín Mansilla**, ex Antinarcóticos. También está imputado **Walter Sola**, de Villa Saralegui. Todavía **no hay condena**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-agua-norte-noroeste-buzos-acueducto",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "Buzos en la toma del Paraná: norte y noroeste, con poca agua",
-   "resumen": "Aguas Santafesinas frenó el bombeo este sábado, de 8 a 12, para revisar el ingreso del acueducto en Baigorria. La presión se recupera de a poco y algunas casas pueden tardar más.",
-   "fuente": "Radiofónica",
-   "url": "https://radiofonica.com/manana-de-sabado-con-poca-agua-en-el-norte-y-noroeste-de-rosario-a-que-se-debio-el-corte/",
-   "fecha": "2026-12-26T13:10:00-03:00",
-   "tanda": "2026-12-26-1318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ya te volvió el agua? Contanos desde qué barrio",
-    "datoLocal": "Alcanza al norte y noroeste de Rosario, sobre todo a casas sin tanque. También estaban avisadas Baigorria, Bermúdez y San Lorenzo. Reclamos por WhatsApp: 341 695 0008.",
-    "ideaNota": "Recorrer la zona norte y preguntar a los vecinos cuándo les volvió la presión"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pregon.me/wp-content/uploads/2026/12/planta-potabilizadora.jpg",
-     "fuente": "Pregón",
-     "credito": "Pregón",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://static.wixstatic.com/media/27dad6_66b2085666704e698b0454540b007d14~mv2.jpg",
-     "fuente": "El Ojo Informativo",
-     "credito": "El Ojo Informativo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/10/aguas_arroyitas.jpg_815021172.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/09/aguas-santafesinas-cortes-servicio-1024x614.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-agua-norte-noroeste-buzos-acueducto-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Jana / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cuándo vuelve la presión",
-   "carrusel": [
-    {
-     "etiqueta": "Por qué",
-     "titular": "Revisión bajo el agua",
-     "texto": "Los buzos tenían que inspeccionar la **reja y la cámara** por donde entra el agua del río. Para hacerlo había que parar el bombeo, programado de **8 a 12**."
-    },
-    {
-     "etiqueta": "Qué hacer",
-     "titular": "Si sale turbia, dejala correr",
-     "texto": "El servicio vuelve **en forma gradual**. Si la canilla larga agua turbia, dejala abierta unos minutos. Consultas por WhatsApp al **341 695 0008**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-newells-berizzo-primera-practica",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Berizzo ya trabaja en Newell’s: 33 jugadores en su primera práctica",
-   "resumen": "El DT arrancó la pretemporada este sábado en el Centro Griffa, con Faravelli entre los presentes. El grupo entrena hasta el miércoles 30 y retoma el 2 de enero.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/deportes/berizzo-inicio-su-ciclo-en-newells-con-33-futbolistas-en-el-primer-dia-de-pretemporada_625147",
-   "fecha": "2026-12-26T13:04:00-03:00",
-   "tanda": "2026-12-26-1318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le pedís a la Lepra de Berizzo para 2027?",
-    "datoLocal": "Newell’s se entrena en el Centro Griffa, en Bella Vista. Contrera se suma el 2 de enero; Salcedo y Ramírez, con licencia hasta el lunes 4.",
-    "ideaNota": "Preguntar a hinchas en el Parque qué equipo esperan ver con Berizzo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/berizzo-newells-pretemporada-2-1024x683.jpg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/pretemporada-newells-2027-1024x683.jpg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/85384d8d-51ad-40ef-b769-1fb028c69ed9.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/faravelli-newells-1-1024x683.jpg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-newells-berizzo-primera-practica-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: garten-gg / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes estuvieron y quiénes faltan",
-   "carrusel": [
-    {
-     "etiqueta": "El arranque",
-     "titular": "Faravelli y Cóccaro, en el grupo",
-     "texto": "El presidente Ignacio Boero presentó al DT ante el plantel. Entre los **33 futbolistas** estuvieron **Faravelli**, Cóccaro, Regiardo, Escobar y Soñora."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Pausa corta y vuelta en enero",
-     "texto": "Entrenan hasta el **miércoles 30** y regresan el **sábado 2 de enero** a la tarde. Ese día se suma Contrera; Salcedo y Ramírez tienen permiso hasta el **lunes 4**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-gordo-lauty-crimen-via-honda",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Crimen de Vía Honda: un llamado al 911 terminó con un detenido",
-   "resumen": "Un hombre de 25 años, apodado “Gordo Lauty”, fue arrestado en la tarde de Navidad en Centeno al 3700. Tenía pedido de captura por el homicidio de Daniel Espíndola; todavía falta que la Justicia defina su situación.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/detenido-navidad-cayo-el-gordo-lauty-buscado-el-crimen-un-joven-via-honda-n10299600.html",
-   "fecha": "2026-12-26T08:59:00-03:00",
-   "tanda": "2026-12-26-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Llamaste alguna vez al 911? Contanos cómo te respondieron",
-    "datoLocal": "La detención fue en Centeno al 3700, cerca de barrio Alvear. El crimen había sido el 23 en la zona de Espinosa y Cerrillos, en Vía Honda.",
-    "ideaNota": "Volver a Vía Honda y preguntarles a los vecinos cómo siguen después del crimen"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2cca8bd09ba78d7e558617627a43b988/adjuntos/203/imagenes/103/614/0103614074/gordo-lauty.jpg",
-     "fuente": "La Capital",
-     "credito": "Policía de Santa Fe",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5ce4f446d91d9da177738fdeaf33a06c/adjuntos/203/imagenes/101/944/0101944478/1200x675/smart/hecajpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital (Hospital Clemente Álvarez)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/09/policia-santa-fe.jpeg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo dieron con el sospechoso",
-   "carrusel": [
-    {
-     "etiqueta": "La detención",
-     "titular": "Cayó en plena tarde de Navidad",
-     "texto": "Fue el viernes 25, cerca de las **15.30**. El Comando Radioeléctrico confirmó que tenía una **orden de detención** vigente y lo llevó a la **comisaría 21ª**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Qué investiga la fiscal Vigo",
-     "texto": "A Espíndola le dispararon por la espalda el **miércoles 23** a la noche y murió en el **Heca**. El detenido es sospechoso: no hay condena ni culpabilidad probada."
     }
    ]
   }
