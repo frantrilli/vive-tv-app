@@ -1,7 +1,535 @@
 {
- "actualizado": "2026-12-27T14:20:54-03:00",
- "tanda": "2026-12-27-1420",
+ "actualizado": "2026-12-27T15:18:57-03:00",
+ "tanda": "2026-12-27-1518",
  "items": [
+  {
+   "id": "2026-12-27-mpa-destruyo-6039-armas",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Más de 6.000 armas a destrucción: la cifra más alta en Santa Fe",
+   "resumen": "El Ministerio Público de la Acusación mandó a inutilizar 6.039 armas durante 2026, casi 900 más que el año anterior. También descartó 155.000 municiones.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/cifra-record-2026-el-mpa-destruyo-6039-armas-fuego-y-155000-municiones-n681485",
+   "fecha": "2026-12-27T14:51:00-03:00",
+   "tanda": "2026-12-27-1518",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que hay menos armas en la calle que hace un año?",
+    "datoLocal": "En el trabajo participaron las cinco fiscalías regionales de la provincia, entre ellas la de Rosario.",
+    "ideaNota": "Preguntar en la Fiscalía Regional de Rosario cuántas de esas armas salieron de causas de la ciudad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/4bbf66f55c6ae2688b67e3b4cd743e18/adjuntos/268/imagenes/003/230/0003230913/armas-fuego-provincia-santa-fejpeg.jpeg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/19e4186c5e4920ba90de67fdcfa68f06/adjuntos/203/imagenes/100/003/0100003120/642x0/smart/armas2jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/94ed7a698e7d60ee4d881161366ba015/adjuntos/203/imagenes/100/003/0100003118/1200x675/smart/armasjpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-mpa-destruyo-6039-armas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto creció en un año",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "De 5.170 a 6.039 en un año",
+     "texto": "Las armas enviadas a destruir subieron **16,8%**. En municiones el salto fue mayor: de 93.000 a **155.000**, un **66,7%** más que en 2025."
+    },
+    {
+     "etiqueta": "Cómo se hace",
+     "titular": "Fiscalías, TOE y Renar",
+     "texto": "Lo ejecuta el **Departamento de Gestión de Armas** del MPA junto con las **cinco fiscalías regionales**. Colaboran la Tropa de Operaciones Especiales y el **Renar**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-narcoavionetas-quien-es-quien",
+   "cat": "noticias",
+   "volanta": "NARCOTRÁFICO",
+   "titulo": "Narcoavionetas: qué papel le asigna la Fiscalía a cada acusado",
+   "resumen": "Hay diez detenidos y cuatro prófugos. La acusación ubica a un exjefe comunal santafesino, a sus dos hijos, a un abogado y a un policía. La causa sigue abierta.",
+   "fuente": "Pregón",
+   "url": "https://pregon.me/narcoavionetas-campos-combustible-exjefe-comunal-rol-fiscalia-roldan/",
+   "fecha": "2026-12-27T13:40:00-03:00",
+   "tanda": "2026-12-27-1518",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué controles harían falta en las pistas y campos de la región?",
+    "datoLocal": "La investigación incluyó allanamientos en Roldán, a pocos kilómetros de Rosario.",
+    "ideaNota": "Recorrer Roldán y consultar a productores si vieron vuelos raros en la zona"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pregon.me/wp-content/uploads/2026/12/cargamento-cocaina.webp",
+     "fuente": "Pregón",
+     "credito": "Pregón",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/a290a2c3d3e3cfe2cb9252e8f4272c4a/adjuntos/268/imagenes/003/982/0003982330/1200x0/smart/el-momento-que-pdi-y-fuerzas-federales-contaron-los-900-kilos-cocaina-secuestrados-la-causa.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/427ec19abca571250e739eddcbbc5cda/adjuntos/268/imagenes/003/953/0003953717/1200x0/smart/2026-06-22-avioneta-cayastacito.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/1fc24c5497fbeac90585f615743dc104/adjuntos/268/imagenes/003/826/0003826833/1200x0/smart/comuna-villa-saraleguijpg.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-narcoavionetas-quien-es-quien-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: TheOtherKev / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé quién haría cada tarea",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "Campos, nafta y vehículos",
+     "texto": "Según la Fiscalía, **Walter Sola**, exjefe comunal de Villa Saralegui, manejaba la **logística en tierra**. A sus hijos les atribuyen conseguir **campos y combustible**."
+    },
+    {
+     "etiqueta": "Los otros roles",
+     "titular": "Un abogado y un policía",
+     "texto": "Al abogado lo señalan por **pagar el combustible** en efectivo y al policía por **prestar su auto**. Los diez tienen **prisión preventiva**; no hay condena en esta causa."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-parana-san-lorenzo-538",
+   "cat": "alerta",
+   "volanta": "SAN LORENZO",
+   "titulo": "San Lorenzo: el Paraná frenó en 5,38, a 32 cm de la evacuación",
+   "resumen": "El río está por encima del nivel de alerta, pero no varió en las últimas horas. Protección Civil no registra evacuados en el departamento.",
+   "fuente": "Pregón",
+   "url": "https://pregon.me/el-parana-se-mantiene-estable-en-san-lorenzo-y-a-32-centimetros-del-nivel-de-evacuacion/",
+   "fecha": "2026-12-27T13:55:00-03:00",
+   "tanda": "2026-12-27-1518",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís cerca del río? Mandanos cómo está tu zona",
+    "datoLocal": "En el puerto de San Lorenzo el alerta arranca en 5,20 metros y la evacuación en 5,70. Emergencias: 911 y 107.",
+    "ideaNota": "Ir a la costa de San Lorenzo y mostrar hasta dónde llegó el agua"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pregon.me/wp-content/uploads/2026/12/creciente-rio-parana.png",
+     "fuente": "Pregón",
+     "credito": "Pregón",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2fa92f75b7fd7c8eab16c0428372a4ad/adjuntos/203/imagenes/103/613/0103613411/1200x675/smart/crecida-del-parana.png",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-parana-san-lorenzo-538-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: violetta / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto falta para la evacuación",
+   "carrusel": [
+    {
+     "etiqueta": "La medición",
+     "titular": "18 cm arriba del alerta",
+     "texto": "El puerto de San Lorenzo marca **5,38 metros**. El alerta empieza en **5,20** y la evacuación, en **5,70**. La tendencia es **estable**."
+    },
+    {
+     "etiqueta": "La situación",
+     "titular": "Sin familias evacuadas",
+     "texto": "El último parte provincial, el **número 13**, no reporta evacuados ni autoevacuados en el departamento. Ante una urgencia hay que llamar al **911** o al **107**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-obras-hidricas-paralizadas",
+   "cat": "noticias",
+   "volanta": "INUNDACIONES",
+   "titulo": "En plena crecida, denuncian 15 obras contra inundaciones frenadas",
+   "resumen": "La organización Fuerza Suma sostiene que hay casi $340.000 millones del fondo hídrico sin usar. Apunta al ministro Luis Caputo. La nota no incluye una respuesta del Gobierno.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/fenomeno-el-nino-denuncian-15-obras-hidricas-paralizadas-y-340000-millones-ejecutar-n681484",
+   "fecha": "2026-12-27T14:37:00-03:00",
+   "tanda": "2026-12-27-1518",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué obra contra el agua hace falta en tu barrio?",
+    "datoLocal": "Las proyecciones del INA indican que Santa Fe, Paraná y La Paz podrían superar en enero la cota de evacuación.",
+    "ideaNota": "Relevar qué obras hídricas están pendientes en Rosario y la región"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/fe248840d9149e32e74abf30d848cd42/adjuntos/268/imagenes/003/982/0003982287/739x0/smart/fenomeno-el-nino-chaco2.jpeg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/d4e787f466e37468c896903410ed3a1b/adjuntos/268/imagenes/003/982/0003982608/992x0/smart/fenonemo-el-nino-corrientes2.avif",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://bichosdecampo.com/wp-content/uploads/2025/11/rio-salado.webp",
+     "fuente": "Bichos de Campo",
+     "credito": "Bichos de Campo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://bichosdecampo.com/wp-content/uploads/2026/10/caminos-rurales-inundacion-9-de-julio-1.jpeg",
+     "fuente": "Bichos de Campo",
+     "credito": "Bichos de Campo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/46619f096435ad66c8ac8b34360ba918/adjuntos/268/imagenes/003/917/0003917225/1200x675/smart/luis-caputo-dolar-2025.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-obras-hidricas-paralizadas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jsptoa / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate dónde estaría esa plata",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "La plata, prestada al Tesoro",
+     "texto": "El informe cita datos del **INA**: hasta junio había **$339.993 millones** acumulados y el **85,5%** estaba colocado en letras del Tesoro Nacional."
+    },
+    {
+     "etiqueta": "Lo que piden",
+     "titular": "Emergencia y obras en marcha",
+     "texto": "Reclaman la **emergencia hídrica nacional**, retomar las **15 obras** y usar un crédito de **US$200 millones** del Banco Mundial. También, rendición de cuentas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-santo-tome-las-vegas-murio",
+   "cat": "noticias",
+   "volanta": "SANTO TOMÉ",
+   "titulo": "Santo Tomé: murió el investigado por las quemaduras de su pareja",
+   "resumen": "Tenía 23 años y falleció el sábado a la noche en el hospital Cullen. La mujer, de 29, sigue internada. La Justicia todavía busca precisar qué pasó en la madrugada de Navidad.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/santo-tome-murio-el-hombre-que-se-prendio-fuego-navidad-junto-su-pareja-n681477",
+   "fecha": "2026-12-27T13:08:00-03:00",
+   "tanda": "2026-12-27-1518",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés las líneas de ayuda ante la violencia de género?",
+    "datoLocal": "Si vos o alguien cercano sufre violencia de género, la línea 144 atiende las 24 horas. Ante una emergencia, 911.",
+    "ideaNota": "Consultar a especialistas cómo pedir ayuda y acompañar a una víctima"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/050a2cb4c3b1ad54f56d19e6311a14dd/adjuntos/268/imagenes/003/951/0003951996/1200x675/smart/guardia-hospital-cullen.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/86319593c29340c03800c752de72ae0e/adjuntos/268/imagenes/003/966/0003966156/1200x0/smart/hospital-cullen-ambulancia.jpeg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2025/05/19/FtzuWYmpI_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/hospital-cullen.png",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-santo-tome-las-vegas-murio-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: StockSnap / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo sigue la investigación",
+   "carrusel": [
+    {
+     "etiqueta": "La mujer",
+     "titular": "Sigue en la sala de Quemados",
+     "texto": "Tiene lesiones en el **15% del cuerpo**, sobre todo en la cara y el pecho. Está internada en el **hospital Cullen**, bajo observación médica."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Qué investiga la Fiscalía",
+     "texto": "El caso se abrió como posible **tentativa de femicidio**. El fiscal **Andrés Marchi** pidió peritajes en la casa y volver a escuchar a la **madre de la mujer**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-nueva-pompeya-seis-robos",
+   "cat": "viral",
+   "volanta": "SANTA FE",
+   "titulo": "Seis robos en un mes: ahora los curas hacen guardia de madrugada",
+   "resumen": "Pasa en la parroquia del barrio Nueva Pompeya, en la capital provincial. No pueden pagar un sereno y se turnan para recorrer el predio.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/seis-robos-menos-un-mes-una-parroquia-santa-fe-los-sacerdotes-hacen-guardia-evitar-nuevos-ataques-n681466",
+   "fecha": "2026-12-27T12:17:00-03:00",
+   "tanda": "2026-12-27-1518",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se organizan con tus vecinos para cuidar el barrio?",
+    "datoLocal": "La parroquia está en avenida Peñaloza al 8200, en la ciudad de Santa Fe. Hoy también hubo un intento de robo en una iglesia de Santo Tomé.",
+    "ideaNota": "Visitar una parroquia de Rosario que haya sufrido robos y contar cómo se cuida"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/fad87730a0847e2b44ef7d656f03e035/adjuntos/268/imagenes/003/982/0003982597/1200x675/smart/robo-parroquia-nueva-pompeya-santa-fe-2.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/b8a0940302c4e4317b6a27b67dc58003/adjuntos/268/imagenes/003/982/0003982600/1200x0/smart/robo-parroquia-nueva-pompeya-santa-fe-5-padre-tito.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/e588d59e418f8b25bf22b283f65e0822/adjuntos/268/imagenes/003/982/0003982598/1200x0/smart/robo-parroquia-nueva-pompeya-santa-fe-3.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-nueva-pompeya-seis-robos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ClickerHappy / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se llevaron en Nochebuena",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se llevaron",
+     "titular": "De herramientas a la cocina",
+     "texto": "Entraron por el techo del salón en obra. Primero faltaron **herramientas**; entre el **23 y el 24**, una cocina, un microondas, una pava eléctrica y una **batidora**."
+    },
+    {
+     "etiqueta": "La guardia",
+     "titular": "Recorren hasta las 2 o las 3",
+     "texto": "El **padre Tito**, otro sacerdote y un diácono vigilan el lugar. No hicieron la denuncia: dicen que están **cansados de denunciar** sin resultados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-jubilados-bono-enero-calendario",
+   "cat": "ahora",
+   "volanta": "JUBILADOS",
+   "titulo": "Jubilados: la mínima con bono será de $530.694 en enero",
+   "resumen": "El refuerzo sigue en $70.000 y los haberes suben 1,52%. Los pagos van del 11 al 29 de enero, según el monto y la terminación del DNI.",
+   "fuente": "A24",
+   "url": "https://www.a24.com/previsional/javier-milei-oficializo-un-bono-70000-jubilados-enero-2027-y-el-calendario-pagos-n1629765",
+   "fecha": "2026-12-27T09:30:00-03:00",
+   "tanda": "2026-12-27-1518",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto se te va por mes en remedios y comida?",
+    "datoLocal": "Quienes cobran la mínima tienen fecha entre el 11 y el 22 de enero. El día exacto se consulta en Mi Anses.",
+    "ideaNota": "Preguntar a jubilados en un centro de Rosario para qué les alcanza el haber"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2025/01/31/eu3RJjsor_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/09/18/BazX6kmAq_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-jubilados-bono-enero-calendario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Icsilviu / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuándo cobra cada grupo",
+   "carrusel": [
+    {
+     "etiqueta": "Las fechas",
+     "titular": "Del 11 al 29 de enero",
+     "texto": "Hasta la mínima: del **11 al 22**. Los que cobran más: del **25 al 29**. Las pensiones no contributivas: del **11 al 15 de enero**."
+    },
+    {
+     "etiqueta": "Los montos",
+     "titular": "Cuánto queda en mano",
+     "texto": "La mínima pasa a **$460.694** y con el bono llega a **$530.694**. La PUAM, con refuerzo, queda en **$438.555**. Si superás la mínima, el bono es **parcial**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-icardi-mi-principe-china",
+   "cat": "viral",
+   "volanta": "FARÁNDULA",
+   "titulo": "“Mi Príncipe”: la pista de Icardi sobre su bebé con la China",
+   "resumen": "El rosarino subió una foto navideña con las manos en la panza de la actriz. En las redes lo leyeron como la confirmación de un varón, aunque la pareja no lo anunció formalmente.",
+   "fuente": "A24",
+   "url": "https://www.a24.com/primiciasya/mauro-icardi-solto-una-frase-bomba-y-dejo-al-descubierto-el-sexo-del-bebe-que-espera-la-china-suarez-n1629819",
+   "fecha": "2026-12-27T14:02:00-03:00",
+   "tanda": "2026-12-27-1518",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué nombre les sugerís?",
+    "datoLocal": "Icardi nació en Rosario y ya es papá de Francesca e Isabella, sus hijas con Wanda Nara.",
+    "ideaNota": "Salir a la peatonal a pedir ideas de nombres para el bebé"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/465abf3ad0bd29c675ba218a6e55b5df/adjuntos/296/imagenes/009/869/0009869197/1200x675/smart/mauro-icardi-china-suarez.png",
+     "fuente": "A24",
+     "credito": "Instagram de Mauro Icardi / A24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/638bd0ed8523ce5a7b2e03072a727629/adjuntos/150/imagenes/043/839/0043839262/china.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-icardi-mi-principe-china-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: sebagee / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué escribió en la historia",
+   "carrusel": [
+    {
+     "etiqueta": "El posteo",
+     "titular": "Una frase en Instagram",
+     "texto": "Este domingo escribió **“Mi Reina, mi Príncipe”** sobre una foto con la China. El embarazo lo habían contado el **16 de diciembre**, con imágenes en la playa."
+    },
+    {
+     "etiqueta": "La versión previa",
+     "titular": "Ya se hablaba de un varón",
+     "texto": "La periodista **Karina Iavícoli** había dicho en **LAM** que esperan un nene. Ella ya es mamá de Rufina, Magnolia y Amancio."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-maestro-massa-cuatro-detenidos",
    "cat": "noticias",
@@ -678,63 +1206,6 @@
    ]
   },
   {
-   "id": "2026-12-27-autos-0km-140-mil-sin-vender",
-   "cat": "noticias",
-   "volanta": "AUTOS",
-   "titulo": "Hay 140.000 autos 0 km sin vender: ¿pueden bajar de precio?",
-   "resumen": "Es más de una cuarta parte de lo que se patenta en un año. El sector pidió una excepción para los modelos 2025 y, si no sale, podría haber rebajas.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/27/autos-2025-sin-vender-cuantos-son-y-que-podria-pasar-con-vehiculos-que-en-pocos-dias-dejaran-de-ser-0-km/",
-   "fecha": "2026-12-27T09:37:00-03:00",
-   "tanda": "2026-12-27-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Esperarías a enero para comprar un 0 km más barato?",
-    "datoLocal": "Si estás por comprar, preguntá el año del modelo: los 2025 que no se vendan pueden perder la condición de 0 km.",
-    "ideaNota": "Recorrer concesionarias de Rosario y preguntar cuántos 2025 quedan y con qué descuento"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/11/05/m_1793919428_96728.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/632824_landscape.jpg",
-     "fuente": "iProfesional",
-     "credito": "iProfesional",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-autos-0km-140-mil-sin-vender-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: garten-gg / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué puede pasar con los precios",
-   "carrusel": [
-    {
-     "etiqueta": "El número",
-     "titular": "Sobran unos 70.000 autos",
-     "texto": "Lo normal es tener stock para dos meses. Hoy hay **140.000 unidades**, casi el doble. Entre los que complican están unos **4.000 importados** modelo 2025."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Piden tiempo hasta abril",
-     "texto": "Las marcas quieren que los 2025 sigan siendo 0 km hasta **abril de 2027**, algo que en el sector ven difícil. Sin eso, podría haber **precios más bajos** a principios de año."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-karina-milei-corrientes-defensas",
    "cat": "ahora",
    "volanta": "INUNDACIONES",
@@ -918,71 +1389,6 @@
      "etiqueta": "La respuesta",
      "titular": "Se lo tomó con humor",
      "texto": "El futbolista compartió la imagen en sus historias y escribió: **“Cómo me voltearon con el gorrito”**. Entre las bromas, varios lo llamaron **“el Grinch”**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-tucuman-130-mm-balance",
-   "cat": "noticias",
-   "volanta": "TUCUMÁN",
-   "titulo": "130 milímetros en cinco horas: Tucumán limpia el barro",
-   "resumen": "La alerta terminó, pero hay familias evacuadas, techos volados y caminos dañados. El pico de lluvia fue en San Javier.",
-   "fuente": "Entérate Noticias",
-   "url": "https://www.enteratenoticias.com.ar/actualidad/tucuman-despues-del-temporal-130-mm-lluvia-viviendas-inundadas-familias-afectadas/",
-   "fecha": "2026-12-27T08:26:00-03:00",
-   "tanda": "2026-12-27-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia en Tucumán? Contanos cómo están",
-    "datoLocal": "Si vas de vacaciones a Tafí del Valle, la ruta 307 está abierta, con un arreglo provisorio en el km 17.",
-    "ideaNota": "Hablar con tucumanos que viven en Rosario sobre cómo la pasaron sus familias"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.enteratenoticias.com.ar/wp-content/uploads/2026/12/tucuman-temporal-1-1024x682.webp",
-     "fuente": "Entérate Noticias",
-     "credito": "Entérate Noticias",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/26/46869_alerta.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lmneuquen.com/p/b8d124f191aabc75060039faa628e6ce/adjuntos/195/imagenes/008/471/0008471222/1200x675/smart/proyecto-nuevo-1.jpg",
-     "fuente": "LM Neuquén",
-     "credito": "LM Neuquén",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-tucuman-130-mm-balance-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: PublicDomainPictures / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedaron los barrios",
-   "carrusel": [
-    {
-     "etiqueta": "Los daños",
-     "titular": "Un rescate y techos por el aire",
-     "texto": "En El Colmenar, bomberos sacaron a **una mujer y dos chicos** de una casa inundada. En Ticucho volaron **tres techos** y en Tafí Viejo hay al menos **12 familias** afectadas."
-    },
-    {
-     "etiqueta": "Las rutas",
-     "titular": "Cómo están los caminos",
-     "texto": "La **ruta 307** estuvo cortada varias horas y ya reabrió. También hubo trabajos de despeje en las que van a **Villa Nougués** y El Cadillal."
     }
    ]
   },
@@ -1377,63 +1783,6 @@
    ]
   },
   {
-   "id": "2026-12-27-oficios-arreglar-ropa-calzado",
-   "cat": "noticias",
-   "volanta": "BOLSILLO",
-   "titulo": "Arreglar en vez de comprar: zapateros y costureras, con más trabajo",
-   "resumen": "La ropa y el calzado nuevos quedaron caros y muchos optan por reparar. En un taller de Rosario los trabajos van de $30.000 a $40.000.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/zapateros-y-costureras-entre-los-oficios-tradicionales-que-mas-crecieron-en-2026/",
-   "fecha": "2026-12-27T10:17:00-03:00",
-   "tanda": "2026-12-27-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué fue lo último que mandaste a arreglar?",
-    "datoLocal": "El zapatero rosarino Jeremías Mendieta, con más de 20 años de oficio, dice que lo más pedido es pegar y coser.",
-    "ideaNota": "Pasar una mañana en una zapatería de barrio y ver qué lleva la gente"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/zapatero.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-oficios-arreglar-ropa-calzado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-oficios-arreglar-ropa-calzado-2.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: christels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto sale cada arreglo",
-   "carrusel": [
-    {
-     "etiqueta": "Los precios",
-     "titular": "Desde $5.000 un pegado",
-     "texto": "Cambiar la suela cuesta entre **$25.000 y $40.000**. Un ruedo simple, de **$5.500 a $9.000**. Son valores de **referencia**."
-    },
-    {
-     "etiqueta": "La otra cara",
-     "titular": "La industria produce menos",
-     "texto": "En nueve meses de 2026 cayó **18,6%** la actividad textil y **22,6%** la fabricación de calzado, según **ProTejer**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-tiempo-fin-de-ano-rosario",
    "cat": "noticias-am",
    "volanta": "EL TIEMPO",
@@ -1617,71 +1966,6 @@
      "etiqueta": "Cómo es",
      "titular": "Dos años y medio, a distancia",
      "texto": "Da el título de **Bachiller en Ciencias Sociales**. La colación fue en la **Sede de Gobierno** de la UNR."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-concordia-rio-uruguay-28-familias",
-   "cat": "alerta",
-   "volanta": "ENTRE RÍOS",
-   "titulo": "Concordia: 28 familias dejaron su casa y el río Uruguay sigue subiendo",
-   "resumen": "El pronóstico marca hasta 12,50 metros este domingo, la altura en la que empieza la evacuación. Salto Grande avisó que la suba va a continuar.",
-   "fuente": "Elonce",
-   "url": "https://www.elonce.com/sociedad/el-rio-uruguay-en-ascenso-preven-hasta-12-50-metros-en-concordia-y-28-familias-debieron-abandonar-sus-hogares.htm",
-   "fecha": "2026-12-26T23:10:00-03:00",
-   "tanda": "2026-12-27-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia o vacaciones reservadas en Concordia? Contanos",
-    "datoLocal": "Si viajás a la costa del Uruguay, consultá antes: piden no circular por zonas inundadas y respetar los cortes de calles.",
-    "ideaNota": "Llamar a rosarinos que tienen reservas en Concordia y Federación para saber si cambian de planes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://lt15concordia.com.ar/wp-content/uploads/2026/12/m-1798337205-73088.jpg",
-     "fuente": "LT15 Concordia",
-     "credito": "LT15 Concordia",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn3.r2820.com/s3i233/2026/12/r2820/images/02/91/81/2918136_102de2fd527ff5ac0fd498bcd0fc258d6a6e71cab0825a7575ebf6c3112dbfac/lg.webp",
-     "fuente": "R2820",
-     "credito": "R2820",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://saltograndeextra.com/wp-content/uploads/2024/05/represa-salto-grandejpg.webp",
-     "fuente": "Salto Grande Extra",
-     "credito": "Salto Grande Extra",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-concordia-rio-uruguay-28-familias-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Hermann / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la crecida",
-   "carrusel": [
-    {
-     "etiqueta": "Las familias",
-     "titular": "17 evacuadas y 11 por su cuenta",
-     "texto": "Las **17** que trasladó el municipio están en **Carretera La Cruz** y calle **Carriego**. Las otras **11** salieron de la zona de **Camba Paso**."
-    },
-    {
-     "etiqueta": "El río",
-     "titular": "La represa, con vertedero abierto",
-     "texto": "Este domingo larga entre **18.000 y 19.500 m³ por segundo**. A la mañana el río medía **11,61 metros** en Concordia."
     }
    ]
   },
@@ -1962,128 +2246,6 @@
    ]
   },
   {
-   "id": "2026-12-27-monotributo-reintegro-cuota",
-   "cat": "ahora",
-   "volanta": "TU BOLSILLO",
-   "titulo": "¿Pagás el monotributo por débito? En marzo te devuelven una cuota",
-   "resumen": "El reintegro de ARCA es automático y cubre solo el impuesto. Si pagaste los 12 meses de 2026 con débito, te toca completo.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/arca-devuelve-una-cuota-a-monotributistas-en-2027-requisitos-y-como-cobrarla/",
-   "fecha": "2026-12-27T08:49:00-03:00",
-   "tanda": "2026-12-27-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Pagás con débito o todavía hacés el VEP todos los meses?",
-    "datoLocal": "Vale para cualquier monotributista de Rosario. No hay que hacer ningún trámite: se acredita en la cuenta o la tarjeta con la que pagaste.",
-    "ideaNota": "Consultar a un contador rosarino por los errores que hacen perder el reintegro"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/arca.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://assets.iprofesional.com/assets/jpg/2025/04/595133_landscape.jpg",
-     "fuente": "iProfesional",
-     "credito": "iProfesional",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-monotributo-reintegro-cuota-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate si te toca y cuánto es",
-   "carrusel": [
-    {
-     "etiqueta": "Quiénes cobran",
-     "titular": "Todo o la mitad, según el caso",
-     "texto": "Con las **12 cuotas** de 2026 por débito, vuelve el **100%** de una. Si empezaste este año y pagaste en término de 6 a 11, es el **50%**. Los pagos por **VEP o transferencia** no cuentan."
-    },
-    {
-     "etiqueta": "Cuánto es",
-     "titular": "De $5.585 a $1,3 millones",
-     "texto": "La categoría **A** recibe **$5.585,77** y la **K**, en servicios, **$1.368.514,20**. Jubilación y obra social quedan afuera de la devolución."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-miami-vuelos-desvios",
-   "cat": "noticias",
-   "volanta": "VIAJES",
-   "titulo": "¿Volás a Miami? Desvían los vuelos y nadie explica bien por qué",
-   "resumen": "La autoridad aérea de EE.UU. habla de “operaciones especiales”. No hay aeropuertos cerrados ni vuelos suspendidos, pero crece la tensión con Cuba.",
-   "fuente": "Noticias Argentinas",
-   "url": "https://noticiasargentinas.com/internacionales/ee-uu--desvia-vuelos-hacia-miami-y-despliega-aviones-cisterna-cerca-de-cuba_a6b30ed07030377e86ab5822e",
-   "fecha": "2026-12-27T07:51:00-03:00",
-   "tanda": "2026-12-27-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés pasaje a Miami para estas vacaciones?",
-    "datoLocal": "Si viajás a Miami, Fort Lauderdale u Opa-locka, mirá el estado del vuelo antes de salir de Rosario. La medida alcanza a los arribos internacionales.",
-    "ideaNota": "Preguntar en agencias de viaje de Rosario si hubo consultas o cambios de pasajes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/N44GMQWDUFAI3AKPZ5CFITPHPA.jpg?auth=efe19aac5ea768338f9e818ec8ee57006885a8ec65415d2f8742f1af11bbfccd&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "AP / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/XQWJZWUW5JAYFLMYPZRHZIDWUY.JPG?auth=ad17909c8b6e824ce4866e859e29bf810bded0aacf90b7775b8e0399e4cbc7c9&smart=true&width=350&height=233&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/2ZWRQAOXRZAK3DSLKYL3MIJ63I.JPG?auth=813582b4ff5056d4eb1025bad7bae6d6e62a10d99ae031205278dfb71f207ab4&smart=true&width=350&height=233&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Brian Snyder / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-miami-vuelos-desvios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: TobiasRehbein / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué cambia si tenés pasaje",
-   "carrusel": [
-    {
-     "etiqueta": "Los vuelos",
-     "titular": "Llegan por rutas sobre el mar",
-     "texto": "La medida se extendió hasta este **domingo a las 21 de Miami**, las **23 en Argentina**, según Semanario Argentino. Podría prorrogarse otra vez. Los aeropuertos **siguen abiertos**."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Aviones militares en Florida",
-     "texto": "Al menos **22 aviones cisterna** se movieron a bases de Florida. Ninguna autoridad vinculó los desvíos con **Cuba** y **no hay una acción militar anunciada**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-drones-rutas-costa-atlantica",
    "cat": "ahora",
    "volanta": "VERANO",
@@ -2234,79 +2396,6 @@
      "etiqueta": "En el país",
      "titular": "La presidencial, en octubre",
      "texto": "Se vota el **24 de octubre** y, si hay balotaje, el **21 de noviembre**. Una fuente oficial calcula que **20 distritos** van a adelantar sus elecciones."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-asado-solidario-cronica",
-   "cat": "noticias",
-   "volanta": "SOLIDARIDAD",
-   "titulo": "Más de 700 personas compartieron el asado solidario de Nochebuena",
-   "resumen": "La cena que la Arquidiócesis de Rosario organiza hace 17 años reunió a unas 200 personas más que en 2025, en la parroquia Buen Pastor.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/asado-solidario-nochebuena-un-encuentro-donde-el-amor-el-otro-ganan-goleada-ano-ano-n10299652.html",
-   "fecha": "2026-12-27T06:05:00-03:00",
-   "tanda": "2026-12-27-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien que haya estado esa noche? Contanos su historia",
-    "datoLocal": "Fue en el predio de Laprida y Gálvez. En el refugio de Buen Pastor comen habitualmente unas 50 personas.",
-    "ideaNota": "Hablar con los asadores y los voluntarios que cocinaron en Nochebuena"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/dcfb86fc6f36e2d78a81a6fe2805300f/adjuntos/203/imagenes/103/615/0103615153/1200x675/smart/asado.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6947c2753923c3a4ebe92ed147599f3d/adjuntos/203/imagenes/103/615/0103615155/642x0/smart/asado-solidario2.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f2c438874f30e55fc97296e2e7ab8455/adjuntos/203/imagenes/103/607/0103607764/1200x675/smart/monsenor-martin.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/92576e84fee771a790a71ff14722fef3/adjuntos/203/imagenes/103/607/0103607765/642x0/smart/buen-pastor.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-asado-solidario-cronica-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: webandi / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá todo lo que fue a la parrilla",
-   "carrusel": [
-    {
-     "etiqueta": "La noche",
-     "titular": "Una mesa para más de 700",
-     "texto": "Trabajaron **150 voluntarios** y **20 asadores**. Antes de cenar hubo misa y bendición de la mesa, y la noche siguió con música."
-    },
-    {
-     "etiqueta": "Los números",
-     "titular": "Lo que se cocinó",
-     "texto": "Fueron **8 costillares**, **2 corderos** y **17 cajones de pollo**, además de lechones. Dos familias donaron **60 tablas** de picada, una por mesa."
     }
    ]
   },
@@ -2526,63 +2615,6 @@
      "etiqueta": "Seguridad",
      "titular": "El próximo desafío: el lavado",
      "texto": "Valoró la baja de **homicidios** en Rosario y dijo que ahora toca ir contra el **lavado de activos**, que es competencia de la **Justicia federal**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-social-zona-sud-handbol",
-   "cat": "deporte",
-   "volanta": "HANDBOL",
-   "titulo": "Social Zona Sud, campeón de handbol por primera vez en la A",
-   "resumen": "El equipo de Tablada le ganó 35 a 28 a Amistad y Unión la final del Clausura rosarino, después de haber perdido tres definiciones.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/handbol-social-zona-sud-destrono-amistad-y-union-y-bordo-su-primera-estrella-la-maxima-categoria-n10299632.html",
-   "fecha": "2026-12-27T07:00:00-03:00",
-   "tanda": "2026-12-27-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué club de barrio merece más difusión? Etiquetalo",
-    "datoLocal": "Es un club de barrio Tablada. La final se jugó en el Invencible Rosario.",
-    "ideaNota": "Visitar el club en Tablada y charlar con la DT Ailín Barcia y el plantel campeón"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/704e2b388eeb44352c25a94db959180b/adjuntos/203/imagenes/103/614/0103614647/642x0/smart/el-equipo-y-cuerpo-tecnico-social-celebran-el-titulo-obtenido-el-clausura.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/369f913300f206a99a0aa175dafdb63b/adjuntos/203/imagenes/103/614/0103614662/han1.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-social-zona-sud-handbol-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: gremly / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé a la DT del equipo campeón",
-   "carrusel": [
-    {
-     "etiqueta": "La final",
-     "titular": "Se cortó la racha",
-     "texto": "Venía de caer en **tres finales** entre 2024 y 2025, una de ellas ante el mismo rival. En semis había superado **27 a 23** a **Talleres**."
-    },
-    {
-     "etiqueta": "La DT",
-     "titular": "Ailín Barcia, 30 años",
-     "texto": "Dirige al equipo desde **2022** y además es **árbitra** y jugadora de **Nueva Aurora**. En mujeres, el campeón fue **Centro Asturiano**, 25 a 19 a Sagrado Corazón."
     }
    ]
   }
