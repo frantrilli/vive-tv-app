@@ -1,7 +1,511 @@
 {
- "actualizado": "2026-12-27T11:21:08-03:00",
- "tanda": "2026-12-27-1121",
+ "actualizado": "2026-12-27T12:20:21-03:00",
+ "tanda": "2026-12-27-1220",
  "items": [
+  {
+   "id": "2026-12-27-heca-donacion-sangre",
+   "cat": "ahora",
+   "volanta": "ROSARIO",
+   "titulo": "Música, comida y regalos: el Heca busca donantes para este lunes",
+   "resumen": "La colecta es el 28 de diciembre de 9 a 12 en Pellegrini 3205. Se puede ir con turno o sin anotarse.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/el-heca-realizara-una-jornada-especial-de-donacion-de-sangre-en-rosario-pid2575707",
+   "fecha": "2026-12-27T11:59:00-03:00",
+   "tanda": "2026-12-27-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Donaste sangre alguna vez? Contanos cómo fue",
+    "datoLocal": "Es en el Heca, Pellegrini 3205. Rosario necesita unos 50 donantes por día para sostener las reservas.",
+    "ideaNota": "Ir el lunes a la colecta y hablar con quienes donan por primera vez"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/sangreee-1200x675-6b3127ba882d0.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/09/heca.jpg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/d9954e077f52d492217ed504aad0f657/adjuntos/203/imagenes/100/169/0100169029/1200x675/smart/imagen-donacion-funesjpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-heca-donacion-sangre-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: rdelarosa0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los requisitos para donar",
+   "carrusel": [
+    {
+     "etiqueta": "La cita",
+     "titular": "Lunes de 9 a 12 en el Heca",
+     "texto": "Es en el Banco de Sangre, **Pellegrini 3205**. Reciben todos los grupos, pero hacen falta sobre todo donantes de **factor 0**."
+    },
+    {
+     "etiqueta": "Para donar",
+     "titular": "No vayas en ayunas",
+     "texto": "Tenés que estar sano, tener **desde 16 años** y pesar **al menos 50 kilos**. Llevá el DNI. Una donación puede ayudar a **tres personas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-messi-rey-de-america",
+   "cat": "deporte",
+   "volanta": "MESSI",
+   "titulo": "El premio que Messi nunca ganó: está entre los cuatro más votados",
+   "resumen": "El rosarino pelea el Rey de América con Paredes, el Flaco López y el paraguayo Gustavo Gómez. El ganador se conoce el 31 de diciembre.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/messi-paredes-y-flaco-lopez-entre-los-cuatro-mas-votados-para-el-premio-rey-de-america/",
+   "fecha": "2026-12-27T11:41:00-03:00",
+   "tanda": "2026-12-27-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A quién le das el Rey de América?",
+    "datoLocal": "Messi es rosarino y nunca tuvo este premio, que entrega el diario uruguayo El País desde 1986.",
+    "ideaNota": "Votación en la peatonal: Messi, Paredes, Flaco López o Gustavo Gómez"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/messi-2.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.elheraldo.co/resizer/v2/XMA5XEFNDVCKXMCNQCOIVBKWBI.jpg?smart=true&auth=46a13dfbf0a6ba91bf64ae257a3107b22ff620f67aa288bc2f8e4343459e2aff&width=1200&height=675",
+     "fuente": "El Heraldo",
+     "credito": "El Heraldo",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://caracoltv.brightspotcdn.com/dims4/default/3525286/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F4a%2F73%2Fbf5b4c3c43a9b91ad961bce0d0c4%2Fl-messi.jpg",
+     "fuente": "Gol Caracol",
+     "credito": "AFP / Gol Caracol",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "The White House / Dominio público",
+     "licencia": "libre",
+     "relacion": "protagonista"
+    }
+   ],
+   "carruselBajada": "Conocé a los rivales de Messi",
+   "carrusel": [
+    {
+     "etiqueta": "Los cuatro",
+     "titular": "Tres argentinos y un paraguayo",
+     "texto": "**Paredes** ganó tres títulos con Boca. **López** y **Gómez** levantaron la Libertadores y la Copa de Brasil con Palmeiras."
+    },
+    {
+     "etiqueta": "El premio",
+     "titular": "Se define el 31 de diciembre",
+     "texto": "También eligen al mejor DT, con **Scaloni** y **Arruabarrena** como candidatos. **Tevez** tiene el récord, con **tres** premios."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-litoral-pasos-paraguay-cerrados",
+   "cat": "alerta",
+   "volanta": "INUNDACIONES",
+   "titulo": "La crecida cerró cinco pasos con Paraguay y hay 10.000 evacuados",
+   "resumen": "El río Paraguay llegó a 9,48 metros en Clorinda, por encima del máximo de 1983. El cruce alternativo principal es Posadas-Encarnación.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/emergencia-en-el-litoral-mas-de-10-000-evacuados-y-pasos-cerrados-con-paraguay/",
+   "fecha": "2026-12-27T10:46:00-03:00",
+   "tanda": "2026-12-27-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o amigos en la zona inundada?",
+    "datoLocal": "Si viajás a Paraguay en auto, el puente de Clorinda no funciona: hay que cruzar por Posadas-Encarnación.",
+    "ideaNota": "Hablar con la comunidad paraguaya de Rosario: cómo están sus familias y cómo viajan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/agua.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/5TCJITB6WZEZDFDP4BWYZDYHS4.jpeg?auth=160f2d22fa4c636ba4df021c61c81117650019de5ffbacaba806d379f94463d6&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/24/37944_etwyeay.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-litoral-pasos-paraguay-cerrados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: trilemedia / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué cruces siguen abiertos",
+   "carrusel": [
+    {
+     "etiqueta": "Clorinda",
+     "titular": "Más de 1.200 familias evacuadas",
+     "texto": "El agua está **3,48 metros** arriba de la cota de evacuación. El INA prevé que pase los **10 metros**; las defensas están hechas para **10,50**."
+    },
+    {
+     "etiqueta": "Los cruces",
+     "titular": "Por dónde se puede pasar",
+     "texto": "Funcionan **Posadas-Encarnación** e **Ituzaingó-Ayolas**, este solo para autos y minibuses, de **8 a 21**. También hay balsas y lanchas suspendidas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-mar-del-plata-murio-policia",
+   "cat": "noticias",
+   "volanta": "MAR DEL PLATA",
+   "titulo": "Iban a una emergencia, volcó el patrullero y murió una policía",
+   "resumen": "El móvil chocó con un auto de madrugada, frente al shopping Los Gallegos. La otra persona que iba en el patrullero tuvo heridas leves.",
+   "fuente": "El Marplatense",
+   "url": "https://www.elmarplatense.com/murio-una-mujer-policia-tras-el-vuelco-de-un-patrullero-frente-al-shopping-los-gallegos",
+   "fecha": "2026-12-27T10:51:00-03:00",
+   "tanda": "2026-12-27-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hacés cuando escuchás una sirena en una esquina?",
+    "datoLocal": "Pasó en La Rioja y Belgrano, pleno centro de Mar del Plata, en plena temporada de verano.",
+    "ideaNota": "Consultar a Tránsito cómo hay que ceder el paso a un móvil en emergencia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://n2.cdnartic.ar/2jcP2urS5n601Ux7FGMTlFtbfZ4=/1200x630/smart/filters:format(jpeg):quality(70)/https://elmarplatense.cdnartic.ar/media/2026/12/choqur.webp",
+     "fuente": "El Marplatense",
+     "credito": "El Marplatense",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://infobrisas-s3.cdn.net.ar/s3i233/2026/12/infobrisas/images/02/91/83/2918398_8040402edc1957c55535e37bf78836b52762c3e84769995104fcc1cf6bf64121/lg.webp",
+     "fuente": "Infobrisas",
+     "credito": "Infobrisas",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://infobrisas-s3.cdn.net.ar/s3i233/2026/12/infobrisas/images/02/91/83/2918399_fbc97929e2588c2f22a7b497d84a6fbd985638dc60b4effd06b091e80f0b42eb/lg.webp",
+     "fuente": "Infobrisas",
+     "credito": "Infobrisas",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-mar-del-plata-murio-policia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: diegoparra / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe del choque",
+   "carrusel": [
+    {
+     "etiqueta": "El choque",
+     "titular": "Pasadas las 2 de la madrugada",
+     "texto": "Un **Ford Fiesta** impactó el lateral del patrullero, que **volcó**. La policía que manejaba murió en el **HPC**."
+    },
+    {
+     "etiqueta": "Qué se investiga",
+     "titular": "La alcoholemia dio negativa",
+     "texto": "La conductora del auto tenía los **papeles en regla**. Las causas **no están confirmadas** y hay **cámaras** que grabaron el impacto."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-salmon-saqueado-venta-redes",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Ofrecen en redes el salmón saqueado y piden no comprarlo",
+   "resumen": "Es la carga del camión que volcó el viernes en la Ruta 40, en Neuquén. Perdió la cadena de frío y no tiene control sanitario.",
+   "fuente": "La Gaceta",
+   "url": "https://www.lagaceta.com.ar/nota/1168704/seguridad/neuquen-saquearon-24-toneladas-salmon-ruta-40-ahora-lo-revenden-redes-sociales.html",
+   "fecha": "2026-12-27T12:02:00-03:00",
+   "tanda": "2026-12-27-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Comprarías comida por redes sin saber de dónde viene?",
+    "datoLocal": "La advertencia vale en cualquier ciudad: pescado sin frío ni trazabilidad es un riesgo para la salud.",
+    "ideaNota": "Preguntar en una pescadería de Rosario cómo reconocer un pescado en mal estado"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://assets.mdzol.com/social/2004846-ee4607b673.jpg",
+     "fuente": "MDZ",
+     "credito": "NA / MDZ",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/0a916032d469-produccion-intensiva-salmon-26012019-612319.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-salmon-saqueado-venta-redes-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: cattalin / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué es un riesgo",
+   "carrusel": [
+    {
+     "etiqueta": "El saqueo",
+     "titular": "24 toneladas en 90 minutos",
+     "texto": "Unas **500 personas** vaciaron el camión, que iba de **Chile a Brasil**. La policía hizo disparos disuasivos y después retrocedió."
+    },
+    {
+     "etiqueta": "Ahora",
+     "titular": "Aparece en grupos de Zapala",
+     "texto": "Las autoridades recomiendan **no comprarlo ni comerlo**. La carga estaba en tránsito aduanero: investigan la **Aduana** y la **Justicia**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-bajo-rosarino-cambios",
+   "cat": "noticias",
+   "volanta": "EL BAJO",
+   "titulo": "El Bajo cambia de cara: vuelve Berlín, pero con otro nombre",
+   "resumen": "El histórico bar del pasaje Simeoni reabriría como La Bodeguita, todavía sin fecha. Cerca avanza la obra de la Plaza de la Cooperación.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/un-negocio-con-us200-m-en-juego-un-hotel-de-lujo-que-se-agranda-y-la-peatonal-que-no-descansa/",
+   "fecha": "2026-12-27T08:00:00-03:00",
+   "tanda": "2026-12-27-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué recuerdo tenés de Berlín?",
+    "datoLocal": "Berlín funcionó casi 30 años en pasaje Simeoni 1128. El Concejo ya aprobó la excepción para que haya actividad nocturna.",
+    "ideaNota": "Recorrer el pasaje Simeoni con músicos y habitués que pasaron por Berlín"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/El-historico-bar-Berlin-volvera-a-tener-actividad-nocturna-pero-como-La-Bodeguita-1024x768-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2022/06/berlin-1024x576.png",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/bajo-rosarino-se-renueva-1024x576-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "Render / RedBoing",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/plaza-de-la-cooperacion-en-obra-1024x638-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "Render / RedBoing",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-bajo-rosarino-cambios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Daniel_Nebreda / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué más se viene en la zona",
+   "carrusel": [
+    {
+     "etiqueta": "La plaza",
+     "titular": "Juegos y mesas al aire libre",
+     "texto": "La renovación de la **Plaza de la Cooperación** está en marcha y se completaría en **2027**. Los dibujos de la obra son **ilustrativos**."
+    },
+    {
+     "etiqueta": "Lo que se proyecta",
+     "titular": "Un edificio donde estaba Don Alberto",
+     "texto": "Tendría **ocho pisos**, **30 departamentos** y un local gastronómico. Hacer más peatonal el pasaje es una **idea**, sin proyecto aprobado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-oficios-arreglar-ropa-calzado",
+   "cat": "noticias",
+   "volanta": "BOLSILLO",
+   "titulo": "Arreglar en vez de comprar: zapateros y costureras, con más trabajo",
+   "resumen": "La ropa y el calzado nuevos quedaron caros y muchos optan por reparar. En un taller de Rosario los trabajos van de $30.000 a $40.000.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/zapateros-y-costureras-entre-los-oficios-tradicionales-que-mas-crecieron-en-2026/",
+   "fecha": "2026-12-27T10:17:00-03:00",
+   "tanda": "2026-12-27-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué fue lo último que mandaste a arreglar?",
+    "datoLocal": "El zapatero rosarino Jeremías Mendieta, con más de 20 años de oficio, dice que lo más pedido es pegar y coser.",
+    "ideaNota": "Pasar una mañana en una zapatería de barrio y ver qué lleva la gente"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/zapatero.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-oficios-arreglar-ropa-calzado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-oficios-arreglar-ropa-calzado-2.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: christels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto sale cada arreglo",
+   "carrusel": [
+    {
+     "etiqueta": "Los precios",
+     "titular": "Desde $5.000 un pegado",
+     "texto": "Cambiar la suela cuesta entre **$25.000 y $40.000**. Un ruedo simple, de **$5.500 a $9.000**. Son valores de **referencia**."
+    },
+    {
+     "etiqueta": "La otra cara",
+     "titular": "La industria produce menos",
+     "texto": "En nueve meses de 2026 cayó **18,6%** la actividad textil y **22,6%** la fabricación de calzado, según **ProTejer**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-tiempo-fin-de-ano-rosario",
+   "cat": "noticias-am",
+   "volanta": "EL TIEMPO",
+   "titulo": "Tormentas el miércoles y alivio el 31: cómo viene fin de año",
+   "resumen": "Rosario tendrá dos días de unos 30 grados antes del cambio. Para la despedida del año esperan buen tiempo y menos calor.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/domingo-a-pleno-sol-y-29-en-rosario-como-sigue-hacia-fin-de-ano/",
+   "fecha": "2026-12-27T09:03:00-03:00",
+   "tanda": "2026-12-27-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Festejás el 31 adentro o al aire libre?",
+    "datoLocal": "El miércoles 30 es el día con posibles tormentas en Rosario. El jueves 31 pinta estable.",
+    "ideaNota": "Preguntar en la costanera cómo planea cada uno la noche del 31"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2024/02/Campeones-34-1024x683.jpg",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/05/clima-8-1.jpg",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-tiempo-fin-de-ano-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: RahulPandit / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá el pronóstico día por día",
+   "carrusel": [
+    {
+     "etiqueta": "Lunes y martes",
+     "titular": "Más nubes y hasta 31 grados",
+     "texto": "El lunes va de **18 a 30 grados**, con viento norte. El martes sube a **31** por la tarde."
+    },
+    {
+     "etiqueta": "Miércoles y jueves",
+     "titular": "El viento gira y afloja el calor",
+     "texto": "El **miércoles 30** puede haber tormentas. El **jueves 31** baja la temperatura: la máxima sería de unos **26 grados**."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-cine-gratis-isla-inventos",
    "cat": "noticias-am",
@@ -2017,404 +2521,6 @@
    ]
   },
   {
-   "id": "2026-12-26-san-lorenzo-descarrilo-tren-nca",
-   "cat": "noticias",
-   "volanta": "SAN LORENZO",
-   "titulo": "Tres vagones cisterna volcaron en San Lorenzo: no hubo heridos",
-   "resumen": "El tren de carga de NCA se salió de las vías en la zona de Chile y San Juan. Llevaba restos de aceite y hubo que llamar a una grúa.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/sucesos/san-lorenzo-descarrilamiento-nca-nuevo-central-argentino-vagones-cisterna-accidente-ferroviario-santa-fe-video_0_riAoJkLpSy.html",
-   "fecha": "2026-12-26T17:26:00-03:00",
-   "tanda": "2026-12-26-2319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís cerca de las vías en San Lorenzo? Contanos qué viste",
-    "datoLocal": "Fue en Chile y San Juan, en San Lorenzo. Al cierre de la nota la grúa seguía trabajando para liberar la vía.",
-    "ideaNota": "Ir a Chile y San Juan, mostrar cómo quedó la vía y hablar con quienes viven enfrente"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/26/3UHQnFPNp_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn.jwplayer.com/v2/media/V7EpjRxi/poster.jpg?width=1280",
-     "fuente": "El Litoral",
-     "credito": "Captura de video / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-san-lorenzo-descarrilo-tren-nca-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 12019 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué se sabe de la maniobra",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Habría fallado un cambio de vías",
-     "texto": "Los primeros datos apuntan a una **maniobra de cambio de vías** que no se completó bien. Es información preliminar. Los **tres vagones** quedaron volcados."
-    },
-    {
-     "etiqueta": "El antecedente",
-     "titular": "El segundo caso en dos semanas",
-     "texto": "El **12 de diciembre** ya habían descarrilado vagones tanque de la misma empresa **cerca de Casilda**, también sin víctimas. Ahora falta conocer el alcance de los daños."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-newells-oferta-tarragona",
-   "cat": "deporte",
-   "volanta": "MERCADO LEPROSO",
-   "titulo": "Newell’s va por Tarragona, el goleador que se le escapa a Unión",
-   "resumen": "La Lepra le acercó una propuesta formal al delantero de 35 años. Su contrato en Santa Fe vence el 31 de diciembre y este sábado faltó a la vuelta a las prácticas, con aviso.",
-   "fuente": "UNO Santa Fe",
-   "url": "https://www.unosantafe.com.ar/union/alerta-union-newells-presento-una-oferta-cristian-tarragona-n10299655.html",
-   "fecha": "2026-12-26T15:43:00-03:00",
-   "tanda": "2026-12-26-2319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Leprosos: ¿Tarragona es el 9 que necesita Newell’s?",
-    "datoLocal": "Sería el tercer refuerzo del ciclo Berizzo, después de Faravelli y de Gonzalo Ríos, que tiene un acuerdo pero todavía no fue oficializado.",
-    "ideaNota": "Preguntar a hinchas en el Parque Independencia si apostarían por un goleador de 35 años"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/68652e3f250ca4a81c3c93ac1ea38ed0/adjuntos/204/imagenes/103/365/0103365951/tarragonajpg.jpeg",
-     "fuente": "UNO Santa Fe",
-     "credito": "José Busiemi / UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lt10.com.ar/multimedia/in1798310833218.jpeg",
-     "fuente": "LT10",
-     "credito": "LT10",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.radiogol.com.ar/wp-content/uploads/2026/12/cristian-tarragona.avif",
-     "fuente": "Radio Gol",
-     "credito": "Radio Gol",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/62ef8a5d2abe4c200755d6ab64bce54d/adjuntos/205/imagenes/103/615/0103615490/cristian-tarragona.jpg",
-     "fuente": "UNO Entre Ríos",
-     "credito": "UNO Entre Ríos",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-newells-oferta-tarragona-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de su 2026",
-   "carrusel": [
-    {
-     "etiqueta": "El goleador",
-     "titular": "19 goles en 35 partidos",
-     "texto": "Fue el máximo goleador de **Unión** en 2026: **19 goles en 35 partidos**, contando Apertura, Clausura y Copa Argentina."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Todavía no hay nada firmado",
-     "texto": "No trascendieron cifras de la oferta. **Unión** quiere renovarle y su técnico, **Diego Dabove**, pidió que siga. **Independiente** también había preguntado por él."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-rosario-131-plazas-de-bolsillo",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Donde había basura hay plazas: Rosario ya suma 131 de bolsillo",
-   "resumen": "La Municipalidad cerró el año con más de 30.000 metros cuadrados recuperados. Las últimas dos se hicieron sobre Colectora.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/de-microbasurales-a-puntos-de-encuentro-131-espacios-recuperados-para-disfrutar/",
-   "fecha": "2026-12-26T19:54:00-03:00",
-   "tanda": "2026-12-26-2319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué esquina de tu barrio necesita una plaza de bolsillo?",
-    "datoLocal": "Las más nuevas están en Génova y Colectora, y en La República y Colectora, con luces LED, mesas, estación aeróbica y un mural.",
-    "ideaNota": "Volver a varias de las 131 plazas y mostrar si se mantienen limpias, junto con quienes viven al lado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/B2NKGF27LNDWNFHSEHMBHPA2HA.jpg?smart=true&auth=e17ba8c5acf55f62ce480ca4451445ce11e9336f28ce1a4b56d65ca40df37227&width=1200&height=630",
-     "fuente": "Página 12",
-     "credito": "Prensa Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://mascomunidad.org.ar/wp-content/uploads/2026/08/Plazas-de-Bolsillo.-Rosario-Argentina-5-1024x681.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://mascomunidad.org.ar/wp-content/uploads/2026/08/Plazas-de-Bolsillo.-Rosario-Argentina-2-1024x681.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://mascomunidad.org.ar/wp-content/uploads/2026/08/Plazas-de-Bolsillo.-Rosario-Argentina-6-1024x680.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé cuáles son las más nuevas",
-   "carrusel": [
-    {
-     "etiqueta": "El plan",
-     "titular": "La primera se inauguró en 2024",
-     "texto": "Arrancó en **octubre de 2024**. Cada espacio ronda los **300 m²** y el diseño se define con vecinos y vecinales. La número **100** está en Balcarce y Ameghino."
-    },
-    {
-     "etiqueta": "El objetivo",
-     "titular": "Que no vuelva a juntarse basura",
-     "texto": "Buscan terminar con los **basurales crónicos**. Según la secretaria **Vanesa Di Bene**, un lugar deja de ser basural cuando la gente lo usa y lo siente propio."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-reconquista-puerto-crecida-parana",
-   "cat": "alerta",
-   "volanta": "LA CRECIDA",
-   "titulo": "Reconquista refuerza defensas: el puerto ya quedó bajo el agua",
-   "resumen": "El Paraná sigue en alza en el norte provincial y la Municipalidad pide dejar las casas anegadas. El INA espera más altura para enero.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/imparable-preocupa-en-reconquista-el-crecimiento-del-rio-parana-refuerzan-defensas-y-piden-dejar-las-nid26122026/",
-   "fecha": "2026-12-26T18:20:00-03:00",
-   "tanda": "2026-12-26-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia o amigos en la zona del puerto de Reconquista? Contanos cómo están",
-    "datoLocal": "En el mismo reporte de Prefectura que cita la nota, Rosario figura con 5,03 metros.",
-    "ideaNota": "Hablar con familias rosarinas que tienen parientes en Reconquista y con quienes guardan lanchas en la costa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/no-cesa-el-avance-del-rio-parana-en-las-costas-de-2SOFYU7S6NFKJJPFWMSKTLUTWQ.png?auth=84bc49e793dbc03e33033c0452e2f72c98cce4077ac1a3877359d4313a9ce328&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-situacion-en-puerto-reconquista-se-complica-QFNC2BMUHVHDBLFX7GE5FCN7XY.png?auth=95d470220ccc11d8ff3db4892772ba1bebe42e33580e7cb818f7b1709f819227&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/el-instituto-nacional-del-agua-reconocio-que-para-MR5HT3TNEZGPLDCZKHP2YQ4VKQ.png?auth=dac17bf233a6b2a11f2a839ebd5f40fa473e2783d47ef9d10a140be156b49bfa&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2023/11/21/yHPi0w2xn_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral (2023)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-reconquista-puerto-crecida-parana-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: lmaresz / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué altura esperan para enero",
-   "carrusel": [
-    {
-     "etiqueta": "El río",
-     "titular": "Más de seis metros en Reconquista",
-     "texto": "La nota da dos marcas: **6,20 metros** en el puerto y **6,08** según Prefectura. El INA proyecta **6,40** para el 6 de enero."
-    },
-    {
-     "etiqueta": "Las medidas",
-     "titular": "Bolsas de tierra y una guardería cerrada",
-     "texto": "Cerró la **Guardería Costa Norte** y no se pueden retirar lanchas. El intendente dijo que no hay **nuevos evacuados** en el puerto, salvo gente que estaba fuera de las defensas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-santa-fe-bacheo-rutas-provinciales",
-   "cat": "noticias",
-   "volanta": "RUTAS",
-   "titulo": "Bacheo en rutas de Santa Fe: qué tramos están listos y cuáles no",
-   "resumen": "La Provincia terminó sectores de las rutas 65, 66 y 91 y trabaja en otros cuatro corredores. El próximo une Fuentes con la A012.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/regionales/rutas-santafesinas-bacheo-santa-fe-obras-publicas-lisandro-enrico-vialidad-provincial-maximiliano-pullaro_0_Jly5xfRGwy.html",
-   "fecha": "2026-12-26T17:37:00-03:00",
-   "tanda": "2026-12-26-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué ruta de la región está peor? Mandanos la foto del pozo",
-    "datoLocal": "Lo que sigue es la ruta 17s, de Fuentes a la A012, el anillo que rodea al Gran Rosario. La nota no informa plazos.",
-    "ideaNota": "Recorrer el tramo entre Fuentes y la A012 y hablar con quienes lo usan todos los días"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/26/yP_IWMAsi_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Gobierno de Santa Fe / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/26/rmwRdDxt8_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/11/13/C4Z89Z79L_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Fernando Nicola / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-santa-fe-bacheo-rutas-provinciales-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: PIRO4D / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá si está la ruta que usás",
-   "carrusel": [
-    {
-     "etiqueta": "Terminados",
-     "titular": "San Genaro, Pellegrini y Bustinza",
-     "texto": "Listos: la **65** en San Genaro, la **66** entre Cañada Rosquín y Carlos Pellegrini, y la **91** entre Villa La Ribera y Bustinza."
-    },
-    {
-     "etiqueta": "En obra",
-     "titular": "De Villa Cañás a Gálvez, todavía en obra",
-     "texto": "Siguen tramos de la **65**, la **91** hasta la ruta 9, la **94** entre Villa Cañás y Teodelina y la **80** entre Arocena y Gálvez. Desde 2024 suman más de **$180.000 millones**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-paula-bernini-asalto-ramos-mejia",
-   "cat": "noticias",
-   "volanta": "INSEGURIDAD",
-   "titulo": "Asaltaron a Paula Bernini y golpearon a su hermano con las armas",
-   "resumen": "Tres encapuchados atacaron a la periodista de TN y a su familia en la puerta de su casa, en Ramos Mejía. Los vecinos salieron a gritar y los ladrones huyeron.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/violento-robo-a-paula-bernini-y-su-familia-en-ramos-mejia-la-periodista-conto-como-los-golpearon-ladrones-armados/",
-   "fecha": "2026-12-26T19:49:00-03:00",
-   "tanda": "2026-12-26-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tu cuadra tiene grupo de vecinos o alarma? Contanos si sirve",
-    "datoLocal": "El caso es del conurbano bonaerense. El dato útil: los asaltantes se fueron cuando los vecinos salieron a gritar.",
-    "ideaNota": "Visitar una cuadra de Rosario con alarma comunitaria y contar cómo se organizan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/paula-bernini-victima-de-un-QG54A5BK4NH3DIBHVPOCWPNRKU.jpg?auth=74ff3a97fdd4e866929943e2129111247daae99be307a29f2958a4caa9fdc140&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TETRIT67W5CCPDKWWZ7YQIYKKQ.jpg?auth=b00e47461f0c228dc1765e23f18e078e5be75053d8caad98c99ba2b1f9cdb0db&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/4X4DK5OQ4JEK5PF2EPNBLXT5H4.jpg?auth=5badca87d2d312df615d3bdfa7d489a7da61ae01f9b4dbd5beec2786e7cbe858&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-paula-bernini-asalto-ramos-mejia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo frenaron el robo",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "El hermano forcejeó en el portón",
-     "texto": "Fue el **jueves**, cerca de las **18:30**. Tres hombres con guantes de látex bajaron de un **auto gris** y no lograron entrar a la casa."
-    },
-    {
-     "etiqueta": "Después",
-     "titular": "Se llevaron un reloj, una cadenita y aros",
-     "texto": "El hermano recibió golpes en la cabeza y la cara y fue atendido por mareos en el **Sanatorio La Trinidad**. A Bernini le lastimaron la piel al sacarle la **cadenita**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-carta-nena-messi-inundacion",
    "cat": "viral",
    "volanta": "PARA LEO",
@@ -2549,128 +2655,6 @@
      "etiqueta": "Alquiler y nafta",
      "titular": "El contrato anual sube casi un 32%",
      "texto": "Con índice **ICL**, el ajuste es de **6,02%** trimestral, 13,14% semestral y **31,81%** anual. El impuesto a los combustibles recién se mueve el **1 de febrero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-salmain-pedido-juicio-cautelar",
-   "cat": "noticias",
-   "volanta": "SALMAIN",
-   "titulo": "Quieren juzgar al exjuez Salmain por una cautelar de USD 10 millones",
-   "resumen": "La fiscalía federal pidió llevar a juicio oral al exmagistrado rosarino, a un abogado y a un escribano. Él niega las acusaciones.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/piden-juicio-oral-para-el-exjuez-salmain-por-la-cautelar-de-usd-10-millones/",
-   "fecha": "2026-12-26T18:50:00-03:00",
-   "tanda": "2026-12-26-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés que esta causa puede cambiar algo en la Justicia de Rosario?",
-    "datoLocal": "El expediente pasó por el Juzgado Federal N° 1 de Rosario y el juicio se haría en el Tribunal Oral Federal de la ciudad.",
-    "ideaNota": "Pedirle a un abogado penalista de Rosario que explique qué es una cautelar y qué pasa después de este pedido"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/08/6a0dfcd410e50.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/QAMQU6WPSBFJXPI4XK7O3I7DEA.jpg?auth=610c4d2b1ea7d03ba77e2d8924120038efc7483ded0778c86c880e0426ed0d1c&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Consejo de la Magistratura / Infobae",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/LUIBLE2K4FGZRM5LMOROM57WHU.jpg?auth=c93198cdd0b79230a104a3a368d9f4e178b1254267cfdffdf62876b46bfe36e5&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-salmain-pedido-juicio-cautelar-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué lo acusan y qué sigue",
-   "carrusel": [
-    {
-     "etiqueta": "La acusación",
-     "titular": "Dólares al exterior y una presunta coima",
-     "texto": "La cautelar de **diciembre de 2023** habilitó comprar hasta **USD 10 millones** y girarlos afuera. A cambio, según la fiscalía, se habrían pedido entre **USD 180.000 y 200.000**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Ahora tiene que definir un juez",
-     "texto": "Los otros acusados son **Fernando Whpei**, que declaró como colaborador, y **Santiago Busaniche**. Salmain está con **arresto domiciliario** y rechaza los cargos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-caruana-evaluacion-vecinal-edificios",
-   "cat": "noticias",
-   "volanta": "URBANISMO",
-   "titulo": "¿Y si los vecinos pudieran frenar una torre? El plan para Rosario",
-   "resumen": "Un proyecto del concejal Leonardo Caruana propone consultar al barrio antes de aprobar grandes desarrollos. Con un 67% en contra, la obra no avanzaría.",
-   "fuente": "Página 12",
-   "url": "https://www.pagina12.com.ar/2026/12/26/elconcejal-caruana-propone-que-los-vecinos-puedan-frenar-grandes-desarrollos/",
-   "fecha": "2026-12-26T16:14:00-03:00",
-   "tanda": "2026-12-26-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Los vecinos deberían poder frenar una obra grande en su barrio?",
-    "datoLocal": "Se convocaría a quienes viven a 250, 500 o 750 metros de la obra, según el tamaño del proyecto.",
-    "ideaNota": "Recorrer un barrio con obras grandes y preguntar a los vecinos si los consultaron"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/PBKINL3UVVBAPML4PJU5INEMTA.jpg?quality=75&auth=d5997bc38bcc0c720925452eeb9457758046651c8ff1575dcce9ae3faf9c3c86&width=1024",
-     "fuente": "Página 12",
-     "credito": "Prensa Concejo",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf-1BbCNuVoQHhbAHsMqlnefpRzg6QawKQ8aT0dSAWiLdJOF5Afa3Kkub5k9R_mvgbi2yGzcYBaQorxtIXs-SFQRNF86yfHH56TOeXLMlVliH1khSzZ7TvOycB_XWY9am5CkYDqEzTNDKWZFNgnujwi5tCmnlH2VoJkDDfTgN8CrMZY98Zk_bRbfZcIzW1/s1600/image.png",
-     "fuente": "RosariNoticias",
-     "credito": "RosariNoticias",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-caruana-evaluacion-vecinal-edificios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: analogicus / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá a qué obras alcanzaría",
-   "carrusel": [
-    {
-     "etiqueta": "Qué obras",
-     "titular": "Solo para los proyectos más grandes",
-     "texto": "Regiría para terrenos de más de **5.000 m²** o con más de **7.500 m²** cubiertos. Por ahora es un **proyecto**: todavía no está aprobado."
-    },
-    {
-     "etiqueta": "Cómo sería",
-     "titular": "Reunión, consulta y hasta tres intentos",
-     "texto": "Habría una reunión presencial y una consulta de al menos **10 días hábiles**. Si el **67%** de los convocados se opone, el desarrollador podría corregir el plan hasta **tres veces**."
     }
    ]
   }
