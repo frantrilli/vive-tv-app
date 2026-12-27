@@ -1,7 +1,283 @@
 {
- "actualizado": "2026-12-27T07:20:19-03:00",
- "tanda": "2026-12-27-0720",
+ "actualizado": "2026-12-27T08:19:37-03:00",
+ "tanda": "2026-12-27-0819",
  "items": [
+  {
+   "id": "2026-12-27-calendario-electoral-2027",
+   "cat": "noticias",
+   "volanta": "ELECCIONES",
+   "titulo": "Santa Fe vota en junio, antes que el país: así viene el 2027",
+   "resumen": "El Gobierno nacional negocia con gobernadores aliados cómo se ordenan las elecciones del año que viene. Con Pullaro las charlas están menos definidas que con otros.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/politica/la-estrategia-oficialista-javier-milei-busca-acordar-con-gobernadores-aliados-un-calendario-nid27122026/",
+   "fecha": "2026-12-27T07:12:00-03:00",
+   "tanda": "2026-12-27-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Preferís votar todo junto o en fechas separadas?",
+    "datoLocal": "En Santa Fe las PASO son el 18 de abril y las generales el 13 de junio. Rosario también elige intendente, concejales y convencionales para su Carta Orgánica.",
+    "ideaNota": "Preguntar en la calle cuántos rosarinos saben que en 2027 van a votar varias veces"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Elecciones-Santa-Fe-urnas-6.jpg",
+     "fuente": "Conclusión",
+     "credito": "Darío Soldani / Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/a3c9c5e32e79-pullaro1.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/diego-santilli-junto-a-gobernadores-en-63QCFPXJIJFGTFESSPGHBMPTMM.jpg?auth=f55b7c24eaf59edd52209ca4fe75150327dd1ca56047dc24b763e4c59176345d&width=420&height=250&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/karina-milei-diego-santilli-y-eduardo-lule-menem-YSNBIN6CYFDWBABIPOTLCQGDVI.jpg?auth=2afc5028e801d551be0f2011c6d7264daaf7d066776f743a1f11180e83503917&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Rodrigo Néspolo / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-calendario-electoral-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: planet_fox / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá las fechas para agendar",
+   "carrusel": [
+    {
+     "etiqueta": "En Santa Fe",
+     "titular": "Dos domingos para agendar",
+     "texto": "Las PASO provinciales son el **18 de abril** y las generales, el **13 de junio**. Neuquén abre el año el 14 de febrero y Chubut sigue el 21 de marzo."
+    },
+    {
+     "etiqueta": "En el país",
+     "titular": "La presidencial, en octubre",
+     "texto": "Se vota el **24 de octubre** y, si hay balotaje, el **21 de noviembre**. Una fuente oficial calcula que **20 distritos** van a adelantar sus elecciones."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-uta-fernandez-resultados",
+   "cat": "noticias",
+   "volanta": "GREMIOS",
+   "titulo": "UTA: Fernández sigue hasta 2031, pero perdió 15 puntos",
+   "resumen": "El escrutinio definitivo le dio el 53% al jefe del gremio de los colectiveros. En 2022 había sacado el 68%, y ahora la oposición fue repartida en tres listas.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/27/elecciones-en-la-uta-roberto-fernandez-conservo-el-poder-en-el-sindicato-de-colectiveros-pero-perdio-apoyo/",
+   "fecha": "2026-12-27T07:47:00-03:00",
+   "tanda": "2026-12-27-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo ves el servicio de colectivos en Rosario?",
+    "datoLocal": "La UTA es el gremio de los choferes de colectivos: sus paros y paritarias se sienten en el transporte urbano. La nota no detalla el resultado en Rosario.",
+    "ideaNota": "Hablar con choferes rosarinos sobre qué le piden a la nueva conducción"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pxcdn.datagremial.com/gremial/122026/1797665461967.jpg?&cw=1200&ch=630",
+     "fuente": "Data Gremial",
+     "credito": "Data Gremial",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elterritorio-s3.cdn.net.ar/s3i233/2026/12/elterritorio/images/02/90/95/2909500_da70fc4dcaae100cbfe93f5ebc038f8ed3ef3305d1dd764bc297eb7551a977ba/md.webp",
+     "fuente": "El Territorio",
+     "credito": "El Territorio",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/42XADVCE6BCTVK6GJRAWFEF5YY.jpg?auth=60ca74bed3e85916bf4fd89639cd0e3b031ebb221e34a51231ebecc6f2981e2c&smart=true&width=350&height=197&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TRHRLXG2AJDRTLTVBLMUATWG7M.jpg?auth=7ab486be0b57bba91a59496702d652d8ec669ce791524d012d4b2b716bf428ae&smart=true&width=350&height=263&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-uta-fernandez-resultados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Domihattenberger / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo se repartieron los votos",
+   "carrusel": [
+    {
+     "etiqueta": "El resultado",
+     "titular": "Ganó con 22.328 votos",
+     "texto": "Atrás quedaron Maximiliano Escriba (**22,26%**), Alberto Patiño (**11,49%**) y Claudio Gómez (**11,05%**). La oposición retuvo Córdoba y Mar del Plata."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Asume el 4 de enero",
+     "texto": "Fernández tiene **82 años** y lleva unos **20** al mando. Una lista opositora habla de fraude; el oficialismo dice que la elección fue limpia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-side-auguadra-miami",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "El jefe de la SIDE pagó impuestos de dos deptos en Miami",
+   "resumen": "Una investigación de La Nación encontró pagos de Cristian Auguadra por dos propiedades que están a nombre de empresas. Los recibos no prueban que sean suyas y él no respondió las consultas.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/politica/el-jefe-de-la-side-pago-los-impuestos-de-dos-departamentos-en-miami-valuados-en-mas-de-us15-millon-nid27122026/",
+   "fecha": "2026-12-27T02:49:00-03:00",
+   "tanda": "2026-12-27-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué explicación debería dar un funcionario en un caso así?",
+    "datoLocal": "Las declaraciones juradas de los funcionarios nacionales se presentan ante la Oficina Anticorrupción. En las de Auguadra no figuran inmuebles en el exterior.",
+    "ideaNota": "Explicar con un contador qué tiene que declarar un funcionario público"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/37be4f3220f4e59603dbce6e08ae4976/adjuntos/368/imagenes/100/777/0100777881/1200x675/630x351:650x371/cristian-auguadra.jpg",
+     "fuente": "Los Andes",
+     "credito": "Web / Los Andes",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/8f84b4507dfe623af635c88a995b84c3/adjuntos/368/imagenes/100/671/0100671877/1000x0/smart/quien-es-cristian-auguadra-el-contador-cercano-santiago-caputo-que-asumira-al-frente-la-side.jpg",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2025/12/17/trim/1280/720/cristian-auguadra-el-senor-selfie-2155384.jpg",
+     "fuente": "Noticias / Perfil",
+     "credito": "Cedoc / Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-side-auguadra-miami-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tammon / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué dicen los recibos",
+   "carrusel": [
+    {
+     "etiqueta": "Los pagos",
+     "titular": "Casi 23 mil dólares en un día",
+     "texto": "El **17 de abril de 2025** pagó US$16.510 y US$6.455, según registros de Miami-Dade. Los dos inmuebles valen más de **US$1,5 millón**."
+    },
+    {
+     "etiqueta": "Qué falta saber",
+     "titular": "De quién son y con qué plata",
+     "texto": "No se sabe el **origen del dinero** ni por qué pagó por empresas que no están a su nombre. El vocero presidencial dijo días atrás que **sigue en el cargo**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-monumental-publico-2026",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "El Monumental, el estadio con más gente por partido del mundo",
+   "resumen": "River promedió 85.018 hinchas en 2026 y, según el club, lidera por cuarto año seguido. La Bombonera también cierra el año en una lista de estadios emblemáticos.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/futbol/boca-y-river-cierran-el-ano-con-dos-motivos-de-orgullo-por-la-bombonera-y-el-monumental-nid27122026/",
+   "fecha": "2026-12-27T00:58:00-03:00",
+   "tanda": "2026-12-27-0819",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué cancha argentina tiene el mejor ambiente?",
+    "datoLocal": "River es el único club argentino que le pasa sus datos de público a Transfermarkt, así que Central y Newell’s no aparecen en la comparación.",
+    "ideaNota": "Pedirles a hinchas de Central y Newell’s que defiendan por qué su cancha es la mejor"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/04/28091158/El-Monumental-repleto-1200x740.webp",
+     "fuente": "La Página Millonaria",
+     "credito": "La Página Millonaria",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/387281e5b3d18e7685316165d9788c3e/adjuntos/326/imagenes/000/362/0000362412/1200x675/smart/river.jfif",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/la-bombonera-y-el-monumental-uno-de-los-11-UWSIMTJMIFHM7HUNNH7P523ABU.jpeg?auth=ab3b7707abb4109b6da6f70bbd94a51699e06716c7a037dbb2a6f86a8eb09fd5&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-monumental-publico-2026-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Marco_Pomella / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá a qué gigantes dejó atrás",
+   "carrusel": [
+    {
+     "etiqueta": "El ranking",
+     "titular": "Arriba del Dortmund y el Inter",
+     "texto": "Lo siguen Borussia Dortmund (**81.365**), Inter (**75.407**) y Bayern (**75.000**). Real Madrid aparece con **72.873**. Los datos son de Transfermarkt."
+    },
+    {
+     "etiqueta": "La otra lista",
+     "titular": "La Bombonera, entre las 11",
+     "texto": "OneFootball la eligió entre los **11 estadios** más emblemáticos, junto a Wembley, el Maracaná y el Azteca. Es la **única argentina**."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-asado-solidario-cronica",
    "cat": "noticias",
@@ -673,144 +949,6 @@
      "etiqueta": "La captura",
      "titular": "Cayó haciendo las compras",
      "texto": "Fue el **sábado 19** en un minimarket de **Almagro**. No estaba armado y, según la nota, dijo “perdí”. Por él ofrecían **$70 millones**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-central-creativos-sudamerica",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Di María y Campaz, en el top 10 de los más creativos de Sudamérica",
-   "resumen": "Un ranking del CIES mide quién genera más situaciones de gol. Fideo es el argentino mejor ubicado y Central mete a dos.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/los-top-10-central-di-maria-y-campaz-estan-los-mas-creativos-sudamerica-n10299616.html",
-   "fecha": "2026-12-26T10:42:00-03:00",
-   "tanda": "2026-12-27-0623",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién fue el mejor de Central en 2026: Di María o Campaz?",
-    "datoLocal": "Central es uno de los clubes con dos futbolistas en el top 10 del continente.",
-    "ideaNota": "Preguntar a hinchas canallas en Arroyito con quién se quedan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2aab153b88200a8813ce538600196b29/adjuntos/203/imagenes/102/949/0102949739/aaa4.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/1f3e09ebc9a19478e4c3ff2e766bb33a/adjuntos/203/imagenes/103/310/0103310803/1200x675/smart/image-2026-08-04t130701612.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/348f196fa88a0643cfc2997925e21b29/adjuntos/203/imagenes/103/082/0103082671/equipo.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-central-creativos-sudamerica-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá en qué puesto quedó cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "Los canallas",
-     "titular": "Fideo cuarto, Campaz sexto",
-     "texto": "**Di María** sumó **78,3 puntos** sobre 100 en el índice de creación de ocasiones, hecho por el CIES con la firma Impect. **Campaz** quedó sexto."
-    },
-    {
-     "etiqueta": "El resto",
-     "titular": "Un uruguayo mira a todos de arriba",
-     "texto": "Lidera **Nicolás Quagliatta**, de Melgar de Perú, con **79,5**. El otro argentino entre los diez es **Leonel Flores**, de Boca, de 19 años."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-clasico-gabino-sosa",
-   "cat": "deporte",
-   "volanta": "PRIMERA C",
-   "titulo": "Cambió la sede: el primer clásico será en el Gabino Sosa",
-   "resumen": "AFA dio vuelta la localía de Central Córdoba-Argentino. Se iba a jugar en el Olaeta, en la fecha 8, y ahora le toca recibir al charrúa.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/primera-c-el-primer-clasico-central-cordoba-y-argentino-se-jugara-el-gabino-sosa-n10299660.html",
-   "fecha": "2026-12-26T15:45:00-03:00",
-   "tanda": "2026-12-27-0623",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Charrúa o salaíto? ¿Quién gana el primero?",
-    "datoLocal": "El primer clásico se juega en el Gabino Sosa y el de la segunda rueda, en zona norte.",
-    "ideaNota": "Ir a los dos barrios y mostrar cómo viven el clásico del ascenso"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ca4b7bd6aa500ca7545c3952304b6084/adjuntos/203/imagenes/103/427/0103427688/1200x675/smart/image.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/cbfeeaf9234a83276568055ff4f9190e/adjuntos/203/imagenes/103/399/0103399316/642x0/smart/la-fiesta-del-clasico-el-gabino-sosa-la-hinchada-local-central-cordoba-gran-marco-y-tambien-mucho-publico-argentino.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/09/tribuna-cc.jpg",
-     "fuente": "Conclusión",
-     "credito": "Darío Soldani y César Maiolino / Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/09/tribuna-argen.jpg",
-     "fuente": "Conclusión",
-     "credito": "Darío Soldani y César Maiolino / Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Estadio_Gabino_Sosa_-_CA_Central_Cordoba_-_Rosario_%281%29.jpg/1280px-Estadio_Gabino_Sosa_-_CA_Central_Cordoba_-_Rosario_%281%29.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Robertoe / CC BY-SA 3.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Enterate de por qué lo cambiaron",
-   "carrusel": [
-    {
-     "etiqueta": "El motivo",
-     "titular": "Demasiados partidos afuera",
-     "texto": "**Central Córdoba** pidió revisar el fixture porque le tocaba una seguidilla de visitante, cortada solo en la **fecha 5** ante **Sacachispas**."
-    },
-    {
-     "etiqueta": "La vuelta",
-     "titular": "La revancha, en zona norte",
-     "texto": "**Argentino** será local en la **segunda rueda**. Los dos juegan en zonas distintas: el salaíto en la **A** y el charrúa en la **B**, junto a Leones FC."
     }
    ]
   },
@@ -2334,79 +2472,6 @@
    ]
   },
   {
-   "id": "2026-12-26-espeleta-avioneta-operativo-13-minutos",
-   "cat": "noticias",
-   "volanta": "NARCOTRÁFICO",
-   "titulo": "Avioneta y exolímpico rosarino: cómo fueron los 13 minutos",
-   "resumen": "Salieron detalles del operativo en Córdoba en el que cayó Carlos Espeleta, pesista en Beijing 2008. Hay siete detenidos y más de 480 kilos de cocaína secuestrados.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/26/dron-espia-13-minutos-de-operativo-y-un-disparo-a-la-avioneta-con-480-kilos-de-cocaina-los-detalles-de-la-detencion-del-ex-deportista-olimpico-argentino/",
-   "fecha": "2026-12-26T15:48:00-03:00",
-   "tanda": "2026-12-26-1821",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te acordás de haberlo visto competir en Beijing 2008?",
-    "datoLocal": "Espeleta tiene 41 años, es rosarino y compitió en levantamiento de pesas. También está detenido su padre.",
-    "ideaNota": "Hablar con gente del levantamiento de pesas de Rosario sobre la carrera deportiva de Espeleta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/7AIGVDJZBZG3FLDMJDA5MEW7QA.jfif?auth=e854820c9311da66fa16d40fe552c3c5884ee08188854d884a07d09968a62cd5&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Policía de Córdoba",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/CFPNSIQEYNCENKDVBDPPDR2CGE.jfif?auth=cc9d77a395b5fc8c980d1a850c6baba32fd0df049d45d1e3b1ee42bfd6fb3e87&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Policía de Córdoba",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/A2D2OMJK55HTBK3PO2P3ISINJ4.jpg?auth=4c7cb0f7546c940d9c192c26899256b78b4a733872cefa43ec341a9e617adb30&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Policía de Córdoba",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/GFHJWVK24ZBBLGBJAUPJTFAMBM.jpg?auth=e0afbbd64bc092ff7ef814c2baa9e9f8da98743873cf5a49d8234ca9ccc6b15f&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Policía de Córdoba",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-espeleta-avioneta-operativo-13-minutos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: anaterate / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo los siguieron durante meses",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "Seis meses de seguimiento",
-     "texto": "Unos **60 policías** vigilaron al grupo durante **seis meses**. La maniobra final, con un dron y un disparo a la avioneta, duró **13 minutos**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Siete detenidos en Bouwer",
-     "texto": "La Cessna 206 venía de **Bolivia**, según la investigación. Entre los **siete detenidos** hay dos pilotos de ese país. La causa está en la **Justicia federal**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-tierra-santa-incendio-cenaculo",
    "cat": "ahora",
    "volanta": "INCENDIO",
@@ -2598,71 +2663,6 @@
      "etiqueta": "Lo secuestrado",
      "titular": "Droga fraccionada, plata y notas",
      "texto": "En el balde había **cocaína fraccionada**, **dinero en efectivo** y anotaciones. La nota no precisa la cantidad. El hombre quedó a disposición de la **Fiscalía**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-muertes-viales-departamento-rosario-motos",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Rosario: hubo motos en más de la mitad de las muertes viales de 2026",
-   "resumen": "El Observatorio Vial provincial registra 76 víctimas en el departamento, y en 41 casos participó una moto. Son números provisorios, con datos hasta el 23 de diciembre.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/mas-de-la-mitad-de-las-muertes-viales-del-departamento-rosario-en-2026-involucro-motos_625163",
-   "fecha": "2026-12-26T15:16:00-03:00",
-   "tanda": "2026-12-26-1617",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál es la esquina más peligrosa de tu barrio para andar en moto?",
-    "datoLocal": "De las 76 muertes, 44 fueron en la ciudad de Rosario y 32 en el resto del departamento.",
-    "ideaNota": "Recorrer con motociclistas y repartidores las esquinas que ellos consideran más peligrosas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/a4b3fc0e-e78f-4060-8d01-8bdfdefd0809.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/2a82145a3c5acb828531b0879d030024/adjuntos/268/imagenes/003/976/0003976010/1200x0/smart/accidente-blas-parera-larrea-dos-motos.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/3e2572c8b0a0f38a8c8cc7960a24a931/adjuntos/268/imagenes/003/938/0003938932/1200x0/smart/accidente-moto-colectivo-san-lorenzo.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-muertes-viales-departamento-rosario-motos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: OfotoRay / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números del departamento",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Un quinto de las muertes de la provincia",
-     "texto": "Santa Fe suma **363** registros en el año y el departamento Rosario concentra cerca del **21%**. Lo sigue La Capital, con **45**."
-    },
-    {
-     "etiqueta": "Las víctimas",
-     "titular": "Mayoría de varones y muchos jóvenes",
-     "texto": "Eran **67 varones** y **9 mujeres**. De los 69 casos con edad conocida, **38** tenían menos de 40 años. En 2025 el departamento había cerrado con **97** muertes."
     }
    ]
   }
