@@ -1,7 +1,551 @@
 {
- "actualizado": "2026-12-27T06:23:00-03:00",
- "tanda": "2026-12-27-0623",
+ "actualizado": "2026-12-27T07:20:19-03:00",
+ "tanda": "2026-12-27-0720",
  "items": [
+  {
+   "id": "2026-12-27-asado-solidario-cronica",
+   "cat": "noticias",
+   "volanta": "SOLIDARIDAD",
+   "titulo": "Más de 700 personas compartieron el asado solidario de Nochebuena",
+   "resumen": "La cena que la Arquidiócesis de Rosario organiza hace 17 años reunió a unas 200 personas más que en 2025, en la parroquia Buen Pastor.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/asado-solidario-nochebuena-un-encuentro-donde-el-amor-el-otro-ganan-goleada-ano-ano-n10299652.html",
+   "fecha": "2026-12-27T06:05:00-03:00",
+   "tanda": "2026-12-27-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a alguien que haya estado esa noche? Contanos su historia",
+    "datoLocal": "Fue en el predio de Laprida y Gálvez. En el refugio de Buen Pastor comen habitualmente unas 50 personas.",
+    "ideaNota": "Hablar con los asadores y los voluntarios que cocinaron en Nochebuena"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/dcfb86fc6f36e2d78a81a6fe2805300f/adjuntos/203/imagenes/103/615/0103615153/1200x675/smart/asado.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6947c2753923c3a4ebe92ed147599f3d/adjuntos/203/imagenes/103/615/0103615155/642x0/smart/asado-solidario2.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f2c438874f30e55fc97296e2e7ab8455/adjuntos/203/imagenes/103/607/0103607764/1200x675/smart/monsenor-martin.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/92576e84fee771a790a71ff14722fef3/adjuntos/203/imagenes/103/607/0103607765/642x0/smart/buen-pastor.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-asado-solidario-cronica-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: webandi / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá todo lo que fue a la parrilla",
+   "carrusel": [
+    {
+     "etiqueta": "La noche",
+     "titular": "Una mesa para más de 700",
+     "texto": "Trabajaron **150 voluntarios** y **20 asadores**. Antes de cenar hubo misa y bendición de la mesa, y la noche siguió con música."
+    },
+    {
+     "etiqueta": "Los números",
+     "titular": "Lo que se cocinó",
+     "texto": "Fueron **8 costillares**, **2 corderos** y **17 cajones de pollo**, además de lechones. Dos familias donaron **60 tablas** de picada, una por mesa."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-la-favorita-archivo",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "La Favorita abre su archivo: 120 cajas con la historia de la tienda",
+   "resumen": "Libros contables, catálogos, publicidades y fotos de la tienda se van a ordenar y clasificar para que cualquiera pueda consultarlos por internet.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-favorita-recupera-su-memoria-clasificaran-sus-archivos-historicos-y-se-abriran-al-publico-n10298123.html",
+   "fecha": "2026-12-27T06:30:00-03:00",
+   "tanda": "2026-12-27-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué recuerdo tenés de La Favorita? Contanos o mandanos tu foto",
+    "datoLocal": "El edificio de Sarmiento y Córdoba se inauguró en 1929. Hoy la tienda ya no funciona y el inmueble fue vendido.",
+    "ideaNota": "Preguntar en la peatonal qué recuerdan los rosarinos de La Favorita"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2022/03/16/PbHsIUPqm_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/02c56b4405440d14b10980f4f3b1cddc/adjuntos/203/imagenes/103/605/0103605228/642x0/smart/favorita06-1-1.jpg",
+     "fuente": "La Capital",
+     "credito": "Gentileza Archivo tienda La Favorita",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ea7bc5021bc8e7e8e5d1a5f76052f212/adjuntos/203/imagenes/103/605/0103605210/1200x675/smart/favorita02-1.jpg",
+     "fuente": "La Capital",
+     "credito": "Gentileza Archivo tienda La Favorita",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2022/03/15/TBhwQS95s_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gentileza / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/16079b68308bef24580b25456c2812b8/adjuntos/203/imagenes/103/246/0103246908/1200x675/smart/la-favorita-cierre.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-la-favorita-archivo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Nile / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí qué guardan esas cajas",
+   "carrusel": [
+    {
+     "etiqueta": "El rescate",
+     "titular": "27 años en un depósito",
+     "texto": "Una parte de los papeles quedó **27 años** guardada en el edificio, cuando lo ocupaba **Falabella**. La familia fundadora los recuperó después del cierre."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Se va a poder ver online",
+     "texto": "El trabajo se paga con un subsidio de las fundaciones **Bunge y Born** y **Williams**. La consulta será por **AtoM**, una plataforma web gratuita."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-casona-belgrano-torre",
+   "cat": "noticias",
+   "volanta": "CIUDAD",
+   "titulo": "Belgrano al 900: salvan la casona y suman una torre de 15 pisos",
+   "resumen": "El Concejo avaló un convenio para restaurar el petit hotel de Belgrano 962 y construir departamentos en el fondo del terreno.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/avanza-un-nuevo-desarrollo-inmobiliario-que-preservara-una-casona-patrimonial-avenida-belgrano-n10299547.html",
+   "fecha": "2026-12-27T06:15:00-03:00",
+   "tanda": "2026-12-27-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gusta que se construya detrás de las casonas o preferís que queden solas?",
+    "datoLocal": "Es en avenida Belgrano 962, al lado del Consulado de Uruguay. La casa tiene protección patrimonial parcial.",
+    "ideaNota": "Recorrer las casonas de Rosario con edificios nuevos detrás y mostrar el antes y el después"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c111b8ee525a1f7ac9e669728a834507/adjuntos/203/imagenes/103/613/0103613447/1200x675/smart/avenida-belgrano-900-2.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/31c0b2583116715384ecf915a1ffb1e9/adjuntos/203/imagenes/103/613/0103613412/642x0/smart/edificio-belgrano1.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/1a6b1d846dd3ce8af6fc3fc4f3def21e/adjuntos/203/imagenes/103/613/0103613448/642x0/smart/avenida-belgrano-900-1.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/bb974f7bff0e0383509eec7e18f2ae17/adjuntos/203/imagenes/103/607/0103607512/1200x675/smart/casa-urquiza-y-orono.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-casona-belgrano-torre-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: analogicus / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedaría la cuadra",
+   "carrusel": [
+    {
+     "etiqueta": "El proyecto",
+     "titular": "Fachada restaurada, torre atrás",
+     "texto": "La empresa **Mac Ingeniería** recuperará el frente y parte del interior. Atrás irá un edificio de **15 pisos** con balcones y vista al **Paraná**."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "No es el único caso",
+     "texto": "También se aprobó una obra detrás de la mansión de **Oroño y Urquiza**. En cambio, los **11 pisos** de **Belgrano 548**, cerca del Monumento, no llegaron a votarse."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-erbetta-juicios-un-ano",
+   "cat": "noticias",
+   "volanta": "JUSTICIA",
+   "titulo": "Erbetta, nuevo jefe de la Corte: quiere juicios de hasta un año",
+   "resumen": "El presidente electo de la Corte Suprema santafesina anticipó cambios en los fueros laboral y de familia para acortar los tiempos.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-capital/daniel-erbetta-no-es-razonable-que-un-juez-lleve-once-anos-investigando-si-un-fiscal-se-suicido-o-lo-asesinaron-n10299313.html",
+   "fecha": "2026-12-27T06:30:00-03:00",
+   "tanda": "2026-12-27-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto tardó el último trámite o juicio que tuviste? Contanos",
+    "datoLocal": "Los juzgados laborales de Rosario y San Lorenzo están colapsados, según Erbetta. Una ley reciente sumó nueve cargos de jueces.",
+    "ideaNota": "Consultar a abogados laboralistas en Tribunales cuánto demora hoy un juicio en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ad3fef5a328f7ae49fc4b514f647f88a/adjuntos/203/imagenes/103/610/0103610926/1200x675/smart/imagen-l.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.letrap.com.ar/p/b4baf4bb86112215c6b686b0779a98a1/adjuntos/349/imagenes/100/204/0100204086/1200x630/smart/erbetta.jpeg",
+     "fuente": "Letra P",
+     "credito": "Letra P",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6798e4cc09d8fc6ae622dd39dd79db37/adjuntos/203/imagenes/103/465/0103465432/tribunales-provinciales.jpg?2026-10-13-11-35-43",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-erbetta-juicios-un-ano-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: qimono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué quiere cambiar en 2027",
+   "carrusel": [
+    {
+     "etiqueta": "El plan",
+     "titular": "Menos demora en Tribunales",
+     "texto": "Habló de estructuras “casi medievales” en lo civil y laboral. Propone **oficinas de gestión** compartidas, **colegios de jueces** y más **audiencias orales**."
+    },
+    {
+     "etiqueta": "Seguridad",
+     "titular": "El próximo desafío: el lavado",
+     "texto": "Valoró la baja de **homicidios** en Rosario y dijo que ahora toca ir contra el **lavado de activos**, que es competencia de la **Justicia federal**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-social-zona-sud-handbol",
+   "cat": "deporte",
+   "volanta": "HANDBOL",
+   "titulo": "Social Zona Sud, campeón de handbol por primera vez en la A",
+   "resumen": "El equipo de Tablada le ganó 35 a 28 a Amistad y Unión la final del Clausura rosarino, después de haber perdido tres definiciones.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/handbol-social-zona-sud-destrono-amistad-y-union-y-bordo-su-primera-estrella-la-maxima-categoria-n10299632.html",
+   "fecha": "2026-12-27T07:00:00-03:00",
+   "tanda": "2026-12-27-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué club de barrio merece más difusión? Etiquetalo",
+    "datoLocal": "Es un club de barrio Tablada. La final se jugó en el Invencible Rosario.",
+    "ideaNota": "Visitar el club en Tablada y charlar con la DT Ailín Barcia y el plantel campeón"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/704e2b388eeb44352c25a94db959180b/adjuntos/203/imagenes/103/614/0103614647/642x0/smart/el-equipo-y-cuerpo-tecnico-social-celebran-el-titulo-obtenido-el-clausura.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/369f913300f206a99a0aa175dafdb63b/adjuntos/203/imagenes/103/614/0103614662/han1.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-social-zona-sud-handbol-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: gremly / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé a la DT del equipo campeón",
+   "carrusel": [
+    {
+     "etiqueta": "La final",
+     "titular": "Se cortó la racha",
+     "texto": "Venía de caer en **tres finales** entre 2024 y 2025, una de ellas ante el mismo rival. En semis había superado **27 a 23** a **Talleres**."
+    },
+    {
+     "etiqueta": "La DT",
+     "titular": "Ailín Barcia, 30 años",
+     "texto": "Dirige al equipo desde **2022** y además es **árbitra** y jugadora de **Nueva Aurora**. En mujeres, el campeón fue **Centro Asturiano**, 25 a 19 a Sagrado Corazón."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-werner-balance-central",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Werner y su año en Central: se fue, volvió y terminó de titular",
+   "resumen": "El arquero hizo el balance de 2026: la lesión, el regreso a mitad de temporada y una final perdida por penales ante River.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/axel-werner-quede-remanija-queria-que-el-ano-siguiera-porque-me-sentia-cada-vez-mejor-n10299666.html",
+   "fecha": "2026-12-27T06:00:00-03:00",
+   "tanda": "2026-12-27-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Canalla, ¿quién tiene que ser el arquero titular en 2027?",
+    "datoLocal": "Werner celebró que siga Almirón e imagina a Central peleando todos los torneos en 2027.",
+    "ideaNota": "Preguntar a hinchas canallas en la calle: ¿Werner o Ledesma?"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/09ffe7ddf740cf650af30dcb031f46dd/adjuntos/203/imagenes/103/615/0103615203/werner4cml.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4c6b89d4fecb50fc6fce0520f4dc7ef4/adjuntos/203/imagenes/103/615/0103615192/642x0/smart/werner-brazos-alto-la-espera-la-ejecucion-uno-los-penales-la-final-del-torneo-clausura.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e08640fd8282a005f581f8db7cc14238/adjuntos/203/imagenes/103/615/0103615190/642x0/smart/axel-werner-la-previa-la-final-river-dijo-que-fue-el-partido-el-que-mejor-se-sintio-los-tres-palos.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/ac/5e/ac5e68eb606192a1c7298ca6f22738bac8d09977.jpg",
+     "fuente": "El Gráfico",
+     "credito": "Matías Di Julio / El Gráfico",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-werner-balance-central-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: phillipkofler / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo se ganó el arco",
+   "carrusel": [
+    {
+     "etiqueta": "El regreso",
+     "titular": "De irse a ser titular",
+     "texto": "Dejó el club cuando llegó **Jeremías Ledesma** y volvió tras la salida de **Broun**. **Almirón** le dio el arco desde los **cuartos** del Clausura."
+    },
+    {
+     "etiqueta": "El balance",
+     "titular": "Un título y dos finales",
+     "texto": "Le atajó **dos penales** a **Barracas Central**. El equipo ganó la **Supercopa Internacional** y perdió la final del Clausura con River por penales."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-economia-estancada-ieral",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "Exportaciones récord, pero la industria y la obra siguen en baja",
+   "resumen": "Un informe del Ieral describe una economía estancada en 2026: vuelan el campo y la minería, y retroceden la construcción, la industria y el comercio.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/economia/la-actividad-economica-se-estanca-pese-al-boom-las-exportaciones-n10299692.html",
+   "fecha": "2026-12-27T06:15:00-03:00",
+   "tanda": "2026-12-27-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo viene tu rubro este año: mejor, igual o peor?",
+    "datoLocal": "La nota no trae datos por ciudad. Los tres sectores en baja son industria, construcción y comercio.",
+    "ideaNota": "Recorrer talleres, obras y comercios de Rosario y preguntar cómo cierran el año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/62d8904ab66296f23a4486b9627bcb14/adjuntos/239/imagenes/043/558/0043558060/industria-horno-gas-fundicion.png",
+     "fuente": "Ámbito",
+     "credito": "Ámbito",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f2968590d36a977c3105838d67a24c18/adjuntos/203/imagenes/103/322/0103322001/1200x675/299x361:319x381/maquinaria-agricola-aapresid.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/JHQUOZW7XJHCTGFH3QZVHPP264.png?auth=ffec03cd240a9d9ca420a5adf095a9fe436767429607590f4583ebea5e9b6735&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-economia-estancada-ieral-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: andystrauss / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quién gana y quién pierde",
+   "carrusel": [
+    {
+     "etiqueta": "Lo que crece",
+     "titular": "Minería, turismo y campo",
+     "texto": "Desde fines de 2023 la **minería** subió **29,9%**, hoteles y restaurantes **24,5%** y el **agro 16,8%**. Las exportaciones ya son el **25,2% del PBI**."
+    },
+    {
+     "etiqueta": "Lo que cae",
+     "titular": "La obra, la más golpeada",
+     "texto": "En 2026 la **construcción** bajó **11,8%**, la **industria 5,6%** y el **comercio 2,9%**. La inversión pasó de 21,1% a 17,6% del PBI entre 2023 y 2026."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-jaldo-corte-reeleccion",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "¿Puede Jaldo ir por la reelección? La Corte lo definiría en febrero",
+   "resumen": "Tres partidos opositores quieren frenar la candidatura del gobernador de Tucumán. La votación provincial es el 9 de mayo.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/politica/tras-el-freno-a-insfran-la-corte-se-prepara-para-resolver-el-planteo-contra-la-reeleccion-de-jaldo-y-nid26122026/",
+   "fecha": "2026-12-26T16:53:00-03:00",
+   "tanda": "2026-12-27-0720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Los gobernadores deberían tener un límite de mandatos?",
+    "datoLocal": "El caso puede marcar un criterio para otras provincias: también hay un planteo contra Gustavo Sáenz en Salta.",
+    "ideaNota": "Preguntar en la calle qué opinan los rosarinos de las reelecciones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/247766e56112-jaldo.jpg",
+     "fuente": "Perfil",
+     "credito": "CEDOC / Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/04/37505_resola.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-jaldo-corte-reeleccion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: QuinceCreative / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué discute la Corte",
+   "carrusel": [
+    {
+     "etiqueta": "El planteo",
+     "titular": "Cuentan sus años como vice",
+     "texto": "Jaldo fue **vicegobernador** entre **2015 y 2023** y después gobernador. La oposición cuestiona el **artículo 90** de la Constitución tucumana."
+    },
+    {
+     "etiqueta": "Los argumentos",
+     "titular": "Qué responde la Provincia",
+     "texto": "El gobierno tucumano dice que son **cargos distintos** y que los mandatos no se suman. La Corte ya había frenado a **Insfrán** en Formosa."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-tiempo-rosario-domingo",
    "cat": "ahora",
@@ -336,136 +880,6 @@
    ]
   },
   {
-   "id": "2026-12-27-mirtha-legrand-100",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Cien años de Mirtha: cómo sería la fiesta de la santafesina",
-   "resumen": "La diva nacida en Villa Cañás los cumple el 23 de febrero. En la tele adelantan una gala con unos 100 invitados; no hay anuncio oficial.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/ratingcero/la-mega-fiesta-que-prepara-mirtha-legrand-sus-100-anos-decenas-invitados-y-una-ubicacion-lujo-n258129",
-   "fecha": "2026-12-26T14:52:00-03:00",
-   "tanda": "2026-12-27-0623",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Si te invitara a su mesa, ¿qué le preguntarías a Mirtha?",
-    "datoLocal": "Villa Cañás, en el sur santafesino, inauguró en diciembre un circuito por los lugares de su infancia.",
-    "ideaNota": "Viajar a Villa Cañás y recorrer el circuito de Mirtha con los vecinos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/82afb1d0f60b42adb4091bf3338a8b8b/adjuntos/326/imagenes/000/416/0000416416/790x0/smart/mirtha-legrand-2.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.diariopanorama.com/fotos/notas/2026/12/13/mirtha-legrand-576086-092145.jpg",
-     "fuente": "Diario Panorama",
-     "credito": "Diario Panorama",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f1a4dc18cc69828cc324a1e5bac19ba1/adjuntos/203/imagenes/102/214/0102214196/1200x675/smart/mirtha-legrandjpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2023/06/05/pNdJWSbjH_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-mirtha-legrand-100-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: diapicard / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí lo que se sabe del festejo",
-   "carrusel": [
-    {
-     "etiqueta": "La fiesta",
-     "titular": "Un hotel de lujo y 100 invitados",
-     "texto": "Sería en el **Four Seasons** de Buenos Aires, según **Adrián Pallares**. Habría además un salón chico para **20 personas** de su círculo íntimo."
-    },
-    {
-     "etiqueta": "Mientras tanto",
-     "titular": "Verano en Mar del Plata",
-     "texto": "Viajaría **este lunes 28** y tendría dos suites reservadas en el **Costa Galana** hasta el **20 de enero**. La fiesta la organiza su nieto **Nacho Viale**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-caputo-mas-duradero",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "1.113 días: Caputo, el ministro de Economía que más duró en 20 años",
-   "resumen": "Desde Lavagna que nadie aguantaba tanto en el cargo. En el ranking desde 1983 está quinto, con Cavallo primero.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/",
-   "fecha": "2026-12-26T12:23:00-03:00",
-   "tanda": "2026-12-27-0623",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tu bolsillo está mejor, igual o peor que hace tres años?",
-    "datoLocal": "Son datos nacionales: la nota no trae cifras de Rosario. El empleo privado registrado perdió 274.000 puestos desde diciembre de 2023.",
-    "ideaNota": "Preguntar a comerciantes de calle San Luis cómo cierran estos tres años"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://statics.eleconomista.com.ar/2026/04/69de460edbef8.jpg",
-     "fuente": "El Economista",
-     "credito": "El Economista",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.argentina.gob.ar/sites/default/files/2026/06/whatsapp_image_2026-06-09_at_20.43.44.jpeg",
-     "fuente": "Argentina.gob.ar",
-     "credito": "argentina.gob.ar",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-caputo-mas-duradero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pasja1000 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números a favor y en contra",
-   "carrusel": [
-    {
-     "etiqueta": "A favor",
-     "titular": "Menos inflación, cuentas en orden",
-     "texto": "Analytica estima que la inflación pasará de **211,4%** en 2023 a **30,4%** en 2026, y que las cuentas cerrarán con un superávit de **0,1%** del PBI."
-    },
-    {
-     "etiqueta": "En contra",
-     "titular": "El empleo no acompañó",
-     "texto": "Se perdieron **274.000** puestos privados registrados desde diciembre de 2023. Para 2026, la consultora proyecta que la economía crezca apenas **0,4%**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-milei-dnu-leyes",
    "cat": "noticias",
    "volanta": "POLÍTICA",
@@ -527,119 +941,6 @@
      "etiqueta": "El Congreso",
      "titular": "Seis decretos rechazados",
      "texto": "Es la primera vez desde **2006** que las dos cámaras voltean decretos: fueron **seis**. El **70/2023** lo rechazó solo el Senado y sigue vigente."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-maxima-busca-mayordomo",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Máxima busca mayordomo: hasta 7.094 euros por mes",
-   "resumen": "La Casa Real de Países Bajos abrió dos búsquedas para sus palacios. También hay un puesto de limpieza en Ámsterdam.",
-   "fuente": "Canal 26",
-   "url": "https://www.canal26.com/economia/2026/12/26/como-trabajar-con-la-reina-maxima-zorreguieta-busca-mayordomo-y-mucama-y-ofrece-sueldos-de-hasta-7000-euros-al-mes/",
-   "fecha": "2026-12-26T17:08:00-03:00",
-   "tanda": "2026-12-27-0623",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te mudarías a La Haya para trabajar en el palacio de Máxima?",
-    "datoLocal": "Los puestos son en La Haya y Ámsterdam. Antes de entrar hay un control de antecedentes.",
-    "ideaNota": "Preguntar en la peatonal quién se animaría y qué sabría hacer en un palacio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/parte-del-personal-del-servicio-real-de-los-6YI2PW7U65CRFKLCWGMY6E73TI.jpg?auth=55077b0e1663d69ed99ad711979881fa1ffc8735deae0129f3303f4263e84ca9&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Casa Real de los Países Bajos",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-casa-real-de-los-paises-bajos-esta-buscando-un-KR4C5DCQVZFAJJZEPZTSP7FDSU.jpg?auth=40c45337f488b9e6ce14aa392fe8e28c92b87f5866f02dd21144e659dada9aac&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Casa Real de los Países Bajos",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/UYQI26KPKVFG7HRSNGZRWL3RZA.png?auth=3dfafa4a516b3e99afd197ed602f508046154629b2b42f1d82fb9a98e6879ca3&focal=192%2C86&width=1200&height=675&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Canal 26",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/el-rey-willem-alexander-y-la-reina-maxima-de-los-HHQ5BLCQKNFDHDLNCVQAX76BLA.jpg?auth=7a4e86d725dfecb209f53fe88ed629755305be5f9063f18ec8e1329235786290&width=1200&height=675&quality=85&smart=true",
-     "fuente": "La Nación",
-     "credito": "Rotapool / Koen van Weel / AP",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Enterate de qué piden y hasta cuándo",
-   "carrusel": [
-    {
-     "etiqueta": "El mayordomo",
-     "titular": "22 personas a cargo",
-     "texto": "Coordina flores, vestuario, platería, bodega y lacayos. Pagan hasta **7.094 euros brutos** por mes y se puede aplicar hasta el **22 de enero**."
-    },
-    {
-     "etiqueta": "La limpieza",
-     "titular": "Otro puesto en Ámsterdam",
-     "texto": "Son **24 horas semanales** en el Palacio Real, por hasta **2.222 euros brutos**. Cierra el **6 de enero**. Los dos contratos son por **un año**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-video-policia-mochila-20-millones",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "¿Y si encontrás $20 millones? El video policial que llenó de memes",
-   "resumen": "La cuenta del ministro de Seguridad bonaerense explicó en TikTok por qué no hay que quedarse con la plata. Las respuestas irónicas no tardaron.",
-   "fuente": "Infocielo",
-   "url": "https://www.infocielo.com/la-plata/policiales-la-plata/viral-en-tiktok-el-video-policial-sobre-hallar-20-millones-desato-memes-y-burlas",
-   "fecha": "2026-12-26T16:04:00-03:00",
-   "tanda": "2026-12-27-0019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Encontrás una mochila con $20 millones: ¿qué hacés?",
-    "datoLocal": "El video es de la Policía bonaerense, pero el artículo 175 que menciona es del Código Penal, que rige en todo el país, también en Rosario.",
-    "ideaNota": "Hacer la pregunta de la mochila en la peatonal Córdoba y grabar las respuestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-video-policia-mochila-20-millones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.tiktok.com/@ejavieralonso/video/7723282983980993813",
-    "plataforma": "TikTok",
-    "autor": "@ejavieralonso",
-    "credito": "Video: @ejavieralonso en TikTok",
-    "nota": "Insertado en la nota de Infocielo. Es de la cuenta oficial del ministro; no pudimos abrirlo, revisalo antes de usarlo"
-   },
-   "carruselBajada": "Enterate de qué dice el Código Penal",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Una mochila perdida y mucha plata",
-     "texto": "La **Policía Bonaerense** armó la escena: alguien encuentra una mochila con **$20 millones** en la calle. Salió en la cuenta de TikTok del ministro **Javier Alonso**."
-    },
-    {
-     "etiqueta": "La respuesta",
-     "titular": "Quedársela puede ser delito",
-     "texto": "El video habla de apropiación de cosa perdida, **artículo 175** del Código Penal, y aconseja llevarla a la **comisaría más cercana**. En los comentarios ganaron las bromas."
     }
    ]
   },
@@ -1383,63 +1684,6 @@
    ]
   },
   {
-   "id": "2026-12-26-emilia-mernes-respuesta-fan-hate",
-   "cat": "noticias-am",
-   "volanta": "EMILIA",
-   "titulo": "Emilia Mernes le respondió a una fan preocupada por el hate",
-   "resumen": "La seguidora le pidió que cuidara su salud ante los ataques en redes. La cantante la calmó y dijo que tiene claro quién es.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/26/emilia-mernes-le-respondio-con-firmeza-a-una-seguidora-que-le-pregunto-por-el-hate-que-recibe-en-redes-quedate-tranquila/",
-   "fecha": "2026-12-26T19:29:00-03:00",
-   "tanda": "2026-12-26-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Contestás los comentarios de odio o los dejás pasar?",
-    "datoLocal": "La nota no tiene un dato de Rosario. Lo útil: Emilia lo habló en público y le contestó directamente a quien se preocupó por ella.",
-    "ideaNota": "Hablar con una psicóloga de Rosario sobre cómo cuidarse del odio en redes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ZEMZUWMCZZDHXCATPYFFJL5VNY.png?auth=7fa5ca085c42073782581cc7023763feef891424d25ad903235fcbe6cba29d25&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram / Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/05/23/3B5uSqI9R_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-emilia-mernes-respuesta-fan-hate-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué le contestó a la seguidora",
-   "carrusel": [
-    {
-     "etiqueta": "La respuesta",
-     "titular": "“Aprendí a transformar ese odio en fuerza”",
-     "texto": "Se lo escribió a una fan en **X**. En **TikTok**, otro seguidor mencionó a Duki y ella le contestó con **ironía**."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Un año de críticas y distancias",
-     "texto": "La cuestionaron por sus **coreografías** y por no estar en la boda de **Tini**. Con ella y con María Becerra hubo distancia en 2026, sin una explicación pública del motivo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-parana-santa-fe-nivel-evacuacion",
    "cat": "alerta",
    "volanta": "LA CRECIDA",
@@ -1903,71 +2147,6 @@
    ]
   },
   {
-   "id": "2026-12-26-milei-rubio-video-cuba",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "Milei difundió un video de Rubio contra el gobierno de Cuba",
-   "resumen": "El Presidente lo compartió en sus redes con la frase “Desenmascarando comunistas”, en plena tensión entre Washington y La Habana.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/informacion-general/milei-respaldo-a-estados-unidos-en-medio-de-la-tension-con-el-gobierno-cubano-pid2575693",
-   "fecha": "2026-12-26T19:52:00-03:00",
-   "tanda": "2026-12-26-2021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Argentina debería tomar posición en este conflicto?",
-    "datoLocal": "La nota no menciona un impacto en Rosario. El dato útil: Trump dijo que en dos semanas define si ordena una intervención militar en la isla.",
-    "ideaNota": "Buscar cubanos que viven en Rosario y preguntarles cómo están sus familias"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://neuquenalinstante-s3.cdn.net.ar/s3i233/2026/12/neuquenalinstante2/images/02/91/77/2917701_b50a9317fe03c19c486717805a2dcbb625a714b921e3a2ba54c452debb9b5584/lg.webp?_v=v3-68",
-     "fuente": "Neuquén al Instante",
-     "credito": "Neuquén al Instante",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/5ec091a0-dda4-48be-ba55-275828f5aa88.jpg?width=1200&height=799",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/4478eb004f30-arenga-de-javier-milei-en-rosario.jpg",
-     "fuente": "Perfil",
-     "credito": "Prensa La Libertad Avanza",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-milei-rubio-video-cuba-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Falkenpost / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué dice cada parte",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Rubio culpa a la dirigencia cubana",
-     "texto": "Le atribuye los apagones de hasta **22 horas** y niega que se deban al bloqueo petrolero. Ofrece **USD 100 millones** en alimentos y medicamentos."
-    },
-    {
-     "etiqueta": "Del otro lado",
-     "titular": "La Habana apunta a las sanciones",
-     "texto": "El gobierno cubano responsabiliza a **Estados Unidos** por la crisis y refuerza su preparación militar. **Trump** anticipó que decidirá en **dos semanas**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-salmain-pedido-juicio-cautelar",
    "cat": "noticias",
    "volanta": "SALMAIN",
@@ -2301,78 +2480,6 @@
    ]
   },
   {
-   "id": "2026-12-26-mari-ninera-dono-rinon-jimena-baron",
-   "cat": "noticias-am",
-   "volanta": "GESTO",
-   "titulo": "Mari, la niñera que le donó un riñón a Jimena Barón",
-   "resumen": "La cuidó desde los cinco años y ahora fue su donante. El trasplante se hizo el 21 de diciembre en la Fundación Favaloro.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/26/mari-la-ninera-de-jimena-baron-que-le-dono-un-rinon-hablo-sobre-la-actriz-el-amor-que-te-tengo-es-como-a-una-hija/",
-   "fecha": "2026-12-26T16:15:00-03:00",
-   "tanda": "2026-12-26-1821",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés una persona que es familia sin ser de tu sangre? Etiquetala",
-    "datoLocal": "La historia vuelve a poner en tema la donación de órganos entre personas vivas.",
-    "ideaNota": "Entrevistar en Rosario a alguien que haya donado un riñón en vida"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/J7VMR6YZCREL7KD4X7V5FIUIZM.jpg?auth=53ac768a58cfb65dd95a8c8fdca5f1fc1f7c5e8ff545ccb6c8c6606a68d9fd11&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/QZBN3BCYOBBFHB2YCYXUGWAPHY.png?auth=6d6c94894589dcc90caa0e9ec2d8667ed55a9f29e7d456856f11146700288fa2&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/9068197b-5022-485e-a177-410fc9cc4675.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-mari-ninera-dono-rinon-jimena-baron-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Engin_Akyurt / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/p/Dha0jDvmALW/",
-    "plataforma": "Instagram",
-    "autor": "@jmena",
-    "credito": "Instagram: @jmena",
-    "nota": "Posteo original insertado en la nota de Cadena 3. Es una galería de fotos; no confirmamos que tenga video"
-   },
-   "carruselBajada": "Conocé la historia que las une",
-   "carrusel": [
-    {
-     "etiqueta": "Quién es",
-     "titular": "Se conocen desde 1992",
-     "texto": "**Mona Trinidad López**, Mari para todos, empezó a cuidarla cuando Jimena tenía **5 años**. Después también ayudó a criar a sus hijos, **Momo y Arturo**."
-    },
-    {
-     "etiqueta": "El trasplante",
-     "titular": "Tres años en silencio",
-     "texto": "Barón convivía desde hacía **tres años** con una enfermedad renal que mantuvo en privado. En **2025** había elegido a Mari como madrina de Arturo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-peces-costanera-corrientes-parana",
    "cat": "viral",
    "volanta": "EL PARANÁ",
@@ -2556,71 +2663,6 @@
      "etiqueta": "Las víctimas",
      "titular": "Mayoría de varones y muchos jóvenes",
      "texto": "Eran **67 varones** y **9 mujeres**. De los 69 casos con edad conocida, **38** tenían menos de 40 años. En 2025 el departamento había cerrado con **97** muertes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-uber-nochebuena-precios-rosario",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Del Monumento a la Terminal: Uber llegó a $31.000 en Nochebuena",
-   "resumen": "La tarde anterior, el mismo viaje costaba entre 8.300 y 10.800 pesos. El Municipio admitió precios altos en el pico de demanda y desde el PJ hablan de dumping.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/uber-navidad-un-pico-demanda-rosario-y-quejas-dumping-n10299642.html",
-   "fecha": "2026-12-26T13:57:00-03:00",
-   "tanda": "2026-12-26-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto pagaste para moverte en Nochebuena? Contanos el recorrido",
-    "datoLocal": "El mismo trayecto en taxi, calculado con la app Movi Plus, no pasa de $10.000. Sirve tenerlo a mano para la noche de Año Nuevo.",
-    "ideaNota": "Comparar en vivo el mismo viaje en taxi, Uber y Didi, un día común y la noche del 31"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a6154aaae5653a5ceb795df54d6459da/adjuntos/203/imagenes/102/945/0102945606/1200x675/smart/uber.png",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7a1b145b59647b9001181f4c29c19cee/adjuntos/203/imagenes/102/684/0102684301/642x0/smart/los-taxistas-pidieron-ayer-un-aumento-tarifa-que-regiria-partir-marzo.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital / Archivo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/86d631ff6d855853813950e42fcf3093/adjuntos/203/imagenes/102/030/0102030067/1200x675/smart/whatsapp-image-2024-11-21-at-201730jpeg.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-uber-nochebuena-precios-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: taxipartner / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto cambió el precio en un día",
-   "carrusel": [
-    {
-     "etiqueta": "Los precios",
-     "titular": "El mismo viaje, el 24 a las 21",
-     "texto": "Uber pedía entre **$28.000 y $31.000** y Didi, unos **$20.500**, según la cuenta @PreciosRosario2. La tarde del 23, Didi costaba **$6.600**."
-    },
-    {
-     "etiqueta": "El debate",
-     "titular": "Pico de demanda o dumping",
-     "texto": "Sebastián Chale dijo que, pasado el pico, del Monumento a Avellaneda y Mendoza salía **$5.695**. Eduardo Toniolli acusa a Uber de **dumping** y de subir tarifas."
     }
    ]
   }
