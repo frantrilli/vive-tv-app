@@ -1,7 +1,218 @@
 {
- "actualizado": "2026-12-27T08:19:37-03:00",
- "tanda": "2026-12-27-0819",
+ "actualizado": "2026-12-27T09:18:49-03:00",
+ "tanda": "2026-12-27-0918",
  "items": [
+  {
+   "id": "2026-12-27-drones-rutas-costa-atlantica",
+   "cat": "ahora",
+   "volanta": "VERANO",
+   "titulo": "¿Vas a la Costa en auto? Desde el lunes te miran seis drones",
+   "resumen": "Buenos Aires los estrena este lunes 28 en unos 880 kilómetros de rutas. No hay fotomulta automática: si ven una infracción, te frenan unos kilómetros más adelante.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/informacion-general/quienes-viajen-la-costa-atlantica-deberan-estar-atentos-drones-controlaran-las-rutas-n10299705.html",
+   "fecha": "2026-12-27T09:00:00-03:00",
+   "tanda": "2026-12-27-0918",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tomás mate mientras manejás en la ruta?",
+    "datoLocal": "Si viajás desde Rosario a Mar del Plata, Pinamar o Villa Gesell, los controles rotan por las rutas 2, 11, 63, 74 y 56, sin carteles que avisen.",
+    "ideaNota": "Hablar con rosarinos que salen a la Costa esta semana y preguntarles qué opinan del control con drones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/27/63959_vase.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9775c57073daf5e8929850ecf1d97bf7/adjuntos/203/imagenes/103/434/0103434326/1200x675/smart/autovia-2-ruta-2-costa-atlantica-radares.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/15/e_1797331769_48902.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/15/e_1797331769_76012.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn1.eldia.com/122026/1797522400983.png?&cw=1200&ch=630",
+     "fuente": "El Día",
+     "credito": "El Día",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-drones-rutas-costa-atlantica-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué miran y cuánto se paga",
+   "carrusel": [
+    {
+     "etiqueta": "Qué controlan",
+     "titular": "Banquina, celular y cinturón",
+     "texto": "También sobrepasos peligrosos y patentes adulteradas. Los drones ven de noche, llegan a **20 km** y vuelan **50 minutos** por carga. Habrá al menos **dos** en la Autovía 2."
+    },
+    {
+     "etiqueta": "Las multas",
+     "titular": "De $117.000 a $2,3 millones",
+     "texto": "Ir por la banquina o en contramano cuesta entre **$468.000 y $2.340.000**. Sin cinturón, desde **$117.000**. Por tomar mate al volante, por ahora, solo **advertencia**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-escuela-oficios-2654-certificados",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Aprendieron un oficio gratis: 2.654 personas ya tienen diploma",
+   "resumen": "La Escuela de Oficios para Emprendedores cerró el año con su tanda más grande. Los diplomas llevan el aval de la UNR y se entregaron el 23 en la Terminal Fluvial.",
+   "fuente": "Municipalidad de Rosario",
+   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761233/title/Escuela-de-Oficios-para-emprendedora-es:-m%C3%A1s-de-2.600-personas-recibieron-su-certificado-avalado-por-la-UNR",
+   "fecha": "2026-12-26T14:53:00-03:00",
+   "tanda": "2026-12-27-0918",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué oficio te gustaría aprender en 2027?",
+    "datoLocal": "Los cursos no se pagan y se dictan en los Centros de Emprendedores y en los Centros Municipales de Distrito.",
+    "ideaNota": "Buscar a tres egresados que ya trabajen de lo que aprendieron y mostrar su emprendimiento"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kaim4nrg1l4p1hcb1l5o1tqh1vp8n.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kaim4nrf1u7jfv31qq710jh1os8h.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kaim4nrf1as61bl313ag5qdfi8g.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kaim4nrgiem1otcbei157p1t57l.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-escuela-oficios-2654-certificados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ThMilherou / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué se puede estudiar",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Cada año, más egresados",
+     "texto": "Arrancó con **899** certificados, siguió con **1.841** y ahora llegó a **2.654**. En tres ediciones ya pasaron **5.394** personas."
+    },
+    {
+     "etiqueta": "Los cursos",
+     "titular": "De plomería a community manager",
+     "texto": "Hay más de **80 cursadas** en **24 rubros**: electricidad, carpintería, panadería, peluquería y más. Este año sumaron **marketing**, fotografía y redes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-general-paz-vuelco-libertador",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Vuelco fatal en General Paz: murió un conductor de 25 años",
+   "resumen": "Fue cerca de las 6 de este domingo, en la bajada a Libertador. El acompañante, de unos 30 años, está internado en el Hospital Tornú. Todavía no se sabe qué causó el choque.",
+   "fuente": "A24",
+   "url": "https://www.a24.com/policiales/accidente-fatal-la-general-paz-un-conductor-25-anos-murio-y-hay-un-herido-grave-n1629760",
+   "fecha": "2026-12-27T08:35:00-03:00",
+   "tanda": "2026-12-27-0918",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué cambiarías para que haya menos choques de madrugada?",
+    "datoLocal": "Fue en el límite entre la Ciudad de Buenos Aires y Vicente López. La nota no menciona a rosarinos involucrados.",
+    "ideaNota": "Hablar con especialistas en seguridad vial sobre los choques de madrugada en los accesos a Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/b3fe8ab08ba2c69ee2fa0e37cc4b0d97/adjuntos/296/imagenes/009/869/0009869135/1200x675/smart/accidente-fatal.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/27/P1y0W1yfj_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-general-paz-vuelco-libertador-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Ricardotejashun / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe del choque",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Perdió el control en la bajada",
+     "texto": "El **Volkswagen Bora** pegó contra las defensas y volcó. El conductor logró salir solo del auto, pero **murió en el lugar**."
+    },
+    {
+     "etiqueta": "Qué falta saber",
+     "titular": "La causa sigue en investigación",
+     "texto": "Se analizan una **distracción**, la velocidad o una maniobra para corregir la salida. **No está confirmado** que el auto trabajara para una app de viajes."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-calendario-electoral-2027",
    "cat": "noticias",
@@ -2163,63 +2374,6 @@
    ]
   },
   {
-   "id": "2026-12-26-gesell-botellazo-busca-testigos",
-   "cat": "noticias",
-   "volanta": "VILLA GESELL",
-   "titulo": "44 puntos en la cara por un botellazo: busca testigos del ataque",
-   "resumen": "Martina Cantale, de 30 años, contó que una desconocida la agredió en un bar en la madrugada de Navidad. La acusada fue detenida y la causa pasó a lesiones graves.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/hablo-la-joven-que-sufrio-un-grave-ataque-de-una-mujer-en-un-bar-de-villa-gesell-agradezco-no-estar-ciega/",
-   "fecha": "2026-12-26T18:21:00-03:00",
-   "tanda": "2026-12-26-2021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te sentís seguro cuando salís de noche en la costa?",
-    "datoLocal": "Si estuviste esa madrugada en el bar Sutton 212, de Paseo 105 y avenida 2, tu testimonio puede servir: la víctima pide que se contacten con ella.",
-    "ideaNota": "Hablar con dueños de bares de Pichincha sobre cómo actúan ante una agresión adentro del local"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/fb772c77-dca2-482e-9f30-b4f32f3570d0.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Captura de video / Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxcdn.0223.com.ar/f/122026/1798309548459.jpg?&cw=600&ch=365",
-     "fuente": "0223",
-     "credito": "0223",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-gesell-botellazo-busca-testigos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Timbigger / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué pasó y qué pide",
-   "carrusel": [
-    {
-     "etiqueta": "Su relato",
-     "titular": "“Agradezco no estar ciega”",
-     "texto": "Ocurrió cerca de las **4:30** del viernes 25. Dice que no conocía a la mujer, de **32 años**, y negó una pelea entre amigas. El corte quedó a **un centímetro** del ojo."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Teme que la acusada quede libre",
-     "texto": "El expediente empezó como lesiones leves y pasó a **graves**. El bar informó que entregó las **grabaciones** a la fiscalía y presentó a **dos testigos**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-pilar-joven-atropellada-segundo-detenido",
    "cat": "noticias",
    "volanta": "PILAR",
@@ -2468,144 +2622,6 @@
      "etiqueta": "La sorpresa",
      "titular": "El podio se armó lejos de Europa",
      "texto": "Segundo quedó **Enrique Triverio**, con **24** en Always Ready de Bolivia. Tercero, **Nazareno Gómez**, con **22** en 32 partidos para Managua FC."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-tierra-santa-incendio-cenaculo",
-   "cat": "ahora",
-   "volanta": "INCENDIO",
-   "titulo": "Tierra Santa: el fuego arrasó el pabellón de La Última Cena",
-   "resumen": "Pasó este sábado a la tarde en el parque temático de la Costanera Norte porteña. Dos empleados recibieron oxígeno por inhalar humo.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/un-gran-incendio-en-tierra-santa-obligo-a-evacuar-el-parque-tematico-en-costanera-norte-nid26122026/",
-   "fecha": "2026-12-26T17:03:00-03:00",
-   "tanda": "2026-12-26-1821",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Fuiste alguna vez a Tierra Santa? Contanos qué recordás",
-    "datoLocal": "El fuego quedó controlado cerca de las 16:45. Si pensabas visitarlo, confirmá antes si está abierto.",
-    "ideaNota": "Juntar fotos y recuerdos de rosarinos que hayan visitado el parque"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/FJ5WEPN4ZJANHGXOWICZGLZS5Q.jpeg?auth=de61fede5d6f26a1207add69c967fad885a1313927f2d929d4b14b297bd2bbf9&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/el-cenaculo-resulto-RDLYCPH3U5CUZHIKMZQDN3XFFY.jpeg?auth=7076425a328ba2d215b8e718e4cb0c3f9bf5965793ca14084f45b4c45037fdb4&width=1200&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/columnas-de-humo-negro-en-el-parque-tematico-Q2MI4LCLLNADDEJVRUUFCXBW4I.png?auth=b495ec09785bc6becaf1c477c2c57f4881d5816ba8683849e886102945506bd0&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "SAME / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/a8b394bdbee857e55be4fbe7304690ee/adjuntos/296/imagenes/009/869/0009869023/1200x675/smart/incendio-en-tierra-santa.jpg",
-     "fuente": "A24",
-     "credito": "Captura / A24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-tierra-santa-incendio-cenaculo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 12019 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué quedó en pie tras el fuego",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se quemó",
-     "titular": "Quedó una sola estatua en pie",
-     "texto": "El **Cenáculo**, donde se representa **La Última Cena**, terminó calcinado. Entre las cenizas sobrevivió **una estatua**."
-    },
-    {
-     "etiqueta": "Lo que se sabe",
-     "titular": "Dos trabajadores asistidos",
-     "texto": "Tienen **58 y 64 años** e inhalaron humo. El fuego habría empezado en una **maqueta**. Las causas se investigan y los medios difieren en si había público."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-peces-costanera-corrientes-parana",
-   "cat": "viral",
-   "volanta": "EL PARANÁ",
-   "titulo": "Miles de peces contra la costanera: la postal que dejó la crecida",
-   "resumen": "Se amontonan desde hace más de un mes en Punta San Sebastián, en Corrientes. Un biólogo del Conicet lo explica por la creciente que trajo El Niño.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/26/las-impactantes-imagenes-de-miles-de-peces-nadando-en-la-costanera-de-corrientes-que-significa-para-el-ecosistema-del-rio-parana/",
-   "fecha": "2026-12-26T16:03:00-03:00",
-   "tanda": "2026-12-26-1821",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste algo parecido en la costa de Rosario? Mandanos tu video",
-    "datoLocal": "Es el mismo río que pasa por Rosario, donde el último dato publicado es de 5,01 metros. En Corrientes marca 8,17.",
-    "ideaNota": "Preguntarles a pescadores de la costa rosarina qué cambió con la crecida"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/P4ORYFVSZBG6PML7CLYMJYTJGE.png?auth=732fee17839ed452ef9292745e64b3cf8246323448e2af597a5bcf2757b2123f&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/K5K6FONGQFDMBCAYXRAUNX25KE.jpg?auth=b39c860dd30c2e2564495031f7d3b0e45140fb94d786e2515f7fe17ff5d4525e&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "El Libertador / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/12/22/2212peces-2379166.jpg",
-     "fuente": "Weekend",
-     "credito": "Weekend / Perfil",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-peces-costanera-corrientes-parana-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: RiyazwithCamera / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí por qué se juntan ahí",
-   "carrusel": [
-    {
-     "etiqueta": "Por qué pasa",
-     "titular": "Primero las mojarras, después el resto",
-     "texto": "Las **mojarras** buscan la orilla y detrás llegan **mandurés y dorados** a comerlas. La crecida les da alimento y favorece la **reproducción**."
-    },
-    {
-     "etiqueta": "El cuidado",
-     "titular": "Mirar sí, pescar no",
-     "texto": "Hay una **veda extraordinaria** desde el **13 de noviembre**, ampliada el 16 de diciembre. También piden no acercar **lanchas**, porque las hélices los lastiman."
     }
    ]
   },
