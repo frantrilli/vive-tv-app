@@ -1,7 +1,746 @@
 {
- "actualizado": "2026-12-27T18:18:08-03:00",
- "tanda": "2026-12-27-1818",
+ "actualizado": "2026-12-27T19:19:45-03:00",
+ "tanda": "2026-12-27-1919",
  "items": [
+  {
+   "id": "2026-12-27-uber-didi-asiento-trasero",
+   "cat": "ahora",
+   "volanta": "ROSARIO",
+   "titulo": "Uber y DiDi: ya no hace falta sentarse adelante en Rosario",
+   "resumen": "La presidenta del Concejo, María Eugenia Schmuck, aclaró que el pasajero puede ir atrás y les pidió a los choferes que no exijan lo contrario. No hay controles ni multas municipales por eso.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/uber-y-didi-rosario-los-pasajeros-ya-pueden-viajar-el-asiento-trasero-n10299745.html",
+   "fecha": "2026-12-27T17:48:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Todavía te piden que vayas adelante cuando subís a un Uber?",
+    "datoLocal": "Vale para todos los viajes por aplicación en la ciudad, ya regulados por la ordenanza 10.953.",
+    "ideaNota": "Pedir varios viajes en la ciudad y contar qué dice cada chofer cuando el pasajero se sube atrás"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a6c32bcf7da7830b4cce78ebf151b650/adjuntos/203/imagenes/103/615/0103615823/1200x675/smart/imageuber.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a6154aaae5653a5ceb795df54d6459da/adjuntos/203/imagenes/102/945/0102945606/1200x675/smart/uber.png",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.on24.com.ar/wp-content/uploads/2022/04/uber-movil-2.jpg",
+     "fuente": "ON24",
+     "credito": "ON24",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-uber-didi-asiento-trasero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: lqiuz / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué tiene que cumplir el chofer",
+   "carrusel": [
+    {
+     "etiqueta": "Qué cambió",
+     "titular": "Con ordenanza, se viaja atrás",
+     "texto": "El Concejo aprobó la regulación el **29 de octubre**, con **18 votos a favor y 10 en contra**. El intendente Pablo Javkin la promulgó el **6 de noviembre**."
+    },
+    {
+     "etiqueta": "Lo que se exige",
+     "titular": "Licencia, seguro y código QR",
+     "texto": "El chofer necesita **licencia D1**, revisión técnica, seguro específico y un **QR visible**. Quienes ya trabajaban tienen **seis meses** para adaptarse. La tarifa es libre."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-vuelo-rosario-madrid-ocupacion",
+   "cat": "noticias",
+   "volanta": "AEROPUERTO",
+   "titulo": "Rosario-Madrid: llegan al 83% y se van con 7 de cada 10 vacíos",
+   "resumen": "En noviembre, los vuelos hacia España salieron con el 31% de ocupación. En sentido contrario, desde Madrid, llegaron con el 83%.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/vuelo-rosario-madrid-cayo-la-ocupacion-noviembre-y-preocupa-la-baja-demanda-espana-n10299734.html",
+   "fecha": "2026-12-27T14:44:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajarías a Madrid desde Rosario o seguís eligiendo Ezeiza?",
+    "datoLocal": "Cada avión que despegó de Fisherton rumbo a Madrid llevó unos 135 pasajeros en promedio, sobre 432 lugares.",
+    "ideaNota": "Comparar precios y tiempos: volar a Madrid desde Rosario contra hacerlo desde Ezeiza"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/cda3fd028a64b491ce9676e1d43faf45/adjuntos/203/imagenes/103/439/0103439986/1200x675/smart/image-12.jpg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://turismonoticias.org/wp-content/uploads/2026/10/worldfly_avion.jpg",
+     "fuente": "Turismo Noticias",
+     "credito": "Turismo Noticias",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2025/12/world2fly-rosario-madrid-vuelos-e1764678437787-1024x576.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-vuelo-rosario-madrid-ocupacion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mivservices / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la ruta",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "De 5.346 a 3.947 pasajeros",
+     "texto": "Entre octubre y noviembre la ruta perdió **26,2%** de pasajeros. La ocupación promedio pasó de **69% a 57,1%**. World2Fly vuela **martes y jueves**."
+    },
+    {
+     "etiqueta": "La comparación",
+     "titular": "A Córdoba le va mejor",
+     "texto": "El vuelo de Air Europa entre Córdoba y Madrid movió **8.832 pasajeros** en noviembre. Hacia España salió con **61%** de ocupación y desde allá llegó con **99%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-pichincha-principio-incendio-pueyrredon",
+   "cat": "noticias",
+   "volanta": "PICHINCHA",
+   "titulo": "Fuego en una casa deshabitada de Pichincha: cortaron Pueyrredón",
+   "resumen": "Bomberos Voluntarios trabajó este domingo cerca del mediodía en una vivienda de Pueyrredón al 100 bis. Las notas consultadas no mencionan heridos ni la causa.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/principio-de-incendio-en-vivienda-deshabitada-en-pichincha-20261227-0019.html",
+   "fecha": "2026-12-27T12:51:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hay casas abandonadas en tu cuadra? Contanos dónde",
+    "datoLocal": "El corte de tránsito fue en Pueyrredón, entre Güemes y avenida Rivadavia.",
+    "ideaNota": "Recorrer la cuadra y preguntar a los vecinos hace cuánto está vacía la casa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798386710879/sites/rosario3/img/2026/12/27/incendio_pichincha_version1798386710377.jpg_1797588627.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798386788353/sites/rosario3/img/2026/12/27/incendio_pichincha_1.jpg_669453302.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/fc8bd0929742e7831661113e26fc274f/adjuntos/203/imagenes/102/904/0102904776/1200x675/smart/bomberos-zapadores-equipamiento.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital (equipamiento de Bomberos Zapadores)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-pichincha-principio-incendio-pueyrredon-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: FUHMariaM / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá dónde fue y qué se sabe",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Humo al mediodía del domingo",
+     "texto": "El principio de incendio fue en **Pueyrredón al 100 bis**. Intervino una dotación de **Bomberos Voluntarios de Rosario** y se interrumpió el tránsito en esa cuadra."
+    },
+    {
+     "etiqueta": "Qué falta saber",
+     "titular": "La causa no está informada",
+     "texto": "Los primeros datos indican que en la casa **no vivía nadie**. Hasta la publicación de las notas **no se había informado** cómo empezó el fuego."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-newells-tarragona-reunion-union",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Tarragona define este lunes con Unión y Newell's espera",
+   "resumen": "El goleador se junta con la dirigencia santafesina a días de quedar libre. Newell's ya le ofreció un contrato por dos temporadas.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/newells-estara-atento-la-reunion-clave-este-lunes-cristian-tarragona-y-union-n10299735.html",
+   "fecha": "2026-12-27T15:51:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo querés a Tarragona en Newell's con 35 años?",
+    "datoLocal": "Sería el nueve de Berizzo. En paralelo, el club gestiona una posible rescisión de Juan Ignacio Ramírez, con contrato hasta fines de 2027.",
+    "ideaNota": "Preguntar a hinchas leprosos en el Parque si prefieren a Tarragona o apostar por un juvenil"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/826d2b31f74da1bb38449e8ec2d4d2fa/adjuntos/203/imagenes/103/615/0103615720/image-100.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lt10.com.ar/multimedia/in1798310833218.jpeg",
+     "fuente": "LT10",
+     "credito": "LT10",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/62ef8a5d2abe4c200755d6ab64bce54d/adjuntos/205/imagenes/103/615/0103615490/cristian-tarragona.jpg",
+     "fuente": "UNO Entre Ríos",
+     "credito": "UNO Entre Ríos",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/21/_d9436rW8_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gentileza / El Litoral",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-newells-tarragona-reunion-union-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: aszydlowski / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué se juega en esa charla",
+   "carrusel": [
+    {
+     "etiqueta": "El goleador",
+     "titular": "19 goles en 2026",
+     "texto": "Metió **17 en la Liga** y **2 en la Copa Argentina**. Su contrato con Unión termina el **31 de diciembre** y pretende un sueldo muy por encima de lo que el club puede pagar."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Unión ya mira otro delantero",
+     "texto": "El Tatengue avanza por **Walter Bou**, que viene de O’Higgins de Chile. Si el lunes no hay acuerdo, a **Newell’s** se le abre una puerta. Todavía **no hay nada firmado**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-central-plan-almiron-refuerzos",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Central busca un extremo: el plan de Almirón para reforzarse",
+   "resumen": "El DT está de vacaciones, pero habla todos los días con la dirigencia. Por ahora se definen puestos y no nombres.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/central-apuro-pero-un-plan-las-prioridades-almiron-el-mercado-pases-n10299738.html",
+   "fecha": "2026-12-27T16:19:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué puesto reforzarías primero en Central?",
+    "datoLocal": "La idea del Canalla es mantener la base de 2026 y hacer pocos cambios.",
+    "ideaNota": "Armar con hinchas canallas en Arroyito el equipo ideal para 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/fbaf591809cd480ddf1637f8b1af1b4f/adjuntos/203/imagenes/103/615/0103615788/almicml.jpeg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e72666b50901a96f2d86c1f77510dd69/adjuntos/203/imagenes/103/615/0103615822/642x0/smart/julian-fernandez-termino-el-prestamo-central-y-regresa-new-york-city-el-canalla-perdio-un-extremo.jpg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2aae46bf5ccfc947c005c26664c05342/adjuntos/203/imagenes/103/609/0103609841/ovando.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/20cdad730d364687c5a1b126d0750368/adjuntos/368/imagenes/100/773/0100773336/1000x0/smart/el-defensor-rosario-pidio-el-cambio-los-12-minutos-del-segundo-tiempo-frente-barracas-y-encendio-las-alarmas.png",
+     "fuente": "Los Andes",
+     "credito": "@RosarioCentral",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-central-plan-almiron-refuerzos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá puesto por puesto",
+   "carrusel": [
+    {
+     "etiqueta": "Casi seguro",
+     "titular": "Un extremo tiene que llegar",
+     "texto": "**Julián Fernández** terminó su préstamo y vuelve a New York City. Por eso la llegada de un **extremo** aparece como el movimiento más probable."
+    },
+    {
+     "etiqueta": "Depende de ventas",
+     "titular": "Ovando e Ibarra mueven el plan",
+     "texto": "Una oferta fuerte por **Ovando** obligaría a buscar zagueros. Si se va **Franco Ibarra**, haría falta un volante central. También se sigue de cerca a **Campaz** y Cantizano."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-buques-armada-paraguaya-inundaciones",
+   "cat": "ahora",
+   "volanta": "INUNDACIONES",
+   "titulo": "Autorizan a buques militares de Paraguay a entrar por la crecida",
+   "resumen": "Cancillería y Seguridad firmaron un permiso excepcional para que la Armada Paraguaya navegue aguas argentinas y use puertos del río Paraguay en las evacuaciones.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/27/el-gobierno-autorizo-el-ingreso-de-buques-de-la-armada-paraguaya-a-territorio-argentino-por-las-inundaciones/",
+   "fecha": "2026-12-27T18:13:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia en la zona inundada? Contanos cómo están",
+    "datoLocal": "El río Paraguay desemboca en el Paraná, que en Rosario ya está por encima del nivel de alerta.",
+    "ideaNota": "Hablar con la comunidad paraguaya de Rosario y averiguar si organizan una colecta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/JNA2O4HWH5DU3D52SRMCUR2CCM.JPG?auth=5e734c6585b7e82d8daec2ba7e4df4670a098dca270931903a5e6c813b48eee3&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Cesar Olmedo / Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/b6818546c652d1056b67a576693b6be1/adjuntos/326/imagenes/000/418/0000418766/1200x675/smart/el-litoral-inundado.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/RPNIU3ATJVF6LOUTGSSRWHL3ZY.JPG?auth=9193803be59383e2f1f44796f714d2a5309531eebebb835283a49bdaeb9c9bdb&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ZQPOG7HBWZBYFK2YR2INXB4VP4.JPG?auth=cd5749e826d9f4093ee4632f61144e821e8b9f3acc8ca0381481d87b53555bcd&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Cesar Olmedo / Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-buques-armada-paraguaya-inundaciones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: barskefranck / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo está la zona",
+   "carrusel": [
+    {
+     "etiqueta": "Del otro lado",
+     "titular": "Alberdi se está vaciando",
+     "texto": "La ciudad paraguaya, de **7.500 habitantes**, está frente a Formosa y tiene orden de evacuación preventiva. Ahí el río llegó a **9,97 metros**, cerca del récord de **10,14** de 1992."
+    },
+    {
+     "etiqueta": "El impacto",
+     "titular": "28 muertos en Paraguay",
+     "texto": "Ese país declaró la catástrofe climática y tiene cerca de **50.000 evacuados**. En la Argentina hay **2.872** personas fuera de su casa en Chaco y unas **2.000** en Corrientes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-lamelas-rubio-respaldo-milei",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "El embajador de EE.UU. vio a Rubio y volvió a respaldar a Milei",
+   "resumen": "Peter Lamelas se reunió con el secretario de Estado en Mar-a-Lago, a días de la cena de presidentes a la que Trump invitó a Milei.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/mundo/lamelas-reforzo-el-respaldo-de-estados-unidos-a-milei-luego-de-reunirse-con-marco-rubio_625361",
+   "fecha": "2026-12-27T18:01:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué debería pedirle la Argentina a Estados Unidos?",
+    "datoLocal": "La cena es el martes 29 en Florida. En las notas consultadas no hay confirmación de que Milei viaje.",
+    "ideaNota": "Preguntar a exportadores de la región cómo les impacta la relación comercial con Estados Unidos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/0a4704b1182877b2e16c6ab55b7b7caa/adjuntos/368/imagenes/100/779/0100779691/1200x675/smart/lamelas-ratifico-el-respaldo-estados-unidos-milei-reunirse-marco-rubio-mar-a-lago.png",
+     "fuente": "Los Andes",
+     "credito": "X @pldocmd / Los Andes",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/8b90c701-ea07-42a8-9086-96225aa8653d.jpg?width=1200&height=675",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/LXZE3GZPQFBZBH73TNKWC2AS5I.jpeg?auth=5adb50314549f62f7f79220bccb549d70182cae1a4a049224e05c0e5906313f4&smart=true&width=1200&height=800&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Prensa Gobierno",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-lamelas-rubio-respaldo-milei-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: PublicDomainPictures / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé de qué se trata la cena",
+   "carrusel": [
+    {
+     "etiqueta": "La reunión",
+     "titular": "Quiénes estuvieron en Mar-a-Lago",
+     "texto": "Además de **Marco Rubio**, participaron **Stephen Miller**, de la Casa Blanca, y **John Jovanovic**, titular del EXIM Bank. Lamelas lo contó en su cuenta de X."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "La cita del martes 29",
+     "texto": "Es la cena del **Escudo de las Américas**, una alianza contra el narcoterrorismo y el avance de China en la región. Si Milei va, sería su **segunda visita** en dos semanas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-feriados-marzo-cinco-dias",
+   "cat": "noticias-am",
+   "volanta": "FERIADOS 2027",
+   "titulo": "Agendá marzo: se viene un finde de cinco días",
+   "resumen": "El feriado del 24 de marzo no se mueve y cae pegado a Semana Santa. El descanso va del miércoles 24 al domingo 28, si no trabajás el jueves.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/javier-milei-mantiene-el-decreto-6142025-pero-un-feriado-que-no-se-traslada-forma-un-finde-xl-cinco-dias-n258210",
+   "fecha": "2026-12-27T18:48:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te vas a algún lado o te quedás en Rosario?",
+    "datoLocal": "El Jueves Santo es no laborable: en el sector privado, la decisión es de cada empleador.",
+    "ideaNota": "Consultar en agencias de viajes rosarinas qué destinos se están reservando para esa fecha"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://api.argentina.travel/files/images/40d6d578-8521-4575-bf1f-18da4de7bc66-Calendario_Argentina.jpg",
+     "fuente": "Argentina.travel",
+     "credito": "Argentina.travel",
+     "licencia": "oficial",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/01/12474_feriados.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/da0b94f4cdc872281bbb838476a54841/adjuntos/326/imagenes/000/417/0000417156/javier-milei-firma-decreto.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-feriados-marzo-cinco-dias-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: gregroose / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá el calendario día por día",
+   "carrusel": [
+    {
+     "etiqueta": "Día por día",
+     "titular": "Del miércoles 24 al domingo 28",
+     "texto": "**Miércoles 24**: Día de la Memoria. **Jueves 25**: Jueves Santo, no laborable. **Viernes 26**: Viernes Santo, feriado. Después, sábado y domingo."
+    },
+    {
+     "etiqueta": "Antes de marzo",
+     "titular": "Carnaval también es fijo",
+     "texto": "El feriado de **Carnaval** cae el **8 y 9 de febrero** y no se mueve. Los que sí podrían correrse, si tocan fin de semana, son los de **junio, agosto, octubre y noviembre**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-peces-dengue-escuela-soldati",
+   "cat": "viral",
+   "volanta": "IDEA",
+   "titulo": "Una escuela cría peces que se comen las larvas del dengue",
+   "resumen": "Alumnos de una secundaria de Villa Soldati, en Buenos Aires, trabajan con la Facultad de Agronomía de la UBA. Los peces son nativos de la región pampeana.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/estudiantes-de-buenos-aires-crian-peces-autoctonos-para-frenar-la-propagacion-del-dengue_625364",
+   "fecha": "2026-12-27T17:40:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gustaría que se haga en las escuelas de Rosario?",
+    "datoLocal": "El mosquito Aedes aegypti deja sus larvas en agua quieta: ahí actúan estos peces.",
+    "ideaNota": "Buscar si alguna escuela o la UNR tiene un proyecto parecido en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/fa31e05a-29b5-432a-b668-7b91487133d7.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://desarrollosostenible.uba.ar/wp-content/uploads/2025/09/control-biologico-fauba.jpg",
+     "fuente": "Facultad de Agronomía UBA",
+     "credito": "FAUBA / UBA",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/5c3e8357bba5623eeb99f664df160be2/adjuntos/239/imagenes/042/415/0042415498/peces.jpg",
+     "fuente": "Ámbito",
+     "credito": "Ámbito",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-peces-dengue-escuela-soldati-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: WikiImages / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí cómo funciona el proyecto",
+   "carrusel": [
+    {
+     "etiqueta": "El proyecto",
+     "titular": "Un estanque en el patio",
+     "texto": "Los crían en **un estanque y peceras** dentro de la escuela **Arturo Jauretche**. Además de controlar al mosquito, el objetivo es enseñar **educación ambiental**."
+    },
+    {
+     "etiqueta": "Los peces",
+     "titular": "Dos especies de la región",
+     "texto": "Se llaman **Cnesterodon decemmaculatus** y **Jenynsia lineata**. Comen las larvas del **Aedes aegypti**, el mosquito que transmite dengue, zika y chikungunya."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-edul-oriana-barquet-novios",
+   "cat": "viral",
+   "volanta": "FAMOSOS",
+   "titulo": "Gastón Edul blanqueó: está de novio con Oriana Barquet",
+   "resumen": "El periodista que sigue a la Selección lo contó en su programa de streaming, Puerrul. Según Exitoina, es su primera pareja oficial en seis años.",
+   "fuente": "Exitoina / Perfil",
+   "url": "https://exitoina.perfil.com/noticias/corazon/gaston-edul-confirmo-esta-novio-oriana-barquet-quien-es-ella-como-comenzo-relacion.phtml",
+   "fecha": "2026-12-27T14:40:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te sorprendió o ya lo venías siguiendo?",
+    "datoLocal": "El tema apareció este domingo entre las búsquedas en alza de Google en la Argentina.",
+    "ideaNota": "Hacer una ronda en la peatonal: ¿dirías que estás de novio en vivo?"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/27/trim/1140/641/gaston-edul-y-oriana-barquet-2380955.jpg",
+     "fuente": "Exitoina / Perfil",
+     "credito": "Exitoina / Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/5e96b18066ea2a6aaa34c2f951991bc3/adjuntos/268/imagenes/003/981/0003981225/1200x675/smart/gaston-edul.png",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/12/27/900/0/oriana-barquet-la-novia-de-gaston-edul-2380963.jpg",
+     "fuente": "Exitoina / Perfil",
+     "credito": "Exitoina / Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-edul-oriana-barquet-novios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Studio_Iris / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo empezó la historia",
+   "carrusel": [
+    {
+     "etiqueta": "La historia",
+     "titular": "Se conocieron en 2024",
+     "texto": "Ya lo habían intentado antes, pero **no coincidían los tiempos**. Según Edul, el noviazgo arrancó durante **un viaje a Mendoza**."
+    },
+    {
+     "etiqueta": "Quién es ella",
+     "titular": "Bajo perfil y agencia propia",
+     "texto": "**Oriana Barquet** es cofundadora de la agencia **IRŌ MEDIA** y tiene casi **24 mil seguidores** en Instagram."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-tomas-aranda-cambio-look",
+   "cat": "viral",
+   "volanta": "BOCA",
+   "titulo": "El nuevo look de Tomás Aranda: rubio ceniza y en monopatín",
+   "resumen": "El juvenil de Boca, de 19 años, mostró en sus redes el cambio de color durante las vacaciones en Brasil. Las fotos se compartieron en varios medios.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/27/el-cambio-de-look-de-una-figura-de-boca-juniors-durante-sus-vacaciones-que-sorprendio-a-los-fanaticos/",
+   "fecha": "2026-12-27T13:22:00-03:00",
+   "tanda": "2026-12-27-1919",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le queda bien o volvería al color de antes?",
+    "datoLocal": "Aranda debutó este año en la Selección, en un amistoso contra Honduras antes del Mundial.",
+    "ideaNota": "Preguntar en una peluquería rosarina qué color piden más los pibes este verano"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/DBOYOGIESFEOZNWZAMN5GBX3IY.jpg?auth=4170310d651370cccaeda91d253c331a3667595d5a994327c0f80c967c0c9e91&smart=true&width=900&quality=85",
+     "fuente": "Infobae",
+     "credito": "Redes de Tomás Aranda / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/tomas-aranda-el-futbolista-mas-cotizado-del-KT73FJ4P45HOHK2NBPXMBOODCE.jpg?auth=6edc85cae9d04854ea2fd1b94b9cba3eed4977c2357c8443d7fbbf4f8cdf3ce3&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Manuel Cortina / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/IX5OTX76X5BF7AD7XGSPOKAIPA.JPG?auth=b6bdb777f60332b438eca0a2ba051226a77c6772570d6d0d01c984e50a6c914e&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-tomas-aranda-cambio-look-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo viene su año",
+   "carrusel": [
+    {
+     "etiqueta": "Su año",
+     "titular": "De la Selección a la lesión",
+     "texto": "En agosto se fracturó el **peroné** y volvió en noviembre, tras **73 días** de rehabilitación. Transfermarkt lo valúa en **20 millones de euros**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El 2 de enero, a entrenar",
+     "texto": "Ese día arranca la **pretemporada de Boca**, con **Rodolfo Arruabarrena** como técnico y la **Copa Libertadores** por delante."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-autopista-santa-fe-arocena-colastine",
    "cat": "alerta",
@@ -1553,63 +2292,6 @@
    ]
   },
   {
-   "id": "2026-12-27-icardi-mi-principe-china",
-   "cat": "viral",
-   "volanta": "FARÁNDULA",
-   "titulo": "“Mi Príncipe”: la pista de Icardi sobre su bebé con la China",
-   "resumen": "El rosarino subió una foto navideña con las manos en la panza de la actriz. En las redes lo leyeron como la confirmación de un varón, aunque la pareja no lo anunció formalmente.",
-   "fuente": "A24",
-   "url": "https://www.a24.com/primiciasya/mauro-icardi-solto-una-frase-bomba-y-dejo-al-descubierto-el-sexo-del-bebe-que-espera-la-china-suarez-n1629819",
-   "fecha": "2026-12-27T14:02:00-03:00",
-   "tanda": "2026-12-27-1518",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué nombre les sugerís?",
-    "datoLocal": "Icardi nació en Rosario y ya es papá de Francesca e Isabella, sus hijas con Wanda Nara.",
-    "ideaNota": "Salir a la peatonal a pedir ideas de nombres para el bebé"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/465abf3ad0bd29c675ba218a6e55b5df/adjuntos/296/imagenes/009/869/0009869197/1200x675/smart/mauro-icardi-china-suarez.png",
-     "fuente": "A24",
-     "credito": "Instagram de Mauro Icardi / A24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/638bd0ed8523ce5a7b2e03072a727629/adjuntos/150/imagenes/043/839/0043839262/china.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-icardi-mi-principe-china-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: sebagee / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué escribió en la historia",
-   "carrusel": [
-    {
-     "etiqueta": "El posteo",
-     "titular": "Una frase en Instagram",
-     "texto": "Este domingo escribió **“Mi Reina, mi Príncipe”** sobre una foto con la China. El embarazo lo habían contado el **16 de diciembre**, con imágenes en la playa."
-    },
-    {
-     "etiqueta": "La versión previa",
-     "titular": "Ya se hablaba de un varón",
-     "texto": "La periodista **Karina Iavícoli** había dicho en **LAM** que esperan un nene. Ella ya es mamá de Rufina, Magnolia y Amancio."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-maestro-massa-cuatro-detenidos",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1671,388 +2353,6 @@
      "etiqueta": "La causa",
      "titular": "Allanaron en Rosario y en Beltrán",
      "texto": "La PDI hizo **cuatro allanamientos** el sábado y se llevó **nueve celulares**. Hay una mujer y tres varones detenidos, de 24 a 32 años. Se investiga una **tentativa de homicidio**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-corrientes-2800-armas-municiones",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Llamado al 911 en Corrientes al 2800: dos armas y 134 balas",
-   "resumen": "Una mujer de 29 años dijo que temía por las amenazas de su pareja. El hombre, de 39, quedó detenido en la madrugada del domingo.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/detuvieron-a-un-hombre-por-amenazas-y-secuestraron-dos-armas-en-rosario_625286",
-   "fecha": "2026-12-27T10:45:00-03:00",
-   "tanda": "2026-12-27-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sabés a dónde llamar si alguien cercano sufre violencia?",
-    "datoLocal": "Fue en Corrientes al 2800 e interviene la Comisaría 2ª. Ante una emergencia, 911; por violencia de género, la línea 144.",
-    "ideaNota": "Consultar a especialistas qué hacer cuando hay un arma en una casa con violencia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/cbd2a931-d89d-466c-8d5f-5936c9221154.jpg?width=1200&height=900",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798150354188/sites/rosario3/img/2026/03/01/policia_patrullero_1.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-corrientes-2800-armas-municiones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: MikeGunner / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué encontró la Policía",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Ella misma entregó las armas",
-     "texto": "La Brigada Motorizada llegó por un aviso de una persona armada. La mujer contó que hubo **una discusión** y **amenazas previas**, y entregó todo **por su voluntad**."
-    },
-    {
-     "etiqueta": "El secuestro",
-     "titular": "Tenían la numeración limada",
-     "texto": "Son una pistola **calibre 22** y un revólver **calibre 38**, los dos con los números borrados. También había **134 municiones** de distintos calibres."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-santo-tome-misa-parroquia-robo",
-   "cat": "viral",
-   "volanta": "SANTO TOMÉ",
-   "titulo": "Frenaron la misa por un intento de robo: hay una mujer detenida",
-   "resumen": "Fue este domingo en la parroquia Nuestra Señora de Luján. El cura contó que hace más de un año les faltan cosas de a poco.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/insolito-santo-tome-estaban-misa-y-llego-la-policia-un-robo-la-parroquia-n681479",
-   "fecha": "2026-12-27T13:28:00-03:00",
-   "tanda": "2026-12-27-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Robaron alguna vez en la parroquia o el club de tu barrio?",
-    "datoLocal": "La parroquia está en avenida Luján y Richieri, en Santo Tomé, al lado de la ciudad de Santa Fe.",
-    "ideaNota": "Recorrer parroquias de Rosario y preguntar qué medidas tomaron contra los robos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/b8681366494b99cea20003ec697ec5d1/adjuntos/268/imagenes/003/982/0003982606/1200x0/smart/robo-parroquia-nuestra-senora-lujan-santo-tome-4-padre-andres-clauzen.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/2d0eb391afa22e2135ae5348fb222297/adjuntos/268/imagenes/003/982/0003982605/1200x0/smart/robo-parroquia-nuestra-senora-lujan-santo-tome-3.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/d5bb251870bb5bf684370dc40d895de1/adjuntos/268/imagenes/003/982/0003982604/1200x0/smart/robo-parroquia-nuestra-senora-lujan-santo-tome-2.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-santo-tome-misa-parroquia-robo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Paul_Henri / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué vieron los fieles",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Los fieles notaron algo raro",
-     "texto": "Vieron movimientos sospechosos cerca de la sala parroquial y llegó la Policía **en plena misa**. A la mujer le secuestraron **dos manojos de llaves** de la parroquia."
-    },
-    {
-     "etiqueta": "Antes",
-     "titular": "Faltaban celulares y plata",
-     "texto": "El padre **Andrés Clausen** dijo que los faltantes llevan **más de un año** y que por eso pusieron **cámaras**. Todavía no está probado quién fue el responsable."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-reconquista-parana-627",
-   "cat": "alerta",
-   "volanta": "LA CRECIDA",
-   "titulo": "El Paraná llegó a 6,27 en Reconquista y aún puede subir 30 cm",
-   "resumen": "Más de 2.000 personas viven detrás de las defensas del puerto. El intendente espera varios días más de crecida.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-no-da-tregua-reconquista-todavia-esperamos-cinco-dias-mas-crecida-advirtio-el-intendente-n681464",
-   "fecha": "2026-12-27T11:02:00-03:00",
-   "tanda": "2026-12-27-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien en el puerto de Reconquista? Contanos cómo están",
-    "datoLocal": "El río está 97 centímetros por encima del nivel de evacuación de Reconquista, que es de 5,30 metros.",
-    "ideaNota": "Preguntar en la costa rosarina cómo se preparan pescadores e isleros para lo que viene"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/8f586585724c12cf9dffaeaa4b81a690/adjuntos/268/imagenes/003/982/0003982592/1200x0/smart/crecida-rio-parana-reconquista-puerto-reconquista.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Reconquista Hoy / Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/3ebaea2bc282b3ddbb6373f8be546322/adjuntos/268/imagenes/003/982/0003982593/1200x0/smart/personal-trabaja-puerto-reconquista-equipos-bombeo-extraer-el-agua-lluvia-acumulada-y-evitar-anegamientos-sectores-afectados-la-crecida-del-rio-parana-foto-reconquista-hoy.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Reconquista Hoy / Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/no-cesa-el-avance-del-rio-parana-en-las-costas-de-2SOFYU7S6NFKJJPFWMSKTLUTWQ.png?auth=84bc49e793dbc03e33033c0452e2f72c98cce4077ac1a3877359d4313a9ce328&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-situacion-en-puerto-reconquista-se-complica-QFNC2BMUHVHDBLFX7GE5FCN7XY.png?auth=95d470220ccc11d8ff3db4892772ba1bebe42e33580e7cb818f7b1709f819227&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-reconquista-parana-627-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: papannon / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo resisten las defensas",
-   "carrusel": [
-    {
-     "etiqueta": "El río",
-     "titular": "Más de dos metros de diferencia",
-     "texto": "Es lo que separa el agua de **afuera y de adentro** de las defensas. Prefectura midió **6,27 metros** a las 9 y el intendente calcula que podría acercarse a **6,60**."
-    },
-    {
-     "etiqueta": "La gente",
-     "titular": "Cinco familias evacuadas",
-     "texto": "Vivían **fuera de las defensas** y salieron hace cerca de un mes. En diciembre cayeron unos **400 milímetros**, con un episodio de **115 en 42 minutos**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-clorinda-abrazo-mama-nueve-anos",
-   "cat": "viral",
-   "volanta": "HISTORIA",
-   "titulo": "Nueve años sin verla: abrazó a su mamá en medio de la crecida",
-   "resumen": "Pablo vive en La Pampa y viajaba a Paraguay por las Fiestas. La inundación lo frenó en Clorinda, pero lo dejaron pasar un rato.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/amamos-los-domingos/me-arrodille-en-el-agua-la-crecida-le-impidio-cruzar-a-paraguay-pero-abrazo-a-su-mama-tras-9-anos_625303",
-   "fecha": "2026-12-27T12:04:00-03:00",
-   "tanda": "2026-12-27-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A quién hace mucho que no abrazás? Etiquetalo",
-    "datoLocal": "El paso de Clorinda, en Formosa, es uno de los cruces con Paraguay cerrados por la crecida.",
-    "ideaNota": "Buscar familias paraguayas de Rosario que no pudieron viajar por las Fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/657f93cd-9156-43f0-bed9-ee28e3ac71d1.jpg?width=1200&height=664",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/5TCJITB6WZEZDFDP4BWYZDYHS4.jpeg?auth=160f2d22fa4c636ba4df021c61c81117650019de5ffbacaba806d379f94463d6&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-clorinda-abrazo-mama-nueve-anos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 243623 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo fue el reencuentro",
-   "carrusel": [
-    {
-     "etiqueta": "El viaje",
-     "titular": "Llegó hasta donde lo dejó el agua",
-     "texto": "Pablo es paraguayo y vive hace **22 años** en la Argentina. Las autoridades le permitieron cruzar **por un rato** la zona inundada de la frontera."
-    },
-    {
-     "etiqueta": "El abrazo",
-     "titular": "Entre el agua y el barro",
-     "texto": "Ahí lo esperaban **su mamá y su hermano**. A la abuela no llegó a verla: hablaron por teléfono y le prometió una visita **en febrero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-scaloni-arruabarrena-dt-america",
-   "cat": "deporte",
-   "volanta": "PREMIOS",
-   "titulo": "Scaloni y Arruabarrena, entre los cuatro mejores DT de América",
-   "resumen": "Compiten con Abel Ferreira y Joaquín Papa en la encuesta del diario uruguayo El País. El ganador se conoce el jueves 31.",
-   "fuente": "Noticias Argentinas",
-   "url": "https://noticiasargentinas.com/deportes/arruabarrena-y-scaloni-quedaron-entre-los-cuatro-finalistas-al-premio-al-mejor-dt-de-america-de-2026_a6b313aed030377e86ab81f75",
-   "fecha": "2026-12-27T13:21:00-03:00",
-   "tanda": "2026-12-27-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A quién votás: Scaloni o Arruabarrena?",
-    "datoLocal": "Scaloni es de Pujato, a unos 40 kilómetros de Rosario, y se formó en Newell's.",
-    "ideaNota": "Ir a Pujato y preguntarles a los vecinos si Scaloni tiene que ganar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/lgBAgQVPe2HCqYih17BJtela8pR6_om_I1eY1JBo6Nw/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzkxMzQyNTA2ODMyLXB4bmxlOS5KUEc",
-     "fuente": "MDZ",
-     "credito": "FotoBaires / MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c77c0571-1998-4115-b650-0912e62c86f3.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "NA / Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/G4G7EHMGAJHKHN4PMJOALERXOE.JPG?quality=75&auth=8882bbb4a7d24a2d6b83d4e26d341bb1c97999b6e9106487f4dbd9c0c1ac2230&width=3076",
-     "fuente": "Página 12",
-     "credito": "Página 12",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/cfJal0NCCPNXfwsN53GdQ7VdIEbire-bamPo1q7yV7A/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTk4LzAwMDE5OTgyNzEuanBn",
-     "fuente": "MDZ",
-     "credito": "EFE / MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-scaloni-arruabarrena-dt-america-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 3093594 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué ganó cada candidato",
-   "carrusel": [
-    {
-     "etiqueta": "Los argentinos",
-     "titular": "Una final y dos copas",
-     "texto": "Scaloni llevó a la Selección a la **final del Mundial 2026** y ya se quedó con este premio en **2022**. Arruabarrena ganó la **Sudamericana y la Copa Argentina** con Boca."
-    },
-    {
-     "etiqueta": "Los rivales",
-     "titular": "Un campeón de la Libertadores",
-     "texto": "**Abel Ferreira** ganó la Libertadores con Palmeiras y tiene el premio de 2021. **Joaquín Papa** se llevó **tres títulos** en Ecuador con Independiente del Valle."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-la-matanza-nena-bala-perdida",
-   "cat": "noticias",
-   "volanta": "LA MATANZA",
-   "titulo": "Bala perdida en Nochebuena: una nena de 3 años sigue internada",
-   "resumen": "Estaba en brazos de su mamá en Virrey del Pino cuando la alcanzó el disparo. La operaron cuatro horas y, según la familia, mejora.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/una-nina-de-tres-anos-herida-por-una-bala-perdida-en-la-matanza-sigue-internada_625299",
-   "fecha": "2026-12-27T11:44:00-03:00",
-   "tanda": "2026-12-27-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Escuchaste tiros en tu barrio durante las Fiestas?",
-    "datoLocal": "En estas Fiestas también hubo un chico de 14 años herido por una bala perdida en la región.",
-    "ideaNota": "Preguntar en el Heca y en hospitales de la región cuántos heridos por balas perdidas hubo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/patrulleros-de-la-polic-a-bonaerense-1.jpg",
-     "fuente": "El Argentino",
-     "credito": "El Argentino",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/8f25e8e5-6c21-4eb9-a9b4-3a7a87ed168a.jpg?width=1200&height=677",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-la-matanza-nena-bala-perdida-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mspark0 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué pide la familia",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Cerca de la medianoche del 24",
-     "texto": "Fue en una casa cerca del **kilómetro 35 de la ruta 3**. La nena está en el **Sanatorio del Niño** de San Justo. El papá dijo que el proyectil sería **calibre .45**."
-    },
-    {
-     "etiqueta": "La búsqueda",
-     "titular": "Todavía no se sabe quién tiró",
-     "texto": "La mamá pidió **por Facebook** que hable cualquiera que haya visto algo. La Policía intenta establecer **desde dónde** salió el disparo."
     }
    ]
   },
@@ -2122,71 +2422,6 @@
    ]
   },
   {
-   "id": "2026-12-27-karina-milei-corrientes-defensas",
-   "cat": "ahora",
-   "volanta": "INUNDACIONES",
-   "titulo": "Inundaciones: Nación prometió defensas y más fuerzas en Corrientes",
-   "resumen": "Karina Milei sobrevoló la zona y se reunió con los gobernadores de Corrientes y Chaco. Monteoliva avisó que faltan semanas muy duras.",
-   "fuente": "A24",
-   "url": "https://www.a24.com/politica/inundaciones-corrientes-karina-milei-se-reunio-los-gobernadores-y-anuncio-refuerzos-la-asistencia-n1629805",
-   "fecha": "2026-12-27T12:51:00-03:00",
-   "tanda": "2026-12-27-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué ayuda te parece más urgente para los inundados?",
-    "datoLocal": "Hay alerta amarilla por tormentas para este lunes en Corrientes, Chaco y también el noroeste de Santa Fe.",
-    "ideaNota": "Averiguar qué clubes y parroquias de Rosario juntan donaciones para el Litoral"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/22311232609836a3d2a37a052feeccc4/adjuntos/296/imagenes/009/869/0009869191/1200x675/smart/karina-corrientes.jpg",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/c17d4cd0a77dea9009a5ef28ae36f21d/adjuntos/296/imagenes/009/869/0009869190/1200x675/smart/image.png",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/SEVVI4SV7ZEFNFEEYQFK6HKGBA.jpg?auth=0db607c62b9bbd47219a2ae32fa39661098dbbb38b5196225e14e1364d228190&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "RSFotos / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Karina_Milei.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "argentina.gob.ar / CC BY 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá cómo está la zona inundada",
-   "carrusel": [
-    {
-     "etiqueta": "El anuncio",
-     "titular": "Más personal y obras en la costa",
-     "texto": "Habrá **más fuerzas federales** en la zona. Según el gobernador Valdés, Nación se comprometió a pagar **defensas costeras** en Paso de la Patria, Itatí y Corrientes capital."
-    },
-    {
-     "etiqueta": "La situación",
-     "titular": "Paso de la Patria, 80% bajo el agua",
-     "texto": "En Corrientes hay unas **2.000 personas** fuera de sus casas y en Chaco, **2.872**. En Paso de la Patria el río mide **8,80 metros**: la evacuación es a los 7."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-heca-donacion-sangre",
    "cat": "ahora",
    "volanta": "ROSARIO",
@@ -2252,144 +2487,6 @@
    ]
   },
   {
-   "id": "2026-12-27-litoral-pasos-paraguay-cerrados",
-   "cat": "alerta",
-   "volanta": "INUNDACIONES",
-   "titulo": "La crecida cerró cinco pasos con Paraguay y hay 10.000 evacuados",
-   "resumen": "El río Paraguay llegó a 9,48 metros en Clorinda, por encima del máximo de 1983. El cruce alternativo principal es Posadas-Encarnación.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/emergencia-en-el-litoral-mas-de-10-000-evacuados-y-pasos-cerrados-con-paraguay/",
-   "fecha": "2026-12-27T10:46:00-03:00",
-   "tanda": "2026-12-27-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia o amigos en la zona inundada?",
-    "datoLocal": "Si viajás a Paraguay en auto, el puente de Clorinda no funciona: hay que cruzar por Posadas-Encarnación.",
-    "ideaNota": "Hablar con la comunidad paraguaya de Rosario: cómo están sus familias y cómo viajan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/agua.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/5TCJITB6WZEZDFDP4BWYZDYHS4.jpeg?auth=160f2d22fa4c636ba4df021c61c81117650019de5ffbacaba806d379f94463d6&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/24/37944_etwyeay.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-litoral-pasos-paraguay-cerrados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: trilemedia / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué cruces siguen abiertos",
-   "carrusel": [
-    {
-     "etiqueta": "Clorinda",
-     "titular": "Más de 1.200 familias evacuadas",
-     "texto": "El agua está **3,48 metros** arriba de la cota de evacuación. El INA prevé que pase los **10 metros**; las defensas están hechas para **10,50**."
-    },
-    {
-     "etiqueta": "Los cruces",
-     "titular": "Por dónde se puede pasar",
-     "texto": "Funcionan **Posadas-Encarnación** e **Ituzaingó-Ayolas**, este solo para autos y minibuses, de **8 a 21**. También hay balsas y lanchas suspendidas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-bajo-rosarino-cambios",
-   "cat": "noticias",
-   "volanta": "EL BAJO",
-   "titulo": "El Bajo cambia de cara: vuelve Berlín, pero con otro nombre",
-   "resumen": "El histórico bar del pasaje Simeoni reabriría como La Bodeguita, todavía sin fecha. Cerca avanza la obra de la Plaza de la Cooperación.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/un-negocio-con-us200-m-en-juego-un-hotel-de-lujo-que-se-agranda-y-la-peatonal-que-no-descansa/",
-   "fecha": "2026-12-27T08:00:00-03:00",
-   "tanda": "2026-12-27-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué recuerdo tenés de Berlín?",
-    "datoLocal": "Berlín funcionó casi 30 años en pasaje Simeoni 1128. El Concejo ya aprobó la excepción para que haya actividad nocturna.",
-    "ideaNota": "Recorrer el pasaje Simeoni con músicos y habitués que pasaron por Berlín"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/El-historico-bar-Berlin-volvera-a-tener-actividad-nocturna-pero-como-La-Bodeguita-1024x768-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2022/06/berlin-1024x576.png",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/bajo-rosarino-se-renueva-1024x576-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "Render / RedBoing",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/plaza-de-la-cooperacion-en-obra-1024x638-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "Render / RedBoing",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-bajo-rosarino-cambios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Daniel_Nebreda / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué más se viene en la zona",
-   "carrusel": [
-    {
-     "etiqueta": "La plaza",
-     "titular": "Juegos y mesas al aire libre",
-     "texto": "La renovación de la **Plaza de la Cooperación** está en marcha y se completaría en **2027**. Los dibujos de la obra son **ilustrativos**."
-    },
-    {
-     "etiqueta": "Lo que se proyecta",
-     "titular": "Un edificio donde estaba Don Alberto",
-     "texto": "Tendría **ocho pisos**, **30 departamentos** y un local gastronómico. Hacer más peatonal el pasaje es una **idea**, sin proyecto aprobado."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-tiempo-fin-de-ano-rosario",
    "cat": "noticias-am",
    "volanta": "EL TIEMPO",
@@ -2443,63 +2540,6 @@
      "etiqueta": "Miércoles y jueves",
      "titular": "El viento gira y afloja el calor",
      "texto": "El **miércoles 30** puede haber tormentas. El **jueves 31** baja la temperatura: la máxima sería de unos **26 grados**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-cine-gratis-isla-inventos",
-   "cat": "noticias-am",
-   "volanta": "PLAN",
-   "titulo": "Cine gratis esta noche al lado de las vías, con película sorpresa",
-   "resumen": "El Cairo Cine Público arma este domingo una función al aire libre en la Isla de los Inventos. El título se conoce recién cuando arranca.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/planazo-domingo-cine-gratis-y-al-aire-libre-las-vias-la-vieja-estacion-n10299716.html",
-   "fecha": "2026-12-27T10:57:00-03:00",
-   "tanda": "2026-12-27-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Irías a ver una peli sin saber cuál es?",
-    "datoLocal": "Es en Wheelwright 1402, a las 20.30 y con entrada gratuita. Hay que llevar reposera.",
-    "ideaNota": "Ir a la función y grabar la reacción del público cuando se revela la película"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/53ace67e1f78f39270e453693cf40b2c/adjuntos/203/imagenes/103/615/0103615586/1200x675/smart/cine-reposera.webp",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/4b3cfc0f7f4000c1bfce7742fbc63998/adjuntos/203/imagenes/102/164/0102164939/el-cairo-3jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-cine-gratis-isla-inventos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: rebel1965 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá la hora, el lugar y qué llevar",
-   "carrusel": [
-    {
-     "etiqueta": "La cita",
-     "titular": "20.30 en Wheelwright 1402",
-     "texto": "La función es este **domingo** en la **Isla de los Inventos**, sobre las vías de la vieja estación. La entrada es **gratuita**."
-    },
-    {
-     "etiqueta": "Cómo es",
-     "titular": "Se llama La Random",
-     "texto": "Nadie sabe qué se proyecta hasta que empieza. Llevá tu **reposera**: el **pochoclo** lo ponen los organizadores."
     }
    ]
   },
