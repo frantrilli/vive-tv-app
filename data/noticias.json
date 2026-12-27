@@ -1,7 +1,542 @@
 {
- "actualizado": "2026-12-26T21:17:57-03:00",
- "tanda": "2026-12-26-2117",
+ "actualizado": "2026-12-26T22:19:00-03:00",
+ "tanda": "2026-12-26-2219",
  "items": [
+  {
+   "id": "2026-12-26-reconquista-puerto-crecida-parana",
+   "cat": "alerta",
+   "volanta": "LA CRECIDA",
+   "titulo": "Reconquista refuerza defensas: el puerto ya quedó bajo el agua",
+   "resumen": "El Paraná sigue en alza en el norte provincial y la Municipalidad pide dejar las casas anegadas. El INA espera más altura para enero.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/imparable-preocupa-en-reconquista-el-crecimiento-del-rio-parana-refuerzan-defensas-y-piden-dejar-las-nid26122026/",
+   "fecha": "2026-12-26T18:20:00-03:00",
+   "tanda": "2026-12-26-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o amigos en la zona del puerto de Reconquista? Contanos cómo están",
+    "datoLocal": "En el mismo reporte de Prefectura que cita la nota, Rosario figura con 5,03 metros.",
+    "ideaNota": "Hablar con familias rosarinas que tienen parientes en Reconquista y con quienes guardan lanchas en la costa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/no-cesa-el-avance-del-rio-parana-en-las-costas-de-2SOFYU7S6NFKJJPFWMSKTLUTWQ.png?auth=84bc49e793dbc03e33033c0452e2f72c98cce4077ac1a3877359d4313a9ce328&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/la-situacion-en-puerto-reconquista-se-complica-QFNC2BMUHVHDBLFX7GE5FCN7XY.png?auth=95d470220ccc11d8ff3db4892772ba1bebe42e33580e7cb818f7b1709f819227&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-instituto-nacional-del-agua-reconocio-que-para-MR5HT3TNEZGPLDCZKHP2YQ4VKQ.png?auth=dac17bf233a6b2a11f2a839ebd5f40fa473e2783d47ef9d10a140be156b49bfa&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2023/11/21/yHPi0w2xn_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral (2023)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-reconquista-puerto-crecida-parana-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: lmaresz / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué altura esperan para enero",
+   "carrusel": [
+    {
+     "etiqueta": "El río",
+     "titular": "Más de seis metros en Reconquista",
+     "texto": "La nota da dos marcas: **6,20 metros** en el puerto y **6,08** según Prefectura. El INA proyecta **6,40** para el 6 de enero."
+    },
+    {
+     "etiqueta": "Las medidas",
+     "titular": "Bolsas de tierra y una guardería cerrada",
+     "texto": "Cerró la **Guardería Costa Norte** y no se pueden retirar lanchas. El intendente dijo que no hay **nuevos evacuados** en el puerto, salvo gente que estaba fuera de las defensas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-santa-fe-bacheo-rutas-provinciales",
+   "cat": "noticias",
+   "volanta": "RUTAS",
+   "titulo": "Bacheo en rutas de Santa Fe: qué tramos están listos y cuáles no",
+   "resumen": "La Provincia terminó sectores de las rutas 65, 66 y 91 y trabaja en otros cuatro corredores. El próximo une Fuentes con la A012.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/regionales/rutas-santafesinas-bacheo-santa-fe-obras-publicas-lisandro-enrico-vialidad-provincial-maximiliano-pullaro_0_Jly5xfRGwy.html",
+   "fecha": "2026-12-26T17:37:00-03:00",
+   "tanda": "2026-12-26-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué ruta de la región está peor? Mandanos la foto del pozo",
+    "datoLocal": "Lo que sigue es la ruta 17s, de Fuentes a la A012, el anillo que rodea al Gran Rosario. La nota no informa plazos.",
+    "ideaNota": "Recorrer el tramo entre Fuentes y la A012 y hablar con quienes lo usan todos los días"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/26/yP_IWMAsi_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gobierno de Santa Fe / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/26/rmwRdDxt8_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/11/13/C4Z89Z79L_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Fernando Nicola / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-santa-fe-bacheo-rutas-provinciales-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: PIRO4D / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá si está la ruta que usás",
+   "carrusel": [
+    {
+     "etiqueta": "Terminados",
+     "titular": "San Genaro, Pellegrini y Bustinza",
+     "texto": "Listos: la **65** en San Genaro, la **66** entre Cañada Rosquín y Carlos Pellegrini, y la **91** entre Villa La Ribera y Bustinza."
+    },
+    {
+     "etiqueta": "En obra",
+     "titular": "De Villa Cañás a Gálvez, todavía en obra",
+     "texto": "Siguen tramos de la **65**, la **91** hasta la ruta 9, la **94** entre Villa Cañás y Teodelina y la **80** entre Arocena y Gálvez. Desde 2024 suman más de **$180.000 millones**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-tecnicos-liga-profesional-2027",
+   "cat": "deporte",
+   "volanta": "LOS DT 2027",
+   "titulo": "13 de los 30 clubes de Primera arrancan 2027 con técnico nuevo",
+   "resumen": "Newell’s está entre los que cambiaron, con Eduardo Berizzo. Central es uno de los 17 que siguen con el mismo entrenador: Jorge Almirón.",
+   "fuente": "442 (Perfil)",
+   "url": "https://442.perfil.com/noticias/futbol/con-caras-nuevas-y-viejos-conocidos-asi-quedo-la-lista-de-los-30-tecnicos-del-futbol-argentino-para-2027.phtml",
+   "fecha": "2026-12-26T18:00:00-03:00",
+   "tanda": "2026-12-26-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién arranca mejor parado en 2027: Berizzo o Almirón?",
+    "datoLocal": "Hay dos exNewell’s con banco nuevo: Kudelka dirigirá a Talleres y la dupla Orsi-Gómez, a Platense.",
+    "ideaNota": "Preguntar en la peatonal qué le piden los hinchas a Berizzo y a Almirón"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4db9afc7aa764bf4a739d4477ed441b0/adjuntos/203/imagenes/103/598/0103598383/nob-ber-571.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/1aae5c2e008feea6efbe0e1589f8362b/adjuntos/203/imagenes/103/605/0103605875/dddd.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/26/trim/1140/641/tecnicos-del-futbol-argentino-2380823.jpg",
+     "fuente": "442 (Perfil)",
+     "credito": "AFP / Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/12/24/900/0/frank-dario-kudelka-a-talleres-2380414.jpg",
+     "fuente": "442 (Perfil)",
+     "credito": "442 (Perfil)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-tecnicos-liga-profesional-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes cambiaron de banco",
+   "carrusel": [
+    {
+     "etiqueta": "Los nuevos",
+     "titular": "Racing, Independiente y Vélez, con cambios",
+     "texto": "**Barros Schelotto** va a Racing, **Gustavo Álvarez** a Independiente y **Quinteros** a Vélez. También cambiaron Huracán, Tigre, Unión y Banfield, entre otros."
+    },
+    {
+     "etiqueta": "Los que siguen",
+     "titular": "Boca y River no tocaron el banco",
+     "texto": "**Arruabarrena** sigue en Boca y **Ponzio** en River. También continúan **Almirón** en Central, Medina en Estudiantes e Insúa en San Lorenzo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-karina-milei-corrientes-inundaciones",
+   "cat": "ahora",
+   "volanta": "INUNDACIONES",
+   "titulo": "Karina Milei viaja este domingo a Corrientes por las inundaciones",
+   "resumen": "Va con Santilli, Presti y Monteoliva a un comité de emergencias con los gobernadores de Corrientes y Chaco. Después sobrevolarán la zona afectada.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/politica-y-economia/karina-milei-viajara-a-las-zonas-inundadas-del-litoral-junto-a-santilli-presti-y-monteoliva_625225",
+   "fecha": "2026-12-26T21:54:00-03:00",
+   "tanda": "2026-12-26-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué ayuda te parece más urgente para las zonas inundadas?",
+    "datoLocal": "Santa Fe no figura en el recorrido ni entre los cinco distritos que recibieron los fondos nacionales que menciona la nota.",
+    "ideaNota": "Averiguar qué instituciones de Rosario juntan donaciones para el Litoral"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/f5eb18bd-61fc-4acb-842e-571546249cff.jpg?width=1200&height=816",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/FKWJ46ERK5EC5GBXTLZZZ6VDLE.jpg?auth=ce0e5ff58a9c753416a2a05bddbac1df5976542529ce89ff0bf0d8f5dc290f71&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/2O4L7YM34FDP7IS6IBJNUFSAY4.png?auth=e1f832ec2aae7ab6dc0ada711676b1ebf365f09049c38bb3d037eee372814497&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/XUCBSNHNNBBPLITB4LVIKPIIJE.png?auth=50cb34a231d07d5ab70a3635dcbfd2c04edc8dda22b7c3e5973453c538cf30a6&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Karina_Milei.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "argentina.gob.ar / CC BY 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-karina-milei-corrientes-inundaciones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Hermann / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo está el Litoral",
+   "carrusel": [
+    {
+     "etiqueta": "El viaje",
+     "titular": "Salen el domingo a las 8:30",
+     "texto": "Los esperan **Juan Pablo Valdés**, de Corrientes, y **Leandro Zdero**, de Chaco. También va **Santiago Hardie**, director de la Agencia Federal de Emergencias."
+    },
+    {
+     "etiqueta": "La situación",
+     "titular": "Al menos 10.000 evacuados en el país",
+     "texto": "Corrientes, Chaco y Formosa son las más golpeadas. Nación informó **$19.500 millones** en ATN para **cinco distritos**, Córdoba y Misiones incluidos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-paula-bernini-asalto-ramos-mejia",
+   "cat": "noticias",
+   "volanta": "INSEGURIDAD",
+   "titulo": "Asaltaron a Paula Bernini y golpearon a su hermano con las armas",
+   "resumen": "Tres encapuchados atacaron a la periodista de TN y a su familia en la puerta de su casa, en Ramos Mejía. Los vecinos salieron a gritar y los ladrones huyeron.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/violento-robo-a-paula-bernini-y-su-familia-en-ramos-mejia-la-periodista-conto-como-los-golpearon-ladrones-armados/",
+   "fecha": "2026-12-26T19:49:00-03:00",
+   "tanda": "2026-12-26-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tu cuadra tiene grupo de vecinos o alarma? Contanos si sirve",
+    "datoLocal": "El caso es del conurbano bonaerense. El dato útil: los asaltantes se fueron cuando los vecinos salieron a gritar.",
+    "ideaNota": "Visitar una cuadra de Rosario con alarma comunitaria y contar cómo se organizan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/paula-bernini-victima-de-un-QG54A5BK4NH3DIBHVPOCWPNRKU.jpg?auth=74ff3a97fdd4e866929943e2129111247daae99be307a29f2958a4caa9fdc140&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TETRIT67W5CCPDKWWZ7YQIYKKQ.jpg?auth=b00e47461f0c228dc1765e23f18e078e5be75053d8caad98c99ba2b1f9cdb0db&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Instagram / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/4X4DK5OQ4JEK5PF2EPNBLXT5H4.jpg?auth=5badca87d2d312df615d3bdfa7d489a7da61ae01f9b4dbd5beec2786e7cbe858&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-paula-bernini-asalto-ramos-mejia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo frenaron el robo",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "El hermano forcejeó en el portón",
+     "texto": "Fue el **jueves**, cerca de las **18:30**. Tres hombres con guantes de látex bajaron de un **auto gris** y no lograron entrar a la casa."
+    },
+    {
+     "etiqueta": "Después",
+     "titular": "Se llevaron un reloj, una cadenita y aros",
+     "texto": "El hermano recibió golpes en la cabeza y la cara y fue atendido por mareos en el **Sanatorio La Trinidad**. A Bernini le lastimaron la piel al sacarle la **cadenita**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-rio-de-janeiro-tasa-turistica-argentinos",
+   "cat": "noticias-am",
+   "volanta": "VACACIONES",
+   "titulo": "Río de Janeiro les cobrará una tasa por día a los turistas",
+   "resumen": "Empieza en marzo de 2027 y alcanza a los argentinos. Son 20 reales diarios por persona, unos 3,50 dólares, con un tope de siete días.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/internacionales/rio-janeiro-tasa-turistica-brasil-argentinos-brasil-impuesto-turismo-vacaciones-2027-turismo-internacional_0_ULqg6FkvWd.html",
+   "fecha": "2026-12-26T09:10:00-03:00",
+   "tanda": "2026-12-26-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te cambia los planes o viajás igual?",
+    "datoLocal": "Si viajás en enero o febrero, todavía no se cobra. Una semana completa costará 128 reales por persona desde marzo.",
+    "ideaNota": "Consultar en agencias de viaje de Rosario cuánto sale una semana en Río y cómo vienen las reservas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/26/tc4gux9YA_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Xinhua / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/24/hXtucpM0O_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/f009070bb1c872b22c9fc5d06e88f4b7/adjuntos/296/imagenes/009/868/0009868119/1200x675/smart/playa-ipanema.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-rio-de-janeiro-tasa-turistica-argentinos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: heibe / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes pagan y quiénes no",
+   "carrusel": [
+    {
+     "etiqueta": "Cuánto sale",
+     "titular": "Baja a partir del quinto día",
+     "texto": "Son **20 reales** por día los primeros cuatro, **18** el quinto y **15** el sexto y el séptimo. Desde el **octavo** ya no se paga."
+    },
+    {
+     "etiqueta": "Quién paga",
+     "titular": "Los menores de 12 quedan afuera",
+     "texto": "Incluye hoteles, hostales, **alquileres temporarios** y cruceros. No hace falta pagarla para entrar a la ciudad ni a las **playas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-norona-senador-mexicano-ushuaia",
+   "cat": "viral",
+   "volanta": "EN USHUAIA",
+   "titulo": "Un senador mexicano fue increpado por turistas en Ushuaia",
+   "resumen": "Gerardo Fernández Noroña paseaba con su pareja cuando compatriotas le reclamaron por el costo del viaje. El video se hizo viral en México.",
+   "fuente": "ABC Noticias (México)",
+   "url": "https://abcnoticias.mx/nacional/2026/12/26/interceptan-a-norona-en-argentina-y-el-responde-en-redes-299599.html",
+   "fecha": "2026-12-26T21:56:00-03:00",
+   "tanda": "2026-12-26-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Está bien encarar a un político cuando está de vacaciones?",
+    "datoLocal": "Pasó en Ushuaia y no hay un vínculo con Rosario en la nota. El reclamo fue de mexicanos a un senador de su país.",
+    "ideaNota": "Preguntar en la peatonal si le dirían algo a un político que se cruzan en vacaciones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://s3-am-btat-server.s3.amazonaws.com/wp-content/uploads/2026/12/NORONA.jpg",
+     "fuente": "Periódico AM",
+     "credito": "Agencia El Universal / AM",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-norona-senador-mexicano-ushuaia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: azorko / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "video": {
+    "url": "https://x.com/jorgegogdl/status/2136905842876366985",
+    "plataforma": "X",
+    "autor": "@jorgegogdl",
+    "credito": "Video: @jorgegogdl en X",
+    "nota": "Insertado en la nota de Publimetro. No pudimos abrir el post: confirmá que sea el video y que lo grabó esa cuenta antes de usarlo"
+   },
+   "carruselBajada": "Enterate de qué les contestó",
+   "carrusel": [
+    {
+     "etiqueta": "El cruce",
+     "titular": "Le preguntaron cómo pagó el viaje",
+     "texto": "Quienes lo encararon son **turistas mexicanos** y grabaron la discusión. Una nota de Publimetro aclara que el video **no prueba irregularidades** en los gastos."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "Dijo que son sus días de descanso",
+     "texto": "El senador de **Morena** contó que ya había ido **dos veces** a Ushuaia. También publicó fotos de quienes lo abordaron y los llamó **“odiadores”**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-emilia-mernes-respuesta-fan-hate",
+   "cat": "noticias-am",
+   "volanta": "EMILIA",
+   "titulo": "Emilia Mernes le respondió a una fan preocupada por el hate",
+   "resumen": "La seguidora le pidió que cuidara su salud ante los ataques en redes. La cantante la calmó y dijo que tiene claro quién es.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/26/emilia-mernes-le-respondio-con-firmeza-a-una-seguidora-que-le-pregunto-por-el-hate-que-recibe-en-redes-quedate-tranquila/",
+   "fecha": "2026-12-26T19:29:00-03:00",
+   "tanda": "2026-12-26-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Contestás los comentarios de odio o los dejás pasar?",
+    "datoLocal": "La nota no tiene un dato de Rosario. Lo útil: Emilia lo habló en público y le contestó directamente a quien se preocupó por ella.",
+    "ideaNota": "Hablar con una psicóloga de Rosario sobre cómo cuidarse del odio en redes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ZEMZUWMCZZDHXCATPYFFJL5VNY.png?auth=7fa5ca085c42073782581cc7023763feef891424d25ad903235fcbe6cba29d25&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Instagram / Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/05/23/3B5uSqI9R_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-26/2026-12-26-emilia-mernes-respuesta-fan-hate-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué le contestó a la seguidora",
+   "carrusel": [
+    {
+     "etiqueta": "La respuesta",
+     "titular": "“Aprendí a transformar ese odio en fuerza”",
+     "texto": "Se lo escribió a una fan en **X**. En **TikTok**, otro seguidor mencionó a Duki y ella le contestó con **ironía**."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "Un año de críticas y distancias",
+     "texto": "La cuestionaron por sus **coreografías** y por no estar en la boda de **Tini**. Con ella y con María Becerra hubo distancia en 2026, sin una explicación pública del motivo."
+    }
+   ]
+  },
   {
    "id": "2026-12-26-parana-santa-fe-nivel-evacuacion",
    "cat": "alerta",
@@ -645,63 +1180,6 @@
    ]
   },
   {
-   "id": "2026-12-26-exportaciones-eeuu-supera-china",
-   "cat": "noticias",
-   "volanta": "COMERCIO",
-   "titulo": "Estados Unidos le sacó a China el primer lugar en exportaciones",
-   "resumen": "Pasó a ser el principal comprador de productos argentinos en 2026, según un informe de la Universidad Austral y el CARI. Empujaron el petróleo y la carne.",
-   "fuente": "MDZ",
-   "url": "https://www.mdzol.com/economia/2026/12/26/estados-unidos-desplazo-a-china-como-principal-destino-de-las-exportaciones-argentinas-en-2026-2004767.html",
-   "fecha": "2026-12-26T16:11:00-03:00",
-   "tanda": "2026-12-26-2021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece una buena noticia vender más a Estados Unidos que a China?",
-    "datoLocal": "La harina de soja, un producto fuerte de la agroindustria de nuestra región, perdió el primer puesto entre lo que más vende el país: ahora lo tiene el petróleo crudo.",
-    "ideaNota": "Consultar en la Bolsa de Comercio de Rosario qué significa este cambio para los puertos de la zona"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/MM5VWpJDp0gjlwzf8jeiJZclPsa3kJpam4MoROqqVuA/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTczLzAwMDE5NzM5OTguanBn",
-     "fuente": "MDZ",
-     "credito": "EFE / MDZ",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://noticias.mitelefe.com/media/cache/post16x9/2026/12/Vaca-muerta-6b3017887b146.jpg",
-     "fuente": "Telefe Noticias",
-     "credito": "Telefe Noticias",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-exportaciones-eeuu-supera-china-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: hannahlmyers / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué vende hoy la Argentina",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Ventas por más de USD 87.000 millones",
-     "texto": "Entre enero y octubre se exportaron **USD 87.328 millones**, un **22,1%** más que un año antes. El saldo a favor fue de **USD 24.567,8 millones**."
-    },
-    {
-     "etiqueta": "Qué cambió",
-     "titular": "La carne voló y el crudo pasó a la soja",
-     "texto": "La carne vacuna a Estados Unidos saltó de **USD 292 a 758 millones**. El **petróleo** superó por primera vez a la **harina de soja** como producto más exportado."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-milei-rubio-video-cuba",
    "cat": "noticias",
    "volanta": "POLÍTICA",
@@ -763,79 +1241,6 @@
      "etiqueta": "Del otro lado",
      "titular": "La Habana apunta a las sanciones",
      "texto": "El gobierno cubano responsabiliza a **Estados Unidos** por la crisis y refuerza su preparación militar. **Trump** anticipó que decidirá en **dos semanas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-donnarumma-blooper-newcastle-rulli",
-   "cat": "deporte",
-   "volanta": "BLOOPER",
-   "titulo": "Otro regalo de Donnarumma, y Rulli espera en el banco del City",
-   "resumen": "El arquero italiano le dio la pelota a un rival y Newcastle lo empató. El Manchester City igual ganó 2 a 1 en el Boxing Day.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/futbol/otro-insolito-blooper-de-donnarumma-le-regalo-la-pelota-al-newcastle-y-termino-en-gol_625199",
-   "fecha": "2026-12-26T18:52:00-03:00",
-   "tanda": "2026-12-26-2021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le darías el arco a Rulli?",
-    "datoLocal": "El suplente de Donnarumma es argentino: Gerónimo Rulli llegó al City en agosto y sigue esperando su oportunidad.",
-    "ideaNota": "Preguntar a arqueros de inferiores de la ciudad si conviene salir jugando desde el arco"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://assets.goal.com/images/v3/getty-2311822204/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2311822204.jpg",
-     "fuente": "Goal",
-     "credito": "Getty Images / Goal",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3031f5afea9.r_d.1294-842-4000.jpeg",
-     "fuente": "El Tiempo",
-     "credito": "AFP / El Tiempo",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c1151ed7-8eb8-4b73-ad3b-cd8c81f4ad9b.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_149,w_3450,h_1940/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01mat53a65hqfykh5zqy.jpg",
-     "fuente": "Sports Illustrated",
-     "credito": "Ian MacNicol / Getty Images",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-donnarumma-blooper-newcastle-rulli-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: phillipkofler / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue el error",
-   "carrusel": [
-    {
-     "etiqueta": "La jugada",
-     "titular": "Sin presión, se la entregó a Murphy",
-     "texto": "Iban **41 minutos** y el City ganaba 1 a 0 con gol de Haaland. **Jacob Murphy** la recibió de regalo y definió por arriba. A los **44**, **Doku** puso el 2 a 1."
-    },
-    {
-     "etiqueta": "El debate",
-     "titular": "El técnico lo banca",
-     "texto": "**Enzo Maresca** le restó importancia al error. Para Cadena 3 ya son **seis** los fallos que terminaron en gol en esta Premier, la cifra más alta de la liga."
     }
    ]
   },
@@ -1076,63 +1481,6 @@
    ]
   },
   {
-   "id": "2026-12-26-mar-del-plata-robo-caja-fuerte",
-   "cat": "noticias",
-   "volanta": "MAR DEL PLATA",
-   "titulo": "Voltearon el portón con una camioneta y huyeron con la caja fuerte",
-   "resumen": "El golpe fue en Navidad en una casa cercana al puerto marplatense y duró menos de dos minutos. Hay tres detenidos.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/videos-de-un-golpe-fugaz-en-navidad-entraron-por-la-fuerza-a-un-garage-y-robaron-una-caja-fuerte-con-10-mil-dolares/",
-   "fecha": "2026-12-26T16:59:00-03:00",
-   "tanda": "2026-12-26-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué cuidados tomás cuando dejás la casa sola en las fiestas?",
-    "datoLocal": "La casa queda en Gaboto al 3200, en Mar del Plata, uno de los destinos clásicos de las vacaciones.",
-    "ideaNota": "Consultar a un especialista en seguridad sobre cómo dejar la casa cuando uno se va de vacaciones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/4G4AER3KAVHLHMXK3ZHZ6WSLZM.jpeg?auth=11f300a2212754b0f2c85affbb2fbaa1caf000deb7b9283bc8c83008b94cd042&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxcdn.0223.com.ar/f/122026/1798287560725.jpeg?&cw=600&ch=365",
-     "fuente": "0223",
-     "credito": "0223",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-mar-del-plata-robo-caja-fuerte-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AbsolutVision / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo cayeron tres de ellos",
-   "carrusel": [
-    {
-     "etiqueta": "El golpe",
-     "titular": "Menos de dos minutos",
-     "texto": "Una **Amarok** embistió el portón del garage. La banda, de **al menos nueve** personas, se llevó una caja fuerte con **10.000 dólares**, un pasaporte y una escritura."
-    },
-    {
-     "etiqueta": "La persecución",
-     "titular": "Seis kilómetros detrás de un Cruze",
-     "texto": "La Policía detuvo a **tres hombres de 26, 27 y 29 años**. En la casa donde se escondieron había una camioneta **Nivus** robada días antes."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-giuliani-denuncia-maduro-justicia-argentina",
    "cat": "noticias",
    "volanta": "GIULIANI",
@@ -1186,63 +1534,6 @@
      "etiqueta": "El caso",
      "titular": "Condenado a 30 años",
      "texto": "Giuliani está detenido desde el **22 de mayo de 2025**. Este mes lo condenaron a **30 años** y quedó afuera de un indulto que alcanzó a **1.007 personas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-san-martin-de-los-andes-ricardo-arteaga",
-   "cat": "noticias",
-   "volanta": "NEUQUÉN",
-   "titulo": "Había salido a sacar fotos en Nochebuena y lo hallaron sin vida",
-   "resumen": "Ricardo Arteaga tenía 65 años y era buscado en San Martín de los Andes. Una autopsia deberá establecer qué le pasó.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/26/hallaron-muerto-a-un-hombre-que-habia-salido-a-fotografiar-una-zona-turistica-de-san-martin-de-los-andes/",
-   "fecha": "2026-12-26T16:30:00-03:00",
-   "tanda": "2026-12-26-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Avisás a alguien tu recorrido cuando salís a caminar solo?",
-    "datoLocal": "Ese día había alerta amarilla por viento, con ráfagas que podían pasar los 90 km/h en la zona.",
-    "ideaNota": "Hablar con un guía de montaña sobre qué hay que avisar y llevar antes de salir a un sendero en vacaciones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/4ZQSNGR5K5DQXLEP6RUHYOCFUE.jpg?auth=4274f4da14cb85b0a6075f83c03e493cefae44e104f180cc6a1968dd999e9bf2&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/74751933-ada7-4438-944e-18cf43c3ec36.jpg?width=1200&height=758",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-san-martin-de-los-andes-ricardo-arteaga-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: alefacal / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé cómo fue la búsqueda",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se sabe",
-     "titular": "Salió el 24 a la tarde y no volvió",
-     "texto": "Dejó su casa a las **15.30 del 24** en una Renault Oroch blanca, rumbo a la zona de **Arrayanes** y el Mirador del Policía. Lo encontraron **este sábado**."
-    },
-    {
-     "etiqueta": "La búsqueda",
-     "titular": "Drones, bomberos y brigadas del parque",
-     "texto": "Participaron **36 policías**, **15 bomberos voluntarios** y cinco cuadrillas del Parque Nacional Lanín. La **causa de la muerte** todavía no se conoce."
     }
    ]
   },
@@ -1595,144 +1886,6 @@
    ]
   },
   {
-   "id": "2026-12-26-mocoreta-temporal-cola-tornado",
-   "cat": "alerta",
-   "volanta": "TEMPORAL",
-   "titulo": "Mocoretá: creen que una cola de tornado causó los destrozos",
-   "resumen": "La tormenta golpeó de madrugada al sur de Corrientes: cayeron árboles y postes, y parte del pueblo quedó sin luz. Lo del tornado es una estimación del Municipio.",
-   "fuente": "Portal Corrientes",
-   "url": "https://www.portalcorrientes.com.ar/el-temporal-dejo-importantes-danos-en-mocoreta-la-zona-rural-fue-una-de-las-mas-afectadas-y-continuan-los-trabajos-para-restablecer-la-energia/",
-   "fecha": "2026-12-26T09:52:00-03:00",
-   "tanda": "2026-12-26-1821",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo la pasaste con las tormentas de esta semana? Mandanos tu foto",
-    "datoLocal": "Mocoretá queda en el límite con Entre Ríos. Si viajás para esa zona, consultá antes el estado de las rutas.",
-    "ideaNota": "Hablar con un meteorólogo sobre qué es una cola de tornado y si puede pasar en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.portalcorrientes.com.ar/wp-content/uploads/2026/12/1001499308.jpg",
-     "fuente": "Portal Corrientes",
-     "credito": "Portal Corrientes",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://chajarialdia.com.ar/wp-content/uploads/2026/12/1001500273-1170x694.jpg",
-     "fuente": "Chajarí Digital",
-     "credito": "Chajarí Digital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://chajarialdia.com.ar/wp-content/uploads/2026/12/1001500279-1024x576-1.jpg",
-     "fuente": "Chajarí Digital",
-     "credito": "Chajarí Digital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.portalcorrientes.com.ar/wp-content/uploads/2026/12/1001499285-1024x806.jpg",
-     "fuente": "Portal Corrientes",
-     "credito": "Portal Corrientes",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-mocoreta-temporal-cola-tornado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Antranias / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó el parque industrial",
-   "carrusel": [
-    {
-     "etiqueta": "Los daños",
-     "titular": "Un galpón en obra se vino abajo",
-     "texto": "En el **Parque Industrial** se derrumbó un galpón de empaque de frutas y un **aserradero** perdió las chapas. También cayó un **transformador**."
-    },
-    {
-     "etiqueta": "La tormenta",
-     "titular": "62 milímetros en pocas horas",
-     "texto": "Llovieron **62 mm** entre las 3:30 y las 9. La **zona rural** fue la más golpeada. Los reportes de la mañana no mencionaban **viviendas anegadas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-elefantes-marinos-mar-del-plata-fotos",
-   "cat": "viral",
-   "volanta": "MAR DEL PLATA",
-   "titulo": "Una selfie puede costarle la vida: el pedido por Saturnino",
-   "resumen": "Una proteccionista pide que los turistas no se acerquen a los elefantes marinos que descansan en las playas. Recomienda quedarse a entre 20 y 50 metros.",
-   "fuente": "La Noticia 1",
-   "url": "https://www.lanoticia1.com/noticia/por-una-foto-para-las-redes-un-animal-se-puede-morir-el-alerta-de-una-proteccionista-a-los-turistas-en-mar-del-plata",
-   "fecha": "2026-12-26T17:45:00-03:00",
-   "tanda": "2026-12-26-1821",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te acercarías para sacarle una foto o lo mirarías de lejos?",
-    "datoLocal": "Si vas a Mar del Plata este verano y ves uno, avisá a guardavidas, Defensa Civil o Guardaparques.",
-    "ideaNota": "Preguntar a rosarinos que viajan a la costa si saben qué hacer al encontrar un animal en la playa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://bacap.com.ar/wp-content/uploads/2026/12/Saturnino-y-Sebastiana-1024x768.jpg",
-     "fuente": "Bacap",
-     "credito": "@gonzatorreslopez / Bacap",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://bacap.com.ar/wp-content/uploads/2026/12/Saturnino-playa-1024x682.jpeg",
-     "fuente": "Bacap",
-     "credito": "@adicto.al.zoom / Bacap",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://bacap.com.ar/wp-content/uploads/2026/12/Saturnino-en-Varese-1024x682.jpeg",
-     "fuente": "Bacap",
-     "credito": "@adicto.al.zoom / Bacap",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-elefantes-marinos-mar-del-plata-fotos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jodeng / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué hacer si ves uno",
-   "carrusel": [
-    {
-     "etiqueta": "El problema",
-     "titular": "Los molestan cuando descansan",
-     "texto": "La gente se arrima con el **celular**, intenta tocarlos y lleva **perros sueltos**. Si vuelven cansados al agua, corren riesgo de **ahogarse**."
-    },
-    {
-     "etiqueta": "Quién es",
-     "titular": "Saturnino, nacido en la ciudad",
-     "texto": "Nació el **16 de octubre** en la costa marplatense. Hace poco compartió la playa durante **tres días** con **Sebastiana**, una hembra joven."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-remanso-valerio-balde-cocaina",
    "cat": "noticias",
    "volanta": "BAIGORRIA",
@@ -1985,70 +2138,6 @@
    ]
   },
   {
-   "id": "2026-12-26-jeronimo-bosia-imitacion-milei-viral",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Quién es Jerónimo Bosia, el actor que explotó imitando a Milei",
-   "resumen": "Su parodia del Presidente circuló con fuerza entre el 24 y el 25, después de la entrevista de Pedro Rosemblat en la Casa Rosada. Antes había sido Ringo Bonavena en una serie.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/quien-es-jeronimo-bosia-el-actor-que-hizo-estallar-las-redes-sociales-luego-de-su-disparatada-imitacion-de-javier-milei/",
-   "fecha": "2026-12-26T11:35:00-03:00",
-   "tanda": "2026-12-26-1617",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué famoso te sale imitar? Mandanos tu video",
-    "datoLocal": "El viral nacional de esta Navidad, contado por un medio rosarino. La nota no menciona funciones del actor en la ciudad.",
-    "ideaNota": "Buscar imitadores rosarinos y grabarlos en la peatonal con sus mejores personajes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Jenonimo.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0315%2Fr1144990_1296x729_16%2D9.jpg",
-     "fuente": "ESPN",
-     "credito": "Prensa / ESPN",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-jeronimo-bosia-imitacion-milei-viral-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: JESHOOTS-com / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/reel/DhVWbJOhj1k/",
-    "plataforma": "Instagram",
-    "autor": "@jeronimogiocondobosia",
-    "credito": "Video: @jeronimogiocondobosia en Instagram",
-    "nota": "Insertado en la nota de El Ciudadano: es el reel de la cuenta del propio actor"
-   },
-   "carruselBajada": "Conocé al actor detrás del viral",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Pan dulce o gelatina en Nochebuena",
-     "texto": "Con lentes de contacto **celestes** y las muletillas del Presidente, arma un debate absurdo sobre el **postre de Nochebuena**."
-    },
-    {
-     "etiqueta": "Su carrera",
-     "titular": "De las tiras a ser Bonavena",
-     "texto": "Tiene **30 años** y actúa desde los **17**. Pasó por Simona y 100 días para enamorarse, y en **2023** protagonizó Ringo, gloria y muerte."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-uber-nochebuena-precios-rosario",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -2240,63 +2329,6 @@
      "etiqueta": "Cómo está",
      "titular": "Una lesión leve y de vuelta a casa",
      "texto": "Tenía una **pequeña herida** en la parte trasera. Le dieron **antiinflamatorios y antibióticos**, y volvió con su dueño."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-pity-alvarez-estable-imac",
-   "cat": "ahora",
-   "volanta": "SALUD",
-   "titulo": "Pity Álvarez sigue internado y está estable, según sus abogados",
-   "resumen": "La defensa dijo que sigue su evolución con preocupación. No informó el diagnóstico ni cuánto tiempo más estará en la clínica de Almagro.",
-   "fuente": "Infobae",
-   "url": "https://infobae.com/sociedad/policiales/2026/12/26/pity-alvarez-sigue-internado-en-un-centro-de-alta-complejidad-seguimos-con-preocupacion-su-evolucion-dicen-sus-abogados",
-   "fecha": "2026-12-26T15:02:00-03:00",
-   "tanda": "2026-12-26-1519",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué canción de Viejas Locas o Intoxicados te marcó?",
-    "datoLocal": "Es una de las voces más escuchadas del rock barrial. El dato de su salud viene de sus abogados, no de un parte médico.",
-    "ideaNota": "Juntar en Rosario a fans de Viejas Locas e Intoxicados y que cuenten su recuerdo de un recital"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/6CUXKT5TVFBTHF4TGS76K4LBRA.jpeg?auth=23855c685643fec6d6bc7d93f64d242f9c255a00aa6913db583c7fde1d94ab90&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Maximiliano Luna / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b2ff4360ff5a9b20c21ce2a/facebook?v=206e00f6ab4ca73004f00859adda0aa1&s=75a96bbeeadd86c5d37619782e1f54e5",
-     "fuente": "Noticias Argentinas",
-     "credito": "Juan Vargas / NA (el IMAC)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-pity-alvarez-estable-imac-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe de su salud",
-   "carrusel": [
-    {
-     "etiqueta": "La internación",
-     "titular": "Está en el IMAC, en Almagro",
-     "texto": "Lo trasladaron desde el **Hospital Tornú** después de una **descompensación**. Antes estaba en una clínica de **Castelar**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Su condena todavía no está firme",
-     "texto": "El **20 de noviembre** le dieron **12 años** por el crimen de Cristian Díaz, en 2018. Los abogados preparan **recursos** contra la sentencia."
     }
    ]
   },
