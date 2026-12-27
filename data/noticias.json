@@ -1,7 +1,348 @@
 {
- "actualizado": "2026-12-27T19:19:45-03:00",
- "tanda": "2026-12-27-1919",
+ "actualizado": "2026-12-27T20:18:57-03:00",
+ "tanda": "2026-12-27-2018",
  "items": [
+  {
+   "id": "2026-12-27-juana-viale-despedida-almuerzos",
+   "cat": "noticias-am",
+   "volanta": "ESPECTÁCULOS",
+   "titulo": "Juana Viale dejó los almuerzos después de seis años",
+   "resumen": "Lo contó este domingo, al aire, en la última emisión del ciclo de El Trece. Quiere frenar para descansar e inspirarse, y no descarta volver a la tele.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/espectaculos/juana-viale-anuncio-su-despedida-de-los-almuerzos-tras-seis-anos_625378",
+   "fecha": "2026-12-27T20:09:00-03:00",
+   "tanda": "2026-12-27-2018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién te gustaría que se siente en la cabecera de la mesa?",
+    "datoLocal": "El domingo que viene no habrá programa nuevo: El Trece pondrá un repaso con lo mejor de la temporada.",
+    "ideaNota": "Preguntar en la peatonal quién debería heredar la mesa de los almuerzos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/8f68e17122716e0892502f2bbbcf4776/adjuntos/150/imagenes/043/857/0043857831/1200x675/smart/juana-viale-le-dice-adios-los-almuerzos-juana.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/juana-viale-en-su-ultimo-3LLLAY67HNFMDJG4436C3NBQNU.JPG?auth=1349c447798a4ea6a17e462df07b2a66b843fa40d14a941ad20cb3bd31d36462&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación / El Trece",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/juana-viale-NLEVAVKXUNG2XKZOIBI3POATVE.jpeg?auth=20ad5d51348361ea1527f556b852fed559a3e4bcf6dd1ff2dda01ff3793880c5&width=1023",
+     "fuente": "El Doce",
+     "credito": "El Doce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c8efd6b9-5f82-4432-8fb8-01ee60f13713.jpg?width=1200&height=786",
+     "fuente": "Cadena 3",
+     "credito": "Agencia NA (redes sociales)",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn.eldestapeweb.com/eldestape/112024/1731012515906.jpg",
+     "fuente": "El Destape",
+     "credito": "El Destape",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-juana-viale-despedida-almuerzos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: This_is_Engineering / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué se va y qué sigue",
+   "carrusel": [
+    {
+     "etiqueta": "Por qué se va",
+     "titular": "“Tengo que desplegar mis alas”",
+     "texto": "Con esa frase explicó su salida tras **seis años**. En el estudio recibió flores y una carta de su hermano **Nacho Viale** y del productor **Diego Palacio**."
+    },
+    {
+     "etiqueta": "Cómo empezó",
+     "titular": "Llegó en plena pandemia",
+     "texto": "Tomó la conducción en **2020**, cuando la producción resolvió que **Mirtha Legrand** se quedara en su casa. Mirtha se retiró de la pantalla hace **pocos días**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-inundaciones-18141-afectados",
+   "cat": "alerta",
+   "volanta": "INUNDACIONES",
+   "titulo": "La crecida ya afecta a más de 18.000 personas en seis provincias",
+   "resumen": "El relevamiento nacional, con datos del sábado a la mañana, cuenta 1.316 desplazados en Santa Fe. El agua avanza hacia el sur.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/super-nino-en-argentina-en-vivo/el-supernino-no-da-tregua-mas-de-18000-afectados-y-una-emergencia-que-avanza-hacia-el-sur_625373",
+   "fecha": "2026-12-27T19:32:00-03:00",
+   "tanda": "2026-12-27-2018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o amigos en las zonas inundadas? Contanos cómo están",
+    "datoLocal": "Rosario, San Lorenzo y Villa Constitución tienen el río por encima del nivel de alerta.",
+    "ideaNota": "Relevar en Rosario qué clubes, parroquias u ONG reciben donaciones para los evacuados"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/ffe8b48e-133a-4ee4-956c-c64ecf7df5bf.jpg?width=1200&height=674",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/6ce0248c5d31-paso1.jpg",
+     "fuente": "Perfil",
+     "credito": "Cedoc / Perfil",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/819c767f-b061-41fc-8049-548325582fed.webp",
+     "fuente": "El Ciudadano",
+     "credito": "Juan José García / El Ciudadano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://lavozderosario.com/wp-content/uploads/2026/12/litoral-inundaciones-compressed.jpg",
+     "fuente": "La Voz de Rosario",
+     "credito": "La Voz de Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-inundaciones-18141-afectados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 12019 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de cada provincia",
+   "carrusel": [
+    {
+     "etiqueta": "Santa Fe",
+     "titular": "1.316 personas fuera de su casa",
+     "texto": "Son **626 evacuados** y **690 autoevacuados**. En la capital provincial el Paraná llegó a **5,73 metros** y ya funciona un tercer centro de asistencia."
+    },
+    {
+     "etiqueta": "El mapa",
+     "titular": "Formosa, la más golpeada",
+     "texto": "Formosa suma **11.750 damnificados**. Corrientes tiene **2.925 desplazados**; Chaco, **1.765**; Entre Ríos, **375**; y Misiones, 10 evacuados. El domingo Chaco actualizó su número a **3.057**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-milei-mensaje-cuba-socialismo",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "Milei ofreció ayuda argentina para “liberar” a Cuba",
+   "resumen": "El Presidente publicó en X un texto extenso contra el gobierno cubano, en plena tensión entre Washington y La Habana. No detalló en qué consistiría esa ayuda, según las notas consultadas.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/27/en-medio-de-la-tension-entre-eeuu-y-cuba-javier-milei-publico-un-extenso-mensaje-en-contra-del-regimen-de-la-habana/",
+   "fecha": "2026-12-27T18:45:00-03:00",
+   "tanda": "2026-12-27-2018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Argentina tiene que involucrarse en el conflicto entre Estados Unidos y Cuba?",
+    "datoLocal": "Es un posicionamiento en redes: las notas no mencionan ninguna medida concreta del Gobierno.",
+    "ideaNota": "Buscar cubanos que viven en Rosario y preguntarles cómo siguen lo que pasa en la isla"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/FZTS7S4TJZFU5G73RRBVLF64UQ.JPG?auth=e8dec0f65b98eaa38b7cc787a62845c25c16da78fe63411095333ba101fe5222&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/cc098298-c98b-4adb-ba97-113ef0e01de0.jpg?width=1200&height=798",
+     "fuente": "Cadena 3",
+     "credito": "Archivo / NA",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/4571721601176616563ec29d49a25d4e/adjuntos/326/imagenes/000/411/0000411578/1200x675/smart/javier-milei.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-milei-mensaje-cuba-socialismo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jorono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué dijo y en qué contexto",
+   "carrusel": [
+    {
+     "etiqueta": "El mensaje",
+     "titular": "La comparación con Japón",
+     "texto": "Sostuvo que en Cuba el **95%** vive en la pobreza y puso a **Japón** como ejemplo contrario. También acusó a La Habana de haber apoyado al **ERP y Montoneros**."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "Crece la tensión con Trump",
+     "texto": "**Donald Trump** habló este domingo de una **oportunidad** para liberar la isla, sin aclarar si piensa en una acción militar. Hay más despliegue de EE.UU. en **Florida y el Caribe**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-toretto-la-plata-veredicto-lunes",
+   "cat": "noticias",
+   "volanta": "JUSTICIA",
+   "titulo": "“La Toretto” de La Plata: este lunes se conoce el veredicto",
+   "resumen": "Felicitas Alvite está acusada por la muerte del motociclista Walter Armand, de 36 años, en abril de 2024. La Fiscalía pidió 10 años de prisión y la familia de la víctima, 11.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/se-conoce-el-veredicto-contra-la-toretto-por-atropellar-y-matar-a-walter-armand_625376",
+   "fecha": "2026-12-27T20:03:00-03:00",
+   "tanda": "2026-12-27-2018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alcanzan las penas para quienes corren picadas en la calle?",
+    "datoLocal": "En el departamento Rosario, más de la mitad de las muertes viales de 2026 involucraron motos.",
+    "ideaNota": "Hablar con familiares de víctimas viales de Rosario sobre cómo se juzgan estos casos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/41d9baeefc72172cbc50bd4a64947f73/adjuntos/239/imagenes/043/846/0043846100/toretto.jpg",
+     "fuente": "Ámbito",
+     "credito": "Ámbito",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/d76c7779-63c9-40b2-a9ad-b45f8dc532e5.jpg?width=1200&height=577",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn1.eldia.com/122026/1798389848608/0000163373.jpg?&cw=1200&ch=630",
+     "fuente": "El Día",
+     "credito": "El Día",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-toretto-la-plata-veredicto-lunes-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: joepitu / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se define en el juicio",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "83 km/h donde el máximo era 60",
+     "texto": "El choque fue en **avenida 13 y 532**. Según la acusación, corría una picada con otra conductora, **Valentina Velázquez**, que también está siendo juzgada."
+    },
+    {
+     "etiqueta": "Qué se discute",
+     "titular": "¿Dolo eventual o culposo?",
+     "texto": "Por homicidio simple la pena va de **8 a 25 años**; por culposo, de **2 a 6**. La defensa pide **2 años**. El fallo se postergó una semana porque un juez tuvo un problema de salud."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-misiones-femicidio-puerto-esperanza",
+   "cat": "noticias",
+   "volanta": "MISIONES",
+   "titulo": "Femicidio en Navidad: viajó desde Buenos Aires y está detenido",
+   "resumen": "Leticia Chamorro tenía 25 años y tres hijos. Por el crimen, en Puerto Esperanza, detuvieron a su expareja, Aníbal Godoy, de 46.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/misiones-viajo-buenos-aires-navidad-y-quedo-detenido-el-femicidio-su-expareja-n258207",
+   "fecha": "2026-12-27T19:50:00-03:00",
+   "tanda": "2026-12-27-2018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Sabés a dónde llamar si vos o alguien cercano sufre violencia de género?",
+    "datoLocal": "La causa está en manos del juez de Instrucción de Puerto Iguazú, Martín Brites. Falta el resultado de la autopsia.",
+    "ideaNota": "Contar qué lugares de Rosario reciben a mujeres en situación de violencia y cómo pedir ayuda"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/15d5947c1dd2ebd442080d29eddd0837/adjuntos/150/imagenes/043/857/0043857715/1200x675/smart/crimen-misiones.png",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/ec8c08a70010f56222ccb14f095fc24a/adjuntos/326/imagenes/000/419/0000419052/1200x675/smart/femicida-anibal-godoy.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-misiones-femicidio-puerto-esperanza-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué investiga la Justicia",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Fue en la madrugada del viernes",
+     "texto": "Cerca de las **2** avisaron a la Policía que la joven había llegado sin vida al hospital, con una herida de **arma blanca**. Detuvieron a Godoy **minutos después** del ataque."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "Miran si hubo planificación",
+     "texto": "Había llegado a Misiones tras viajar el **jueves** en micro. Allegados a la víctima creen que fue **premeditado**; la Justicia también revisa si hubo **violencia previa**."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-uber-didi-asiento-trasero",
    "cat": "ahora",
@@ -677,71 +1018,6 @@
    ]
   },
   {
-   "id": "2026-12-27-tomas-aranda-cambio-look",
-   "cat": "viral",
-   "volanta": "BOCA",
-   "titulo": "El nuevo look de Tomás Aranda: rubio ceniza y en monopatín",
-   "resumen": "El juvenil de Boca, de 19 años, mostró en sus redes el cambio de color durante las vacaciones en Brasil. Las fotos se compartieron en varios medios.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/27/el-cambio-de-look-de-una-figura-de-boca-juniors-durante-sus-vacaciones-que-sorprendio-a-los-fanaticos/",
-   "fecha": "2026-12-27T13:22:00-03:00",
-   "tanda": "2026-12-27-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le queda bien o volvería al color de antes?",
-    "datoLocal": "Aranda debutó este año en la Selección, en un amistoso contra Honduras antes del Mundial.",
-    "ideaNota": "Preguntar en una peluquería rosarina qué color piden más los pibes este verano"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/DBOYOGIESFEOZNWZAMN5GBX3IY.jpg?auth=4170310d651370cccaeda91d253c331a3667595d5a994327c0f80c967c0c9e91&smart=true&width=900&quality=85",
-     "fuente": "Infobae",
-     "credito": "Redes de Tomás Aranda / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/tomas-aranda-el-futbolista-mas-cotizado-del-KT73FJ4P45HOHK2NBPXMBOODCE.jpg?auth=6edc85cae9d04854ea2fd1b94b9cba3eed4977c2357c8443d7fbbf4f8cdf3ce3&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Manuel Cortina / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/IX5OTX76X5BF7AD7XGSPOKAIPA.JPG?auth=b6bdb777f60332b438eca0a2ba051226a77c6772570d6d0d01c984e50a6c914e&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-tomas-aranda-cambio-look-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo viene su año",
-   "carrusel": [
-    {
-     "etiqueta": "Su año",
-     "titular": "De la Selección a la lesión",
-     "texto": "En agosto se fracturó el **peroné** y volvió en noviembre, tras **73 días** de rehabilitación. Transfermarkt lo valúa en **20 millones de euros**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El 2 de enero, a entrenar",
-     "texto": "Ese día arranca la **pretemporada de Boca**, con **Rodolfo Arruabarrena** como técnico y la **Copa Libertadores** por delante."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-autopista-santa-fe-arocena-colastine",
    "cat": "alerta",
    "volanta": "AUTOPISTA",
@@ -1282,233 +1558,6 @@
      "etiqueta": "La investigación",
      "titular": "Falta conocer la causa",
      "texto": "El caso quedó a cargo del fiscal **Andrés Marchi**, con intervención del **médico de la PDI**. Por ahora **no se informó** por qué murió."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-justicia-comida-supermercado",
-   "cat": "viral",
-   "volanta": "JUSTICIA",
-   "titulo": "Quisieron llevarse comida del súper y la Justicia cerró las causas",
-   "resumen": "Una jueza porteña sobreseyó a dos hombres, de 46 y 47 años. Consideró que el daño fue mínimo y que no hubo violencia; la fiscalía estuvo de acuerdo.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/espiritu-navideno-la-justicia-libero-culpa-dos-hombres-que-intentaron-robar-comida-supermercados-n258200",
-   "fecha": "2026-12-27T16:41:00-03:00",
-   "tanda": "2026-12-27-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Estás de acuerdo con que se cierren causas así?",
-    "datoLocal": "Los dos hechos fueron en la Ciudad de Buenos Aires, en 2025. En uno, la mercadería valía $48.517.",
-    "ideaNota": "Consultar a un penalista rosarino qué pasa en Santa Fe con los hurtos de comida"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/4a7972a93d13b937eecce61a8cd55ed1/adjuntos/326/imagenes/000/394/0000394325/790x0/smart/supermercado-inflacion.jpg",
-     "fuente": "C5N",
-     "credito": "Camila Alonso / C5N",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-justicia-comida-supermercado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Alexas_Fotos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los dos casos y opiná",
-   "carrusel": [
-    {
-     "etiqueta": "Los casos",
-     "titular": "Fiambre, manteca y hamburguesas",
-     "texto": "Uno escondió **jamón, queso y carne** en un súper de avenida Cabildo. El otro, jugos, manteca y hamburguesas por **$48.517** en avenida Brasil. Todo se recuperó."
-    },
-    {
-     "etiqueta": "El argumento",
-     "titular": "Un daño demasiado chico",
-     "texto": "La jueza **Albertina Caron** aplicó el **principio de insignificancia**. Lo pidió la defensa oficial y la fiscalía lo aceptó. Los fallos son del **14 al 22 de diciembre**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-policia-salvo-nena-perla",
-   "cat": "viral",
-   "volanta": "RESCATE",
-   "titulo": "Se atragantó con una perla y un policía la salvó en la comisaría",
-   "resumen": "Una mamá entró a pedir ayuda con su hija de 4 años en brazos, en Cipolletti. El oficial Giuliano Cáceres le hizo maniobras hasta que largó la perla de un collar.",
-   "fuente": "LM Cipolletti",
-   "url": "https://www.lmcipolletti.com/cipolletti/policia-cipolletti-una-nena-4-anos-que-se-atraganto-una-perla-n1266358",
-   "fecha": "2026-12-27T10:49:00-03:00",
-   "tanda": "2026-12-27-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sabrías qué hacer si un chico se atraganta?",
-    "datoLocal": "Pasó en Río Negro, pero sirve en cualquier casa con chicos: el objeto era una perla suelta de un collar.",
-    "ideaNota": "Pedirle a un pediatra o a bomberos de Rosario que muestren la maniobra paso a paso"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lmcipolletti.com/p/eaaa63b037579bec757977491181e8b9/adjuntos/198/imagenes/008/471/0008471216/770x0/smart/policia-comisaria-32.jpg",
-     "fuente": "LM Cipolletti",
-     "credito": "LM Cipolletti",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://anbariloche-s3.cdn.net.ar/s3i233/2026/12/anbariloche/images/02/91/86/2918600_3046c57ca02a7595f92ac5564e74864128bcb7c4e9de0a7af0e2074e00d38654/lg.webp",
-     "fuente": "ANBariloche",
-     "credito": "ANBariloche",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-policia-salvo-nena-perla-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué hizo para salvarla",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo fue",
-     "titular": "Boca abajo y golpes en la espalda",
-     "texto": "Fue el **sábado a la noche** en la **Comisaría 32**. El oficial puso a la nena boca abajo y le golpeó la espalda hasta que **expulsó la perla**."
-    },
-    {
-     "etiqueta": "Después",
-     "titular": "La nena está bien",
-     "texto": "Personal del hospital la llevó a control por una **lesión en la garganta**. El gobernador **Alberto Weretilneck** felicitó al policía en sus redes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-papa-noel-jineteada-tecka",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Papá Noel cambió el trineo por un caballo y terminó en el piso",
-   "resumen": "Fue en Tecka, Chubut, en pleno festejo navideño: quiso mostrar cómo se jinetea y el caballo lo tiró. Lo ayudaron y no se lastimó.",
-   "fuente": "Noticias de Bariloche",
-   "url": "https://www.noticiasdebariloche.com.ar/susto-y-sorpresa-en-plena-navidad-en-la-patagonia-papa-noel-se-pelo-la-nariz/",
-   "fecha": "2026-12-27T11:39:00-03:00",
-   "tanda": "2026-12-27-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál fue el Papá Noel más accidentado que viste?",
-    "datoLocal": "Pasó sobre la Ruta 40, en la Patagonia. No tiene vínculo con Rosario: va como viral nacional.",
-    "ideaNota": "Juntar videos de Papá Noel de los vecinos de Rosario y armar un compilado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elcordillerano-s3.cdn.net.ar/s3i233/2026/12/elcordillerano/images/02/91/82/2918279_4ed68bb2d0a6f8bc95637fb7a48a8e8e46abad51da428d4a970aebad0af43dbf/md.webp",
-     "fuente": "El Cordillerano",
-     "credito": "El Cordillerano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-papa-noel-jineteada-tecka-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: grebmot / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.youtube.com/watch?v=mRp__cRJQPc",
-    "plataforma": "YouTube",
-    "autor": "El Enfoque",
-    "credito": "Video: El Enfoque",
-    "nota": "Insertado en la nota de Noticias de Bariloche, que lo atribuye a El Enfoque; revisar el canal antes de usarlo"
-   },
-   "carruselBajada": "Mirá cómo terminó la jineteada",
-   "carrusel": [
-    {
-     "etiqueta": "La escena",
-     "titular": "Del trineo a la jineteada",
-     "texto": "En **Tecka, Chubut**, el festejo incluyó una demostración a caballo. **Papá Noel** se animó a montar y duró poco: **terminó en el suelo**."
-    },
-    {
-     "etiqueta": "El final",
-     "titular": "Susto y nada más",
-     "texto": "Lo asistieron en el momento y, según la nota, **no sufrió lesiones**. El video lo difundió **El Enfoque**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-racing-cuello-san-lorenzo",
-   "cat": "deporte",
-   "volanta": "MERCADO",
-   "titulo": "Racing quiere a Cuello y San Lorenzo pide 3 millones de dólares",
-   "resumen": "El Ciclón pretende esa cifra por el 60% del pase del delantero de 26 años. Racing busca bajar el pago en efectivo sumando jugadores.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/deportes/racing-busca-reforzar-su-plantilla-con-la-incorporacion-de-alexis-cuello_625288",
-   "fecha": "2026-12-27T10:32:00-03:00",
-   "tanda": "2026-12-27-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vale 3 millones de dólares Alexis Cuello?",
-    "datoLocal": "Sería un refuerzo para un rival de Newell's y Central en la Liga Profesional 2027.",
-    "ideaNota": "Preguntar a hinchas de Newell's y Central qué delantero traerían"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/BAardYg0RLvLAYulcj-JDOcuskArtFjtdFT_DipWVVI/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4MTE4NTA4MTU5LTF3eDdiei5KUEc",
-     "fuente": "MDZ",
-     "credito": "FotoBaires / MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/43595d43-9ef4-4160-ab98-64c5e5e3ea8b.jpg?width=1200&height=1500",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Estadio_Presidente_Peron.jpg/1280px-Estadio_Presidente_Peron.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Sentencia Gráfica Estudio / CC0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-racing-cuello-san-lorenzo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué frena la negociación",
-   "carrusel": [
-    {
-     "etiqueta": "La traba",
-     "titular": "San Lorenzo quiere efectivo",
-     "texto": "Pide **US$3 millones por el 60%** del pase. Racing propuso incluir a **Elías Torres** y el club de Boedo dijo que no. Hay contactos, pero todavía **no hay acuerdo**."
-    },
-    {
-     "etiqueta": "El jugador",
-     "titular": "Contrato hasta fines de 2027",
-     "texto": "En 2026 fue titular en **39 partidos** y metió **8 goles**. Sería un refuerzo para el Racing de **Guillermo Barros Schelotto**."
     }
    ]
   },
