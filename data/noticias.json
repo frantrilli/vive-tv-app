@@ -1,7 +1,421 @@
 {
- "actualizado": "2026-12-27T17:20:39-03:00",
- "tanda": "2026-12-27-1720",
+ "actualizado": "2026-12-27T18:18:08-03:00",
+ "tanda": "2026-12-27-1818",
  "items": [
+  {
+   "id": "2026-12-27-autopista-santa-fe-arocena-colastine",
+   "cat": "alerta",
+   "volanta": "AUTOPISTA",
+   "titulo": "Autopista Santa Fe-Rosario: un carril menos por un arroyo desbordado",
+   "resumen": "El Colastiné se salió de su cauce en Arocena y quedó inhabilitado el carril lento hacia Rosario. Se puede circular, pero no hay fecha para que todo vuelva a la normalidad.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-region/alerta-la-autopista-rosario-santa-fe-un-arroyo-desbordo-y-obligo-reducir-la-calzada-n10299763.html",
+   "fecha": "2026-12-27T17:47:00-03:00",
+   "tanda": "2026-12-27-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajaste hoy por la autopista? Contanos cómo está",
+    "datoLocal": "Afecta a quienes vuelven a Rosario desde Santa Fe: la reducción está en el kilómetro 103, a la altura de Arocena.",
+    "ideaNota": "Mostrar cómo está el tramo de Arocena y hablar con quienes hacen ese viaje todos los días"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/1d7fdda8f1fe603e7222196add4b5b9a/adjuntos/203/imagenes/103/615/0103615906/1200x675/smart/imagecolstine.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/84742637c971be8705b55b78646270a1/adjuntos/268/imagenes/002/512/0002512862/1200x675/smart/autopista-rosario-santa-fe-arocena-aliviador-arroyo-colastine-1jpg.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lt9.com.ar/wp-content/uploads/2026/10/1200x675-44.jpg",
+     "fuente": "LT9",
+     "credito": "LT9",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/95c6685a4cf28e864c045be0fdab2499/adjuntos/268/imagenes/002/512/0002512883/autopista-rosario-santa-fe-arocena-aliviador-arroyo-colastine-3jpg.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-autopista-santa-fe-arocena-colastine-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: hpgruesen / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá en qué tramo hay que frenar",
+   "carrusel": [
+    {
+     "etiqueta": "Dónde",
+     "titular": "Kilómetro 103, hacia Rosario",
+     "texto": "El **carril lento** está cerrado en **Arocena**, departamento San Jerónimo. La recomendación es bajar la velocidad y respetar las señales. El tránsito **no está cortado**."
+    },
+    {
+     "etiqueta": "También ojo acá",
+     "titular": "Obras y un ingreso cerrado",
+     "texto": "Entre los **km 31 y 34** se trabaja en el tercer carril. Además, en el **km 30** no se puede entrar desde la **ruta 91** hacia Santa Fe. Consultas: **0800 122 0140**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-arroyo-frias-obra-terminada",
+   "cat": "noticias",
+   "volanta": "REGIÓN",
+   "titulo": "Arroyo Frías: terminó la obra que cuatro localidades esperaban",
+   "resumen": "Limpiaron y reacondicionaron 32 kilómetros de cauce que llevaban más de 40 años sin mantenimiento. Alcanza a Coronel Domínguez, Villa Amelia, Alvear y Pueblo Esther.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/terminaron-las-obras-en-el-arroyo-frias-como-beneficiaran-a-las-localidades-de-la-region/",
+   "fecha": "2026-12-27T17:42:00-03:00",
+   "tanda": "2026-12-27-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís en la zona? ¿Se te inundó la casa alguna vez?",
+    "datoLocal": "En algunas casas del barrio Santa Clara, en Coronel Domínguez, el agua había llegado a los 40 centímetros.",
+    "ideaNota": "Recorrer el barrio Santa Clara y preguntar a los vecinos si notan el cambio cuando llueve"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/reacondicionamiento-arroyo-Frias-1024x576-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/reacondicionamiento-arroyo-Frias-2-1024x576-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/reacondicionamiento-arroyo-Frias-4-1024x576-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.miradorprovincial.com/wp-content/uploads/2026/07/RbvmbjMJn_1300x655__1.jpg.jpg",
+     "fuente": "Mirador Provincial",
+     "credito": "Mirador Provincial",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-arroyo-frias-obra-terminada-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: baeslertraining / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué cambia en cada localidad",
+   "carrusel": [
+    {
+     "etiqueta": "La obra",
+     "titular": "32 kilómetros y 21 alcantarillas",
+     "texto": "De las **21 alcantarillas**, **10 son nuevas** y 11 fueron reacondicionadas. La Provincia puso **$8.000 millones**. También se intervino el cruce del tren y la ruta 22s."
+    },
+    {
+     "etiqueta": "A quién le sirve",
+     "titular": "Barrios, campos y una zona industrial",
+     "texto": "El agua debería escurrir mejor en unas **23.000 hectáreas** productivas. También apunta a barrios de **Coronel Domínguez** y **Pueblo Esther**, y al sector industrial de **Alvear**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-central-bombo-2-libertadores",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Central trepó en el ranking y va al bombo 2 de la Libertadores",
+   "resumen": "El Canalla pasó del puesto 48 al 40 de la Conmebol y mejora su lugar respecto del sorteo anterior, cuando salió del bombo 3. Los grupos se definen el 17 de marzo.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/panorama-auriazul-central-crecio-en-el-ranking-conmebol-y-cambio-de-bombo-para-el-sorteo-de-la-libertadores/",
+   "fecha": "2026-12-27T17:34:00-03:00",
+   "tanda": "2026-12-27-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A quién querés en el grupo de Central?",
+    "datoLocal": "Es la segunda Libertadores seguida para Central. Comparte bombo con Gremio, Cruzeiro y Colo Colo, entre otros.",
+    "ideaNota": "Salir a preguntar a hinchas cuál sería el grupo soñado y cuál el que no quieren ver"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/libertadorescentral.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e1ad7da0014bb29fb0e512ae3cbe8923/adjuntos/203/imagenes/103/590/0103590100/equipossss.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798115540332/sites/rosario3/img/2026/12/24/central_-1-.jpg_315682333.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-central-bombo-2-libertadores-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué gigantes le pueden tocar",
+   "carrusel": [
+    {
+     "etiqueta": "El salto",
+     "titular": "Ocho puestos en un año",
+     "texto": "Pasó de **1.339,7** a **1.776,2 puntos**. Pesó la Libertadores 2026: sumó **13 puntos** en su grupo y llegó a octavos, donde lo eliminó Corinthians."
+    },
+    {
+     "etiqueta": "Los del bombo 1",
+     "titular": "Boca, River y seis pesos pesados",
+     "texto": "Ahí están **Palmeiras**, **Flamengo**, Fluminense, Peñarol, Olimpia, Independiente del Valle, **Boca y River**. El sorteo es en Luque, Paraguay."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-ana-rosenfeld-operada-punta-del-este",
+   "cat": "noticias-am",
+   "volanta": "FAMOSOS",
+   "titulo": "Ana Rosenfeld se cayó en Punta del Este y la operaron de urgencia",
+   "resumen": "La abogada perdió el equilibrio en una rampa de su edificio. Creyó que era un esguince, pero los estudios mostraron fracturas en la pierna. La cirugía salió bien.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/ana-rosenfeld-fue-operada-de-urgencia-en-punta-del-este-tras-sufrir-una-grave-lesion_625359",
+   "fecha": "2026-12-27T17:22:00-03:00",
+   "tanda": "2026-12-27-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te arruinó alguna vez las vacaciones un accidente?",
+    "datoLocal": "No hay un vínculo con Rosario en la nota. El dato útil: lo que parecía un esguince era una fractura, y se supo recién con los estudios.",
+    "ideaNota": "Consultar a un traumatólogo rosarino cómo distinguir un esguince de una fractura"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/d460a955-d5d4-4468-9d53-ed2803c3f7e7.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "Agencia NA",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/2bf570ff9dbfc230c51fccc9b0617c33/adjuntos/296/imagenes/009/869/0009869222/1200x675/smart/ana-rosenfeld-2.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/8daf88f53e150fd0c55a7215b8896311/adjuntos/296/imagenes/009/869/0009869221/1200x0/smart/ana-rosenfeld-operada.jpg",
+     "fuente": "A24",
+     "credito": "Instagram de Ana Rosenfeld",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.parati.com.ar/wp-content/uploads/2025/06/Ana-Rosenfeld-scaled.jpg.webp",
+     "fuente": "Para Ti",
+     "credito": "Para Ti",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-ana-rosenfeld-operada-punta-del-este-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Sunriseforever / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo sigue su recuperación",
+   "carrusel": [
+    {
+     "etiqueta": "La lesión",
+     "titular": "No era un esguince",
+     "texto": "Se fracturó **tibia y peroné** de la pierna derecha. El periodista Ángel de Brito habló de **cuatro fracturas**, con el tobillo incluido. La operaron en el **Sanatorio Cantegril**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Reposo por varias semanas",
+     "texto": "Se recuperará **en su casa** y tuvo que **suspender los compromisos** que tenía en Punta del Este. **Wanda Nara** la visitó antes de la internación, según Radiofónica."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-maradona-fiscal-ferrari-cosachov",
+   "cat": "noticias",
+   "volanta": "CASO MARADONA",
+   "titulo": "Caso Maradona: el fiscal le contestó a Cosachov y defendió las penas",
+   "resumen": "Patricio Ferrari sostuvo que las condenas son justas, un día después del descargo de la psiquiatra. La revisión del fallo podría resolverse durante 2027.",
+   "fuente": "C5N",
+   "url": "https://www.c5n.com/sociedad/muerte-diego-maradona-el-fiscal-patricio-ferrari-respondio-agustina-cosachov-y-ratifico-la-condena-prision-n258202",
+   "fecha": "2026-12-27T17:17:00-03:00",
+   "tanda": "2026-12-27-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parecieron justas las condenas?",
+    "datoLocal": "La nota no trae un dato rosarino. Lo útil: los condenados siguen en libertad hasta que se revise la sentencia.",
+    "ideaNota": "Pedirle a un abogado penalista de Rosario que explique qué es el dolo eventual"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/fiscal-patricio-ferrari-caso-diego-armando-maradona-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/ceeab437e4fb4f2914c2f3d14f49c1c8/adjuntos/326/imagenes/000/419/0000419041/790x0/smart/ferrari-cosachov.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/eaf2df2e74ec3425e0a220bab736646c/adjuntos/326/imagenes/000/404/0000404085/790x0/smart/la-psiquiatra-agustina-cosachov.jpg",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/personas-fuera-del-tribunal-donde-se-lleva-el-juicio-por-la-muerte-de-Maradona-1024x576.avif",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-maradona-fiscal-ferrari-cosachov-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: qimono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué pena recibió cada uno",
+   "carrusel": [
+    {
+     "etiqueta": "Las condenas",
+     "titular": "De 3 a 10 años, según el rol",
+     "texto": "**Luque: 10 años**. **Cosachov: 9**. Nancy Forlini: 8. Carlos Díaz: 4. Mariano Perroni y Ricardo Almirón: **3 en suspenso**. El fallo es del 22 de diciembre."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Ahora le toca a Casación",
+     "texto": "Cosachov dice que la sentencia es **injusta** y quiere que se revoque. Ferrari calcula que la **Casación bonaerense** podría expedirse **en 2027**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-fifa-multas-forzar-salida",
+   "cat": "deporte",
+   "volanta": "FIFA",
+   "titulo": "No entrenar para forzar un pase tendrá multa desde el 1° de enero",
+   "resumen": "La FIFA suma una sanción de uno a seis sueldos por conductas abusivas. La regla también alcanza a los clubes, por ejemplo si dejan de pagar los salarios.",
+   "fuente": "442 / Perfil",
+   "url": "https://442.perfil.com/noticias/futbol/fifa-sancionara-economicamente-a-los-jugadores-que-intenten-forzar-una-transferencia-desde-2027.phtml",
+   "fecha": "2026-12-27T13:10:00-03:00",
+   "tanda": "2026-12-27-1818",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Está bien multar al jugador que se quiere ir?",
+    "datoLocal": "La norma empieza a regir en pleno mercado de pases, con Newell’s y Central buscando refuerzos.",
+    "ideaNota": "Preguntar a hinchas de Newell’s y Central qué jugador se fue mal de su club"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/09/11/trim/1140/641/gianni-infantino-2324468.jpg",
+     "fuente": "442 / Perfil",
+     "credito": "442 / Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/11/26/900/0/sede-de-la-fifa-2369217.png",
+     "fuente": "442 / Perfil",
+     "credito": "442 / Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-fifa-multas-forzar-salida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KEREM_TASER / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué conductas se castigan",
+   "carrusel": [
+    {
+     "etiqueta": "Jugadores",
+     "titular": "Qué puede costarles sueldos",
+     "texto": "Negarse a **entrenar o jugar**, no colaborar de manera reiterada o insubordinarse para irse. La multa va de **uno a seis salarios** y se suma a la indemnización."
+    },
+    {
+     "etiqueta": "Clubes",
+     "titular": "Ellos también pueden pagar",
+     "texto": "Se mira si **no pagan sueldos** de forma sistemática o usan los **atrasos como presión**. Cada caso se analiza por separado en el **Tribunal del Fútbol**."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-pami-dni-medicamentos",
    "cat": "ahora",
@@ -1708,55 +2122,6 @@
    ]
   },
   {
-   "id": "2026-12-27-bebe-amancio-cirugia-corazon",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Tenía 4 días y lo operaron del corazón en Rosario: ya está en casa",
-   "resumen": "Amancio nació con una cardiopatía compleja que le detectaron antes del parto. Recibió el alta a los 15 días y le quedan más cirugías.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/salud/operaron-rosario-un-bebe-4-dias-nacido-una-cardiopatia-compleja-n10299139.html",
-   "fecha": "2026-12-27T08:35:00-03:00",
-   "tanda": "2026-12-27-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés una historia así en tu familia? Contanos",
-    "datoLocal": "El nacimiento y la operación se planificaron entre la Maternidad Oroño y el Sanatorio de Niños.",
-    "ideaNota": "Entrevistar a la familia de Amancio y al equipo médico, con autorización de los padres"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/84118887f465e0d824a23866989acf3a/adjuntos/203/imagenes/103/609/0103609011/1200x675/smart/operaron-rosario-un-bebe-4-dias-nacido-una-cardiopatia-compleja.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-bebe-amancio-cirugia-corazon-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: travisdmchenry / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la historia de Amancio",
-   "carrusel": [
-    {
-     "etiqueta": "El caso",
-     "titular": "Lo supieron antes de que naciera",
-     "texto": "Amancio tiene **hipoplasia de cavidades izquierdas**, una malformación del corazón. Con el diagnóstico confirmado en el embarazo, lo operaron a los **4 días** de vida."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El alta llegó a los 15 días",
-     "texto": "Evolucionó bien después de la **cirugía de Norwood-Sano**, la primera etapa. Sigue con controles y el equipo ya prepara la **próxima intervención**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-karina-milei-corrientes-defensas",
    "cat": "ahora",
    "volanta": "INUNDACIONES",
@@ -1883,71 +2248,6 @@
      "etiqueta": "Para donar",
      "titular": "No vayas en ayunas",
      "texto": "Tenés que estar sano, tener **desde 16 años** y pesar **al menos 50 kilos**. Llevá el DNI. Una donación puede ayudar a **tres personas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-messi-rey-de-america",
-   "cat": "deporte",
-   "volanta": "MESSI",
-   "titulo": "El premio que Messi nunca ganó: está entre los cuatro más votados",
-   "resumen": "El rosarino pelea el Rey de América con Paredes, el Flaco López y el paraguayo Gustavo Gómez. El ganador se conoce el 31 de diciembre.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/messi-paredes-y-flaco-lopez-entre-los-cuatro-mas-votados-para-el-premio-rey-de-america/",
-   "fecha": "2026-12-27T11:41:00-03:00",
-   "tanda": "2026-12-27-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A quién le das el Rey de América?",
-    "datoLocal": "Messi es rosarino y nunca tuvo este premio, que entrega el diario uruguayo El País desde 1986.",
-    "ideaNota": "Votación en la peatonal: Messi, Paredes, Flaco López o Gustavo Gómez"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/messi-2.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.elheraldo.co/resizer/v2/XMA5XEFNDVCKXMCNQCOIVBKWBI.jpg?smart=true&auth=46a13dfbf0a6ba91bf64ae257a3107b22ff620f67aa288bc2f8e4343459e2aff&width=1200&height=675",
-     "fuente": "El Heraldo",
-     "credito": "El Heraldo",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://caracoltv.brightspotcdn.com/dims4/default/3525286/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F4a%2F73%2Fbf5b4c3c43a9b91ad961bce0d0c4%2Fl-messi.jpg",
-     "fuente": "Gol Caracol",
-     "credito": "AFP / Gol Caracol",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "The White House / Dominio público",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    }
-   ],
-   "carruselBajada": "Conocé a los rivales de Messi",
-   "carrusel": [
-    {
-     "etiqueta": "Los cuatro",
-     "titular": "Tres argentinos y un paraguayo",
-     "texto": "**Paredes** ganó tres títulos con Boca. **López** y **Gómez** levantaron la Libertadores y la Copa de Brasil con Palmeiras."
-    },
-    {
-     "etiqueta": "El premio",
-     "titular": "Se define el 31 de diciembre",
-     "texto": "También eligen al mejor DT, con **Scaloni** y **Arruabarrena** como candidatos. **Tevez** tiene el récord, con **tres** premios."
     }
    ]
   },
@@ -2204,79 +2504,6 @@
    ]
   },
   {
-   "id": "2026-12-27-secundario-virtual-unr-133",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "A los 80 fue abanderado: 133 personas terminaron el secundario",
-   "resumen": "Recibieron su título en el programa virtual Otra Vuelta, de la UNR. Luis Jorge Verano, de 80 años, llevó la bandera en el acto.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/otra-vuelta-133-personas-terminaron-el-secundario-virtual-la-unr-n10299575.html",
-   "fecha": "2026-12-27T09:40:00-03:00",
-   "tanda": "2026-12-27-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien que volvió a estudiar de grande? Etiquetalo",
-    "datoLocal": "El programa es de la UNR, se cursa de manera virtual y dura dos años y medio.",
-    "ideaNota": "Entrevistar a Luis Jorge Verano y a otros egresados sobre por qué volvieron a estudiar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/94683fc2459cc6fc7c0f5b7e3463c82a/adjuntos/203/imagenes/103/613/0103613654/1200x675/smart/otravuelta2.webp",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/b3fdc2abeca8b039af7ae6f7fea807b0/adjuntos/203/imagenes/103/613/0103613655/642x0/smart/otravuelta1.webp",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/aecde4950c75fca4a3e9ffbdd9e15bd1/adjuntos/203/imagenes/102/075/0102075439/image-2024-12-10t195317039jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/caa0b24e54b6ce381d96a4c9ecff7ee3/adjuntos/203/imagenes/102/069/0102069591/642x0/smart/otra-vuelta-2jpeg.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-secundario-virtual-unr-133-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo es el programa de la UNR",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "500 egresados desde 2022",
-     "texto": "Con esta camada de **133**, el programa llega a **500 egresados**. Hoy lo cursan otras **900 personas**."
-    },
-    {
-     "etiqueta": "Cómo es",
-     "titular": "Dos años y medio, a distancia",
-     "texto": "Da el título de **Bachiller en Ciencias Sociales**. La colación fue en la **Sede de Gobierno** de la UNR."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-newells-gonzalo-rios",
    "cat": "deporte",
    "volanta": "NEWELL'S",
@@ -2354,201 +2581,6 @@
      "etiqueta": "Quién es",
      "titular": "Volante ofensivo de 27 años",
      "texto": "Está en **Independiente Rivadavia** desde mediados de **2024**. Según trascendió, firmaría hasta **diciembre de 2029**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-auto-abandonado-jorge-newbery",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Un auto chocado, un cartel en el piso y nadie al volante",
-   "resumen": "La Policía encontró un Chevrolet Onix Joy vacío este domingo a las 6.20 en Jorge Newbery y Jorge Paz. No se sabe quién manejaba ni cómo fue el choque.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/choco-contra-un-poste-senalizacion-vial-y-dejo-el-auto-abandonado-la-calle-n10299707.html",
-   "fecha": "2026-12-27T09:14:00-03:00",
-   "tanda": "2026-12-27-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viste algo a esa hora por Jorge Newbery?",
-    "datoLocal": "Fue en avenida Jorge Paz y Jorge Newbery. El auto quedó a disposición de la Subcomisaría 21ª.",
-    "ideaNota": "Ir a la esquina y preguntar a vecinos y conductores si hay choques seguido y si falta señalización"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/9749950d842fb14736903b596144bb5b/adjuntos/203/imagenes/103/615/0103615556/1200x675/smart/auto-choque.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/519cc518-2b20-491e-800e-e833cafa1604.jpg?width=1200&height=674",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-auto-abandonado-jorge-newbery-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: PublicDomainPictures / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué se sabe del auto abandonado",
-   "carrusel": [
-    {
-     "etiqueta": "Qué encontraron",
-     "titular": "Un Onix Joy sin ocupantes",
-     "texto": "El aviso llegó cerca de las **6.20** del domingo. En **Jorge Newbery y Jorge Paz** estaba el auto golpeado y, muy cerca, un **poste de señalización** caído."
-    },
-    {
-     "etiqueta": "Qué falta saber",
-     "titular": "Quién iba al volante",
-     "texto": "El auto **no tenía impedimentos legales** y lo llevaron a la **Subcomisaría 21ª**. El parte no aclara cómo fue el choque ni dónde está el conductor."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-emergencia-islas-santa-fe",
-   "cat": "ahora",
-   "volanta": "SANTA FE",
-   "titulo": "Santa Fe quiere declarar la emergencia en las islas: sería la primera",
-   "resumen": "La Provincia analiza una medida específica para ganaderos y apicultores afectados por la crecida del Paraná. Iría de noviembre a fines de abril.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/santa-fe-propone-declarar-la-emergencia-agropecuaria-en-zona-de-islas/",
-   "fecha": "2026-12-27T10:11:00-03:00",
-   "tanda": "2026-12-27-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia o amigos que trabajen en la isla? Contanos cómo están",
-    "datoLocal": "Alcanza a la ganadería de carne y a los apicultores de las islas santafesinas del Paraná.",
-    "ideaNota": "Cruzar a la isla y hablar con un puestero o un apicultor sobre lo que perdió con la crecida"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/0a0b8ec9e63bc08829688a7072eef2f6/adjuntos/203/imagenes/103/615/0103615559/1200x675/smart/ganaderia-islas.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.valorlocal.com.ar/wp-content/uploads/2026/11/ganado-inundaciones.jpg",
-     "fuente": "Valor Local",
-     "credito": "Valor Local",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/11/16/e_1794819242_28533.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-emergencia-islas-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: francescobovolin / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá a quiénes alcanza la medida",
-   "carrusel": [
-    {
-     "etiqueta": "El impacto",
-     "titular": "660.993 vacunos expuestos",
-     "texto": "Es el número que relevó la Provincia. Según el ministro **Puccini**, el **90%** del ganado ya había salido de las islas antes del mayor pico. El **INA** espera aguas altas todo el verano."
-    },
-    {
-     "etiqueta": "La propuesta",
-     "titular": "Un mapa parcela por parcela",
-     "texto": "Un **polígono móvil** marcaría qué campos están afectados. Regiría del **1 de noviembre de 2026 al 30 de abril de 2027**. Por ahora está en evaluación."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-parana-573-tercer-centro",
-   "cat": "alerta",
-   "volanta": "CRECIDA",
-   "titulo": "El Paraná no afloja en Santa Fe: ya mide 5,73 metros",
-   "resumen": "Subió tres centímetros desde el sábado a la tarde y sigue por encima del nivel de evacuación. Hay 396 personas en los centros municipales.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-llego-573-metros-santa-fe-se-habilito-el-tercer-centro-asistencia-evacuados-n681457",
-   "fecha": "2026-12-27T09:52:00-03:00",
-   "tanda": "2026-12-27-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo ves el río en tu zona? Mandanos tu foto",
-    "datoLocal": "La medición es del puerto de Santa Fe, donde se evacúa desde los 5,70 metros. En Rosario la escala es otra.",
-    "ideaNota": "Mostrar cómo está hoy la costa de Rosario y hablar con pescadores e isleños"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/6786590da308128dc0e3f05ec91648bf/adjuntos/268/imagenes/003/982/0003982586/1200x0/smart/la-municipalidad-comenzo-trasladar-las-primeras-familias-al-tercer-centro-asistencia-ubicado-colastine-norte.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/8effd28c9899240b94669cf20f5eb527/adjuntos/268/imagenes/003/982/0003982584/1200x675/smart/crecida-rio-parana-santa-fe-bomba-extraccion.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/9fbc5d15211713cdb32d18c770fa8d31/adjuntos/268/imagenes/003/982/0003982587/1200x0/smart/crecida-rio-parana-santa-fe-2026-equipos-bombeo.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://santafe.mitelefe.com/media/cache/post16x9/2026/12/crecida-6b303af6893a0.jpg",
-     "fuente": "Telefe Santa Fe",
-     "credito": "Telefe Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-parana-573-tercer-centro-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: lmaresz / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá dónde están las familias asistidas",
-   "carrusel": [
-    {
-     "etiqueta": "Las familias",
-     "titular": "396 personas en tres centros",
-     "texto": "En **Alto Verde** hay **284**, en Colastiné Sur 45 y en Colastiné Norte **67**. Ese último lugar se abrió el sábado para 16 familias de El Bañado."
-    },
-    {
-     "etiqueta": "El operativo",
-     "titular": "80 bombas para sacar el agua",
-     "texto": "Hay **35** puntos de bombeo en marcha sobre un total de 54. El río pasó hace días el nivel de **alerta, de 5,30 metros**, y la tendencia sigue en alza."
     }
    ]
   }
