@@ -1,7 +1,372 @@
 {
- "actualizado": "2026-12-27T15:18:57-03:00",
- "tanda": "2026-12-27-1518",
+ "actualizado": "2026-12-27T16:22:04-03:00",
+ "tanda": "2026-12-27-1622",
  "items": [
+  {
+   "id": "2026-12-27-bono-nicki-nicole-monumento",
+   "cat": "viral",
+   "volanta": "ROSARIO",
+   "titulo": "¿Bono y Nicki Nicole en el Monumento? Hay charlas, nada firmado",
+   "resumen": "Productoras extranjeras exploran un show conjunto en Rosario, aprovechando la visita de U2 en marzo. No hay acuerdo, fecha ni palabra de los artistas.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/-economia-negocios-agro-/run-run-la-misteriosa-acta-278-que-complica-a-auditor-top-los-numeros-de-las-investigaciones-por-lavado-en-provincia-y-quieren-traer-a-bono-a-cantar-con-nicki-nicole-al-monumento-20261227-0016.html",
+   "fecha": "2026-12-27T12:47:00-03:00",
+   "tanda": "2026-12-27-1622",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te imaginás a Bono cantando en el Monumento? ¿Con qué tema abrirían?",
+    "datoLocal": "El escenario que se menciona es el Monumento a la Bandera, donde Nicki ya cantó en octubre de 2025 por los 300 años de la ciudad.",
+    "ideaNota": "Preguntar en la calle qué artista internacional traerían los rosarinos al Monumento"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ed26ccba1216a9dbe50026834bd94ef9/adjuntos/203/imagenes/102/730/0102730577/1200x675/smart/nicki-nicole-2.png",
+     "fuente": "La Capital",
+     "credito": "Leo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TP7SYWHB4JHTHJW5AKBPGLVNR4.JPG?auth=0473f738762599db7fc1f857d31d0fa9e65c3f4765369aee605ceeabbc27ad7c&smart=true&width=350&height=350&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a30858e197592b1e421843559ff8c64e/adjuntos/203/imagenes/102/730/0102730570/1200x675/smart/image-2.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-bono-nicki-nicole-monumento-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué hay de cierto",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se sabe",
+     "titular": "Por ahora, solo conversaciones",
+     "texto": "La versión la contó la columna **Run Run** de Rosario3. Habla de una **colaboración en vivo** con el Monumento de fondo, pero avisa que podría quedar en la nada."
+    },
+    {
+     "etiqueta": "Por qué ahora",
+     "titular": "U2 pasa por el país en marzo",
+     "texto": "La banda toca en River el **23, 25, 27 y 29 de marzo**. Además, la Legislatura aprobó un **ente provincial** para atraer grandes eventos con beneficios impositivos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-central-cesped-gigante",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "El Gigante estrena césped: 8.000 metros cambiados en ocho días",
+   "resumen": "Rosario Central levantó el campo viejo y puso uno nuevo, traído de Mendoza en rollos. La idea es tenerlo a punto para el arranque de 2027.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/deportes/central-renovo-por-completo-el-cesped-del-gigante-de-arroyito-los-secretos-de-un-trabajo-que-llevo-apenas-ocho-dias-20261227-0023.html",
+   "fecha": "2026-12-27T14:33:00-03:00",
+   "tanda": "2026-12-27-1622",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Canalla, ¿qué otra mejora le harías al Gigante?",
+    "datoLocal": "La cancha de Arroyito recibió 25 partidos de local este año. También se rehacen los bancos de suplentes.",
+    "ideaNota": "Pedirle al club una recorrida por el campo nuevo con el responsable de la obra"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798392783745/sites/rosario3/img/2026/12/27/gigante_arroyito.jpg_2045344936.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4fc4a73caa026e3c8a245df32d02328d/adjuntos/203/imagenes/103/597/0103597628/1200x675/smart/reformas-gigante-arroyito-central.png",
+     "fuente": "La Capital",
+     "credito": "Foto: @RosarioCentral",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Pablo D. Flores / CC BY-SA 3.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "video": {
+    "url": "https://x.com/RosarioCentral/status/2136207657027649625",
+    "plataforma": "X",
+    "autor": "@RosarioCentral",
+    "credito": "Rosario Central (@RosarioCentral en X)",
+    "nota": "Post oficial del club, insertado en la nota de Rosario3. Revisar si trae video o solo fotos"
+   },
+   "carruselBajada": "Mirá cómo lo hicieron tan rápido",
+   "carrusel": [
+    {
+     "etiqueta": "La obra",
+     "titular": "Doble turno durante ocho días",
+     "texto": "Sacaron la capa vegetal, renovaron el sustrato y **nivelaron con láser**. El pasto es **Bermuda Celebration**, cultivado sobre arena para que el agua drene mejor."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Bancos y escalera mecánica",
+     "texto": "El plan incluye **bancos de suplentes** nuevos y una **escalera mecánica** en la tercera bandeja. En 2027 el Gigante vuelve a tener **Copa Libertadores**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-lo-celso-central-boca-river",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Lo Celso tiene precio: 10 millones, y Central lo mira de cerca",
+   "resumen": "El Betis pondría esa cifra para vender al rosarino, que juega poco. También gusta en Boca y River, pero nadie presentó una oferta formal.",
+   "fuente": "El Destape",
+   "url": "http://www.eldestapeweb.com/centroatras/futbol/river-no-va-otro-multicampeon-seleccion-argentina-refuerzo-20261227140554",
+   "fecha": "2026-12-27T14:05:00-03:00",
+   "tanda": "2026-12-27-1622",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo ves a Lo Celso de vuelta en Arroyito o te parece imposible?",
+    "datoLocal": "Gio surgió en Central y es hincha del club. En julio lo homenajearon en el Gigante, junto a Di María.",
+    "ideaNota": "Salir por Arroyito a preguntar a hinchas canallas si harían el esfuerzo por Lo Celso"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3243906252bfd0ea3576a49b3e1bd362/adjuntos/203/imagenes/103/527/0103527140/1200x675/smart/lo-celso-betis.jpg",
+     "fuente": "La Capital",
+     "credito": "Foto: @RealBetis",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a279154f6b61e5c3085138d7642fef2e/adjuntos/203/imagenes/103/527/0103527141/642x0/smart/el-mediocampista-rosarino-sumo-pocos-minutos-juego-las-ultimas-semanas.jpg",
+     "fuente": "La Capital",
+     "credito": "Foto: @RealBetis",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1785290439225/sites/rosario3/img/2026/07/28/bandera_gio_lo_celso.jpg_674994428.jpg",
+     "fuente": "Rosario3",
+     "credito": "Fotobaires",
+     "licencia": "medio",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá qué tan cerca está de volver",
+   "carrusel": [
+    {
+     "etiqueta": "Su presente",
+     "titular": "Cinco partidos en seis meses",
+     "texto": "Sumó **178 minutos** en el último semestre y fue titular **dos veces**. Tiene **30 años** y contrato con el Betis hasta **junio de 2028**."
+    },
+    {
+     "etiqueta": "El mercado",
+     "titular": "Tres clubes, ninguna oferta",
+     "texto": "Central, Boca y River juegan la **Libertadores 2027** y siguen su situación. Si se va, lo más probable es que sea **a mitad de año** y no en enero."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-camarones-mar-del-plata",
+   "cat": "viral",
+   "volanta": "MAR DEL PLATA",
+   "titulo": "La playa se tiñó de naranja: miles de camarones en la orilla",
+   "resumen": "Pasó en la zona del Torreón del Monje. Todavía no se sabe con certeza la causa y los especialistas piden no comerlos.",
+   "fuente": "Ciudadano News",
+   "url": "https://ciudadano.news/sociedad/mar-del-plata-por-que-miles-camarones-tineron-naranja-costa-n125293",
+   "fecha": "2026-12-27T15:17:00-03:00",
+   "tanda": "2026-12-27-1622",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vas a Mar del Plata este verano? ¿Qué harías si te encontrás con esto?",
+    "datoLocal": "Si viajás desde Rosario a la Costa, el consejo es no juntar ni comer animales que aparecen moribundos en la orilla.",
+    "ideaNota": "Consultar a un biólogo de la UNR por qué aparecen de golpe y qué riesgo hay"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pxcdn.0223.com.ar/f/122026/1798383831218.jpeg?&cw=600&ch=365",
+     "fuente": "0223",
+     "credito": "0223",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://canciller-app.tadevel-cdn.com/hostname/elcanciller.com/api/v1/image/article/6b31586bcb1c385e5af1d462/facebook?v=c9a134492a8520fbb196f4c4cc89680a&s=31262505c208d14c0a990a9fcedfd011",
+     "fuente": "El Canciller",
+     "credito": "Captura de video / El Canciller",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-camarones-mar-del-plata-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: werner1966 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí por qué no hay que comerlos",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Los filmó un guardavidas",
+     "texto": "**Hernán Carro** grabó la escena. Son ejemplares de **Peisos petrunkevitchi**, un camarón chiquito. Se cree que influyeron el **viento, las corrientes y el oleaje**."
+    },
+    {
+     "etiqueta": "El aviso",
+     "titular": "Mirar sí, comer no",
+     "texto": "El **INIDEP** aconseja no consumir animales que llegan moribundos a la costa. Un investigador del **Conicet** pidió lo mismo y mencionó la presencia de **marea roja**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-colapinto-alpine-cierre-fia",
+   "cat": "deporte",
+   "volanta": "FÓRMULA 1",
+   "titulo": "Alpine baja la persiana: Colapinto espera el auto 2027",
+   "resumen": "La FIA obliga a todos los equipos a parar nueve días. Hasta el 1° de enero no se puede diseñar, fabricar ni probar nada.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/automovilismo/formula-1-la-prohibicion-de-nueve-dias-de-la-fia-que-frena-a-alpine-y-al-auto-de-colapinto_625344",
+   "fecha": "2026-12-27T14:31:00-03:00",
+   "tanda": "2026-12-27-1622",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué le pedís a Colapinto para 2027?",
+    "datoLocal": "La pausa va del 24 de diciembre al 1° de enero. La fábrica de Alpine retoma el sábado 2.",
+    "ideaNota": "Juntar a fanáticos rosarinos de la F1 para que cuenten qué esperan de Colapinto en 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://alpinef1-assets.dropt.app/FC_27_1_cbeb0dca31.jpg",
+     "fuente": "Alpine F1",
+     "credito": "BWT Alpine F1 Team",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/12/09/900/0/franco-colapinto-en-los-test-pirelli-2374291.jpg",
+     "fuente": "Perfil",
+     "credito": "Alpine / Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://alpinef1-assets.dropt.app/FC_27_2_983679bdc2.jpg",
+     "fuente": "Alpine F1",
+     "credito": "BWT Alpine F1 Team",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/44059e1f-c515-4f03-8dd2-1e1d7a485427.jpg?width=1200&height=1600",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    }
+   ],
+   "carruselBajada": "Conocé qué tienen prohibido hacer",
+   "carrusel": [
+    {
+     "etiqueta": "La regla",
+     "titular": "Ni túnel de viento ni simulación",
+     "texto": "Durante **nueve días** están vedados el **túnel de viento**, las simulaciones **CFD** y la fabricación de piezas. Corre para todas las escuderías."
+    },
+    {
+     "etiqueta": "Lo permitido",
+     "titular": "Mantenimiento y autos de muestra",
+     "texto": "Se puede hacer mantenimiento informático, contar el inventario y armar **autos de exhibición** sin piezas actuales. Alpine reabre el **sábado 2 de enero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-parque-del-sur-kayaks",
+   "cat": "noticias-am",
+   "volanta": "SANTA FE",
+   "titulo": "Kayak y SUP en el Parque del Sur: este lunes abren las ofertas",
+   "resumen": "La Municipalidad de Santa Fe busca quién alquile equipos para remar en el lago. Serán módulos tipo contenedor, con permisos de seis meses.",
+   "fuente": "Uno Santa Fe",
+   "url": "https://www.unosantafe.com.ar/santa-fe/por-la-crecida-del-parana-santa-fe-busca-convertir-al-lago-del-parque-del-sur-un-nuevo-espacio-actividades-nauticas-n10299686.html",
+   "fecha": "2026-12-26T18:35:00-03:00",
+   "tanda": "2026-12-27-1622",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gustaría algo así en un parque de Rosario? ¿En cuál?",
+    "datoLocal": "Es en la ciudad de Santa Fe, en el Parque General Belgrano. Solo se permiten deportes náuticos sin motor.",
+    "ideaNota": "Recorrer los lugares de Rosario donde se puede alquilar un kayak y comparar precios"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/0a17300bc60683aac71ed038483f201a/adjuntos/204/imagenes/102/441/0102441069/lago-parque-del-sur.jpg",
+     "fuente": "Uno Santa Fe",
+     "credito": "Uno Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.unosantafe.com.ar/p/150e2909d1e3f1c949b04b485c573175/adjuntos/204/imagenes/103/415/0103415700/642x0/smart/2192026-f02-jjss-wakeboard-esqui-nautico-santa-fe-parque-del-sur.jpg",
+     "fuente": "Uno Santa Fe",
+     "credito": "Uno Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-parque-del-sur-kayaks-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: LifeOfDapo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo va a funcionar",
+   "carrusel": [
+    {
+     "etiqueta": "La propuesta",
+     "titular": "Dos puestos junto al lago",
+     "texto": "Habrá módulos en las **alas norte y sur** del parque para alquilar **kayaks y tablas de SUP**. Los permisos duran **seis meses** y se pueden prorrogar."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Los sobres, el lunes a las 12",
+     "texto": "Las ofertas se abren el **28 de diciembre**. Quien gane pone la instalación, los **remos y chalecos**, y tiene que contratar un **seguro**."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-mpa-destruyo-6039-armas",
    "cat": "noticias",
@@ -1031,63 +1396,6 @@
      "etiqueta": "Las víctimas",
      "titular": "Viajaban dos hermanos",
      "texto": "El conductor tenía **25 años**. El acompañante, que sería su hermano de unos **30**, sufrió varios golpes y quedó internado en el **hospital Tornú**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-la-plata-crimen-arturo-segui",
-   "cat": "noticias",
-   "volanta": "LA PLATA",
-   "titulo": "Mataron a un joven de 21 años en La Plata: hay dos detenidos",
-   "resumen": "Caminaba con un amigo y la novia de él en Arturo Seguí cuando lo atacaron dos hombres en moto. Una cámara de seguridad registró todo.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/asesinan-a-un-joven-de-21-anos-en-la-plata-dos-detenidos-y-un-arma-secuestrada_625264",
-   "fecha": "2026-12-27T08:14:00-03:00",
-   "tanda": "2026-12-27-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Las cámaras de tu barrio funcionan?",
-    "datoLocal": "Las cámaras fueron clave: el video ya es parte del expediente del fiscal Álvaro Garganta.",
-    "ideaNota": "Averiguar cuántas cámaras de seguridad funcionan en Rosario y quién las mira"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/8f25e8e5-6c21-4eb9-a9b4-3a7a87ed168a.jpg?width=1200&height=677",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiosplay.com.ar/wp-content/uploads/2026/12/mataron-a-balazos-a-un-joven-en-la-plata-hay-dos-detenidos-foto-captura-google-maps-BLA7BQ5LORBCFPGVYYXZMTIPCQ.webp",
-     "fuente": "Radios Play",
-     "credito": "Captura Google Maps",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-la-plata-crimen-arturo-segui-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué investiga el fiscal",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Bajó de la moto y le disparó",
-     "texto": "Fue el sábado a la madrugada en **414 bis y 154**. **Ezequiel Franco** murió en el hospital de Gonnet. Los detenidos tienen **18 y 24 años**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "La hipótesis: un conflicto personal",
-     "texto": "Se investiga una posible disputa por una joven, **sin confirmar**. Secuestraron **una moto** y un arma **calibre .22** con la numeración borrada."
     }
    ]
   },
@@ -2242,379 +2550,6 @@
      "etiqueta": "El operativo",
      "titular": "80 bombas para sacar el agua",
      "texto": "Hay **35** puntos de bombeo en marcha sobre un total de 54. El río pasó hace días el nivel de **alerta, de 5,30 metros**, y la tendencia sigue en alza."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-drones-rutas-costa-atlantica",
-   "cat": "ahora",
-   "volanta": "VERANO",
-   "titulo": "¿Vas a la Costa en auto? Desde el lunes te miran seis drones",
-   "resumen": "Buenos Aires los estrena este lunes 28 en unos 880 kilómetros de rutas. No hay fotomulta automática: si ven una infracción, te frenan unos kilómetros más adelante.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/informacion-general/quienes-viajen-la-costa-atlantica-deberan-estar-atentos-drones-controlaran-las-rutas-n10299705.html",
-   "fecha": "2026-12-27T09:00:00-03:00",
-   "tanda": "2026-12-27-0918",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tomás mate mientras manejás en la ruta?",
-    "datoLocal": "Si viajás desde Rosario a Mar del Plata, Pinamar o Villa Gesell, los controles rotan por las rutas 2, 11, 63, 74 y 56, sin carteles que avisen.",
-    "ideaNota": "Hablar con rosarinos que salen a la Costa esta semana y preguntarles qué opinan del control con drones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/27/63959_vase.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/9775c57073daf5e8929850ecf1d97bf7/adjuntos/203/imagenes/103/434/0103434326/1200x675/smart/autovia-2-ruta-2-costa-atlantica-radares.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/15/e_1797331769_48902.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/15/e_1797331769_76012.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn1.eldia.com/122026/1797522400983.png?&cw=1200&ch=630",
-     "fuente": "El Día",
-     "credito": "El Día",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-drones-rutas-costa-atlantica-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué miran y cuánto se paga",
-   "carrusel": [
-    {
-     "etiqueta": "Qué controlan",
-     "titular": "Banquina, celular y cinturón",
-     "texto": "También sobrepasos peligrosos y patentes adulteradas. Los drones ven de noche, llegan a **20 km** y vuelan **50 minutos** por carga. Habrá al menos **dos** en la Autovía 2."
-    },
-    {
-     "etiqueta": "Las multas",
-     "titular": "De $117.000 a $2,3 millones",
-     "texto": "Ir por la banquina o en contramano cuesta entre **$468.000 y $2.340.000**. Sin cinturón, desde **$117.000**. Por tomar mate al volante, por ahora, solo **advertencia**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-calendario-electoral-2027",
-   "cat": "noticias",
-   "volanta": "ELECCIONES",
-   "titulo": "Santa Fe vota en junio, antes que el país: así viene el 2027",
-   "resumen": "El Gobierno nacional negocia con gobernadores aliados cómo se ordenan las elecciones del año que viene. Con Pullaro las charlas están menos definidas que con otros.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/politica/la-estrategia-oficialista-javier-milei-busca-acordar-con-gobernadores-aliados-un-calendario-nid27122026/",
-   "fecha": "2026-12-27T07:12:00-03:00",
-   "tanda": "2026-12-27-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Preferís votar todo junto o en fechas separadas?",
-    "datoLocal": "En Santa Fe las PASO son el 18 de abril y las generales el 13 de junio. Rosario también elige intendente, concejales y convencionales para su Carta Orgánica.",
-    "ideaNota": "Preguntar en la calle cuántos rosarinos saben que en 2027 van a votar varias veces"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Elecciones-Santa-Fe-urnas-6.jpg",
-     "fuente": "Conclusión",
-     "credito": "Darío Soldani / Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/a3c9c5e32e79-pullaro1.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/diego-santilli-junto-a-gobernadores-en-63QCFPXJIJFGTFESSPGHBMPTMM.jpg?auth=f55b7c24eaf59edd52209ca4fe75150327dd1ca56047dc24b763e4c59176345d&width=420&height=250&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/karina-milei-diego-santilli-y-eduardo-lule-menem-YSNBIN6CYFDWBABIPOTLCQGDVI.jpg?auth=2afc5028e801d551be0f2011c6d7264daaf7d066776f743a1f11180e83503917&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Rodrigo Néspolo / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-calendario-electoral-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: planet_fox / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las fechas para agendar",
-   "carrusel": [
-    {
-     "etiqueta": "En Santa Fe",
-     "titular": "Dos domingos para agendar",
-     "texto": "Las PASO provinciales son el **18 de abril** y las generales, el **13 de junio**. Neuquén abre el año el 14 de febrero y Chubut sigue el 21 de marzo."
-    },
-    {
-     "etiqueta": "En el país",
-     "titular": "La presidencial, en octubre",
-     "texto": "Se vota el **24 de octubre** y, si hay balotaje, el **21 de noviembre**. Una fuente oficial calcula que **20 distritos** van a adelantar sus elecciones."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-la-favorita-archivo",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "La Favorita abre su archivo: 120 cajas con la historia de la tienda",
-   "resumen": "Libros contables, catálogos, publicidades y fotos de la tienda se van a ordenar y clasificar para que cualquiera pueda consultarlos por internet.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-favorita-recupera-su-memoria-clasificaran-sus-archivos-historicos-y-se-abriran-al-publico-n10298123.html",
-   "fecha": "2026-12-27T06:30:00-03:00",
-   "tanda": "2026-12-27-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué recuerdo tenés de La Favorita? Contanos o mandanos tu foto",
-    "datoLocal": "El edificio de Sarmiento y Córdoba se inauguró en 1929. Hoy la tienda ya no funciona y el inmueble fue vendido.",
-    "ideaNota": "Preguntar en la peatonal qué recuerdan los rosarinos de La Favorita"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2022/03/16/PbHsIUPqm_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/02c56b4405440d14b10980f4f3b1cddc/adjuntos/203/imagenes/103/605/0103605228/642x0/smart/favorita06-1-1.jpg",
-     "fuente": "La Capital",
-     "credito": "Gentileza Archivo tienda La Favorita",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ea7bc5021bc8e7e8e5d1a5f76052f212/adjuntos/203/imagenes/103/605/0103605210/1200x675/smart/favorita02-1.jpg",
-     "fuente": "La Capital",
-     "credito": "Gentileza Archivo tienda La Favorita",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2022/03/15/TBhwQS95s_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Gentileza / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/16079b68308bef24580b25456c2812b8/adjuntos/203/imagenes/103/246/0103246908/1200x675/smart/la-favorita-cierre.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-la-favorita-archivo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Nile / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí qué guardan esas cajas",
-   "carrusel": [
-    {
-     "etiqueta": "El rescate",
-     "titular": "27 años en un depósito",
-     "texto": "Una parte de los papeles quedó **27 años** guardada en el edificio, cuando lo ocupaba **Falabella**. La familia fundadora los recuperó después del cierre."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Se va a poder ver online",
-     "texto": "El trabajo se paga con un subsidio de las fundaciones **Bunge y Born** y **Williams**. La consulta será por **AtoM**, una plataforma web gratuita."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-casona-belgrano-torre",
-   "cat": "noticias",
-   "volanta": "CIUDAD",
-   "titulo": "Belgrano al 900: salvan la casona y suman una torre de 15 pisos",
-   "resumen": "El Concejo avaló un convenio para restaurar el petit hotel de Belgrano 962 y construir departamentos en el fondo del terreno.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/avanza-un-nuevo-desarrollo-inmobiliario-que-preservara-una-casona-patrimonial-avenida-belgrano-n10299547.html",
-   "fecha": "2026-12-27T06:15:00-03:00",
-   "tanda": "2026-12-27-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gusta que se construya detrás de las casonas o preferís que queden solas?",
-    "datoLocal": "Es en avenida Belgrano 962, al lado del Consulado de Uruguay. La casa tiene protección patrimonial parcial.",
-    "ideaNota": "Recorrer las casonas de Rosario con edificios nuevos detrás y mostrar el antes y el después"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c111b8ee525a1f7ac9e669728a834507/adjuntos/203/imagenes/103/613/0103613447/1200x675/smart/avenida-belgrano-900-2.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/31c0b2583116715384ecf915a1ffb1e9/adjuntos/203/imagenes/103/613/0103613412/642x0/smart/edificio-belgrano1.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/1a6b1d846dd3ce8af6fc3fc4f3def21e/adjuntos/203/imagenes/103/613/0103613448/642x0/smart/avenida-belgrano-900-1.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/bb974f7bff0e0383509eec7e18f2ae17/adjuntos/203/imagenes/103/607/0103607512/1200x675/smart/casa-urquiza-y-orono.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-casona-belgrano-torre-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: analogicus / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedaría la cuadra",
-   "carrusel": [
-    {
-     "etiqueta": "El proyecto",
-     "titular": "Fachada restaurada, torre atrás",
-     "texto": "La empresa **Mac Ingeniería** recuperará el frente y parte del interior. Atrás irá un edificio de **15 pisos** con balcones y vista al **Paraná**."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "No es el único caso",
-     "texto": "También se aprobó una obra detrás de la mansión de **Oroño y Urquiza**. En cambio, los **11 pisos** de **Belgrano 548**, cerca del Monumento, no llegaron a votarse."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-erbetta-juicios-un-ano",
-   "cat": "noticias",
-   "volanta": "JUSTICIA",
-   "titulo": "Erbetta, nuevo jefe de la Corte: quiere juicios de hasta un año",
-   "resumen": "El presidente electo de la Corte Suprema santafesina anticipó cambios en los fueros laboral y de familia para acortar los tiempos.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-capital/daniel-erbetta-no-es-razonable-que-un-juez-lleve-once-anos-investigando-si-un-fiscal-se-suicido-o-lo-asesinaron-n10299313.html",
-   "fecha": "2026-12-27T06:30:00-03:00",
-   "tanda": "2026-12-27-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto tardó el último trámite o juicio que tuviste? Contanos",
-    "datoLocal": "Los juzgados laborales de Rosario y San Lorenzo están colapsados, según Erbetta. Una ley reciente sumó nueve cargos de jueces.",
-    "ideaNota": "Consultar a abogados laboralistas en Tribunales cuánto demora hoy un juicio en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ad3fef5a328f7ae49fc4b514f647f88a/adjuntos/203/imagenes/103/610/0103610926/1200x675/smart/imagen-l.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.letrap.com.ar/p/b4baf4bb86112215c6b686b0779a98a1/adjuntos/349/imagenes/100/204/0100204086/1200x630/smart/erbetta.jpeg",
-     "fuente": "Letra P",
-     "credito": "Letra P",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6798e4cc09d8fc6ae622dd39dd79db37/adjuntos/203/imagenes/103/465/0103465432/tribunales-provinciales.jpg?2026-10-13-11-35-43",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-erbetta-juicios-un-ano-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué quiere cambiar en 2027",
-   "carrusel": [
-    {
-     "etiqueta": "El plan",
-     "titular": "Menos demora en Tribunales",
-     "texto": "Habló de estructuras “casi medievales” en lo civil y laboral. Propone **oficinas de gestión** compartidas, **colegios de jueces** y más **audiencias orales**."
-    },
-    {
-     "etiqueta": "Seguridad",
-     "titular": "El próximo desafío: el lavado",
-     "texto": "Valoró la baja de **homicidios** en Rosario y dijo que ahora toca ir contra el **lavado de activos**, que es competencia de la **Justicia federal**."
     }
    ]
   }
