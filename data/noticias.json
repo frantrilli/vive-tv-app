@@ -1,7 +1,454 @@
 {
- "actualizado": "2026-12-27T09:18:49-03:00",
- "tanda": "2026-12-27-0918",
+ "actualizado": "2026-12-27T10:20:07-03:00",
+ "tanda": "2026-12-27-1020",
  "items": [
+  {
+   "id": "2026-12-27-auto-abandonado-jorge-newbery",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Un auto chocado, un cartel en el piso y nadie al volante",
+   "resumen": "La Policía encontró un Chevrolet Onix Joy vacío este domingo a las 6.20 en Jorge Newbery y Jorge Paz. No se sabe quién manejaba ni cómo fue el choque.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/choco-contra-un-poste-senalizacion-vial-y-dejo-el-auto-abandonado-la-calle-n10299707.html",
+   "fecha": "2026-12-27T09:14:00-03:00",
+   "tanda": "2026-12-27-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste algo a esa hora por Jorge Newbery?",
+    "datoLocal": "Fue en avenida Jorge Paz y Jorge Newbery. El auto quedó a disposición de la Subcomisaría 21ª.",
+    "ideaNota": "Ir a la esquina y preguntar a vecinos y conductores si hay choques seguido y si falta señalización"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9749950d842fb14736903b596144bb5b/adjuntos/203/imagenes/103/615/0103615556/1200x675/smart/auto-choque.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-auto-abandonado-jorge-newbery-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: PublicDomainPictures / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se sabe del auto abandonado",
+   "carrusel": [
+    {
+     "etiqueta": "Qué encontraron",
+     "titular": "Un Onix Joy sin ocupantes",
+     "texto": "El aviso llegó cerca de las **6.20** del domingo. En **Jorge Newbery y Jorge Paz** estaba el auto golpeado y, muy cerca, un **poste de señalización** caído."
+    },
+    {
+     "etiqueta": "Qué falta saber",
+     "titular": "Quién iba al volante",
+     "texto": "El auto **no tenía impedimentos legales** y lo llevaron a la **Subcomisaría 21ª**. El parte no aclara cómo fue el choque ni dónde está el conductor."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-emergencia-islas-santa-fe",
+   "cat": "ahora",
+   "volanta": "SANTA FE",
+   "titulo": "Santa Fe quiere declarar la emergencia en las islas: sería la primera",
+   "resumen": "La Provincia analiza una medida específica para ganaderos y apicultores afectados por la crecida del Paraná. Iría de noviembre a fines de abril.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/santa-fe-propone-declarar-la-emergencia-agropecuaria-en-zona-de-islas/",
+   "fecha": "2026-12-27T10:11:00-03:00",
+   "tanda": "2026-12-27-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o amigos que trabajen en la isla? Contanos cómo están",
+    "datoLocal": "Alcanza a la ganadería de carne y a los apicultores de las islas santafesinas del Paraná.",
+    "ideaNota": "Cruzar a la isla y hablar con un puestero o un apicultor sobre lo que perdió con la crecida"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/0a0b8ec9e63bc08829688a7072eef2f6/adjuntos/203/imagenes/103/615/0103615559/1200x675/smart/ganaderia-islas.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.valorlocal.com.ar/wp-content/uploads/2026/11/ganado-inundaciones.jpg",
+     "fuente": "Valor Local",
+     "credito": "Valor Local",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/11/16/e_1794819242_28533.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-emergencia-islas-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: francescobovolin / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá a quiénes alcanza la medida",
+   "carrusel": [
+    {
+     "etiqueta": "El impacto",
+     "titular": "660.993 vacunos expuestos",
+     "texto": "Es el número que relevó la Provincia. Según el ministro **Puccini**, el **90%** del ganado ya había salido de las islas antes del mayor pico. El **INA** espera aguas altas todo el verano."
+    },
+    {
+     "etiqueta": "La propuesta",
+     "titular": "Un mapa parcela por parcela",
+     "texto": "Un **polígono móvil** marcaría qué campos están afectados. Regiría del **1 de noviembre de 2026 al 30 de abril de 2027**. Por ahora está en evaluación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-parana-573-tercer-centro",
+   "cat": "alerta",
+   "volanta": "CRECIDA",
+   "titulo": "El Paraná no afloja en Santa Fe: ya mide 5,73 metros",
+   "resumen": "Subió tres centímetros desde el sábado a la tarde y sigue por encima del nivel de evacuación. Hay 396 personas en los centros municipales.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-llego-573-metros-santa-fe-se-habilito-el-tercer-centro-asistencia-evacuados-n681457",
+   "fecha": "2026-12-27T09:52:00-03:00",
+   "tanda": "2026-12-27-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo ves el río en tu zona? Mandanos tu foto",
+    "datoLocal": "La medición es del puerto de Santa Fe, donde se evacúa desde los 5,70 metros. En Rosario la escala es otra.",
+    "ideaNota": "Mostrar cómo está hoy la costa de Rosario y hablar con pescadores e isleños"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/6786590da308128dc0e3f05ec91648bf/adjuntos/268/imagenes/003/982/0003982586/1200x0/smart/la-municipalidad-comenzo-trasladar-las-primeras-familias-al-tercer-centro-asistencia-ubicado-colastine-norte.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/8effd28c9899240b94669cf20f5eb527/adjuntos/268/imagenes/003/982/0003982584/1200x675/smart/crecida-rio-parana-santa-fe-bomba-extraccion.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/9fbc5d15211713cdb32d18c770fa8d31/adjuntos/268/imagenes/003/982/0003982587/1200x0/smart/crecida-rio-parana-santa-fe-2026-equipos-bombeo.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://santafe.mitelefe.com/media/cache/post16x9/2026/12/crecida-6b303af6893a0.jpg",
+     "fuente": "Telefe Santa Fe",
+     "credito": "Telefe Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-parana-573-tercer-centro-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: lmaresz / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá dónde están las familias asistidas",
+   "carrusel": [
+    {
+     "etiqueta": "Las familias",
+     "titular": "396 personas en tres centros",
+     "texto": "En **Alto Verde** hay **284**, en Colastiné Sur 45 y en Colastiné Norte **67**. Ese último lugar se abrió el sábado para 16 familias de El Bañado."
+    },
+    {
+     "etiqueta": "El operativo",
+     "titular": "80 bombas para sacar el agua",
+     "texto": "Hay **35** puntos de bombeo en marcha sobre un total de 54. El río pasó hace días el nivel de **alerta, de 5,30 metros**, y la tendencia sigue en alza."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-monotributo-reintegro-cuota",
+   "cat": "ahora",
+   "volanta": "TU BOLSILLO",
+   "titulo": "¿Pagás el monotributo por débito? En marzo te devuelven una cuota",
+   "resumen": "El reintegro de ARCA es automático y cubre solo el impuesto. Si pagaste los 12 meses de 2026 con débito, te toca completo.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/arca-devuelve-una-cuota-a-monotributistas-en-2027-requisitos-y-como-cobrarla/",
+   "fecha": "2026-12-27T08:49:00-03:00",
+   "tanda": "2026-12-27-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Pagás con débito o todavía hacés el VEP todos los meses?",
+    "datoLocal": "Vale para cualquier monotributista de Rosario. No hay que hacer ningún trámite: se acredita en la cuenta o la tarjeta con la que pagaste.",
+    "ideaNota": "Consultar a un contador rosarino por los errores que hacen perder el reintegro"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/arca.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.iprofesional.com/assets/jpg/2025/04/595133_landscape.jpg",
+     "fuente": "iProfesional",
+     "credito": "iProfesional",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-monotributo-reintegro-cuota-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate si te toca y cuánto es",
+   "carrusel": [
+    {
+     "etiqueta": "Quiénes cobran",
+     "titular": "Todo o la mitad, según el caso",
+     "texto": "Con las **12 cuotas** de 2026 por débito, vuelve el **100%** de una. Si empezaste este año y pagaste en término de 6 a 11, es el **50%**. Los pagos por **VEP o transferencia** no cuentan."
+    },
+    {
+     "etiqueta": "Cuánto es",
+     "titular": "De $5.585 a $1,3 millones",
+     "texto": "La categoría **A** recibe **$5.585,77** y la **K**, en servicios, **$1.368.514,20**. Jubilación y obra social quedan afuera de la devolución."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-miami-vuelos-desvios",
+   "cat": "noticias",
+   "volanta": "VIAJES",
+   "titulo": "¿Volás a Miami? Desvían los vuelos y nadie explica bien por qué",
+   "resumen": "La autoridad aérea de EE.UU. habla de “operaciones especiales”. No hay aeropuertos cerrados ni vuelos suspendidos, pero crece la tensión con Cuba.",
+   "fuente": "Noticias Argentinas",
+   "url": "https://noticiasargentinas.com/internacionales/ee-uu--desvia-vuelos-hacia-miami-y-despliega-aviones-cisterna-cerca-de-cuba_a6b30ed07030377e86ab5822e",
+   "fecha": "2026-12-27T07:51:00-03:00",
+   "tanda": "2026-12-27-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés pasaje a Miami para estas vacaciones?",
+    "datoLocal": "Si viajás a Miami, Fort Lauderdale u Opa-locka, mirá el estado del vuelo antes de salir de Rosario. La medida alcanza a los arribos internacionales.",
+    "ideaNota": "Preguntar en agencias de viaje de Rosario si hubo consultas o cambios de pasajes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/N44GMQWDUFAI3AKPZ5CFITPHPA.jpg?auth=efe19aac5ea768338f9e818ec8ee57006885a8ec65415d2f8742f1af11bbfccd&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "AP / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/XQWJZWUW5JAYFLMYPZRHZIDWUY.JPG?auth=ad17909c8b6e824ce4866e859e29bf810bded0aacf90b7775b8e0399e4cbc7c9&smart=true&width=350&height=233&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/2ZWRQAOXRZAK3DSLKYL3MIJ63I.JPG?auth=813582b4ff5056d4eb1025bad7bae6d6e62a10d99ae031205278dfb71f207ab4&smart=true&width=350&height=233&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Brian Snyder / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-miami-vuelos-desvios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: TobiasRehbein / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué cambia si tenés pasaje",
+   "carrusel": [
+    {
+     "etiqueta": "Los vuelos",
+     "titular": "Llegan por rutas sobre el mar",
+     "texto": "La medida se extendió hasta este **domingo a las 21 de Miami**, las **23 en Argentina**, según Semanario Argentino. Podría prorrogarse otra vez. Los aeropuertos **siguen abiertos**."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "Aviones militares en Florida",
+     "texto": "Al menos **22 aviones cisterna** se movieron a bases de Florida. Ninguna autoridad vinculó los desvíos con **Cuba** y **no hay una acción militar anunciada**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-mural-colapinto-giles",
+   "cat": "deporte",
+   "volanta": "COLAPINTO",
+   "titulo": "Colapinto y su papá ya tienen mural en San Andrés de Giles",
+   "resumen": "Lo pintó la artista Ailén Castro con sus alumnos y la peña FC43 lo presentó el sábado. Franco no pudo ir, pero mandó un video para agradecer.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/inauguraron-un-mural-en-homenaje-a-franco-colapinto-y-su-padre-anibal-en-san-andres-de-giles-nid27122026/",
+   "fecha": "2026-12-27T01:16:00-03:00",
+   "tanda": "2026-12-27-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué deportista merece un mural en tu barrio?",
+    "datoLocal": "Rosario también tiene el suyo: está en barrio Abasto, sobre Cochabamba entre Presidente Roca y Paraguay.",
+    "ideaNota": "Ir al mural de Colapinto en Rosario y mostrar cómo está hoy, con la opinión de los vecinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.pilaradiario.com/p/f9aba590e7a59fdd56f0909fc538510e/adjuntos/352/imagenes/100/155/0100155872/1200x675/506x250:526x270/colapinto-mural-3-ailen-castro.jpg",
+     "fuente": "Pilar a Diario",
+     "credito": "Pilar a Diario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.elliberal.com.ar/img/publicaciones/2026/12/26/alta/1239417.jpg",
+     "fuente": "El Liberal",
+     "credito": "El Liberal",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.pilaradiario.com/p/50fdc381a8f5dbd22681388a59abd642/adjuntos/352/imagenes/100/155/0100155873/790x0/172x149:192x169/colapinto-replica-alpine-f1.jpg",
+     "fuente": "Pilar a Diario",
+     "credito": "Pilar a Diario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-13-at-13.55.37.jpeg",
+     "fuente": "Conclusión",
+     "credito": "Mural de Dimas Nota en Rosario / Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-mural-colapinto-giles-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: qimono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé la obra y a quién ayuda",
+   "carrusel": [
+    {
+     "etiqueta": "La obra",
+     "titular": "Dos meses de trabajo",
+     "texto": "**Ailén Castro** lo hizo junto a sus alumnos. En la presentación estuvo **Aníbal**, el papá de Franco, y se mostró una **réplica del Alpine** de Fórmula 1."
+    },
+    {
+     "etiqueta": "El gesto",
+     "titular": "La ayuda va a un merendero",
+     "texto": "Lo recaudado es para el **Merendero Pies Descalzos**, que quiere construir una **galería cubierta**. Colapinto vuelve a correr en Fórmula 1 en **marzo**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-jesus-maria-precios-comida",
+   "cat": "noticias-am",
+   "volanta": "FESTIVALES",
+   "titulo": "Choripán a $13.000 y fernet a $18.000: los precios de Jesús María",
+   "resumen": "El festival de doma y folklore ya tiene lista de comidas y bebidas. Va del 7 al 17 de enero, con una primera noche de entrada a voluntad.",
+   "fuente": "El Doce",
+   "url": "https://eldoce.tv/cuarteteando/2026/12/26/cuanto-saldra-comer-y-beber-en-el-festival-de-jesus-maria-2027-la-lista-completa-de-precios/",
+   "fecha": "2026-12-26T15:45:00-03:00",
+   "tanda": "2026-12-27-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece caro o es lo que sale hoy un festival?",
+    "datoLocal": "Si vas desde Rosario, sumá la entrada general: $60.000 por persona. Menores de 5 a 11 años y jubilados pagan $35.000.",
+    "ideaNota": "Comparar estos precios con lo que cuesta un choripán y un fernet en la costanera de Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/26/qMEZobG5Ve_0x1000__detail.jpg",
+     "fuente": "Prensa Jesús María",
+     "credito": "Prensa Festival de Jesús María",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/26/6fVkvJgHIh_0x1000__detail.jpg",
+     "fuente": "Prensa Jesús María",
+     "credito": "Prensa Festival de Jesús María",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/26/4lu07Xdwxl_0x1000__detail.jpg",
+     "fuente": "Prensa Jesús María",
+     "credito": "Prensa Festival de Jesús María",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-jesus-maria-precios-comida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Jorgesperdomo22 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto sale comer y quiénes tocan",
+   "carrusel": [
+    {
+     "etiqueta": "Para comer",
+     "titular": "Empanada a $3.500",
+     "texto": "La docena sale **$32.000**. El locro y el lomito completo cuestan **$16.000**, y la parrilla de cuatro cortes, **$30.000**. Una gaseosa chica, **$5.000**."
+    },
+    {
+     "etiqueta": "La grilla",
+     "titular": "De Abel Pintos a Cazzu",
+     "texto": "**Abel Pintos** toca el domingo 10, **Luciano Pereyra** el martes 12, **Cazzu y Los Palmeras** el jueves 14 y **Soledad** el sábado 16."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-drones-rutas-costa-atlantica",
    "cat": "ahora",
@@ -1814,79 +2261,6 @@
    ]
   },
   {
-   "id": "2026-12-26-tecnicos-liga-profesional-2027",
-   "cat": "deporte",
-   "volanta": "LOS DT 2027",
-   "titulo": "13 de los 30 clubes de Primera arrancan 2027 con técnico nuevo",
-   "resumen": "Newell’s está entre los que cambiaron, con Eduardo Berizzo. Central es uno de los 17 que siguen con el mismo entrenador: Jorge Almirón.",
-   "fuente": "442 (Perfil)",
-   "url": "https://442.perfil.com/noticias/futbol/con-caras-nuevas-y-viejos-conocidos-asi-quedo-la-lista-de-los-30-tecnicos-del-futbol-argentino-para-2027.phtml",
-   "fecha": "2026-12-26T18:00:00-03:00",
-   "tanda": "2026-12-26-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién arranca mejor parado en 2027: Berizzo o Almirón?",
-    "datoLocal": "Hay dos exNewell’s con banco nuevo: Kudelka dirigirá a Talleres y la dupla Orsi-Gómez, a Platense.",
-    "ideaNota": "Preguntar en la peatonal qué le piden los hinchas a Berizzo y a Almirón"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/4db9afc7aa764bf4a739d4477ed441b0/adjuntos/203/imagenes/103/598/0103598383/nob-ber-571.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/1aae5c2e008feea6efbe0e1589f8362b/adjuntos/203/imagenes/103/605/0103605875/dddd.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/12/26/trim/1140/641/tecnicos-del-futbol-argentino-2380823.jpg",
-     "fuente": "442 (Perfil)",
-     "credito": "AFP / Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/12/24/900/0/frank-dario-kudelka-a-talleres-2380414.jpg",
-     "fuente": "442 (Perfil)",
-     "credito": "442 (Perfil)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-tecnicos-liga-profesional-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes cambiaron de banco",
-   "carrusel": [
-    {
-     "etiqueta": "Los nuevos",
-     "titular": "Racing, Independiente y Vélez, con cambios",
-     "texto": "**Barros Schelotto** va a Racing, **Gustavo Álvarez** a Independiente y **Quinteros** a Vélez. También cambiaron Huracán, Tigre, Unión y Banfield, entre otros."
-    },
-    {
-     "etiqueta": "Los que siguen",
-     "titular": "Boca y River no tocaron el banco",
-     "texto": "**Arruabarrena** sigue en Boca y **Ponzio** en River. También continúan **Almirón** en Central, Medina en Estudiantes e Insúa en San Lorenzo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-karina-milei-corrientes-inundaciones",
    "cat": "ahora",
    "volanta": "INUNDACIONES",
@@ -2033,209 +2407,6 @@
    ]
   },
   {
-   "id": "2026-12-26-parana-santa-fe-nivel-evacuacion",
-   "cat": "alerta",
-   "volanta": "LA CRECIDA",
-   "titulo": "El Paraná llegó al nivel de evacuación en Santa Fe: 5,70 metros",
-   "resumen": "El puerto de la capital provincial marcó esa altura a las 18 de este sábado. La Municipalidad asiste a 396 personas en tres centros.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-niveldeevacuacion-municipalidaddesantafe-evacuados_0_mXOHthsIH2.html",
-   "fecha": "2026-12-26T20:54:00-03:00",
-   "tanda": "2026-12-26-2117",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está el río en tu zona? Mandanos tu foto o tu video",
-    "datoLocal": "En Rosario la última marca publicada es de 5,01 metros, del viernes. Acá se evacúa a los 5,30 y el INA calcula 5,15 para el 5 de enero. No hay evacuados en el departamento.",
-    "ideaNota": "Recorrer la costa y las islas frente a Rosario y preguntar cómo se preparan para enero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/23/3UehzakBT_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Fernando Nicola / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://santafe.mitelefe.com/media/cache/post16x9/2026/12/crecida-6b303af6893a0.jpg",
-     "fuente": "Telefe Santa Fe",
-     "credito": "Telefe Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/26/CAfkr4yg4_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/26/i7yyjoX5__870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/1c61e7d557886db8ec814f6a608d77ec/adjuntos/268/imagenes/003/977/0003977258/1200x675/506x264:526x284/13-11-26-laguna-setubal-dsc08979_mth-1200.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Maiquel Torcatt / Aire Digital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-parana-santa-fe-nivel-evacuacion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Noverodus / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto subió y qué pasa en Rosario",
-   "carrusel": [
-    {
-     "etiqueta": "El río",
-     "titular": "Tres centímetros más en una tarde",
-     "texto": "Pasó de **5,67** al mediodía a **5,70 metros** a las 18. No llegaba a esa altura desde **fines de noviembre**, según los registros de Prefectura."
-    },
-    {
-     "etiqueta": "La asistencia",
-     "titular": "284 personas están en Alto Verde",
-     "texto": "Otras **67** están en Colastiné Norte y **45** en Colastiné Sur. Hay **80 bombas** instaladas y 35 puntos de bombeo en marcha."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-neuquen-adolescente-mortero-pirotecnia",
-   "cat": "noticias",
-   "volanta": "NEUQUÉN",
-   "titulo": "Murió un chico de 17 años al explotarle un mortero en Navidad",
-   "resumen": "Fue en la calle, cerca del parque del barrio Belgrano, en la capital neuquina. La pirotecnia está prohibida por ley en toda la provincia.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/sociedad/un-adolescente-de-17-anos-murio-por-la-explosion-de-un-mortero-de-pirotecnia-en-navidad-aQAPr2e1Au5F",
-   "fecha": "2026-12-26T16:16:00-03:00",
-   "tanda": "2026-12-26-2117",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se tendría que prohibir la pirotecnia en todo el país?",
-    "datoLocal": "El caso es de Neuquén, pero faltan pocos días para Año Nuevo. En Rosario, el balance de Navidad dejó un herido leve por pirotecnia.",
-    "ideaNota": "Hablar con médicos del Heca sobre las lesiones por pirotecnia antes de Año Nuevo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/8e662315fdc3c5e387faf0f4608f2816/adjuntos/368/imagenes/100/779/0100779363/1200x675/smart/hospital-neuquen.png",
-     "fuente": "Los Andes",
-     "credito": "Los Andes",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/2c0fe857b883-1365-x-766-10.jpg",
-     "fuente": "Perfil",
-     "credito": "NA / Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-neuquen-adolescente-mortero-pirotecnia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: DeltaWorks / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué se investiga",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "Llegó al hospital sin signos vitales",
-     "texto": "Sus padres lo llevaron al **Castro Rendón** con heridas graves en el tórax. La Policía se enteró cerca de las **0:15** del viernes 25."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Buscan saber de dónde salió el mortero",
-     "texto": "Secuestraron restos de un **tubo de cartón quemado** que parece de fabricación industrial. Investiga la **Fiscalía de Homicidios**. La ley provincial que lo prohíbe rige desde **2022**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-tagliafico-river-boca-independiente",
-   "cat": "deporte",
-   "volanta": "MERCADO",
-   "titulo": "Tagliafico, el campeón del mundo que quieren River, Boca y el Rojo",
-   "resumen": "Según el periodista Gustavo Yarroch, River corre con ventaja para traer al lateral del Lyon en 2027. No hay nada cerrado y Agüero negó que esté más cerca de Núñez.",
-   "fuente": "Soy del Millo",
-   "url": "https://soydelmillo.com/mercado-de-pases/2026/12/26/river-avanzo-espera-cerrar-refuerzo-estrella-2027-pica-punta",
-   "fecha": "2026-12-26T16:09:00-03:00",
-   "tanda": "2026-12-26-2117",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Dónde lo ves a Tagliafico en 2027?",
-    "datoLocal": "Si vuelve al país, sería otro campeón del mundo para enfrentar a Central y a Newell’s en la Liga.",
-    "ideaNota": "Preguntarles a hinchas de Central y Newell’s qué campeón del mundo traerían"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/42262fdac9258db040243e70c47424e3/adjuntos/150/imagenes/043/839/0043839864/tagliafico.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/fdcd67d37bca1fe8be74f13cf1e48a00/adjuntos/150/imagenes/043/839/0043839859/610x0/700x437:720x457/tagliafico-1.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/7663285465a3017f7c55af6b467534a8/adjuntos/150/imagenes/043/839/0043839858/610x0/1086x662:1106x682/tagliafico-2.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-tagliafico-river-boca-independiente-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué traba su vuelta",
-   "carrusel": [
-    {
-     "etiqueta": "El contrato",
-     "titular": "Tiene vínculo hasta junio de 2027",
-     "texto": "River tendría que arreglar una **salida anticipada** con el Lyon o esperar a que quede libre. Se habla de **enero o junio**, sin fecha acordada."
-    },
-    {
-     "etiqueta": "El presente",
-     "titular": "A los 34, perdió minutos en Francia",
-     "texto": "Jugó **12 partidos** oficiales y 432 minutos en la temporada. River arrancaría enero con unos **12 millones de dólares** para refuerzos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-carta-nena-messi-inundacion",
    "cat": "viral",
    "volanta": "PARA LEO",
@@ -2374,71 +2545,6 @@
    ]
   },
   {
-   "id": "2026-12-26-pilar-joven-atropellada-segundo-detenido",
-   "cat": "noticias",
-   "volanta": "PILAR",
-   "titulo": "Se entregó el segundo acusado por la muerte de una joven en Pilar",
-   "resumen": "Pamela Platese, de 23 años, murió atropellada en la mañana de Navidad. La camioneta escapó y volcó en la Panamericana. Investigan si fue intencional.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/operativo-pilar-detuvieron-al-profugo-que-atropello-y-mato-una-joven-la-panamericana-n258148",
-   "fecha": "2026-12-26T19:21:00-03:00",
-   "tanda": "2026-12-26-2021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué harías para que haya menos muertes en la calle en las fiestas?",
-    "datoLocal": "La nota no tiene un vínculo con Rosario. El dato clave: los dos ocupantes de la camioneta ya están a disposición de la Justicia.",
-    "ideaNota": "Consultar a familiares de víctimas de tránsito de Rosario qué cambió en los controles de las fiestas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/el-utilitario-tras-el-accidente-juanca-rodriguez-L54TW5HLWFEK7KWRZY6K2SJJ7M.png?auth=f69dd5ccc89241d761e7a617797a1fb7821425b2e304dfab1b811b139d915c85&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Juanca Rodríguez / Pilar a Diario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/1192dc1c3f42-proyecto-nuevo-2026-12-26t132925747.jpg",
-     "fuente": "Perfil",
-     "credito": "Captura / Perfil",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/uno-de-los-carteles-que-se-levantaron-durante-el-HTEOZ7ROPBEBHHJDEG4NEIO7RI.png?auth=01984bf086c6a9a1f46dd9057bbc6f2dbaa184ee801f84384ce51a0c5f297395&width=420&height=299&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "LN+",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-pilar-joven-atropellada-segundo-detenido-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlexDE / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué se sabe hasta ahora",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "Los embistieron y siguieron de largo",
-     "texto": "Fue el viernes a las **8:30** en **La Lonja**. El novio, de **20 años**, sufrió fracturas y está fuera de peligro. La Kangoo volcó en el **km 50** de la Panamericana."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Hay dos detenidos, de 18 y 26 años",
-     "texto": "El segundo se presentó este sábado a las **16:18** con su abogado. El novio declaró que los chocaron **a propósito** tras una discusión; eso **no está confirmado**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-salmain-pedido-juicio-cautelar",
    "cat": "noticias",
    "volanta": "SALMAIN",
@@ -2557,128 +2663,6 @@
      "etiqueta": "Cómo sería",
      "titular": "Reunión, consulta y hasta tres intentos",
      "texto": "Habría una reunión presencial y una consulta de al menos **10 días hábiles**. Si el **67%** de los convocados se opone, el desarrollador podría corregir el plan hasta **tres veces**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-messi-goleador-argentino-2026",
-   "cat": "deporte",
-   "volanta": "MESSI",
-   "titulo": "Nadie hizo más: Messi cerró 2026 con 41 goles",
-   "resumen": "El rosarino fue el argentino que más gritó en el año: 30 con Inter Miami y 11 con la Selección. El segundo quedó a 17 goles.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/futbol/messi-fue-el-argentino-mas-goleador-de-2026-convirtio-41-tantos-y-hay-sorpresas-en-el-top-10_625181",
-   "fecha": "2026-12-26T17:21:00-03:00",
-   "tanda": "2026-12-26-1821",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál fue para vos el mejor gol de Messi en 2026?",
-    "datoLocal": "El máximo goleador argentino del año es rosarino y pasó la Navidad en la ciudad con su familia.",
-    "ideaNota": "Salir a la peatonal a pedirles a los rosarinos que elijan su gol de Messi del año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/245ea81e-0c44-4bfd-a069-d68cbaaba771.jpg?width=1200&height=675",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 (archivo)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/26/m_1798319219_66186.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/Nro3duqcCTgUje6mdGI7ZQ5osxprjtYgvtR-toD58wo/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTE3LzAwMDE5MTcxOTguanBlZw",
-     "fuente": "MDZ",
-     "credito": "X @InterMiamiCF / MDZ",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-messi-goleador-argentino-2026-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quiénes lo siguen en la lista",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "30 en Miami y 11 con la Selección",
-     "texto": "Messi sumó **41 goles** en 2026: **30** con la camiseta de Inter Miami y **11** con la celeste y blanca."
-    },
-    {
-     "etiqueta": "La sorpresa",
-     "titular": "El podio se armó lejos de Europa",
-     "texto": "Segundo quedó **Enrique Triverio**, con **24** en Always Ready de Bolivia. Tercero, **Nazareno Gómez**, con **22** en 32 partidos para Managua FC."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-remanso-valerio-balde-cocaina",
-   "cat": "noticias",
-   "volanta": "BAIGORRIA",
-   "titulo": "Remanso Valerio: corrió con un balde y adentro había cocaína",
-   "resumen": "Un hombre de 50 años quedó detenido este sábado a la mañana, tras una persecución corta entre los pasillos del barrio. También secuestraron plata y anotaciones.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/detienen-un-hombre-cocaina-la-zona-del-remanso-valerio-n10299658.html",
-   "fecha": "2026-12-26T16:59:00-03:00",
-   "tanda": "2026-12-26-1721",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hace falta para vivir más tranquilos en tu barrio?",
-    "datoLocal": "Fue en el Remanso Valerio, en Granadero Baigorria, durante un patrullaje del Comando Radioeléctrico de esa ciudad.",
-    "ideaNota": "Hablar con vecinos e instituciones del Remanso Valerio sobre cómo es el día a día en el barrio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6a4d24eb29b3422f5b30f7784dd5fe96/adjuntos/203/imagenes/103/615/0103615152/1200x675/smart/2c0.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/369f3e28-b3e0-4e82-b376-19222934f0a8.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 (patrullero, archivo)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-remanso-valerio-balde-cocaina-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Military_Material / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue la persecución",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "Eran dos y uno salió corriendo",
-     "texto": "La policía les dio la **voz de alto** y uno escapó con un **balde blanco**. Lo dejó tirado entre los pasillos, pero lo alcanzaron enseguida."
-    },
-    {
-     "etiqueta": "Lo secuestrado",
-     "titular": "Droga fraccionada, plata y notas",
-     "texto": "En el balde había **cocaína fraccionada**, **dinero en efectivo** y anotaciones. La nota no precisa la cantidad. El hombre quedó a disposición de la **Fiscalía**."
     }
    ]
   }
