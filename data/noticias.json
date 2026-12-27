@@ -1,7 +1,430 @@
 {
- "actualizado": "2026-12-27T12:20:21-03:00",
- "tanda": "2026-12-27-1220",
+ "actualizado": "2026-12-27T13:19:32-03:00",
+ "tanda": "2026-12-27-1319",
  "items": [
+  {
+   "id": "2026-12-27-parana-rosario-5-02",
+   "cat": "alerta",
+   "volanta": "ROSARIO",
+   "titulo": "El Paraná subió otra vez en Rosario: está a 28 cm de la evacuación",
+   "resumen": "El río marcó 5,02 metros en el puerto, apenas por encima del nivel de alerta. No hay evacuados en el departamento Rosario.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/el-parana-volvio-subir-y-supero-el-nivel-alerta-rosario-que-anticipa-el-pronostico-n10299724.html",
+   "fecha": "2026-12-27T12:21:00-03:00",
+   "tanda": "2026-12-27-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís cerca del río? Mandanos una foto de cómo está",
+    "datoLocal": "El nivel de evacuación en Rosario es 5,30 metros. Para emergencias, 911; para urgencias médicas, 107.",
+    "ideaNota": "Recorrer la costa y hablar con pescadores y vecinos de la ribera sobre la crecida"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e4696ffe8eff5913fd608565d6367987/adjuntos/203/imagenes/103/550/0103550408/1200x675/smart/crecida-rio-parana.png",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-58-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-45-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
+     "fuente": "Cadena 3",
+     "credito": "Pablo D. Flores / CC BY-SA 2.5",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá hasta dónde puede llegar el río",
+   "carrusel": [
+    {
+     "etiqueta": "Hoy",
+     "titular": "Dos centímetros sobre el alerta",
+     "texto": "El puerto de Rosario midió **5,02 metros** y la tendencia es a seguir subiendo. El alerta arranca en 5 metros y la evacuación, en **5,30 metros**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "El dato clave es el 5 de enero",
+     "texto": "El Instituto Nacional del Agua calcula una media de **5,15 metros** para ese día. En el peor escenario llegaría a **5,40**, por encima de la evacuación. El informe es del 22/12."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-bebe-amancio-cirugia-corazon",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Tenía 4 días y lo operaron del corazón en Rosario: ya está en casa",
+   "resumen": "Amancio nació con una cardiopatía compleja que le detectaron antes del parto. Recibió el alta a los 15 días y le quedan más cirugías.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/salud/operaron-rosario-un-bebe-4-dias-nacido-una-cardiopatia-compleja-n10299139.html",
+   "fecha": "2026-12-27T08:35:00-03:00",
+   "tanda": "2026-12-27-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés una historia así en tu familia? Contanos",
+    "datoLocal": "El nacimiento y la operación se planificaron entre la Maternidad Oroño y el Sanatorio de Niños.",
+    "ideaNota": "Entrevistar a la familia de Amancio y al equipo médico, con autorización de los padres"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/84118887f465e0d824a23866989acf3a/adjuntos/203/imagenes/103/609/0103609011/1200x675/smart/operaron-rosario-un-bebe-4-dias-nacido-una-cardiopatia-compleja.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-bebe-amancio-cirugia-corazon-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: travisdmchenry / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé la historia de Amancio",
+   "carrusel": [
+    {
+     "etiqueta": "El caso",
+     "titular": "Lo supieron antes de que naciera",
+     "texto": "Amancio tiene **hipoplasia de cavidades izquierdas**, una malformación del corazón. Con el diagnóstico confirmado en el embarazo, lo operaron a los **4 días** de vida."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "El alta llegó a los 15 días",
+     "texto": "Evolucionó bien después de la **cirugía de Norwood-Sano**, la primera etapa. Sigue con controles y el equipo ya prepara la **próxima intervención**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-autos-0km-140-mil-sin-vender",
+   "cat": "noticias",
+   "volanta": "AUTOS",
+   "titulo": "Hay 140.000 autos 0 km sin vender: ¿pueden bajar de precio?",
+   "resumen": "Es más de una cuarta parte de lo que se patenta en un año. El sector pidió una excepción para los modelos 2025 y, si no sale, podría haber rebajas.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/autos-2025-sin-vender-cuantos-son-y-que-podria-pasar-con-vehiculos-que-en-pocos-dias-dejaran-de-ser-0-km/",
+   "fecha": "2026-12-27T09:37:00-03:00",
+   "tanda": "2026-12-27-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Esperarías a enero para comprar un 0 km más barato?",
+    "datoLocal": "Si estás por comprar, preguntá el año del modelo: los 2025 que no se vendan pueden perder la condición de 0 km.",
+    "ideaNota": "Recorrer concesionarias de Rosario y preguntar cuántos 2025 quedan y con qué descuento"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/11/05/m_1793919428_96728.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/12/632824_landscape.jpg",
+     "fuente": "iProfesional",
+     "credito": "iProfesional",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-autos-0km-140-mil-sin-vender-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: garten-gg / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué puede pasar con los precios",
+   "carrusel": [
+    {
+     "etiqueta": "El número",
+     "titular": "Sobran unos 70.000 autos",
+     "texto": "Lo normal es tener stock para dos meses. Hoy hay **140.000 unidades**, casi el doble. Entre los que complican están unos **4.000 importados** modelo 2025."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Piden tiempo hasta abril",
+     "texto": "Las marcas quieren que los 2025 sigan siendo 0 km hasta **abril de 2027**, algo que en el sector ven difícil. Sin eso, podría haber **precios más bajos** a principios de año."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-karina-milei-corrientes-defensas",
+   "cat": "ahora",
+   "volanta": "INUNDACIONES",
+   "titulo": "Inundaciones: Nación prometió defensas y más fuerzas en Corrientes",
+   "resumen": "Karina Milei sobrevoló la zona y se reunió con los gobernadores de Corrientes y Chaco. Monteoliva avisó que faltan semanas muy duras.",
+   "fuente": "A24",
+   "url": "https://www.a24.com/politica/inundaciones-corrientes-karina-milei-se-reunio-los-gobernadores-y-anuncio-refuerzos-la-asistencia-n1629805",
+   "fecha": "2026-12-27T12:51:00-03:00",
+   "tanda": "2026-12-27-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué ayuda te parece más urgente para los inundados?",
+    "datoLocal": "Hay alerta amarilla por tormentas para este lunes en Corrientes, Chaco y también el noroeste de Santa Fe.",
+    "ideaNota": "Averiguar qué clubes y parroquias de Rosario juntan donaciones para el Litoral"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/22311232609836a3d2a37a052feeccc4/adjuntos/296/imagenes/009/869/0009869191/1200x675/smart/karina-corrientes.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/c17d4cd0a77dea9009a5ef28ae36f21d/adjuntos/296/imagenes/009/869/0009869190/1200x675/smart/image.png",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/SEVVI4SV7ZEFNFEEYQFK6HKGBA.jpg?auth=0db607c62b9bbd47219a2ae32fa39661098dbbb38b5196225e14e1364d228190&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "RSFotos / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Karina_Milei.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "argentina.gob.ar / CC BY 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá cómo está la zona inundada",
+   "carrusel": [
+    {
+     "etiqueta": "El anuncio",
+     "titular": "Más personal y obras en la costa",
+     "texto": "Habrá **más fuerzas federales** en la zona. Según el gobernador Valdés, Nación se comprometió a pagar **defensas costeras** en Paso de la Patria, Itatí y Corrientes capital."
+    },
+    {
+     "etiqueta": "La situación",
+     "titular": "Paso de la Patria, 80% bajo el agua",
+     "texto": "En Corrientes hay unas **2.000 personas** fuera de sus casas y en Chaco, **2.872**. En Paso de la Patria el río mide **8,80 metros**: la evacuación es a los 7."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-landriscina-cenizas-villa-angela",
+   "cat": "noticias-am",
+   "volanta": "LANDRISCINA",
+   "titulo": "Landriscina vuelve a su pueblo: sus cenizas viajan hoy al Chaco",
+   "resumen": "La despedida es este lunes a las 10 en Villa Ángela, donde se crió. El humorista murió el 19 de diciembre, el día que cumplía 91 años.",
+   "fuente": "A24",
+   "url": "https://www.a24.com/primiciasya/el-ultimo-adios-luis-landriscina-trasladan-sus-restos-al-chaco-cumplir-su-ultima-voluntad-n1629785",
+   "fecha": "2026-12-27T09:00:00-03:00",
+   "tanda": "2026-12-27-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál es tu cuento preferido de Landriscina?",
+    "datoLocal": "La ceremonia es abierta a la comunidad: lunes a las 10, parroquia Sagrado Corazón de Jesús de Villa Ángela.",
+    "ideaNota": "Pedirles a rosarinos que cuenten a cámara su chiste preferido de Landriscina"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/756ed153f743249ed1e67b3b2ae51e58/adjuntos/296/imagenes/009/869/0009869176/1200x675/smart/luis-landriscina.png",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.ellitoral.com.ar/litoral/122026/1798328429264.jpg?&cw=1200&ch=630",
+     "fuente": "El Litoral (Corrientes)",
+     "credito": "El Litoral (Corrientes)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-landriscina-cenizas-villa-angela-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ClickerHappy / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cuál fue su última voluntad",
+   "carrusel": [
+    {
+     "etiqueta": "El viaje",
+     "titular": "De Buenos Aires a Villa Ángela",
+     "texto": "Las cenizas salen este **domingo** desde Buenos Aires. Estaba prevista una parada en **Mocoretá**, Corrientes, en el paseo que lleva su nombre."
+    },
+    {
+     "etiqueta": "Su deseo",
+     "titular": "Descansar junto a sus padrinos",
+     "texto": "Nació en Colonia Baranda y creció en **Villa Ángela**. Ahí mandó a hacer un **panteón**, y pidió una cruz de palo santo y lapachos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-de-paul-gorrito-memes-tini",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "De Paul se rió de los memes por su foto navideña con Tini",
+   "resumen": "Lo compararon con el Grinch por su cara seria al lado de Tini. Él volvió a subir la imagen y se sumó a los chistes.",
+   "fuente": "A24",
+   "url": "https://www.a24.com/primiciasya/rodrigo-paul-no-se-quedo-callado-las-burlas-su-foto-navidena-tini-stoessel-como-me-n1629773",
+   "fecha": "2026-12-27T09:32:00-03:00",
+   "tanda": "2026-12-27-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién es el Grinch de tu familia? Etiquetalo",
+    "datoLocal": "Es la primera Navidad de casados: el campeón del mundo y Tini se casaron el 19 de diciembre.",
+    "ideaNota": "Pedir a la audiencia sus peores fotos con gorrito de Navidad y armar un ranking"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/88d72a172e73aecba15db26c373ff7f4/adjuntos/296/imagenes/009/868/0009868848/1200x0/smart/la-navidad-tini-stoessel-y-rodrigo-paul.jpeg",
+     "fuente": "A24",
+     "credito": "Instagram de Tini Stoessel",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/0a3af3a93f676cc041a7f9362b4d2056/adjuntos/296/imagenes/009/868/0009868849/1200x0/smart/la-navidad-tini-stoessel-y-rodrigo-paul-2.jpeg",
+     "fuente": "A24",
+     "credito": "Instagram de Tini Stoessel",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/d0ed81615159dc4dc84817d120cab330/adjuntos/150/imagenes/043/856/0043856418/de-paul-tini-stoessel.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-de-paul-gorrito-memes-tini-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: miezekieze / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué contestó De Paul",
+   "carrusel": [
+    {
+     "etiqueta": "La foto",
+     "titular": "Ella se ríe, él ni se inmuta",
+     "texto": "**Tini** publicó dos fotos de Nochebuena. En una, **De Paul** aparece con gorro navideño y gesto serio, y las redes hicieron el resto."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "Se lo tomó con humor",
+     "texto": "El futbolista compartió la imagen en sus historias y escribió: **“Cómo me voltearon con el gorrito”**. Entre las bromas, varios lo llamaron **“el Grinch”**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-tucuman-130-mm-balance",
+   "cat": "noticias",
+   "volanta": "TUCUMÁN",
+   "titulo": "130 milímetros en cinco horas: Tucumán limpia el barro",
+   "resumen": "La alerta terminó, pero hay familias evacuadas, techos volados y caminos dañados. El pico de lluvia fue en San Javier.",
+   "fuente": "Entérate Noticias",
+   "url": "https://www.enteratenoticias.com.ar/actualidad/tucuman-despues-del-temporal-130-mm-lluvia-viviendas-inundadas-familias-afectadas/",
+   "fecha": "2026-12-27T08:26:00-03:00",
+   "tanda": "2026-12-27-1319",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia en Tucumán? Contanos cómo están",
+    "datoLocal": "Si vas de vacaciones a Tafí del Valle, la ruta 307 está abierta, con un arreglo provisorio en el km 17.",
+    "ideaNota": "Hablar con tucumanos que viven en Rosario sobre cómo la pasaron sus familias"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.enteratenoticias.com.ar/wp-content/uploads/2026/12/tucuman-temporal-1-1024x682.webp",
+     "fuente": "Entérate Noticias",
+     "credito": "Entérate Noticias",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/26/46869_alerta.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lmneuquen.com/p/b8d124f191aabc75060039faa628e6ce/adjuntos/195/imagenes/008/471/0008471222/1200x675/smart/proyecto-nuevo-1.jpg",
+     "fuente": "LM Neuquén",
+     "credito": "LM Neuquén",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-tucuman-130-mm-balance-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: PublicDomainPictures / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedaron los barrios",
+   "carrusel": [
+    {
+     "etiqueta": "Los daños",
+     "titular": "Un rescate y techos por el aire",
+     "texto": "En El Colmenar, bomberos sacaron a **una mujer y dos chicos** de una casa inundada. En Ticucho volaron **tres techos** y en Tafí Viejo hay al menos **12 familias** afectadas."
+    },
+    {
+     "etiqueta": "Las rutas",
+     "titular": "Cómo están los caminos",
+     "texto": "La **ruta 307** estuvo cortada varias horas y ya reabrió. También hubo trabajos de despeje en las que van a **Villa Nougués** y El Cadillal."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-heca-donacion-sangre",
    "cat": "ahora",
@@ -637,79 +1060,6 @@
    ]
   },
   {
-   "id": "2026-12-27-karina-milei-llego-corrientes",
-   "cat": "ahora",
-   "volanta": "INUNDACIONES",
-   "titulo": "Karina Milei ya está en Corrientes: hay 2.000 personas evacuadas",
-   "resumen": "Llegó este domingo con ministros nacionales. En la agenda figuran una reunión con los gobernadores de Corrientes y Chaco y un sobrevuelo de la zona.",
-   "fuente": "Tiempo de San Juan",
-   "url": "https://www.tiempodesanjuan.com/el-pais/karina-milei-llego-a-corrientes-en-medio-de-las-inundaciones-que-dejaron-unos-2-000-evacuados_1798379126",
-   "fecha": "2026-12-27T10:45:00-03:00",
-   "tanda": "2026-12-27-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué ayuda debería llegar primero a los inundados?",
-    "datoLocal": "Nación anunció $19.500 millones para cinco provincias: Córdoba, Formosa, Misiones, Chaco y Corrientes. Santa Fe no está en esa lista.",
-    "ideaNota": "Averiguar qué grupos de Rosario juntan donaciones para el Litoral y qué hace falta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiomitre.cienradios.com/resizer/v2/4UPFLGWUMBEZRL4P6EJBSQL2YY.jpg?auth=39bd8963f9ecdae7fb296374dbcbfc71ab1a9ec454ef25f398f3b8405910ad8e&width=1440&height=810",
-     "fuente": "Radio Mitre",
-     "credito": "Radio Mitre",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn.tiempodesanjuan.com/tiemposj/122026/1798379089569.jpg?cw=1200&ch=630",
-     "fuente": "Tiempo de San Juan",
-     "credito": "Tiempo de San Juan",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/2O4L7YM34FDP7IS6IBJNUFSAY4.png?auth=e1f832ec2aae7ab6dc0ada711676b1ebf365f09049c38bb3d037eee372814497&smart=true&width=350&height=271&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/FKWJ46ERK5EC5GBXTLZZZ6VDLE.jpg?auth=ce0e5ff58a9c753416a2a05bddbac1df5976542529ce89ff0bf0d8f5dc290f71&smart=true&width=350&height=197&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Karina_Milei.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "argentina.gob.ar / CC BY 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá qué zonas están más complicadas",
-   "carrusel": [
-    {
-     "etiqueta": "Corrientes",
-     "titular": "Los pueblos más golpeados",
-     "texto": "**Itatí**, **Paso de la Patria** y **San Luis del Palmar** están entre los más afectados. Unas **2.000 personas** dejaron sus casas."
-    },
-    {
-     "etiqueta": "El viaje",
-     "titular": "Quiénes integran la comitiva",
-     "texto": "Viajaron **Santilli**, **Monteoliva** y **Presti**, entre otros. En Chaco, el relevamiento del sábado contó **2.872 personas** fuera de sus casas."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-concordia-rio-uruguay-28-familias",
    "cat": "alerta",
    "volanta": "ENTRE RÍOS",
@@ -909,128 +1259,6 @@
      "etiqueta": "La salud",
      "titular": "Pronóstico reservado",
      "texto": "Sigue en **terapia intensiva** con **asistencia respiratoria**. Su familia y sus allegados armaron una **cadena de oración**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-depositos-dolares-record",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "Récord de dólares en los bancos: no había tantos desde el 1 a 1",
-   "resumen": "Los depósitos privados llegaron a US$ 45.286 millones, según el Banco Central. Es la cifra más alta desde el final de la convertibilidad.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/economia/los-depositos-privados-dolares-batieron-un-record-el-fin-la-convertibilidad-n10299693.html",
-   "fecha": "2026-12-26T20:10:00-03:00",
-   "tanda": "2026-12-27-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vos dónde guardás los ahorros: banco o colchón?",
-    "datoLocal": "Lo que esté en caja de ahorro o plazo fijo al 31 de diciembre no paga Bienes Personales.",
-    "ideaNota": "Preguntar en la peatonal si la gente volvió a confiar los dólares al banco"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f86ed0cf-a1a4-440c-b71a-6f9c0d0a4d7c.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5f1d334b666fcf560e55675ed1bfb7af/adjuntos/203/imagenes/103/310/0103310427/642x0/1489x650:1509x670/dolares.jpeg",
-     "fuente": "La Capital",
-     "credito": "AP / La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-26-depositos-dolares-record-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pasja1000 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto creció y por qué",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "US$ 2.347 millones en 23 ruedas",
-     "texto": "El **16 de noviembre** había US$ 42.939 millones. Contra el cierre de **2025**, la suba es de **US$ 8.300 millones**."
-    },
-    {
-     "etiqueta": "Por qué",
-     "titular": "El aguinaldo y el dólar",
-     "texto": "La consultora **Analytica** lo atribuye al **aguinaldo** y a la suba del dólar en noviembre, cercana al **5%**. El crédito en dólares, en cambio, está quieto."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-murio-julio-duplaa",
-   "cat": "noticias-am",
-   "volanta": "DESPEDIDA",
-   "titulo": "Murió Julio Dupláa, milonguero y papá de Nancy Dupláa",
-   "resumen": "Tenía 89 años y pasó más de seis décadas en el tango como bailarín, docente y promotor. La familia lo despidió en redes.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/espectaculos/personajes/murio-julio-duplaa-milonguero-de-ley-y-padre-de-nancy-duplaa-nid26122026/",
-   "fecha": "2026-12-26T16:24:00-03:00",
-   "tanda": "2026-12-27-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién te enseñó a bailar tango en tu familia?",
-    "datoLocal": "En 2017 la Legislatura porteña lo nombró Personalidad Destacada de la Cultura.",
-    "ideaNota": "Visitar una milonga de Rosario y hablar con bailarines de su generación"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/611f0172-f13a-4e52-afac-9fcfc9d6364e.jpg?width=1200&height=787",
-     "fuente": "Cadena 3",
-     "credito": "Redes / Agencia NA",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/murio-julio-5PPPWWHCKBEA7GQHCPZUMAFYOY.JPG?auth=9b5d0756a9c4cbf69e5436813ee036a2485251304fe88d1bb5219937c58016c8&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Asociación Argentina de Actores y Actrices",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/nancy-duplaa-junto-a-su-padre-julio-THNPFUT53VEEFP6XAVGXGO5C4M.JPEG?auth=c3991d39a3d49c1a3b6b93f925676f60a1e508ecb9080d75367d6e1d0d83738d&width=420&height=525&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "IG / @duplaa_nancyok",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-26-murio-julio-duplaa-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: fsHH / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé su historia en la milonga",
-   "carrusel": [
-    {
-     "etiqueta": "Quién era",
-     "titular": "Un vecino de Villa Urquiza",
-     "texto": "Bailó y enseñó tango por más de **60 años**. Presidió la asociación de **maestros y bailarines** y escribió **Apenas un milonguero**."
-    },
-    {
-     "etiqueta": "El adiós",
-     "titular": "Su nieto lo despidió en Instagram",
-     "texto": "**Luca Martin**, hijo de Nancy, fue el primero de la familia en publicarlo. La **Asociación Argentina de Actores** también dio la noticia."
     }
    ]
   },
@@ -1498,136 +1726,6 @@
    ]
   },
   {
-   "id": "2026-12-27-escuela-oficios-2654-certificados",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Aprendieron un oficio gratis: 2.654 personas ya tienen diploma",
-   "resumen": "La Escuela de Oficios para Emprendedores cerró el año con su tanda más grande. Los diplomas llevan el aval de la UNR y se entregaron el 23 en la Terminal Fluvial.",
-   "fuente": "Municipalidad de Rosario",
-   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761233/title/Escuela-de-Oficios-para-emprendedora-es:-m%C3%A1s-de-2.600-personas-recibieron-su-certificado-avalado-por-la-UNR",
-   "fecha": "2026-12-26T14:53:00-03:00",
-   "tanda": "2026-12-27-0918",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué oficio te gustaría aprender en 2027?",
-    "datoLocal": "Los cursos no se pagan y se dictan en los Centros de Emprendedores y en los Centros Municipales de Distrito.",
-    "ideaNota": "Buscar a tres egresados que ya trabajen de lo que aprendieron y mostrar su emprendimiento"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kaim4nrg1l4p1hcb1l5o1tqh1vp8n.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kaim4nrf1u7jfv31qq710jh1os8h.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kaim4nrf1as61bl313ag5qdfi8g.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kaim4nrgiem1otcbei157p1t57l.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-escuela-oficios-2654-certificados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ThMilherou / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué se puede estudiar",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Cada año, más egresados",
-     "texto": "Arrancó con **899** certificados, siguió con **1.841** y ahora llegó a **2.654**. En tres ediciones ya pasaron **5.394** personas."
-    },
-    {
-     "etiqueta": "Los cursos",
-     "titular": "De plomería a community manager",
-     "texto": "Hay más de **80 cursadas** en **24 rubros**: electricidad, carpintería, panadería, peluquería y más. Este año sumaron **marketing**, fotografía y redes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-general-paz-vuelco-libertador",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Vuelco fatal en General Paz: murió un conductor de 25 años",
-   "resumen": "Fue cerca de las 6 de este domingo, en la bajada a Libertador. El acompañante, de unos 30 años, está internado en el Hospital Tornú. Todavía no se sabe qué causó el choque.",
-   "fuente": "A24",
-   "url": "https://www.a24.com/policiales/accidente-fatal-la-general-paz-un-conductor-25-anos-murio-y-hay-un-herido-grave-n1629760",
-   "fecha": "2026-12-27T08:35:00-03:00",
-   "tanda": "2026-12-27-0918",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué cambiarías para que haya menos choques de madrugada?",
-    "datoLocal": "Fue en el límite entre la Ciudad de Buenos Aires y Vicente López. La nota no menciona a rosarinos involucrados.",
-    "ideaNota": "Hablar con especialistas en seguridad vial sobre los choques de madrugada en los accesos a Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/b3fe8ab08ba2c69ee2fa0e37cc4b0d97/adjuntos/296/imagenes/009/869/0009869135/1200x675/smart/accidente-fatal.jpg",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/27/P1y0W1yfj_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-general-paz-vuelco-libertador-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Ricardotejashun / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe del choque",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Perdió el control en la bajada",
-     "texto": "El **Volkswagen Bora** pegó contra las defensas y volcó. El conductor logró salir solo del auto, pero **murió en el lugar**."
-    },
-    {
-     "etiqueta": "Qué falta saber",
-     "titular": "La causa sigue en investigación",
-     "texto": "Se analizan una **distracción**, la velocidad o una maniobra para corregir la salida. **No está confirmado** que el auto trabajara para una app de viajes."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-calendario-electoral-2027",
    "cat": "noticias",
    "volanta": "ELECCIONES",
@@ -1835,71 +1933,6 @@
      "etiqueta": "Qué falta saber",
      "titular": "De quién son y con qué plata",
      "texto": "No se sabe el **origen del dinero** ni por qué pagó por empresas que no están a su nombre. El vocero presidencial dijo días atrás que **sigue en el cargo**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-monumental-publico-2026",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "El Monumental, el estadio con más gente por partido del mundo",
-   "resumen": "River promedió 85.018 hinchas en 2026 y, según el club, lidera por cuarto año seguido. La Bombonera también cierra el año en una lista de estadios emblemáticos.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/futbol/boca-y-river-cierran-el-ano-con-dos-motivos-de-orgullo-por-la-bombonera-y-el-monumental-nid27122026/",
-   "fecha": "2026-12-27T00:58:00-03:00",
-   "tanda": "2026-12-27-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué cancha argentina tiene el mejor ambiente?",
-    "datoLocal": "River es el único club argentino que le pasa sus datos de público a Transfermarkt, así que Central y Newell’s no aparecen en la comparación.",
-    "ideaNota": "Pedirles a hinchas de Central y Newell’s que defiendan por qué su cancha es la mejor"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/04/28091158/El-Monumental-repleto-1200x740.webp",
-     "fuente": "La Página Millonaria",
-     "credito": "La Página Millonaria",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/387281e5b3d18e7685316165d9788c3e/adjuntos/326/imagenes/000/362/0000362412/1200x675/smart/river.jfif",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-bombonera-y-el-monumental-uno-de-los-11-UWSIMTJMIFHM7HUNNH7P523ABU.jpeg?auth=ab3b7707abb4109b6da6f70bbd94a51699e06716c7a037dbb2a6f86a8eb09fd5&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-monumental-publico-2026-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Marco_Pomella / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá a qué gigantes dejó atrás",
-   "carrusel": [
-    {
-     "etiqueta": "El ranking",
-     "titular": "Arriba del Dortmund y el Inter",
-     "texto": "Lo siguen Borussia Dortmund (**81.365**), Inter (**75.407**) y Bayern (**75.000**). Real Madrid aparece con **72.873**. Los datos son de Transfermarkt."
-    },
-    {
-     "etiqueta": "La otra lista",
-     "titular": "La Bombonera, entre las 11",
-     "texto": "OneFootball la eligió entre los **11 estadios** más emblemáticos, junto a Wembley, el Maracaná y el Azteca. Es la **única argentina**."
     }
    ]
   },
@@ -2387,63 +2420,6 @@
      "etiqueta": "Lo que cae",
      "titular": "La obra, la más golpeada",
      "texto": "En 2026 la **construcción** bajó **11,8%**, la **industria 5,6%** y el **comercio 2,9%**. La inversión pasó de 21,1% a 17,6% del PBI entre 2023 y 2026."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-tiempo-rosario-domingo",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "Último domingo del año a pleno sol: 28 grados y sin lluvia",
-   "resumen": "El Servicio Meteorológico anticipa cielo despejado casi todo el día en Rosario. El calor sube de a poco hasta el martes.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-domingo-muy-agradable-y-pleno-sol-n10299691.html",
-   "fecha": "2026-12-26T19:33:00-03:00",
-   "tanda": "2026-12-27-0623",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué plan tenés para el último domingo del año?",
-    "datoLocal": "En Rosario se esperan 17 grados de mínima y 28 de máxima este domingo, sin lluvia en el pronóstico.",
-    "ideaNota": "Recorrer la costanera y La Florida y preguntar cómo despiden el año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/06093984a46c85bf0808cc98a3d32ab4/adjuntos/203/imagenes/029/295/0029295036/1200x675/smart/soleadojpg.jpg",
-     "fuente": "La Capital",
-     "credito": "Archivo La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kahv9rqmd6ccdiud81l23vf67.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-tiempo-rosario-domingo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Alexas_Fotos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo sigue hasta el martes",
-   "carrusel": [
-    {
-     "etiqueta": "Hoy",
-     "titular": "Entre 17 y 28 grados",
-     "texto": "El cielo va a estar **despejado** casi toda la jornada, con una mínima de **17°** y una máxima de **28°**, según el Servicio Meteorológico."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El calor va subiendo",
-     "texto": "El lunes llegaría a **30°** y el martes a **31°**, con mínimas de 18° y 22°. Para el martes a la tarde y noche se espera que se vaya **nublando**."
     }
    ]
   },
