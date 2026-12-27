@@ -1,7 +1,535 @@
 {
- "actualizado": "2026-12-27T10:20:07-03:00",
- "tanda": "2026-12-27-1020",
+ "actualizado": "2026-12-27T11:21:08-03:00",
+ "tanda": "2026-12-27-1121",
  "items": [
+  {
+   "id": "2026-12-27-cine-gratis-isla-inventos",
+   "cat": "noticias-am",
+   "volanta": "PLAN",
+   "titulo": "Cine gratis esta noche al lado de las vías, con película sorpresa",
+   "resumen": "El Cairo Cine Público arma este domingo una función al aire libre en la Isla de los Inventos. El título se conoce recién cuando arranca.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/planazo-domingo-cine-gratis-y-al-aire-libre-las-vias-la-vieja-estacion-n10299716.html",
+   "fecha": "2026-12-27T10:57:00-03:00",
+   "tanda": "2026-12-27-1121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Irías a ver una peli sin saber cuál es?",
+    "datoLocal": "Es en Wheelwright 1402, a las 20.30 y con entrada gratuita. Hay que llevar reposera.",
+    "ideaNota": "Ir a la función y grabar la reacción del público cuando se revela la película"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/53ace67e1f78f39270e453693cf40b2c/adjuntos/203/imagenes/103/615/0103615586/1200x675/smart/cine-reposera.webp",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4b3cfc0f7f4000c1bfce7742fbc63998/adjuntos/203/imagenes/102/164/0102164939/el-cairo-3jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-cine-gratis-isla-inventos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: rebel1965 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá la hora, el lugar y qué llevar",
+   "carrusel": [
+    {
+     "etiqueta": "La cita",
+     "titular": "20.30 en Wheelwright 1402",
+     "texto": "La función es este **domingo** en la **Isla de los Inventos**, sobre las vías de la vieja estación. La entrada es **gratuita**."
+    },
+    {
+     "etiqueta": "Cómo es",
+     "titular": "Se llama La Random",
+     "texto": "Nadie sabe qué se proyecta hasta que empieza. Llevá tu **reposera**: el **pochoclo** lo ponen los organizadores."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-secundario-virtual-unr-133",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "A los 80 fue abanderado: 133 personas terminaron el secundario",
+   "resumen": "Recibieron su título en el programa virtual Otra Vuelta, de la UNR. Luis Jorge Verano, de 80 años, llevó la bandera en el acto.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/otra-vuelta-133-personas-terminaron-el-secundario-virtual-la-unr-n10299575.html",
+   "fecha": "2026-12-27T09:40:00-03:00",
+   "tanda": "2026-12-27-1121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a alguien que volvió a estudiar de grande? Etiquetalo",
+    "datoLocal": "El programa es de la UNR, se cursa de manera virtual y dura dos años y medio.",
+    "ideaNota": "Entrevistar a Luis Jorge Verano y a otros egresados sobre por qué volvieron a estudiar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/94683fc2459cc6fc7c0f5b7e3463c82a/adjuntos/203/imagenes/103/613/0103613654/1200x675/smart/otravuelta2.webp",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/b3fdc2abeca8b039af7ae6f7fea807b0/adjuntos/203/imagenes/103/613/0103613655/642x0/smart/otravuelta1.webp",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/aecde4950c75fca4a3e9ffbdd9e15bd1/adjuntos/203/imagenes/102/075/0102075439/image-2024-12-10t195317039jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/caa0b24e54b6ce381d96a4c9ecff7ee3/adjuntos/203/imagenes/102/069/0102069591/642x0/smart/otra-vuelta-2jpeg.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-secundario-virtual-unr-133-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo es el programa de la UNR",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "500 egresados desde 2022",
+     "texto": "Con esta camada de **133**, el programa llega a **500 egresados**. Hoy lo cursan otras **900 personas**."
+    },
+    {
+     "etiqueta": "Cómo es",
+     "titular": "Dos años y medio, a distancia",
+     "texto": "Da el título de **Bachiller en Ciencias Sociales**. La colación fue en la **Sede de Gobierno** de la UNR."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-karina-milei-llego-corrientes",
+   "cat": "ahora",
+   "volanta": "INUNDACIONES",
+   "titulo": "Karina Milei ya está en Corrientes: hay 2.000 personas evacuadas",
+   "resumen": "Llegó este domingo con ministros nacionales. En la agenda figuran una reunión con los gobernadores de Corrientes y Chaco y un sobrevuelo de la zona.",
+   "fuente": "Tiempo de San Juan",
+   "url": "https://www.tiempodesanjuan.com/el-pais/karina-milei-llego-a-corrientes-en-medio-de-las-inundaciones-que-dejaron-unos-2-000-evacuados_1798379126",
+   "fecha": "2026-12-27T10:45:00-03:00",
+   "tanda": "2026-12-27-1121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué ayuda debería llegar primero a los inundados?",
+    "datoLocal": "Nación anunció $19.500 millones para cinco provincias: Córdoba, Formosa, Misiones, Chaco y Corrientes. Santa Fe no está en esa lista.",
+    "ideaNota": "Averiguar qué grupos de Rosario juntan donaciones para el Litoral y qué hace falta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiomitre.cienradios.com/resizer/v2/4UPFLGWUMBEZRL4P6EJBSQL2YY.jpg?auth=39bd8963f9ecdae7fb296374dbcbfc71ab1a9ec454ef25f398f3b8405910ad8e&width=1440&height=810",
+     "fuente": "Radio Mitre",
+     "credito": "Radio Mitre",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn.tiempodesanjuan.com/tiemposj/122026/1798379089569.jpg?cw=1200&ch=630",
+     "fuente": "Tiempo de San Juan",
+     "credito": "Tiempo de San Juan",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/2O4L7YM34FDP7IS6IBJNUFSAY4.png?auth=e1f832ec2aae7ab6dc0ada711676b1ebf365f09049c38bb3d037eee372814497&smart=true&width=350&height=271&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/FKWJ46ERK5EC5GBXTLZZZ6VDLE.jpg?auth=ce0e5ff58a9c753416a2a05bddbac1df5976542529ce89ff0bf0d8f5dc290f71&smart=true&width=350&height=197&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Karina_Milei.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "argentina.gob.ar / CC BY 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá qué zonas están más complicadas",
+   "carrusel": [
+    {
+     "etiqueta": "Corrientes",
+     "titular": "Los pueblos más golpeados",
+     "texto": "**Itatí**, **Paso de la Patria** y **San Luis del Palmar** están entre los más afectados. Unas **2.000 personas** dejaron sus casas."
+    },
+    {
+     "etiqueta": "El viaje",
+     "titular": "Quiénes integran la comitiva",
+     "texto": "Viajaron **Santilli**, **Monteoliva** y **Presti**, entre otros. En Chaco, el relevamiento del sábado contó **2.872 personas** fuera de sus casas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-concordia-rio-uruguay-28-familias",
+   "cat": "alerta",
+   "volanta": "ENTRE RÍOS",
+   "titulo": "Concordia: 28 familias dejaron su casa y el río Uruguay sigue subiendo",
+   "resumen": "El pronóstico marca hasta 12,50 metros este domingo, la altura en la que empieza la evacuación. Salto Grande avisó que la suba va a continuar.",
+   "fuente": "Elonce",
+   "url": "https://www.elonce.com/sociedad/el-rio-uruguay-en-ascenso-preven-hasta-12-50-metros-en-concordia-y-28-familias-debieron-abandonar-sus-hogares.htm",
+   "fecha": "2026-12-26T23:10:00-03:00",
+   "tanda": "2026-12-27-1121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o vacaciones reservadas en Concordia? Contanos",
+    "datoLocal": "Si viajás a la costa del Uruguay, consultá antes: piden no circular por zonas inundadas y respetar los cortes de calles.",
+    "ideaNota": "Llamar a rosarinos que tienen reservas en Concordia y Federación para saber si cambian de planes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://lt15concordia.com.ar/wp-content/uploads/2026/12/m-1798337205-73088.jpg",
+     "fuente": "LT15 Concordia",
+     "credito": "LT15 Concordia",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://cdn3.r2820.com/s3i233/2026/12/r2820/images/02/91/81/2918136_102de2fd527ff5ac0fd498bcd0fc258d6a6e71cab0825a7575ebf6c3112dbfac/lg.webp",
+     "fuente": "R2820",
+     "credito": "R2820",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://saltograndeextra.com/wp-content/uploads/2024/05/represa-salto-grandejpg.webp",
+     "fuente": "Salto Grande Extra",
+     "credito": "Salto Grande Extra",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-concordia-rio-uruguay-28-familias-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Hermann / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la crecida",
+   "carrusel": [
+    {
+     "etiqueta": "Las familias",
+     "titular": "17 evacuadas y 11 por su cuenta",
+     "texto": "Las **17** que trasladó el municipio están en **Carretera La Cruz** y calle **Carriego**. Las otras **11** salieron de la zona de **Camba Paso**."
+    },
+    {
+     "etiqueta": "El río",
+     "titular": "La represa, con vertedero abierto",
+     "texto": "Este domingo larga entre **18.000 y 19.500 m³ por segundo**. A la mañana el río medía **11,61 metros** en Concordia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-newells-gonzalo-rios",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Newell's, a un paso de Gonzalo Ríos: qué daría a cambio",
+   "resumen": "El volante de Independiente Rivadavia sería el segundo refuerzo de Berizzo. En la negociación entrarían Luciano Herrera y parte del pase de Sartori. Falta el anuncio.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/newells-gonzalo-rios-es-el-segundo-refuerzo-que-esta-punto-llegar-n10299685.html",
+   "fecha": "2026-12-27T06:10:00-03:00",
+   "tanda": "2026-12-27-1121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te cierra el cambio, leproso?",
+    "datoLocal": "Sería la segunda cara nueva después de Faravelli. El club ya lo había buscado en el mercado anterior.",
+    "ideaNota": "Preguntar a hinchas en el Parque Independencia qué refuerzo falta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/780f4c969bea823be377a75c0ad0a4ab/adjuntos/203/imagenes/103/613/0103613766/1200x675/smart/image-8.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f38896e094e5d313d754c05eaf7a38d8/adjuntos/203/imagenes/103/613/0103613880/642x0/smart/gonzalo_rios.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/8bbc61fa1b612fc19ed0e23dbf4d4989/adjuntos/203/imagenes/103/615/0103615419/image-98.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/56437-1024x577.webp",
+     "fuente": "InfoCielo",
+     "credito": "InfoCielo",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/82bc748803d4d3f4de3217591c930a31/adjuntos/203/imagenes/103/552/0103552874/642x0/smart/luciano-herrera-el-dia-que-marco-su-unico-gol-y-le-hizo-gestos-los-hinchas-pumas-la-ficha-del-jugador-sigue-siendo-newells.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-newells-gonzalo-rios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé quién es y cómo sería el pase",
+   "carrusel": [
+    {
+     "etiqueta": "La negociación",
+     "titular": "Un jugador y el 30% de otro",
+     "texto": "Newell's cedería a **Luciano Herrera** y el **30%** del pase de **Fabricio Sartori**. Todavía **no está confirmado**."
+    },
+    {
+     "etiqueta": "Quién es",
+     "titular": "Volante ofensivo de 27 años",
+     "texto": "Está en **Independiente Rivadavia** desde mediados de **2024**. Según trascendió, firmaría hasta **diciembre de 2029**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-maciel-adolescente-grave",
+   "cat": "noticias",
+   "volanta": "MACIEL",
+   "titulo": "Grave, un chico de 17 años golpeado en un festejo de Navidad",
+   "resumen": "Lo atacaron en el predio del ferrocarril de Maciel y sería con una botella, algo que no está confirmado. Sigue en terapia, con respirador.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/un-adolescente-maciel-estado-reservado-y-respirador-sufrir-una-brutal-agresion-navidad-n10299654.html",
+   "fecha": "2026-12-26T16:18:00-03:00",
+   "tanda": "2026-12-27-1121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué cuidados faltan en los festejos masivos?",
+    "datoLocal": "Está internado en el Hospital Eva Perón de Granadero Baigorria. Según el último dato publicado, no había agresores identificados.",
+    "ideaNota": "Consultar al hospital por la evolución y al municipio por los controles en el predio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/eva-peron.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/b46663de2713393ab0cd3646e5f6171e/adjuntos/203/imagenes/103/465/0103465227/1200x675/smart/hospital-eva-peron-05.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-26-maciel-adolescente-grave-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ArtisticOperations / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe del ataque",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "Fue en la madrugada del viernes",
+     "texto": "Tenía un **traumatismo de cráneo**. Pasó por **Maciel** y **San Lorenzo** antes de llegar al **Eva Perón**, donde lo operaron."
+    },
+    {
+     "etiqueta": "La salud",
+     "titular": "Pronóstico reservado",
+     "texto": "Sigue en **terapia intensiva** con **asistencia respiratoria**. Su familia y sus allegados armaron una **cadena de oración**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-depositos-dolares-record",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "Récord de dólares en los bancos: no había tantos desde el 1 a 1",
+   "resumen": "Los depósitos privados llegaron a US$ 45.286 millones, según el Banco Central. Es la cifra más alta desde el final de la convertibilidad.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/economia/los-depositos-privados-dolares-batieron-un-record-el-fin-la-convertibilidad-n10299693.html",
+   "fecha": "2026-12-26T20:10:00-03:00",
+   "tanda": "2026-12-27-1121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vos dónde guardás los ahorros: banco o colchón?",
+    "datoLocal": "Lo que esté en caja de ahorro o plazo fijo al 31 de diciembre no paga Bienes Personales.",
+    "ideaNota": "Preguntar en la peatonal si la gente volvió a confiar los dólares al banco"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/f86ed0cf-a1a4-440c-b71a-6f9c0d0a4d7c.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5f1d334b666fcf560e55675ed1bfb7af/adjuntos/203/imagenes/103/310/0103310427/642x0/1489x650:1509x670/dolares.jpeg",
+     "fuente": "La Capital",
+     "credito": "AP / La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-26-depositos-dolares-record-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pasja1000 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto creció y por qué",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "US$ 2.347 millones en 23 ruedas",
+     "texto": "El **16 de noviembre** había US$ 42.939 millones. Contra el cierre de **2025**, la suba es de **US$ 8.300 millones**."
+    },
+    {
+     "etiqueta": "Por qué",
+     "titular": "El aguinaldo y el dólar",
+     "texto": "La consultora **Analytica** lo atribuye al **aguinaldo** y a la suba del dólar en noviembre, cercana al **5%**. El crédito en dólares, en cambio, está quieto."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-murio-julio-duplaa",
+   "cat": "noticias-am",
+   "volanta": "DESPEDIDA",
+   "titulo": "Murió Julio Dupláa, milonguero y papá de Nancy Dupláa",
+   "resumen": "Tenía 89 años y pasó más de seis décadas en el tango como bailarín, docente y promotor. La familia lo despidió en redes.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/espectaculos/personajes/murio-julio-duplaa-milonguero-de-ley-y-padre-de-nancy-duplaa-nid26122026/",
+   "fecha": "2026-12-26T16:24:00-03:00",
+   "tanda": "2026-12-27-1121",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién te enseñó a bailar tango en tu familia?",
+    "datoLocal": "En 2017 la Legislatura porteña lo nombró Personalidad Destacada de la Cultura.",
+    "ideaNota": "Visitar una milonga de Rosario y hablar con bailarines de su generación"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/611f0172-f13a-4e52-afac-9fcfc9d6364e.jpg?width=1200&height=787",
+     "fuente": "Cadena 3",
+     "credito": "Redes / Agencia NA",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/murio-julio-5PPPWWHCKBEA7GQHCPZUMAFYOY.JPG?auth=9b5d0756a9c4cbf69e5436813ee036a2485251304fe88d1bb5219937c58016c8&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Asociación Argentina de Actores y Actrices",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/nancy-duplaa-junto-a-su-padre-julio-THNPFUT53VEEFP6XAVGXGO5C4M.JPEG?auth=c3991d39a3d49c1a3b6b93f925676f60a1e508ecb9080d75367d6e1d0d83738d&width=420&height=525&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "IG / @duplaa_nancyok",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-26-murio-julio-duplaa-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: fsHH / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé su historia en la milonga",
+   "carrusel": [
+    {
+     "etiqueta": "Quién era",
+     "titular": "Un vecino de Villa Urquiza",
+     "texto": "Bailó y enseñó tango por más de **60 años**. Presidió la asociación de **maestros y bailarines** y escribió **Apenas un milonguero**."
+    },
+    {
+     "etiqueta": "El adiós",
+     "titular": "Su nieto lo despidió en Instagram",
+     "texto": "**Luca Martin**, hijo de Nancy, fue el primero de la familia en publicarlo. La **Asociación Argentina de Actores** también dio la noticia."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-auto-abandonado-jorge-newbery",
    "cat": "noticias",
@@ -381,71 +909,6 @@
      "etiqueta": "El gesto",
      "titular": "La ayuda va a un merendero",
      "texto": "Lo recaudado es para el **Merendero Pies Descalzos**, que quiere construir una **galería cubierta**. Colapinto vuelve a correr en Fórmula 1 en **marzo**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-jesus-maria-precios-comida",
-   "cat": "noticias-am",
-   "volanta": "FESTIVALES",
-   "titulo": "Choripán a $13.000 y fernet a $18.000: los precios de Jesús María",
-   "resumen": "El festival de doma y folklore ya tiene lista de comidas y bebidas. Va del 7 al 17 de enero, con una primera noche de entrada a voluntad.",
-   "fuente": "El Doce",
-   "url": "https://eldoce.tv/cuarteteando/2026/12/26/cuanto-saldra-comer-y-beber-en-el-festival-de-jesus-maria-2027-la-lista-completa-de-precios/",
-   "fecha": "2026-12-26T15:45:00-03:00",
-   "tanda": "2026-12-27-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece caro o es lo que sale hoy un festival?",
-    "datoLocal": "Si vas desde Rosario, sumá la entrada general: $60.000 por persona. Menores de 5 a 11 años y jubilados pagan $35.000.",
-    "ideaNota": "Comparar estos precios con lo que cuesta un choripán y un fernet en la costanera de Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://viapais.com.ar/images/2026/12/26/qMEZobG5Ve_0x1000__detail.jpg",
-     "fuente": "Prensa Jesús María",
-     "credito": "Prensa Festival de Jesús María",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://viapais.com.ar/images/2026/12/26/6fVkvJgHIh_0x1000__detail.jpg",
-     "fuente": "Prensa Jesús María",
-     "credito": "Prensa Festival de Jesús María",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://viapais.com.ar/images/2026/12/26/4lu07Xdwxl_0x1000__detail.jpg",
-     "fuente": "Prensa Jesús María",
-     "credito": "Prensa Festival de Jesús María",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-jesus-maria-precios-comida-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Jorgesperdomo22 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto sale comer y quiénes tocan",
-   "carrusel": [
-    {
-     "etiqueta": "Para comer",
-     "titular": "Empanada a $3.500",
-     "texto": "La docena sale **$32.000**. El locro y el lomito completo cuestan **$16.000**, y la parrilla de cuatro cortes, **$30.000**. Una gaseosa chica, **$5.000**."
-    },
-    {
-     "etiqueta": "La grilla",
-     "titular": "De Abel Pintos a Cazzu",
-     "texto": "**Abel Pintos** toca el domingo 10, **Luciano Pereyra** el martes 12, **Cazzu y Los Palmeras** el jueves 14 y **Soledad** el sábado 16."
     }
    ]
   },
@@ -1424,63 +1887,6 @@
    ]
   },
   {
-   "id": "2026-12-27-jaldo-corte-reeleccion",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "¿Puede Jaldo ir por la reelección? La Corte lo definiría en febrero",
-   "resumen": "Tres partidos opositores quieren frenar la candidatura del gobernador de Tucumán. La votación provincial es el 9 de mayo.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/politica/tras-el-freno-a-insfran-la-corte-se-prepara-para-resolver-el-planteo-contra-la-reeleccion-de-jaldo-y-nid26122026/",
-   "fecha": "2026-12-26T16:53:00-03:00",
-   "tanda": "2026-12-27-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Los gobernadores deberían tener un límite de mandatos?",
-    "datoLocal": "El caso puede marcar un criterio para otras provincias: también hay un planteo contra Gustavo Sáenz en Salta.",
-    "ideaNota": "Preguntar en la calle qué opinan los rosarinos de las reelecciones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/247766e56112-jaldo.jpg",
-     "fuente": "Perfil",
-     "credito": "CEDOC / Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/04/37505_resola.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-jaldo-corte-reeleccion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: QuinceCreative / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué discute la Corte",
-   "carrusel": [
-    {
-     "etiqueta": "El planteo",
-     "titular": "Cuentan sus años como vice",
-     "texto": "Jaldo fue **vicegobernador** entre **2015 y 2023** y después gobernador. La oposición cuestiona el **artículo 90** de la Constitución tucumana."
-    },
-    {
-     "etiqueta": "Los argumentos",
-     "titular": "Qué responde la Provincia",
-     "texto": "El gobierno tucumano dice que son **cargos distintos** y que los mandatos no se suman. La Corte ya había frenado a **Insfrán** en Formosa."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-tiempo-rosario-domingo",
    "cat": "ahora",
    "volanta": "ROSARIO",
@@ -1607,258 +2013,6 @@
      "etiqueta": "La captura",
      "titular": "Cayó haciendo las compras",
      "texto": "Fue el **sábado 19** en un minimarket de **Almagro**. No estaba armado y, según la nota, dijo “perdí”. Por él ofrecían **$70 millones**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-valiosos-ovando",
-   "cat": "deporte",
-   "volanta": "MERCADO",
-   "titulo": "Entre los más caros del país hay un pibe de Central: Ovando",
-   "resumen": "El defensor aparece cuarto entre los jugadores más valiosos del fútbol argentino al cierre de 2026, según Transfermarkt.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/futbol/los-10-jugadores-mas-valiosos-del-futbol-argentino-al-cierre-de-2026-nid26122026/",
-   "fecha": "2026-12-26T15:45:00-03:00",
-   "tanda": "2026-12-27-0623",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo vendés ahora o lo aguantás un año más en Central?",
-    "datoLocal": "Ovando pasó a valer 15 millones de euros, tras sumar 6 millones.",
-    "ideaNota": "Preguntar a los hinchas canallas cuánto pedirían por Ovando"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/20cdad730d364687c5a1b126d0750368/adjuntos/368/imagenes/100/773/0100773336/1000x0/smart/el-defensor-rosario-pidio-el-cambio-los-12-minutos-del-segundo-tiempo-frente-barracas-y-encendio-las-alarmas.png",
-     "fuente": "Los Andes",
-     "credito": "@RosarioCentral",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/ignacio-ovando-de-central-juega-con-la-cabeza-y-EBZD7I22UJH7VFGWUUQ3JBZDRY.JPG?auth=29e56e78c00ac31be1c8810cb46b9e02b8fc19b6c2807c7ae3747c60f938f72a&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Gonzalo Colini / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/tomas-aranda-el-futbolista-mas-cotizado-del-KT73FJ4P45HOHK2NBPXMBOODCE.jpg?auth=6edc85cae9d04854ea2fd1b94b9cba3eed4977c2357c8443d7fbbf4f8cdf3ce3&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Manuel Cortina / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/thiago-almada-y-el-golazo-frente-a-MEGY2AAM2FECROAC4D55XHYRVE.JPG?auth=bfd8158389b7fbecbe8e937e49b974d42db7eb22dd0380a6c146b30de020ad19&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Mario Sar / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    }
-   ],
-   "carruselBajada": "Conocé cuánto valen los de arriba",
-   "carrusel": [
-    {
-     "etiqueta": "El canalla",
-     "titular": "15 millones de euros",
-     "texto": "**Ignacio Ovando** subió **6 millones** y se metió cuarto, en una lista dominada por futbolistas de **Boca y River**."
-    },
-    {
-     "etiqueta": "El podio",
-     "titular": "Aranda, Almada y Flores",
-     "texto": "**Tomás Aranda** (Boca) lidera con **20 millones** de euros. Lo siguen **Thiago Almada** (River), con 18, y **Leonel Flores** (Boca), con 17."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-milei-dnu-leyes",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "124 decretos contra 104 leyes: el balance de tres años de Milei",
-   "resumen": "Firmó más DNU que las leyes que sancionó el Congreso, según un observatorio de la Universidad Austral.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/politica/javiermilei-dnu-congreso-universidadaustral-poderejecutivo-leyes-congresodelanacion_0_YtuyeipwZl.html",
-   "fecha": "2026-12-26T20:16:00-03:00",
-   "tanda": "2026-12-27-0623",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Está bien gobernar por decreto o tiene que pasar por el Congreso?",
-    "datoLocal": "Los DNU rigen en todo el país, también en Rosario, desde que se publican y hasta que las dos cámaras los rechacen.",
-    "ideaNota": "Consultar a un constitucionalista de la UNR qué es un DNU y cuándo se puede usar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/2a059869bc29-whatsapp-image-2026-12-22-at-202907.jpg",
-     "fuente": "Perfil",
-     "credito": "CeDoc / Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/22/1CbvXT5wQ_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Presidencia de la Nación",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/26/Ym8iy72-C_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Elekes Andor / CC BY 4.0",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    }
-   ],
-   "carruselBajada": "Enterate de quién firmó más",
-   "carrusel": [
-    {
-     "etiqueta": "El ranking",
-     "titular": "No es el que más DNU firmó",
-     "texto": "Es el **cuarto** desde 1994. Arriba están **Néstor Kirchner** (238), **Alberto Fernández** (179) y **Duhalde** (154)."
-    },
-    {
-     "etiqueta": "El Congreso",
-     "titular": "Seis decretos rechazados",
-     "texto": "Es la primera vez desde **2006** que las dos cámaras voltean decretos: fueron **seis**. El **70/2023** lo rechazó solo el Senado y sigue vigente."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-pablo-moyano-cgt-milei",
-   "cat": "noticias",
-   "volanta": "INTERNA SINDICAL",
-   "titulo": "Pablo Moyano le pidió a Papá Noel que se lleve a Milei y a la CGT",
-   "resumen": "El dirigente camionero usó sus estados de WhatsApp para pegarle al Presidente y a la conducción sindical, a la que trató de cobarde.",
-   "fuente": "Ámbito",
-   "url": "https://www.ambito.com/politica/el-explosivo-mensaje-pablo-moyano-contra-javier-milei-y-la-cgt-que-agita-la-interna-sindical-n6359917",
-   "fecha": "2026-12-26T20:05:00-03:00",
-   "tanda": "2026-12-27-0019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sirven los paros de pocas horas o tienen que ser de 24?",
-    "datoLocal": "OCA tiene unos 5.000 empleados en el país, según InfoGremiales. La nota no detalla cómo está la situación en Rosario.",
-    "ideaNota": "Ir a una sucursal de OCA en Rosario y preguntar a los trabajadores si cobraron"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infogremiales.com.ar/wp-content/uploads/2026/12/MARCHA-DE-CAMIONEROS-EN-APOYO-A-LOS-JUBILADOSEl-secretario-adjunto-del-Sindicato-de-Camioneros-4.png",
-     "fuente": "InfoGremiales",
-     "credito": "InfoGremiales",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/fadfcfd130969502ff556c714842386e/adjuntos/239/imagenes/041/249/0041249424/655x368/smart/pablo-moyanojpg.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-pablo-moyano-cgt-milei-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: nextvoyage / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué reclama y qué le contestaron",
-   "carrusel": [
-    {
-     "etiqueta": "El reclamo",
-     "titular": "Quiere un paro de 24 horas",
-     "texto": "Cuestionó la medida de **4 horas** que hizo la CGT el **21 de diciembre**. También apoyó a los trabajadores de **OCA** que no cobraron el sueldo."
-    },
-    {
-     "etiqueta": "La otra campana",
-     "titular": "La CGT defendió su estrategia",
-     "texto": "El cosecretario **Jorge Sola** respaldó el paro corto y puso en duda que uno de **24 horas** sea hoy lo más eficaz."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-colegio-guido-spano-derrumbe",
-   "cat": "noticias",
-   "volanta": "BUENOS AIRES",
-   "titulo": "Cedió la pared de un colegio histórico y evacuaron un edificio",
-   "resumen": "Pasó en Nochebuena en el Guido Spano, en Recoleta, al lado de una obra. La cuadra sigue cortada y los vecinos no saben cuándo vuelven.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/alarma-en-nochebuena-cierran-una-calle-de-recoleta-por-el-derrumbe-de-la-pared-lateral-de-una-nid26122026/",
-   "fecha": "2026-12-26T19:43:00-03:00",
-   "tanda": "2026-12-27-0019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés una obra al lado de tu casa? ¿Te aparecieron grietas?",
-    "datoLocal": "Fue en Billinghurst entre Soler y Paraguay, en Capital. No hay vínculo con Rosario en la nota, pero el tema de las obras linderas también se discute acá.",
-    "ideaNota": "Consultar a un arquitecto rosarino qué puede exigir un vecino cuando empiezan una obra al lado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.cronista.com/resizer/v2/VGGJOJAHBBCXBLIF3Z52QWO3QI.jpg?auth=199af1eafd7557d414443b59604894e10dd6c66c004dad166c184597c44ec9f5&height=630&width=1200&quality=70&smart=true",
-     "fuente": "El Cronista",
-     "credito": "@DRivarola82027 en X / El Cronista",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/una-pared-lateral-del-colegio-guido-spano-en-GMCEFRTJMNGZDBU7NUSDFBKTJ4.jpeg?auth=8893dd9221f553ff1124c5a847c24ea6d086c6456e090be3a58933fb0d5bb2f4&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.cronista.com/resizer/v2/guido-spano-cierre-Z2FGLTKKUVHLRHPRBQHANXAZXM.jpg?auth=bfae851f8f821dc54a5901555c03587c5f86ecd254ad60eb402e6fe3599ad4e3&smart=true&width=800&height=570&quality=70",
-     "fuente": "El Cronista",
-     "credito": "Laura Tenenbaum / Noticias Argentinas",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-colegio-guido-spano-derrumbe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ha11ok / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó la pared",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "El muro quedó agrietado e inclinado",
-     "texto": "Una parte se desprendió la tarde del **24 de diciembre**. Por el riesgo de que caiga el resto evacuaron un edificio de **nueve pisos**. Las notas no mencionan heridos."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Todavía no hay una causa oficial",
-     "texto": "Un vecino asegura que las grietas aparecieron tras la **demolición de al lado**, pero **no está confirmado**. Tampoco se sabe cuánto durará el corte."
     }
    ]
   },
@@ -2058,71 +2212,6 @@
    ]
   },
   {
-   "id": "2026-12-26-milei-debate-laje-feudale",
-   "cat": "ahora",
-   "volanta": "CRUCE EN X",
-   "titulo": "Milei quiere ver un debate entre Laje y Marcela Feudale",
-   "resumen": "Agustín Laje aceptó el desafío y el Presidente lo celebró en X. La locutora respondió con críticas, pero no dijo si iría. No hay fecha ni lugar.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/politica/milei-cito-en-x-la-aceptacion-de-laje-a-debatir-con-feudale-y-escribio-que-seria-un-evento-hermoso-ag9Gs0F9VCKj",
-   "fecha": "2026-12-26T21:09:00-03:00",
-   "tanda": "2026-12-26-2319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Mirarías un debate entre Laje y Feudale?",
-    "datoLocal": "Es el segundo capítulo de la semana: viene después de la entrevista de Milei con Pedro Rosemblat en la Casa Rosada.",
-    "ideaNota": "Preguntar en la peatonal qué dos personas les gustaría ver debatir y sobre qué tema"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/marcela-feudale-javier-milei-y-agustin-L7G2GGAIKFFMFDSPL6YSJV3EJY.jpg?auth=1251bdc1fcfef4b6ff2564e2282525c436d8045e9b7ff2a86caf13067caf250f&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Archivo / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://mendozatoday.com.ar/files/image/400/400867/6b304449640f1_992_558!.png?s=47b0707c3a9f0eb1d3cce7d1ae214d0f&d=1798254000",
-     "fuente": "Mendoza Today",
-     "credito": "Mendoza Today",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/kkcwtcebojd3ljrv4bqq7bah3i-entrevista-de-pedro-KKCWTCEBOJD3LJRV4BQQ7BAH3I.jpg?auth=5cb29a7b66193d97ae1bac12ad6eb682e7045853763ab77e474759df12203968&width=420&height=316&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Santiago Filipuzzi / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-milei-debate-laje-feudale-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tommyyo123 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo empezó el cruce",
-   "carrusel": [
-    {
-     "etiqueta": "El origen",
-     "titular": "Todo empezó por Hannah Arendt",
-     "texto": "Laje cuestionó la lectura que **Feudale** hizo de la filósofa y la llamó “la reidora de Tinelli”. **Sofía Caram** la defendió y lo desafió a debatir."
-    },
-    {
-     "etiqueta": "La respuesta",
-     "titular": "Feudale contestó, pero no confirmó",
-     "texto": "Le recordó a **Milei** errores en sus discursos y su postura sobre **Malvinas**. A **Laje** le reprochó quedarse en cómo pronunció el apellido de Arendt."
-    }
-   ]
-  },
-  {
    "id": "2026-12-26-reconquista-puerto-crecida-parana",
    "cat": "alerta",
    "volanta": "LA CRECIDA",
@@ -2257,87 +2346,6 @@
      "etiqueta": "En obra",
      "titular": "De Villa Cañás a Gálvez, todavía en obra",
      "texto": "Siguen tramos de la **65**, la **91** hasta la ruta 9, la **94** entre Villa Cañás y Teodelina y la **80** entre Arocena y Gálvez. Desde 2024 suman más de **$180.000 millones**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-karina-milei-corrientes-inundaciones",
-   "cat": "ahora",
-   "volanta": "INUNDACIONES",
-   "titulo": "Karina Milei viaja este domingo a Corrientes por las inundaciones",
-   "resumen": "Va con Santilli, Presti y Monteoliva a un comité de emergencias con los gobernadores de Corrientes y Chaco. Después sobrevolarán la zona afectada.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/politica-y-economia/karina-milei-viajara-a-las-zonas-inundadas-del-litoral-junto-a-santilli-presti-y-monteoliva_625225",
-   "fecha": "2026-12-26T21:54:00-03:00",
-   "tanda": "2026-12-26-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué ayuda te parece más urgente para las zonas inundadas?",
-    "datoLocal": "Santa Fe no figura en el recorrido ni entre los cinco distritos que recibieron los fondos nacionales que menciona la nota.",
-    "ideaNota": "Averiguar qué instituciones de Rosario juntan donaciones para el Litoral"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/f5eb18bd-61fc-4acb-842e-571546249cff.jpg?width=1200&height=816",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/FKWJ46ERK5EC5GBXTLZZZ6VDLE.jpg?auth=ce0e5ff58a9c753416a2a05bddbac1df5976542529ce89ff0bf0d8f5dc290f71&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/2O4L7YM34FDP7IS6IBJNUFSAY4.png?auth=e1f832ec2aae7ab6dc0ada711676b1ebf365f09049c38bb3d037eee372814497&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/XUCBSNHNNBBPLITB4LVIKPIIJE.png?auth=50cb34a231d07d5ab70a3635dcbfd2c04edc8dda22b7c3e5973453c538cf30a6&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Karina_Milei.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "argentina.gob.ar / CC BY 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-karina-milei-corrientes-inundaciones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Hermann / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo está el Litoral",
-   "carrusel": [
-    {
-     "etiqueta": "El viaje",
-     "titular": "Salen el domingo a las 8:30",
-     "texto": "Los esperan **Juan Pablo Valdés**, de Corrientes, y **Leandro Zdero**, de Chaco. También va **Santiago Hardie**, director de la Agencia Federal de Emergencias."
-    },
-    {
-     "etiqueta": "La situación",
-     "titular": "Al menos 10.000 evacuados en el país",
-     "texto": "Corrientes, Chaco y Formosa son las más golpeadas. Nación informó **$19.500 millones** en ATN para **cinco distritos**, Córdoba y Misiones incluidos."
     }
    ]
   },
