@@ -1,7 +1,568 @@
 {
- "actualizado": "2026-12-27T13:19:32-03:00",
- "tanda": "2026-12-27-1319",
+ "actualizado": "2026-12-27T14:20:54-03:00",
+ "tanda": "2026-12-27-1420",
  "items": [
+  {
+   "id": "2026-12-27-maestro-massa-cuatro-detenidos",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Cuatro detenidos por la golpiza que dejó grave a un vecino de 59",
+   "resumen": "El ataque fue en la madrugada de Navidad, en Maestro Massa al 400. La víctima sigue en terapia intensiva, con pronóstico reservado.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/navidad-violenta-rosario-cuatro-detenidos-una-agresion-que-dejo-un-hombre-terapia-intensiva-n10299730.html",
+   "fecha": "2026-12-27T13:37:00-03:00",
+   "tanda": "2026-12-27-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo se vivió la Navidad en tu cuadra?",
+    "datoLocal": "Pasó en zona norte. El hombre está internado en el hospital Eva Perón de Granadero Baigorria.",
+    "ideaNota": "Hablar con vecinos de Maestro Massa al 400 sobre lo que pasó esa madrugada"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9c97001550e88050b2e6c7a221d99f99/adjuntos/203/imagenes/103/615/0103615658/1200x675/smart/agresion-navidad.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://pregon.me/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-1.43.07-PM.jpeg",
+     "fuente": "Pregón",
+     "credito": "Pregón",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://pregon.me/wp-content/uploads/2021/06/hospitalevaperonbaigorria2.jpg_1756841869-1024x576.jpg",
+     "fuente": "Pregón",
+     "credito": "Pregón",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-maestro-massa-cuatro-detenidos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: RayMediaGroup / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo dieron con ellos",
+   "carrusel": [
+    {
+     "etiqueta": "La víctima",
+     "titular": "Un golpe grave en la cabeza",
+     "texto": "Tiene **59 años**, fue operado y respira con asistencia mecánica. Está internado en el **Eva Perón** de Baigorria, estable pero con **pronóstico reservado**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Allanaron en Rosario y en Beltrán",
+     "texto": "La PDI hizo **cuatro allanamientos** el sábado y se llevó **nueve celulares**. Hay una mujer y tres varones detenidos, de 24 a 32 años. Se investiga una **tentativa de homicidio**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-corrientes-2800-armas-municiones",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Llamado al 911 en Corrientes al 2800: dos armas y 134 balas",
+   "resumen": "Una mujer de 29 años dijo que temía por las amenazas de su pareja. El hombre, de 39, quedó detenido en la madrugada del domingo.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/detuvieron-a-un-hombre-por-amenazas-y-secuestraron-dos-armas-en-rosario_625286",
+   "fecha": "2026-12-27T10:45:00-03:00",
+   "tanda": "2026-12-27-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Sabés a dónde llamar si alguien cercano sufre violencia?",
+    "datoLocal": "Fue en Corrientes al 2800 e interviene la Comisaría 2ª. Ante una emergencia, 911; por violencia de género, la línea 144.",
+    "ideaNota": "Consultar a especialistas qué hacer cuando hay un arma en una casa con violencia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/cbd2a931-d89d-466c-8d5f-5936c9221154.jpg?width=1200&height=900",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798150354188/sites/rosario3/img/2026/03/01/policia_patrullero_1.jpg_1825222445.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-corrientes-2800-armas-municiones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: MikeGunner / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué encontró la Policía",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Ella misma entregó las armas",
+     "texto": "La Brigada Motorizada llegó por un aviso de una persona armada. La mujer contó que hubo **una discusión** y **amenazas previas**, y entregó todo **por su voluntad**."
+    },
+    {
+     "etiqueta": "El secuestro",
+     "titular": "Tenían la numeración limada",
+     "texto": "Son una pistola **calibre 22** y un revólver **calibre 38**, los dos con los números borrados. También había **134 municiones** de distintos calibres."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-santo-tome-misa-parroquia-robo",
+   "cat": "viral",
+   "volanta": "SANTO TOMÉ",
+   "titulo": "Frenaron la misa por un intento de robo: hay una mujer detenida",
+   "resumen": "Fue este domingo en la parroquia Nuestra Señora de Luján. El cura contó que hace más de un año les faltan cosas de a poco.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/insolito-santo-tome-estaban-misa-y-llego-la-policia-un-robo-la-parroquia-n681479",
+   "fecha": "2026-12-27T13:28:00-03:00",
+   "tanda": "2026-12-27-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Robaron alguna vez en la parroquia o el club de tu barrio?",
+    "datoLocal": "La parroquia está en avenida Luján y Richieri, en Santo Tomé, al lado de la ciudad de Santa Fe.",
+    "ideaNota": "Recorrer parroquias de Rosario y preguntar qué medidas tomaron contra los robos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/b8681366494b99cea20003ec697ec5d1/adjuntos/268/imagenes/003/982/0003982606/1200x0/smart/robo-parroquia-nuestra-senora-lujan-santo-tome-4-padre-andres-clauzen.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/2d0eb391afa22e2135ae5348fb222297/adjuntos/268/imagenes/003/982/0003982605/1200x0/smart/robo-parroquia-nuestra-senora-lujan-santo-tome-3.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/d5bb251870bb5bf684370dc40d895de1/adjuntos/268/imagenes/003/982/0003982604/1200x0/smart/robo-parroquia-nuestra-senora-lujan-santo-tome-2.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-santo-tome-misa-parroquia-robo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Paul_Henri / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué vieron los fieles",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Los fieles notaron algo raro",
+     "texto": "Vieron movimientos sospechosos cerca de la sala parroquial y llegó la Policía **en plena misa**. A la mujer le secuestraron **dos manojos de llaves** de la parroquia."
+    },
+    {
+     "etiqueta": "Antes",
+     "titular": "Faltaban celulares y plata",
+     "texto": "El padre **Andrés Clausen** dijo que los faltantes llevan **más de un año** y que por eso pusieron **cámaras**. Todavía no está probado quién fue el responsable."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-reconquista-parana-627",
+   "cat": "alerta",
+   "volanta": "LA CRECIDA",
+   "titulo": "El Paraná llegó a 6,27 en Reconquista y aún puede subir 30 cm",
+   "resumen": "Más de 2.000 personas viven detrás de las defensas del puerto. El intendente espera varios días más de crecida.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-no-da-tregua-reconquista-todavia-esperamos-cinco-dias-mas-crecida-advirtio-el-intendente-n681464",
+   "fecha": "2026-12-27T11:02:00-03:00",
+   "tanda": "2026-12-27-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a alguien en el puerto de Reconquista? Contanos cómo están",
+    "datoLocal": "El río está 97 centímetros por encima del nivel de evacuación de Reconquista, que es de 5,30 metros.",
+    "ideaNota": "Preguntar en la costa rosarina cómo se preparan pescadores e isleros para lo que viene"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/8f586585724c12cf9dffaeaa4b81a690/adjuntos/268/imagenes/003/982/0003982592/1200x0/smart/crecida-rio-parana-reconquista-puerto-reconquista.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Reconquista Hoy / Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/3ebaea2bc282b3ddbb6373f8be546322/adjuntos/268/imagenes/003/982/0003982593/1200x0/smart/personal-trabaja-puerto-reconquista-equipos-bombeo-extraer-el-agua-lluvia-acumulada-y-evitar-anegamientos-sectores-afectados-la-crecida-del-rio-parana-foto-reconquista-hoy.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Reconquista Hoy / Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/no-cesa-el-avance-del-rio-parana-en-las-costas-de-2SOFYU7S6NFKJJPFWMSKTLUTWQ.png?auth=84bc49e793dbc03e33033c0452e2f72c98cce4077ac1a3877359d4313a9ce328&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/la-situacion-en-puerto-reconquista-se-complica-QFNC2BMUHVHDBLFX7GE5FCN7XY.png?auth=95d470220ccc11d8ff3db4892772ba1bebe42e33580e7cb818f7b1709f819227&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-reconquista-parana-627-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: papannon / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo resisten las defensas",
+   "carrusel": [
+    {
+     "etiqueta": "El río",
+     "titular": "Más de dos metros de diferencia",
+     "texto": "Es lo que separa el agua de **afuera y de adentro** de las defensas. Prefectura midió **6,27 metros** a las 9 y el intendente calcula que podría acercarse a **6,60**."
+    },
+    {
+     "etiqueta": "La gente",
+     "titular": "Cinco familias evacuadas",
+     "texto": "Vivían **fuera de las defensas** y salieron hace cerca de un mes. En diciembre cayeron unos **400 milímetros**, con un episodio de **115 en 42 minutos**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-clorinda-abrazo-mama-nueve-anos",
+   "cat": "viral",
+   "volanta": "HISTORIA",
+   "titulo": "Nueve años sin verla: abrazó a su mamá en medio de la crecida",
+   "resumen": "Pablo vive en La Pampa y viajaba a Paraguay por las Fiestas. La inundación lo frenó en Clorinda, pero lo dejaron pasar un rato.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/amamos-los-domingos/me-arrodille-en-el-agua-la-crecida-le-impidio-cruzar-a-paraguay-pero-abrazo-a-su-mama-tras-9-anos_625303",
+   "fecha": "2026-12-27T12:04:00-03:00",
+   "tanda": "2026-12-27-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A quién hace mucho que no abrazás? Etiquetalo",
+    "datoLocal": "El paso de Clorinda, en Formosa, es uno de los cruces con Paraguay cerrados por la crecida.",
+    "ideaNota": "Buscar familias paraguayas de Rosario que no pudieron viajar por las Fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/657f93cd-9156-43f0-bed9-ee28e3ac71d1.jpg?width=1200&height=664",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/5TCJITB6WZEZDFDP4BWYZDYHS4.jpeg?auth=160f2d22fa4c636ba4df021c61c81117650019de5ffbacaba806d379f94463d6&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-clorinda-abrazo-mama-nueve-anos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 243623 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo fue el reencuentro",
+   "carrusel": [
+    {
+     "etiqueta": "El viaje",
+     "titular": "Llegó hasta donde lo dejó el agua",
+     "texto": "Pablo es paraguayo y vive hace **22 años** en la Argentina. Las autoridades le permitieron cruzar **por un rato** la zona inundada de la frontera."
+    },
+    {
+     "etiqueta": "El abrazo",
+     "titular": "Entre el agua y el barro",
+     "texto": "Ahí lo esperaban **su mamá y su hermano**. A la abuela no llegó a verla: hablaron por teléfono y le prometió una visita **en febrero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-scaloni-arruabarrena-dt-america",
+   "cat": "deporte",
+   "volanta": "PREMIOS",
+   "titulo": "Scaloni y Arruabarrena, entre los cuatro mejores DT de América",
+   "resumen": "Compiten con Abel Ferreira y Joaquín Papa en la encuesta del diario uruguayo El País. El ganador se conoce el jueves 31.",
+   "fuente": "Noticias Argentinas",
+   "url": "https://noticiasargentinas.com/deportes/arruabarrena-y-scaloni-quedaron-entre-los-cuatro-finalistas-al-premio-al-mejor-dt-de-america-de-2026_a6b313aed030377e86ab81f75",
+   "fecha": "2026-12-27T13:21:00-03:00",
+   "tanda": "2026-12-27-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A quién votás: Scaloni o Arruabarrena?",
+    "datoLocal": "Scaloni es de Pujato, a unos 40 kilómetros de Rosario, y se formó en Newell's.",
+    "ideaNota": "Ir a Pujato y preguntarles a los vecinos si Scaloni tiene que ganar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/lgBAgQVPe2HCqYih17BJtela8pR6_om_I1eY1JBo6Nw/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzkxMzQyNTA2ODMyLXB4bmxlOS5KUEc",
+     "fuente": "MDZ",
+     "credito": "FotoBaires / MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c77c0571-1998-4115-b650-0912e62c86f3.jpg?width=1200&height=800",
+     "fuente": "Cadena 3",
+     "credito": "NA / Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.pagina12.com.ar/resizer/v2/G4G7EHMGAJHKHN4PMJOALERXOE.JPG?quality=75&auth=8882bbb4a7d24a2d6b83d4e26d341bb1c97999b6e9106487f4dbd9c0c1ac2230&width=3076",
+     "fuente": "Página 12",
+     "credito": "Página 12",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/cfJal0NCCPNXfwsN53GdQ7VdIEbire-bamPo1q7yV7A/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTk4LzAwMDE5OTgyNzEuanBn",
+     "fuente": "MDZ",
+     "credito": "EFE / MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-scaloni-arruabarrena-dt-america-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 3093594 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué ganó cada candidato",
+   "carrusel": [
+    {
+     "etiqueta": "Los argentinos",
+     "titular": "Una final y dos copas",
+     "texto": "Scaloni llevó a la Selección a la **final del Mundial 2026** y ya se quedó con este premio en **2022**. Arruabarrena ganó la **Sudamericana y la Copa Argentina** con Boca."
+    },
+    {
+     "etiqueta": "Los rivales",
+     "titular": "Un campeón de la Libertadores",
+     "texto": "**Abel Ferreira** ganó la Libertadores con Palmeiras y tiene el premio de 2021. **Joaquín Papa** se llevó **tres títulos** en Ecuador con Independiente del Valle."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-la-matanza-nena-bala-perdida",
+   "cat": "noticias",
+   "volanta": "LA MATANZA",
+   "titulo": "Bala perdida en Nochebuena: una nena de 3 años sigue internada",
+   "resumen": "Estaba en brazos de su mamá en Virrey del Pino cuando la alcanzó el disparo. La operaron cuatro horas y, según la familia, mejora.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/una-nina-de-tres-anos-herida-por-una-bala-perdida-en-la-matanza-sigue-internada_625299",
+   "fecha": "2026-12-27T11:44:00-03:00",
+   "tanda": "2026-12-27-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Escuchaste tiros en tu barrio durante las Fiestas?",
+    "datoLocal": "En estas Fiestas también hubo un chico de 14 años herido por una bala perdida en la región.",
+    "ideaNota": "Preguntar en el Heca y en hospitales de la región cuántos heridos por balas perdidas hubo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/patrulleros-de-la-polic-a-bonaerense-1.jpg",
+     "fuente": "El Argentino",
+     "credito": "El Argentino",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/8f25e8e5-6c21-4eb9-a9b4-3a7a87ed168a.jpg?width=1200&height=677",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-la-matanza-nena-bala-perdida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mspark0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué pide la familia",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Cerca de la medianoche del 24",
+     "texto": "Fue en una casa cerca del **kilómetro 35 de la ruta 3**. La nena está en el **Sanatorio del Niño** de San Justo. El papá dijo que el proyectil sería **calibre .45**."
+    },
+    {
+     "etiqueta": "La búsqueda",
+     "titular": "Todavía no se sabe quién tiró",
+     "texto": "La mamá pidió **por Facebook** que hable cualquiera que haya visto algo. La Policía intenta establecer **desde dónde** salió el disparo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-general-paz-bala-auto",
+   "cat": "noticias",
+   "volanta": "INVESTIGACIÓN",
+   "titulo": "Encontraron una bala en el auto que volcó en General Paz",
+   "resumen": "Es de calibre 9 milímetros y no había armas en el vehículo. No se sabe si tiene que ver con el choque en el que murió un joven de 25.",
+   "fuente": "La Voz",
+   "url": "https://www.lavoz.com.ar/sucesos/murio-joven-25-anos-volcar-general-paz-encontraron-bala-dentro-auto_0_XKak4hxH7k.html",
+   "fecha": "2026-12-27T10:40:00-03:00",
+   "tanda": "2026-12-27-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué creés que falta para manejar más seguros a la madrugada?",
+    "datoLocal": "El choque fue pasadas las 6 en la bajada a avenida del Libertador, sentido Riachuelo, en Buenos Aires.",
+    "ideaNota": "Repasar con especialistas los puntos de Circunvalación con más choques de madrugada"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lavoz.com.ar/2026/12/27/V9vSIGDFbS_1300x867.jpg",
+     "fuente": "La Voz",
+     "credito": "La Voz",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/Pi-RPwB91uu-HePykYqp-Rg1pA1qGWgnN9i0FgI1upE/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4MzgzNTIyNTk1LTEyb2t4ZC5qcGc",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-general-paz-bala-auto-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: csliaw / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se investiga ahora",
+   "carrusel": [
+    {
+     "etiqueta": "El hallazgo",
+     "titular": "Una munición, ningún arma",
+     "texto": "Apareció dentro del **Volkswagen Bora** que chocó contra el guardarraíl. La causa la lleva el fiscal **José María Campagnoli** y la conexión con el choque **no está confirmada**."
+    },
+    {
+     "etiqueta": "Las víctimas",
+     "titular": "Viajaban dos hermanos",
+     "texto": "El conductor tenía **25 años**. El acompañante, que sería su hermano de unos **30**, sufrió varios golpes y quedó internado en el **hospital Tornú**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-la-plata-crimen-arturo-segui",
+   "cat": "noticias",
+   "volanta": "LA PLATA",
+   "titulo": "Mataron a un joven de 21 años en La Plata: hay dos detenidos",
+   "resumen": "Caminaba con un amigo y la novia de él en Arturo Seguí cuando lo atacaron dos hombres en moto. Una cámara de seguridad registró todo.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/asesinan-a-un-joven-de-21-anos-en-la-plata-dos-detenidos-y-un-arma-secuestrada_625264",
+   "fecha": "2026-12-27T08:14:00-03:00",
+   "tanda": "2026-12-27-1420",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Las cámaras de tu barrio funcionan?",
+    "datoLocal": "Las cámaras fueron clave: el video ya es parte del expediente del fiscal Álvaro Garganta.",
+    "ideaNota": "Averiguar cuántas cámaras de seguridad funcionan en Rosario y quién las mira"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/8f25e8e5-6c21-4eb9-a9b4-3a7a87ed168a.jpg?width=1200&height=677",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://radiosplay.com.ar/wp-content/uploads/2026/12/mataron-a-balazos-a-un-joven-en-la-plata-hay-dos-detenidos-foto-captura-google-maps-BLA7BQ5LORBCFPGVYYXZMTIPCQ.webp",
+     "fuente": "Radios Play",
+     "credito": "Captura Google Maps",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-la-plata-crimen-arturo-segui-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué investiga el fiscal",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Bajó de la moto y le disparó",
+     "texto": "Fue el sábado a la madrugada en **414 bis y 154**. **Ezequiel Franco** murió en el hospital de Gonnet. Los detenidos tienen **18 y 24 años**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "La hipótesis: un conflicto personal",
+     "texto": "Se investiga una posible disputa por una joven, **sin confirmar**. Secuestraron **una moto** y un arma **calibre .22** con la numeración borrada."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-parana-rosario-5-02",
    "cat": "alerta",
@@ -1206,63 +1767,6 @@
    ]
   },
   {
-   "id": "2026-12-26-maciel-adolescente-grave",
-   "cat": "noticias",
-   "volanta": "MACIEL",
-   "titulo": "Grave, un chico de 17 años golpeado en un festejo de Navidad",
-   "resumen": "Lo atacaron en el predio del ferrocarril de Maciel y sería con una botella, algo que no está confirmado. Sigue en terapia, con respirador.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/un-adolescente-maciel-estado-reservado-y-respirador-sufrir-una-brutal-agresion-navidad-n10299654.html",
-   "fecha": "2026-12-26T16:18:00-03:00",
-   "tanda": "2026-12-27-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué cuidados faltan en los festejos masivos?",
-    "datoLocal": "Está internado en el Hospital Eva Perón de Granadero Baigorria. Según el último dato publicado, no había agresores identificados.",
-    "ideaNota": "Consultar al hospital por la evolución y al municipio por los controles en el predio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/eva-peron.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/b46663de2713393ab0cd3646e5f6171e/adjuntos/203/imagenes/103/465/0103465227/1200x675/smart/hospital-eva-peron-05.jpg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-26-maciel-adolescente-grave-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ArtisticOperations / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe del ataque",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "Fue en la madrugada del viernes",
-     "texto": "Tenía un **traumatismo de cráneo**. Pasó por **Maciel** y **San Lorenzo** antes de llegar al **Eva Perón**, donde lo operaron."
-    },
-    {
-     "etiqueta": "La salud",
-     "titular": "Pronóstico reservado",
-     "texto": "Sigue en **terapia intensiva** con **asistencia respiratoria**. Su familia y sus allegados armaron una **cadena de oración**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-auto-abandonado-jorge-newbery",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1285,6 +1789,14 @@
      "src": "https://media.lacapital.com.ar/p/9749950d842fb14736903b596144bb5b/adjuntos/203/imagenes/103/615/0103615556/1200x675/smart/auto-choque.jpg",
      "fuente": "La Capital",
      "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/519cc518-2b20-491e-800e-e833cafa1604.jpg?width=1200&height=674",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
      "licencia": "medio",
      "relacion": "hecho"
     },
@@ -1572,79 +2084,6 @@
    ]
   },
   {
-   "id": "2026-12-27-mural-colapinto-giles",
-   "cat": "deporte",
-   "volanta": "COLAPINTO",
-   "titulo": "Colapinto y su papá ya tienen mural en San Andrés de Giles",
-   "resumen": "Lo pintó la artista Ailén Castro con sus alumnos y la peña FC43 lo presentó el sábado. Franco no pudo ir, pero mandó un video para agradecer.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/inauguraron-un-mural-en-homenaje-a-franco-colapinto-y-su-padre-anibal-en-san-andres-de-giles-nid27122026/",
-   "fecha": "2026-12-27T01:16:00-03:00",
-   "tanda": "2026-12-27-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué deportista merece un mural en tu barrio?",
-    "datoLocal": "Rosario también tiene el suyo: está en barrio Abasto, sobre Cochabamba entre Presidente Roca y Paraguay.",
-    "ideaNota": "Ir al mural de Colapinto en Rosario y mostrar cómo está hoy, con la opinión de los vecinos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.pilaradiario.com/p/f9aba590e7a59fdd56f0909fc538510e/adjuntos/352/imagenes/100/155/0100155872/1200x675/506x250:526x270/colapinto-mural-3-ailen-castro.jpg",
-     "fuente": "Pilar a Diario",
-     "credito": "Pilar a Diario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.elliberal.com.ar/img/publicaciones/2026/12/26/alta/1239417.jpg",
-     "fuente": "El Liberal",
-     "credito": "El Liberal",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.pilaradiario.com/p/50fdc381a8f5dbd22681388a59abd642/adjuntos/352/imagenes/100/155/0100155873/790x0/172x149:192x169/colapinto-replica-alpine-f1.jpg",
-     "fuente": "Pilar a Diario",
-     "credito": "Pilar a Diario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-13-at-13.55.37.jpeg",
-     "fuente": "Conclusión",
-     "credito": "Mural de Dimas Nota en Rosario / Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-mural-colapinto-giles-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la obra y a quién ayuda",
-   "carrusel": [
-    {
-     "etiqueta": "La obra",
-     "titular": "Dos meses de trabajo",
-     "texto": "**Ailén Castro** lo hizo junto a sus alumnos. En la presentación estuvo **Aníbal**, el papá de Franco, y se mostró una **réplica del Alpine** de Fórmula 1."
-    },
-    {
-     "etiqueta": "El gesto",
-     "titular": "La ayuda va a un merendero",
-     "texto": "Lo recaudado es para el **Merendero Pies Descalzos**, que quiere construir una **galería cubierta**. Colapinto vuelve a correr en Fórmula 1 en **marzo**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-drones-rutas-costa-atlantica",
    "cat": "ahora",
    "volanta": "VERANO",
@@ -1795,144 +2234,6 @@
      "etiqueta": "En el país",
      "titular": "La presidencial, en octubre",
      "texto": "Se vota el **24 de octubre** y, si hay balotaje, el **21 de noviembre**. Una fuente oficial calcula que **20 distritos** van a adelantar sus elecciones."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-uta-fernandez-resultados",
-   "cat": "noticias",
-   "volanta": "GREMIOS",
-   "titulo": "UTA: Fernández sigue hasta 2031, pero perdió 15 puntos",
-   "resumen": "El escrutinio definitivo le dio el 53% al jefe del gremio de los colectiveros. En 2022 había sacado el 68%, y ahora la oposición fue repartida en tres listas.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/27/elecciones-en-la-uta-roberto-fernandez-conservo-el-poder-en-el-sindicato-de-colectiveros-pero-perdio-apoyo/",
-   "fecha": "2026-12-27T07:47:00-03:00",
-   "tanda": "2026-12-27-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo ves el servicio de colectivos en Rosario?",
-    "datoLocal": "La UTA es el gremio de los choferes de colectivos: sus paros y paritarias se sienten en el transporte urbano. La nota no detalla el resultado en Rosario.",
-    "ideaNota": "Hablar con choferes rosarinos sobre qué le piden a la nueva conducción"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pxcdn.datagremial.com/gremial/122026/1797665461967.jpg?&cw=1200&ch=630",
-     "fuente": "Data Gremial",
-     "credito": "Data Gremial",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elterritorio-s3.cdn.net.ar/s3i233/2026/12/elterritorio/images/02/90/95/2909500_da70fc4dcaae100cbfe93f5ebc038f8ed3ef3305d1dd764bc297eb7551a977ba/md.webp",
-     "fuente": "El Territorio",
-     "credito": "El Territorio",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/42XADVCE6BCTVK6GJRAWFEF5YY.jpg?auth=60ca74bed3e85916bf4fd89639cd0e3b031ebb221e34a51231ebecc6f2981e2c&smart=true&width=350&height=197&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TRHRLXG2AJDRTLTVBLMUATWG7M.jpg?auth=7ab486be0b57bba91a59496702d652d8ec669ce791524d012d4b2b716bf428ae&smart=true&width=350&height=263&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-uta-fernandez-resultados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Domihattenberger / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo se repartieron los votos",
-   "carrusel": [
-    {
-     "etiqueta": "El resultado",
-     "titular": "Ganó con 22.328 votos",
-     "texto": "Atrás quedaron Maximiliano Escriba (**22,26%**), Alberto Patiño (**11,49%**) y Claudio Gómez (**11,05%**). La oposición retuvo Córdoba y Mar del Plata."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Asume el 4 de enero",
-     "texto": "Fernández tiene **82 años** y lleva unos **20** al mando. Una lista opositora habla de fraude; el oficialismo dice que la elección fue limpia."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-side-auguadra-miami",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "El jefe de la SIDE pagó impuestos de dos deptos en Miami",
-   "resumen": "Una investigación de La Nación encontró pagos de Cristian Auguadra por dos propiedades que están a nombre de empresas. Los recibos no prueban que sean suyas y él no respondió las consultas.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/politica/el-jefe-de-la-side-pago-los-impuestos-de-dos-departamentos-en-miami-valuados-en-mas-de-us15-millon-nid27122026/",
-   "fecha": "2026-12-27T02:49:00-03:00",
-   "tanda": "2026-12-27-0819",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué explicación debería dar un funcionario en un caso así?",
-    "datoLocal": "Las declaraciones juradas de los funcionarios nacionales se presentan ante la Oficina Anticorrupción. En las de Auguadra no figuran inmuebles en el exterior.",
-    "ideaNota": "Explicar con un contador qué tiene que declarar un funcionario público"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/37be4f3220f4e59603dbce6e08ae4976/adjuntos/368/imagenes/100/777/0100777881/1200x675/630x351:650x371/cristian-auguadra.jpg",
-     "fuente": "Los Andes",
-     "credito": "Web / Los Andes",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/8f84b4507dfe623af635c88a995b84c3/adjuntos/368/imagenes/100/671/0100671877/1000x0/smart/quien-es-cristian-auguadra-el-contador-cercano-santiago-caputo-que-asumira-al-frente-la-side.jpg",
-     "fuente": "Los Andes",
-     "credito": "Los Andes",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2025/12/17/trim/1280/720/cristian-auguadra-el-senor-selfie-2155384.jpg",
-     "fuente": "Noticias / Perfil",
-     "credito": "Cedoc / Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-side-auguadra-miami-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tammon / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué dicen los recibos",
-   "carrusel": [
-    {
-     "etiqueta": "Los pagos",
-     "titular": "Casi 23 mil dólares en un día",
-     "texto": "El **17 de abril de 2025** pagó US$16.510 y US$6.455, según registros de Miami-Dade. Los dos inmuebles valen más de **US$1,5 millón**."
-    },
-    {
-     "etiqueta": "Qué falta saber",
-     "titular": "De quién son y con qué plata",
-     "texto": "No se sabe el **origen del dinero** ni por qué pagó por empresas que no están a su nombre. El vocero presidencial dijo días atrás que **sigue en el cargo**."
     }
    ]
   },
@@ -2282,355 +2583,6 @@
      "etiqueta": "La DT",
      "titular": "Ailín Barcia, 30 años",
      "texto": "Dirige al equipo desde **2022** y además es **árbitra** y jugadora de **Nueva Aurora**. En mujeres, el campeón fue **Centro Asturiano**, 25 a 19 a Sagrado Corazón."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-werner-balance-central",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Werner y su año en Central: se fue, volvió y terminó de titular",
-   "resumen": "El arquero hizo el balance de 2026: la lesión, el regreso a mitad de temporada y una final perdida por penales ante River.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/axel-werner-quede-remanija-queria-que-el-ano-siguiera-porque-me-sentia-cada-vez-mejor-n10299666.html",
-   "fecha": "2026-12-27T06:00:00-03:00",
-   "tanda": "2026-12-27-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Canalla, ¿quién tiene que ser el arquero titular en 2027?",
-    "datoLocal": "Werner celebró que siga Almirón e imagina a Central peleando todos los torneos en 2027.",
-    "ideaNota": "Preguntar a hinchas canallas en la calle: ¿Werner o Ledesma?"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/09ffe7ddf740cf650af30dcb031f46dd/adjuntos/203/imagenes/103/615/0103615203/werner4cml.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/4c6b89d4fecb50fc6fce0520f4dc7ef4/adjuntos/203/imagenes/103/615/0103615192/642x0/smart/werner-brazos-alto-la-espera-la-ejecucion-uno-los-penales-la-final-del-torneo-clausura.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e08640fd8282a005f581f8db7cc14238/adjuntos/203/imagenes/103/615/0103615190/642x0/smart/axel-werner-la-previa-la-final-river-dijo-que-fue-el-partido-el-que-mejor-se-sintio-los-tres-palos.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/ac/5e/ac5e68eb606192a1c7298ca6f22738bac8d09977.jpg",
-     "fuente": "El Gráfico",
-     "credito": "Matías Di Julio / El Gráfico",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-werner-balance-central-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: phillipkofler / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo se ganó el arco",
-   "carrusel": [
-    {
-     "etiqueta": "El regreso",
-     "titular": "De irse a ser titular",
-     "texto": "Dejó el club cuando llegó **Jeremías Ledesma** y volvió tras la salida de **Broun**. **Almirón** le dio el arco desde los **cuartos** del Clausura."
-    },
-    {
-     "etiqueta": "El balance",
-     "titular": "Un título y dos finales",
-     "texto": "Le atajó **dos penales** a **Barracas Central**. El equipo ganó la **Supercopa Internacional** y perdió la final del Clausura con River por penales."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-economia-estancada-ieral",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "Exportaciones récord, pero la industria y la obra siguen en baja",
-   "resumen": "Un informe del Ieral describe una economía estancada en 2026: vuelan el campo y la minería, y retroceden la construcción, la industria y el comercio.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/economia/la-actividad-economica-se-estanca-pese-al-boom-las-exportaciones-n10299692.html",
-   "fecha": "2026-12-27T06:15:00-03:00",
-   "tanda": "2026-12-27-0720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo viene tu rubro este año: mejor, igual o peor?",
-    "datoLocal": "La nota no trae datos por ciudad. Los tres sectores en baja son industria, construcción y comercio.",
-    "ideaNota": "Recorrer talleres, obras y comercios de Rosario y preguntar cómo cierran el año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/62d8904ab66296f23a4486b9627bcb14/adjuntos/239/imagenes/043/558/0043558060/industria-horno-gas-fundicion.png",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f2968590d36a977c3105838d67a24c18/adjuntos/203/imagenes/103/322/0103322001/1200x675/299x361:319x381/maquinaria-agricola-aapresid.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/JHQUOZW7XJHCTGFH3QZVHPP264.png?auth=ffec03cd240a9d9ca420a5adf095a9fe436767429607590f4583ebea5e9b6735&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-economia-estancada-ieral-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: andystrauss / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quién gana y quién pierde",
-   "carrusel": [
-    {
-     "etiqueta": "Lo que crece",
-     "titular": "Minería, turismo y campo",
-     "texto": "Desde fines de 2023 la **minería** subió **29,9%**, hoteles y restaurantes **24,5%** y el **agro 16,8%**. Las exportaciones ya son el **25,2% del PBI**."
-    },
-    {
-     "etiqueta": "Lo que cae",
-     "titular": "La obra, la más golpeada",
-     "texto": "En 2026 la **construcción** bajó **11,8%**, la **industria 5,6%** y el **comercio 2,9%**. La inversión pasó de 21,1% a 17,6% del PBI entre 2023 y 2026."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-gazzani-ultimas-horas",
-   "cat": "noticias",
-   "volanta": "POLICIALES",
-   "titulo": "Ojotas, golosinas y Aperol: las últimas horas prófugo de Gazzani",
-   "resumen": "La Capital reconstruyó cómo cuatro policías rosarinos ubicaron al acusado de liderar Los Menores en Almagro, después de 72 horas de seguimiento.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/captura-matias-gazzani-como-fueron-las-ultimas-horas-del-lider-los-menores-antes-ser-detenido-n10299645.html",
-   "fecha": "2026-12-26T18:03:00-03:00",
-   "tanda": "2026-12-27-0623",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés que su caída cambia algo en los barrios de Rosario?",
-    "datoLocal": "La pista salió de celulares secuestrados en allanamientos en Roldán y en barrio 7 de Septiembre.",
-    "ideaNota": "Hablar con vecinos de 7 de Septiembre sobre cómo está el barrio desde la detención"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/21/3RHG1IIPF_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/d468ac34179edb65fb996dc08c7bac71/adjuntos/203/imagenes/103/603/0103603004/1200x675/smart/gazzani-ezeiza1.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/21/myOawfSZ-_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/9f924d624baad69f735542e9f488e3ed/adjuntos/203/imagenes/103/615/0103615050/642x0/smart/conf.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-gazzani-ultimas-horas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí cómo dieron con él",
-   "carrusel": [
-    {
-     "etiqueta": "El rastreo",
-     "titular": "Un auto, un hotel y un teléfono",
-     "texto": "Siguieron a allegados que iban en un **VW Polo**, con cámaras y lectores de patentes. Al detenerlos en **Canning**, un celular con charlas con Gazzani llevó a la Capital."
-    },
-    {
-     "etiqueta": "La captura",
-     "titular": "Cayó haciendo las compras",
-     "texto": "Fue el **sábado 19** en un minimarket de **Almagro**. No estaba armado y, según la nota, dijo “perdí”. Por él ofrecían **$70 millones**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-carta-nena-messi-inundacion",
-   "cat": "viral",
-   "volanta": "PARA LEO",
-   "titulo": "Tiene 11 años y le escribió a Messi: su pueblo está bajo el agua",
-   "resumen": "Antonella vive en Paso de la Patria, Corrientes. En una carta que su mamá subió a Facebook pide colchones, comida y pañales para los vecinos inundados.",
-   "fuente": "Rosario La Ciudad",
-   "url": "https://rosariolaciudad.com.ar/carta-nena-messi-paso-de-la-patria-inundaciones",
-   "fecha": "2026-12-26T19:49:00-03:00",
-   "tanda": "2026-12-26-2021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le dirías a Antonella? ¿Sumarías una donación?",
-    "datoLocal": "Al cierre de la nota no había una colecta en Rosario para ese pueblo. Se puede ayudar por transferencia a Cáritas Corrientes o a los Bomberos Voluntarios de Paso de la Patria.",
-    "ideaNota": "Buscar un club, escuela o parroquia de Rosario que quiera juntar donaciones y contar cómo se organiza"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/XX78ruzM.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/9e46c04ef779a0278f2b38c306776679/adjuntos/150/imagenes/043/856/0043856819/inundaciones-corrientes.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/Corrientes-enfrento-su-Navidad-mas-dificil-debido-a-las-inundaciones-1.webp",
-     "fuente": "Rosario La Ciudad",
-     "credito": "Rosario La Ciudad",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/a5f67b67-beaf-4027-be49-ecb3efa77e82.jpg?width=1200&height=843",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-carta-nena-messi-inundacion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: trilemedia / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué pide y cómo ayudar",
-   "carrusel": [
-    {
-     "etiqueta": "El pedido",
-     "titular": "Ni camisetas ni plata: cosas para vivir",
-     "texto": "Pide **colchones**, alimentos no perecederos, **agua mineral** y pañales para bebés y adultos. Cerca del **80%** del pueblo está inundado, según la nota."
-    },
-    {
-     "etiqueta": "Hasta ahora",
-     "titular": "Messi todavía no respondió en público",
-     "texto": "El Paraná llegó allí a **8,67 metros** el 24 de diciembre, cuando la evacuación empieza en **7**. Se esperaba que siguiera subiendo hasta el **29 o 30**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-26-subas-enero-prepagas-alquileres",
-   "cat": "ahora",
-   "volanta": "BOLSILLO",
-   "titulo": "Enero viene con subas: prepagas, gas y alquileres, uno por uno",
-   "resumen": "Las cuotas de la medicina privada aumentan hasta 2,95% y los alquileres atados al ICL se ajustan 31,81% anual. La suba de impuestos a los combustibles se pateó a febrero.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/economia/aumentos-de-enero-2027-suben-las-prepagas-la-luz-el-gas-los-impuestos-y-las-expensas-ampDe1c1idHz",
-   "fecha": "2026-12-26T17:08:00-03:00",
-   "tanda": "2026-12-26-2021",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué gasto te pega más fuerte en el arranque del año?",
-    "datoLocal": "El ajuste de luz y de colectivos que detalla la nota es para Buenos Aires. A un rosarino le tocan las prepagas y los alquileres que se actualizan por ICL.",
-    "ideaNota": "Preguntar en la peatonal Córdoba qué gasto van a recortar en enero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/8d2f9c9047be-1365-x-766-12.jpg",
-     "fuente": "Perfil",
-     "credito": "CEDOC / Perfil",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/dc8a9b5e2a6bd1ca493a7b10d8844dbc/adjuntos/326/imagenes/000/324/0000324223/790x0/smart/prepagas.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://noticias.mitelefe.com/media/cache/post16x9/2026/12/servicios-6b3013387035a.jpg",
-     "fuente": "Telefe Noticias",
-     "credito": "Telefe Noticias",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-26/2026-12-26-subas-enero-prepagas-alquileres-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Gadini / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto sube cada cosa",
-   "carrusel": [
-    {
-     "etiqueta": "Prepagas y gas",
-     "titular": "De 1,77% a 2,95%, según la empresa",
-     "texto": "**Medicus** aplica **2,95%**; Galeno y Sancor Salud, 2%; **OSDE** y Swiss Medical, 1,8%. En gas se estima **2,13%** promedio, pero falta la resolución."
-    },
-    {
-     "etiqueta": "Alquiler y nafta",
-     "titular": "El contrato anual sube casi un 32%",
-     "texto": "Con índice **ICL**, el ajuste es de **6,02%** trimestral, 13,14% semestral y **31,81%** anual. El impuesto a los combustibles recién se mueve el **1 de febrero**."
     }
    ]
   }
