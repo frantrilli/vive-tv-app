@@ -1,7 +1,584 @@
 {
- "actualizado": "2026-12-28T11:19:00-03:00",
- "tanda": "2026-12-28-1119",
+ "actualizado": "2026-12-28T12:20:00-03:00",
+ "tanda": "2026-12-28-1220",
  "items": [
+  {
+   "id": "2026-12-28-javkin-reeleccion-schmuck",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Javkin no descarta otro mandato y ya nombró a su preferida",
+   "resumen": "El intendente dijo que tiene ganas de seguir, pero que antes lo va a charlar con el gobernador. Si no es él, su favorita es María Eugenia Schmuck.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/politica/el-futuro-politico-de-javkin-a-la-ciudad-le-viene-bien-una-continuidad-no-necesariamente-con-los-mismos-nombres-propios-20261228-0031.html",
+   "fecha": "2026-12-28T11:51:00-03:00",
+   "tanda": "2026-12-28-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué debería tener el próximo intendente o la próxima intendenta de Rosario?",
+    "datoLocal": "Las listas para competir por la intendencia se cierran en febrero.",
+    "ideaNota": "Preguntar en distintos barrios qué le pedirían a quien gobierne desde 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798469808667/sites/rosario3/img/2026/12/28/javkin1.jpg_928314581.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elmonterizo.com/storage/articles/269811.webp",
+     "fuente": "El Monterizo",
+     "credito": "El Monterizo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.letrap.com.ar/p/28c2ee2bb2480af4c6580281c56cd35e/adjuntos/349/imagenes/100/005/0100005259/1200x630/smart/maria-eugenia-schmuck.jpg",
+     "fuente": "Letra P",
+     "credito": "Letra P",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.letrap.com.ar/p/184db82b79e6ebf7ef165d9d9d3fc767/adjuntos/349/imagenes/100/158/0100158294/1260x0/smart/javkin-schmuck-concejopng.png",
+     "fuente": "Letra P",
+     "credito": "Letra P",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-javkin-reeleccion-schmuck-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Studio_Iris / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué define su futuro",
+   "carrusel": [
+    {
+     "etiqueta": "Qué dijo",
+     "titular": "Ganas tiene, decisión todavía no",
+     "texto": "En **Radio 2** planteó que a la ciudad le conviene la continuidad, aunque puede ser con otros nombres. Mencionó a **Schmuck**, presidenta del Concejo."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Listas en febrero, el río ahora",
+     "texto": "El cierre de listas es en **febrero**. Mientras tanto, dijo que la prioridad es **El Niño** y el Paraná, y pidió no tirar basura en los desagües."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-faravelli-conferencia-newells",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Faravelli volvió a Newell’s: “Es el desafío más importante”",
+   "resumen": "El rosarino de 33 años habló en Bella Vista como primer refuerzo de Berizzo. Va a usar la 8 y ya piensa en el clásico de febrero.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/lorenzo-faravelli-es-el-desafio-mas-importante-mi-carrera-n10299834.html",
+   "fecha": "2026-12-28T11:31:00-03:00",
+   "tanda": "2026-12-28-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué le puede dar Faravelli al Newell’s de Berizzo?",
+    "datoLocal": "El clásico rosarino se juega el 14 de febrero en el Coloso, después de las tres primeras fechas.",
+    "ideaNota": "Hablar con hinchas que lo vieron debutar y con quienes lo formaron en inferiores"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/0d91a98d6e3ba35d6e6777bb4236ea4b/adjuntos/203/imagenes/103/617/0103617232/image-5.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798466630912/sites/rosario3/img/2026/12/28/faravelli.jpg_982625323.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/faravelli-camiseta-8-819x1024.jpg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/faravelli-conferencia2-1024x683-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798466673229/sites/rosario3/img/2026/12/28/entrenamiento_newells_2.jpg_760710429.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-faravelli-conferencia-newells-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Legentheri / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué dijo del clásico y de Berizzo",
+   "carrusel": [
+    {
+     "etiqueta": "La vuelta",
+     "titular": "Once años después, otro jugador",
+     "texto": "Contó que ahora es un volante **mixto** y que está más maduro. Llegó libre desde **Necaxa**, de México, y firmó por **dos temporadas**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Un mes de trabajo y a jugar",
+     "texto": "El Apertura arranca el fin de semana del **24 de enero**. Para el clásico del **14 de febrero** quiere darle una alegría a la gente en el Coloso."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-endeudamiento-rosario-68",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Deben $20 mil y terminan en millones: suben 68% los reclamos",
+   "resumen": "La Oficina Municipal del Consumidor alertó por familias que piden un préstamo para tapar otro. Muchas se endeudan para comida, remedios o alquiler.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/endeudamiento-en-rosario-68-mas-de-reclamos-y-un-esquema-circular-que-se-consolida-20261228-0029.html",
+   "fecha": "2026-12-28T11:23:00-03:00",
+   "tanda": "2026-12-28-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alguna vez pediste un préstamo para pagar otra deuda?",
+    "datoLocal": "La oficina atiende en Córdoba 852 y por el 0800-666-8845.",
+    "ideaNota": "Acompañar una mañana de atención en la oficina y explicar cómo se revisa una deuda"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Oficina-Municipal-del-Consumidor.webp",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3c6e7afc442b057afb5921532f47c392/adjuntos/203/imagenes/102/428/0102428493/642x0/smart/mercado-pagojpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1787934707553/sites/rosario3/img/2026/08/28/tarjeta_de_credito_1.png_786111822.png",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-endeudamiento-rosario-68-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo se arma la bola de nieve",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo pasa",
+     "titular": "De la tarjeta a otro préstamo",
+     "texto": "Suele empezar con la **tarjeta**: para pagarla se toma otro crédito. Hubo deudas de **$20 mil** que treparon a **dos o tres millones**, contó Nadia Amalevi, titular de la oficina."
+    },
+    {
+     "etiqueta": "Qué hacer",
+     "titular": "Consultar antes de firmar",
+     "texto": "Aconsejan ir **temprano**: revisan si el monto es válido y si hay usura. También hay denuncias por **llamados de madrugada** y fotos trucadas con IA."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-inmobiliario-santa-fe-descuento-2027",
+   "cat": "ahora",
+   "volanta": "SANTA FE",
+   "titulo": "Inmobiliario: hasta el jueves para ganarte un 33% menos en 2027",
+   "resumen": "El beneficio provincial es para quienes cierren 2026 sin deuda. Se puede sumar otro 35% si después pagás todo el año junto.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/economia-y-negocios/impuesto-inmobiliario--vence-el-plazo-para-acceder-a-descuentos-de-hasta-68-_a6b3277f981a76202176f8a33",
+   "fecha": "2026-12-28T11:54:00-03:00",
+   "tanda": "2026-12-28-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Llegás a fin de año con los impuestos al día?",
+    "datoLocal": "Se consulta y se paga online en santafe.gob.ar/misimpuestos, con boleta, Link, PlusPagos o QR.",
+    "ideaNota": "Mostrar paso a paso, desde el celular, cómo ver si tenés deuda"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/Impuesto-Inmobiliario-1024x632.jpg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/040789427c5b71470b6ebf9f403ce4b6/adjuntos/203/imagenes/102/579/0102579977/1200x675/smart/api3.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-inmobiliario-santa-fe-descuento-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo se aplica el descuento",
+   "carrusel": [
+    {
+     "etiqueta": "El beneficio",
+     "titular": "Cinco cuotas con rebaja y una gratis",
+     "texto": "Si estás al día el **31 de diciembre**, las primeras cinco cuotas bajan **20%** y la sexta no se paga. Equivale a un **33%** en el año."
+    },
+    {
+     "etiqueta": "El extra",
+     "titular": "Otro 35% por pago anual",
+     "texto": "Quien pague 2027 de una vez suma **35%**. Se podrá hacer desde principios de febrero y hasta el **22 de febrero**, el primer vencimiento."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-gran-rosario-presion-laboral",
+   "cat": "noticias",
+   "volanta": "GRAN ROSARIO",
+   "titulo": "Casi se duplicó la presión por conseguir trabajo en el Gran Rosario",
+   "resumen": "El indicador suma a desocupados, a quienes buscan otro empleo y a quienes trabajan pocas horas. Pasó de 15,5% en 2023 a 29,6% este año.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/politica/economia/que-es-la-presion-sobre-el-mercado-laboral-pml-y-por-que-en-el-gran-santa-fe-aumento-un-60/12/2026/",
+   "fecha": "2026-12-28T11:00:00-03:00",
+   "tanda": "2026-12-28-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te alcanza con un solo trabajo?",
+    "datoLocal": "En el Gran Rosario hay unos 71.000 desocupados y 107.000 ocupados que buscan otro trabajo.",
+    "ideaNota": "Contar un día en la vida de un rosarino con dos trabajos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/desocupados.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/obreros-obras-construccion.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-gran-rosario-presion-laboral-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: user1505195587 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la región",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Trabajar ya no alcanza",
+     "texto": "Hay **71.000** personas sin empleo, **107.000** ocupadas que buscan otro trabajo y **93.000** con menos de 30 horas semanales."
+    },
+    {
+     "etiqueta": "La lectura",
+     "titular": "Más un problema de ingresos",
+     "texto": "El análisis es del diputado provincial **Walter Agosto** con datos del **Indec**. Para él, este año creció sobre todo por gente ocupada que necesita ganar más."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-no-garpa-futbolistas-apuestas",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Jugadores de Central y Newell’s, contra las apuestas en chicos",
+   "resumen": "La Provincia lanzó otra edición de #NoGarpa con futbolistas de cinco clubes. El mensaje: hablar a tiempo sirve.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/sociedad/futbolistas-santafesinos-renuevan-la-campana-contra-la-ludopatia_a6b324c6e81a762021766b4f0",
+   "fecha": "2026-12-28T08:59:00-03:00",
+   "tanda": "2026-12-28-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hablaste de apuestas online con tus hijos o alumnos?",
+    "datoLocal": "Para pedir ayuda: 0800-268-5640 y 341-540-7653. También hay información en nogarpa.gob.ar.",
+    "ideaNota": "Charlar con chicos y profes de un club de barrio sobre las apuestas en el celular"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9f2c89b0123a7c624daf13f188edf0a4/adjuntos/203/imagenes/102/842/0102842413/1200x675/smart/apuestas.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/753905d7e518afb43efceb2858f29511/adjuntos/203/imagenes/102/623/0102623068/1200x675/smart/loteria-charla.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-no-garpa-futbolistas-apuestas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 1837081 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los datos que preocupan",
+   "carrusel": [
+    {
+     "etiqueta": "El problema",
+     "titular": "Uno de cada cuatro ya apostó",
+     "texto": "Según la campaña, **1 de cada 4** menores hizo alguna apuesta ilegal. Entre los adolescentes santafesinos que apuestan, **6 de cada 10** sienten ansiedad o angustia."
+    },
+    {
+     "etiqueta": "Quiénes están",
+     "titular": "Cinco clubes, un mismo mensaje",
+     "texto": "Participan **Central**, **Newell’s**, Unión, Colón y Atlético de Rafaela. Entre los jugadores aparecen Gómez Mattar, Coronel y Tarragona."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-libra-paulon-juicio-politico",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "$Libra: van por ampliar el pedido de juicio político a Milei",
+   "resumen": "El diputado Esteban Paulón anunció que lo presenta este lunes, después de que Milei dijera en una entrevista que se había comprometido a hacer el posteo.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/politica/caso-libra-amplian-el-pedido-de-juicio-politico-por-las-declaraciones-de-milei-en-la-entrevista-con-rosemblat/12/2026/",
+   "fecha": "2026-12-28T11:30:00-03:00",
+   "tanda": "2026-12-28-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que el Congreso debería investigar otra vez el caso $Libra?",
+    "datoLocal": "El pedido lo impulsa Esteban Paulón, diputado nacional por Provincias Unidas.",
+    "ideaNota": "Explicar en un minuto qué pasos tiene un juicio político y cuántos votos necesita"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/dc8dd71eb051-esteban-paulon-2249086.png",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/56af27185e88-javier-milei-17062026-2262768.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-libra-paulon-juicio-politico-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 139904 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué cambió en la causa",
+   "carrusel": [
+    {
+     "etiqueta": "Qué cambió",
+     "titular": "Una frase en una entrevista",
+     "texto": "Milei le dijo a **Pedro Rosemblat** que se comprometió a hacer un posteo y lo hizo, y nombró a **Davis** y **Novelli**. Antes, el Gobierno lo había descripto como espontáneo."
+    },
+    {
+     "etiqueta": "En la Justicia",
+     "titular": "El caso sigue abierto",
+     "texto": "Milei fue **sobreseído** en octubre, pero ese fallo **no está firme**. Los damnificados quieren que la **Corte** tome la entrevista como un hecho nuevo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-posadas-mellizos-murio-la-beba",
+   "cat": "noticias",
+   "volanta": "MISIONES",
+   "titulo": "Posadas: murió también la beba y su papá sigue detenido",
+   "resumen": "Los mellizos tenían un mes. El hombre, de 24 años, está acusado de homicidio agravado por el vínculo y todavía tiene que declarar.",
+   "fuente": "Canal 12 Misiones",
+   "url": "https://canal12misiones.com/noticias-de-misiones/policiales-2/crimen-mellizos-posadas",
+   "fecha": "2026-12-28T11:55:00-03:00",
+   "tanda": "2026-12-28-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hace falta para detectar a tiempo la violencia en una casa?",
+    "datoLocal": "La causa está en Posadas, a cargo del juez de Instrucción Miguel Mattos. La carátula todavía puede cambiar.",
+    "ideaNota": "Consultar a especialistas de Rosario dónde pedir ayuda ante la violencia familiar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/posadas-muri-la-melliza-y-son-dos-los-beb-s-fallecidos-tras-el-ataque.jpg",
+     "fuente": "El Argentino",
+     "credito": "El Argentino",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal12misiones.com/wp-content/uploads/2026/12/homicidio.jpg",
+     "fuente": "Canal 12 Misiones",
+     "credito": "Canal 12 Misiones",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-posadas-mellizos-murio-la-beba-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo sigue la causa",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Los dos hermanitos murieron",
+     "texto": "El varón murió el **domingo** y la nena, esa misma noche en el **Hospital Materno Neonatal**. La madre denunció que el padre los agredió en una discusión."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Falta la declaración del acusado",
+     "texto": "Lo va a indagar el juez **Miguel Mattos**. La carátula es **provisoria** y se define en los próximos días. La mamá recibe apoyo psicológico."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-avengers-doomsday-18-millones",
+   "cat": "noticias-am",
+   "volanta": "CINE",
+   "titulo": "Avengers sigue primera: 1,8 millones de entradas en Argentina",
+   "resumen": "“Doomsday” se quedó con 8 de cada 10 espectadores del fin de semana navideño, aunque metió menos gente que en su estreno.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/ocio/avengers-doomsday-ya-vendio-mas-de-18-millones-de-entradas-en-cines-argentinos-20261228-0030.html",
+   "fecha": "2026-12-28T11:34:00-03:00",
+   "tanda": "2026-12-28-1220",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ya la viste? Contanos sin spoilers qué te pareció",
+    "datoLocal": "La película está en 231 complejos de todo el país. La segunda, “Duna: Parte tres”, quedó muy lejos.",
+    "ideaNota": "Esperar a la gente a la salida de un cine rosarino y pedirle su puntaje"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798469490356/sites/rosario3/img/2026/12/28/avengesr_doomsday_version1798469489846.jpg_54252875.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://otroscines.com/media/cache/imagen_principal/images/fotos/avengers-doomsday.jpg",
+     "fuente": "Otros Cines",
+     "credito": "Otros Cines",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/embedded_image/2118e9c562aa-avengers-doomsday-2287568.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://otroscines.com/media/cache/imagen_anteriores/images/fotos/avengers-doomsday-3-hemsworth.jpg",
+     "fuente": "Otros Cines",
+     "credito": "Otros Cines",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-avengers-doomsday-18-millones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: anncapictures / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la taquilla",
+   "carrusel": [
+    {
+     "etiqueta": "El fin de semana",
+     "titular": "Lidera, pero con menos público",
+     "texto": "Del 24 al 27 vendió **313.543** entradas, un **58%** menos que en el estreno. En total ya la vieron **1.821.008** personas en el país."
+    },
+    {
+     "etiqueta": "La comparación",
+     "titular": "¿Alcanza a Endgame?",
+     "texto": "La vara es alta: **Endgame** llegó a **3,9 millones** en 2019. Este finde, “Duna: Parte tres” sumó **33.964** entradas y quedó segunda."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-munisim-intendente-rosario",
    "cat": "viral",
@@ -596,86 +1173,6 @@
    ]
   },
   {
-   "id": "2026-12-28-faravelli-presentacion-newells",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Faravelli se presenta hoy en Bella Vista, 11 años después",
-   "resumen": "El primer refuerzo de Berizzo da su conferencia este lunes, tras la práctica. Surgió en el club, fue campeón en 2013 y firmó por dos temporadas.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/newells-abre-las-puertas-de-bella-vista-y-presenta-en-conferencia-a-lorenzo-faravelli-20261228-0011.html",
-   "fecha": "2026-12-28T08:17:00-03:00",
-   "tanda": "2026-12-28-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Faravelli tiene que ser titular en el Newell’s de Berizzo?",
-    "datoLocal": "Es rojinegro de inferiores y vuelve a los 33 años, libre desde Necaxa de México.",
-    "ideaNota": "Cubrir la conferencia en Bella Vista y preguntarles a los hinchas qué esperan de él"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7a95a0843a6341940db76f9c9087b774/adjuntos/203/imagenes/103/610/0103610888/farajpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2f3f8e3e9bb7a9e76b8bfcfde6b2151f/adjuntos/203/imagenes/103/614/0103614936/642x0/smart/nob2.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/db06ab722e75791afb3866392eab2964/adjuntos/203/imagenes/103/614/0103614935/642x0/smart/nob.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/28a929c35a1853fe9726a9b9c0ce1a75/adjuntos/203/imagenes/103/614/0103614951/prete.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-faravelli-presentacion-newells-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://x.com/Newells/status/2136966734741385291",
-    "plataforma": "X",
-    "autor": "@Newells",
-    "credito": "Publicación: @Newells en X",
-    "nota": "Cuenta oficial del club, insertada en la nota de Rosario3. No se pudo abrir para confirmar si es video."
-   },
-   "carruselBajada": "Mirá todo lo que ganó afuera",
-   "carrusel": [
-    {
-     "etiqueta": "Su recorrido",
-     "titular": "De Ecuador a México, con títulos",
-     "texto": "En **Independiente del Valle** jugó 150 partidos y ganó la **Sudamericana 2022**. Con **Cruz Azul** levantó la Concachampions **2025**."
-    },
-    {
-     "etiqueta": "El regreso",
-     "titular": "Se había ido en 2015",
-     "texto": "Debutó en la Lepra a los **17 años** y su último partido fue en **mayo de 2015**, ante Argentinos. En 2026 jugó **34 partidos** en Necaxa."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-mirtha-100-messi-antonela",
    "cat": "viral",
    "volanta": "ROSARINOS",
@@ -794,112 +1291,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "2027 no trae alivio",
      "texto": "El presupuesto nacional prevé **$1.450 millones** y el piso legal sería de **$27.844 millones**, según el informe. La Provincia creó un fondo propio de **$3.500 millones**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-empleo-informalidad-gran-rosario",
-   "cat": "noticias",
-   "volanta": "TRABAJO",
-   "titulo": "En el Gran Rosario, 4 de cada 10 trabajadores son informales",
-   "resumen": "La informalidad fue del 42,2% en el segundo trimestre, casi igual que un año antes. En la provincia se perdieron unos 8.500 empleos privados formales.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/economia/el-mapa-del-trabajo-2026-como-cambio-el-empleo-argentina-y-que-paso-santa-fe-n681004",
-   "fecha": "2026-12-27T21:00:00-03:00",
-   "tanda": "2026-12-28-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conseguir trabajo en blanco está más difícil que hace un año?",
-    "datoLocal": "Gran Rosario bajó apenas de 42,6% a 42,2%. En el Gran Santa Fe subió de 34,9% a 40,8%.",
-    "ideaNota": "Salir a la peatonal y preguntar quién trabaja en blanco, quién en negro y quién tiene dos empleos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/fd046707e8de1b18217cdcbb10737f95/adjuntos/268/imagenes/003/735/0003735005/1200x0/smart/pedidos-ya_dsc06507_mthjpg.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire Digital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/1c4121c1c2cf30f2bb6015370aa997bc/adjuntos/268/imagenes/003/882/0003882800/1200x0/smart/industria-costura-costutera-textil_dsc08596_mth_mth_1200jpg.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire Digital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-empleo-informalidad-gran-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: JonKline / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo quedó Santa Fe",
-   "carrusel": [
-    {
-     "etiqueta": "En la provincia",
-     "titular": "502.300 empleos en blanco",
-     "texto": "Son los asalariados privados de **septiembre**. Un año antes eran **510.800**: la baja fue del **1,7%**."
-    },
-    {
-     "etiqueta": "En el país",
-     "titular": "16 meses seguidos de caída",
-     "texto": "El empleo privado formal perdió más de **135.000 puestos** en un año, sobre todo en **industria y comercio**. La informalidad llegó al **44,1%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-concierto-gratis-fin-de-ano-la-dulce",
-   "cat": "noticias-am",
-   "volanta": "AGENDA",
-   "titulo": "Concierto gratis para despedir el año: coro y orquesta en Rosario",
-   "resumen": "Es este miércoles 30 a las 19.30 en La Dulce Country, Eva Perón 8200. Se juntan el coro del Jockey Club y una orquesta sinfónica joven.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/la-ciudad/tradicional-concierto-de-fin-de-ano-en-un-encuentro-para-compartir-musica-y-celebrar-el-cierre-de-2026/12/2026/",
-   "fecha": "2026-12-27T12:00:00-03:00",
-   "tanda": "2026-12-28-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Con quién irías a escuchar música para cerrar el año?",
-    "datoLocal": "Entrada libre y gratuita en Av. Eva Perón 8200.",
-    "ideaNota": "Ir al ensayo y mostrar cómo se prepara la orquesta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/CIRAdef.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-concierto-gratis-fin-de-ano-la-dulce-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ArminEP / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Agendá el día, la hora y el lugar",
-   "carrusel": [
-    {
-     "etiqueta": "Quiénes tocan",
-     "titular": "Un coro y una orquesta joven",
-     "texto": "Participan el **Coro del Jockey Club de Rosario** y la **Orquesta Sinfónica Proyecto Joven**, con la dirección de **Fernando Ciraolo**."
-    },
-    {
-     "etiqueta": "Para agendar",
-     "titular": "Miércoles 30, a las 19.30",
-     "texto": "Es en **La Dulce Country**, Av. **Eva Perón 8200**. La entrada es **libre y gratuita**. Ojo con el tiempo: había pronóstico de **tormentas** para ese día."
     }
    ]
   },
@@ -1187,135 +1578,6 @@
    ]
   },
   {
-   "id": "2026-12-28-rosario-fiestas-ano-nuevo-boliches",
-   "cat": "noticias-am",
-   "volanta": "AÑO NUEVO",
-   "titulo": "Dónde salir a bailar en Rosario después del brindis del 31",
-   "resumen": "Hay fiestas frente al río, en Pichincha, en Pellegrini y camino a Funes. Casi todas abren entre la 1 y las 2 de la madrugada.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/espectaculos/rosario-se-prepara-para-recibir-el-ano-nuevo-con-white-parties-y-sets-de-djs-en-vivo/12/2026/",
-   "fecha": "2026-12-27T12:00:00-03:00",
-   "tanda": "2026-12-28-0921",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Salís después de las 12 o te quedás en casa?",
-    "datoLocal": "Hay opciones en Oroño y el río, Pellegrini 1501, Pichincha, zona norte y la Ruta 9. La nota no informa precios.",
-    "ideaNota": "Armar una guía propia con precios, edades y cómo volver a casa, consultando a cada organizador."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-19.01.49.jpeg",
-     "fuente": "ON24",
-     "credito": "ON24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
-     "fuente": "Cadena 3",
-     "credito": "Pablo D. Flores / CC BY-SA 2.5",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-rosario-fiestas-ano-nuevo-boliches-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: StockSnap / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las fiestas y los horarios",
-   "carrusel": [
-    {
-     "etiqueta": "Cerca del río",
-     "titular": "Marea Baja, en los Silos Davis",
-     "texto": "Arranca a la **1** en Oroño y el río, con hits de todas las épocas. En la **Playa de la Música** hay fiesta de blanco con cachengue."
-    },
-    {
-     "etiqueta": "Más opciones",
-     "titular": "Del centro a la Ruta 9",
-     "texto": "**Pellegrini 1501** hace su White Party desde las **2**. En **Altos del Ludueña** toca el italiano Stefano Noferini, desde la 1. Confirmá entradas con cada lugar."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-icardi-china-suarez-varon",
-   "cat": "viral",
-   "volanta": "ICARDI",
-   "titulo": "Icardi y la China Suárez esperan un varón: “Mi príncipe”",
-   "resumen": "El futbolista rosarino lo confirmó en Instagram con una foto de Navidad. Será su primer hijo varón y el cuarto hijo de la actriz.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/espectaculos/personajes/la-china-suarez-y-mauro-icardi-revelaron-el-sexo-del-bebe-la-foto-con-la-que-el-futbolista-confirmo-nid27122026/",
-   "fecha": "2026-12-27T18:11:00-03:00",
-   "tanda": "2026-12-28-0921",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué nombre le pondrías al bebé?",
-    "datoLocal": "Icardi nació en Rosario y ya es papá de Francesca e Isabella, que tuvo con Wanda Nara.",
-    "ideaNota": "Salir a la peatonal a pedir nombres para el hijo del delantero rosarino."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/a-once-dias-de-anunciar-que-esperan-su-primer-IRXKF3ANPVH7DNFKSMEXFPROQY.png?auth=02ee6e59a27cca5ffed31c234e8f4baf0a922f5e7547e5f7d9cf25f9540ecb07&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/daccb74c-0397-41da-9bcd-0e60a391f386.jpg?width=1200&height=1600",
-     "fuente": "Cadena 3",
-     "credito": "Instagram @mauroicardi / Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/el-futbolista-protagonizo-una-de-las-postales-mas-4NL4LVNGENGQ3DXHEITTW6V5TM.jpeg?auth=e0a056b6c280776ee47b4ccd5095f2ef5789a14ff15c78b5f496d6a09fbadb7e&width=420&height=548&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-icardi-china-suarez-varon-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: sanoojck / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/p/DhY15g_GMi1/",
-    "plataforma": "Instagram",
-    "autor": "@mauroicardi",
-    "credito": "Publicación: @mauroicardi en Instagram",
-    "nota": "Posteo del propio Icardi, insertado en la nota de Cadena 3. No pudimos abrirlo para ver si es foto o video."
-   },
-   "carruselBajada": "Mirá cómo lo contaron",
-   "carrusel": [
-    {
-     "etiqueta": "La foto",
-     "titular": "Junto al arbolito y con dedicatoria",
-     "texto": "Icardi posó con las manos en la panza de la actriz y escribió **“Mi reina, mi príncipe”**. Pasaron la Nochebuena en su casa de **Nordelta**."
-    },
-    {
-     "etiqueta": "La familia",
-     "titular": "El nombre sigue en secreto",
-     "texto": "El embarazo se anunció el **16 de diciembre**. Al día siguiente, Karina Iavícoli ya había adelantado en **LAM** que era varón."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-drones-rutas-costa-controles",
    "cat": "ahora",
    "volanta": "RUTAS",
@@ -1377,71 +1639,6 @@
      "etiqueta": "Las multas",
      "titular": "De $117.000 a más de $2,8 millones",
      "texto": "Usar el **celular** o ir sin cinturón cuesta entre **$117.000 y $234.000**. Negarse a la alcoholemia puede llegar a **$2.808.000**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-atrapados-camilota-lattanzio-pelea",
-   "cat": "viral",
-   "volanta": "REALITY",
-   "titulo": "Golpes en “Atrapados”: piden que echen a Flor Lattanzio",
-   "resumen": "Le pegó dos veces en la cabeza a Camilota en medio de una discusión. Ella asegura que su compañera la había agredido antes.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/28/golpes-y-pedido-de-expulsion-en-atrapados-la-violenta-pelea-de-florencia-y-camila-lattanzio-con-camilota/",
-   "fecha": "2026-12-28T00:40:00-03:00",
-   "tanda": "2026-12-28-0921",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Corresponde la expulsión o alcanza con una sanción?",
-    "datoLocal": "El reality se ve por YouTube todas las noches, de 22 a 0, hasta el 3 de enero.",
-    "ideaNota": "Debatir en el piso dónde está el límite de los realities, con la opinión de una psicóloga de Rosario."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/M2FGWPN2FVFAFN2TWG3KAKWMPQ.jpg?auth=4bc265486e36ff3f95d2302e0872b4587b39f849c533f141aa5549a9e10d2af1&smart=true&width=1200&height=662&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/9d433a936dfa0902b6cc5e497e53b90e/adjuntos/296/imagenes/009/869/0009869278/1200x675/smart/camilota-flor-lattanzio.jpeg",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://assets.pronto.com.ar/social/267932-235779cb9b.jpg",
-     "fuente": "Pronto",
-     "credito": "Instagram / Pronto",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-atrapados-camilota-lattanzio-pelea-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: cheese07 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo empezó la pelea",
-   "carrusel": [
-    {
-     "etiqueta": "El origen",
-     "titular": "Todo arrancó en el cuarto",
-     "texto": "Las gemelas dicen que **Camilota** les desordenó el cuarto y les sacó cosas, algo **sin confirmar**. La discusión subió de tono y terminó con **dos golpes**."
-    },
-    {
-     "etiqueta": "La respuesta",
-     "titular": "Qué habría dicho la producción",
-     "texto": "Según **Caluni**, otro participante, la producción **le restó importancia**. Flor mostró moretones y dijo que espera una sanción. La nota no trae la versión de Camilota."
     }
    ]
   },
@@ -2355,79 +2552,6 @@
    ]
   },
   {
-   "id": "2026-12-27-inundaciones-18141-afectados",
-   "cat": "alerta",
-   "volanta": "INUNDACIONES",
-   "titulo": "La crecida ya afecta a más de 18.000 personas en seis provincias",
-   "resumen": "El relevamiento nacional, con datos del sábado a la mañana, cuenta 1.316 desplazados en Santa Fe. El agua avanza hacia el sur.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/super-nino-en-argentina-en-vivo/el-supernino-no-da-tregua-mas-de-18000-afectados-y-una-emergencia-que-avanza-hacia-el-sur_625373",
-   "fecha": "2026-12-27T19:32:00-03:00",
-   "tanda": "2026-12-27-2018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia o amigos en las zonas inundadas? Contanos cómo están",
-    "datoLocal": "Rosario, San Lorenzo y Villa Constitución tienen el río por encima del nivel de alerta.",
-    "ideaNota": "Relevar en Rosario qué clubes, parroquias u ONG reciben donaciones para los evacuados"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/ffe8b48e-133a-4ee4-956c-c64ecf7df5bf.jpg?width=1200&height=674",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/6ce0248c5d31-paso1.jpg",
-     "fuente": "Perfil",
-     "credito": "Cedoc / Perfil",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/819c767f-b061-41fc-8049-548325582fed.webp",
-     "fuente": "El Ciudadano",
-     "credito": "Juan José García / El Ciudadano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://lavozderosario.com/wp-content/uploads/2026/12/litoral-inundaciones-compressed.jpg",
-     "fuente": "La Voz de Rosario",
-     "credito": "La Voz de Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-inundaciones-18141-afectados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 12019 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de cada provincia",
-   "carrusel": [
-    {
-     "etiqueta": "Santa Fe",
-     "titular": "1.316 personas fuera de su casa",
-     "texto": "Son **626 evacuados** y **690 autoevacuados**. En la capital provincial el Paraná llegó a **5,73 metros** y ya funciona un tercer centro de asistencia."
-    },
-    {
-     "etiqueta": "El mapa",
-     "titular": "Formosa, la más golpeada",
-     "texto": "Formosa suma **11.750 damnificados**. Corrientes tiene **2.925 desplazados**; Chaco, **1.765**; Entre Ríos, **375**; y Misiones, 10 evacuados. El domingo Chaco actualizó su número a **3.057**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-toretto-la-plata-veredicto-lunes",
    "cat": "noticias",
    "volanta": "JUSTICIA",
@@ -2489,136 +2613,6 @@
      "etiqueta": "Qué se discute",
      "titular": "¿Dolo eventual o culposo?",
      "texto": "Por homicidio simple la pena va de **8 a 25 años**; por culposo, de **2 a 6**. La defensa pide **2 años**. El fallo se postergó una semana porque un juez tuvo un problema de salud."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-uber-didi-asiento-trasero",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "Uber y DiDi: ya no hace falta sentarse adelante en Rosario",
-   "resumen": "La presidenta del Concejo, María Eugenia Schmuck, aclaró que el pasajero puede ir atrás y les pidió a los choferes que no exijan lo contrario. No hay controles ni multas municipales por eso.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/uber-y-didi-rosario-los-pasajeros-ya-pueden-viajar-el-asiento-trasero-n10299745.html",
-   "fecha": "2026-12-27T17:48:00-03:00",
-   "tanda": "2026-12-27-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Todavía te piden que vayas adelante cuando subís a un Uber?",
-    "datoLocal": "Vale para todos los viajes por aplicación en la ciudad, ya regulados por la ordenanza 10.953.",
-    "ideaNota": "Pedir varios viajes en la ciudad y contar qué dice cada chofer cuando el pasajero se sube atrás"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a6c32bcf7da7830b4cce78ebf151b650/adjuntos/203/imagenes/103/615/0103615823/1200x675/smart/imageuber.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a6154aaae5653a5ceb795df54d6459da/adjuntos/203/imagenes/102/945/0102945606/1200x675/smart/uber.png",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.on24.com.ar/wp-content/uploads/2022/04/uber-movil-2.jpg",
-     "fuente": "ON24",
-     "credito": "ON24",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-uber-didi-asiento-trasero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: lqiuz / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué tiene que cumplir el chofer",
-   "carrusel": [
-    {
-     "etiqueta": "Qué cambió",
-     "titular": "Con ordenanza, se viaja atrás",
-     "texto": "El Concejo aprobó la regulación el **29 de octubre**, con **18 votos a favor y 10 en contra**. El intendente Pablo Javkin la promulgó el **6 de noviembre**."
-    },
-    {
-     "etiqueta": "Lo que se exige",
-     "titular": "Licencia, seguro y código QR",
-     "texto": "El chofer necesita **licencia D1**, revisión técnica, seguro específico y un **QR visible**. Quienes ya trabajaban tienen **seis meses** para adaptarse. La tarifa es libre."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-heca-donacion-sangre",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "Música, comida y regalos: el Heca busca donantes para este lunes",
-   "resumen": "La colecta es el 28 de diciembre de 9 a 12 en Pellegrini 3205. Se puede ir con turno o sin anotarse.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/el-heca-realizara-una-jornada-especial-de-donacion-de-sangre-en-rosario-pid2575707",
-   "fecha": "2026-12-27T11:59:00-03:00",
-   "tanda": "2026-12-27-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Donaste sangre alguna vez? Contanos cómo fue",
-    "datoLocal": "Es en el Heca, Pellegrini 3205. Rosario necesita unos 50 donantes por día para sostener las reservas.",
-    "ideaNota": "Ir el lunes a la colecta y hablar con quienes donan por primera vez"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/sangreee-1200x675-6b3127ba882d0.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://radiofonica.com/wp-content/uploads/2026/09/heca.jpg",
-     "fuente": "Radiofónica",
-     "credito": "Radiofónica",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/d9954e077f52d492217ed504aad0f657/adjuntos/203/imagenes/100/169/0100169029/1200x675/smart/imagen-donacion-funesjpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-heca-donacion-sangre-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: rdelarosa0 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los requisitos para donar",
-   "carrusel": [
-    {
-     "etiqueta": "La cita",
-     "titular": "Lunes de 9 a 12 en el Heca",
-     "texto": "Es en el Banco de Sangre, **Pellegrini 3205**. Reciben todos los grupos, pero hacen falta sobre todo donantes de **factor 0**."
-    },
-    {
-     "etiqueta": "Para donar",
-     "titular": "No vayas en ayunas",
-     "texto": "Tenés que estar sano, tener **desde 16 años** y pesar **al menos 50 kilos**. Llevá el DNI. Una donación puede ayudar a **tres personas**."
     }
    ]
   }
