@@ -1,7 +1,600 @@
 {
- "actualizado": "2026-12-28T19:20:47-03:00",
- "tanda": "2026-12-28-1920",
+ "actualizado": "2026-12-28T20:19:15-03:00",
+ "tanda": "2026-12-28-2019",
  "items": [
+  {
+   "id": "2026-12-28-lo-celso-central-visita",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Lo Celso almorzó con Belloso y Central sueña con su vuelta",
+   "resumen": "El volante del Betis pasó el sábado por la Ciudad Deportiva y se movió ahí. No hay negociación confirmada, y él quiere seguir un tiempo más en Europa.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/central-repatriar-giovani-lo-celso-un-sueno-compartido-directivos-e-hinchas-canallas-n10299980.html",
+   "fecha": "2026-12-28T19:47:00-03:00",
+   "tanda": "2026-12-28-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo querés ya en Central o lo esperás?",
+    "datoLocal": "La visita fue en el predio de Granadero Baigorria, donde comió con el presidente del club.",
+    "ideaNota": "Ir a Arroyito y preguntarles a los hinchas a quién le darían la 10 si vuelve Lo Celso"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9e0aeefd5f3675bdd062e1ed3d9e7bf9/adjuntos/203/imagenes/103/618/0103618145/1200x675/smart/image-2026-12-28t194325615.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/01/09/900/0/lo-celso-en-rosario-central-2167342.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.nexofin.com/archivos/2026/12/diseno-sin-titulo-2026-12-27t132749-639.png",
+     "fuente": "Nexofin",
+     "credito": "Nexofin",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/01/09/trim/1140/641/giovani-lo-celso-y-di-maria-2167340.jpg",
+     "fuente": "Perfil",
+     "credito": "Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-lo-celso-central-visita-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué traba el regreso",
+   "carrusel": [
+    {
+     "etiqueta": "Los obstáculos",
+     "titular": "Contrato largo y precio alto",
+     "texto": "Tiene vínculo con el **Betis** hasta mediados de **2028** y el club español pide **10 millones de euros**. River también lo tendría en agenda."
+    },
+    {
+     "etiqueta": "Su presente",
+     "titular": "Un semestre con pocos minutos",
+     "texto": "Las lesiones lo frenaron: jugó **menos de 180 minutos**. Debutó en la primera de Central en **2016** y desde entonces pasó por **cinco clubes**, contando al Canalla."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-terminal-rosario-costa-agotados",
+   "cat": "ahora",
+   "volanta": "ROSARIO",
+   "titulo": "Terminal: ya no hay pasajes a la Costa para el 30 y el 31",
+   "resumen": "Los colectivos a Mar del Plata, Pinamar, Villa Gesell y San Bernardo están completos esos dos días. Para el 1° sumaron refuerzos y quedan pocos asientos.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/viva-la-radio-rosario/la-terminal-se-mueve-por-el-final-del-ano-es-mucho-mas-bravo-que-los-dias-comunes_625685",
+   "fecha": "2026-12-28T20:11:00-03:00",
+   "tanda": "2026-12-28-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Dónde recibís el Año Nuevo?",
+    "datoLocal": "Si salís desde la Mariano Moreno, la demanda recién aflojaría a partir del 2 de enero.",
+    "ideaNota": "Pasar una mañana en la Terminal y contar a dónde viaja cada uno para el 31"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/b6504f2b-824b-4985-8b1d-1c31f9e1f25e.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/e652b94a-7b68-4b48-b4c2-4f12009508fb.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/62effc4e-a64f-4f65-ab20-ed2063a0a738.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798055503358/sites/rosario3/img/2025/10/28/viajeros_terminal.jpg_1825222445.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-terminal-rosario-costa-agotados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Counselling / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los destinos más pedidos",
+   "carrusel": [
+    {
+     "etiqueta": "Los destinos",
+     "titular": "Las sierras y Entre Ríos, también",
+     "texto": "Hay mucha demanda a **Carlos Paz**, Villa General Belgrano y Santa Rosa de Calamuchita. En Entre Ríos, a **Colón** y Concepción del Uruguay."
+    },
+    {
+     "etiqueta": "A tener en cuenta",
+     "titular": "El río se comió playas",
+     "texto": "Una pasajera que iba a **Colón** contó que, por la crecida del **río Uruguay**, allá casi no queda playa. Conviene averiguar antes de viajar."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-villarruel-milei-reeleccion",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "Villarruel rompió el silencio: “No sé si Milei puede reelegir”",
+   "resumen": "La vicepresidenta aseguró que no volverá a compartir fórmula con él y evitó decir si será candidata en 2027. Habló en el streaming de Crónica.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/28/victoria-villarruel-no-adelanto-si-sera-candidata-en-2027-pero-advirtio-no-se-si-milei-puede-reelegir/",
+   "fecha": "2026-12-28T19:02:00-03:00",
+   "tanda": "2026-12-28-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué te pareció lo que dijo?",
+    "datoLocal": "Habló de dificultades en el trabajo y la industria, dos temas que pesan en el Gran Rosario.",
+    "ideaNota": "Preguntar en la peatonal qué esperan los rosarinos del año electoral"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/pl8tTdBGeUWs_Mzvl5mpQNf-x3zyUs8uR6_7Lt-6ykA/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4NDk2NTE0MDkxLXk5YjZrai5wbmc",
+     "fuente": "MDZ",
+     "credito": "Captura de Crónica / MDZ",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/la-vicepresidenta-y-titular-del-senado-victoria-U5LYJNOEUBBYLNCW7IVCRS4H2I.JPG?auth=d4a5742f80d5d59fd1a1a3f2ec968fe2a9a94ab07a96f0ecd864166781cad588&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Hernán Zenteno / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/2DYVXUWTHZCVRASQOBPO4GVJ6I.JPG?auth=90c11d7361470ac9de428e8c4368551ac812ee6fd2c910d05c94ae7086c0bdfb&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Comunicación Senado / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-villarruel-milei-reeleccion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: GabrielGC / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué más dijo",
+   "carrusel": [
+    {
+     "etiqueta": "El diagnóstico",
+     "titular": "“Desesperanza”, la palabra que eligió",
+     "texto": "Es lo que más le duele del país actual. Para ella, el ánimo cambió solo por un rato, con la visita de **León XIV**. Reconoció problemas de **trabajo** e **industria**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Sin definir su futuro",
+     "texto": "Dijo que **es temprano** para hablar de candidaturas y que puede dialogar con **todo el arco político**. También criticó las alianzas **“serviles”** con Estados Unidos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cristiano-mejor-historia-globe-soccer",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Premiaron a Cristiano como el mejor de la historia y nombró a Messi",
+   "resumen": "Fue en los Globe Soccer Awards, en Dubái. El portugués dijo que su generación, con el rosarino incluido, se retirará pronto.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/28/el-polemico-premio-que-gano-cristiano-ronaldo-y-su-llamativa-reflexion-sobre-su-retiro-y-el-de-lionel-messi/",
+   "fecha": "2026-12-28T16:06:00-03:00",
+   "tanda": "2026-12-28-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Messi o Cristiano? Te leemos",
+    "datoLocal": "El rosarino quedó en el centro de la charla: Ronaldo lo puso junto a él entre los que están por despedirse.",
+    "ideaNota": "Hacer la pregunta en la peatonal y en el barrio La Bajada, donde creció Messi"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/6Q54UIWTSREKDKNIGXSLXK3NPM.jpg?auth=212add709fc6d1bdfecace5d7ab2ea62e270f00f0781f15511a6fd54fe6d02f3&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/2VBCS5UVUVD77KJ75HCCHTRKGY.jpg?auth=644063dd25aa99eb3da71e4150b7d1c974b98a8239e30ab9dabb5bff37f0fc7f&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e5cdd5899677177b6b720f2d204cb78b/adjuntos/204/imagenes/103/617/0103617828/1200x675/smart/818079-6.png",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-16.34.51.jpeg?w=1200&h=630&crop=1&resize=1200,630",
+     "fuente": "Diario Río Negro",
+     "credito": "AP / Diario Río Negro",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-cristiano-mejor-historia-globe-soccer-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tookapic / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes más ganaron",
+   "carrusel": [
+    {
+     "etiqueta": "El trofeo",
+     "titular": "Un diamante por cada gol",
+     "texto": "La pieza lleva **992 diamantes**, uno por gol. Cristiano cumple **42 años** en febrero y su meta es llegar a los **1.000**."
+    },
+    {
+     "etiqueta": "Los ganadores",
+     "titular": "Mbappé, el jugador del año",
+     "texto": "**Kylian Mbappé** fue el mejor de 2026 y **Lamine Yamal**, el MVP de la temporada. **Luis Enrique** ganó como entrenador y el PSG, como equipo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-icardi-gaziantep-oferta",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Icardi tiene una oferta para volver a jugar en Turquía",
+   "resumen": "El Gaziantep negocia con su representante para salir del fondo de la tabla. El dato es del periodista turco Güvenç Kurtar y todavía no hay acuerdo.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/28/la-inesperada-oferta-que-recibio-mauro-icardi-para-volver-a-jugar-el-club-hace-un-esfuerzo-grande/",
+   "fecha": "2026-12-28T15:34:00-03:00",
+   "tanda": "2026-12-28-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gustaría verlo en el fútbol argentino?",
+    "datoLocal": "Es rosarino, tiene 33 años y está sin club desde el 30 de junio.",
+    "ideaNota": "Repasar con hinchas rosarinos qué club local debería tentar a Icardi"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/JB3kkPiGoJFZpqAoj3BcQahbwdjcTfidRUOpqdtFsPk/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvODgxLzAwMDE4ODE0MzUuanBn",
+     "fuente": "MDZ",
+     "credito": "@GalatasaraySK / MDZ",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/APQJ6WSZUJD6HDFXE3NNWHMCT4.jpg?auth=0eb0fc6050ad9a699ae4e04b4f5b9e59769b92715b50712efc2b0840fab50a40&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-icardi-gaziantep-oferta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jorono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo está el club que lo quiere",
+   "carrusel": [
+    {
+     "etiqueta": "El interesado",
+     "titular": "Pelea por no descender",
+     "texto": "El Gaziantep está **17°** en la liga turca, con **nueve puntos**. Lo dirige **Volkan Demirel**, que pidió **tres refuerzos**."
+    },
+    {
+     "etiqueta": "Su situación",
+     "titular": "Más de siete meses sin jugar",
+     "texto": "Su último partido oficial fue el **17 de mayo**. Después terminó su contrato con el **Galatasaray** y quedó **libre**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-hacker-cordoba-amigos-allanados",
+   "cat": "noticias",
+   "volanta": "CÓRDOBA",
+   "titulo": "Hackeo a 1.400 cuentas: allanaron a dos amigos del acusado",
+   "resumen": "La Fiscalía les secuestró los celulares, aunque ninguno está imputado. El principal sospechoso, un estudiante de 22 años, sigue en prisión preventiva.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/investigan-a-dos-amigos-del-estudiante-de-la-utn-cordoba-acusado-de-hackear-1400-cuentas-de-mujeres-nid28122026/",
+   "fecha": "2026-12-28T16:34:00-03:00",
+   "tanda": "2026-12-28-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Usás la misma clave para todo?",
+    "datoLocal": "Entraba a cuentas con claves débiles, según la causa. Conviene cambiarlas y activar la verificación en dos pasos.",
+    "ideaNota": "Consultar a un especialista de Rosario cómo saber si alguien entró a tu correo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-patio-rectorado-de-la-universidad-nacional-de-GQ6HI4UKZZCG7I7W3MFGFWVJ2M.jpg?auth=9bda269b7ac87cf9194a3f6d388bbdb97d45e6f40a29864cde5d6be2f6240ec3&width=1200&height=675&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Google Maps / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/martin-hevia-cumple-con-prision-preventiva-mientras-avanza-la-investigacion-NKQ3JP7VGJCHPKJ73MI6PVA5S4.jpg?auth=0a6c67d2b600f05b3f3c44fb5adba73416d21f11b57ddbba71148bbcf56cc384&width=1023",
+     "fuente": "El Doce",
+     "credito": "El Doce",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-hacker-cordoba-amigos-allanados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: cliff1126 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo entraba a las cuentas",
+   "carrusel": [
+    {
+     "etiqueta": "La maniobra",
+     "titular": "Probaba datos personales como clave",
+     "texto": "Atacaba correos de la **Universidad Nacional de Córdoba**. Con ese acceso recuperaba otras contraseñas y **borraba las alertas**, según la investigación."
+    },
+    {
+     "etiqueta": "Las víctimas",
+     "titular": "El 98% son mujeres",
+     "texto": "La hipótesis es que buscaba **fotos íntimas**. Se analiza un posible vínculo con un grupo del exterior y hay pedidos a **Estados Unidos** y **Francia**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-la-plata-femicidio-san-carlos",
+   "cat": "noticias",
+   "volanta": "LA PLATA",
+   "titulo": "Mataron a balazos a una mujer en La Plata y hallaron muerto al acusado",
+   "resumen": "Fue este lunes en el barrio San Carlos. La Justicia lo investiga como femicidio seguido de suicidio; la víctima todavía no fue identificada.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/28/brutal-femicidio-en-la-plata-mato-a-una-mujer-a-balazos-le-confeso-el-crimen-a-su-sobrino-y-se-suicido/",
+   "fecha": "2026-12-28T19:15:00-03:00",
+   "tanda": "2026-12-28-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué falta para prevenir la violencia de género?",
+    "datoLocal": "Si vos o alguien cercano sufre violencia de género, la línea 144 atiende gratis en todo el país.",
+    "ideaNota": "Hablar con organizaciones de Rosario que acompañan a mujeres en situación de violencia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.0221.com.ar/p/a1b32e57dad2bbdaf4294ad4743dbc0a/adjuntos/357/imagenes/100/309/0100309943/1400x0/smart/femicidio-san-carlos-9.jpeg",
+     "fuente": "0221",
+     "credito": "AGLP / 0221",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.0221.com.ar/p/f39094ef28fd4bb7eff9e43a2b7b4685/adjuntos/357/imagenes/100/309/0100309939/1400x0/smart/femicidio-san-carlos-5.jpeg",
+     "fuente": "0221",
+     "credito": "AGLP / 0221",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/UUZYWZTRSVFEDLKMPWJQYJWP4Q.jpeg?auth=aac6736e78ab69ccb7916e2caa5ab49f60a364d087fa7ace6bbebda36255dfd2&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-la-plata-femicidio-san-carlos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué se investiga",
+   "carrusel": [
+    {
+     "etiqueta": "La causa",
+     "titular": "Falta confirmar el vínculo",
+     "texto": "Una vecina escuchó al menos **tres disparos**. El sospechoso, de **50 años**, apareció a unas **cuatro cuadras**. Habría tenido una relación con ella, pero no está confirmado."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "281 víctimas en once meses",
+     "texto": "Es el registro del observatorio **Ahora Que Sí Nos Ven** entre enero y noviembre. En el **66,5%** de los casos, el autor fue la **pareja o la expareja**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-secundaria-bonaerense-cuatro-previas",
+   "cat": "noticias",
+   "volanta": "EDUCACIÓN",
+   "titulo": "Buenos Aires vota un tope de cuatro previas en la secundaria",
+   "resumen": "El Consejo de Educación bonaerense lo trataría este martes. Quien deba más de cuatro materias tendría que recursar las que no aprobó.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/la-reforma-de-secundaria-en-buenos-aires-se-vota-el-limite-de-materias-para-no-recursar_625686",
+   "fecha": "2026-12-28T19:33:00-03:00",
+   "tanda": "2026-12-28-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Con cuántas previas se debería recursar?",
+    "datoLocal": "El cambio es solo para la provincia de Buenos Aires: no modifica las reglas de las escuelas de Rosario.",
+    "ideaNota": "Consultar a docentes y alumnos rosarinos cómo funciona acá el sistema de materias pendientes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/4a057d9d-d0ee-4caa-b2d0-c84263a12d11.jpg?width=1200&height=802",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/MC5HN32R6JCJNAOVUV5GAJKCV4.jpg?auth=de0e7aaf0288e1bf7c9eb7721efdf4c636b01672d3b0265660200af557cfa23e&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/W3JD5KEBRBF5ZJVLUFVSDH2SOA.jpg?auth=e3a4cffdb946cea8a1deb6cf48c8583722cfd43c2bf419cc1a383528847129fb&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-secundaria-bonaerense-cuatro-previas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: WOKANDAPIX / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué cambia y qué no",
+   "carrusel": [
+    {
+     "etiqueta": "La propuesta",
+     "titular": "Lo aprobado no se vuelve a cursar",
+     "texto": "Ese principio se mantiene. Con **hasta cuatro** pendientes, el alumno iría a **comisiones evaluadoras** en lugar de las mesas de examen."
+    },
+    {
+     "etiqueta": "Los plazos",
+     "titular": "Puede pasar a febrero",
+     "texto": "Si los consejeros piden más tiempo, el voto se corre a **febrero**. De aprobarse, arrancaría en **2027** y regiría completo desde **2028**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-kicillof-intendentes-paso-reelecciones",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "Kicillof confirmó que habrá PASO y pateó el debate por reelecciones",
+   "resumen": "Se lo dijo a unos 40 intendentes de su espacio en La Plata. La discusión sobre si los jefes comunales pueden volver a presentarse queda para febrero.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/28/kicillof-les-dijo-a-sus-intendentes-que-las-reelecciones-se-discutiran-en-febrero-y-ratifico-que-habra-paso/",
+   "fecha": "2026-12-28T17:13:00-03:00",
+   "tanda": "2026-12-28-2019",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Los intendentes deberían tener límite de mandatos?",
+    "datoLocal": "Son reglas bonaerenses y no cambian la elección en Rosario, pero marcan el armado del peronismo para 2027.",
+    "ideaNota": "Comparar las reglas de reelección de intendentes en Santa Fe y en Buenos Aires"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/LQ55VJPFQFEHVGMX6TII6BWZ4E.jpg?auth=dccfec014a920de72c91ead5aee161503c78b69e3c569be33117b81526ff7994&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/CWLDLM2RAZFYVM7XJH6SYDZ4L4.png?auth=6ebc87ac9925acbd239d3a101d65a772343eec77c067b61673e471943d3c0972&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ZJ37JXKNJZB3XK3BZFFC4TLZK4.jpeg?auth=11bbc4a5771ce205e1a80e9b366f6584c59e64f25f00de6087487fed5b869aba&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-kicillof-intendentes-paso-reelecciones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: planet_fox / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate a cuántos les afecta",
+   "carrusel": [
+    {
+     "etiqueta": "Lo que está en juego",
+     "titular": "Más de 80 no podrían repetir",
+     "texto": "Es el número de jefes comunales que quedarían afuera si **no cambia la ley**. El espacio de **Massa** rechaza la reelección sin límite."
+    },
+    {
+     "etiqueta": "La carrera nacional",
+     "titular": "No confirmó su candidatura",
+     "texto": "Kicillof dio por empezado el año de **las candidaturas** y avisó que no cualquier peronista le gana a **Milei**. Sobre la suya **no dio precisiones**."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-ficcadenti-diez-anos-di-maria",
    "cat": "noticias",
@@ -808,63 +1401,6 @@
    ]
   },
   {
-   "id": "2026-12-28-del-blanco-boca-estrasburgo",
-   "cat": "deporte",
-   "volanta": "BOCA",
-   "titulo": "Del Blanco, formado en Unión, cerca de volver al país para Boca",
-   "resumen": "El club negocia con el Estrasburgo de Francia un préstamo con opción de compra por el lateral santafesino de 23 años. Todavía no hay acuerdo cerrado.",
-   "fuente": "Diario Río Negro",
-   "url": "https://www.rionegro.com.ar/deportes/mateo-del-blanco-cerca-de-ser-el-primer-refuerzo-de-boca-como-esta-la-negociacion-4851201/",
-   "fecha": "2026-12-28T17:56:00-03:00",
-   "tanda": "2026-12-28-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le conviene volver tan rápido o tendría que pelearla en Europa?",
-    "datoLocal": "Nació en la ciudad de Santa Fe y jugó en Unión hasta mitad de este año.",
-    "ideaNota": "Armar un repaso de los jugadores santafesinos que pueden cambiar de club en este mercado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Del-Blanco.jpg?w=920&h=520&crop=1",
-     "fuente": "Diario Río Negro",
-     "credito": "Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e1dab994dcc4157a142283e666944b13/adjuntos/204/imagenes/103/439/0103439715/mateo-del-blanco.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-del-blanco-boca-estrasburgo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto pagaron por él",
-   "carrusel": [
-    {
-     "etiqueta": "El jugador",
-     "titular": "Seis meses en Francia",
-     "texto": "El Estrasburgo se lo compró a **Unión** en julio por unos **2,8 millones de dólares**. Firmó hasta **junio de 2031** y jugó **seis partidos**."
-    },
-    {
-     "etiqueta": "La negociación",
-     "titular": "Un puesto con dueño en Boca",
-     "texto": "En el lateral izquierdo el titular es **Lautaro Blanco**. Mientras se define, Del Blanco podría jugar contra el **Lille** el **3 de enero**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-pampita-martin-pepa-separados",
    "cat": "noticias-am",
    "volanta": "FAMOSOS",
@@ -1304,79 +1840,6 @@
    ]
   },
   {
-   "id": "2026-12-28-autopista-arocena-calzada-liberada",
-   "cat": "ahora",
-   "volanta": "AUTOPISTA",
-   "titulo": "Autopista a Rosario: liberaron la calzada a la altura de Arocena",
-   "resumen": "Ya no hay reducción en el kilómetro 103, donde había desbordado el arroyo Colastiné. La Agencia de Seguridad Vial aclara que es una mejora momentánea y sigue vigilando el agua.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/fenomeno-el-nino-se-levanto-la-reduccion-calzada-la-autopista-santa-fe-rosario-arocena-n681582",
-   "fecha": "2026-12-28T15:42:00-03:00",
-   "tanda": "2026-12-28-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajaste hoy por la autopista? Contanos cómo la encontraste",
-    "datoLocal": "La restricción ocupaba cerca de un kilómetro en sentido a Rosario y regía desde el domingo.",
-    "ideaNota": "Hacer el recorrido hasta Arocena y mostrar cómo quedó el arroyo al lado de la calzada"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/82c15774c2530d5dd9763e7cf775a4c3/adjuntos/268/imagenes/003/982/0003982701/1200x675/smart/autopista-santa-fe-rosario2.jpeg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/d59da70246181ba920c623d419f72d2e/adjuntos/268/imagenes/003/982/0003982711/1200x0/smart/autopista-santa-fe-rosario12.jpeg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/dae1c560f6b822955f73ff48f95118e9/adjuntos/268/imagenes/003/982/0003982703/1200x0/smart/autopista-santa-fe-rosario4.jpeg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/bc87968a-dedb-44d3-a485-27516a4e0a65.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-autopista-santa-fe-arocena-colastine-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: hpgruesen / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó el tramo",
-   "carrusel": [
-    {
-     "etiqueta": "Qué cambió",
-     "titular": "Se circula sin reducción",
-     "texto": "Desde el **domingo** había un tramo de cerca de **1 kilómetro** con menos espacio para pasar, en el **km 103**, mano a Rosario. Este lunes se levantó el operativo."
-    },
-    {
-     "etiqueta": "Atención",
-     "titular": "El arroyo sigue bajo control",
-     "texto": "La Agencia Provincial de Seguridad Vial habla de una normalización **momentánea**. Pide manejar con **precaución** y mirar los **canales oficiales** antes de salir."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-extorsiones-citas-falsas-350-millones",
    "cat": "noticias",
    "volanta": "EXTORSIONES",
@@ -1783,79 +2246,6 @@
    ]
   },
   {
-   "id": "2026-12-28-san-justo-izan-madre-inimputable",
-   "cat": "noticias",
-   "volanta": "SAN JUSTO",
-   "titulo": "Crimen de Izán: para los peritos, la madre es inimputable",
-   "resumen": "El juez rechazó cerrar la causa, pero ordenó que la mujer deje la cárcel y siga en un psiquiátrico a puertas cerradas.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/la-muerte-izan-aguirre-san-justo-una-junta-salud-mental-concluyo-que-la-madre-del-menor-es-inimputable-n681560",
-   "fecha": "2026-12-28T11:46:00-03:00",
-   "tanda": "2026-12-28-1520",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se puede detectar a tiempo una crisis de salud mental en una familia?",
-    "datoLocal": "La causa se tramita en los tribunales de Santa Fe. San Justo queda en el centro norte de la provincia.",
-    "ideaNota": "Hablar con una psiquiatra sobre señales de alarma y dónde pedir ayuda en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/5e225a78f8447354079b5667c4ad83bf/adjuntos/268/imagenes/003/981/0003981488/1200x0/smart/la-audiencia-se-realizara-tribunales-santa-fe.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Maiquel Torcatt / Aire Digital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/c7efd4b0bc1062ba0a6c7e761c245d3c/adjuntos/268/imagenes/003/964/0003964629/1200x0/smart/peritos-la-pdi-junto-con-la-fiscal-laura-urquiza-que-se-sumo-la-investigacion.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/08/23/29enSiIwE_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/08/20/FzQ9M4nGl_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-san-justo-izan-madre-inimputable-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WilliamCho / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué decidió el juez",
-   "carrusel": [
-    {
-     "etiqueta": "El informe",
-     "titular": "Qué dijo la junta médica",
-     "texto": "Tras **dos entrevistas**, los especialistas concluyeron que la mujer, de **22 años**, no comprendía lo que hacía cuando murió su hijo, de **seis**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Sigue abierta",
-     "texto": "El nene murió el **19 de agosto**. La defensa pidió el sobreseimiento y el juez **no lo aceptó**. La imputación es homicidio agravado por el vínculo."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-maciel-dylan-dos-operaciones",
    "cat": "noticias",
    "volanta": "MACIEL",
@@ -2034,144 +2424,6 @@
    ]
   },
   {
-   "id": "2026-12-28-nino-12-parque-del-sur-santa-fe",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Un chico de 12 está en terapia tras un ataque en el Parque del Sur",
-   "resumen": "Jugaba a la pelota cuando un hombre le golpeó la cabeza contra el cemento. Lo operaron y su pronóstico es reservado. No hay detenidos.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/policiales/brutal-ataque-a-un-chico-de-12-anos-en-santa-fe-esta-en-terapia-y-buscan-testigos-del-hecho-20261228-0039.html",
-   "fecha": "2026-12-28T12:42:00-03:00",
-   "tanda": "2026-12-28-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Estuviste el domingo en el Parque del Sur? Si viste algo, avisá a la fiscalía",
-    "datoLocal": "Fue en la ciudad de Santa Fe, el domingo entre las 18 y las 19, cerca de 3 de Febrero y Pedro Candioti.",
-    "ideaNota": "Consultar a la fiscalía qué muestran las cámaras y cómo pueden declarar los testigos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798473047413/sites/rosario3/img/2026/12/28/parque_del_sur_santa_fe.jpg_506286608.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/06/01/dLnxOeBNz_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Manuel Fabatia / El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2025/09/17/dnw0JHLdF_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/10/07/wDp4yYCAU_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-nino-12-parque-del-sur-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mspark0 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo sigue la búsqueda",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo está",
-     "titular": "Sedado por al menos 48 horas",
-     "texto": "Tiene una **fractura de cráneo** y los médicos le sacaron sangre acumulada. Está en el **Hospital de Niños**. Su abuelo contó que seguirá **sedado** al menos dos días."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Buscan a un hombre de ropa oscura",
-     "texto": "La familia habla de un hombre joven, de **1,80 metros** y pelo negro. No se conoce el motivo. El fiscal **Federico Cecchini** pidió las **cámaras** y busca testigos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-central-defensa-prioridad-mercado",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Central busca defensores: se fue Ávila y suena Martínez Quarta",
-   "resumen": "Con Ávila de vuelta en Ajax y Ovando en la vidriera, la zaga es lo primero a reforzar. Almirón sigue de vacaciones, en contacto con los dirigentes.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/en-juego/rosario-central/central--sin-apuro-pero-con-un-plan--la-zaga-central-es-la-prioridad_a6b3278f481a76202176fe6e0",
-   "fecha": "2026-12-28T12:24:00-03:00",
-   "tanda": "2026-12-28-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A qué defensor traerías para la Libertadores?",
-    "datoLocal": "El plantel vuelve en los primeros días de enero y el Apertura arranca el fin de semana del 24.",
-    "ideaNota": "Preguntar a hinchas en Arroyito qué puesto reforzarían primero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/fbaf591809cd480ddf1637f8b1af1b4f/adjuntos/203/imagenes/103/615/0103615788/almicml.jpeg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e72666b50901a96f2d86c1f77510dd69/adjuntos/203/imagenes/103/615/0103615822/642x0/smart/julian-fernandez-termino-el-prestamo-central-y-regresa-new-york-city-el-canalla-perdio-un-extremo.jpg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/3890b51010f3108fee411751c7940dfa/adjuntos/203/imagenes/103/615/0103615659/642x0/smart/ovando-fue-uno-los-mejores-central-y-tambien-del-futbol-argentino-se-asento-rapidamente-al-ritmo-primera.jpg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Pablo D. Flores / CC BY-SA 3.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes se van y quiénes suenan",
-   "carrusel": [
-    {
-     "etiqueta": "Las salidas",
-     "titular": "Cinco contratos terminan el jueves",
-     "texto": "El **31 de diciembre** vencen Soto, Komar, Ciccioli, Segovia y **Pol Fernández**. También se fue **Julián Fernández**, que vuelve a New York City."
-    },
-    {
-     "etiqueta": "Los nombres",
-     "titular": "Ovando vale 10 millones de dólares",
-     "texto": "Es lo que pide Central, que no quiere venderlo dentro del país. Para el ataque suenan **Jordy Caicedo** y **Uvita Fernández**. Nada está cerrado."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-cromanon-22-anos-fontanet-homenaje",
    "cat": "noticias-am",
    "volanta": "CROMAÑÓN",
@@ -2260,160 +2512,6 @@
    ]
   },
   {
-   "id": "2026-12-28-javkin-reeleccion-schmuck",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Javkin no descarta otro mandato y ya nombró a su preferida",
-   "resumen": "El intendente dijo que tiene ganas de seguir, pero que antes lo va a charlar con el gobernador. Si no es él, su favorita es María Eugenia Schmuck.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/politica/el-futuro-politico-de-javkin-a-la-ciudad-le-viene-bien-una-continuidad-no-necesariamente-con-los-mismos-nombres-propios-20261228-0031.html",
-   "fecha": "2026-12-28T11:51:00-03:00",
-   "tanda": "2026-12-28-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué debería tener el próximo intendente o la próxima intendenta de Rosario?",
-    "datoLocal": "Las listas para competir por la intendencia se cierran en febrero.",
-    "ideaNota": "Preguntar en distintos barrios qué le pedirían a quien gobierne desde 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798469808667/sites/rosario3/img/2026/12/28/javkin1.jpg_928314581.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elmonterizo.com/storage/articles/269811.webp",
-     "fuente": "El Monterizo",
-     "credito": "El Monterizo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.letrap.com.ar/p/28c2ee2bb2480af4c6580281c56cd35e/adjuntos/349/imagenes/100/005/0100005259/1200x630/smart/maria-eugenia-schmuck.jpg",
-     "fuente": "Letra P",
-     "credito": "Letra P",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.letrap.com.ar/p/184db82b79e6ebf7ef165d9d9d3fc767/adjuntos/349/imagenes/100/158/0100158294/1260x0/smart/javkin-schmuck-concejopng.png",
-     "fuente": "Letra P",
-     "credito": "Letra P",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-javkin-reeleccion-schmuck-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Studio_Iris / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué define su futuro",
-   "carrusel": [
-    {
-     "etiqueta": "Qué dijo",
-     "titular": "Ganas tiene, decisión todavía no",
-     "texto": "En **Radio 2** planteó que a la ciudad le conviene la continuidad, aunque puede ser con otros nombres. Mencionó a **Schmuck**, presidenta del Concejo."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Listas en febrero, el río ahora",
-     "texto": "El cierre de listas es en **febrero**. Mientras tanto, dijo que la prioridad es **El Niño** y el Paraná, y pidió no tirar basura en los desagües."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-faravelli-conferencia-newells",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Faravelli volvió a Newell’s: “Es el desafío más importante”",
-   "resumen": "El rosarino de 33 años habló en Bella Vista como primer refuerzo de Berizzo. Va a usar la 8 y ya piensa en el clásico de febrero.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/lorenzo-faravelli-es-el-desafio-mas-importante-mi-carrera-n10299834.html",
-   "fecha": "2026-12-28T11:31:00-03:00",
-   "tanda": "2026-12-28-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le puede dar Faravelli al Newell’s de Berizzo?",
-    "datoLocal": "El clásico rosarino se juega el 14 de febrero en el Coloso, después de las tres primeras fechas.",
-    "ideaNota": "Hablar con hinchas que lo vieron debutar y con quienes lo formaron en inferiores"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/0d91a98d6e3ba35d6e6777bb4236ea4b/adjuntos/203/imagenes/103/617/0103617232/image-5.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798466630912/sites/rosario3/img/2026/12/28/faravelli.jpg_982625323.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/faravelli-camiseta-8-819x1024.jpg",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/faravelli-conferencia2-1024x683-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798466673229/sites/rosario3/img/2026/12/28/entrenamiento_newells_2.jpg_760710429.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-faravelli-conferencia-newells-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Legentheri / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué dijo del clásico y de Berizzo",
-   "carrusel": [
-    {
-     "etiqueta": "La vuelta",
-     "titular": "Once años después, otro jugador",
-     "texto": "Contó que ahora es un volante **mixto** y que está más maduro. Llegó libre desde **Necaxa**, de México, y firmó por **dos temporadas**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Un mes de trabajo y a jugar",
-     "texto": "El Apertura arranca el fin de semana del **24 de enero**. Para el clásico del **14 de febrero** quiere darle una alegría a la gente en el Coloso."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-inmobiliario-santa-fe-descuento-2027",
    "cat": "ahora",
    "volanta": "SANTA FE",
@@ -2467,112 +2565,6 @@
      "etiqueta": "El extra",
      "titular": "Otro 35% por pago anual",
      "texto": "Quien pague 2027 de una vez suma **35%**. Se podrá hacer desde principios de febrero y hasta el **22 de febrero**, el primer vencimiento."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-cuba-rompe-relaciones-eeuu",
-   "cat": "ahora",
-   "volanta": "CUBA",
-   "titulo": "Cuba rompió relaciones con Estados Unidos después del bombardeo",
-   "resumen": "Lo anunció el canciller Bruno Rodríguez, que además negó que haya conversaciones con Washington. Trump había dicho lo contrario.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/",
-   "fecha": "2026-12-28T11:15:00-03:00",
-   "tanda": "2026-12-28-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés que el conflicto puede escalar?",
-    "datoLocal": "Si tenés un vuelo que pasa por la isla, consultá: EE.UU. y la UE prohibieron a sus aerolíneas sobrevolar Cuba.",
-    "ideaNota": "Hablar con cubanos que viven en Rosario y con agencias de viaje sobre los pasajes a la isla"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://dsn.pe/wp-content/uploads/2026/12/Canciller-cubano-Bruno-Rodriguez-anuncia-la-ruptura-de-relaciones-diplomaticas-con-Estados-Unidos-tras-el-ataque-a-La-Habana.webp",
-     "fuente": "DSN",
-     "credito": "DSN",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.enfoquenoticias.com.mx/api/media/file/screenshot-2026-12-28-080255-1200x900.webp?prefix=media",
-     "fuente": "ENfoque Noticias",
-     "credito": "ENfoque Noticias",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-cuba-rompe-relaciones-eeuu-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: katyocana79 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué cambia desde hoy",
-   "carrusel": [
-    {
-     "etiqueta": "La ruptura",
-     "titular": "Se corta un vínculo retomado en 2015",
-     "texto": "La Habana dispuso la salida de los **diplomáticos** estadounidenses; el plazo no está definido. El lazo se había restablecido en **julio de 2015**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "La ONU y los vuelos",
-     "texto": "Cuba pidió que se reúna de urgencia el **Consejo de Seguridad**. El aviso europeo para no volar sobre la isla rige hasta el **4 de enero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-rosarino-muerto-puerto-boyaca",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Mataron en Colombia a un artesano rosarino de barrio Las Delicias",
-   "resumen": "Leonardo Ezequiel Oliva fue atacado con un arma blanca en Puerto Boyacá. Hay un detenido y la familia intenta repatriar el cuerpo.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/un-argentino-murio-en-colombia-sin-poder-reencontrarse-con-su-familia-era-oriundo-de-rosario-y-buscan-repatriarlo-20261228-0021.html",
-   "fecha": "2026-12-28T09:16:00-03:00",
-   "tanda": "2026-12-28-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo conocías? Dejale un mensaje a la familia",
-    "datoLocal": "Su papá contó en redes que era de barrio Las Delicias.",
-    "ideaNota": "Hablar con la familia en Las Delicias, si quiere, y averiguar qué trámites y costos tiene la repatriación"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798460156940/sites/rosario3/img/2026/12/28/leon_artesano.jpg_928314580.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-rosarino-muerto-puerto-boyaca-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: marcelot87 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la historia de Leonardo",
-   "carrusel": [
-    {
-     "etiqueta": "Quién era",
-     "titular": "Vivía de sus piezas de alambre",
-     "texto": "Allá le decían **“El Argentino”** o León. En **2024** su caso se volvió viral en **Medellín**, cuando contaba que buscaba a su familia. Entonces dijo tener 34 años."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Un detenido y muchas dudas",
-     "texto": "El ataque fue el **sábado**, cerca de la iglesia San Pedro Claver. Los vecinos hablan de un hecho de **intolerancia**, pero el motivo no está confirmado. El sospechoso es **extranjero**."
     }
    ]
   }
