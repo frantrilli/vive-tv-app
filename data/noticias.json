@@ -1,7 +1,355 @@
 {
- "actualizado": "2026-12-28T07:18:34-03:00",
- "tanda": "2026-12-28-0718",
+ "actualizado": "2026-12-28T08:17:54-03:00",
+ "tanda": "2026-12-28-0817",
  "items": [
+  {
+   "id": "2026-12-28-once-detenidos-celulares-las-flores",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Robo en una fiesta de zona sur: 11 detenidos y 14 celulares",
+   "resumen": "Dos jóvenes denunciaron que les sacaron los teléfonos en una fiesta en Muñoz al 600. La policía secuestró además seis motos y un revólver, pero los equipos denunciados no aparecieron.",
+   "fuente": "Infocielo",
+   "url": "https://www.infocielo.com/santa-fe/detuvieron-a-11-personas-por-robos-a-mano-armada-en-la-zona-sur-y-secuestraron-motos-y-celulares",
+   "fecha": "2026-12-28T07:07:00-03:00",
+   "tanda": "2026-12-28-0817",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te robaron el celular alguna vez en una fiesta? Contanos",
+    "datoLocal": "Fue en barrio Las Flores. Si te robaron el teléfono, tené a mano el IMEI para hacer la denuncia.",
+    "ideaNota": "Consultar en la comisaría 16ª si hay dueños que reconocieron alguno de los celulares"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://algoencomun.com.ar/wp-content/uploads/2026/12/6.1-2.jpg",
+     "fuente": "Algo en Común",
+     "credito": "Algo en Común",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://algoencomun.com.ar/wp-content/uploads/2026/12/6.4-1024x576.jpg",
+     "fuente": "Algo en Común",
+     "credito": "Algo en Común",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://algoencomun.com.ar/wp-content/uploads/2026/12/6.5-1024x576.jpg",
+     "fuente": "Algo en Común",
+     "credito": "Algo en Común",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-once-detenidos-celulares-las-flores-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: zerotake / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá todo lo que secuestraron",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "Seis motos y un revólver calibre 38",
+     "texto": "El Comando Radioeléctrico demoró a **11 personas**, entre ellas dos adolescentes de **15 y 16 años**. También secuestró **14 celulares**, varios de ellos iPhone."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Los teléfonos denunciados no están",
+     "texto": "Los **dos equipos** de las víctimas siguen sin aparecer. Resta definir **qué hizo cada uno** de los detenidos y de quiénes son los demás celulares."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-autopista-arocena-sigue-reducida",
+   "cat": "alerta",
+   "volanta": "AUTOPISTA",
+   "titulo": "Autopista a Rosario: sigue el agua en Arocena y no hay fecha",
+   "resumen": "El carril lento continúa tapado entre los kilómetros 102 y 103. Se puede pasar con precaución, pero Seguridad Vial no arriesga cuándo se normaliza.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/autopista-rosario-santa-fe-continua-la-calzada-reducida-en-arocena-y-no-hay-fecha-de-normalizacion_625447",
+   "fecha": "2026-12-28T08:02:00-03:00",
+   "tanda": "2026-12-28-0817",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajás hoy por la autopista? Contanos cómo la encontraste",
+    "datoLocal": "Afecta a quienes vienen de Santa Fe a Rosario. La alternativa es bajar en Coronda y seguir por la ruta 11 hasta Arocena.",
+    "ideaNota": "Hacer el recorrido por la ruta 11 y comparar cuánto se tarda"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/212234b3e4870175defb5276fcc299f3/adjuntos/268/imagenes/003/982/0003982645/1200x675/smart/autopista-rosario-santa-fe-arroyo-colastine.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/bc87968a-dedb-44d3-a485-27516a4e0a65.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/54bfb10252663f23c83e1d5a668b7f89/adjuntos/268/imagenes/003/982/0003982636/1200x0/smart/arroyo-colastine-1.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/ebd5ae42a7e0a25a125374cfa0fda62e/adjuntos/268/imagenes/003/982/0003982638/1200x0/smart/arroyo-colastine-3.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-autopista-santa-fe-arocena-colastine-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: hpgruesen / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por dónde podés desviarte",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo está hoy",
+     "titular": "La situación mejoró muy poco",
+     "texto": "La reducción es **mano a Rosario**, a la altura de Arocena. La **Guardia Provincial** ordena el paso y pide bajar la velocidad. **No hay corte total**."
+    },
+    {
+     "etiqueta": "Otras rutas",
+     "titular": "Paso alternado en la ruta 1",
+     "texto": "En **Saladero Cabal**, kilómetro 122 de la ruta 1, se circula por turnos por el bombeo de agua. También hay complicaciones en la zona de **Esperanza y Franck**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cuba-trump-quieren-hablar-reacciones",
+   "cat": "ahora",
+   "volanta": "CUBA",
+   "titulo": "Trump dice que Cuba “quiere hablar” y el ataque divide al mundo",
+   "resumen": "El presidente de Estados Unidos aseguró que La Habana se comunicó tras el bombardeo. Rusia e Irán lo condenaron; Brasil, México y Canadá también tomaron posición.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/politica/de-iran-a-milei--las-reacciones-al-ataque-de-ee-uu--contra-cuba_a6b3234d481a7620217642cad",
+   "fecha": "2026-12-28T07:22:00-03:00",
+   "tanda": "2026-12-28-0817",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué postura tendría que tomar la Argentina?",
+    "datoLocal": "Milei había respaldado el domingo la “liberación” del pueblo cubano y se ofreció a ayudar.",
+    "ideaNota": "Consultar a especialistas en relaciones internacionales de la UNR qué puede pasar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/YUM3OLA3VNFKBMRMMEBBMZRIZ4.jpg?auth=5242c8cef5e6220b5ee266fc4cbfb84adfac8900b0aaf138dd2344d801273078&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Adalberto Roque / AFP",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/VKWMGCPLVJE4FM65QZZRA5K77I.JPG?auth=6c0c6eb5a2e5640450f6453815ae4f0b84f7a27d640437ce3c49e7d47b7b10b9&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/U2UCQQJSOVGTXJYKUAKQ767SCA.JPG?auth=73f7cdd80938dc06b4cc8752bd1e3384500565671836f126716d9d4c55142fac&smart=true&width=1200&height=830&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-cuba-trump-quieren-hablar-reacciones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Evgeny / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué dijo cada país",
+   "carrusel": [
+    {
+     "etiqueta": "En contra",
+     "titular": "Rusia habla de una agresión",
+     "texto": "El Kremlin sostuvo que **no hubo provocación** e Irán lo llamó un **crimen**. Para un ministro de **Brasil**, el golpe afecta la soberanía de toda América Latina."
+    },
+    {
+     "etiqueta": "Piden calma",
+     "titular": "México y Canadá apelan al diálogo",
+     "texto": "México reclamó **diplomacia** y Canadá, **respeto al derecho internacional**. Italia espera que no haya **escalada**. Lo del contacto cubano es, por ahora, la versión de **Trump**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-miami-festejo-ataque-cuba",
+   "cat": "viral",
+   "volanta": "MIAMI",
+   "titulo": "Banderas y bocinazos: Miami festejó de madrugada el ataque a Cuba",
+   "resumen": "Cientos de personas se juntaron frente al restaurante Versailles, en la Pequeña Habana, apenas se conoció la operación militar. Hay varios videos en redes.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/little-havana-el-barrio-cubano-de-miami-festejo-a-la-madrugada-los-bombardeos-de-trump-sobre-la-habana/",
+   "fecha": "2026-12-28T07:35:00-03:00",
+   "tanda": "2026-12-28-0817",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué te generan estas imágenes?",
+    "datoLocal": "El punto de reunión fue el restaurante Versailles, en la Pequeña Habana, el barrio cubano de Miami.",
+    "ideaNota": "Preguntarles a cubanos que viven en Rosario cómo vieron los festejos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://sandia.datanubex.uk/wp-content/uploads/2026/12/6c7908bffb61429fae9cb1d01ea98530b7b5b22fw.jpg",
+     "fuente": "La Patilla",
+     "credito": "EFE / Alicia Civita",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://sandia.datanubex.uk/wp-content/uploads/2026/12/27d6360edb8d91d426fa76eabdf35812b6cb1186w.jpg",
+     "fuente": "La Patilla",
+     "credito": "EFE / Alicia Civita",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/941d80d5-3c71-4c64-87a0-a6b44240c9ec.jpg?width=1200&height=797",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-miami-festejo-ataque-cuba-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: David_Peterson / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://x.com/MarioJPenton/status/2137482569474245067",
+    "plataforma": "X",
+    "autor": "@MarioJPenton",
+    "credito": "Video: @MarioJPenton en X",
+    "nota": "Posteo de un periodista cubano insertado en la nota de La Razón (México); revisar el video antes de bajarlo"
+   },
+   "carruselBajada": "Mirá cómo fue la madrugada",
+   "carrusel": [
+    {
+     "etiqueta": "La escena",
+     "titular": "Cacerolas a las tres y media",
+     "texto": "Una periodista de la TV local contó que a las **3.30** la gente ya golpeaba **cacerolas** en la calle. Se vieron banderas de **Cuba y de Estados Unidos**."
+    },
+    {
+     "etiqueta": "La otra cara",
+     "titular": "El ataque también cosechó rechazos",
+     "texto": "Mientras Miami celebraba, **Rusia e Irán** condenaban la operación. En el Congreso de Estados Unidos hubo legisladores que reclamaron **autorización previa**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-spaggiari-sentencia-miercoles",
+   "cat": "noticias",
+   "volanta": "RAFAELA",
+   "titulo": "Megaestafa en Rafaela: el miércoles sale el fallo a los Spaggiari",
+   "resumen": "La sentencia estaba prevista para este lunes y pasó al 30 de diciembre a las 12. La Fiscalía pide casi 25 años de prisión para los hermanos Matías y Fernando.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/se-acerca-el-final-del-juicio-del-siglo-rafaela-se-conoce-esta-semana-la-sentencia-al-grupo-spaggiari-n681257",
+   "fecha": "2026-12-28T06:08:00-03:00",
+   "tanda": "2026-12-28-0817",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alguna vez te ofrecieron una inversión demasiado buena?",
+    "datoLocal": "En Rafaela lo llaman “el juicio del siglo”: la acusación habla de más de 500 estafas. La lectura es en los tribunales de esa ciudad.",
+    "ideaNota": "Explicar con un abogado o contador cómo detectar un esquema ponzi"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/235b3165b786e7a154dbdc28cdb528af/adjuntos/268/imagenes/003/971/0003971769/1200x0/smart/juicio-al-grupo-spaggiari-2.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261221-WA0015.jpg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/388a03514dc94ccb98b5a7c6a5438eaf/adjuntos/268/imagenes/003/960/0003960168/1200x0/smart/matias-y-fernando-spaggiari-los-directivos-la-firma-investigada-multiples-estafas.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/87a6e88a22d99ece20e6992002dcacf1/adjuntos/268/imagenes/003/972/0003972008/1200x0/685x155:705x175/tribunales-rafaela-dsc03959_mth_1200.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Maiquel Torcatt / Aire Digital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-spaggiari-sentencia-miercoles-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los números de la causa",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "Un presunto esquema ponzi",
+     "texto": "El perjuicio rondaría los **10 millones de dólares**, más **235 millones de pesos** y miles de euros. Los hermanos están señalados como jefes de una **asociación ilícita**."
+    },
+    {
+     "etiqueta": "Las penas pedidas",
+     "titular": "Hay otras dos mujeres acusadas",
+     "texto": "Para la madre, **Mirta Condotto**, piden **8 años y 4 meses**. Para Carolina Schaberger, **4 años y 9 meses**. El juicio había empezado el **8 de octubre**."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-kiosquero-disparos-chicos-noroeste",
    "cat": "noticias",
@@ -530,6 +878,14 @@
      "credito": "Foto: elle_kh / Pixabay",
      "licencia": "libre",
      "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9fd36b45f54b3ab44008fa015680d922/adjuntos/203/imagenes/102/888/0102888068/_a0691.JPG",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
     }
    ],
    "carruselBajada": "Enterate cómo viene el 31 en la ciudad",
@@ -1051,177 +1407,6 @@
    ]
   },
   {
-   "id": "2026-12-28-policias-ciudad-balearon-auto-ezeiza",
-   "cat": "noticias",
-   "volanta": "POLICIALES",
-   "titulo": "Dos policías porteños, detenidos por balear un auto en Ezeiza",
-   "resumen": "Estaban de civil. En el otro auto iban un joven de 19 años y sus acompañantes, y nadie resultó herido. La causa es por tentativa de homicidio.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/seguridad/policias-de-la-ciudad-que-estaban-de-civil-dispararon-contra-un-auto-en-el-que-iban-tres-jovenes-nid27122026/",
-   "fecha": "2026-12-27T21:36:00-03:00",
-   "tanda": "2026-12-28-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te tocó vivir una discusión de tránsito que se fue de las manos?",
-    "datoLocal": "Pasó en Ezeiza y la nota no menciona a rosarinos. Dato útil: las cámaras del municipio detectaron el ataque y avisaron a un patrullero.",
-    "ideaNota": "Consultar a especialistas de Rosario cómo actuar ante una pelea de tránsito"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/patrulleros-de-la-policia-de-la-ciudad-de-buenos-FJAA47YM4BBCHPUHU3FVHQNEKM.jpeg?auth=e7f7dfb399cda35830d977af455943f2b98ea1a4bb458345e1dcaabfc119b54d&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Archivo / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/6OORBFYHVJH4JNQJBMWEGUVPGY.jpg?auth=2d46dbf11c67e4224ac55b40f5931c852b2f834926370dbf0ae24043ae91fa60&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-policias-ciudad-balearon-auto-ezeiza-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dicen los policías",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "Cuatro vainas y dos impactos en el auto",
-     "texto": "Los detenidos tienen **22 y 25 años**. Según el parte policial, el de 22 disparó varias veces contra un **Volkswagen Bora**."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "El motivo todavía no está confirmado",
-     "texto": "Ellos dicen que el Bora los **rozó y se fue**, y que por eso lo siguieron. Los medios difieren en cuántos acompañantes había y en sus edades."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-papa-leon-xiv-perro-max",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Max, el cachorro blanco que viviría con el papa León XIV",
-   "resumen": "Es un chow chow que le habrían regalado en su viaje a Perú. Lo contó la TV italiana y el Vaticano todavía no lo confirmó.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/mundo/el-papa-leon-xiv-tiene-un-perro-max-el-nuevo-habitante-del-vaticano_625392",
-   "fecha": "2026-12-27T21:15:00-03:00",
-   "tanda": "2026-12-28-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tu mascota también manda en casa? Mandanos su foto",
-    "datoLocal": "No hay un dato rosarino en la nota. El gancho local son las mascotas de la audiencia: sirve para pedir fotos.",
-    "ideaNota": "Armar un álbum con las mascotas de los rosarinos que se llaman Max"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/2760f880-39e5-453e-928c-94192211a242.jpg?width=1200&height=912",
-     "fuente": "Cadena 3",
-     "credito": "TG5 / Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/03/2NAfcbTUP_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Guglielmo Mangiapane / Reuters",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/28/ZCo67TPoO_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-papa-leon-xiv-perro-max-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: JerOme82 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la regla que estaría rompiendo",
-   "carrusel": [
-    {
-     "etiqueta": "Dónde vive",
-     "titular": "En el Palacio Apostólico",
-     "texto": "Según la versión italiana, comparte el departamento con el Papa, sus **dos secretarios** y las religiosas que lo asisten, desde hace **varias semanas**."
-    },
-    {
-     "etiqueta": "La regla",
-     "titular": "Una norma de Pablo VI no permite mascotas",
-     "texto": "La recordó el diario **La Stampa**. A León XIV ya le habían regalado otro animal: un **caballo árabe**, en octubre de 2025."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-quini-6-sorteo-3438-vacante",
-   "cat": "ahora",
-   "volanta": "QUINI 6",
-   "titulo": "Quini 6: 62 apostadores ganaron más de 7 millones cada uno",
-   "resumen": "Fue en el Siempre Sale del domingo. Nadie acertó los seis números en las otras modalidades y el miércoles se juegan más de 9.900 millones de pesos.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/resultados-del-quini-6-sorteo-3438-dejo-pozos-vacantes-y-62-ganadores-en-siempre-sale_625399",
-   "fecha": "2026-12-27T22:12:00-03:00",
-   "tanda": "2026-12-28-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué es lo primero que harías si ganás el Quini?",
-    "datoLocal": "Las notas no dicen de qué ciudades son los 62 ganadores. El próximo sorteo es este miércoles.",
-    "ideaNota": "Recorrer agencias de Rosario y preguntar qué números juega la gente para fin de año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/197c3a33-df02-4c55-9c56-8652de77ae2f.jpg?width=1200&height=675",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-quini-6-sorteo-3438-vacante-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: PauloDiniz / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números que salieron",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Tradicional y Segunda, sin ganadores",
-     "texto": "Tradicional: **02-20-24-28-32-39**. La Segunda: **01-09-17-31-32-37**. Ninguna tuvo seis aciertos."
-    },
-    {
-     "etiqueta": "Los otros",
-     "titular": "Revancha vacante y 62 con premio",
-     "texto": "Revancha: **11-14-15-16-34-45**. Siempre Sale: **03-09-18-26-36-44**, con 62 boletas de cinco aciertos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-incendio-puente-venesia",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1413,71 +1598,6 @@
      "etiqueta": "Qué hacer",
      "titular": "Cuidar lo que hay en el tanque",
      "texto": "La empresa pide usar con cuidado la **reserva** de cada casa. Si al volver sale **turbia**, hay que dejarla correr unos minutos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-catt-rosario-ley-cabotaje",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Gremios del transporte de Rosario, contra la ley de cabotaje",
-   "resumen": "La CATT regional cuestionó la norma que abre el transporte de cargas a barcos extranjeros y apuntó a los legisladores que la votaron.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/confederacion-del-transporte-de-rosario-lamento-la-aprobacion-de-la-modificacion-de-la-ley-de-cabotaje-impulsada-por-el-gobierno-nacional/",
-   "fecha": "2026-12-27T17:27:00-03:00",
-   "tanda": "2026-12-27-2217",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Barcos extranjeros para cargas internas: a favor o en contra?",
-    "datoLocal": "La CATT Rosario reúne a los gremios del transporte de la ciudad y la región. Sostiene que la ley pone en riesgo la Marina Mercante.",
-    "ideaNota": "Ir al puerto y escuchar las dos campanas: trabajadores embarcados y empresas que mueven carga"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/rosario-reforma-1.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/9b5c4d131e2a41dce56946d1af91f041/adjuntos/239/imagenes/043/851/0043851491/730x0/717x244:737x264/marina-mercante.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/063cac931188ff5d0088d3e3ff3bff23/adjuntos/239/imagenes/043/851/0043851489/655x368/678x364:698x384/marina-mercante.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-catt-rosario-ley-cabotaje-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: analogicus / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué cambia con la ley",
-   "carrusel": [
-    {
-     "etiqueta": "La ley",
-     "titular": "Salió con 137 votos a favor",
-     "texto": "Diputados le dio sanción definitiva con **137 a 102**. Los buques extranjeros ya no necesitarán un **permiso especial**: alcanza con avisar antes, según Ámbito."
-    },
-    {
-     "etiqueta": "El reclamo",
-     "titular": "“Un día triste para la Argentina”",
-     "texto": "Así lo definió la **CATT**. Teme que se pierda **soberanía logística** y pide recordar **quiénes votaron** a favor."
     }
    ]
   },
@@ -2111,79 +2231,6 @@
      "etiqueta": "Depende de ventas",
      "titular": "Ovando e Ibarra mueven el plan",
      "texto": "Una oferta fuerte por **Ovando** obligaría a buscar zagueros. Si se va **Franco Ibarra**, haría falta un volante central. También se sigue de cerca a **Campaz** y Cantizano."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-autopista-santa-fe-arocena-colastine",
-   "cat": "alerta",
-   "volanta": "AUTOPISTA",
-   "titulo": "Autopista Santa Fe-Rosario: un carril menos por un arroyo desbordado",
-   "resumen": "El Colastiné se salió de su cauce en Arocena y quedó inhabilitado el carril lento hacia Rosario. Se puede circular, pero no hay fecha para que todo vuelva a la normalidad.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-region/alerta-la-autopista-rosario-santa-fe-un-arroyo-desbordo-y-obligo-reducir-la-calzada-n10299763.html",
-   "fecha": "2026-12-27T17:47:00-03:00",
-   "tanda": "2026-12-27-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajaste hoy por la autopista? Contanos cómo está",
-    "datoLocal": "Afecta a quienes vuelven a Rosario desde Santa Fe: la reducción está en el kilómetro 103, a la altura de Arocena.",
-    "ideaNota": "Mostrar cómo está el tramo de Arocena y hablar con quienes hacen ese viaje todos los días"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/1d7fdda8f1fe603e7222196add4b5b9a/adjuntos/203/imagenes/103/615/0103615906/1200x675/smart/imagecolstine.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/84742637c971be8705b55b78646270a1/adjuntos/268/imagenes/002/512/0002512862/1200x675/smart/autopista-rosario-santa-fe-arocena-aliviador-arroyo-colastine-1jpg.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lt9.com.ar/wp-content/uploads/2026/10/1200x675-44.jpg",
-     "fuente": "LT9",
-     "credito": "LT9",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/95c6685a4cf28e864c045be0fdab2499/adjuntos/268/imagenes/002/512/0002512883/autopista-rosario-santa-fe-arocena-aliviador-arroyo-colastine-3jpg.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-autopista-santa-fe-arocena-colastine-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: hpgruesen / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá en qué tramo hay que frenar",
-   "carrusel": [
-    {
-     "etiqueta": "Dónde",
-     "titular": "Kilómetro 103, hacia Rosario",
-     "texto": "El **carril lento** está cerrado en **Arocena**, departamento San Jerónimo. La recomendación es bajar la velocidad y respetar las señales. El tránsito **no está cortado**."
-    },
-    {
-     "etiqueta": "También ojo acá",
-     "titular": "Obras y un ingreso cerrado",
-     "texto": "Entre los **km 31 y 34** se trabaja en el tercer carril. Además, en el **km 30** no se puede entrar desde la **ruta 91** hacia Santa Fe. Consultas: **0800 122 0140**."
     }
    ]
   },
