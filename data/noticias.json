@@ -1,7 +1,477 @@
 {
- "actualizado": "2026-12-28T12:20:00-03:00",
- "tanda": "2026-12-28-1220",
+ "actualizado": "2026-12-28T13:20:00-03:00",
+ "tanda": "2026-12-28-1320",
  "items": [
+  {
+   "id": "2026-12-28-centro-salud-fonavi-tercer-robo",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Tercer robo en un mes al centro de salud Fonavi de Rouillon",
+   "resumen": "Esta vez rompieron una persiana y una reja para entrar al consultorio de pediatría. No se llevaron nada, pero dejaron destrozos.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/tres-robos-en-menos-de-un-mes-en-el-centro-de-salud-fonavi-de-rosario-pid2575758",
+   "fecha": "2026-12-28T12:53:00-03:00",
+   "tanda": "2026-12-28-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te atendés ahí? Contanos cómo afectan los robos al barrio",
+    "datoLocal": "Es el Centro de Salud Nº 13, en Rouillon al 3600. Sigue abierto con pediatría, odontología y clínica general.",
+    "ideaNota": "Ir al centro de salud y hablar con pacientes y trabajadores sobre qué les falta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-28-125243-6b32860722e98.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/11/centro-6b0a2816a4913.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-centro-salud-fonavi-tercer-robo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Sohidullah007 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de todo lo que ya le robaron",
+   "carrusel": [
+    {
+     "etiqueta": "Lo anterior",
+     "titular": "Remedios, aires y ventiladores",
+     "texto": "En los otros dos robos faltaron **medicación psicotrópica**, un microondas, **aires acondicionados** y ventiladores. Hasta arrastraron una heladera a la sala de espera."
+    },
+    {
+     "etiqueta": "La seguridad",
+     "titular": "Con rejas, alarma y vigilancia",
+     "texto": "El predio ya tiene **rejas, alarma y vigilancia nocturna**, y aun así volvieron a entrar por el patio de atrás. La atención **no se cortó**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-gigliani-uber-didi-registro",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Uber y DiDi no figuran en el registro municipal, dice Gigliani",
+   "resumen": "La concejala revisó la lista oficial de aplicaciones habilitadas y solo encontró las de taxis y remises. La nota no incluye respuesta del municipio ni de las empresas.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/politica/gigliani-denuncio-que-uber-y-didi-no-estan-inscriptas-y-que-el-municipio-no-las-controla_a6b32879f81a762021773c938",
+   "fecha": "2026-12-28T13:04:00-03:00",
+   "tanda": "2026-12-28-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿El municipio debería controlar ya a Uber y DiDi o darles más tiempo?",
+    "datoLocal": "En Nochebuena, un mismo recorrido llegó a $31.000 en Uber y $20.500 en DiDi, contra un máximo de $11.500 en taxi.",
+    "ideaNota": "Comparar en vivo cuánto sale el mismo viaje en taxi, Uber y DiDi"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a6c32bcf7da7830b4cce78ebf151b650/adjuntos/203/imagenes/103/615/0103615823/1200x675/smart/imageuber.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://flex-app.tadevel-cdn.com/hostname/www.rosarioplus.com/api/v1/image/article/6b32879f81a762021773c938/facebook?v=1118fdd6e89f2bb717ada6ba08ef93c5&s=caa955a3df06ffc031f4207ca3821745",
+     "fuente": "Rosario Plus",
+     "credito": "Radio UNR / Rosario Plus",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1793318323311/sites/rosario3/img/2026/10/29/uber_1.jpg_1825222445.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-gigliani-uber-didi-registro-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: taxipartner / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué les exige la ordenanza",
+   "carrusel": [
+    {
+     "etiqueta": "La regla",
+     "titular": "Un registro público y al día",
+     "texto": "La **ordenanza 10.953** creó un registro de plataformas que debe estar en la web de Movilidad y **actualizarse cada mes**, con los datos que declaran las empresas."
+    },
+    {
+     "etiqueta": "El cruce",
+     "titular": "Por ahora, sin multas",
+     "texto": "El secretario de Gobierno, **Sebastián Chale**, había dicho que no habrá sanciones en la **transición**. Gigliani critica que se celebre la norma sin exigir ese **primer paso**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-nino-12-parque-del-sur-santa-fe",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Un chico de 12 está en terapia tras un ataque en el Parque del Sur",
+   "resumen": "Jugaba a la pelota cuando un hombre le golpeó la cabeza contra el cemento. Lo operaron y su pronóstico es reservado. No hay detenidos.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/policiales/brutal-ataque-a-un-chico-de-12-anos-en-santa-fe-esta-en-terapia-y-buscan-testigos-del-hecho-20261228-0039.html",
+   "fecha": "2026-12-28T12:42:00-03:00",
+   "tanda": "2026-12-28-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estuviste el domingo en el Parque del Sur? Si viste algo, avisá a la fiscalía",
+    "datoLocal": "Fue en la ciudad de Santa Fe, el domingo entre las 18 y las 19, cerca de 3 de Febrero y Pedro Candioti.",
+    "ideaNota": "Consultar a la fiscalía qué muestran las cámaras y cómo pueden declarar los testigos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798473047413/sites/rosario3/img/2026/12/28/parque_del_sur_santa_fe.jpg_506286608.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/06/01/dLnxOeBNz_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Manuel Fabatia / El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2025/09/17/dnw0JHLdF_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/10/07/wDp4yYCAU_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-nino-12-parque-del-sur-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mspark0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo sigue la búsqueda",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo está",
+     "titular": "Sedado por al menos 48 horas",
+     "texto": "Tiene una **fractura de cráneo** y los médicos le sacaron sangre acumulada. Está en el **Hospital de Niños**. Su abuelo contó que seguirá **sedado** al menos dos días."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "Buscan a un hombre de ropa oscura",
+     "texto": "La familia habla de un hombre joven, de **1,80 metros** y pelo negro. No se conoce el motivo. El fiscal **Federico Cecchini** pidió las **cámaras** y busca testigos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-locales-vacios-barrios-record",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Uno de cada diez locales de los barrios de Rosario está vacío",
+   "resumen": "Son 178 sobre 1.626 en siete corredores comerciales, el nivel más alto desde diciembre de 2020. Lo midieron en noviembre el COCIR y la UNR.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/actualidad/economia-y-negocios/locales-vacios-en-rosario--ya-es-record-en-los-centros-comerciales-de-barrio-_a6b3270b181a76202176d9c75",
+   "fecha": "2026-12-28T12:58:00-03:00",
+   "tanda": "2026-12-28-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuántos negocios cerraron en tu cuadra este año?",
+    "datoLocal": "Alberdi tiene 15,4% de locales vacíos, Cafferata 15,2% y Fisherton 14,5%. Empalme Graneros es el más bajo, con 7%.",
+    "ideaNota": "Recorrer Alberdi y Empalme Graneros para comparar los dos extremos con sus comerciantes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Locales-en-Alquiler.jpg",
+     "fuente": "Conclusión",
+     "credito": "Salvador Hamoui / Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.letrap.com.ar/p/99cb105576b2a8dbfdce9e4a6272395d/adjuntos/349/imagenes/100/194/0100194309/1260x0/smart/centro-vacio-rosario.png",
+     "fuente": "Letra P",
+     "credito": "Letra P",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c8591566b1bbd6a62aa27010136d5cbd/adjuntos/203/imagenes/103/292/0103292359/1200x675/smart/locales-vacios-257.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-locales-vacios-barrios-record-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Lenzatic / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué barrios están peor",
+   "carrusel": [
+    {
+     "etiqueta": "Los barrios",
+     "titular": "Fisherton empeoró y Echesortu mejoró",
+     "texto": "**Fisherton** pasó de 12,3% a **14,5%** de locales vacíos. En cambio, **Echesortu** bajó de 11,8% a 10,6% y Tiro Suizo, de 8,9% a 7,1%."
+    },
+    {
+     "etiqueta": "Toda la ciudad",
+     "titular": "La peatonal Córdoba se recupera",
+     "texto": "En total hay **1.229 locales vacíos** de 9.599, el **12,8%**. La peatonal Córdoba bajó de 17,2% a **11,1%**, pero los shoppings subieron de 6,4% a 8,9%."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-central-defensa-prioridad-mercado",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Central busca defensores: se fue Ávila y suena Martínez Quarta",
+   "resumen": "Con Ávila de vuelta en Ajax y Ovando en la vidriera, la zaga es lo primero a reforzar. Almirón sigue de vacaciones, en contacto con los dirigentes.",
+   "fuente": "Rosario Plus",
+   "url": "https://www.rosarioplus.com/en-juego/rosario-central/central--sin-apuro-pero-con-un-plan--la-zaga-central-es-la-prioridad_a6b3278f481a76202176fe6e0",
+   "fecha": "2026-12-28T12:24:00-03:00",
+   "tanda": "2026-12-28-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué defensor traerías para la Libertadores?",
+    "datoLocal": "El plantel vuelve en los primeros días de enero y el Apertura arranca el fin de semana del 24.",
+    "ideaNota": "Preguntar a hinchas en Arroyito qué puesto reforzarían primero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/fbaf591809cd480ddf1637f8b1af1b4f/adjuntos/203/imagenes/103/615/0103615788/almicml.jpeg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e72666b50901a96f2d86c1f77510dd69/adjuntos/203/imagenes/103/615/0103615822/642x0/smart/julian-fernandez-termino-el-prestamo-central-y-regresa-new-york-city-el-canalla-perdio-un-extremo.jpg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3890b51010f3108fee411751c7940dfa/adjuntos/203/imagenes/103/615/0103615659/642x0/smart/ovando-fue-uno-los-mejores-central-y-tambien-del-futbol-argentino-se-asento-rapidamente-al-ritmo-primera.jpg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Pablo D. Flores / CC BY-SA 3.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes se van y quiénes suenan",
+   "carrusel": [
+    {
+     "etiqueta": "Las salidas",
+     "titular": "Cinco contratos terminan el jueves",
+     "texto": "El **31 de diciembre** vencen Soto, Komar, Ciccioli, Segovia y **Pol Fernández**. También se fue **Julián Fernández**, que vuelve a New York City."
+    },
+    {
+     "etiqueta": "Los nombres",
+     "titular": "Ovando vale 10 millones de dólares",
+     "texto": "Es lo que pide Central, que no quiere venderlo dentro del país. Para el ataque suenan **Jordy Caicedo** y **Uvita Fernández**. Nada está cerrado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-dolar-riesgo-pais-ataque-cuba",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "Dólar a $1.655 y riesgo país en 793 tras el ataque a Cuba",
+   "resumen": "En la Argentina la semana abrió casi sin cambios. Afuera cayeron los futuros de Wall Street, el oro y el bitcoin. Son valores de esta mañana.",
+   "fuente": "Diario Río Negro",
+   "url": "https://www.rionegro.com.ar/economia/dolar-y-riesgo-pais-el-oficial-abre-a-1-655-y-el-indice-se-mantiene-debajo-de-los-800-puntos-4850382/",
+   "fecha": "2026-12-28T10:17:00-03:00",
+   "tanda": "2026-12-28-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Comprás dólares para las vacaciones o pagás con tarjeta?",
+    "datoLocal": "El dólar tarjeta, el que se paga en consumos en el exterior, arrancó en $2.151,50.",
+    "ideaNota": "Preguntar en agencias de viaje de Rosario cómo pagan los que se van en enero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/11/Riesgo-pais-2.jpg",
+     "fuente": "Diario Río Negro",
+     "credito": "Diario Río Negro",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/wall-street-mercados-financieros-1024x576.avif",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-dolar-riesgo-pais-ataque-cuba-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pasja1000 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo abrió cada dólar",
+   "carrusel": [
+    {
+     "etiqueta": "Acá",
+     "titular": "El oficial no se movió",
+     "texto": "El **oficial** abrió a **$1.655** en el Banco Nación y el MEP, a $1.664,79. El **riesgo país** subió apenas 2 puntos, pero en diciembre acumula una baja de **192**."
+    },
+    {
+     "etiqueta": "Afuera",
+     "titular": "Wall Street y el bitcoin, en baja",
+     "texto": "Los futuros del **Nasdaq** perdían cerca de **1%** y el bitcoin, más de **2%**. El petróleo Brent rondaba los **90 dólares**, casi sin cambios."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cromanon-22-anos-fontanet-homenaje",
+   "cat": "noticias-am",
+   "volanta": "CROMAÑÓN",
+   "titulo": "A 22 años de Cromañón: homenaje con Pato Fontanet el miércoles",
+   "resumen": "Será el 30 de diciembre a las 17, al aire libre en el estadio Malvinas Argentinas de La Paternal. Lo organizan familiares y sobrevivientes.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/espectaculos/pato-fontanet-tocara-en-el-acto-homenaje-a-las-victimas-y-sobrevivientes-de-cromanon/12/2026/",
+   "fecha": "2026-12-28T11:00:00-03:00",
+   "tanda": "2026-12-28-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Dónde estabas cuando te enteraste de Cromañón?",
+    "datoLocal": "Es en Gutenberg 350, Buenos Aires. Si viajás desde Rosario, la entrada solidaria se saca antes por Eden Entradas.",
+    "ideaNota": "Buscar sobrevivientes o familiares de la región que quieran contar su historia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/FOntanet-.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/360340a250bd561b868dbd4172b30fba/adjuntos/368/imagenes/100/580/0100580503/1200x675/smart/pato-fontanet-excantante-callejeros-se-presento-este-lunes-30-diciembre-el-homenaje-los-20-anos-la-tragedia-cromanon-una-multitud-que-recordo-la-fecha-pesar-y-pedidos-justicia-las-victimas-foto-la-nacion.png",
+     "fuente": "Los Andes",
+     "credito": "La Nación / Los Andes",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.tiempoar.com.ar/wp-content/uploads/2025/12/web-frente-cromanon-telam.jpg",
+     "fuente": "Tiempo Argentino",
+     "credito": "Tiempo Argentino",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/adjuntos/368/migration/resizer/v2/WAJVLWTYM5ACLKKTMW46ZKQWXE.png?auth=847416826909b427d6fdccb297a8e4c91554cc600cebe6c4581be49b95d331de&width=1157&height=769",
+     "fuente": "Los Andes",
+     "credito": "La Nación / Los Andes",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://es.rollingstone.com/wp-content/uploads/2024/11/Cromanon-foto1-web.jpg",
+     "fuente": "Rolling Stone",
+     "credito": "Rolling Stone",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-cromanon-22-anos-fontanet-homenaje-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Myriams-Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/reel/DgqV_sZPn5Q/",
+    "plataforma": "Instagram",
+    "autor": "@nonoscuenten.nncc",
+    "credito": "Video: @nonoscuenten.nncc en Instagram",
+    "nota": "Reel de los organizadores, insertado en la nota de Crónica. Revisalo antes de usar: no se pudo abrir."
+   },
+   "carruselBajada": "Conocé quiénes tocan y cómo ir",
+   "carrusel": [
+    {
+     "etiqueta": "El acto",
+     "titular": "Varias bandas, una misma memoria",
+     "texto": "Además de **Fontanet**, excantante de Callejeros, están anunciados **Ojos Locos**, Autos Robados, Inoxidables y otros grupos. Organiza **No Nos Cuenten Cromañón**."
+    },
+    {
+     "etiqueta": "Las entradas",
+     "titular": "Para qué se usa la plata",
+     "texto": "Lo recaudado va a **asistencia en salud mental** y actividades de memoria. Cada entrada suma **5 kilos de alimentos** para comedores. Desde los **7 años** se necesita ticket."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-javkin-reeleccion-schmuck",
    "cat": "noticias",
@@ -1368,79 +1838,6 @@
    ]
   },
   {
-   "id": "2026-12-28-pdi-balance-rosario-2026",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "La PDI hizo 1.881 procedimientos en Rosario y detuvo a 173 personas",
-   "resumen": "Los datos van del 1° de enero al 21 de diciembre y son del Ministerio de Seguridad. En toda la provincia fueron 6.659 procedimientos.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/la-pdi-cerro-el-balance-2026-mas-6600-procedimientos-y-666-armas-secuestradas-n10299679.html",
-   "fecha": "2026-12-28T06:10:00-03:00",
-   "tanda": "2026-12-28-0921",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Notaste más operativos en tu barrio este año?",
-    "datoLocal": "Agosto y septiembre fueron los meses con más movimiento en la ciudad: 257 y 249 procedimientos.",
-    "ideaNota": "Preguntar en distintos barrios si los números se notan en la calle y pedirle a la PDI el detalle por zona."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c8484153859cc024cfbe98939cd27f8d/adjuntos/203/imagenes/103/615/0103615317/642x0/smart/pdi2.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798294525536/sites/rosario3/img/2026/12/26/whatsapp_image_2026-12-26_at_09_21_56.jpeg_458830477.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798294656818/sites/rosario3/img/2026/12/26/whatsapp_image_2026-12-26_at_09-21-58_-1-.jpeg_158021514.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/be93e9775ae767d9d6abc849887c450a/adjuntos/203/imagenes/103/615/0103615318/642x0/smart/pdi.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-pdi-balance-rosario-2026-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los números de la ciudad",
-   "carrusel": [
-    {
-     "etiqueta": "En la ciudad",
-     "titular": "1.730 allanamientos en el año",
-     "texto": "En Rosario la PDI se llevó **1.750 celulares**, **4.265 municiones** y 88 motos. También secuestró más de **117 millones de pesos** y casi 54 mil dólares."
-    },
-    {
-     "etiqueta": "En la provincia",
-     "titular": "666 armas y más de 1.600 detenidos",
-     "texto": "Santa Fe sumó **1.608 detenidos** y más de **16 kilos de cocaína**. Rosario y la capital provincial juntaron el **43%** de los procedimientos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-retegui-revelo-cancer",
    "cat": "deporte",
    "volanta": "HOCKEY",
@@ -1574,128 +1971,6 @@
      "etiqueta": "El viaje",
      "titular": "Será el número 21 a Estados Unidos",
      "texto": "Va a la reunión del **Escudo de las Américas**, el **martes** en Mar-a-Lago. Es su segundo viaje a ese país en unos **quince días**, después del G20."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-drones-rutas-costa-controles",
-   "cat": "ahora",
-   "volanta": "RUTAS",
-   "titulo": "Si viajás a la Costa: desde hoy hay drones que controlan las rutas",
-   "resumen": "Detectan celular al volante, falta de cinturón y autos por la banquina. Provincia de Buenos Aires aclara que no hacen fotomultas.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/preven-fuertes-multas-empiezan-este-lunes-los-controles-con-drones-en-rutas-bonaerenses-a-la-costa-nid27122026/",
-   "fecha": "2026-12-28T03:12:00-03:00",
-   "tanda": "2026-12-28-0921",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Drones en la ruta: más seguridad o más multas?",
-    "datoLocal": "Le sirve al rosarino que sale de vacaciones a la costa bonaerense: los drones rotan por la autovía 2 y las rutas 11, 63, 74 y 56.",
-    "ideaNota": "Hablar en la salida a la autopista con familias rosarinas que viajan a la Costa y repasar qué controlan los drones."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/los-drones-se-suman-a-los-controles-habituales-de-RUGFWHB6NRA6FLF7BPUC63CFR4.jpeg?auth=fa1cac8df8262b5853cc90d9322d2f18845c553aad0b62b6f9a58e1d03a1edea&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://semaforovial.com.ar/wp-content/uploads/2026/12/Drones-ruta.jpg-1024x576.jpg",
-     "fuente": "Semáforo Vial",
-     "credito": "Semáforo Vial",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/los-drones-identificaran-tambien-a-los-E3KGZLA4HVCUZFSKRTJQZ6XCY4.JPG?auth=5457c768b5da07377ccd042f8c5ad8c21396491f3646012fe8728bc9fef888c2&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Ricardo Pristupluk / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-drones-rutas-costa-controles-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Powie / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cuánto cuestan las multas",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo funciona",
-     "titular": "Te paran en el puesto siguiente",
-     "texto": "El dron filma y los agentes frenan el auto más adelante. La primera vez habría **advertencia**, según el Ministerio, pero por **faltas graves** los inspectores pueden multar."
-    },
-    {
-     "etiqueta": "Las multas",
-     "titular": "De $117.000 a más de $2,8 millones",
-     "texto": "Usar el **celular** o ir sin cinturón cuesta entre **$117.000 y $234.000**. Negarse a la alcoholemia puede llegar a **$2.808.000**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-villa-gesell-botellazo-cantale",
-   "cat": "noticias",
-   "volanta": "VILLA GESELL",
-   "titulo": "Botellazo en un bar de Gesell: 44 puntos y una mujer detenida",
-   "resumen": "Martina Cantale, de 30 años, fue atacada en la madrugada de Navidad. La otra mujer, de 32, está acusada de lesiones graves.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/28/discusion-y-botellazo-en-el-rostro-asi-fue-el-salvaje-ataque-de-una-mujer-a-otra-en-un-bar-de-villa-gesell/",
-   "fecha": "2026-12-28T08:33:00-03:00",
-   "tanda": "2026-12-28-0921",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te da seguridad salir de noche?",
-    "datoLocal": "La víctima busca testigos: si algún rosarino estaba esa noche en Sutton 212, en Paseo 105, puede declarar ante la Justicia.",
-    "ideaNota": "Consultar a boliches y bares de Pichincha qué protocolo siguen ante una pelea."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/OPM2Q2IUORCQBIBGXHAV3ZA4F4.jpg?auth=56d02a3ae4969eb1ec59849c7e2a68f6e1775f94990fc50d97f69e35def58715&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Cámara de seguridad / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/UBWU73JRXVEIXKHJ5G2POUR6XE.jpg?auth=aa997b8f4f580bba57ea837b4f4c1e5a374b5084b786f19bc38788aec2004bc2&width=1023",
-     "fuente": "El Doce",
-     "credito": "Cámara de seguridad / El Doce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-villa-gesell-botellazo-cantale-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: StockSnap / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo sigue la causa",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "Fue a las 4.25 y quedó filmado",
-     "texto": "Según la denuncia, Cantale le pidió a la otra mujer que **dejara de empujarla**. Dice que **no la conocía** y desmiente que haya sido una pelea por un hombre."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "El bar entregó las cámaras",
-     "texto": "Investiga el fiscal **Sergio García**. El local repudió la agresión, dijo que retuvo a la acusada hasta que llegó la policía y ofreció **dos testigos**."
     }
    ]
   },
@@ -1838,143 +2113,6 @@
    ]
   },
   {
-   "id": "2026-12-28-cuba-trump-quieren-hablar-reacciones",
-   "cat": "ahora",
-   "volanta": "CUBA",
-   "titulo": "Trump dice que Cuba “quiere hablar” y el ataque divide al mundo",
-   "resumen": "El presidente de Estados Unidos aseguró que La Habana se comunicó tras el bombardeo. Rusia e Irán lo condenaron; Brasil, México y Canadá también tomaron posición.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/politica/de-iran-a-milei--las-reacciones-al-ataque-de-ee-uu--contra-cuba_a6b3234d481a7620217642cad",
-   "fecha": "2026-12-28T07:22:00-03:00",
-   "tanda": "2026-12-28-0817",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué postura tendría que tomar la Argentina?",
-    "datoLocal": "Milei había respaldado el domingo la “liberación” del pueblo cubano y se ofreció a ayudar.",
-    "ideaNota": "Consultar a especialistas en relaciones internacionales de la UNR qué puede pasar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/YUM3OLA3VNFKBMRMMEBBMZRIZ4.jpg?auth=5242c8cef5e6220b5ee266fc4cbfb84adfac8900b0aaf138dd2344d801273078&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Adalberto Roque / AFP",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/VKWMGCPLVJE4FM65QZZRA5K77I.JPG?auth=6c0c6eb5a2e5640450f6453815ae4f0b84f7a27d640437ce3c49e7d47b7b10b9&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/U2UCQQJSOVGTXJYKUAKQ767SCA.JPG?auth=73f7cdd80938dc06b4cc8752bd1e3384500565671836f126716d9d4c55142fac&smart=true&width=1200&height=830&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-cuba-trump-quieren-hablar-reacciones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Evgeny / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué dijo cada país",
-   "carrusel": [
-    {
-     "etiqueta": "En contra",
-     "titular": "Rusia habla de una agresión",
-     "texto": "El Kremlin sostuvo que **no hubo provocación** e Irán lo llamó un **crimen**. Para un ministro de **Brasil**, el golpe afecta la soberanía de toda América Latina."
-    },
-    {
-     "etiqueta": "Piden calma",
-     "titular": "México y Canadá apelan al diálogo",
-     "texto": "México reclamó **diplomacia** y Canadá, **respeto al derecho internacional**. Italia espera que no haya **escalada**. Lo del contacto cubano es, por ahora, la versión de **Trump**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-miami-festejo-ataque-cuba",
-   "cat": "viral",
-   "volanta": "MIAMI",
-   "titulo": "Banderas y bocinazos: Miami festejó de madrugada el ataque a Cuba",
-   "resumen": "Cientos de personas se juntaron frente al restaurante Versailles, en la Pequeña Habana, apenas se conoció la operación militar. Hay varios videos en redes.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/little-havana-el-barrio-cubano-de-miami-festejo-a-la-madrugada-los-bombardeos-de-trump-sobre-la-habana/",
-   "fecha": "2026-12-28T07:35:00-03:00",
-   "tanda": "2026-12-28-0817",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué te generan estas imágenes?",
-    "datoLocal": "El punto de reunión fue el restaurante Versailles, en la Pequeña Habana, el barrio cubano de Miami.",
-    "ideaNota": "Preguntarles a cubanos que viven en Rosario cómo vieron los festejos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://sandia.datanubex.uk/wp-content/uploads/2026/12/6c7908bffb61429fae9cb1d01ea98530b7b5b22fw.jpg",
-     "fuente": "La Patilla",
-     "credito": "EFE / Alicia Civita",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://sandia.datanubex.uk/wp-content/uploads/2026/12/27d6360edb8d91d426fa76eabdf35812b6cb1186w.jpg",
-     "fuente": "La Patilla",
-     "credito": "EFE / Alicia Civita",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/941d80d5-3c71-4c64-87a0-a6b44240c9ec.jpg?width=1200&height=797",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-miami-festejo-ataque-cuba-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: David_Peterson / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://x.com/MarioJPenton/status/2137482569474245067",
-    "plataforma": "X",
-    "autor": "@MarioJPenton",
-    "credito": "Video: @MarioJPenton en X",
-    "nota": "Posteo de un periodista cubano insertado en la nota de La Razón (México); revisar el video antes de bajarlo"
-   },
-   "carruselBajada": "Mirá cómo fue la madrugada",
-   "carrusel": [
-    {
-     "etiqueta": "La escena",
-     "titular": "Cacerolas a las tres y media",
-     "texto": "Una periodista de la TV local contó que a las **3.30** la gente ya golpeaba **cacerolas** en la calle. Se vieron banderas de **Cuba y de Estados Unidos**."
-    },
-    {
-     "etiqueta": "La otra cara",
-     "titular": "El ataque también cosechó rechazos",
-     "texto": "Mientras Miami celebraba, **Rusia e Irán** condenaban la operación. En el Congreso de Estados Unidos hubo legisladores que reclamaron **autorización previa**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-spaggiari-sentencia-miercoles",
    "cat": "noticias",
    "volanta": "RAFAELA",
@@ -2070,6 +2208,22 @@
      "src": "https://images-tools.cadena3.com/tools/r/29d6fb04-bd0c-40be-9063-261f17e4f1f7.jpg?width=1200&height=740",
      "fuente": "Cadena 3",
      "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/kiosco-echa-ninos-escopeta-1024x683-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/vainas-escopeta-kiosco-ninos-1024x768-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
      "licencia": "medio",
      "relacion": "hecho"
     },
@@ -2223,71 +2377,6 @@
      "etiqueta": "La ayuda",
      "titular": "También rescatan animales en Antequera",
      "texto": "Bomberos de **Resistencia** llevaron colchones, agua y repelente a la zona de islas. Con la fundación **Cuatro Patitas** sacaron perros y animales de granja."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-lla-santa-fe-calendario-2027",
-   "cat": "noticias",
-   "volanta": "ELECCIONES",
-   "titulo": "Santa Fe 2027: los libertarios no definieron si van con Pullaro",
-   "resumen": "La Libertad Avanza entra en un enero de decisiones provincia por provincia. En Santa Fe, el plazo para anotar alianzas vence el 7 de febrero.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/28/el-gobierno-encara-la-ultima-semana-de-2026-y-se-prepara-para-un-enero-electoral/",
-   "fecha": "2026-12-28T03:44:00-03:00",
-   "tanda": "2026-12-28-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ya sabés qué se vota en Santa Fe en 2027?",
-    "datoLocal": "Los santafesinos votan dos veces: las PASO son el 18 de abril y las generales, el 13 de junio.",
-    "ideaNota": "Preguntar en la peatonal si la gente sabe cuándo se vota"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.letrap.com.ar/p/518596149ed409535d4c74bd66005e2e/adjuntos/349/imagenes/100/193/0100193679/1260x0/smart/pullaro-karina-santilli-julio-2026.png",
-     "fuente": "Letra P",
-     "credito": "Letra P",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.letrap.com.ar/p/aadcddc70156c88a4b1504220d3fba95/adjuntos/349/imagenes/100/101/0100101890/1200x630/smart/elecciones-santa-fe.jpg",
-     "fuente": "Letra P",
-     "credito": "Letra P",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/UWDIV7PTWBCZ5JCGMBGPJNXH5U.jpg?auth=a53d0fb15d40a2857b5d853b957d241750044eedf046d268348a73e8ad13f1c2&smart=true&width=1200&height=900&quality=85",
-     "fuente": "Infobae",
-     "credito": "Martín Menem / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-lla-santa-fe-calendario-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Ralf1403 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las fechas que tenés que agendar",
-   "carrusel": [
-    {
-     "etiqueta": "Santa Fe",
-     "titular": "Las listas cierran en febrero",
-     "texto": "Los frentes se anotan hasta el **7 de febrero** y los candidatos, hasta el **12**. Después vienen las PASO del **18 de abril** y la general del 13 de junio."
-    },
-    {
-     "etiqueta": "El resto",
-     "titular": "Neuquén abre el calendario",
-     "texto": "Vota el **14 de febrero** y los libertarios no se presentan: apoyan a Figueroa. Siguen **Chubut** el 21 de marzo y **Misiones** el 4 de abril."
     }
    ]
   },
@@ -2475,79 +2564,6 @@
      "etiqueta": "Los costos",
      "titular": "Qué les aprieta el bolsillo",
      "texto": "Carlos Mellano, de la asociación hotelero gastronómica, calcula que los medios de pago se llevan **entre 6% y 7%**. También pesan los **alquileres** y los **servicios**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-central-jugadores-posible-venta",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Ovando, Ibarra y Campaz: los tres de Central que pueden irse",
-   "resumen": "Son los futbolistas con más chances de recibir ofertas en este mercado. Por ahora no hay ninguna negociación cerrada.",
-   "fuente": "La Capital",
-   "url": "https://lacapital.com.ar/ovacion/central-los-jugadores-que-se-pusieron-el-tachito-la-cabeza-cara-una-posible-venta-n10299725.html",
-   "fecha": "2026-12-28T06:00:00-03:00",
-   "tanda": "2026-12-28-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Si Central tiene que vender a uno, ¿a quién dejarías ir?",
-    "datoLocal": "El club prefiere mantener el plantel para la Libertadores, pero una venta ayudaría a ordenar las cuentas.",
-    "ideaNota": "Salir por Arroyito a preguntar a quién no venderían por nada"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/3890b51010f3108fee411751c7940dfa/adjuntos/203/imagenes/103/615/0103615659/642x0/smart/ovando-fue-uno-los-mejores-central-y-tambien-del-futbol-argentino-se-asento-rapidamente-al-ritmo-primera.jpg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2d7cbc935496fb1cba757c602c485923/adjuntos/203/imagenes/103/615/0103615661/642x0/smart/jaminton-campaz-estuvo-punto-emigrar-mexico-hace-algunos-meses-y-ahora-es-uno-los-mas-vendibles.jpg",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c9f497cf0dbac32fa0cea240972cc690/adjuntos/203/imagenes/103/615/0103615660/642x0/smart/ibarra-fue-uno-los-que-mas-jugo-el-central-almiron-y-siempre-mantuvo-un-rendimiento-parejo.jpg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/bd0b222704a3393d881e4e4984c8708e/adjuntos/203/imagenes/103/615/0103615672/jugador.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-central-jugadores-posible-venta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quién sigue a cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "El más buscado",
-     "titular": "Ovando, 19 años y varios pretendientes",
-     "texto": "Lo vincularon con **Boca, River, Lazio e Inter**. Un periodista turco estimó su valor entre **20 y 25 millones de dólares**. No es una cifra del club."
-    },
-    {
-     "etiqueta": "Los otros dos",
-     "titular": "Ibarra se quedó, Campaz casi se va",
-     "texto": "**Franco Ibarra** jugó casi todo el año y eligió quedarse por la Copa. **Campaz** estuvo cerca del **América de México**, y Central tiene el **100% del pase**."
     }
    ]
   },
