@@ -1,7 +1,372 @@
 {
- "actualizado": "2026-12-28T06:20:50-03:00",
- "tanda": "2026-12-28-0620",
+ "actualizado": "2026-12-28T07:18:34-03:00",
+ "tanda": "2026-12-28-0718",
  "items": [
+  {
+   "id": "2026-12-28-kiosquero-disparos-chicos-noroeste",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Denuncian que un kiosquero persiguió armado a chicos de 10 y 13",
+   "resumen": "Pasó esta madrugada en la zona noroeste y los chicos no resultaron heridos. Hay un hombre y una mujer detenidos, y la policía secuestró dos armas.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/un-kiosquero-persiguio-a-dos-chicos-de-10-y-13-anos-con-un-arma-y-disparo-hubo-dos-detenidos_625435",
+   "fecha": "2026-12-28T07:06:00-03:00",
+   "tanda": "2026-12-28-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está la seguridad en tu barrio de madrugada?",
+    "datoLocal": "Fue cerca de calle Génova y las vías del ferrocarril. La causa quedó en la comisaría 10ª.",
+    "ideaNota": "Hablar con comerciantes y vecinos de la zona de Génova y las vías"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/29d6fb04-bd0c-40be-9063-261f17e4f1f7.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-kiosquero-disparos-chicos-noroeste-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: diegoparra / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué encontró la policía",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se sabe",
+     "titular": "Lo contó la mamá de los chicos",
+     "texto": "Según la denuncia, sus hijos habían ido al kiosco y el dueño los **persiguió con un arma**. Hizo varios **disparos al aire**. La nota no dice cuál fue el motivo."
+    },
+    {
+     "etiqueta": "El procedimiento",
+     "titular": "Una escopeta y una pistola 9 milímetros",
+     "texto": "Quedaron detenidos un hombre de **37 años** y una mujer de **39**, que golpeó a un policía. Las dos armas tenían municiones y apareció **una vaina** cerca de las vías."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-parana-rosario-5-05",
+   "cat": "alerta",
+   "volanta": "ROSARIO",
+   "titulo": "El Paraná llegó a 5,05 metros en Rosario y todavía puede subir",
+   "resumen": "La medición de este lunes lo deja a 25 centímetros del nivel de evacuación. Protección Civil espera que siga hasta cerca de los 5,15.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/el-rio-parana-supero-los-cinco-metros-en-rosario-la-ciudad-esta-vulnerable-a-las-lluvias_625432",
+   "fecha": "2026-12-28T06:54:00-03:00",
+   "tanda": "2026-12-28-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo ves el río en tu zona? Mandanos una foto",
+    "datoLocal": "Con el río alto, una lluvia fuerte tarda más en escurrir. El alerta empieza en 5 metros y la evacuación en 5,30.",
+    "ideaNota": "Recorrer los barrios más bajos de la costa y mostrar cómo se preparan los vecinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/ff43b297-8cfc-441a-af3c-f1098cb09917.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Rosario-alerta.webp",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-58-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
+     "fuente": "Cadena 3",
+     "credito": "Pablo D. Flores / CC BY-SA 2.5",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá por qué preocupa más la lluvia",
+   "carrusel": [
+    {
+     "etiqueta": "El riesgo",
+     "titular": "El problema es que llueva fuerte",
+     "texto": "Gonzalo Ratner, de Protección Civil, advirtió que la ciudad está **vulnerable a las lluvias**: con el río tan alto, el agua de las calles **drena más lento**."
+    },
+    {
+     "etiqueta": "El antecedente",
+     "titular": "En 2016 el río estuvo más alto",
+     "texto": "Aquella vez marcó **5,55 metros** y no hizo falta evacuar, aunque hubo operativos. Las familias de las zonas más bajas **ya están censadas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-chaco-buscan-mujer-dos-ninos",
+   "cat": "alerta",
+   "volanta": "INUNDACIONES",
+   "titulo": "Chaco: buscan a una mujer y dos nenes en plena crecida del río",
+   "resumen": "Son Micaela Onoraro, de 24 años, y Martín y Joaquín Ramírez, de 7 y 3. La policía los busca en la zona rural El Palmar; hasta ahora no vimos novedades de que hayan aparecido.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/28/buscan-a-una-mujer-y-dos-ninos-en-chaco-que-desaparecieron-en-medio-de-la-crecida-del-rio/",
+   "fecha": "2026-12-28T05:04:00-03:00",
+   "tanda": "2026-12-28-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia en las zonas inundadas? Contanos cómo están",
+    "datoLocal": "La misma crecida viene golpeando el norte de Santa Fe. Si tenés datos de ellos, avisá al 911.",
+    "ideaNota": "Buscar en Rosario a familias chaqueñas con parientes en la zona inundada"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/3S3LHXUQHJHRTFAE6RIWI6MKWI.jpeg?auth=c30e75bca88f2df6e61471a015c88e7d17eb9f10eb7fa7c833c4dcc980f62cd8&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Prefectura Naval / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/UMSM3R2XRZEXPADZFNZE7LIAHU.jpeg?auth=46791324948b297d2f436143d19420bea07c9409bdec8f05d253c38d6a3d1367&smart=true&width=1200&height=900&quality=85",
+     "fuente": "Infobae",
+     "credito": "Prefectura Naval / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/6ce0248c5d31-paso1.jpg",
+     "fuente": "Perfil",
+     "credito": "Cedoc / Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-chaco-buscan-mujer-dos-ninos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: distelAPPArath / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo es el operativo",
+   "carrusel": [
+    {
+     "etiqueta": "La búsqueda",
+     "titular": "Caballería recorre El Palmar",
+     "texto": "Los rastrillajes están a cargo de la **División Caballería** de la policía chaqueña. En los sectores inundados ya asistieron a **otras siete personas**."
+    },
+    {
+     "etiqueta": "La ayuda",
+     "titular": "También rescatan animales en Antequera",
+     "texto": "Bomberos de **Resistencia** llevaron colchones, agua y repelente a la zona de islas. Con la fundación **Cuatro Patitas** sacaron perros y animales de granja."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cuba-reaccion-yoani-sanchez",
+   "cat": "ahora",
+   "volanta": "CUBA",
+   "titulo": "“No se escuchan sirenas”: el video de Yoani Sánchez en La Habana",
+   "resumen": "La periodista se grabó cerca de las 4:45 de Cuba, después del ataque de Estados Unidos. No se reportaron víctimas y Washington dice que mantiene contacto con la isla.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/mundo/asi-se-vivio-el-ataque-de-estados-unidos-desde-la-habana-los-vecinos-reportan-detonaciones_625429",
+   "fecha": "2026-12-28T06:30:00-03:00",
+   "tanda": "2026-12-28-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué pensás que puede pasar ahora en Cuba?",
+    "datoLocal": "En Argentina, el asesor presidencial Santiago Caputo celebró el ataque, según El Destape.",
+    "ideaNota": "Entrevistar a cubanos que viven en Rosario sobre lo que les cuentan sus familias"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/499ed952-111b-4b60-91cf-bb9a70fd439c.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Yoani Sánchez en X / Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Puerto_de_La_Habana_CF9A0684.jpg/1280px-Puerto_de_La_Habana_CF9A0684.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Christian Pirkl / CC BY-SA 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-cuba-reaccion-yoani-sanchez-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 16692474 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://x.com/yoanisanchez/status/2137472275364577376",
+    "plataforma": "X",
+    "autor": "@yoanisanchez",
+    "credito": "Video: @yoanisanchez en X",
+    "nota": "Posteo original insertado en la nota de Cadena 3; revisar que sea el video antes de bajarlo"
+   },
+   "carruselBajada": "Mirá qué contaron los vecinos",
+   "carrusel": [
+    {
+     "etiqueta": "Desde la isla",
+     "titular": "Explosiones cerca de la bahía",
+     "texto": "Vecinos de **Guanabacoa y Luyanó** dijeron haber oído detonaciones. Sánchez grabó frente a la **Plaza de la Revolución** y no vio señales de movilización."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Hay diálogo, según Estados Unidos",
+     "texto": "Trump dijo que **Marco Rubio** habla con la dirigencia cubana. Fuentes citadas por CBS **no prevén** otro ataque, pero la Casa Blanca no lo confirmó en público."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-lla-santa-fe-calendario-2027",
+   "cat": "noticias",
+   "volanta": "ELECCIONES",
+   "titulo": "Santa Fe 2027: los libertarios no definieron si van con Pullaro",
+   "resumen": "La Libertad Avanza entra en un enero de decisiones provincia por provincia. En Santa Fe, el plazo para anotar alianzas vence el 7 de febrero.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/28/el-gobierno-encara-la-ultima-semana-de-2026-y-se-prepara-para-un-enero-electoral/",
+   "fecha": "2026-12-28T03:44:00-03:00",
+   "tanda": "2026-12-28-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ya sabés qué se vota en Santa Fe en 2027?",
+    "datoLocal": "Los santafesinos votan dos veces: las PASO son el 18 de abril y las generales, el 13 de junio.",
+    "ideaNota": "Preguntar en la peatonal si la gente sabe cuándo se vota"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.letrap.com.ar/p/518596149ed409535d4c74bd66005e2e/adjuntos/349/imagenes/100/193/0100193679/1260x0/smart/pullaro-karina-santilli-julio-2026.png",
+     "fuente": "Letra P",
+     "credito": "Letra P",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.letrap.com.ar/p/aadcddc70156c88a4b1504220d3fba95/adjuntos/349/imagenes/100/101/0100101890/1200x630/smart/elecciones-santa-fe.jpg",
+     "fuente": "Letra P",
+     "credito": "Letra P",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/UWDIV7PTWBCZ5JCGMBGPJNXH5U.jpg?auth=a53d0fb15d40a2857b5d853b957d241750044eedf046d268348a73e8ad13f1c2&smart=true&width=1200&height=900&quality=85",
+     "fuente": "Infobae",
+     "credito": "Martín Menem / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-lla-santa-fe-calendario-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Ralf1403 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá las fechas que tenés que agendar",
+   "carrusel": [
+    {
+     "etiqueta": "Santa Fe",
+     "titular": "Las listas cierran en febrero",
+     "texto": "Los frentes se anotan hasta el **7 de febrero** y los candidatos, hasta el **12**. Después vienen las PASO del **18 de abril** y la general del 13 de junio."
+    },
+    {
+     "etiqueta": "El resto",
+     "titular": "Neuquén abre el calendario",
+     "texto": "Vota el **14 de febrero** y los libertarios no se presentan: apoyan a Figueroa. Siguen **Chubut** el 21 de marzo y **Misiones** el 4 de abril."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-salta-crimen-futbolista-corregidor",
+   "cat": "noticias",
+   "volanta": "SALTA",
+   "titulo": "Mataron a un futbolista de 20 años en Salta: hay un detenido",
+   "resumen": "Tomás Corregidor jugaba en Tribuno Fútbol Club. Una vecina intentó reanimarlo en la calle, pero murió camino al hospital.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/28/el-relato-de-la-mujer-que-intento-salvar-al-futbolista-apunalado-en-salta-era-muy-poco-el-nivel-de-vida-que-tenia/",
+   "fecha": "2026-12-28T01:48:00-03:00",
+   "tanda": "2026-12-28-0718",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué debería cambiar para que los pibes vuelvan seguros a casa?",
+    "datoLocal": "No encontramos vínculo con Rosario. El detenido tiene 21 años y la causa está bajo secreto de sumario.",
+    "ideaNota": "Hablar con clubes de barrio de Rosario sobre cómo cuidan a los chicos a la salida"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.contextotucuman.com/uploads/2026/12/27/53087_Sin_ti__tulo.jpg",
+     "fuente": "Contexto Tucumán",
+     "credito": "Contexto Tucumán",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxbcdn.diariohuarpe.com/huarpe/122026/1798387321066.jpg",
+     "fuente": "Diario Huarpe",
+     "credito": "Diario Huarpe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-salta-crimen-futbolista-corregidor-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué investiga la fiscalía",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "Lo encontraron herido en San Remo",
+     "texto": "Fue en la madrugada del **sábado 26**, cerca de la plaza del barrio. Lo llevaban al **Hospital San Bernardo** cuando murió por una puñalada."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Robo o pelea: qué falta aclarar",
+     "texto": "La fiscal **Luján Sodero Calvet** analiza si lo atacaron para **robarle** cuando volvía a su casa o si hubo una **pelea**. Revisan cámaras y hablan con vecinos."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-eeuu-ataque-cuba-la-habana",
    "cat": "ahora",
@@ -808,71 +1173,6 @@
    ]
   },
   {
-   "id": "2026-12-28-palmeiras-lucas-barbosa-recopa-boca",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Palmeiras se refuerza para la Recopa contra Boca",
-   "resumen": "Acordó la compra de Lucas Barbosa, delantero de 25 años del Bragantino. Falta el anuncio oficial, que depende de una revisión médica prevista para este lunes.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/28/la-nueva-estrella-que-compro-palmeiras-para-reforzar-su-ataque-de-cara-a-la-recopa-sudamericana-ante-boca-juniors/",
-   "fecha": "2026-12-27T22:56:00-03:00",
-   "tanda": "2026-12-28-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién llega mejor a la Recopa: Boca o Palmeiras?",
-    "datoLocal": "Para agendar: la ida es el jueves 18 de febrero a las 21.30 en La Bombonera. La revancha se juega una semana después en San Pablo.",
-    "ideaNota": "Preguntar a hinchas de Boca en Rosario cómo ven la final"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/L6WIASOJ5NDW7J3DHMYEETSSNM.JPG?auth=60401ca15ffa97858b7b935a4f8cb63cd2476d6c9ed084ca733177da8b2d54a9&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Cris Mattos / Reuters",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/3DBAERGZFJAOLB55BCYP5LDWD4.JPG?auth=2dd39dad1efad7f6d9130f08c5495bbf92aaabd1a20f9b30a3599910978b2359&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Luisa González / Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/55661683857_4ec9106e09_k.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-     "fuente": "Itatiaia",
-     "credito": "Ari Ferreira / Bragantino",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-palmeiras-lucas-barbosa-recopa-boca-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé al rival que tendrá Boca",
-   "carrusel": [
-    {
-     "etiqueta": "El refuerzo",
-     "titular": "9 goles y 10 asistencias en 2026",
-     "texto": "Los números son de **50 partidos**. Según Globo Esporte, Palmeiras paga unos **7,5 millones de dólares** por el 80% del pase."
-    },
-    {
-     "etiqueta": "La final",
-     "titular": "La Recopa se define en febrero",
-     "texto": "La ida es el **18 de febrero** en La Bombonera. Boca, por su lado, negocia con Argentinos por **Francisco Álvarez**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-quini-6-sorteo-3438-vacante",
    "cat": "ahora",
    "volanta": "QUINI 6",
@@ -918,63 +1218,6 @@
      "etiqueta": "Los otros",
      "titular": "Revancha vacante y 62 con premio",
      "texto": "Revancha: **11-14-15-16-34-45**. Siempre Sale: **03-09-18-26-36-44**, con 62 boletas de cinco aciertos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-blondel-argentinos-oferta-boca",
-   "cat": "deporte",
-   "volanta": "MERCADO",
-   "titulo": "Blondel no sigue en Boca y Argentinos ya hizo una oferta",
-   "resumen": "El lateral de 30 años terminó su préstamo en Huracán y el técnico Arruabarrena no lo tendría en cuenta. También lo siguen Independiente y Estudiantes.",
-   "fuente": "MDZ",
-   "url": "https://www.mdzol.com/deportes/2026/12/27/atento-boca-tres-clubes-argentinos-estan-interesados-en-blondel-y-uno-ya-hizo-su-primera-oferta-2004905.html",
-   "fecha": "2026-12-27T20:56:00-03:00",
-   "tanda": "2026-12-28-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gustaría Blondel para tu equipo?",
-    "datoLocal": "Por ahora no aparecen clubes rosarinos en la pelea. Jugó cinco años en Atlético de Rafaela, entre 2016 y 2021.",
-    "ideaNota": "Repasar qué laterales derechos tienen Newell’s y Central para 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/e6D92jicwzJQJJC_0ol5LXGycraqABprNFlSofRN-MY/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTk4LzAwMDE5OTg2ODYuanBn",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.diariopanorama.com/fotos/notas/2026/01/08/lucas-blondel-539923-130001.jpg",
-     "fuente": "Diario Panorama",
-     "credito": "Diario Panorama",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-blondel-argentinos-oferta-boca-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: phillipkofler / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los números de su año",
-   "carrusel": [
-    {
-     "etiqueta": "La oferta",
-     "titular": "Un año a préstamo con opción",
-     "texto": "La propuesta de Argentinos es por **12 meses**, con **opción de compra**. No se conoció cuánto pagaría."
-    },
-    {
-     "etiqueta": "Su 2026",
-     "titular": "Fue titular casi siempre en Huracán",
-     "texto": "Jugó **29 partidos**, 28 desde el arranque, con **3 goles** y una asistencia. Su contrato con Boca vence en **diciembre de 2027**."
     }
    ]
   },
@@ -1040,63 +1283,6 @@
      "etiqueta": "Lo que quedó",
      "titular": "Se quemaron ropa y papeles",
      "texto": "Hubo otras cosas que no se pudieron reconocer por el fuego. **No se reportaron heridos** y la **causa** no fue informada."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-miriam-lanzoni-contenedor",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Descalza y con sogas: Miriam Lanzoni corrió un contenedor de basura",
-   "resumen": "La actriz lo ató a su camioneta para sacarlo de la puerta de su casa. El video que subió a Instagram juntó casi 8.000 me gusta en pocas horas.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/28/la-furia-de-miriam-lanzoni-con-sus-vecinos-por-un-contenedor-de-basura-la-gente-es-muy-mugrienta/",
-   "fecha": "2026-12-27T21:46:00-03:00",
-   "tanda": "2026-12-27-2318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te dejaron alguna vez el contenedor en la puerta? ¿Qué hiciste?",
-    "datoLocal": "La nota no aclara en qué ciudad fue. El tema es de cualquier barrio: contenedores corridos de lugar y basura en la vereda del vecino.",
-    "ideaNota": "Recorrer cuadras de Rosario con contenedores corridos o desbordados y preguntar a los vecinos cómo lo resuelven"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/DE3L5NRDTNF2RAM7B5KFZUER4Y.png?auth=9652835746b7363fbceb790b3f6f4b343ed3f24a06e0211ab418c2ba2f3b888f&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Instagram Miriam Lanzoni / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TDBCSJET4RHZJMJKZ3PI5U5JGY.jpg?auth=8f43d80c9d1a0d6c21b79713edd05d2ecc2ca06f3aeb9866c6ba2ce3c9b60b56&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae (archivo)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-miriam-lanzoni-contenedor-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tookapic / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí por qué explotó la actriz",
-   "carrusel": [
-    {
-     "etiqueta": "El motivo",
-     "titular": "Se lo dejaron en la entrada",
-     "texto": "Según ella, alguien lo movió con una **camioneta** y quedó grabado en sus **cámaras**. Desde entonces le tiraban residuos en la vereda."
-    },
-    {
-     "etiqueta": "La reacción",
-     "titular": "“Mujer que resuelve”",
-     "texto": "No esperó al municipio: probó **varias veces** hasta que logró moverlo. Una seguidora la bancó, pero le aclaró que **descalza** no lo haría."
     }
    ]
   },
@@ -1365,63 +1551,6 @@
      "etiqueta": "La duda",
      "titular": "Casi va el canciller",
      "texto": "En la Casa Rosada evaluaban mandar a **Pablo Quirno**. Al final va Milei, que ya había estado en Mar-a-Lago el **15 de diciembre**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-posadas-mellizos-padre-detenido",
-   "cat": "noticias",
-   "volanta": "POSADAS",
-   "titulo": "Murió un bebé de un mes en Posadas: el papá está detenido",
-   "resumen": "La madre denunció que el hombre, de 24 años, agredió a sus mellizos durante una discusión. La hermana está internada, con pronóstico reservado.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/27/horror-en-posadas-arrojo-al-piso-a-sus-mellizos-prematuros-de-un-mes-mato-a-uno-y-dejo-a-la-otra-en-grave-estado/",
-   "fecha": "2026-12-27T19:39:00-03:00",
-   "tanda": "2026-12-27-2217",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué ayuda debería tener cerca una familia en crisis?",
-    "datoLocal": "La denuncia la hizo la madre, de 23 años, que recibe asistencia psicológica.",
-    "ideaNota": "Consultar en Rosario a especialistas en niñez a dónde se puede pedir ayuda ante violencia en el hogar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ZMFXV7LSMVFYTGURRFMYNSWGAY.jpg?auth=ab9b7ca0a861ea7491b1fdaf4f851a49e200421aecb5dacd60eaceffe4a1b07e&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/IQ55AKH32FDRXO5AQHWPQL6TBU.jpg?auth=026626748ae413914a649ceedf8c9020af212dd4438b446a4ccd7e2e15935978&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-posadas-mellizos-padre-detenido-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mspark0 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe del caso",
-   "carrusel": [
-    {
-     "etiqueta": "La denuncia",
-     "titular": "Habían nacido prematuros",
-     "texto": "Los mellizos nacieron el **24 de noviembre**. La mamá los llevó al **Hospital Favaloro** de Posadas y contó que él no la dejaba salir de la casa."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "De qué lo acusan",
-     "texto": "**Homicidio calificado** por el vínculo y **lesiones graves** calificadas. Secuestraron los **celulares** de los dos padres."
     }
    ]
   },
@@ -1706,63 +1835,6 @@
      "etiqueta": "Qué se discute",
      "titular": "¿Dolo eventual o culposo?",
      "texto": "Por homicidio simple la pena va de **8 a 25 años**; por culposo, de **2 a 6**. La defensa pide **2 años**. El fallo se postergó una semana porque un juez tuvo un problema de salud."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-misiones-femicidio-puerto-esperanza",
-   "cat": "noticias",
-   "volanta": "MISIONES",
-   "titulo": "Femicidio en Navidad: viajó desde Buenos Aires y está detenido",
-   "resumen": "Leticia Chamorro tenía 25 años y tres hijos. Por el crimen, en Puerto Esperanza, detuvieron a su expareja, Aníbal Godoy, de 46.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/misiones-viajo-buenos-aires-navidad-y-quedo-detenido-el-femicidio-su-expareja-n258207",
-   "fecha": "2026-12-27T19:50:00-03:00",
-   "tanda": "2026-12-27-2018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sabés a dónde llamar si vos o alguien cercano sufre violencia de género?",
-    "datoLocal": "La causa está en manos del juez de Instrucción de Puerto Iguazú, Martín Brites. Falta el resultado de la autopsia.",
-    "ideaNota": "Contar qué lugares de Rosario reciben a mujeres en situación de violencia y cómo pedir ayuda"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/15d5947c1dd2ebd442080d29eddd0837/adjuntos/150/imagenes/043/857/0043857715/1200x675/smart/crimen-misiones.png",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/ec8c08a70010f56222ccb14f095fc24a/adjuntos/326/imagenes/000/419/0000419052/1200x675/smart/femicida-anibal-godoy.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-misiones-femicidio-puerto-esperanza-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué investiga la Justicia",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Fue en la madrugada del viernes",
-     "texto": "Cerca de las **2** avisaron a la Policía que la joven había llegado sin vida al hospital, con una herida de **arma blanca**. Detuvieron a Godoy **minutos después** del ataque."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Miran si hubo planificación",
-     "texto": "Había llegado a Misiones tras viajar el **jueves** en micro. Allegados a la víctima creen que fue **premeditado**; la Justicia también revisa si hubo **violencia previa**."
     }
    ]
   },
@@ -2371,71 +2443,6 @@
      "etiqueta": "La causa",
      "titular": "Allanaron en Rosario y en Beltrán",
      "texto": "La PDI hizo **cuatro allanamientos** el sábado y se llevó **nueve celulares**. Hay una mujer y tres varones detenidos, de 24 a 32 años. Se investiga una **tentativa de homicidio**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-parana-rosario-5-02",
-   "cat": "alerta",
-   "volanta": "ROSARIO",
-   "titulo": "El Paraná subió otra vez en Rosario: está a 28 cm de la evacuación",
-   "resumen": "El río marcó 5,02 metros en el puerto, apenas por encima del nivel de alerta. No hay evacuados en el departamento Rosario.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/el-parana-volvio-subir-y-supero-el-nivel-alerta-rosario-que-anticipa-el-pronostico-n10299724.html",
-   "fecha": "2026-12-27T12:21:00-03:00",
-   "tanda": "2026-12-27-1319",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís cerca del río? Mandanos una foto de cómo está",
-    "datoLocal": "El nivel de evacuación en Rosario es 5,30 metros. Para emergencias, 911; para urgencias médicas, 107.",
-    "ideaNota": "Recorrer la costa y hablar con pescadores y vecinos de la ribera sobre la crecida"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e4696ffe8eff5913fd608565d6367987/adjuntos/203/imagenes/103/550/0103550408/1200x675/smart/crecida-rio-parana.png",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-58-1024x684.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-45-1024x684.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
-     "fuente": "Cadena 3",
-     "credito": "Pablo D. Flores / CC BY-SA 2.5",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá hasta dónde puede llegar el río",
-   "carrusel": [
-    {
-     "etiqueta": "Hoy",
-     "titular": "Dos centímetros sobre el alerta",
-     "texto": "El puerto de Rosario midió **5,02 metros** y la tendencia es a seguir subiendo. El alerta arranca en 5 metros y la evacuación, en **5,30 metros**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "El dato clave es el 5 de enero",
-     "texto": "El Instituto Nacional del Agua calcula una media de **5,15 metros** para ese día. En el peor escenario llegaría a **5,40**, por encima de la evacuación. El informe es del 22/12."
     }
    ]
   },
