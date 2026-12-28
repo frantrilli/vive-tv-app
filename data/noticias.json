@@ -1,7 +1,381 @@
 {
- "actualizado": "2026-12-28T16:20:34-03:00",
- "tanda": "2026-12-28-1620",
+ "actualizado": "2026-12-28T17:20:17-03:00",
+ "tanda": "2026-12-28-1720",
  "items": [
+  {
+   "id": "2026-12-28-parana-rosario-507-ondas-crecida",
+   "cat": "alerta",
+   "volanta": "PARANÁ",
+   "titulo": "El Paraná llegó a 5,07 en Rosario: a 18 cm de la evacuación",
+   "resumen": "El río ya pasó por 7 centímetros el nivel de alerta. Dos ondas de crecida vienen bajando y el INA ve probable que supere los 5,25 metros entre el 2 y el 7 de enero.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/dos-grandes-ondas-crecida-bajan-el-parana-y-amenazan-superar-el-nivel-evacuacion-rosario-n10299925.html",
+   "fecha": "2026-12-28T16:01:00-03:00",
+   "tanda": "2026-12-28-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vivís cerca del río? Mostranos cómo está hoy en tu zona",
+    "datoLocal": "La marca es la del puerto de Rosario. El nivel de evacuación se alcanza con 18 centímetros más.",
+    "ideaNota": "Recorrer la costa rosarina con el equipo y registrar hasta dónde llega el agua antes de Año Nuevo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a633715a05f2a47a8233f31a17f90d83/adjuntos/203/imagenes/103/617/0103617812/1200x675/smart/imageonda.jpg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Screenshot-2026-12-28-163210-6b32b9a85e43a.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-58-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-45-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-parana-rosario-507-ondas-crecida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlarconAudiovisual / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá qué se espera para enero",
+   "carrusel": [
+    {
+     "etiqueta": "De dónde viene",
+     "titular": "Itaipú tuvo su pico en Nochebuena",
+     "texto": "La represa largó hasta **32.400 m³ por segundo**. Yacyretá, más abajo, empezó a aflojar el **25 de diciembre**, pero esa agua todavía tiene que pasar por Rosario."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Atentos a la lluvia del 30 y el 31",
+     "texto": "Se esperan más precipitaciones entre el **miércoles 30** y el **jueves 31**. La ventana más delicada para Rosario va del **2 al 7 de enero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-gazzani-preventiva-un-ano",
+   "cat": "noticias",
+   "volanta": "JUDICIALES",
+   "titulo": "Un año de prisión preventiva para Matías Gazzani",
+   "resumen": "La jueza Vallarella aceptó la acusación por el triple crimen de la familia Caminos y por liderar una asociación ilícita. Es la hipótesis de la Fiscalía: todavía no hubo juicio.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/gazzani-imputado-por-un-triple-crimen-familiar-y-otros-delitos-en-asociacion-ilicita_624470",
+   "fecha": "2026-12-28T16:40:00-03:00",
+   "tanda": "2026-12-28-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que esta causa cambia algo en los barrios de Rosario?",
+    "datoLocal": "El triple crimen fue en barrio 7 de Septiembre. La acusación suma a Funes y Roldán en el mapa de la banda.",
+    "ideaNota": "Repasar con un periodista de judiciales qué etapas faltan hasta el juicio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/8dc32fe5-a4d8-430b-9fd8-475b38b84dee.jpg?width=1200&height=900",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/matias-Gazzani-lider-los-menores-1024x683-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/Gazzani-preso-Ezeiza-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-gazzani-preventiva-un-ano-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: timokefoto / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé de qué lo acusan",
+   "carrusel": [
+    {
+     "etiqueta": "El caso",
+     "titular": "Una pareja y su bebé de un año",
+     "texto": "El ataque fue el **23 de abril de 2022**. Murieron Marcos Caminos, de **28**, Micaela Bravo, de **26**, y su hijo Ciro. Para los fiscales, Gazzani lo planificó."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Barrios, apuestas y la barra",
+     "texto": "La Fiscalía lo ubica como presunto jefe de **Los Menores** y habla de casinos virtuales, lavado y la barra de **Central**. La audiencia había empezado el **23 de diciembre**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-rosario-madrid-diciembre-record",
+   "cat": "noticias",
+   "volanta": "AEROPUERTO",
+   "titulo": "Rosario-Madrid repuntó: 5.792 pasajeros en diciembre",
+   "resumen": "La ruta tuvo su mejor ocupación desde que arrancó: 74% promedio. Desde Europa los aviones llegan casi llenos; desde Rosario salen con poco más de la mitad de los asientos ocupados.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/la-conexion-rosariomadrid-se-recupero-diciembre-y-alcanzo-su-mayor-ocupacion-el-inicio-las-operaciones-n10299891.html",
+   "fecha": "2026-12-28T15:05:00-03:00",
+   "tanda": "2026-12-28-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Volarías a Madrid desde Fisherton o seguís yendo a Ezeiza?",
+    "datoLocal": "Se puede volar directo desde Rosario los martes y los jueves con World2Fly.",
+    "ideaNota": "Ir un martes o un jueves al aeropuerto y hablar con los que llegan y los que se van"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/24f2d659db9016c720c717ca6b8dd479/adjuntos/203/imagenes/103/617/0103617616/1200x675/smart/aeropuerto-rosario-world2fly.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://turismonoticias.org/wp-content/uploads/2026/10/worldfly_avion.jpg",
+     "fuente": "Turismo Noticias",
+     "credito": "Turismo Noticias",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2025/12/world2fly-rosario-madrid-vuelos-e1764678437787-1024x576.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/World2Fly%2C_EC-NOI%2C_Airbus_A350-941.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Anna Zvereva / CC BY-SA 2.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá cuántos vienen y cuántos se van",
+   "carrusel": [
+    {
+     "etiqueta": "Ida y vuelta",
+     "titular": "93% para venir, 56% para irse",
+     "texto": "Desde Madrid llegaron **3.599 personas**, unas **402 por avión**. Desde Rosario viajaron **2.193**, con un promedio de **238** por vuelo."
+    },
+    {
+     "etiqueta": "La comparación",
+     "titular": "Un 23% más que en noviembre",
+     "texto": "Noviembre había cerrado con **3.950 pasajeros**. El aeropuerto atribuye la suba sobre todo a **las fiestas**. Ya son más de **15.000** viajeros desde el estreno."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-banda-avionetas-diez-preventiva",
+   "cat": "noticias",
+   "volanta": "NARCOTRÁFICO",
+   "titulo": "Prisión preventiva para diez acusados por los 842 kilos de cocaína",
+   "resumen": "El juez federal Walter Rodríguez decidió que sigan presos. Entre los imputados hay un exjefe comunal de Villa Saralegui, un abogado de Esperanza y un policía santafesino en disponibilidad.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/tras-los-balazos-un-peaje-imputaron-una-banda-narco-que-movia-cocaina-avionetas-n10299902.html",
+   "fecha": "2026-12-28T14:55:00-03:00",
+   "tanda": "2026-12-28-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué controles hacen falta en los campos y las rutas de la provincia?",
+    "datoLocal": "La pesquisa nació en Santa Fe, por una avioneta abandonada en Cayastacito en junio.",
+    "ideaNota": "Contar en un mapa el recorrido de la causa, de Cayastacito al peaje de Solís"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/30e4481cf454650ede7025e6a57f894c/adjuntos/203/imagenes/103/617/0103617665/1200x675/smart/whatsapp-image-2026-12-28-at-101026.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/tiroteo-ruta-8-droga-.jpeg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/operativo-900-kilos-cocaina-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-banda-avionetas-diez-preventiva-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: markus53 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo se movía la droga",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "Tiros en el peaje de Solís",
+     "texto": "Fue el **23 de diciembre**, sobre la **ruta 8**, en Buenos Aires. Gendarmería detuvo a **cinco personas** en el lugar y a otras cinco en allanamientos."
+    },
+    {
+     "etiqueta": "La hipótesis",
+     "titular": "Vuelos clandestinos desde Bolivia",
+     "texto": "Los fiscales creen que la red funcionaba desde **mayo de 2022**. Uno de los presuntos cabecillas, Marcos Godoy Sarasua, sigue **prófugo**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-supermercados-octubre-diez-meses",
+   "cat": "noticias",
+   "volanta": "CONSUMO",
+   "titulo": "Diez meses en baja: los súper vendieron 2,2% menos en octubre",
+   "resumen": "El dato del Indec compara con octubre de 2025 y descuenta la inflación. Frente a septiembre hubo una leve mejora, de 0,6%.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/economia/las-ventas-supermercados-cayeron-22-octubre-y-acumulan-diez-meses-retroceso-n10299927.html",
+   "fecha": "2026-12-28T16:54:00-03:00",
+   "tanda": "2026-12-28-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué dejaste de comprar en el súper este año?",
+    "datoLocal": "En los supermercados de Santa Fe, el ticket promedio de octubre fue de $49.232.",
+    "ideaNota": "Hacer la misma compra en un súper y en un almacén de barrio y comparar los tickets"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/bb760ea956eb53eac07a1f9cc8beb4dd/adjuntos/203/imagenes/100/629/0100629806/1200x675/524x244:544x264/2023-05-10-supermercado-by_cmutti-78814425jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-supermercados-octubre-diez-meses-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Sunriseforever / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto se gasta en Santa Fe",
+   "carrusel": [
+    {
+     "etiqueta": "En la provincia",
+     "titular": "$146.093 millones en un mes",
+     "texto": "Santa Fe reúne el **5,3%** de las ventas del país, con **119 locales** relevados. La facturación subió **35,8%**, sin descontar la suba de precios."
+    },
+    {
+     "etiqueta": "El año",
+     "titular": "Marzo fue el peor mes",
+     "texto": "La caída llegó al **5,1%** en marzo. En diez meses, el rojo acumulado es de **2,8%**. El empleo en el sector también bajó: **3,5%** menos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-dolar-cierre-blue-1720",
+   "cat": "ahora",
+   "volanta": "DÓLAR",
+   "titulo": "Así cerró el dólar este lunes: el blue quedó en $1.720",
+   "resumen": "En el primer día de mercado tras el ataque de Estados Unidos a Cuba, el mayorista terminó en $1.630 y el tarjeta, en $2.151,50.",
+   "fuente": "Ámbito",
+   "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-lunes-28-diciembre-n6360379",
+   "fecha": "2026-12-28T16:18:00-03:00",
+   "tanda": "2026-12-28-1720",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ahorrás en dólares o hoy no te alcanza?",
+    "datoLocal": "Si pagás un viaje o una suscripción del exterior con tarjeta, el valor de referencia es $2.151,50.",
+    "ideaNota": "Preguntar en la peatonal Córdoba quién pudo ahorrar este año y en qué moneda"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/9dc6ef35a1f5f1b47947609dd433594b/adjuntos/239/imagenes/042/747/0042747608/dolar-blue.jpg",
+     "fuente": "Ámbito",
+     "credito": "Ámbito",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/11/Riesgo-pais-2.jpg",
+     "fuente": "Diario Río Negro",
+     "credito": "Diario Río Negro",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-dolar-cierre-blue-1720-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Maklay62 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá todas las cotizaciones",
+   "carrusel": [
+    {
+     "etiqueta": "Los valores",
+     "titular": "Del blue al cripto",
+     "texto": "El **blue** cerró a $1.700 para la compra y **$1.720** para la venta. El **MEP** quedó en $1.650,74, el **contado con liqui** en $1.746,41 y el cripto en $1.750,41."
+    },
+    {
+     "etiqueta": "La tarjeta",
+     "titular": "Un 30% que se puede recuperar",
+     "texto": "El dólar **tarjeta** es el oficial minorista más un recargo del **30%**. Ese extra se puede descontar del impuesto a las **Ganancias**."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-autopista-arocena-calzada-liberada",
    "cat": "ahora",
@@ -276,128 +650,6 @@
      "etiqueta": "La vuelta",
      "titular": "Tres pasos para reconectar",
      "texto": "Primero tiene que **bajar el agua** y secarse el terreno. Después se revisan **postes y redes**. Por último, cada casa debe tener en condiciones el **pilar** y la instalación."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-cubano-en-rosario-michel-puello",
-   "cat": "noticias",
-   "volanta": "CUBA",
-   "titulo": "Un cubano que vive en Rosario habló de lo que pasa en su país",
-   "resumen": "Michel Puello llegó hace 22 años. Lamenta la forma en que se dio la ruptura con Estados Unidos, pero también es muy crítico del gobierno de la isla.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/juntos-rosario/un-cubano-radicado-en-rosario-cuestiono-la-situacion-de-su-pais-lleva-muchos-anos-bajo-dictadura_625546",
-   "fecha": "2026-12-28T12:51:00-03:00",
-   "tanda": "2026-12-28-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien de Cuba que viva en Rosario?",
-    "datoLocal": "Es una voz rosarina sobre la noticia internacional del día: Puello vive en la ciudad hace más de dos décadas.",
-    "ideaNota": "Reunir a cubanos que viven en Rosario, con miradas distintas, y que cuenten cómo están sus familias"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/9d47e0af-3ff1-4dbf-8684-5e433f8e1b3d.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Puerto_de_La_Habana_CF9A0684.jpg/1280px-Puerto_de_La_Habana_CF9A0684.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Christian Pirkl / CC BY-SA 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-cubano-en-rosario-michel-puello-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: flunkey0 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé su historia y su mirada",
-   "carrusel": [
-    {
-     "etiqueta": "Su historia",
-     "titular": "Se fue de la isla a los 20",
-     "texto": "Emigró buscando un **futuro mejor para su hija**. Hoy dice que Rosario es “un hermoso lugar” y que **no piensa irse** de la Argentina."
-    },
-    {
-     "etiqueta": "Su mirada",
-     "titular": "Crítico del sistema cubano",
-     "texto": "Describe una **crisis** que empujó a irse a muchos de sus **amigos**. A quienes defienden ese modelo les propone vivir **seis meses** allá."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-jubilada-cordobesa-acv-italia",
-   "cat": "noticias",
-   "volanta": "SOLIDARIDAD",
-   "titulo": "Tuvo un ACV en Italia y su familia busca traerla a Córdoba",
-   "resumen": "María del Rosario Moreno está internada en Brescia desde octubre. El avión sanitario cuesta unos 200 mil dólares y la cobertura de PAMI termina el miércoles.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/viva-la-radio/una-jubilada-cordobesa-sufrio-un-acv-en-italia-y-su-familia-necesita-us-200000-para-repatriarla_625628",
-   "fecha": "2026-12-28T15:51:00-03:00",
-   "tanda": "2026-12-28-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajás con seguro médico? ¿Sabés qué te cubre?",
-    "datoLocal": "Sirve de alerta para quien viaja a Italia: el convenio de salud cubre 90 días y PAMI no paga el avión sanitario.",
-    "ideaNota": "Consultar a una agencia de viajes de Rosario qué cubre un seguro médico para jubilados en Europa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/PFHA234WMBC6PJSK7DHBTEWA2A.jpg?auth=9aa5ede135d890a0a56f242d44b4481fe2876fab950554408caaed68da2082f2&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/XMGE72J4VFCITHCQXUKNV7Z5LY.jpg?auth=72f5fdb57e0f9df4210c0f12bdb375a72bb9ac0cac8138f81ac083734761c445&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/XHOFNUCFUJFD3KLSHH6X36PIRU.jpg?auth=600090d38324494b5f9435b19c622427de8d0821bcffe1cf785d2b18ec3d5e82&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-jubilada-cordobesa-acv-italia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Nel_Botha / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé por qué corre el reloj",
-   "carrusel": [
-    {
-     "etiqueta": "El caso",
-     "titular": "Había ido a ver a sus hijos",
-     "texto": "El **19 de octubre** sufrió un ACV hemorrágico. Quedó **tetrapléjica** y con traqueotomía. La familia puso en venta la **casa** para juntar la plata."
-    },
-    {
-     "etiqueta": "La urgencia",
-     "titular": "El 30 se termina la cobertura",
-     "texto": "Desde enero la internación costaría cerca de **1.000 euros por día**. La familia presentó un **amparo** en la Justicia Federal de **Córdoba**."
     }
    ]
   },
@@ -897,71 +1149,6 @@
    ]
   },
   {
-   "id": "2026-12-28-rosario-bebederos-publicos-100",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Agua gratis en la calle: Rosario suma bebederos este verano",
-   "resumen": "Ya hay cerca de cien en plazas, parques y la costa. Los próximos llegan también a las peatonales del centro.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/recargate-rosario-amplia-su-red-de-bebederos-publicos-y-promueve-el-consumo-de-agua-segura/",
-   "fecha": "2026-12-28T12:45:00-03:00",
-   "tanda": "2026-12-28-1520",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Dónde pondrías un bebedero en tu barrio?",
-    "datoLocal": "La campaña arrancó en Córdoba y San Martín. La nota no detalla la ubicación de los nuevos.",
-    "ideaNota": "Recorrer bebederos del centro y la costa y mostrar cuáles funcionan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-12.38.37-PM-2.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2c79dff026af52422e6bc7f36a93846e/adjuntos/203/imagenes/101/299/0101299593/642x0/smart/la-catedra-del-agua-la-unr-sugiere-que-la-crisis-climatica-deberia-haber-un-bebedero-cada-200-metros.png",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/4673c799756859e9fe39136be111d65e/adjuntos/203/imagenes/101/299/0101299596/1200x675/smart/image-2023-12-30t153019784png.png",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-rosario-bebederos-publicos-100-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: congerdesign / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de dónde los van a sumar",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se suma",
-     "titular": "También en las peatonales",
-     "texto": "La red tiene **cerca de 100 bebederos** y seguirá creciendo durante el verano. El municipio lo anunció este lunes en **Córdoba y San Martín**."
-    },
-    {
-     "etiqueta": "El consejo",
-     "titular": "No esperes a tener sed",
-     "texto": "En **chicos y adultos mayores** esa señal puede ser más débil, así que conviene ofrecerles **agua seguido**. Las gaseosas no la reemplazan."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-san-justo-izan-madre-inimputable",
    "cat": "noticias",
    "volanta": "SAN JUSTO",
@@ -1324,193 +1511,6 @@
      "etiqueta": "Lo que viene",
      "titular": "Enero, con signos de pregunta",
      "texto": "Para Rucco, el **0,1%** de suba no mueve la aguja y el balance de **2026 no fue bueno**. Teme que en enero aparezcan **más persianas bajas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-barrio-martin-robos-navidad",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Barrio Martin: dos comercios atacados en siete horas de Navidad",
-   "resumen": "En Alem al 1200 quisieron entrar a un kiosco y después se llevaron mercadería de una tienda de ropa. Las cámaras grabaron todo.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/dos-comercios-de-barrio-martin-sufrieron-hechos-de-inseguridad-durante-navidad-pid2575737",
-   "fecha": "2026-12-28T10:33:00-03:00",
-   "tanda": "2026-12-28-1422",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está la seguridad en tu cuadra?",
-    "datoLocal": "Fue en Alem al 1200, entre Mendoza y 3 de Febrero.",
-    "ideaNota": "Hablar con los comerciantes de la cuadra sobre cuántas veces les robaron este año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/WhatsApp-Image-2026-12-28-at-10-30-13-AM-1-6b32651d352c7.webp",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1773072435839/sites/rosario3/img/2026/03/09/tresrobos.jpg_928314581.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6ad838e0b851bd4ac97d049cccfa0c21/adjuntos/203/imagenes/103/592/0103592840/1200x675/smart/carteras-robadas-barrio-martin.png",
-     "fuente": "La Capital",
-     "credito": "Policía de Santa Fe / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-barrio-martin-robos-navidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fueron los dos golpes",
-   "carrusel": [
-    {
-     "etiqueta": "Los hechos",
-     "titular": "Primero el kiosco, después la ropa",
-     "texto": "El 24, cerca de las **23:45**, dañaron la ventanilla nocturna del kiosco. A las **6:30** del 25, dos hombres patearon la vidriera del otro local hasta entrar."
-    },
-    {
-     "etiqueta": "El antecedente",
-     "titular": "Segundo robo en 15 días",
-     "texto": "La tienda de ropa ya había sufrido otro robo **dos semanas antes**. Esa vez hubo **detenidos**. Ahora se llevaron **parte de la mercadería**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-coccaro-parte-medico-newells",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Cóccaro entrena aparte y no hay fecha para su regreso",
-   "resumen": "Newell’s difundió el parte médico del delantero: sigue con secuelas del golpe en el pie que sufrió en el clásico de septiembre.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/deportes-rosario/newells-informo-que-matias-coccaro-seguira-con-trabajos-diferenciados-por-una-lesion-en-el-pie_625577",
-   "fecha": "2026-12-28T13:46:00-03:00",
-   "tanda": "2026-12-28-1422",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Newell’s tiene que salir a buscar otro 9?",
-    "datoLocal": "Es una baja para el arranque de la pretemporada de Berizzo, mientras el club busca delanteros.",
-    "ideaNota": "Consultar a un traumatólogo cuánto demora una lesión de este tipo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/56286b3e-e1a4-4aa6-b8a1-8b33910836c1.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/11/Matias-Coccaro-es-baja-ante-Instituto.webp",
-     "fuente": "El Ciudadano",
-     "credito": "Juan José García / El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-coccaro-parte-medico-newells-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué tiene en el pie",
-   "carrusel": [
-    {
-     "etiqueta": "La lesión",
-     "titular": "Un golpe que viene del clásico",
-     "texto": "Se lastimó ante Central, en la **fecha 8**: edema óseo y **pequeñas fisuras** en dos metatarsianos. Terminó el torneo infiltrado y entrenando a medias."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Tratamiento y cargas a medida",
-     "texto": "Volvió a moverse el **26 de diciembre**, pero los estudios todavía muestran **inflamación y un leve edema**. El regreso pleno depende de cómo evolucione."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-estacion-rosario-300-horarios-verano",
-   "cat": "noticias-am",
-   "volanta": "PLANAZO",
-   "titulo": "Estación Rosario 300 sigue en verano: los días y horarios",
-   "resumen": "El viaje inmersivo por la historia de la ciudad abre en enero de jueves a domingos y feriados, de 18 a 21.",
-   "fuente": "Municipalidad de Rosario",
-   "url": "https://rosarionoticias.gob.ar/page/noticias/id/761336/title/Estaci%C3%B3n-Rosario-300-contin%C3%BAa-abierta-con-nuevos-horarios-de-verano",
-   "fecha": "2026-12-28T12:00:00-03:00",
-   "tanda": "2026-12-28-1422",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ya fuiste? Contanos qué te pareció",
-    "datoLocal": "Las entradas se sacan en rosario.gob.ar. Es apta para todas las edades.",
-    "ideaNota": "Hacer el recorrido con una familia y mostrar su reacción en cámara"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/b56e67b3f155e10ecddc60aa4c7ccc38/adjuntos/203/imagenes/103/584/0103584862/1200x675/smart/estacion-rosario-300-guillermo-turin-bootello-11.jpg",
-     "fuente": "La Capital",
-     "credito": "Guillermo Turin Bootello / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosarionoticias.gob.ar/uploads/fotos/p1kau8a01g1k7eccngfp181i1s7.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Subsecretaría de Comunicación Social / Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/042a255460875983026f2667278b3eba/adjuntos/203/imagenes/103/584/0103584863/642x0/smart/estacion-rosario-300-guillermo-turin-bootello-14.jpg",
-     "fuente": "La Capital",
-     "credito": "Guillermo Turin Bootello / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-estacion-rosario-300-horarios-verano-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: JESHOOTS-com / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo es el recorrido",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo es",
-     "titular": "25 minutos en un simulador 4D",
-     "texto": "Cada función dura unos **25 minutos** y entran grupos de **34 personas**. El recorrido cuenta la historia de Rosario con tecnología inmersiva."
-    },
-    {
-     "etiqueta": "Lo nuevo",
-     "titular": "Más realidad virtual en el verano",
-     "texto": "Suman cambios en el **simulador** y más experiencias de **realidad virtual**. Las visitas educativas vuelven en **marzo**."
     }
    ]
   },
