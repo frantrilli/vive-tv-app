@@ -1,7 +1,544 @@
 {
- "actualizado": "2026-12-28T15:20:00-03:00",
- "tanda": "2026-12-28-1520",
+ "actualizado": "2026-12-28T16:20:34-03:00",
+ "tanda": "2026-12-28-1620",
  "items": [
+  {
+   "id": "2026-12-28-autopista-arocena-calzada-liberada",
+   "cat": "ahora",
+   "volanta": "AUTOPISTA",
+   "titulo": "Autopista a Rosario: liberaron la calzada a la altura de Arocena",
+   "resumen": "Ya no hay reducción en el kilómetro 103, donde había desbordado el arroyo Colastiné. La Agencia de Seguridad Vial aclara que es una mejora momentánea y sigue vigilando el agua.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/fenomeno-el-nino-se-levanto-la-reduccion-calzada-la-autopista-santa-fe-rosario-arocena-n681582",
+   "fecha": "2026-12-28T15:42:00-03:00",
+   "tanda": "2026-12-28-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajaste hoy por la autopista? Contanos cómo la encontraste",
+    "datoLocal": "La restricción ocupaba cerca de un kilómetro en sentido a Rosario y regía desde el domingo.",
+    "ideaNota": "Hacer el recorrido hasta Arocena y mostrar cómo quedó el arroyo al lado de la calzada"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/82c15774c2530d5dd9763e7cf775a4c3/adjuntos/268/imagenes/003/982/0003982701/1200x675/smart/autopista-santa-fe-rosario2.jpeg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/d59da70246181ba920c623d419f72d2e/adjuntos/268/imagenes/003/982/0003982711/1200x0/smart/autopista-santa-fe-rosario12.jpeg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/dae1c560f6b822955f73ff48f95118e9/adjuntos/268/imagenes/003/982/0003982703/1200x0/smart/autopista-santa-fe-rosario4.jpeg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/bc87968a-dedb-44d3-a485-27516a4e0a65.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-autopista-santa-fe-arocena-colastine-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: hpgruesen / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó el tramo",
+   "carrusel": [
+    {
+     "etiqueta": "Qué cambió",
+     "titular": "Se circula sin reducción",
+     "texto": "Desde el **domingo** había un tramo de cerca de **1 kilómetro** con menos espacio para pasar, en el **km 103**, mano a Rosario. Este lunes se levantó el operativo."
+    },
+    {
+     "etiqueta": "Atención",
+     "titular": "El arroyo sigue bajo control",
+     "texto": "La Agencia Provincial de Seguridad Vial habla de una normalización **momentánea**. Pide manejar con **precaución** y mirar los **canales oficiales** antes de salir."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-extorsiones-citas-falsas-350-millones",
+   "cat": "noticias",
+   "volanta": "EXTORSIONES",
+   "titulo": "Citas falsas y amenazas: calculan que juntaron $350 millones",
+   "resumen": "Una banda atraía a hombres con perfiles truchos en páginas de contactos y después les exigía plata. Hay unas 106 denuncias; los medios hablan de 14 o 15 detenidos.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/una-banda-extorsionaba-a-hombres-que-buscaban-encuentros-sexuales-recaudaron-350-millones_625468",
+   "fecha": "2026-12-28T08:45:00-03:00",
+   "tanda": "2026-12-28-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué harías si te llega un mensaje así? ¿Denunciarías?",
+    "datoLocal": "Las citas se prometían en domicilios de Rosario. La investigación es de la Unidad Fiscal de Cibercrimen local.",
+    "ideaNota": "Entrevistar al fiscal Matías Ocariz sobre cómo guardar pruebas y dónde denunciar una extorsión"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/b1c51013-a2d6-4e57-ab74-d7ce68522e66.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-extorsiones-citas-falsas-350-millones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: FunkyFocus / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo operaba la banda",
+   "carrusel": [
+    {
+     "etiqueta": "La maniobra",
+     "titular": "Decían ser de Los Monos",
+     "texto": "Usaban **datos personales** y fotos de las casas sacadas de internet para asustar. El pedido habitual era de **$400 mil**, con la amenaza de contarle todo a la **familia** o al trabajo."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Este martes, audiencia en Rosario",
+     "texto": "La Fiscalía apuntaría a unos **45 hechos** en el arranque. Entre los señalados hay **presos** y ex convictos. El consejo oficial: **no pagar** y hacer la denuncia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-banda-la-empresa-13-imputados",
+   "cat": "noticias",
+   "volanta": "JUDICIALES",
+   "titulo": "Imputaron a 13 personas por fraudes con tarjetas en Rosario",
+   "resumen": "La Fiscalía las acusa de asociación ilícita. Según la investigación, compraban datos de tarjetas ajenas por Telegram; la causa también incluye un homicidio de 2020.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/imputaron-a-13-personas-por-integrar-una-banda-vinculada-a-fraudes-homicidios-y-narcotrafico_625574",
+   "fecha": "2026-12-28T13:47:00-03:00",
+   "tanda": "2026-12-28-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te usaron la tarjeta alguna vez para una compra que no hiciste?",
+    "datoLocal": "La investigación abarca Rosario, Funes y Roldán. Los comercios que vendían con link de pago terminaban con la pérdida.",
+    "ideaNota": "Consultar a comerciantes de Rosario cómo verifican una venta con link de pago"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/5a982f4b-f507-4226-b557-edcb5e28a232.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-banda-la-empresa-13-imputados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Mohamed_hassan / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo era la maniobra",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "Compras con tarjetas de otros",
+     "texto": "Hacían pedidos con **identidades falsas** y pagaban por **link**, mientras el titular no se enteraba. A dos de los acusados les atribuyen **47 hechos**."
+    },
+    {
+     "etiqueta": "Cómo sigue",
+     "titular": "Seis, presos hasta mayo",
+     "texto": "Quedaron en **prisión preventiva** hasta el **31 de mayo de 2027**. Otra acusada está en domiciliaria y varios siguen en libertad con reglas. Todavía **no hay condena** en esta causa."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-pitbull-ataque-la-paz-3400",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "La Paz al 3400: un pitbull suelto mordió a una mujer y a su perra",
+   "resumen": "Marisol paseaba a su mascota el domingo a la mañana cuando apareció el perro y quiso defenderla. Las dos quedaron lastimadas y en tratamiento.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/juntos-rosario/un-pitbull-ataco-a-una-mujer-y-a-su-perra-se-vino-con-toda-la-furia_625518",
+   "fecha": "2026-12-28T11:07:00-03:00",
+   "tanda": "2026-12-28-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hay perros sueltos en tu barrio? Contanos dónde",
+    "datoLocal": "Pasó en la zona de La Paz al 3400. La vecina espera el carnet de vacunas del animal, incluida la antirrábica.",
+    "ideaNota": "Preguntar en la Municipalidad qué reglas hay para pasear perros de razas grandes y cómo se denuncia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c1b9b42a-e497-4646-af80-8c5df049c978.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-pitbull-ataque-la-paz-3400-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pimnana / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo está la vecina",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "Salió a defender a su perra",
+     "texto": "Marisol recibió **mordeduras** al meterse en el medio. Necesitó atención médica, le dieron **antibióticos** y le indicaron la **antitetánica**."
+    },
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Falta el carnet de vacunas",
+     "texto": "Según contó, la dueña le dijo que el pitbull se había **escapado**. Ahora espera los papeles de la **antirrábica**. Su perra sigue con **analgésicos** y control veterinario."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-epe-cortes-preventivos-crecida",
+   "cat": "alerta",
+   "volanta": "CRECIDA",
+   "titulo": "Agua cerca de los cables: cuándo corta la luz la EPE",
+   "resumen": "En las localidades tocadas por la crecida del Paraná, la empresa puede cortar la electricidad para evitar descargas. Volver a conectarla exige varios controles.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/el-nino-como-funcionan-los-cortes-preventivos-de-luz-en-las-zonas-inundadas_625575",
+   "fecha": "2026-12-28T13:39:00-03:00",
+   "tanda": "2026-12-28-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tu casa tiene disyuntor y puesta a tierra? ¿Cuándo la revisaste?",
+    "datoLocal": "El protocolo se activa cuando el río se acerca al nivel de evacuación, que en Rosario es de 5,30 metros.",
+    "ideaNota": "Recorrer la zona ribereña con un electricista matriculado y revisar pilares e instalaciones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/f7240daa-d22d-4f1e-9aa4-3117ec3e4f65.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/8827d5c2c6607a050565d2157bdce0ce/adjuntos/203/imagenes/102/173/0102173931/1200x675/smart/grupo-electrogenojpg.jpg",
+     "fuente": "La Capital",
+     "credito": "X/@epeoficial",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-epe-cortes-preventivos-crecida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ELG21 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cuándo vuelve el servicio",
+   "carrusel": [
+    {
+     "etiqueta": "Por qué",
+     "titular": "El agua puede quedar electrificada",
+     "texto": "Si toca **cables**, pilares o enchufes hay riesgo de **descarga mortal**. Con el suelo flojo, además, los **postes** pierden firmeza."
+    },
+    {
+     "etiqueta": "La vuelta",
+     "titular": "Tres pasos para reconectar",
+     "texto": "Primero tiene que **bajar el agua** y secarse el terreno. Después se revisan **postes y redes**. Por último, cada casa debe tener en condiciones el **pilar** y la instalación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cubano-en-rosario-michel-puello",
+   "cat": "noticias",
+   "volanta": "CUBA",
+   "titulo": "Un cubano que vive en Rosario habló de lo que pasa en su país",
+   "resumen": "Michel Puello llegó hace 22 años. Lamenta la forma en que se dio la ruptura con Estados Unidos, pero también es muy crítico del gobierno de la isla.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/juntos-rosario/un-cubano-radicado-en-rosario-cuestiono-la-situacion-de-su-pais-lleva-muchos-anos-bajo-dictadura_625546",
+   "fecha": "2026-12-28T12:51:00-03:00",
+   "tanda": "2026-12-28-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a alguien de Cuba que viva en Rosario?",
+    "datoLocal": "Es una voz rosarina sobre la noticia internacional del día: Puello vive en la ciudad hace más de dos décadas.",
+    "ideaNota": "Reunir a cubanos que viven en Rosario, con miradas distintas, y que cuenten cómo están sus familias"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/9d47e0af-3ff1-4dbf-8684-5e433f8e1b3d.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Puerto_de_La_Habana_CF9A0684.jpg/1280px-Puerto_de_La_Habana_CF9A0684.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Christian Pirkl / CC BY-SA 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-cubano-en-rosario-michel-puello-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: flunkey0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé su historia y su mirada",
+   "carrusel": [
+    {
+     "etiqueta": "Su historia",
+     "titular": "Se fue de la isla a los 20",
+     "texto": "Emigró buscando un **futuro mejor para su hija**. Hoy dice que Rosario es “un hermoso lugar” y que **no piensa irse** de la Argentina."
+    },
+    {
+     "etiqueta": "Su mirada",
+     "titular": "Crítico del sistema cubano",
+     "texto": "Describe una **crisis** que empujó a irse a muchos de sus **amigos**. A quienes defienden ese modelo les propone vivir **seis meses** allá."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-jubilada-cordobesa-acv-italia",
+   "cat": "noticias",
+   "volanta": "SOLIDARIDAD",
+   "titulo": "Tuvo un ACV en Italia y su familia busca traerla a Córdoba",
+   "resumen": "María del Rosario Moreno está internada en Brescia desde octubre. El avión sanitario cuesta unos 200 mil dólares y la cobertura de PAMI termina el miércoles.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/viva-la-radio/una-jubilada-cordobesa-sufrio-un-acv-en-italia-y-su-familia-necesita-us-200000-para-repatriarla_625628",
+   "fecha": "2026-12-28T15:51:00-03:00",
+   "tanda": "2026-12-28-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajás con seguro médico? ¿Sabés qué te cubre?",
+    "datoLocal": "Sirve de alerta para quien viaja a Italia: el convenio de salud cubre 90 días y PAMI no paga el avión sanitario.",
+    "ideaNota": "Consultar a una agencia de viajes de Rosario qué cubre un seguro médico para jubilados en Europa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/PFHA234WMBC6PJSK7DHBTEWA2A.jpg?auth=9aa5ede135d890a0a56f242d44b4481fe2876fab950554408caaed68da2082f2&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/XMGE72J4VFCITHCQXUKNV7Z5LY.jpg?auth=72f5fdb57e0f9df4210c0f12bdb375a72bb9ac0cac8138f81ac083734761c445&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/XHOFNUCFUJFD3KLSHH6X36PIRU.jpg?auth=600090d38324494b5f9435b19c622427de8d0821bcffe1cf785d2b18ec3d5e82&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-jubilada-cordobesa-acv-italia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Nel_Botha / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé por qué corre el reloj",
+   "carrusel": [
+    {
+     "etiqueta": "El caso",
+     "titular": "Había ido a ver a sus hijos",
+     "texto": "El **19 de octubre** sufrió un ACV hemorrágico. Quedó **tetrapléjica** y con traqueotomía. La familia puso en venta la **casa** para juntar la plata."
+    },
+    {
+     "etiqueta": "La urgencia",
+     "titular": "El 30 se termina la cobertura",
+     "texto": "Desde enero la internación costaría cerca de **1.000 euros por día**. La familia presentó un **amparo** en la Justicia Federal de **Córdoba**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-masterchef-repechaje-sily-brodsky-susini",
+   "cat": "noticias-am",
+   "volanta": "TELE",
+   "titulo": "MasterChef: Coco Sily, Brodsky y Susini entran en el repechaje",
+   "resumen": "Los tres debutan en el programa de Telefe y se miden con participantes eliminados que buscan otra chance. Según Infobae, arranca este martes.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/28/se-vienen-cambios-en-masterchef-celebrity-quienes-son-los-3-participantes-nuevos-que-ingresaran-al-certamen/",
+   "fecha": "2026-12-28T13:47:00-03:00",
+   "tanda": "2026-12-28-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A quién querés ver de nuevo en las cocinas?",
+    "datoLocal": "Va por Telefe a las 22:15. El lunes hay gala de eliminación y el martes empezaría el repechaje.",
+    "ideaNota": "Salir a la peatonal y preguntar qué famoso rosarino debería cocinar en MasterChef"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/NHF45ULG5JBJXBMISIULHKKTHI.png?auth=2a5db96cb13dc45e2af3cfd063d0a3adc2fb56912e2b2dde4dce59dad404a508&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/QO6DS73ODBCCFFIACKSOFONQII.jpg?auth=02f833a3f728a44f8a4632e9e8111f079ba9d0bd5f8e42f2270913744781dba4&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/77LGT65DSJAWFHWE7KPI3JILSY.jpg?auth=558f61e384c8799d202fe9551230dcc8d1e0fe40936f972cfccd284da99e380d&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/T6AIDGDCNBD5XNXOX4PUMSQE6E.jpg?auth=b1d4524c3e2903a139d15d7a35f5dc04beb0a4c6b3142ca27af4ad968fa4eb4e&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-masterchef-repechaje-sily-brodsky-susini-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: guillermomuro00 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes buscan volver",
+   "carrusel": [
+    {
+     "etiqueta": "Los que vuelven",
+     "titular": "Cinco eliminados piden revancha",
+     "texto": "**Paula Trápani**, **Luciana Geuna**, Sebastián Presta, Grego Rossello y **Pablo Giralt** quieren recuperar su lugar, según Diario 13 de San Juan."
+    },
+    {
+     "etiqueta": "Los nuevos",
+     "titular": "Ocho en carrera, cuatro lugares",
+     "texto": "**Coco Sily** admitió que sabe poco de cocina y **Adriana Brodsky**, que hace platos simples. **María Susini** dice que va a competir a fondo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-montoro-river-negocia-botafogo",
+   "cat": "deporte",
+   "volanta": "MERCADO",
+   "titulo": "River negocia con Botafogo por Montoro, el volante de 19 años",
+   "resumen": "El club quiere comprar una parte del pase del volante surgido en Vélez. Todavía no hay acuerdo y varios equipos, entre ellos Palmeiras, también lo siguen.",
+   "fuente": "Soy del Millo",
+   "url": "https://soydelmillo.com/mercado-de-pases/2026/12/28/confirmo-nuevo-avance-negociacion-river-botafogo-montoro/",
+   "fecha": "2026-12-28T12:36:00-03:00",
+   "tanda": "2026-12-28-1620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Es el refuerzo que River necesita o es mucha plata?",
+    "datoLocal": "Es tendencia en Google Argentina. En la nota no hay ángulo rosarino: el dato clave es que se negocia una parte del pase, no el total.",
+    "ideaNota": "Preguntar a hinchas de Newell’s y Central qué juvenil argentino del exterior repatriarían"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://soydelmillo.com/wp-content/uploads/2026/12/Alvaro20Montoro20Botafogo-4.webp",
+     "fuente": "Soy del Millo",
+     "credito": "Soy del Millo",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/12/27190209/GettyImages-2273607396-e1798408945126-1200x740.webp",
+     "fuente": "La Página Millonaria",
+     "credito": "Getty Images",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/12/27185447/GettyImages-2232332406-3472x2315.webp",
+     "fuente": "La Página Millonaria",
+     "credito": "Getty Images",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-montoro-river-negocia-botafogo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la negociación",
+   "carrusel": [
+    {
+     "etiqueta": "La plata",
+     "titular": "Botafogo lo tasó en 16 millones",
+     "texto": "Es un valor de referencia, en **euros**. River calcula poner entre **10 y 12 millones de dólares**. El contrato del jugador llega hasta **2030**."
+    },
+    {
+     "etiqueta": "Su año",
+     "titular": "47 partidos en 2026",
+     "texto": "Metió **3 goles** y dio **6 asistencias**. Botafogo descendió, está en crisis y pidió permiso a la Justicia para vender hasta **23 futbolistas**."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-rosario-costanera-norte-playas-rio-alto",
    "cat": "noticias",
@@ -498,71 +1035,6 @@
    ]
   },
   {
-   "id": "2026-12-28-kicillof-centro-evacuados-reconquista",
-   "cat": "noticias",
-   "volanta": "INUNDACIONES",
-   "titulo": "Kicillof manda un centro para 300 evacuados a Reconquista",
-   "resumen": "Buenos Aires enviará carpas, catres y agua al norte santafesino, y ayuda a Chaco. También le reclamó fondos y obras a Nación.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/28/con-criticas-al-gobierno-nacional-kicillof-envia-recursos-bonaerenses-a-las-provincias-afectadas-por-las-inundaciones/",
-   "fecha": "2026-12-28T13:54:00-03:00",
-   "tanda": "2026-12-28-1520",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alcanza la ayuda que está llegando a los inundados?",
-    "datoLocal": "El centro se arma en Puerto Reconquista, en el norte de Santa Fe.",
-    "ideaNota": "Consultar a la Provincia cómo se coordina la ayuda que llega de otros distritos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/3S3LHXUQHJHRTFAE6RIWI6MKWI.jpeg?auth=c30e75bca88f2df6e61471a015c88e7d17eb9f10eb7fa7c833c4dcc980f62cd8&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Prefectura Naval",
-     "credito": "Prefectura Naval Argentina",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://assets.dev-filo.dift.io/img/2026/12/28/download9048.png",
-     "fuente": "Filo News",
-     "credito": "Filo News",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/5e67e9ac35f60311cfe9c7c2a2c5872b/adjuntos/268/imagenes/003/982/0003982592/1200x675/smart/crecida-rio-parana-reconquista-puerto-reconquista.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Reconquista Hoy / Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/B6UXW3RDUFBPZGU5LYSHEBZYBU.jpg?auth=e5bbdc4151dcd62820f151c2142b4dfaa9cfb3b7db3006a55d79b065c8f63f81&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    }
-   ],
-   "carruselBajada": "Mirá qué ayuda va a llegar",
-   "carrusel": [
-    {
-     "etiqueta": "La ayuda",
-     "titular": "Carpas, catres y agua potable",
-     "texto": "A Reconquista van **20 carpas**, catres, luces y tanques. A Chaco, **6.000 bidones** de agua, pastillas potabilizadoras y **7.500 cajas** de repelente."
-    },
-    {
-     "etiqueta": "El reclamo",
-     "titular": "La pelea por los fondos",
-     "texto": "El ministro Bianco acusó a Nación de retener **$1,2 billones** en ATN. El Gobierno destinó **$75.500 millones** en 2026 a prevenir los efectos de El Niño."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-confianza-gobierno-di-tella-diciembre",
    "cat": "noticias",
    "volanta": "POLÍTICA",
@@ -616,63 +1088,6 @@
      "etiqueta": "Por edad",
      "titular": "Los jóvenes, al revés que el resto",
      "texto": "Entre los de **18 a 29 años** subió 7,1%; entre los mayores de 50 cayó **12,6%**. Son **1.000 casos** relevados por teléfono del 9 al 16 de diciembre."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-salta-respirador-padre-detenida",
-   "cat": "noticias",
-   "volanta": "SALTA",
-   "titulo": "Detuvieron a una mujer por desconectar el respirador de su papá",
-   "resumen": "Fue el domingo en el Hospital Papa Francisco, en horario de visitas. El hombre, de 64 años, tuvo un paro y lograron estabilizarlo.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/salta-una-mujer-desconecto-el-respirador-de-su-padre-internado-en-estado-critico-y-quedo-detenida-nid28122026/",
-   "fecha": "2026-12-28T03:33:00-03:00",
-   "tanda": "2026-12-28-1520",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tendría que haber más controles en las visitas a terapia?",
-    "datoLocal": "Ocurrió en la ciudad de Salta. No hay parte médico oficial actualizado.",
-    "ideaNota": "Preguntar en un hospital de Rosario cómo se controlan las visitas a terapia intensiva"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-entrada-del-nosocomio-donde-ocurrio-el-YKKE5JBGUZBSZK3D453GMQ2AIU.png?auth=79d6538a2be4086e37dda7f78d9d83b23202d7f534a1bb67df37a94bfe0b0f42&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://vocescriticas1.cdn.net.ar/252/vocescriticas1/images/55/82/558248_ea5738f45a2ebfc1f136f0c2f473bf10af35f1371c8dd11a119b93d1b9d734e8/lg.webp",
-     "fuente": "Voces Críticas",
-     "credito": "Voces Críticas",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-salta-respirador-padre-detenida-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 1662222 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué se sabe hasta ahora",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Un paro en plena visita",
-     "texto": "Según la **primera reconstrucción**, la mujer insultó al personal y desconectó el equipo. Los médicos **reanimaron** al paciente, que sigue delicado."
-    },
-    {
-     "etiqueta": "Sin confirmar",
-     "titular": "Lo que falta saber",
-     "texto": "La mujer quedó **detenida**. No se informó de qué la acusan ni por qué lo habría hecho, y las versiones que circulan **no tienen confirmación oficial**."
     }
    ]
   },
@@ -1161,63 +1576,6 @@
      "etiqueta": "La búsqueda",
      "titular": "Buzos, helicópteros y cuatro barcos",
      "texto": "El padre lo dejó en el lugar el domingo a las **17** y le avisaron a las **0:40**. Prefectura amplió el rastrillaje **hacia San Isidro**, sin resultados al mediodía."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-anses-ayuda-escolar-31-diciembre",
-   "cat": "ahora",
-   "volanta": "ANSES",
-   "titulo": "Ayuda Escolar de $85.000: el jueves vence el certificado",
-   "resumen": "Es para quienes cobran la AUH o asignaciones por hijo y todavía no presentaron el papel firmado por la escuela.",
-   "fuente": "Los Andes",
-   "url": "https://www.losandes.com.ar/economia/sandra-pettovello-confirmo-el-decreto-1152026-y-anses-pagara-85000-quienes-presenten-el-certificado-escolar-n6019394",
-   "fecha": "2026-12-28T09:34:00-03:00",
-   "tanda": "2026-12-28-1422",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ya lo presentaste o te faltaba el trámite?",
-    "datoLocal": "El trámite es gratis y se hace desde la web, en mi ANSES, sin ir a una oficina.",
-    "ideaNota": "Explicar el trámite paso a paso en un video corto"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/268b5601a4354df031520efb24be58d0/adjuntos/368/imagenes/100/601/0100601270/1000x0/smart/turnos-ansesjpg.jpg",
-     "fuente": "Los Andes",
-     "credito": "Los Andes",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/390f4739d894fd8c83000e028780aacb/adjuntos/368/imagenes/100/773/0100773693/1000x0/smart/sandra-pettovello-decreto-anses.png",
-     "fuente": "Los Andes",
-     "credito": "Los Andes",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-anses-ayuda-escolar-31-diciembre-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WOKANDAPIX / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes cobran y cómo se hace",
-   "carrusel": [
-    {
-     "etiqueta": "Quiénes cobran",
-     "titular": "De 45 días a 18 años",
-     "texto": "Vale para chicos en **nivel inicial, primario o secundario**. Con discapacidad **no hay tope de edad**. En asignaciones, el ingreso familiar no puede pasar **$6.685.626**."
-    },
-    {
-     "etiqueta": "El trámite",
-     "titular": "Hasta el 31 de diciembre",
-     "texto": "El certificado va **completo y firmado** por la escuela, y se sube a **mi ANSES**. Si se presenta ahora, el pago podría llegar en **febrero o marzo**."
     }
    ]
   },
@@ -2215,411 +2573,6 @@
      "etiqueta": "Cómo está",
      "titular": "Heridas en el abdomen y una pierna",
      "texto": "El **SIES** la trasladó al **Heca**. Las notas no precisan su estado, y todavía **no se conoce el motivo** ni quién disparó."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-mirtha-100-messi-antonela",
-   "cat": "viral",
-   "volanta": "ROSARINOS",
-   "titulo": "Messi y Antonela, invitados a los 100 años de Mirtha",
-   "resumen": "La diva los cumple el 23 de febrero. Crónica da por confirmada a la pareja rosarina, pero otros medios aclaran que la asistencia no es segura.",
-   "fuente": "Crónica",
-   "url": "https://www.cronica.com.ar/diarioshow/la-pavada/mirtha-legrand-celebrara-los-100-con-leo-messi-y-antonela-roccuzzo/",
-   "fecha": "2026-12-27T22:31:00-03:00",
-   "tanda": "2026-12-28-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te imaginás a Messi sentado a la mesa de Mirtha?",
-    "datoLocal": "Dos rosarinos en la fiesta de una santafesina: Mirtha nació en Villa Cañás.",
-    "ideaNota": "Ir a Villa Cañás y preguntar cómo piensa festejar el pueblo los 100 de Mirtha"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://i1.cronica.com.ar/files/image/1751/1751899/6b31baed90a1d_1011_568!.jpg?s=b40ae916b8adaa6553e7a867b19cedcf&d=1798421918",
-     "fuente": "Crónica",
-     "credito": "Crónica",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1797365494396/sites/rosario3/img/2026/12/15/mirtha_legrand_-2-.png_957223930.png",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://mendozatoday.com.ar/files/image/396/396710/6ac76f173543f_992_558!.jpg?s=2c6a07e65dd20fbad9dab099d411afd5&d=1791455588",
-     "fuente": "Mendoza Today",
-     "credito": "Mendoza Today",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-mirtha-100-messi-antonela-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe del festejo",
-   "carrusel": [
-    {
-     "etiqueta": "La fiesta",
-     "titular": "Todavía no está todo cerrado",
-     "texto": "El cumpleaños es el **23 de febrero**. La invitación a **Lionel y Antonela** la contó la sección La Pavada; no hay un anuncio oficial de la pareja."
-    },
-    {
-     "etiqueta": "Antes",
-     "titular": "Año Nuevo frente al mar",
-     "texto": "Mirtha viaja esta semana a **Mar del Plata**. Tendría **dos suites** reservadas hasta el **20 de enero**, con chances de quedarse más días."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-retegui-revelo-cancer",
-   "cat": "deporte",
-   "volanta": "HOCKEY",
-   "titulo": "Carlos “Chapa” Retegui contó que tiene cáncer",
-   "resumen": "El técnico del oro olímpico con Los Leones lo hizo público en Instagram. Se lo diagnosticaron hace unos meses y no precisó de qué tipo es.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/hockey/carlos-retegui-revelo-que-tiene-cancer-el-mensaje-del-campeon-olimpico-y-como-afronta-el-diagnostico-nid28122026/",
-   "fecha": "2026-12-28T09:00:00-03:00",
-   "tanda": "2026-12-28-0921",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué mensaje le dejarías al Chapa?",
-    "datoLocal": "Fue el DT de Los Leones campeones olímpicos en Río 2016 y ganó el Mundial 2010 con Las Leonas, que se jugó en Rosario.",
-    "ideaNota": "Buscar en los clubes de hockey de Rosario a jugadores y entrenadores que hayan trabajado con él."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/carlos-retegui-enfrenta-el-cancer-con-entereza-y-PLQ7EHL2ZNFUZKBSQDTF7VVLXI.jpg?auth=a9136d07b3e23feb17117cc9ca41635046ee1ee066f811904c1591abe4724300&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.sitioandino.com.ar/p/1e87c6c8197d43e41d10134d8ecc7727/adjuntos/335/imagenes/000/905/0000905548/790x0/smart/carlos-retegui_862x485.webp",
-     "fuente": "Sitio Andino",
-     "credito": "Sitio Andino",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://lapostadiario.com/wp-content/uploads/2026/12/la-batalla-mas-intima-del-chapa-retegui-del-oro-olimpico-al-desafio-de-su-salud.jpg",
-     "fuente": "La Posta Diario",
-     "credito": "La Posta Diario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-retegui-revelo-cancer-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Matthias_Lemm / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/p/DhJj2gqn7zB/",
-    "plataforma": "Instagram",
-    "autor": "@carlosjoseretegui",
-    "credito": "Publicación: @carlosjoseretegui en Instagram",
-    "nota": "Publicación original en la que lo contó. Insertada en la nota de La Nación. No pudimos abrirla para ver si es foto o video."
-   },
-   "carruselBajada": "Mirá cómo encara el tratamiento",
-   "carrusel": [
-    {
-     "etiqueta": "El mensaje",
-     "titular": "Dijo sentirse vulnerable por primera vez",
-     "texto": "A los **57 años**, quiere atravesarlo con esperanza y gratitud. Al tratamiento médico le sumará **trabajo emocional y espiritual**."
-    },
-    {
-     "etiqueta": "Su fuerza",
-     "titular": "Ya lo sabía y corrió un Ironman",
-     "texto": "El **13 de diciembre** completó en Florida el **Ironman 70.3**: 1.900 metros nadando, 90 km en bici y 21,1 corriendo. El 26 se casó su hija **Micaela**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-milei-respaldo-ataque-cuba-excelente",
-   "cat": "noticias",
-   "volanta": "MILEI",
-   "titulo": "“Excelente”: Milei apoyó el ataque a Cuba y hoy sale hacia Florida",
-   "resumen": "El Presidente compartió en X un mensaje de su asesor Santiago Caputo a favor del bombardeo. El martes participa de la cumbre que convocó Trump.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/politica/milei-respaldo-el-ataque-de-estados-unidos-a-cuba-es-un-imperativo-categorico-nid28122026/",
-   "fecha": "2026-12-28T08:07:00-03:00",
-   "tanda": "2026-12-28-0921",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué postura tendría que tomar la Argentina frente al ataque a Cuba?",
-    "datoLocal": "Es una definición de política exterior del país. La cumbre es el martes a las 18, hora de Florida, en Mar-a-Lago.",
-    "ideaNota": "Consultar a docentes de Relaciones Internacionales de la UNR qué implica para la Argentina este respaldo."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/javier-milei-respaldo-el-ataque-a-AVNWAGFKQZHUZJGDL7DXYOE3U4.JPG?auth=62991223c16b426ac8ca37cbeeb0e2c5f54d32430b7e458cb3ac3b4b54c55453&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/7e4897988b225d73266482b2c86d7657/adjuntos/326/imagenes/000/402/0000402409/1200x675/714x469:734x489/milei-trump.png",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/donald-trump-posa-junto-a-milei-en-miami-en-la-Y4MBS3DROZFRJNF2UIYXX6BRTI.JPG?auth=74f52339462b93f504dc2f0059f6fb2174b1234f891f96fe7bcdd0df7b067dd7&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Saul Loeb / AFP",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-milei-respaldo-ataque-cuba-excelente-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: DaniloBueno / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dice el mensaje",
-   "carrusel": [
-    {
-     "etiqueta": "El posteo",
-     "titular": "Lo escribió Caputo y Milei lo compartió",
-     "texto": "El asesor definió la caída del gobierno cubano como un **“imperativo categórico”** para proteger al continente. Milei le agregó una sola palabra: **“Excelente”**."
-    },
-    {
-     "etiqueta": "El viaje",
-     "titular": "Será el número 21 a Estados Unidos",
-     "texto": "Va a la reunión del **Escudo de las Américas**, el **martes** en Mar-a-Lago. Es su segundo viaje a ese país en unos **quince días**, después del G20."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-autopista-arocena-sigue-reducida",
-   "cat": "alerta",
-   "volanta": "AUTOPISTA",
-   "titulo": "Autopista a Rosario: sigue el agua en Arocena y no hay fecha",
-   "resumen": "El carril lento continúa tapado entre los kilómetros 102 y 103. Se puede pasar con precaución, pero Seguridad Vial no arriesga cuándo se normaliza.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/autopista-rosario-santa-fe-continua-la-calzada-reducida-en-arocena-y-no-hay-fecha-de-normalizacion_625447",
-   "fecha": "2026-12-28T08:02:00-03:00",
-   "tanda": "2026-12-28-0817",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajás hoy por la autopista? Contanos cómo la encontraste",
-    "datoLocal": "Afecta a quienes vienen de Santa Fe a Rosario. La alternativa es bajar en Coronda y seguir por la ruta 11 hasta Arocena.",
-    "ideaNota": "Hacer el recorrido por la ruta 11 y comparar cuánto se tarda"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/212234b3e4870175defb5276fcc299f3/adjuntos/268/imagenes/003/982/0003982645/1200x675/smart/autopista-rosario-santa-fe-arroyo-colastine.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/bc87968a-dedb-44d3-a485-27516a4e0a65.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/54bfb10252663f23c83e1d5a668b7f89/adjuntos/268/imagenes/003/982/0003982636/1200x0/smart/arroyo-colastine-1.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/ebd5ae42a7e0a25a125374cfa0fda62e/adjuntos/268/imagenes/003/982/0003982638/1200x0/smart/arroyo-colastine-3.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-autopista-santa-fe-arocena-colastine-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: hpgruesen / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por dónde podés desviarte",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo está hoy",
-     "titular": "La situación mejoró muy poco",
-     "texto": "La reducción es **mano a Rosario**, a la altura de Arocena. La **Guardia Provincial** ordena el paso y pide bajar la velocidad. **No hay corte total**."
-    },
-    {
-     "etiqueta": "Otras rutas",
-     "titular": "Paso alternado en la ruta 1",
-     "texto": "En **Saladero Cabal**, kilómetro 122 de la ruta 1, se circula por turnos por el bombeo de agua. También hay complicaciones en la zona de **Esperanza y Franck**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-parana-rosario-5-05",
-   "cat": "alerta",
-   "volanta": "ROSARIO",
-   "titulo": "El Paraná llegó a 5,05 metros en Rosario y todavía puede subir",
-   "resumen": "La medición de este lunes lo deja a 25 centímetros del nivel de evacuación. Protección Civil espera que siga hasta cerca de los 5,15.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/el-rio-parana-supero-los-cinco-metros-en-rosario-la-ciudad-esta-vulnerable-a-las-lluvias_625432",
-   "fecha": "2026-12-28T06:54:00-03:00",
-   "tanda": "2026-12-28-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo ves el río en tu zona? Mandanos una foto",
-    "datoLocal": "Con el río alto, una lluvia fuerte tarda más en escurrir. El alerta empieza en 5 metros y la evacuación en 5,30.",
-    "ideaNota": "Recorrer los barrios más bajos de la costa y mostrar cómo se preparan los vecinos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/ff43b297-8cfc-441a-af3c-f1098cb09917.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Rosario-alerta.webp",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-58-1024x684.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
-     "fuente": "Cadena 3",
-     "credito": "Pablo D. Flores / CC BY-SA 2.5",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá por qué preocupa más la lluvia",
-   "carrusel": [
-    {
-     "etiqueta": "El riesgo",
-     "titular": "El problema es que llueva fuerte",
-     "texto": "Gonzalo Ratner, de Protección Civil, advirtió que la ciudad está **vulnerable a las lluvias**: con el río tan alto, el agua de las calles **drena más lento**."
-    },
-    {
-     "etiqueta": "El antecedente",
-     "titular": "En 2016 el río estuvo más alto",
-     "texto": "Aquella vez marcó **5,55 metros** y no hizo falta evacuar, aunque hubo operativos. Las familias de las zonas más bajas **ya están censadas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-booking-rosario-destino-2027",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Rosario, cuarta en el mundo entre los destinos tendencia de 2027",
-   "resumen": "La lista es de Booking y ordena ciudades según cuánto crecieron sus reservas. Rosario es la única argentina entre las diez.",
-   "fuente": "ON24",
-   "url": "https://www.on24.com.ar/locales/booking-eligio-a-rosario-entre-los-destinos-destacados-de-2027/",
-   "fecha": "2026-12-27T21:30:00-03:00",
-   "tanda": "2026-12-28-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A dónde llevarías a alguien que visita Rosario por primera vez?",
-    "datoLocal": "La ciudad recibió más de 2,4 millones de visitantes en 2025. En la primera mitad de 2026 fueron cerca de 2 millones.",
-    "ideaNota": "Preguntar a turistas en el Monumento y la costanera por qué eligieron Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-19.01.49.jpeg",
-     "fuente": "ON24",
-     "credito": "ON24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/CMBGF6HS3FCORLOCAUCLUJADK4.JPG?auth=177e3a404e881a88e0850d5572ebcaf66829921a09838e7cb074378658b7de89&smart=true&width=1200&height=836&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/GGCJS7K4ZJFMTDEJ3UA64OF76Y.JPG?auth=07017d8472ee618aa5b651470cf81920d1b2b224ea2f159881bee581e1d209be&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-booking-rosario-destino-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 822640 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá con qué ciudades comparte la lista",
-   "carrusel": [
-    {
-     "etiqueta": "El ranking",
-     "titular": "Solo tres ciudades quedaron arriba",
-     "texto": "Son **Reims** (Francia), **Monterey** (Estados Unidos) y **Sendai** (Japón). De Sudamérica también entraron **Goiânia** y **Asunción**."
-    },
-    {
-     "etiqueta": "Cómo se hizo",
-     "titular": "Cuentan las reservas de 2026",
-     "texto": "Booking comparó **enero a junio** con el año anterior, entre sus **1.000 destinos** más reservados. Figurar en la lista **no garantiza** más turistas en 2027."
     }
    ]
   }
