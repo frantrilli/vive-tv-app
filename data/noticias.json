@@ -1,7 +1,567 @@
 {
- "actualizado": "2026-12-28T09:21:34-03:00",
- "tanda": "2026-12-28-0921",
+ "actualizado": "2026-12-28T10:20:52-03:00",
+ "tanda": "2026-12-28-1020",
  "items": [
+  {
+   "id": "2026-12-28-rosarino-muerto-puerto-boyaca",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Mataron en Colombia a un artesano rosarino de barrio Las Delicias",
+   "resumen": "Leonardo Ezequiel Oliva fue atacado con un arma blanca en Puerto Boyacá. Hay un detenido y la familia intenta repatriar el cuerpo.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/un-argentino-murio-en-colombia-sin-poder-reencontrarse-con-su-familia-era-oriundo-de-rosario-y-buscan-repatriarlo-20261228-0021.html",
+   "fecha": "2026-12-28T09:16:00-03:00",
+   "tanda": "2026-12-28-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Lo conocías? Dejale un mensaje a la familia",
+    "datoLocal": "Su papá contó en redes que era de barrio Las Delicias.",
+    "ideaNota": "Hablar con la familia en Las Delicias, si quiere, y averiguar qué trámites y costos tiene la repatriación"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798460156940/sites/rosario3/img/2026/12/28/leon_artesano.jpg_928314580.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-rosarino-muerto-puerto-boyaca-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: marcelot87 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé la historia de Leonardo",
+   "carrusel": [
+    {
+     "etiqueta": "Quién era",
+     "titular": "Vivía de sus piezas de alambre",
+     "texto": "Allá le decían **“El Argentino”** o León. En **2024** su caso se volvió viral en **Medellín**, cuando contaba que buscaba a su familia. Entonces dijo tener 34 años."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "Un detenido y muchas dudas",
+     "texto": "El ataque fue el **sábado**, cerca de la iglesia San Pedro Claver. Los vecinos hablan de un hecho de **intolerancia**, pero el motivo no está confirmado. El sospechoso es **extranjero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-javkin-obras-enero-febrero-2027",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Costanera Norte, parque Sur y contenedores: el verano según Javkin",
+   "resumen": "El intendente puso fechas a las próximas obras: dos inauguraciones en enero y el parque España en febrero. También prometió 4.600 contenedores.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/javkin-tenemos-que-dar-trabajo-es-lo-que-mas-pide-la-gente-pero-hay-que-permitir-que-se-invierta-en-rosario-20261228-0023.html",
+   "fecha": "2026-12-28T09:54:00-03:00",
+   "tanda": "2026-12-28-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué obra le hace falta a tu barrio?",
+    "datoLocal": "Enero: Costanera Norte y parque Sur. Febrero: parque España y llegada de contenedores nuevos.",
+    "ideaNota": "Recorrer la Costanera Norte y mostrar cuánto falta para la apertura"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798462449108/sites/rosario3/img/2026/12/28/javkin2.jpg_815021171.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ae41a69a780f7f560082c0a40e8e805b/adjuntos/203/imagenes/103/585/0103585272/1200x675/smart/acuatico1.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/8afd91494d124c63ffb91e9751d0726a/adjuntos/203/imagenes/103/585/0103585766/642x0/smart/acuatico6.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798462364510/sites/rosario3/img/2026/12/28/javkincaferra.jpg_674070907.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-javkin-obras-enero-febrero-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jurgko / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se abre y en qué mes",
+   "carrusel": [
+    {
+     "etiqueta": "El calendario",
+     "titular": "Tres espacios en dos meses",
+     "texto": "**Enero**: nueva Costanera Norte y parque Sur. **Febrero**: parque España. Según el municipio ya se mejoraron **233 plazas** y siguen más de cien."
+    },
+    {
+     "etiqueta": "En los barrios",
+     "titular": "Menos zanjas, más pavimento",
+     "texto": "Javkin dijo que las zanjas pasaron de **56%** al inicio a una meta cercana al **30%**. También habló de colectivos a **GNC** y de operativos por la crecida del **Paraná**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-baleada-plaza-santa-lucia",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Fue a cobrar una plata y la balearon en una plaza de Santa Lucía",
+   "resumen": "La víctima tiene 31 años y está internada en el Heca. El ataque fue el domingo a las 20 y no se informaron detenidos.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/policiales/una-joven-fue-baleada-en-la-plaza-del-barrio-santa-lucia-de-rosario-20261228-0005.html",
+   "fecha": "2026-12-28T07:00:00-03:00",
+   "tanda": "2026-12-28-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo se vive en las plazas de tu barrio cuando cae el sol?",
+    "datoLocal": "Pasó en la zona oeste, en la plaza de pasajes 1707 y 1747.",
+    "ideaNota": "Recorrer la plaza de Santa Lucía y hablar con los vecinos sobre iluminación y patrullaje"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1796217215765/sites/rosario3/img/2026/12/02/heca.jpg_815021171.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://notife.cdnartic.ar/media/2023/04/heca-1.jpg",
+     "fuente": "Notife",
+     "credito": "Notife",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/Ataque-a-tiros-en-zona-oeste-una-mujer-de-31-anos-termino-internada-tras-ser-baleada-en-una-plaza.webp",
+     "fuente": "Rosario la Ciudad",
+     "credito": "Rosario la Ciudad",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-baleada-plaza-santa-lucia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AlexDE / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué contó la víctima",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "La citaron y le dispararon",
+     "texto": "Según el parte policial, ella contó que la habían citado para **cobrar un dinero**. Un hombre llegó **caminando** y abrió fuego."
+    },
+    {
+     "etiqueta": "Cómo está",
+     "titular": "Heridas en el abdomen y una pierna",
+     "texto": "El **SIES** la trasladó al **Heca**. Las notas no precisan su estado, y todavía **no se conoce el motivo** ni quién disparó."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-autopista-cordoba-incendio-villa-maria",
+   "cat": "alerta",
+   "volanta": "AUTOPISTA",
+   "titulo": "Chocó y se incendió en la autopista a Córdoba: murió el conductor",
+   "resumen": "La camioneta chocó contra el guardarraíl cerca de Villa María y se prendió fuego. Una mujer de 70 años sufrió quemaduras graves.",
+   "fuente": "El Doce",
+   "url": "https://eldoce.tv/actualidad/2026/12/28/una-camioneta-choco-con-el-guardarrail-y-se-incendio-murio-el-conductor-y-una-mujer-sufrio-quemaduras/",
+   "fecha": "2026-12-28T09:07:00-03:00",
+   "tanda": "2026-12-28-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cada cuánto parás a descansar cuando manejás en ruta?",
+    "datoLocal": "Es la autopista que usan los rosarinos para ir a las sierras. Fue en el km 553.",
+    "ideaNota": "Hablar con Seguridad Vial sobre cansancio al volante en plena salida de vacaciones"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiovillamaria.com.ar/archivos/img/o/190108_1798463399_776.jpeg",
+     "fuente": "Radio Villa María",
+     "credito": "Radio Villa María",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/el-accidente-ocurrio-en-la-madrugada-del-lunes-en-la-autopista-cordoba-rosario-T72EVJJIBNDJPO2J6O2RX4MY4A.jpg?auth=b74f26799efa9e4347e481d0099381ea2cb57fe9ef97633b57219758bf653b42&width=767",
+     "fuente": "El Doce",
+     "credito": "El Doce",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/248cbe0d-3f09-4225-ac70-870d4889c914.jpg?width=1200&height=738",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-autopista-cordoba-incendio-villa-maria-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: automatic6517 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se investiga",
+   "carrusel": [
+    {
+     "etiqueta": "El choque",
+     "titular": "Lunes temprano, en el km 553",
+     "texto": "Iban en una **Ford Territory** y los dos eran de la **provincia de Buenos Aires**. Trabajaron **bomberos voluntarios** y la Policía Caminera."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Una hipótesis sin confirmar",
+     "texto": "Fuentes policiales citadas por Villa María Vivo creen que el conductor pudo haberse **quedado dormido**. Los **peritos** todavía investigan."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-faravelli-presentacion-newells",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Faravelli se presenta hoy en Bella Vista, 11 años después",
+   "resumen": "El primer refuerzo de Berizzo da su conferencia este lunes, tras la práctica. Surgió en el club, fue campeón en 2013 y firmó por dos temporadas.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/deportes/newells-abre-las-puertas-de-bella-vista-y-presenta-en-conferencia-a-lorenzo-faravelli-20261228-0011.html",
+   "fecha": "2026-12-28T08:17:00-03:00",
+   "tanda": "2026-12-28-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Faravelli tiene que ser titular en el Newell’s de Berizzo?",
+    "datoLocal": "Es rojinegro de inferiores y vuelve a los 33 años, libre desde Necaxa de México.",
+    "ideaNota": "Cubrir la conferencia en Bella Vista y preguntarles a los hinchas qué esperan de él"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/7a95a0843a6341940db76f9c9087b774/adjuntos/203/imagenes/103/610/0103610888/farajpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2f3f8e3e9bb7a9e76b8bfcfde6b2151f/adjuntos/203/imagenes/103/614/0103614936/642x0/smart/nob2.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/db06ab722e75791afb3866392eab2964/adjuntos/203/imagenes/103/614/0103614935/642x0/smart/nob.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/28a929c35a1853fe9726a9b9c0ce1a75/adjuntos/203/imagenes/103/614/0103614951/prete.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-faravelli-presentacion-newells-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://x.com/Newells/status/2136966734741385291",
+    "plataforma": "X",
+    "autor": "@Newells",
+    "credito": "Publicación: @Newells en X",
+    "nota": "Cuenta oficial del club, insertada en la nota de Rosario3. No se pudo abrir para confirmar si es video."
+   },
+   "carruselBajada": "Mirá todo lo que ganó afuera",
+   "carrusel": [
+    {
+     "etiqueta": "Su recorrido",
+     "titular": "De Ecuador a México, con títulos",
+     "texto": "En **Independiente del Valle** jugó 150 partidos y ganó la **Sudamericana 2022**. Con **Cruz Azul** levantó la Concachampions **2025**."
+    },
+    {
+     "etiqueta": "El regreso",
+     "titular": "Se había ido en 2015",
+     "texto": "Debutó en la Lepra a los **17 años** y su último partido fue en **mayo de 2015**, ante Argentinos. En 2026 jugó **34 partidos** en Necaxa."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-mirtha-100-messi-antonela",
+   "cat": "viral",
+   "volanta": "ROSARINOS",
+   "titulo": "Messi y Antonela, invitados a los 100 años de Mirtha",
+   "resumen": "La diva los cumple el 23 de febrero. Crónica da por confirmada a la pareja rosarina, pero otros medios aclaran que la asistencia no es segura.",
+   "fuente": "Crónica",
+   "url": "https://www.cronica.com.ar/diarioshow/la-pavada/mirtha-legrand-celebrara-los-100-con-leo-messi-y-antonela-roccuzzo/",
+   "fecha": "2026-12-27T22:31:00-03:00",
+   "tanda": "2026-12-28-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te imaginás a Messi sentado a la mesa de Mirtha?",
+    "datoLocal": "Dos rosarinos en la fiesta de una santafesina: Mirtha nació en Villa Cañás.",
+    "ideaNota": "Ir a Villa Cañás y preguntar cómo piensa festejar el pueblo los 100 de Mirtha"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://i1.cronica.com.ar/files/image/1751/1751899/6b31baed90a1d_1011_568!.jpg?s=b40ae916b8adaa6553e7a867b19cedcf&d=1798421918",
+     "fuente": "Crónica",
+     "credito": "Crónica",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1797365494396/sites/rosario3/img/2026/12/15/mirtha_legrand_-2-.png_957223930.png",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://mendozatoday.com.ar/files/image/396/396710/6ac76f173543f_992_558!.jpg?s=2c6a07e65dd20fbad9dab099d411afd5&d=1791455588",
+     "fuente": "Mendoza Today",
+     "credito": "Mendoza Today",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-mirtha-100-messi-antonela-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe del festejo",
+   "carrusel": [
+    {
+     "etiqueta": "La fiesta",
+     "titular": "Todavía no está todo cerrado",
+     "texto": "El cumpleaños es el **23 de febrero**. La invitación a **Lionel y Antonela** la contó la sección La Pavada; no hay un anuncio oficial de la pareja."
+    },
+    {
+     "etiqueta": "Antes",
+     "titular": "Año Nuevo frente al mar",
+     "texto": "Mirtha viaja esta semana a **Mar del Plata**. Tendría **dos suites** reservadas hasta el **20 de enero**, con chances de quedarse más días."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-escuelas-tecnicas-fondos-rosario",
+   "cat": "noticias",
+   "volanta": "EDUCACIÓN",
+   "titulo": "Escuelas técnicas: calculan una deuda de $677 millones en Rosario",
+   "resumen": "Es la ciudad santafesina más golpeada por el recorte, según un informe del CEPA. El fondo nacional para la provincia cayó 93,9% real desde 2023.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/recorte-de-fondos-nacionales-para-escuelas-tecnicas-como-impacta-en-rosario-la-ciudad-mas-afectada-de-santa-fe-20261227-0030.html",
+   "fecha": "2026-12-27T18:15:00-03:00",
+   "tanda": "2026-12-28-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Fuiste a una técnica? Contanos qué aprendiste en el taller",
+    "datoLocal": "El informe cuenta 43 instituciones en la ciudad. En el departamento son 51, con $811,1 millones.",
+    "ideaNota": "Entrar al taller de una técnica rosarina y mostrar con qué máquinas trabajan los alumnos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5c31e38f1b83bd6607f0865a70bdb8d7/adjuntos/203/imagenes/101/930/0101930810/1200x675/smart/semafoto-inteligente-alumnos-y-docente-la-tecnica-464-ex-2jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5337e33814c9cf57fee20db3ba647953/adjuntos/203/imagenes/103/040/0103040899/1200x675/smart/escuelas-tecnicas.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-escuelas-tecnicas-fondos-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: TheOtherKev / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números del recorte",
+   "carrusel": [
+    {
+     "etiqueta": "El recorte",
+     "titular": "De $126.000 a $7.700 por alumno",
+     "texto": "Es lo que se invertía por estudiante al año en **2023** y lo que se invierte en **2026**. El fondo para Santa Fe pasó de **$11.373 millones** a **$693 millones**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "2027 no trae alivio",
+     "texto": "El presupuesto nacional prevé **$1.450 millones** y el piso legal sería de **$27.844 millones**, según el informe. La Provincia creó un fondo propio de **$3.500 millones**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-empleo-informalidad-gran-rosario",
+   "cat": "noticias",
+   "volanta": "TRABAJO",
+   "titulo": "En el Gran Rosario, 4 de cada 10 trabajadores son informales",
+   "resumen": "La informalidad fue del 42,2% en el segundo trimestre, casi igual que un año antes. En la provincia se perdieron unos 8.500 empleos privados formales.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/economia/el-mapa-del-trabajo-2026-como-cambio-el-empleo-argentina-y-que-paso-santa-fe-n681004",
+   "fecha": "2026-12-27T21:00:00-03:00",
+   "tanda": "2026-12-28-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conseguir trabajo en blanco está más difícil que hace un año?",
+    "datoLocal": "Gran Rosario bajó apenas de 42,6% a 42,2%. En el Gran Santa Fe subió de 34,9% a 40,8%.",
+    "ideaNota": "Salir a la peatonal y preguntar quién trabaja en blanco, quién en negro y quién tiene dos empleos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/fd046707e8de1b18217cdcbb10737f95/adjuntos/268/imagenes/003/735/0003735005/1200x0/smart/pedidos-ya_dsc06507_mthjpg.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire Digital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/1c4121c1c2cf30f2bb6015370aa997bc/adjuntos/268/imagenes/003/882/0003882800/1200x0/smart/industria-costura-costutera-textil_dsc08596_mth_mth_1200jpg.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire Digital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-empleo-informalidad-gran-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JonKline / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo quedó Santa Fe",
+   "carrusel": [
+    {
+     "etiqueta": "En la provincia",
+     "titular": "502.300 empleos en blanco",
+     "texto": "Son los asalariados privados de **septiembre**. Un año antes eran **510.800**: la baja fue del **1,7%**."
+    },
+    {
+     "etiqueta": "En el país",
+     "titular": "16 meses seguidos de caída",
+     "texto": "El empleo privado formal perdió más de **135.000 puestos** en un año, sobre todo en **industria y comercio**. La informalidad llegó al **44,1%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-concierto-gratis-fin-de-ano-la-dulce",
+   "cat": "noticias-am",
+   "volanta": "AGENDA",
+   "titulo": "Concierto gratis para despedir el año: coro y orquesta en Rosario",
+   "resumen": "Es este miércoles 30 a las 19.30 en La Dulce Country, Eva Perón 8200. Se juntan el coro del Jockey Club y una orquesta sinfónica joven.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/la-ciudad/tradicional-concierto-de-fin-de-ano-en-un-encuentro-para-compartir-musica-y-celebrar-el-cierre-de-2026/12/2026/",
+   "fecha": "2026-12-27T12:00:00-03:00",
+   "tanda": "2026-12-28-1020",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Con quién irías a escuchar música para cerrar el año?",
+    "datoLocal": "Entrada libre y gratuita en Av. Eva Perón 8200.",
+    "ideaNota": "Ir al ensayo y mostrar cómo se prepara la orquesta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/CIRAdef.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-concierto-gratis-fin-de-ano-la-dulce-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ArminEP / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Agendá el día, la hora y el lugar",
+   "carrusel": [
+    {
+     "etiqueta": "Quiénes tocan",
+     "titular": "Un coro y una orquesta joven",
+     "texto": "Participan el **Coro del Jockey Club de Rosario** y la **Orquesta Sinfónica Proyecto Joven**, con la dirección de **Fernando Ciraolo**."
+    },
+    {
+     "etiqueta": "Para agendar",
+     "titular": "Miércoles 30, a las 19.30",
+     "texto": "Es en **La Dulce Country**, Av. **Eva Perón 8200**. La entrada es **libre y gratuita**. Ojo con el tiempo: había pronóstico de **tormentas** para ese día."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-newells-palacios-choque-general-pico",
    "cat": "deporte",
@@ -1186,70 +1746,6 @@
    ]
   },
   {
-   "id": "2026-12-28-cuba-reaccion-yoani-sanchez",
-   "cat": "ahora",
-   "volanta": "CUBA",
-   "titulo": "“No se escuchan sirenas”: el video de Yoani Sánchez en La Habana",
-   "resumen": "La periodista se grabó cerca de las 4:45 de Cuba, después del ataque de Estados Unidos. No se reportaron víctimas y Washington dice que mantiene contacto con la isla.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/mundo/asi-se-vivio-el-ataque-de-estados-unidos-desde-la-habana-los-vecinos-reportan-detonaciones_625429",
-   "fecha": "2026-12-28T06:30:00-03:00",
-   "tanda": "2026-12-28-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué pensás que puede pasar ahora en Cuba?",
-    "datoLocal": "En Argentina, el asesor presidencial Santiago Caputo celebró el ataque, según El Destape.",
-    "ideaNota": "Entrevistar a cubanos que viven en Rosario sobre lo que les cuentan sus familias"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/499ed952-111b-4b60-91cf-bb9a70fd439c.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Yoani Sánchez en X / Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Puerto_de_La_Habana_CF9A0684.jpg/1280px-Puerto_de_La_Habana_CF9A0684.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Christian Pirkl / CC BY-SA 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-cuba-reaccion-yoani-sanchez-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 16692474 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://x.com/yoanisanchez/status/2137472275364577376",
-    "plataforma": "X",
-    "autor": "@yoanisanchez",
-    "credito": "Video: @yoanisanchez en X",
-    "nota": "Posteo original insertado en la nota de Cadena 3; revisar que sea el video antes de bajarlo"
-   },
-   "carruselBajada": "Mirá qué contaron los vecinos",
-   "carrusel": [
-    {
-     "etiqueta": "Desde la isla",
-     "titular": "Explosiones cerca de la bahía",
-     "texto": "Vecinos de **Guanabacoa y Luyanó** dijeron haber oído detonaciones. Sánchez grabó frente a la **Plaza de la Revolución** y no vio señales de movilización."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Hay diálogo, según Estados Unidos",
-     "texto": "Trump dijo que **Marco Rubio** habla con la dirigencia cubana. Fuentes citadas por CBS **no prevén** otro ataque, pero la Casa Blanca no lo confirmó en público."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-lla-santa-fe-calendario-2027",
    "cat": "noticias",
    "volanta": "ELECCIONES",
@@ -1311,63 +1807,6 @@
      "etiqueta": "El resto",
      "titular": "Neuquén abre el calendario",
      "texto": "Vota el **14 de febrero** y los libertarios no se presentan: apoyan a Figueroa. Siguen **Chubut** el 21 de marzo y **Misiones** el 4 de abril."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-salta-crimen-futbolista-corregidor",
-   "cat": "noticias",
-   "volanta": "SALTA",
-   "titulo": "Mataron a un futbolista de 20 años en Salta: hay un detenido",
-   "resumen": "Tomás Corregidor jugaba en Tribuno Fútbol Club. Una vecina intentó reanimarlo en la calle, pero murió camino al hospital.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/28/el-relato-de-la-mujer-que-intento-salvar-al-futbolista-apunalado-en-salta-era-muy-poco-el-nivel-de-vida-que-tenia/",
-   "fecha": "2026-12-28T01:48:00-03:00",
-   "tanda": "2026-12-28-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué debería cambiar para que los pibes vuelvan seguros a casa?",
-    "datoLocal": "No encontramos vínculo con Rosario. El detenido tiene 21 años y la causa está bajo secreto de sumario.",
-    "ideaNota": "Hablar con clubes de barrio de Rosario sobre cómo cuidan a los chicos a la salida"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/27/53087_Sin_ti__tulo.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxbcdn.diariohuarpe.com/huarpe/122026/1798387321066.jpg",
-     "fuente": "Diario Huarpe",
-     "credito": "Diario Huarpe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-salta-crimen-futbolista-corregidor-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué investiga la fiscalía",
-   "carrusel": [
-    {
-     "etiqueta": "El hecho",
-     "titular": "Lo encontraron herido en San Remo",
-     "texto": "Fue en la madrugada del **sábado 26**, cerca de la plaza del barrio. Lo llevaban al **Hospital San Bernardo** cuando murió por una puñalada."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Robo o pelea: qué falta aclarar",
-     "texto": "La fiscal **Luján Sodero Calvet** analiza si lo atacaron para **robarle** cuando volvía a su casa o si hubo una **pelea**. Revisan cámaras y hablan con vecinos."
     }
    ]
   },
@@ -1697,136 +2136,6 @@
    ]
   },
   {
-   "id": "2026-12-28-pauny-navidad-fabrica-salarios",
-   "cat": "noticias",
-   "volanta": "INDUSTRIA",
-   "titulo": "Navidad en la fábrica: en Pauny reclaman tres meses de sueldo",
-   "resumen": "Los obreros de la planta de tractores de Las Varillas, Córdoba, terminaron dos unidades. Con la venta de la primera cobró una parte cada uno.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/economia/la-industria-despide-2026-fabricas-paralizadas-despidos-y-salarios-adeudados-n10299784.html",
-   "fecha": "2026-12-27T20:18:00-03:00",
-   "tanda": "2026-12-28-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo cerró el año en tu trabajo? Te leemos",
-    "datoLocal": "El problema también toca a la región: Vassalli, de Firmat, figura entre las fábricas de maquinaria en dificultades.",
-    "ideaNota": "Viajar a Firmat y hablar con trabajadores de Vassalli sobre cómo cierran el año"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ed5baca1f45da6be7108c11fcc8add1e/adjuntos/203/imagenes/103/616/0103616102/1200x675/smart/pauny-planta.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/Z6RRWMR7ZJFELHOYS5PDDLEMUQ.png?auth=1382e6ceaf6365ce3fb9c7e897abb2896271ebc7b06e4af1f540f42496e8fdd9&smart=true&width=1200&height=670&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Captura de video / Canal 26",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/EFNCQWLOCFF57NEKSS5RUMZRKA.jpg?auth=54d4132e1f54043dfc7eb3114ba79f7de6f6ce1654d392b94f251e7420321ceb&smart=true&width=1200&height=798&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Pauny / Canal 26",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-pauny-navidad-fabrica-salarios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: dendoktoor / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números detrás de la crisis",
-   "carrusel": [
-    {
-     "etiqueta": "El reclamo",
-     "titular": "Vendieron un tractor para poder cobrar",
-     "texto": "A cada uno de los **417 trabajadores** le tocaron **$263.500**. La empresa suma **325 cheques rechazados** y analiza vender o buscar inversores. No hubo despidos."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Menos ventas y más importados",
-     "texto": "Las ventas de tractores cayeron **26,6%** en el primer semestre. Los importados pasaron del **16,3% al 28,4%** del mercado, según datos de Forbes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-flaco-lopez-saludo-palermo",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "El Flaco López le cantó a Palermo con todo su pueblo de fondo",
-   "resumen": "El delantero de Palmeiras grabó un saludo con vecinos de San Lorenzo, Corrientes, donde pasa las vacaciones. El Titán le contestó en sus redes.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/28/el-especial-homenaje-del-flaco-lopez-a-martin-palermo-desde-su-pueblo-natal-la-respuesta-del-titan/",
-   "fecha": "2026-12-28T00:21:00-03:00",
-   "tanda": "2026-12-28-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A qué ídolo le mandarías un video con tus amigos?",
-    "datoLocal": "Ojo con el nombre: es San Lorenzo de Corrientes, no la ciudad vecina a Rosario.",
-    "ideaNota": "Pedir a hinchas de Newell’s y Central que graben un saludo para su máximo ídolo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/JQQ23Q2VVVASHKAPUOEZCFY3RE.JPG?auth=c6bc13e1badb750647e6ce277fac9e53c83cd97724bff9a55723400880c85876&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.urgente24.com/p/62e71a0bc4ef2de9a33faeb636469e1f/adjuntos/319/imagenes/003/330/0003330807/1200x0/616x259:636x279/el-flaco-lopez-carta-gol-palmeiras-vs-santos.jpg",
-     "fuente": "Urgente24",
-     "credito": "Urgente24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.urgente24.com/p/7647e7e4c91cce2d07e16162109df018/adjuntos/319/imagenes/003/527/0003527751/1200x0/706x96:726x116/flaco-lopez.png",
-     "fuente": "Urgente24",
-     "credito": "Captura de Instagram @martinpalermo.ok",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-flaco-lopez-saludo-palermo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Lernestorod / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué le contestó el Titán",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Un cantito para el goleador de Boca",
-     "texto": "Lo grabó con amigos y vecinos, y Palermo le respondió: **“Abrazo de gol”**. En redes ya se preguntan si es **hincha de Boca**; él **no lo dijo**."
-    },
-    {
-     "etiqueta": "En su pueblo",
-     "titular": "Un mural y un partido con su gente",
-     "texto": "San Lorenzo lo recibió con un **mural con la camiseta argentina**. También jugó un **amistoso** en el estadio municipal, que **lleva su nombre**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-lanus-hinchas-visitantes-2027",
    "cat": "deporte",
    "volanta": "FÚTBOL",
@@ -1937,63 +2246,6 @@
      "etiqueta": "Dónde",
      "titular": "Seis provincias con aviso por tormentas",
      "texto": "Además de Santa Fe, están **Corrientes, Chaco, Formosa, Misiones y Jujuy**. Por viento fuerte hay otro aviso en **cinco provincias**, entre ellas Buenos Aires."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-funes-corte-de-agua-lunes",
-   "cat": "ahora",
-   "volanta": "FUNES",
-   "titulo": "Funes: este lunes habrá corte de agua de 8 a 14",
-   "resumen": "Aguas Santafesinas frena el bombeo para cambiar una válvula y una bomba. Lo van a sentir quienes no tengan tanque o cisterna.",
-   "fuente": "InfoFunes",
-   "url": "https://infofunes.com.ar/ciudad/para-agendar-y-prepararse--corte-programado-de-agua-para-este-lunes-_a6b31071981a7620217532bf7",
-   "fecha": "2026-12-27T09:41:00-03:00",
-   "tanda": "2026-12-27-2217",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo viene la presión de agua en tu barrio?",
-    "datoLocal": "El corte es el lunes 28 de diciembre, de 8 a 14. La nota no detalla barrios. Consultas las 24 horas por WhatsApp: 341 695-0008.",
-    "ideaNota": "Recorrer Funes el lunes a la mañana y preguntarles a los vecinos cómo están con el agua este verano"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://flex-app.tadevel-cdn.com/hostname/infofunes.com.ar/api/v1/image/article/6b31071981a7620217532bf7/facebook?v=d2be4deb9b2e8160bd060615c9adb3ea&s=315ac73dafd4917c698eeec21126f877",
-     "fuente": "InfoFunes",
-     "credito": "InfoFunes",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/12/Funes.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-funes-corte-de-agua-lunes-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: enokenoc / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo prepararte",
-   "carrusel": [
-    {
-     "etiqueta": "El motivo",
-     "titular": "Arreglos en una perforación",
-     "texto": "El trabajo es en el **campo de captación** y obliga a parar el bombeo **seis horas**. Es una tarea de mantenimiento **programada**."
-    },
-    {
-     "etiqueta": "Qué hacer",
-     "titular": "Cuidar lo que hay en el tanque",
-     "texto": "La empresa pide usar con cuidado la **reserva** de cada casa. Si al volver sale **turbia**, hay que dejarla correr unos minutos."
     }
    ]
   },
@@ -2262,274 +2514,6 @@
      "etiqueta": "Lo que se exige",
      "titular": "Licencia, seguro y código QR",
      "texto": "El chofer necesita **licencia D1**, revisión técnica, seguro específico y un **QR visible**. Quienes ya trabajaban tienen **seis meses** para adaptarse. La tarifa es libre."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-vuelo-rosario-madrid-ocupacion",
-   "cat": "noticias",
-   "volanta": "AEROPUERTO",
-   "titulo": "Rosario-Madrid: llegan al 83% y se van con 7 de cada 10 vacíos",
-   "resumen": "En noviembre, los vuelos hacia España salieron con el 31% de ocupación. En sentido contrario, desde Madrid, llegaron con el 83%.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/vuelo-rosario-madrid-cayo-la-ocupacion-noviembre-y-preocupa-la-baja-demanda-espana-n10299734.html",
-   "fecha": "2026-12-27T14:44:00-03:00",
-   "tanda": "2026-12-27-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajarías a Madrid desde Rosario o seguís eligiendo Ezeiza?",
-    "datoLocal": "Cada avión que despegó de Fisherton rumbo a Madrid llevó unos 135 pasajeros en promedio, sobre 432 lugares.",
-    "ideaNota": "Comparar precios y tiempos: volar a Madrid desde Rosario contra hacerlo desde Ezeiza"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/cda3fd028a64b491ce9676e1d43faf45/adjuntos/203/imagenes/103/439/0103439986/1200x675/smart/image-12.jpg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://turismonoticias.org/wp-content/uploads/2026/10/worldfly_avion.jpg",
-     "fuente": "Turismo Noticias",
-     "credito": "Turismo Noticias",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2025/12/world2fly-rosario-madrid-vuelos-e1764678437787-1024x576.jpg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-vuelo-rosario-madrid-ocupacion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mivservices / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la ruta",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "De 5.346 a 3.947 pasajeros",
-     "texto": "Entre octubre y noviembre la ruta perdió **26,2%** de pasajeros. La ocupación promedio pasó de **69% a 57,1%**. World2Fly vuela **martes y jueves**."
-    },
-    {
-     "etiqueta": "La comparación",
-     "titular": "A Córdoba le va mejor",
-     "texto": "El vuelo de Air Europa entre Córdoba y Madrid movió **8.832 pasajeros** en noviembre. Hacia España salió con **61%** de ocupación y desde allá llegó con **99%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-newells-tarragona-reunion-union",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Tarragona define este lunes con Unión y Newell's espera",
-   "resumen": "El goleador se junta con la dirigencia santafesina a días de quedar libre. Newell's ya le ofreció un contrato por dos temporadas.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/newells-estara-atento-la-reunion-clave-este-lunes-cristian-tarragona-y-union-n10299735.html",
-   "fecha": "2026-12-27T15:51:00-03:00",
-   "tanda": "2026-12-27-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo querés a Tarragona en Newell's con 35 años?",
-    "datoLocal": "Sería el nueve de Berizzo. En paralelo, el club gestiona una posible rescisión de Juan Ignacio Ramírez, con contrato hasta fines de 2027.",
-    "ideaNota": "Preguntar a hinchas leprosos en el Parque si prefieren a Tarragona o apostar por un juvenil"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/826d2b31f74da1bb38449e8ec2d4d2fa/adjuntos/203/imagenes/103/615/0103615720/image-100.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lt10.com.ar/multimedia/in1798310833218.jpeg",
-     "fuente": "LT10",
-     "credito": "LT10",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/62ef8a5d2abe4c200755d6ab64bce54d/adjuntos/205/imagenes/103/615/0103615490/cristian-tarragona.jpg",
-     "fuente": "UNO Entre Ríos",
-     "credito": "UNO Entre Ríos",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/21/_d9436rW8_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Gentileza / El Litoral",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-newells-tarragona-reunion-union-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: aszydlowski / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué se juega en esa charla",
-   "carrusel": [
-    {
-     "etiqueta": "El goleador",
-     "titular": "19 goles en 2026",
-     "texto": "Metió **17 en la Liga** y **2 en la Copa Argentina**. Su contrato con Unión termina el **31 de diciembre** y pretende un sueldo muy por encima de lo que el club puede pagar."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Unión ya mira otro delantero",
-     "texto": "El Tatengue avanza por **Walter Bou**, que viene de O’Higgins de Chile. Si el lunes no hay acuerdo, a **Newell’s** se le abre una puerta. Todavía **no hay nada firmado**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-pami-dni-medicamentos",
-   "cat": "ahora",
-   "volanta": "PAMI",
-   "titulo": "PAMI: desde enero piden el DNI de quien retira los remedios",
-   "resumen": "Las farmacias van a registrar quién se lleva los medicamentos, sea el afiliado o un tercero. Los descuentos no cambian y el papel convive con lo digital hasta el 30 de junio.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/pami-implementara-un-sistema-digital-para-el-retiro-de-medicamentos-desde-enero-de-2027_625340",
-   "fecha": "2026-12-27T14:28:00-03:00",
-   "tanda": "2026-12-27-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Le retirás los remedios a un familiar? ¿Te simplifica o te complica?",
-    "datoLocal": "Alcanza a los afiliados de todo el país. Si va otra persona en lugar del jubilado, necesita su propio DNI y una autorización digital del titular.",
-    "ideaNota": "Ir a una farmacia de barrio y preguntar cómo se preparan para el cambio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lv12.com.ar/p/c1bd4643ea879a54798753b92ab7fb45/adjuntos/261/imagenes/002/074/0002074204/1200x675/smart/image.png",
-     "fuente": "LV12",
-     "credito": "LV12",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/2407dcaa-8e3b-4a8f-a5b5-603bec77a7c4.jpg?width=1200&height=796",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.elliberal.com.ar/img/publicaciones/2026/12/27/alta/2239533.webp",
-     "fuente": "El Liberal",
-     "credito": "El Liberal",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-pami-dni-medicamentos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué hay que llevar a la farmacia",
-   "carrusel": [
-    {
-     "etiqueta": "Qué llevar",
-     "titular": "Receta, DNI y credencial",
-     "texto": "Hace falta **receta electrónica**, **DNI** y credencial de PAMI, física o digital. Si va un tercero, muestra su DNI y una **autorización digital** que el titular puede dar de baja."
-    },
-    {
-     "etiqueta": "Los plazos",
-     "titular": "El papel se va de a poco",
-     "texto": "Arranca el **1° de enero** por la Resolución 638/2026 de Salud. Troqueles y comprobantes en papel conviven con lo digital **hasta el 30 de junio de 2027**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-maestro-massa-cuatro-detenidos",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Cuatro detenidos por la golpiza que dejó grave a un vecino de 59",
-   "resumen": "El ataque fue en la madrugada de Navidad, en Maestro Massa al 400. La víctima sigue en terapia intensiva, con pronóstico reservado.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/navidad-violenta-rosario-cuatro-detenidos-una-agresion-que-dejo-un-hombre-terapia-intensiva-n10299730.html",
-   "fecha": "2026-12-27T13:37:00-03:00",
-   "tanda": "2026-12-27-1420",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo se vivió la Navidad en tu cuadra?",
-    "datoLocal": "Pasó en zona norte. El hombre está internado en el hospital Eva Perón de Granadero Baigorria.",
-    "ideaNota": "Hablar con vecinos de Maestro Massa al 400 sobre lo que pasó esa madrugada"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/9c97001550e88050b2e6c7a221d99f99/adjuntos/203/imagenes/103/615/0103615658/1200x675/smart/agresion-navidad.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://pregon.me/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-1.43.07-PM.jpeg",
-     "fuente": "Pregón",
-     "credito": "Pregón",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://pregon.me/wp-content/uploads/2021/06/hospitalevaperonbaigorria2.jpg_1756841869-1024x576.jpg",
-     "fuente": "Pregón",
-     "credito": "Pregón",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-maestro-massa-cuatro-detenidos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: RayMediaGroup / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo dieron con ellos",
-   "carrusel": [
-    {
-     "etiqueta": "La víctima",
-     "titular": "Un golpe grave en la cabeza",
-     "texto": "Tiene **59 años**, fue operado y respira con asistencia mecánica. Está internado en el **Eva Perón** de Baigorria, estable pero con **pronóstico reservado**."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Allanaron en Rosario y en Beltrán",
-     "texto": "La PDI hizo **cuatro allanamientos** el sábado y se llevó **nueve celulares**. Hay una mujer y tres varones detenidos, de 24 a 32 años. Se investiga una **tentativa de homicidio**."
     }
    ]
   },
