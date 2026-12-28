@@ -1,7 +1,267 @@
 {
- "actualizado": "2026-12-27T22:17:48-03:00",
- "tanda": "2026-12-27-2217",
+ "actualizado": "2026-12-27T23:18:43-03:00",
+ "tanda": "2026-12-27-2318",
  "items": [
+  {
+   "id": "2026-12-27-incendio-puente-venesia",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Fuego bajo un puente donde vivían personas en situación de calle",
+   "resumen": "Fue este domingo a la noche en el puente Ingeniero Gualberto Venesia, en la zona de Celedonio Escalada. No se informaron heridos.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/se-incendio-un-asentamiento-de-personas-en-situacion-de-calle-debajo-de-un-puente-en-rosario_625401",
+   "fecha": "2026-12-27T22:38:00-03:00",
+   "tanda": "2026-12-27-2318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué habría que hacer por quienes viven en la calle en Rosario?",
+    "datoLocal": "El trabajo de los bomberos fue entre las 21.07 y las 21.31, bajo el puente Venesia, a la altura de Celedonio Escalada. La nota no dice cómo empezó el fuego.",
+    "ideaNota": "Ir al puente, hablar con quienes paraban ahí y consultar qué asistencia les ofrecieron después del incendio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/02e74449-a4bb-4a97-9e4a-784f46edb6ba.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/d780fe08-f228-46ea-bfe8-1e94ebf0e2ae.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 (archivo: bomberos en otro incendio en Rosario)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/12/hombre1_en_situacixn_de_calle_atacado_5.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano (archivo 2025: otro puente de Rosario)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-incendio-puente-venesia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: fish96 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se quemó y qué falta saber",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Media hora de trabajo con agua",
+     "texto": "Una dotación de **Bomberos Zapadores** apagó las llamas con una línea de agua. También fue el **Comando Radioeléctrico**."
+    },
+    {
+     "etiqueta": "Lo que quedó",
+     "titular": "Se quemaron ropa y papeles",
+     "texto": "Hubo otras cosas que no se pudieron reconocer por el fuego. **No se reportaron heridos** y la **causa** no fue informada."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-miriam-lanzoni-contenedor",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Descalza y con sogas: Miriam Lanzoni corrió un contenedor de basura",
+   "resumen": "La actriz lo ató a su camioneta para sacarlo de la puerta de su casa. El video que subió a Instagram juntó casi 8.000 me gusta en pocas horas.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/28/la-furia-de-miriam-lanzoni-con-sus-vecinos-por-un-contenedor-de-basura-la-gente-es-muy-mugrienta/",
+   "fecha": "2026-12-27T21:46:00-03:00",
+   "tanda": "2026-12-27-2318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te dejaron alguna vez el contenedor en la puerta? ¿Qué hiciste?",
+    "datoLocal": "La nota no aclara en qué ciudad fue. El tema es de cualquier barrio: contenedores corridos de lugar y basura en la vereda del vecino.",
+    "ideaNota": "Recorrer cuadras de Rosario con contenedores corridos o desbordados y preguntar a los vecinos cómo lo resuelven"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/DE3L5NRDTNF2RAM7B5KFZUER4Y.png?auth=9652835746b7363fbceb790b3f6f4b343ed3f24a06e0211ab418c2ba2f3b888f&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Instagram Miriam Lanzoni / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TDBCSJET4RHZJMJKZ3PI5U5JGY.jpg?auth=8f43d80c9d1a0d6c21b79713edd05d2ecc2ca06f3aeb9866c6ba2ce3c9b60b56&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae (archivo)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-miriam-lanzoni-contenedor-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tookapic / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí por qué explotó la actriz",
+   "carrusel": [
+    {
+     "etiqueta": "El motivo",
+     "titular": "Se lo dejaron en la entrada",
+     "texto": "Según ella, alguien lo movió con una **camioneta** y quedó grabado en sus **cámaras**. Desde entonces le tiraban residuos en la vereda."
+    },
+    {
+     "etiqueta": "La reacción",
+     "titular": "“Mujer que resuelve”",
+     "texto": "No esperó al municipio: probó **varias veces** hasta que logró moverlo. Una seguidora la bancó, pero le aclaró que **descalza** no lo haría."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-dibu-atajada-chelsea",
+   "cat": "deporte",
+   "volanta": "DIBU",
+   "titulo": "Desde el piso y sobre la línea: la atajada del Dibu en Chelsea",
+   "resumen": "Martínez sacó con la mano izquierda una pelota que era el empate de Coventry. Su equipo terminó ganando 3 a 1 como visitante por la Premier.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/27/la-atajada-imposible-de-dibu-martinez-en-la-linea-que-fue-decisiva-para-el-triunfo-del-chelsea-en-la-premier-league/",
+   "fecha": "2026-12-27T13:27:00-03:00",
+   "tanda": "2026-12-27-2318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Es la mejor atajada del Dibu o te quedás con otra?",
+    "datoLocal": "El arquero de la Selección vuelve a jugar el miércoles 30 a las 17.15, hora argentina, contra Ipswich y de visitante.",
+    "ideaNota": "Mostrarles la jugada a arqueros de inferiores de Rosario y que expliquen cómo se saca una pelota así"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/5962b4420b33b6730c46791d0f83f997/adjuntos/150/imagenes/043/857/0043857720/1200x675/smart/dibu-4.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/7Y3SV5CQQJFPFMR5GX4L6U6C4I.png?auth=a7ca69255bbc97f957185a15d009416db9c62c0a1aeeeaeedd75c7e1f4431709&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/C22SCWAMF5FVHLBNFLZ6N2JCRE.JPG?auth=8de78a52cd4ca1aacb167598dec8527bb2b61e31024047e821ff03ff01339e59&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "REUTERS/Chris Radburn",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/561ddde2-ea3f-4f86-8d6c-2a3b3ad898ca.jpg?width=1200&height=713",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-dibu-atajada-chelsea-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 7721622 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue la jugada y qué sigue",
+   "carrusel": [
+    {
+     "etiqueta": "La jugada",
+     "titular": "Un rebote que terminaba en gol",
+     "texto": "Iban **1 a 0** y recién arrancaba el segundo tiempo. **Morgan Rogers** no pudo despejar y el Dibu se estiró hacia atrás para sacarla."
+    },
+    {
+     "etiqueta": "El partido",
+     "titular": "Tres goles de João Pedro",
+     "texto": "El brasileño hizo los **tres** del Chelsea y Mason-Clark descontó. Con **26 puntos**, el equipo quedó **octavo** en la tabla."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-apolo-8-prueba-nuclear",
+   "cat": "viral",
+   "volanta": "CURIOSO",
+   "titulo": "Una IA halló una explosión nuclear en fotos del Apolo 8",
+   "resumen": "Las imágenes son de diciembre de 1968 y muestran un destello sobre China. Investigadores lo vinculan con una bomba de hidrógeno probada ese mismo día.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/el-mundo/una-ia-descubrio-en-fotos-del-apolo-8-la-primera-imagen-de-una-prueba-nuclear-capturada-desde-el-nid27122026/",
+   "fecha": "2026-12-27T19:17:00-03:00",
+   "tanda": "2026-12-27-2318",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué otro misterio del pasado le darías a una IA para investigar?",
+    "datoLocal": "El Apolo 8 estuvo este domingo entre las búsquedas en alza de Google en Argentina. La prueba fue el 27 de diciembre de 1968, hace justo 58 años.",
+    "ideaNota": "Consultar a un astrónomo de Rosario qué se ve en las fotos y cómo se estudian hoy los archivos espaciales"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://olhardigital.com.br/wp-content/uploads/2026/12/AS08-16-2650.jpg",
+     "fuente": "NASA",
+     "credito": "NASA (AS08-16-2650) / dominio público",
+     "licencia": "libre",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.odcdn.com.br/wp-content/uploads/2026/12/nasa-apollo-8-terra-1024x640.jpg",
+     "fuente": "NASA",
+     "credito": "NASA / montaje Olhar Digital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/una-de-las-fotografias-tomadas-por-la-mision-BZ3C2RLC6VBAVDOMPC7IWVEYBQ.jpeg?auth=4a1ad07dae87db68701512062a77fe8e26c9d5c4cfa865612da1231618f42da8&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Getty Images / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-apolo-8-prueba-nuclear-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: WikiImages / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá las fotos y cómo la encontraron",
+   "carrusel": [
+    {
+     "etiqueta": "El hallazgo",
+     "titular": "Buscaba pruebas vistas desde el espacio",
+     "texto": "Un investigador de **Anthropic** usó un modelo de IA de esa empresa. Un especialista de **Stanford** confirmó la hora y el lugar."
+    },
+    {
+     "etiqueta": "La bomba",
+     "titular": "Tres megatones sobre Lop Nur",
+     "texto": "Un informe de la NASA de **1969** tenía mal la trayectoria: ubicaba las fotos **17 minutos** después. Por las nubes, el punto exacto no se pudo fijar."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-newells-juveniles-sin-debut",
    "cat": "deporte",
@@ -726,71 +986,6 @@
    ]
   },
   {
-   "id": "2026-12-27-trece-clubes-cambian-dt-2027",
-   "cat": "deporte",
-   "volanta": "LIGA PROFESIONAL",
-   "titulo": "Trece clubes estrenan técnico en 2027 y Newell’s es uno",
-   "resumen": "El 43% de los equipos cambió de entrenador. Central va a contramano: le renovó a Jorge Almirón, que está en el cargo desde enero de 2025.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/futbol-el-43-ciento-los-clubes-argentinos-cambio-entrenador-2027-n10299688.html",
-   "fecha": "2026-12-27T06:10:00-03:00",
-   "tanda": "2026-12-27-2117",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién arranca mejor el 2027: Berizzo o Almirón?",
-    "datoLocal": "Newell’s empieza con Eduardo Berizzo en lugar de Frank Kudelka, que se fue a Talleres. Central sigue con Almirón.",
-    "ideaNota": "Encuesta en la calle con hinchas de los dos clubes: qué esperan de su técnico en 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/berizzo-newells-2-e1797886819465.jpeg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/383389005da1f91c197a1dceb15b5330/adjuntos/203/imagenes/103/615/0103615448/1200x675/smart/image-99.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/SLUXSNIKWRALLDTA47Z3UYDP7E.jpg?smart=true&auth=0e27ca8fdee5583af55bd515bc6fccd8ff42f72e96a7c774aefb408f36eef462&width=1200&height=630",
-     "fuente": "Página 12",
-     "credito": "Página 12 / redes sociales",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-trece-clubes-cambian-dt-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quién dirige a cada equipo",
-   "carrusel": [
-    {
-     "etiqueta": "Los que cambian",
-     "titular": "Berizzo, Guillermo y Quinteros",
-     "texto": "**Berizzo** agarra Newell’s, **Guillermo Barros Schelotto** va a Racing, **Gustavo Quinteros** a Vélez y **Kudelka** a Talleres."
-    },
-    {
-     "etiqueta": "Exrojinegros",
-     "titular": "Orsi y Gómez, otra vez en Platense",
-     "texto": "La dupla que se fue de Newell’s a fines de **febrero** vuelve a **Platense** en lugar de **Martín Palermo**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-juana-viale-despedida-almuerzos",
    "cat": "noticias-am",
    "volanta": "ESPECTÁCULOS",
@@ -1258,71 +1453,6 @@
      "etiqueta": "La comparación",
      "titular": "A Córdoba le va mejor",
      "texto": "El vuelo de Air Europa entre Córdoba y Madrid movió **8.832 pasajeros** en noviembre. Hacia España salió con **61%** de ocupación y desde allá llegó con **99%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-pichincha-principio-incendio-pueyrredon",
-   "cat": "noticias",
-   "volanta": "PICHINCHA",
-   "titulo": "Fuego en una casa deshabitada de Pichincha: cortaron Pueyrredón",
-   "resumen": "Bomberos Voluntarios trabajó este domingo cerca del mediodía en una vivienda de Pueyrredón al 100 bis. Las notas consultadas no mencionan heridos ni la causa.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/principio-de-incendio-en-vivienda-deshabitada-en-pichincha-20261227-0019.html",
-   "fecha": "2026-12-27T12:51:00-03:00",
-   "tanda": "2026-12-27-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hay casas abandonadas en tu cuadra? Contanos dónde",
-    "datoLocal": "El corte de tránsito fue en Pueyrredón, entre Güemes y avenida Rivadavia.",
-    "ideaNota": "Recorrer la cuadra y preguntar a los vecinos hace cuánto está vacía la casa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798386710879/sites/rosario3/img/2026/12/27/incendio_pichincha_version1798386710377.jpg_1797588627.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798386788353/sites/rosario3/img/2026/12/27/incendio_pichincha_1.jpg_669453302.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/fc8bd0929742e7831661113e26fc274f/adjuntos/203/imagenes/102/904/0102904776/1200x675/smart/bomberos-zapadores-equipamiento.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital (equipamiento de Bomberos Zapadores)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-pichincha-principio-incendio-pueyrredon-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: FUHMariaM / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá dónde fue y qué se sabe",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Humo al mediodía del domingo",
-     "texto": "El principio de incendio fue en **Pueyrredón al 100 bis**. Intervino una dotación de **Bomberos Voluntarios de Rosario** y se interrumpió el tránsito en esa cuadra."
-    },
-    {
-     "etiqueta": "Qué falta saber",
-     "titular": "La causa no está informada",
-     "texto": "Los primeros datos indican que en la casa **no vivía nadie**. Hasta la publicación de las notas **no se había informado** cómo empezó el fuego."
     }
    ]
   },
@@ -2154,63 +2284,6 @@
    ]
   },
   {
-   "id": "2026-12-27-lo-celso-central-boca-river",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Lo Celso tiene precio: 10 millones, y Central lo mira de cerca",
-   "resumen": "El Betis pondría esa cifra para vender al rosarino, que juega poco. También gusta en Boca y River, pero nadie presentó una oferta formal.",
-   "fuente": "El Destape",
-   "url": "http://www.eldestapeweb.com/centroatras/futbol/river-no-va-otro-multicampeon-seleccion-argentina-refuerzo-20261227140554",
-   "fecha": "2026-12-27T14:05:00-03:00",
-   "tanda": "2026-12-27-1622",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Lo ves a Lo Celso de vuelta en Arroyito o te parece imposible?",
-    "datoLocal": "Gio surgió en Central y es hincha del club. En julio lo homenajearon en el Gigante, junto a Di María.",
-    "ideaNota": "Salir por Arroyito a preguntar a hinchas canallas si harían el esfuerzo por Lo Celso"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/3243906252bfd0ea3576a49b3e1bd362/adjuntos/203/imagenes/103/527/0103527140/1200x675/smart/lo-celso-betis.jpg",
-     "fuente": "La Capital",
-     "credito": "Foto: @RealBetis",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a279154f6b61e5c3085138d7642fef2e/adjuntos/203/imagenes/103/527/0103527141/642x0/smart/el-mediocampista-rosarino-sumo-pocos-minutos-juego-las-ultimas-semanas.jpg",
-     "fuente": "La Capital",
-     "credito": "Foto: @RealBetis",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1785290439225/sites/rosario3/img/2026/07/28/bandera_gio_lo_celso.jpg_674994428.jpg",
-     "fuente": "Rosario3",
-     "credito": "Fotobaires",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá qué tan cerca está de volver",
-   "carrusel": [
-    {
-     "etiqueta": "Su presente",
-     "titular": "Cinco partidos en seis meses",
-     "texto": "Sumó **178 minutos** en el último semestre y fue titular **dos veces**. Tiene **30 años** y contrato con el Betis hasta **junio de 2028**."
-    },
-    {
-     "etiqueta": "El mercado",
-     "titular": "Tres clubes, ninguna oferta",
-     "texto": "Central, Boca y River juegan la **Libertadores 2027** y siguen su situación. Si se va, lo más probable es que sea **a mitad de año** y no en enero."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-mpa-destruyo-6039-armas",
    "cat": "noticias",
    "volanta": "SANTA FE",
@@ -2272,79 +2345,6 @@
      "etiqueta": "Cómo se hace",
      "titular": "Fiscalías, TOE y Renar",
      "texto": "Lo ejecuta el **Departamento de Gestión de Armas** del MPA junto con las **cinco fiscalías regionales**. Colaboran la Tropa de Operaciones Especiales y el **Renar**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-narcoavionetas-quien-es-quien",
-   "cat": "noticias",
-   "volanta": "NARCOTRÁFICO",
-   "titulo": "Narcoavionetas: qué papel le asigna la Fiscalía a cada acusado",
-   "resumen": "Hay diez detenidos y cuatro prófugos. La acusación ubica a un exjefe comunal santafesino, a sus dos hijos, a un abogado y a un policía. La causa sigue abierta.",
-   "fuente": "Pregón",
-   "url": "https://pregon.me/narcoavionetas-campos-combustible-exjefe-comunal-rol-fiscalia-roldan/",
-   "fecha": "2026-12-27T13:40:00-03:00",
-   "tanda": "2026-12-27-1518",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué controles harían falta en las pistas y campos de la región?",
-    "datoLocal": "La investigación incluyó allanamientos en Roldán, a pocos kilómetros de Rosario.",
-    "ideaNota": "Recorrer Roldán y consultar a productores si vieron vuelos raros en la zona"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pregon.me/wp-content/uploads/2026/12/cargamento-cocaina.webp",
-     "fuente": "Pregón",
-     "credito": "Pregón",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/a290a2c3d3e3cfe2cb9252e8f4272c4a/adjuntos/268/imagenes/003/982/0003982330/1200x0/smart/el-momento-que-pdi-y-fuerzas-federales-contaron-los-900-kilos-cocaina-secuestrados-la-causa.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/427ec19abca571250e739eddcbbc5cda/adjuntos/268/imagenes/003/953/0003953717/1200x0/smart/2026-06-22-avioneta-cayastacito.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/1fc24c5497fbeac90585f615743dc104/adjuntos/268/imagenes/003/826/0003826833/1200x0/smart/comuna-villa-saraleguijpg.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-narcoavionetas-quien-es-quien-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: TheOtherKev / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quién haría cada tarea",
-   "carrusel": [
-    {
-     "etiqueta": "La acusación",
-     "titular": "Campos, nafta y vehículos",
-     "texto": "Según la Fiscalía, **Walter Sola**, exjefe comunal de Villa Saralegui, manejaba la **logística en tierra**. A sus hijos les atribuyen conseguir **campos y combustible**."
-    },
-    {
-     "etiqueta": "Los otros roles",
-     "titular": "Un abogado y un policía",
-     "texto": "Al abogado lo señalan por **pagar el combustible** en efectivo y al policía por **prestar su auto**. Los diez tienen **prisión preventiva**; no hay condena en esta causa."
     }
    ]
   },
