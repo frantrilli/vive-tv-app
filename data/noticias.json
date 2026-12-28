@@ -1,7 +1,681 @@
 {
- "actualizado": "2026-12-28T14:22:00-03:00",
- "tanda": "2026-12-28-1422",
+ "actualizado": "2026-12-28T15:20:00-03:00",
+ "tanda": "2026-12-28-1520",
  "items": [
+  {
+   "id": "2026-12-28-rosario-costanera-norte-playas-rio-alto",
+   "cat": "noticias",
+   "volanta": "COSTANERA NORTE",
+   "titulo": "El río se comió la playa: así están La Florida y la Rambla",
+   "resumen": "Con el Paraná en 5,07 metros queda poca arena en la costanera norte. Además, avisan por lagartos y víboras que llegan con la crecida.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/el-rio-en-nivel-de-alerta-como-estan-las-playas-de-la-costanera-norte-de-rosario-20261228-0043.html",
+   "fecha": "2026-12-28T14:15:00-03:00",
+   "tanda": "2026-12-28-1520",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Fuiste a la playa en estos días? Contanos cómo la viste",
+    "datoLocal": "Afecta a La Florida y a la Rambla Catalunya. El alerta en Rosario es a los 5 metros y la evacuación, a los 5,30.",
+    "ideaNota": "Recorrer la Rambla y La Florida con guardavidas y bañistas, y comparar cuánta arena quedó"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798478416173/sites/rosario3/img/2026/12/28/playa_crecida.jpg_2106848869.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798475659264/sites/rosario3/img/2026/12/28/image_12.png_695311890.png",
+     "fuente": "Rosario3",
+     "credito": "Rosario3 / El Tres",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798475957443/sites/rosario3/img/2026/12/28/rambla.jpg_815021172.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e4696ffe8eff5913fd608565d6367987/adjuntos/203/imagenes/103/550/0103550408/1200x675/smart/crecida-rio-parana.png",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
+     "fuente": "Wikimedia Commons",
+     "credito": "Pablo D. Flores / CC BY-SA 2.5",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá cuánta arena queda",
+   "carrusel": [
+    {
+     "etiqueta": "El río",
+     "titular": "A pocos centímetros de la evacuación",
+     "texto": "El Paraná marcó **5,07 metros** este lunes en Rosario. El nivel de evacuación es de **5,30**. En la Rambla hay barreras para frenar los **camalotes**."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Un verano con el agua alta",
+     "texto": "El INA calcula que seguirá subiendo en **enero** y que estará cerca o por encima de los **5 metros** casi toda la temporada, por el agua que llega de Brasil y Paraguay."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-toretto-condena-10-anos",
+   "cat": "ahora",
+   "volanta": "LA PLATA",
+   "titulo": "Diez años de prisión para “La Toretto”",
+   "resumen": "Felicitas Alvite fue condenada por la muerte del motociclista Walter Armand, en 2024. El tribunal habló de homicidio con dolo eventual.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/seguridad/condenaron-a-diez-anos-de-carcel-a-felicitas-alvite-la-toretto-de-la-plata-por-la-muerte-de-un-nid28122026/",
+   "fecha": "2026-12-28T14:26:00-03:00",
+   "tanda": "2026-12-28-1520",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece justa la condena?",
+    "datoLocal": "El fallo fue unánime y descartó que haya sido solo una imprudencia, como planteaba la defensa.",
+    "ideaNota": "Consultar a un penalista de Rosario qué es el dolo eventual y cómo se aplica acá en choques fatales"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/G7FDUYEUOZGF3B33OKBAMZHFGA.JPG?auth=e90846bf8957fd78a7395b0b42c3f6b01f948428f04089c9eb523f5203b81d2c&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/sentencia-juicio-a-felicitas-alvite-la-toretto-de-DDZL5O4WEVGN7MFVPLBTJ33W6Y.jpg?auth=c6c28536b7f6bef1e044f7df2aa095e8765fe3544fc1f0a41333b0e62d4fe240&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Nacho Amiconi / La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.0221.com.ar/p/7353df8ca7138d911a64227b9287c76c/adjuntos/357/imagenes/100/302/0100302338/1400x0/smart/juicio-felicitas-alvite-familia-walter-armand-3.jpeg",
+     "fuente": "0221",
+     "credito": "AGLP / 0221",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.0221.com.ar/p/868426c9811467bd19cb94e9c1dff5fd/adjuntos/357/imagenes/100/156/0100156321/1400x0/smart/walter-armand-victima-felicitas-alvite-la-toretto-la-platajpeg.jpeg",
+     "fuente": "0221",
+     "credito": "0221",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-toretto-condena-10-anos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: QuinceCreative / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué resolvió el tribunal",
+   "carrusel": [
+    {
+     "etiqueta": "La condena",
+     "titular": "Seguirá en su casa, con tobillera",
+     "texto": "El fallo fue **unánime**: **10 años** por homicidio simple con dolo eventual. Por ahora continúa con **arresto domiciliario** y monitoreo electrónico."
+    },
+    {
+     "etiqueta": "El caso",
+     "titular": "Seis semáforos en rojo",
+     "texto": "Fue el **12 de abril de 2024**: el auto que manejaba chocó la moto de Armand, de **36 años**. Según la causa, venía de pasar **seis semáforos en rojo**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-tarragona-lanus-newells",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Tarragona se aleja de Newell’s: Lanús lo tendría casi cerrado",
+   "resumen": "El goleador de Unión, que estaba en la mira leprosa, habría acordado por dos años con Lanús. Falta la firma y en Santa Fe todavía quieren retenerlo.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/deportes/se-despide-union-cristian-tarragona-tiene-casi-todo-acordado-jugar-lanus-n681553",
+   "fecha": "2026-12-28T10:35:00-03:00",
+   "tanda": "2026-12-28-1520",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué delantero traerías a Newell’s?",
+    "datoLocal": "Newell’s lo seguía para el equipo de Berizzo, pero Lanús se adelantó en la negociación.",
+    "ideaNota": "Preguntarles a hinchas en el Parque qué nueve quieren para el Apertura"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/3950961923b2121eb6c701283125ac68/adjuntos/268/imagenes/003/981/0003981399/1200x0/smart/tarragonajpg.jpeg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/514793aa2410204cf5684eb03d542878/adjuntos/268/imagenes/003/975/0003975997/1200x675/smart/gol-tarragona-penal-union-vs-velez-2.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/91af5ab94e99a0ebdfa0d06f9ed4716f/adjuntos/204/imagenes/103/462/0103462920/tarragonajpg.png",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lt10.com.ar/multimedia/in1798468746230.jpeg",
+     "fuente": "LT10",
+     "credito": "LT10",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-tarragona-lanus-newells-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: derJani / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo quedó la negociación",
+   "carrusel": [
+    {
+     "etiqueta": "El pase",
+     "titular": "Libre y por dos años",
+     "texto": "Lo adelantó el periodista **Nicolás Bozza**: llegaría a Lanús **con el pase en su poder** y con contrato por **dos años**. Todavía no es oficial."
+    },
+    {
+     "etiqueta": "La otra campana",
+     "titular": "Unión no se rinde",
+     "texto": "El contrato vence el **31 de diciembre**. Este lunes el delantero **se entrenó en Santa Fe** y el club seguía buscando un acuerdo para que se quede."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-parana-santa-fe-580-pronostico-640",
+   "cat": "alerta",
+   "volanta": "SANTA FE",
+   "titulo": "Santa Fe: el Paraná tocó 5,80 y podría llegar a 6,40 en enero",
+   "resumen": "La Municipalidad santafesina espera más lluvia y más río. Ya hay 394 personas alojadas en tres centros de asistencia.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/fenomeno-el-nino-santa-fe-la-municipalidad-espera-mas-lluvias-y-que-siga-creciendo-el-rio-parana-n681561",
+   "fecha": "2026-12-28T14:13:00-03:00",
+   "tanda": "2026-12-28-1520",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia o amigos en zonas inundadas? ¿Cómo están?",
+    "datoLocal": "Es la medición del puerto de Santa Fe, no la de Rosario: acá el río marcó 5,07 metros este lunes.",
+    "ideaNota": "Averiguar qué se junta en Rosario para los evacuados y dónde se puede donar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/72923fcdabaeaf2c6eeb625657abf692/adjuntos/268/imagenes/003/982/0003982684/1200x0/smart/centro-asistencial-3-santa-fe.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/6786590da308128dc0e3f05ec91648bf/adjuntos/268/imagenes/003/982/0003982586/1200x0/smart/la-municipalidad-comenzo-trasladar-las-primeras-familias-al-tercer-centro-asistencia-ubicado-colastine-norte.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ac3bac489ac491323ad29f7e2fabbb50/adjuntos/204/imagenes/103/607/0103607231/rio-parana-karina-moya-santa-fe-fotografas.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://santafe.mitelefe.com/media/cache/post16x9/2026/12/crecida-6b303af6893a0.jpg",
+     "fuente": "Telefe Santa Fe",
+     "credito": "Telefe Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-parana-santa-fe-580-pronostico-640-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Peggychoucair / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la crecida",
+   "carrusel": [
+    {
+     "etiqueta": "El pronóstico",
+     "titular": "Entre 6,30 y 6,40 metros",
+     "texto": "Es lo que calcula el municipio para los **primeros días de enero**. El río ya pasó el nivel de evacuación, de **5,70 metros**, el sábado."
+    },
+    {
+     "etiqueta": "La lluvia",
+     "titular": "Un diciembre casi récord",
+     "texto": "Cayeron **319,2 milímetros** en el mes: es el segundo diciembre con más agua en **125 años**. En los centros hay **228 adultos y 166 menores**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-rosario-licitaciones-pavimento-veredas-plazas",
+   "cat": "noticias",
+   "volanta": "OBRAS",
+   "titulo": "Pavimento, veredas y plazas: Rosario licita $40.000 millones",
+   "resumen": "Son cuatro aperturas de sobres en la última semana del año. El jueves, además, cierra el plan para ponerse al día con la TGI y las multas.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/ecos365/noticias/agenda-del-empresario-rosario-licita-40.000-millones-y-los-bancos-cierran-el-jueves-20261228-0007.html",
+   "fecha": "2026-12-28T08:00:00-03:00",
+   "tanda": "2026-12-28-1520",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué calle o vereda de tu barrio hay que arreglar primero?",
+    "datoLocal": "El jueves 31 no abren los bancos y hay asueto municipal: el miércoles es el último día práctico para hacer trámites.",
+    "ideaNota": "Pedir el listado de calles y plazas incluidas y visitar una de cada distrito"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3dffe2488b9f0565ff35e301a0c77c03/adjuntos/203/imagenes/102/604/0102604144/1200x675/smart/8e60406c-2e39-4664-928d-0031238568bf.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://mascomunidad.org.ar/wp-content/uploads/2026/08/Plazas-de-Bolsillo.-Rosario-Argentina-5-1024x681.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-8.29.40-PM-1-e1796946700371.jpeg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-rosario-licitaciones-pavimento-veredas-plazas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: OlinEJ / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá en qué se va a gastar",
+   "carrusel": [
+    {
+     "etiqueta": "Las obras",
+     "titular": "Calles, veredas y plazas",
+     "texto": "La agenda: pavimento por **$6.977 millones** (lunes), calzadas por **$11.422 millones** (martes), y veredas por **$9.900** y plazas por **$12.000 millones** (miércoles)."
+    },
+    {
+     "etiqueta": "Tus deudas",
+     "titular": "Hasta el jueves para adherirte",
+     "texto": "El **Plan de Alivio Fiscal** cubre TGI, DReI y multas. Da hasta **12 cuotas sin interés** a quienes se sumen al débito automático."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-rosario-bebederos-publicos-100",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Agua gratis en la calle: Rosario suma bebederos este verano",
+   "resumen": "Ya hay cerca de cien en plazas, parques y la costa. Los próximos llegan también a las peatonales del centro.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/recargate-rosario-amplia-su-red-de-bebederos-publicos-y-promueve-el-consumo-de-agua-segura/",
+   "fecha": "2026-12-28T12:45:00-03:00",
+   "tanda": "2026-12-28-1520",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Dónde pondrías un bebedero en tu barrio?",
+    "datoLocal": "La campaña arrancó en Córdoba y San Martín. La nota no detalla la ubicación de los nuevos.",
+    "ideaNota": "Recorrer bebederos del centro y la costa y mostrar cuáles funcionan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-12.38.37-PM-2.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2c79dff026af52422e6bc7f36a93846e/adjuntos/203/imagenes/101/299/0101299593/642x0/smart/la-catedra-del-agua-la-unr-sugiere-que-la-crisis-climatica-deberia-haber-un-bebedero-cada-200-metros.png",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4673c799756859e9fe39136be111d65e/adjuntos/203/imagenes/101/299/0101299596/1200x675/smart/image-2023-12-30t153019784png.png",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-rosario-bebederos-publicos-100-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: congerdesign / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de dónde los van a sumar",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se suma",
+     "titular": "También en las peatonales",
+     "texto": "La red tiene **cerca de 100 bebederos** y seguirá creciendo durante el verano. El municipio lo anunció este lunes en **Córdoba y San Martín**."
+    },
+    {
+     "etiqueta": "El consejo",
+     "titular": "No esperes a tener sed",
+     "texto": "En **chicos y adultos mayores** esa señal puede ser más débil, así que conviene ofrecerles **agua seguido**. Las gaseosas no la reemplazan."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-san-justo-izan-madre-inimputable",
+   "cat": "noticias",
+   "volanta": "SAN JUSTO",
+   "titulo": "Crimen de Izán: para los peritos, la madre es inimputable",
+   "resumen": "El juez rechazó cerrar la causa, pero ordenó que la mujer deje la cárcel y siga en un psiquiátrico a puertas cerradas.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/la-muerte-izan-aguirre-san-justo-una-junta-salud-mental-concluyo-que-la-madre-del-menor-es-inimputable-n681560",
+   "fecha": "2026-12-28T11:46:00-03:00",
+   "tanda": "2026-12-28-1520",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se puede detectar a tiempo una crisis de salud mental en una familia?",
+    "datoLocal": "La causa se tramita en los tribunales de Santa Fe. San Justo queda en el centro norte de la provincia.",
+    "ideaNota": "Hablar con una psiquiatra sobre señales de alarma y dónde pedir ayuda en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/5e225a78f8447354079b5667c4ad83bf/adjuntos/268/imagenes/003/981/0003981488/1200x0/smart/la-audiencia-se-realizara-tribunales-santa-fe.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Maiquel Torcatt / Aire Digital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/c7efd4b0bc1062ba0a6c7e761c245d3c/adjuntos/268/imagenes/003/964/0003964629/1200x0/smart/peritos-la-pdi-junto-con-la-fiscal-laura-urquiza-que-se-sumo-la-investigacion.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/08/23/29enSiIwE_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/08/20/FzQ9M4nGl_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-san-justo-izan-madre-inimputable-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: WilliamCho / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué decidió el juez",
+   "carrusel": [
+    {
+     "etiqueta": "El informe",
+     "titular": "Qué dijo la junta médica",
+     "texto": "Tras **dos entrevistas**, los especialistas concluyeron que la mujer, de **22 años**, no comprendía lo que hacía cuando murió su hijo, de **seis**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Sigue abierta",
+     "texto": "El nene murió el **19 de agosto**. La defensa pidió el sobreseimiento y el juez **no lo aceptó**. La imputación es homicidio agravado por el vínculo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-kicillof-centro-evacuados-reconquista",
+   "cat": "noticias",
+   "volanta": "INUNDACIONES",
+   "titulo": "Kicillof manda un centro para 300 evacuados a Reconquista",
+   "resumen": "Buenos Aires enviará carpas, catres y agua al norte santafesino, y ayuda a Chaco. También le reclamó fondos y obras a Nación.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/28/con-criticas-al-gobierno-nacional-kicillof-envia-recursos-bonaerenses-a-las-provincias-afectadas-por-las-inundaciones/",
+   "fecha": "2026-12-28T13:54:00-03:00",
+   "tanda": "2026-12-28-1520",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alcanza la ayuda que está llegando a los inundados?",
+    "datoLocal": "El centro se arma en Puerto Reconquista, en el norte de Santa Fe.",
+    "ideaNota": "Consultar a la Provincia cómo se coordina la ayuda que llega de otros distritos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/3S3LHXUQHJHRTFAE6RIWI6MKWI.jpeg?auth=c30e75bca88f2df6e61471a015c88e7d17eb9f10eb7fa7c833c4dcc980f62cd8&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Prefectura Naval",
+     "credito": "Prefectura Naval Argentina",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.dev-filo.dift.io/img/2026/12/28/download9048.png",
+     "fuente": "Filo News",
+     "credito": "Filo News",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/5e67e9ac35f60311cfe9c7c2a2c5872b/adjuntos/268/imagenes/003/982/0003982592/1200x675/smart/crecida-rio-parana-reconquista-puerto-reconquista.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Reconquista Hoy / Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/B6UXW3RDUFBPZGU5LYSHEBZYBU.jpg?auth=e5bbdc4151dcd62820f151c2142b4dfaa9cfb3b7db3006a55d79b065c8f63f81&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    }
+   ],
+   "carruselBajada": "Mirá qué ayuda va a llegar",
+   "carrusel": [
+    {
+     "etiqueta": "La ayuda",
+     "titular": "Carpas, catres y agua potable",
+     "texto": "A Reconquista van **20 carpas**, catres, luces y tanques. A Chaco, **6.000 bidones** de agua, pastillas potabilizadoras y **7.500 cajas** de repelente."
+    },
+    {
+     "etiqueta": "El reclamo",
+     "titular": "La pelea por los fondos",
+     "texto": "El ministro Bianco acusó a Nación de retener **$1,2 billones** en ATN. El Gobierno destinó **$75.500 millones** en 2026 a prevenir los efectos de El Niño."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-confianza-gobierno-di-tella-diciembre",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "La confianza en el Gobierno cerró el año en su punto más bajo",
+   "resumen": "El índice de la Universidad Di Tella dio 1,94 sobre 5 en diciembre. Es 21,3% menos que hace un año.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/28/la-confianza-en-el-gobierno-cerro-2026-en-su-nivel-mas-bajo-cayo-213-con-respecto-al-ano-pasado/",
+   "fecha": "2026-12-28T13:36:00-03:00",
+   "tanda": "2026-12-28-1520",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo cambió tu confianza en el Gobierno este año?",
+    "datoLocal": "En el interior del país el índice es más alto que el promedio (2,09), pero bajó 7,7% en un mes.",
+    "ideaNota": "Salir a la peatonal y pedirles a los rosarinos que le pongan nota del 0 al 5"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/7LIJEMPPOBBXZAZQG7QWSZHZI4.JPG?auth=4f4d467549bb4ffac1dfa54c0131ed325e2fd1e1af6c8c9f5e181d11c5760223&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Elekes Andor / CC BY 4.0",
+     "licencia": "libre",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-confianza-gobierno-di-tella-diciembre-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Julianza / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes confían más y menos",
+   "carrusel": [
+    {
+     "etiqueta": "El dato",
+     "titular": "1,94 puntos sobre 5",
+     "texto": "Bajó **4,7%** contra noviembre. A esta altura del mandato, Macri tenía **2,41** y Alberto Fernández **1,81**."
+    },
+    {
+     "etiqueta": "Por edad",
+     "titular": "Los jóvenes, al revés que el resto",
+     "texto": "Entre los de **18 a 29 años** subió 7,1%; entre los mayores de 50 cayó **12,6%**. Son **1.000 casos** relevados por teléfono del 9 al 16 de diciembre."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-salta-respirador-padre-detenida",
+   "cat": "noticias",
+   "volanta": "SALTA",
+   "titulo": "Detuvieron a una mujer por desconectar el respirador de su papá",
+   "resumen": "Fue el domingo en el Hospital Papa Francisco, en horario de visitas. El hombre, de 64 años, tuvo un paro y lograron estabilizarlo.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/salta-una-mujer-desconecto-el-respirador-de-su-padre-internado-en-estado-critico-y-quedo-detenida-nid28122026/",
+   "fecha": "2026-12-28T03:33:00-03:00",
+   "tanda": "2026-12-28-1520",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tendría que haber más controles en las visitas a terapia?",
+    "datoLocal": "Ocurrió en la ciudad de Salta. No hay parte médico oficial actualizado.",
+    "ideaNota": "Preguntar en un hospital de Rosario cómo se controlan las visitas a terapia intensiva"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/la-entrada-del-nosocomio-donde-ocurrio-el-YKKE5JBGUZBSZK3D453GMQ2AIU.png?auth=79d6538a2be4086e37dda7f78d9d83b23202d7f534a1bb67df37a94bfe0b0f42&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://vocescriticas1.cdn.net.ar/252/vocescriticas1/images/55/82/558248_ea5738f45a2ebfc1f136f0c2f473bf10af35f1371c8dd11a119b93d1b9d734e8/lg.webp",
+     "fuente": "Voces Críticas",
+     "credito": "Voces Críticas",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-salta-respirador-padre-detenida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 1662222 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué se sabe hasta ahora",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Un paro en plena visita",
+     "texto": "Según la **primera reconstrucción**, la mujer insultó al personal y desconectó el equipo. Los médicos **reanimaron** al paciente, que sigue delicado."
+    },
+    {
+     "etiqueta": "Sin confirmar",
+     "titular": "Lo que falta saber",
+     "texto": "La mujer quedó **detenida**. No se informó de qué la acusan ni por qué lo habría hecho, y las versiones que circulan **no tienen confirmación oficial**."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-maciel-dylan-dos-operaciones",
    "cat": "noticias",
@@ -937,63 +1611,6 @@
    ]
   },
   {
-   "id": "2026-12-28-dolar-riesgo-pais-ataque-cuba",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "Dólar a $1.655 y riesgo país en 793 tras el ataque a Cuba",
-   "resumen": "En la Argentina la semana abrió casi sin cambios. Afuera cayeron los futuros de Wall Street, el oro y el bitcoin. Son valores de esta mañana.",
-   "fuente": "Diario Río Negro",
-   "url": "https://www.rionegro.com.ar/economia/dolar-y-riesgo-pais-el-oficial-abre-a-1-655-y-el-indice-se-mantiene-debajo-de-los-800-puntos-4850382/",
-   "fecha": "2026-12-28T10:17:00-03:00",
-   "tanda": "2026-12-28-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Comprás dólares para las vacaciones o pagás con tarjeta?",
-    "datoLocal": "El dólar tarjeta, el que se paga en consumos en el exterior, arrancó en $2.151,50.",
-    "ideaNota": "Preguntar en agencias de viaje de Rosario cómo pagan los que se van en enero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/11/Riesgo-pais-2.jpg",
-     "fuente": "Diario Río Negro",
-     "credito": "Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/wall-street-mercados-financieros-1024x576.avif",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-dolar-riesgo-pais-ataque-cuba-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pasja1000 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo abrió cada dólar",
-   "carrusel": [
-    {
-     "etiqueta": "Acá",
-     "titular": "El oficial no se movió",
-     "texto": "El **oficial** abrió a **$1.655** en el Banco Nación y el MEP, a $1.664,79. El **riesgo país** subió apenas 2 puntos, pero en diciembre acumula una baja de **192**."
-    },
-    {
-     "etiqueta": "Afuera",
-     "titular": "Wall Street y el bitcoin, en baja",
-     "texto": "Los futuros del **Nasdaq** perdían cerca de **1%** y el bitcoin, más de **2%**. El petróleo Brent rondaba los **90 dólares**, casi sin cambios."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-cromanon-22-anos-fontanet-homenaje",
    "cat": "noticias-am",
    "volanta": "CROMAÑÓN",
@@ -1358,177 +1975,6 @@
    ]
   },
   {
-   "id": "2026-12-28-no-garpa-futbolistas-apuestas",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Jugadores de Central y Newell’s, contra las apuestas en chicos",
-   "resumen": "La Provincia lanzó otra edición de #NoGarpa con futbolistas de cinco clubes. El mensaje: hablar a tiempo sirve.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/sociedad/futbolistas-santafesinos-renuevan-la-campana-contra-la-ludopatia_a6b324c6e81a762021766b4f0",
-   "fecha": "2026-12-28T08:59:00-03:00",
-   "tanda": "2026-12-28-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Hablaste de apuestas online con tus hijos o alumnos?",
-    "datoLocal": "Para pedir ayuda: 0800-268-5640 y 341-540-7653. También hay información en nogarpa.gob.ar.",
-    "ideaNota": "Charlar con chicos y profes de un club de barrio sobre las apuestas en el celular"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/9f2c89b0123a7c624daf13f188edf0a4/adjuntos/203/imagenes/102/842/0102842413/1200x675/smart/apuestas.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/753905d7e518afb43efceb2858f29511/adjuntos/203/imagenes/102/623/0102623068/1200x675/smart/loteria-charla.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-no-garpa-futbolistas-apuestas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 1837081 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los datos que preocupan",
-   "carrusel": [
-    {
-     "etiqueta": "El problema",
-     "titular": "Uno de cada cuatro ya apostó",
-     "texto": "Según la campaña, **1 de cada 4** menores hizo alguna apuesta ilegal. Entre los adolescentes santafesinos que apuestan, **6 de cada 10** sienten ansiedad o angustia."
-    },
-    {
-     "etiqueta": "Quiénes están",
-     "titular": "Cinco clubes, un mismo mensaje",
-     "texto": "Participan **Central**, **Newell’s**, Unión, Colón y Atlético de Rafaela. Entre los jugadores aparecen Gómez Mattar, Coronel y Tarragona."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-libra-paulon-juicio-politico",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "$Libra: van por ampliar el pedido de juicio político a Milei",
-   "resumen": "El diputado Esteban Paulón anunció que lo presenta este lunes, después de que Milei dijera en una entrevista que se había comprometido a hacer el posteo.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/politica/caso-libra-amplian-el-pedido-de-juicio-politico-por-las-declaraciones-de-milei-en-la-entrevista-con-rosemblat/12/2026/",
-   "fecha": "2026-12-28T11:30:00-03:00",
-   "tanda": "2026-12-28-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés que el Congreso debería investigar otra vez el caso $Libra?",
-    "datoLocal": "El pedido lo impulsa Esteban Paulón, diputado nacional por Provincias Unidas.",
-    "ideaNota": "Explicar en un minuto qué pasos tiene un juicio político y cuántos votos necesita"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/embedded_image/dc8dd71eb051-esteban-paulon-2249086.png",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/56af27185e88-javier-milei-17062026-2262768.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-libra-paulon-juicio-politico-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 139904 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué cambió en la causa",
-   "carrusel": [
-    {
-     "etiqueta": "Qué cambió",
-     "titular": "Una frase en una entrevista",
-     "texto": "Milei le dijo a **Pedro Rosemblat** que se comprometió a hacer un posteo y lo hizo, y nombró a **Davis** y **Novelli**. Antes, el Gobierno lo había descripto como espontáneo."
-    },
-    {
-     "etiqueta": "En la Justicia",
-     "titular": "El caso sigue abierto",
-     "texto": "Milei fue **sobreseído** en octubre, pero ese fallo **no está firme**. Los damnificados quieren que la **Corte** tome la entrevista como un hecho nuevo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-posadas-mellizos-murio-la-beba",
-   "cat": "noticias",
-   "volanta": "MISIONES",
-   "titulo": "Posadas: murió también la beba y su papá sigue detenido",
-   "resumen": "Los mellizos tenían un mes. El hombre, de 24 años, está acusado de homicidio agravado por el vínculo y todavía tiene que declarar.",
-   "fuente": "Canal 12 Misiones",
-   "url": "https://canal12misiones.com/noticias-de-misiones/policiales-2/crimen-mellizos-posadas",
-   "fecha": "2026-12-28T11:55:00-03:00",
-   "tanda": "2026-12-28-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hace falta para detectar a tiempo la violencia en una casa?",
-    "datoLocal": "La causa está en Posadas, a cargo del juez de Instrucción Miguel Mattos. La carátula todavía puede cambiar.",
-    "ideaNota": "Consultar a especialistas de Rosario dónde pedir ayuda ante la violencia familiar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/posadas-muri-la-melliza-y-son-dos-los-beb-s-fallecidos-tras-el-ataque.jpg",
-     "fuente": "El Argentino",
-     "credito": "El Argentino",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal12misiones.com/wp-content/uploads/2026/12/homicidio.jpg",
-     "fuente": "Canal 12 Misiones",
-     "credito": "Canal 12 Misiones",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-posadas-mellizos-murio-la-beba-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo sigue la causa",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Los dos hermanitos murieron",
-     "texto": "El varón murió el **domingo** y la nena, esa misma noche en el **Hospital Materno Neonatal**. La madre denunció que el padre los agredió en una discusión."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Falta la declaración del acusado",
-     "texto": "Lo va a indagar el juez **Miguel Mattos**. La carátula es **provisoria** y se define en los próximos días. La mamá recibe apoyo psicológico."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-munisim-intendente-rosario",
    "cat": "viral",
    "volanta": "ROSARIO",
@@ -1598,71 +2044,6 @@
      "etiqueta": "Rosario en el juego",
      "titular": "La ciudad, en versión pixel",
      "texto": "Incluye **188,8 km²** de mapa y arranca con unos **$921 mil millones** por año. Se entra desde el celular o la compu en **munisim.com.ar**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-javkin-cuenta-parodia-x",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Javkin, contra la cuenta que lo parodia en X: dice que la compraron",
-   "resumen": "El intendente contó que antes se reía con “Pablo Javkin Fake” y que ahora la ve agresiva. La vinculó con Ciudad Futura; es su versión y la nota no trae la respuesta del espacio.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/politica/el-intendente-de-rosario-apunto-contra-una-cuenta-de-x-y-la-mentira-de-los-medios-financiados-por-noquis-de-la-legislatura-20261228-0027.html",
-   "fecha": "2026-12-28T10:41:00-03:00",
-   "tanda": "2026-12-28-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Dónde termina el humor político y empieza la agresión?",
-    "datoLocal": "La discusión también tocó la Costanera: Javkin dijo que circulan mentiras sobre esa obra.",
-    "ideaNota": "Pedirle su versión a Ciudad Futura y a quien maneja la cuenta parodia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798465276463/sites/rosario3/img/2026/12/28/javkin3.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798462364510/sites/rosario3/img/2026/12/28/javkincaferra.jpg_674070907.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798462449108/sites/rosario3/img/2026/12/28/javkin2.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-javkin-cuenta-parodia-x-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ignartonosbg / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué dijo el intendente",
-   "carrusel": [
-    {
-     "etiqueta": "El cruce",
-     "titular": "De la risa al enojo",
-     "texto": "En **Radio 2** dijo que la cuenta cambió de tono cuando la compró alguien ligado a **Ciudad Futura**. También acusó a portales de difundir mentiras y odio."
-    },
-    {
-     "etiqueta": "Newell’s y Central",
-     "titular": "El otro reclamo: estadios y eventos",
-     "texto": "Lamentó que la disputa por las canchas le costara a Rosario **dos Copas América** y partidos de **Eliminatorias**. Igual, elogió a las dirigencias de los **dos clubes**."
     }
    ]
   },
@@ -1769,79 +2150,6 @@
      "etiqueta": "La investigación",
      "titular": "Un detenido y muchas dudas",
      "texto": "El ataque fue el **sábado**, cerca de la iglesia San Pedro Claver. Los vecinos hablan de un hecho de **intolerancia**, pero el motivo no está confirmado. El sospechoso es **extranjero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-javkin-obras-enero-febrero-2027",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Costanera Norte, parque Sur y contenedores: el verano según Javkin",
-   "resumen": "El intendente puso fechas a las próximas obras: dos inauguraciones en enero y el parque España en febrero. También prometió 4.600 contenedores.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/javkin-tenemos-que-dar-trabajo-es-lo-que-mas-pide-la-gente-pero-hay-que-permitir-que-se-invierta-en-rosario-20261228-0023.html",
-   "fecha": "2026-12-28T09:54:00-03:00",
-   "tanda": "2026-12-28-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué obra le hace falta a tu barrio?",
-    "datoLocal": "Enero: Costanera Norte y parque Sur. Febrero: parque España y llegada de contenedores nuevos.",
-    "ideaNota": "Recorrer la Costanera Norte y mostrar cuánto falta para la apertura"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798462449108/sites/rosario3/img/2026/12/28/javkin2.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ae41a69a780f7f560082c0a40e8e805b/adjuntos/203/imagenes/103/585/0103585272/1200x675/smart/acuatico1.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/8afd91494d124c63ffb91e9751d0726a/adjuntos/203/imagenes/103/585/0103585766/642x0/smart/acuatico6.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798462364510/sites/rosario3/img/2026/12/28/javkincaferra.jpg_674070907.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-javkin-obras-enero-febrero-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jurgko / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué se abre y en qué mes",
-   "carrusel": [
-    {
-     "etiqueta": "El calendario",
-     "titular": "Tres espacios en dos meses",
-     "texto": "**Enero**: nueva Costanera Norte y parque Sur. **Febrero**: parque España. Según el municipio ya se mejoraron **233 plazas** y siguen más de cien."
-    },
-    {
-     "etiqueta": "En los barrios",
-     "titular": "Menos zanjas, más pavimento",
-     "texto": "Javkin dijo que las zanjas pasaron de **56%** al inicio a una meta cercana al **30%**. También habló de colectivos a **GNC** y de operativos por la crecida del **Paraná**."
     }
    ]
   },
@@ -2186,144 +2494,6 @@
    ]
   },
   {
-   "id": "2026-12-28-spaggiari-sentencia-miercoles",
-   "cat": "noticias",
-   "volanta": "RAFAELA",
-   "titulo": "Megaestafa en Rafaela: el miércoles sale el fallo a los Spaggiari",
-   "resumen": "La sentencia estaba prevista para este lunes y pasó al 30 de diciembre a las 12. La Fiscalía pide casi 25 años de prisión para los hermanos Matías y Fernando.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/se-acerca-el-final-del-juicio-del-siglo-rafaela-se-conoce-esta-semana-la-sentencia-al-grupo-spaggiari-n681257",
-   "fecha": "2026-12-28T06:08:00-03:00",
-   "tanda": "2026-12-28-0817",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alguna vez te ofrecieron una inversión demasiado buena?",
-    "datoLocal": "En Rafaela lo llaman “el juicio del siglo”: la acusación habla de más de 500 estafas. La lectura es en los tribunales de esa ciudad.",
-    "ideaNota": "Explicar con un abogado o contador cómo detectar un esquema ponzi"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/235b3165b786e7a154dbdc28cdb528af/adjuntos/268/imagenes/003/971/0003971769/1200x0/smart/juicio-al-grupo-spaggiari-2.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261221-WA0015.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/388a03514dc94ccb98b5a7c6a5438eaf/adjuntos/268/imagenes/003/960/0003960168/1200x0/smart/matias-y-fernando-spaggiari-los-directivos-la-firma-investigada-multiples-estafas.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/87a6e88a22d99ece20e6992002dcacf1/adjuntos/268/imagenes/003/972/0003972008/1200x0/685x155:705x175/tribunales-rafaela-dsc03959_mth_1200.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Maiquel Torcatt / Aire Digital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-spaggiari-sentencia-miercoles-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los números de la causa",
-   "carrusel": [
-    {
-     "etiqueta": "La acusación",
-     "titular": "Un presunto esquema ponzi",
-     "texto": "El perjuicio rondaría los **10 millones de dólares**, más **235 millones de pesos** y miles de euros. Los hermanos están señalados como jefes de una **asociación ilícita**."
-    },
-    {
-     "etiqueta": "Las penas pedidas",
-     "titular": "Hay otras dos mujeres acusadas",
-     "texto": "Para la madre, **Mirta Condotto**, piden **8 años y 4 meses**. Para Carolina Schaberger, **4 años y 9 meses**. El juicio había empezado el **8 de octubre**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-kiosquero-disparos-chicos-noroeste",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Denuncian que un kiosquero persiguió armado a chicos de 10 y 13",
-   "resumen": "Pasó esta madrugada en la zona noroeste y los chicos no resultaron heridos. Hay un hombre y una mujer detenidos, y la policía secuestró dos armas.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/un-kiosquero-persiguio-a-dos-chicos-de-10-y-13-anos-con-un-arma-y-disparo-hubo-dos-detenidos_625435",
-   "fecha": "2026-12-28T07:06:00-03:00",
-   "tanda": "2026-12-28-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está la seguridad en tu barrio de madrugada?",
-    "datoLocal": "Fue cerca de calle Génova y las vías del ferrocarril. La causa quedó en la comisaría 10ª.",
-    "ideaNota": "Hablar con comerciantes y vecinos de la zona de Génova y las vías"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/29d6fb04-bd0c-40be-9063-261f17e4f1f7.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/kiosco-echa-ninos-escopeta-1024x683-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/vainas-escopeta-kiosco-ninos-1024x768-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-kiosquero-disparos-chicos-noroeste-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: diegoparra / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué encontró la policía",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se sabe",
-     "titular": "Lo contó la mamá de los chicos",
-     "texto": "Según la denuncia, sus hijos habían ido al kiosco y el dueño los **persiguió con un arma**. Hizo varios **disparos al aire**. La nota no dice cuál fue el motivo."
-    },
-    {
-     "etiqueta": "El procedimiento",
-     "titular": "Una escopeta y una pistola 9 milímetros",
-     "texto": "Quedaron detenidos un hombre de **37 años** y una mujer de **39**, que golpeó a un policía. Las dos armas tenían municiones y apareció **una vaina** cerca de las vías."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-parana-rosario-5-05",
    "cat": "alerta",
    "volanta": "ROSARIO",
@@ -2450,128 +2620,6 @@
      "etiqueta": "Cómo se hizo",
      "titular": "Cuentan las reservas de 2026",
      "texto": "Booking comparó **enero a junio** con el año anterior, entre sus **1.000 destinos** más reservados. Figurar en la lista **no garantiza** más turistas en 2027."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-gastronomia-rosario-ano-nuevo",
-   "cat": "noticias-am",
-   "volanta": "AÑO NUEVO",
-   "titulo": "Cenar afuera el 31 en Rosario: pocos lugares y mucha demanda",
-   "resumen": "Menos de 20 locales abrieron en Nochebuena y casi todos se llenaron. Para despedir el año suele haber más opciones, según el sector gastronómico.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/gastronomia-rosario-poca-oferta-reservas-completas-navidad-y-ano-nuevo-n10299749.html",
-   "fecha": "2026-12-28T06:10:00-03:00",
-   "tanda": "2026-12-28-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿El 31 cenás en casa o salís a comer afuera?",
-    "datoLocal": "Si pensás salir el 31, conviene reservar: en Navidad la oferta fue chica y casi no quedó lugar.",
-    "ideaNota": "Relevar qué restaurantes abren el 31, cuánto sale el menú y si les quedan mesas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/9d554aae26283b77ee5984e01777a0ae/adjuntos/203/imagenes/103/615/0103615856/1200x675/smart/saveclipapp_958154217_1214801608166773_2812296845180909141_n.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-gastronomia-rosario-ano-nuevo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: elle_kh / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/9fd36b45f54b3ab44008fa015680d922/adjuntos/203/imagenes/102/888/0102888068/_a0691.JPG",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Enterate cómo viene el 31 en la ciudad",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo viene",
-     "titular": "Navidad a sala llena, tras un año flojo",
-     "texto": "El sector esperaba la fecha después de meses con **menos consumo**. Las **tormentas de diciembre** también frenaron salidas, sobre todo en los locales de la **costa**."
-    },
-    {
-     "etiqueta": "Los costos",
-     "titular": "Qué les aprieta el bolsillo",
-     "texto": "Carlos Mellano, de la asociación hotelero gastronómica, calcula que los medios de pago se llevan **entre 6% y 7%**. También pesan los **alquileres** y los **servicios**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-toretto-la-plata-veredicto-lunes",
-   "cat": "noticias",
-   "volanta": "JUSTICIA",
-   "titulo": "“La Toretto” de La Plata: este lunes se conoce el veredicto",
-   "resumen": "Felicitas Alvite está acusada por la muerte del motociclista Walter Armand, de 36 años, en abril de 2024. La Fiscalía pidió 10 años de prisión y la familia de la víctima, 11.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/se-conoce-el-veredicto-contra-la-toretto-por-atropellar-y-matar-a-walter-armand_625376",
-   "fecha": "2026-12-27T20:03:00-03:00",
-   "tanda": "2026-12-27-2018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alcanzan las penas para quienes corren picadas en la calle?",
-    "datoLocal": "En el departamento Rosario, más de la mitad de las muertes viales de 2026 involucraron motos.",
-    "ideaNota": "Hablar con familiares de víctimas viales de Rosario sobre cómo se juzgan estos casos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/41d9baeefc72172cbc50bd4a64947f73/adjuntos/239/imagenes/043/846/0043846100/toretto.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/d76c7779-63c9-40b2-a9ad-b45f8dc532e5.jpg?width=1200&height=577",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn1.eldia.com/122026/1798389848608/0000163373.jpg?&cw=1200&ch=630",
-     "fuente": "El Día",
-     "credito": "El Día",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-toretto-la-plata-veredicto-lunes-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: joepitu / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se define en el juicio",
-   "carrusel": [
-    {
-     "etiqueta": "La acusación",
-     "titular": "83 km/h donde el máximo era 60",
-     "texto": "El choque fue en **avenida 13 y 532**. Según la acusación, corría una picada con otra conductora, **Valentina Velázquez**, que también está siendo juzgada."
-    },
-    {
-     "etiqueta": "Qué se discute",
-     "titular": "¿Dolo eventual o culposo?",
-     "texto": "Por homicidio simple la pena va de **8 a 25 años**; por culposo, de **2 a 6**. La defensa pide **2 años**. El fallo se postergó una semana porque un juez tuvo un problema de salud."
     }
    ]
   }
