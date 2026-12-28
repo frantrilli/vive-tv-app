@@ -1,7 +1,663 @@
 {
- "actualizado": "2026-12-28T08:17:54-03:00",
- "tanda": "2026-12-28-0817",
+ "actualizado": "2026-12-28T09:21:34-03:00",
+ "tanda": "2026-12-28-0921",
  "items": [
+  {
+   "id": "2026-12-28-newells-palacios-choque-general-pico",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Palacios, en la mira de Newell's, imputado por un choque en La Pampa",
+   "resumen": "El volante manejaba una camioneta que chocó con una moto en General Pico. Hay dos heridos internados y la causa es por lesiones culposas.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/un-exjugador-union-quedo-imputado-protagonizar-un-accidente-general-pico-n681534",
+   "fecha": "2026-12-28T08:40:00-03:00",
+   "tanda": "2026-12-28-0921",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Newell's tiene que esperar a que avance la causa antes de cerrar el pase?",
+    "datoLocal": "Palacios quedó libre de Unión y suena para reforzar a Newell's. La nota no dice que el choque haya cambiado la negociación.",
+    "ideaNota": "Consultar en el Parque Independencia si el choque modifica los planes y preguntarles a los hinchas en la puerta del club."
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/ae21462739cedbb941d6afec0eaa462b/adjuntos/268/imagenes/003/982/0003982661/1200x0/smart/se-incendio-la-casa-leandro-paredes.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.radiogol.com.ar/wp-content/uploads/2026/12/file_3883118105160288.webp",
+     "fuente": "Radio Gol",
+     "credito": "Gentileza / Radio Gol",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/fb039f0a49c4d2053dad08ee3186d178/adjuntos/204/imagenes/103/616/0103616452/julian-palaciosjpg.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/5e796ab1905e4c481358bbc6520394ca/adjuntos/268/imagenes/003/937/0003937013/1200x0/smart/julian-palacios-festejo-union-boca-15-abril.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-newells-palacios-choque-general-pico-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: joepitu / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué dijo el fiscal del caso",
+   "carrusel": [
+    {
+     "etiqueta": "El choque",
+     "titular": "Domingo a la madrugada, en 4 y 103",
+     "texto": "Los de la moto, un hombre de **31 años** y una mujer de **26**, están internados y **estables**. Falta saber qué tan graves son las lesiones."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Se fue caminando y dio negativo",
+     "texto": "El fiscal dijo que Palacios **se retiró del lugar**; él alegó estar en shock. La alcoholemia dio **negativa**, le secuestraron el celular y todavía **no hay responsabilidades definidas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-pdi-balance-rosario-2026",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "La PDI hizo 1.881 procedimientos en Rosario y detuvo a 173 personas",
+   "resumen": "Los datos van del 1° de enero al 21 de diciembre y son del Ministerio de Seguridad. En toda la provincia fueron 6.659 procedimientos.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/la-pdi-cerro-el-balance-2026-mas-6600-procedimientos-y-666-armas-secuestradas-n10299679.html",
+   "fecha": "2026-12-28T06:10:00-03:00",
+   "tanda": "2026-12-28-0921",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Notaste más operativos en tu barrio este año?",
+    "datoLocal": "Agosto y septiembre fueron los meses con más movimiento en la ciudad: 257 y 249 procedimientos.",
+    "ideaNota": "Preguntar en distintos barrios si los números se notan en la calle y pedirle a la PDI el detalle por zona."
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c8484153859cc024cfbe98939cd27f8d/adjuntos/203/imagenes/103/615/0103615317/642x0/smart/pdi2.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798294525536/sites/rosario3/img/2026/12/26/whatsapp_image_2026-12-26_at_09_21_56.jpeg_458830477.jpeg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798294656818/sites/rosario3/img/2026/12/26/whatsapp_image_2026-12-26_at_09-21-58_-1-.jpeg_158021514.jpeg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/be93e9775ae767d9d6abc849887c450a/adjuntos/203/imagenes/103/615/0103615318/642x0/smart/pdi.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-pdi-balance-rosario-2026-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: qimono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los números de la ciudad",
+   "carrusel": [
+    {
+     "etiqueta": "En la ciudad",
+     "titular": "1.730 allanamientos en el año",
+     "texto": "En Rosario la PDI se llevó **1.750 celulares**, **4.265 municiones** y 88 motos. También secuestró más de **117 millones de pesos** y casi 54 mil dólares."
+    },
+    {
+     "etiqueta": "En la provincia",
+     "titular": "666 armas y más de 1.600 detenidos",
+     "texto": "Santa Fe sumó **1.608 detenidos** y más de **16 kilos de cocaína**. Rosario y la capital provincial juntaron el **43%** de los procedimientos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-retegui-revelo-cancer",
+   "cat": "deporte",
+   "volanta": "HOCKEY",
+   "titulo": "Carlos “Chapa” Retegui contó que tiene cáncer",
+   "resumen": "El técnico del oro olímpico con Los Leones lo hizo público en Instagram. Se lo diagnosticaron hace unos meses y no precisó de qué tipo es.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/hockey/carlos-retegui-revelo-que-tiene-cancer-el-mensaje-del-campeon-olimpico-y-como-afronta-el-diagnostico-nid28122026/",
+   "fecha": "2026-12-28T09:00:00-03:00",
+   "tanda": "2026-12-28-0921",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué mensaje le dejarías al Chapa?",
+    "datoLocal": "Fue el DT de Los Leones campeones olímpicos en Río 2016 y ganó el Mundial 2010 con Las Leonas, que se jugó en Rosario.",
+    "ideaNota": "Buscar en los clubes de hockey de Rosario a jugadores y entrenadores que hayan trabajado con él."
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/carlos-retegui-enfrenta-el-cancer-con-entereza-y-PLQ7EHL2ZNFUZKBSQDTF7VVLXI.jpg?auth=a9136d07b3e23feb17117cc9ca41635046ee1ee066f811904c1591abe4724300&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.sitioandino.com.ar/p/1e87c6c8197d43e41d10134d8ecc7727/adjuntos/335/imagenes/000/905/0000905548/790x0/smart/carlos-retegui_862x485.webp",
+     "fuente": "Sitio Andino",
+     "credito": "Sitio Andino",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://lapostadiario.com/wp-content/uploads/2026/12/la-batalla-mas-intima-del-chapa-retegui-del-oro-olimpico-al-desafio-de-su-salud.jpg",
+     "fuente": "La Posta Diario",
+     "credito": "La Posta Diario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-retegui-revelo-cancer-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Matthias_Lemm / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/p/DhJj2gqn7zB/",
+    "plataforma": "Instagram",
+    "autor": "@carlosjoseretegui",
+    "credito": "Publicación: @carlosjoseretegui en Instagram",
+    "nota": "Publicación original en la que lo contó. Insertada en la nota de La Nación. No pudimos abrirla para ver si es foto o video."
+   },
+   "carruselBajada": "Mirá cómo encara el tratamiento",
+   "carrusel": [
+    {
+     "etiqueta": "El mensaje",
+     "titular": "Dijo sentirse vulnerable por primera vez",
+     "texto": "A los **57 años**, quiere atravesarlo con esperanza y gratitud. Al tratamiento médico le sumará **trabajo emocional y espiritual**."
+    },
+    {
+     "etiqueta": "Su fuerza",
+     "titular": "Ya lo sabía y corrió un Ironman",
+     "texto": "El **13 de diciembre** completó en Florida el **Ironman 70.3**: 1.900 metros nadando, 90 km en bici y 21,1 corriendo. El 26 se casó su hija **Micaela**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-milei-respaldo-ataque-cuba-excelente",
+   "cat": "noticias",
+   "volanta": "MILEI",
+   "titulo": "“Excelente”: Milei apoyó el ataque a Cuba y hoy sale hacia Florida",
+   "resumen": "El Presidente compartió en X un mensaje de su asesor Santiago Caputo a favor del bombardeo. El martes participa de la cumbre que convocó Trump.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/politica/milei-respaldo-el-ataque-de-estados-unidos-a-cuba-es-un-imperativo-categorico-nid28122026/",
+   "fecha": "2026-12-28T08:07:00-03:00",
+   "tanda": "2026-12-28-0921",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué postura tendría que tomar la Argentina frente al ataque a Cuba?",
+    "datoLocal": "Es una definición de política exterior del país. La cumbre es el martes a las 18, hora de Florida, en Mar-a-Lago.",
+    "ideaNota": "Consultar a docentes de Relaciones Internacionales de la UNR qué implica para la Argentina este respaldo."
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/javier-milei-respaldo-el-ataque-a-AVNWAGFKQZHUZJGDL7DXYOE3U4.JPG?auth=62991223c16b426ac8ca37cbeeb0e2c5f54d32430b7e458cb3ac3b4b54c55453&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.c5n.com/p/7e4897988b225d73266482b2c86d7657/adjuntos/326/imagenes/000/402/0000402409/1200x675/714x469:734x489/milei-trump.png",
+     "fuente": "C5N",
+     "credito": "C5N",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/donald-trump-posa-junto-a-milei-en-miami-en-la-Y4MBS3DROZFRJNF2UIYXX6BRTI.JPG?auth=74f52339462b93f504dc2f0059f6fb2174b1234f891f96fe7bcdd0df7b067dd7&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Saul Loeb / AFP",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-milei-respaldo-ataque-cuba-excelente-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: DaniloBueno / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dice el mensaje",
+   "carrusel": [
+    {
+     "etiqueta": "El posteo",
+     "titular": "Lo escribió Caputo y Milei lo compartió",
+     "texto": "El asesor definió la caída del gobierno cubano como un **“imperativo categórico”** para proteger al continente. Milei le agregó una sola palabra: **“Excelente”**."
+    },
+    {
+     "etiqueta": "El viaje",
+     "titular": "Será el número 21 a Estados Unidos",
+     "texto": "Va a la reunión del **Escudo de las Américas**, el **martes** en Mar-a-Lago. Es su segundo viaje a ese país en unos **quince días**, después del G20."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-rosario-fiestas-ano-nuevo-boliches",
+   "cat": "noticias-am",
+   "volanta": "AÑO NUEVO",
+   "titulo": "Dónde salir a bailar en Rosario después del brindis del 31",
+   "resumen": "Hay fiestas frente al río, en Pichincha, en Pellegrini y camino a Funes. Casi todas abren entre la 1 y las 2 de la madrugada.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/espectaculos/rosario-se-prepara-para-recibir-el-ano-nuevo-con-white-parties-y-sets-de-djs-en-vivo/12/2026/",
+   "fecha": "2026-12-27T12:00:00-03:00",
+   "tanda": "2026-12-28-0921",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Salís después de las 12 o te quedás en casa?",
+    "datoLocal": "Hay opciones en Oroño y el río, Pellegrini 1501, Pichincha, zona norte y la Ruta 9. La nota no informa precios.",
+    "ideaNota": "Armar una guía propia con precios, edades y cómo volver a casa, consultando a cada organizador."
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-19.01.49.jpeg",
+     "fuente": "ON24",
+     "credito": "ON24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
+     "fuente": "Cadena 3",
+     "credito": "Pablo D. Flores / CC BY-SA 2.5",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-rosario-fiestas-ano-nuevo-boliches-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: StockSnap / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá las fiestas y los horarios",
+   "carrusel": [
+    {
+     "etiqueta": "Cerca del río",
+     "titular": "Marea Baja, en los Silos Davis",
+     "texto": "Arranca a la **1** en Oroño y el río, con hits de todas las épocas. En la **Playa de la Música** hay fiesta de blanco con cachengue."
+    },
+    {
+     "etiqueta": "Más opciones",
+     "titular": "Del centro a la Ruta 9",
+     "texto": "**Pellegrini 1501** hace su White Party desde las **2**. En **Altos del Ludueña** toca el italiano Stefano Noferini, desde la 1. Confirmá entradas con cada lugar."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-icardi-china-suarez-varon",
+   "cat": "viral",
+   "volanta": "ICARDI",
+   "titulo": "Icardi y la China Suárez esperan un varón: “Mi príncipe”",
+   "resumen": "El futbolista rosarino lo confirmó en Instagram con una foto de Navidad. Será su primer hijo varón y el cuarto hijo de la actriz.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/espectaculos/personajes/la-china-suarez-y-mauro-icardi-revelaron-el-sexo-del-bebe-la-foto-con-la-que-el-futbolista-confirmo-nid27122026/",
+   "fecha": "2026-12-27T18:11:00-03:00",
+   "tanda": "2026-12-28-0921",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué nombre le pondrías al bebé?",
+    "datoLocal": "Icardi nació en Rosario y ya es papá de Francesca e Isabella, que tuvo con Wanda Nara.",
+    "ideaNota": "Salir a la peatonal a pedir nombres para el hijo del delantero rosarino."
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/a-once-dias-de-anunciar-que-esperan-su-primer-IRXKF3ANPVH7DNFKSMEXFPROQY.png?auth=02ee6e59a27cca5ffed31c234e8f4baf0a922f5e7547e5f7d9cf25f9540ecb07&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/daccb74c-0397-41da-9bcd-0e60a391f386.jpg?width=1200&height=1600",
+     "fuente": "Cadena 3",
+     "credito": "Instagram @mauroicardi / Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-futbolista-protagonizo-una-de-las-postales-mas-4NL4LVNGENGQ3DXHEITTW6V5TM.jpeg?auth=e0a056b6c280776ee47b4ccd5095f2ef5789a14ff15c78b5f496d6a09fbadb7e&width=420&height=548&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-icardi-china-suarez-varon-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: sanoojck / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/p/DhY15g_GMi1/",
+    "plataforma": "Instagram",
+    "autor": "@mauroicardi",
+    "credito": "Publicación: @mauroicardi en Instagram",
+    "nota": "Posteo del propio Icardi, insertado en la nota de Cadena 3. No pudimos abrirlo para ver si es foto o video."
+   },
+   "carruselBajada": "Mirá cómo lo contaron",
+   "carrusel": [
+    {
+     "etiqueta": "La foto",
+     "titular": "Junto al arbolito y con dedicatoria",
+     "texto": "Icardi posó con las manos en la panza de la actriz y escribió **“Mi reina, mi príncipe”**. Pasaron la Nochebuena en su casa de **Nordelta**."
+    },
+    {
+     "etiqueta": "La familia",
+     "titular": "El nombre sigue en secreto",
+     "texto": "El embarazo se anunció el **16 de diciembre**. Al día siguiente, Karina Iavícoli ya había adelantado en **LAM** que era varón."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-drones-rutas-costa-controles",
+   "cat": "ahora",
+   "volanta": "RUTAS",
+   "titulo": "Si viajás a la Costa: desde hoy hay drones que controlan las rutas",
+   "resumen": "Detectan celular al volante, falta de cinturón y autos por la banquina. Provincia de Buenos Aires aclara que no hacen fotomultas.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/preven-fuertes-multas-empiezan-este-lunes-los-controles-con-drones-en-rutas-bonaerenses-a-la-costa-nid27122026/",
+   "fecha": "2026-12-28T03:12:00-03:00",
+   "tanda": "2026-12-28-0921",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Drones en la ruta: más seguridad o más multas?",
+    "datoLocal": "Le sirve al rosarino que sale de vacaciones a la costa bonaerense: los drones rotan por la autovía 2 y las rutas 11, 63, 74 y 56.",
+    "ideaNota": "Hablar en la salida a la autopista con familias rosarinas que viajan a la Costa y repasar qué controlan los drones."
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/los-drones-se-suman-a-los-controles-habituales-de-RUGFWHB6NRA6FLF7BPUC63CFR4.jpeg?auth=fa1cac8df8262b5853cc90d9322d2f18845c553aad0b62b6f9a58e1d03a1edea&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://semaforovial.com.ar/wp-content/uploads/2026/12/Drones-ruta.jpg-1024x576.jpg",
+     "fuente": "Semáforo Vial",
+     "credito": "Semáforo Vial",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/los-drones-identificaran-tambien-a-los-E3KGZLA4HVCUZFSKRTJQZ6XCY4.JPG?auth=5457c768b5da07377ccd042f8c5ad8c21396491f3646012fe8728bc9fef888c2&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Ricardo Pristupluk / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-drones-rutas-costa-controles-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Powie / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cuánto cuestan las multas",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo funciona",
+     "titular": "Te paran en el puesto siguiente",
+     "texto": "El dron filma y los agentes frenan el auto más adelante. La primera vez habría **advertencia**, según el Ministerio, pero por **faltas graves** los inspectores pueden multar."
+    },
+    {
+     "etiqueta": "Las multas",
+     "titular": "De $117.000 a más de $2,8 millones",
+     "texto": "Usar el **celular** o ir sin cinturón cuesta entre **$117.000 y $234.000**. Negarse a la alcoholemia puede llegar a **$2.808.000**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-neuquen-camion-salmon-saqueo",
+   "cat": "viral",
+   "volanta": "RUTA 40",
+   "titulo": "Volcó un camión con 20 toneladas de salmón y se llevaron casi todo",
+   "resumen": "Unas 500 personas fueron por la carga en Neuquén. El chofer brasileño viajaba con su esposa y su hijo de tres años.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/informacion-general/volco-un-camion-20-toneladas-salmon-y-saquearon-una-carga-valuada-191-mil-dolares-n10299775.html",
+   "fecha": "2026-12-27T19:00:00-03:00",
+   "tanda": "2026-12-28-0921",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Comprarías pescado que se ofrece así en las redes?",
+    "datoLocal": "Ojo con las ofertas por redes: los especialistas alertan por el pescado que perdió la cadena de frío.",
+    "ideaNota": "Consultar en una pescadería de Rosario cómo darse cuenta de si un salmón está en buen estado."
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/431c352523e3d45fa116aa043a9f1951/adjuntos/203/imagenes/103/616/0103616027/642x0/smart/salmon.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/ARHOSUMD75FUZBDOMALQP4ZHBY.jpg?auth=4488d804c3531019a0d760f482cafa4acf5cdc04e080b83250c835b9684301b7&height=630&width=1200&quality=70&smart=true",
+     "fuente": "Canal 26",
+     "credito": "Captura de video / Canal 26",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-neuquen-camion-salmon-saqueo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: katiklinski / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué pasó con la carga",
+   "carrusel": [
+    {
+     "etiqueta": "El vuelco",
+     "titular": "Iba de Chile a Brasil",
+     "texto": "Fue el **viernes 25** a la noche, cerca de Mariano Moreno. El conductor tiene una **fisura en un codo**; su mujer y el nene quedaron en observación."
+    },
+    {
+     "etiqueta": "El saqueo",
+     "titular": "Se llevaron hasta un juguete del nene",
+     "texto": "La carga valía unos **191 mil dólares** y la policía llegó a tirar al aire. Horas después aparecieron ofertas de salmón en redes de **Zapala** y **Centenario**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-atrapados-camilota-lattanzio-pelea",
+   "cat": "viral",
+   "volanta": "REALITY",
+   "titulo": "Golpes en “Atrapados”: piden que echen a Flor Lattanzio",
+   "resumen": "Le pegó dos veces en la cabeza a Camilota en medio de una discusión. Ella asegura que su compañera la había agredido antes.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/28/golpes-y-pedido-de-expulsion-en-atrapados-la-violenta-pelea-de-florencia-y-camila-lattanzio-con-camilota/",
+   "fecha": "2026-12-28T00:40:00-03:00",
+   "tanda": "2026-12-28-0921",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Corresponde la expulsión o alcanza con una sanción?",
+    "datoLocal": "El reality se ve por YouTube todas las noches, de 22 a 0, hasta el 3 de enero.",
+    "ideaNota": "Debatir en el piso dónde está el límite de los realities, con la opinión de una psicóloga de Rosario."
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/M2FGWPN2FVFAFN2TWG3KAKWMPQ.jpg?auth=4bc265486e36ff3f95d2302e0872b4587b39f849c533f141aa5549a9e10d2af1&smart=true&width=1200&height=662&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/9d433a936dfa0902b6cc5e497e53b90e/adjuntos/296/imagenes/009/869/0009869278/1200x675/smart/camilota-flor-lattanzio.jpeg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://assets.pronto.com.ar/social/267932-235779cb9b.jpg",
+     "fuente": "Pronto",
+     "credito": "Instagram / Pronto",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-atrapados-camilota-lattanzio-pelea-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: cheese07 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo empezó la pelea",
+   "carrusel": [
+    {
+     "etiqueta": "El origen",
+     "titular": "Todo arrancó en el cuarto",
+     "texto": "Las gemelas dicen que **Camilota** les desordenó el cuarto y les sacó cosas, algo **sin confirmar**. La discusión subió de tono y terminó con **dos golpes**."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "Qué habría dicho la producción",
+     "texto": "Según **Caluni**, otro participante, la producción **le restó importancia**. Flor mostró moretones y dijo que espera una sanción. La nota no trae la versión de Camilota."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-villa-gesell-botellazo-cantale",
+   "cat": "noticias",
+   "volanta": "VILLA GESELL",
+   "titulo": "Botellazo en un bar de Gesell: 44 puntos y una mujer detenida",
+   "resumen": "Martina Cantale, de 30 años, fue atacada en la madrugada de Navidad. La otra mujer, de 32, está acusada de lesiones graves.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/28/discusion-y-botellazo-en-el-rostro-asi-fue-el-salvaje-ataque-de-una-mujer-a-otra-en-un-bar-de-villa-gesell/",
+   "fecha": "2026-12-28T08:33:00-03:00",
+   "tanda": "2026-12-28-0921",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te da seguridad salir de noche?",
+    "datoLocal": "La víctima busca testigos: si algún rosarino estaba esa noche en Sutton 212, en Paseo 105, puede declarar ante la Justicia.",
+    "ideaNota": "Consultar a boliches y bares de Pichincha qué protocolo siguen ante una pelea."
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/OPM2Q2IUORCQBIBGXHAV3ZA4F4.jpg?auth=56d02a3ae4969eb1ec59849c7e2a68f6e1775f94990fc50d97f69e35def58715&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Cámara de seguridad / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/UBWU73JRXVEIXKHJ5G2POUR6XE.jpg?auth=aa997b8f4f580bba57ea837b4f4c1e5a374b5084b786f19bc38788aec2004bc2&width=1023",
+     "fuente": "El Doce",
+     "credito": "Cámara de seguridad / El Doce",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-villa-gesell-botellazo-cantale-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: StockSnap / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo sigue la causa",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "Fue a las 4.25 y quedó filmado",
+     "texto": "Según la denuncia, Cantale le pidió a la otra mujer que **dejara de empujarla**. Dice que **no la conocía** y desmiente que haya sido una pelea por un hombre."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "El bar entregó las cámaras",
+     "texto": "Investiga el fiscal **Sergio García**. El local repudió la agresión, dijo que retuvo a la acusada hasta que llegó la policía y ofreció **dos testigos**."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-once-detenidos-celulares-las-flores",
    "cat": "noticias",
@@ -1171,128 +1827,6 @@
    ]
   },
   {
-   "id": "2026-12-28-gaspi-video-homenaje-24-anos",
-   "cat": "viral",
-   "volanta": "HOMENAJE",
-   "titulo": "Gaspi cumpliría 24 años y su familia lo recordó con un video",
-   "resumen": "“En memoria de Gaspar” salió hoy en el canal del youtuber, que murió en junio en un accidente de helicóptero en Río de Janeiro.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/28/el-homenaje-que-la-familia-de-gaspi-le-dedico-en-el-dia-que-cumpliria-24-anos-en-memoria-de-gaspar/",
-   "fecha": "2026-12-28T00:54:00-03:00",
-   "tanda": "2026-12-28-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál es el video de Gaspi que más recordás?",
-    "datoLocal": "El homenaje se puede ver en su canal de YouTube, que tenía casi 3,3 millones de suscriptores.",
-    "ideaNota": "Hablar con creadores de contenido de Rosario sobre qué les dejó Gaspi"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/el-dia-que-gaspi-peleo-en-la-velada-del-ano-y-SPP2Y4JVVVHW5PYEH77RKNQYXE.jpg?auth=77c1cc77484e03803f0905e339a2ba1568f1d13980e043d12bd898b544b0e5a6&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Archivo / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/5P2Q3PXXBRF4JNBN74XJ2DNSII.jpg?auth=b2f46babab09615a3e9c0a0176f138817e90cb2a494da6f0d039487b18f1ad4e&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "YouTube / Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/NJPH74OMRBEKVKYLU6Q7YYSCOI.png?auth=a7474f7029784a542e9ed1d7be16f56c1d38a84ae146331a358cdd4073557b4d&smart=true&width=1200&height=504&quality=85",
-     "fuente": "Infobae",
-     "credito": "Captura de YouTube / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-gaspi-video-homenaje-24-anos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AcornStudioSpain / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quiénes participaron del homenaje",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Hablan sus amigos y su familia",
-     "texto": "Participan **Ibai Llanos**, **El Rubius** y **Dillom**, además de familiares. No tiene narrador: se apoya en **fotos y videos de su infancia**."
-    },
-    {
-     "etiqueta": "La anécdota",
-     "titular": "Un asado que quedó pendiente",
-     "texto": "El Rubius le había prometido un **asado en la Argentina**. Semanas antes visitó a **Michelle**, la mamá de Gaspi, y el asado finalmente se hizo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-mastantuono-fiorentina-conflicto",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Mastantuono, incómodo en Fiorentina: podría cambiar de club",
-   "resumen": "Al argentino no le gusta el rol que le da el entrenador Paolo Vanoli. Real Madrid, dueño del pase, no planea que vuelva en enero.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/28/el-inesperado-problema-a-tres-bandas-de-franco-mastantuono-que-lo-puede-llevar-a-cambiar-de-club-el-conflicto-con-su-entrenador/",
-   "fecha": "2026-12-27T21:10:00-03:00",
-   "tanda": "2026-12-28-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se tiene que quedar a pelearla o buscar otro equipo?",
-    "datoLocal": "La nota no tiene un dato rosarino. Mastantuono tiene 19 años y su préstamo termina en junio de 2027.",
-    "ideaNota": "Consultar a formadores de inferiores de Rosario cómo se acompaña a un pibe que emigra"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=1200&height=750&quality=85",
-     "fuente": "Infobae",
-     "credito": "EPA / Alessandro Di Meo",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/I7XKNAGVFBGHTM6TBSQYZ67LWI.JPG?auth=832a9256b0694e00dcdbccd0c3b4e5101ea60618012ddfe2b33e47d511d07c75&smart=true&width=1200&height=860&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Jennifer Lorenzini",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-mastantuono-fiorentina-conflicto-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Elisabetta_Miele / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué está en duda su futuro",
-   "carrusel": [
-    {
-     "etiqueta": "El conflicto",
-     "titular": "El técnico le pide que defienda más",
-     "texto": "**Vanoli** le reclama compromiso sin la pelota. Mastantuono lleva **4 goles en 16 partidos** de la Serie A y todavía no dio **asistencias**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Hay clubes atentos para enero",
-     "texto": "Fiorentina podría **cortar el préstamo** antes de tiempo, según medios italianos. En los próximos días habría **nuevas charlas**. Nada está definido."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-lanus-hinchas-visitantes-2027",
    "cat": "deporte",
    "volanta": "FÚTBOL",
@@ -1407,144 +1941,6 @@
    ]
   },
   {
-   "id": "2026-12-27-incendio-puente-venesia",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Fuego bajo un puente donde vivían personas en situación de calle",
-   "resumen": "Fue este domingo a la noche en el puente Ingeniero Gualberto Venesia, en la zona de Celedonio Escalada. No se informaron heridos.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/se-incendio-un-asentamiento-de-personas-en-situacion-de-calle-debajo-de-un-puente-en-rosario_625401",
-   "fecha": "2026-12-27T22:38:00-03:00",
-   "tanda": "2026-12-27-2318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué habría que hacer por quienes viven en la calle en Rosario?",
-    "datoLocal": "El trabajo de los bomberos fue entre las 21.07 y las 21.31, bajo el puente Venesia, a la altura de Celedonio Escalada. La nota no dice cómo empezó el fuego.",
-    "ideaNota": "Ir al puente, hablar con quienes paraban ahí y consultar qué asistencia les ofrecieron después del incendio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/02e74449-a4bb-4a97-9e4a-784f46edb6ba.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/d780fe08-f228-46ea-bfe8-1e94ebf0e2ae.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 (archivo: bomberos en otro incendio en Rosario)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/12/hombre1_en_situacixn_de_calle_atacado_5.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano (archivo 2025: otro puente de Rosario)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-incendio-puente-venesia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: fish96 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se quemó y qué falta saber",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Media hora de trabajo con agua",
-     "texto": "Una dotación de **Bomberos Zapadores** apagó las llamas con una línea de agua. También fue el **Comando Radioeléctrico**."
-    },
-    {
-     "etiqueta": "Lo que quedó",
-     "titular": "Se quemaron ropa y papeles",
-     "texto": "Hubo otras cosas que no se pudieron reconocer por el fuego. **No se reportaron heridos** y la **causa** no fue informada."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-newells-juveniles-sin-debut",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Ocho pibes de Newell’s esperan su debut a las órdenes de Berizzo",
-   "resumen": "Hacen la pretemporada con el plantel profesional y todavía no jugaron en Primera. Entre ellos está Joaquín Amadio, que metió 11 goles en la reserva este año.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/los-ocho-juveniles-newells-que-hacen-la-pretemporada-y-aun-no-debutaron-primera-n10299782.html",
-   "fecha": "2026-12-27T20:16:00-03:00",
-   "tanda": "2026-12-27-2217",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A qué pibe de la reserva pondrías ya en Primera?",
-    "datoLocal": "Los ocho tienen entre 19 y 21 años. Tres de ellos, Boretto, Mereles y Amadio, ya fueron al banco contra Instituto.",
-    "ideaNota": "Hablar con la familia o el primer club de uno de los ocho juveniles para contar cómo llegó hasta acá"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5e5dec0123756f36648677b86d477256/adjuntos/203/imagenes/103/616/0103616112/image-2026-12-27t193012019.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/28a929c35a1853fe9726a9b9c0ce1a75/adjuntos/203/imagenes/103/614/0103614951/prete.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f9986f227cae6cc700bdcac79b401bad/adjuntos/203/imagenes/103/289/0103289517/1200x675/smart/nob-res-00-qkw0aa9lmd.jpg",
-     "fuente": "La Capital",
-     "credito": "CANOB",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/db06ab722e75791afb3866392eab2964/adjuntos/203/imagenes/103/614/0103614935/642x0/smart/nob.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-newells-juveniles-sin-debut-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KEREM_TASER / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé a los ocho juveniles",
-   "carrusel": [
-    {
-     "etiqueta": "Los nombres",
-     "titular": "De la defensa al ataque",
-     "texto": "Atrás: **Boretto**, **Calderone** y **Melgarejo**. En el medio: Basualdo, Mereles y Viola. Arriba: **Amadio** y Montero."
-    },
-    {
-     "etiqueta": "El goleador",
-     "titular": "Amadio, 11 goles en 28 partidos",
-     "texto": "El centrodelantero de **19 años** fue suplente en la última fecha del **Clausura**, contra Instituto, pero no llegó a entrar."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-funes-corte-de-agua-lunes",
    "cat": "ahora",
    "volanta": "FUNES",
@@ -1598,79 +1994,6 @@
      "etiqueta": "Qué hacer",
      "titular": "Cuidar lo que hay en el tanque",
      "texto": "La empresa pide usar con cuidado la **reserva** de cada casa. Si al volver sale **turbia**, hay que dejarla correr unos minutos."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-milei-viaja-mar-a-lago-escudo",
-   "cat": "noticias",
-   "volanta": "MILEI",
-   "titulo": "Milei confirmó que viaja a la cena de Trump en Mar-a-Lago",
-   "resumen": "Sale este lunes a la noche y vuelve antes de Año Nuevo. La reunión del Escudo de las Américas es el martes, en medio de la tensión entre Estados Unidos y Cuba.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/28/en-medio-de-las-tensiones-con-cuba-javier-milei-volvera-a-viajar-a-los-estados-unidos-para-participar-de-una-cena-del-escudo-de-las-americas/",
-   "fecha": "2026-12-27T21:29:00-03:00",
-   "tanda": "2026-12-27-2217",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué te parece que Milei viaje a esta cena?",
-    "datoLocal": "El encuentro empieza el martes 29 a las 20, hora argentina. Es el viaje 21 de Milei a Estados Unidos y el segundo en quince días.",
-    "ideaNota": "Preguntar en la peatonal qué opinan los rosarinos de los viajes del Presidente"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/DDCKGZOYXBD55EQFO7UUM377RQ.jpg?auth=f7d21afc7a11f2a0b2d390f33dbf9693fb94be0d3fc0284aab3823cc16de59f3&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Evan Vucci / AP",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/51fb9224-efea-4a4e-aa76-79a944ca3e43.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TPN57RRFWNDN5KTPUYRIQXSP4Y.jpg?auth=a24eebd8d4ad6315aa5178f7ca164b7376433dfbd190e2a2e115d5ca9f4d2cea&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/5a84817c2da3cb1806c9f5b57a1893a7/adjuntos/368/imagenes/100/753/0100753491/1000x0/405x221:425x241/trump-y-milei.avif",
-     "fuente": "Los Andes",
-     "credito": "Noticias Argentinas",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-milei-viaja-mar-a-lago-escudo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: terbe_rezso / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes van y quiénes no",
-   "carrusel": [
-    {
-     "etiqueta": "La mesa",
-     "titular": "Tres presidentes más dijeron que sí",
-     "texto": "Confirmaron **Panamá**, **República Dominicana** y **Honduras**. Los mandatarios de Ecuador, Perú, Colombia, **Paraguay** y Costa Rica no van."
-    },
-    {
-     "etiqueta": "La duda",
-     "titular": "Casi va el canciller",
-     "texto": "En la Casa Rosada evaluaban mandar a **Pablo Quirno**. Al final va Milei, que ya había estado en Mar-a-Lago el **15 de diciembre**."
     }
    ]
   },
@@ -1736,87 +2059,6 @@
      "etiqueta": "El pueblo",
      "titular": "El río está en 8,80 metros",
      "texto": "En **Paso de la Patria** el Paraná superó por **1,80 metros** la marca de evacuación. Según el gobernador correntino, cerca del **80%** del territorio quedó bajo agua."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-juana-viale-despedida-almuerzos",
-   "cat": "noticias-am",
-   "volanta": "ESPECTÁCULOS",
-   "titulo": "Juana Viale dejó los almuerzos después de seis años",
-   "resumen": "Lo contó este domingo, al aire, en la última emisión del ciclo de El Trece. Quiere frenar para descansar e inspirarse, y no descarta volver a la tele.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/espectaculos/juana-viale-anuncio-su-despedida-de-los-almuerzos-tras-seis-anos_625378",
-   "fecha": "2026-12-27T20:09:00-03:00",
-   "tanda": "2026-12-27-2018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién te gustaría que se siente en la cabecera de la mesa?",
-    "datoLocal": "El domingo que viene no habrá programa nuevo: El Trece pondrá un repaso con lo mejor de la temporada.",
-    "ideaNota": "Preguntar en la peatonal quién debería heredar la mesa de los almuerzos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/8f68e17122716e0892502f2bbbcf4776/adjuntos/150/imagenes/043/857/0043857831/1200x675/smart/juana-viale-le-dice-adios-los-almuerzos-juana.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/juana-viale-en-su-ultimo-3LLLAY67HNFMDJG4436C3NBQNU.JPG?auth=1349c447798a4ea6a17e462df07b2a66b843fa40d14a941ad20cb3bd31d36462&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación / El Trece",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/juana-viale-NLEVAVKXUNG2XKZOIBI3POATVE.jpeg?auth=20ad5d51348361ea1527f556b852fed559a3e4bcf6dd1ff2dda01ff3793880c5&width=1023",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c8efd6b9-5f82-4432-8fb8-01ee60f13713.jpg?width=1200&height=786",
-     "fuente": "Cadena 3",
-     "credito": "Agencia NA (redes sociales)",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://cdn.eldestapeweb.com/eldestape/112024/1731012515906.jpg",
-     "fuente": "El Destape",
-     "credito": "El Destape",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-juana-viale-despedida-almuerzos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: This_is_Engineering / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué se va y qué sigue",
-   "carrusel": [
-    {
-     "etiqueta": "Por qué se va",
-     "titular": "“Tengo que desplegar mis alas”",
-     "texto": "Con esa frase explicó su salida tras **seis años**. En el estudio recibió flores y una carta de su hermano **Nacho Viale** y del productor **Diego Palacio**."
-    },
-    {
-     "etiqueta": "Cómo empezó",
-     "titular": "Llegó en plena pandemia",
-     "texto": "Tomó la conducción en **2020**, cuando la producción resolvió que **Mirtha Legrand** se quedara en su casa. Mirtha se retiró de la pantalla hace **pocos días**."
     }
    ]
   },
@@ -2162,144 +2404,6 @@
    ]
   },
   {
-   "id": "2026-12-27-central-plan-almiron-refuerzos",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Central busca un extremo: el plan de Almirón para reforzarse",
-   "resumen": "El DT está de vacaciones, pero habla todos los días con la dirigencia. Por ahora se definen puestos y no nombres.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/central-apuro-pero-un-plan-las-prioridades-almiron-el-mercado-pases-n10299738.html",
-   "fecha": "2026-12-27T16:19:00-03:00",
-   "tanda": "2026-12-27-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué puesto reforzarías primero en Central?",
-    "datoLocal": "La idea del Canalla es mantener la base de 2026 y hacer pocos cambios.",
-    "ideaNota": "Armar con hinchas canallas en Arroyito el equipo ideal para 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/fbaf591809cd480ddf1637f8b1af1b4f/adjuntos/203/imagenes/103/615/0103615788/almicml.jpeg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e72666b50901a96f2d86c1f77510dd69/adjuntos/203/imagenes/103/615/0103615822/642x0/smart/julian-fernandez-termino-el-prestamo-central-y-regresa-new-york-city-el-canalla-perdio-un-extremo.jpg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2aae46bf5ccfc947c005c26664c05342/adjuntos/203/imagenes/103/609/0103609841/ovando.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/20cdad730d364687c5a1b126d0750368/adjuntos/368/imagenes/100/773/0100773336/1000x0/smart/el-defensor-rosario-pidio-el-cambio-los-12-minutos-del-segundo-tiempo-frente-barracas-y-encendio-las-alarmas.png",
-     "fuente": "Los Andes",
-     "credito": "@RosarioCentral",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-central-plan-almiron-refuerzos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá puesto por puesto",
-   "carrusel": [
-    {
-     "etiqueta": "Casi seguro",
-     "titular": "Un extremo tiene que llegar",
-     "texto": "**Julián Fernández** terminó su préstamo y vuelve a New York City. Por eso la llegada de un **extremo** aparece como el movimiento más probable."
-    },
-    {
-     "etiqueta": "Depende de ventas",
-     "titular": "Ovando e Ibarra mueven el plan",
-     "texto": "Una oferta fuerte por **Ovando** obligaría a buscar zagueros. Si se va **Franco Ibarra**, haría falta un volante central. También se sigue de cerca a **Campaz** y Cantizano."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-central-bombo-2-libertadores",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Central trepó en el ranking y va al bombo 2 de la Libertadores",
-   "resumen": "El Canalla pasó del puesto 48 al 40 de la Conmebol y mejora su lugar respecto del sorteo anterior, cuando salió del bombo 3. Los grupos se definen el 17 de marzo.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/panorama-auriazul-central-crecio-en-el-ranking-conmebol-y-cambio-de-bombo-para-el-sorteo-de-la-libertadores/",
-   "fecha": "2026-12-27T17:34:00-03:00",
-   "tanda": "2026-12-27-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A quién querés en el grupo de Central?",
-    "datoLocal": "Es la segunda Libertadores seguida para Central. Comparte bombo con Gremio, Cruzeiro y Colo Colo, entre otros.",
-    "ideaNota": "Salir a preguntar a hinchas cuál sería el grupo soñado y cuál el que no quieren ver"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/libertadorescentral.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e1ad7da0014bb29fb0e512ae3cbe8923/adjuntos/203/imagenes/103/590/0103590100/equipossss.jpg",
-     "fuente": "La Capital",
-     "credito": "Celina Mutti Lovera / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798115540332/sites/rosario3/img/2026/12/24/central_-1-.jpg_315682333.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-central-bombo-2-libertadores-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué gigantes le pueden tocar",
-   "carrusel": [
-    {
-     "etiqueta": "El salto",
-     "titular": "Ocho puestos en un año",
-     "texto": "Pasó de **1.339,7** a **1.776,2 puntos**. Pesó la Libertadores 2026: sumó **13 puntos** en su grupo y llegó a octavos, donde lo eliminó Corinthians."
-    },
-    {
-     "etiqueta": "Los del bombo 1",
-     "titular": "Boca, River y seis pesos pesados",
-     "texto": "Ahí están **Palmeiras**, **Flamengo**, Fluminense, Peñarol, Olimpia, Independiente del Valle, **Boca y River**. El sorteo es en Luque, Paraguay."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-pami-dni-medicamentos",
    "cat": "ahora",
    "volanta": "PAMI",
@@ -2361,70 +2465,6 @@
      "etiqueta": "Los plazos",
      "titular": "El papel se va de a poco",
      "texto": "Arranca el **1° de enero** por la Resolución 638/2026 de Salud. Troqueles y comprobantes en papel conviven con lo digital **hasta el 30 de junio de 2027**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-central-cesped-gigante",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "El Gigante estrena césped: 8.000 metros cambiados en ocho días",
-   "resumen": "Rosario Central levantó el campo viejo y puso uno nuevo, traído de Mendoza en rollos. La idea es tenerlo a punto para el arranque de 2027.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/central-renovo-por-completo-el-cesped-del-gigante-de-arroyito-los-secretos-de-un-trabajo-que-llevo-apenas-ocho-dias-20261227-0023.html",
-   "fecha": "2026-12-27T14:33:00-03:00",
-   "tanda": "2026-12-27-1622",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Canalla, ¿qué otra mejora le harías al Gigante?",
-    "datoLocal": "La cancha de Arroyito recibió 25 partidos de local este año. También se rehacen los bancos de suplentes.",
-    "ideaNota": "Pedirle al club una recorrida por el campo nuevo con el responsable de la obra"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798392783745/sites/rosario3/img/2026/12/27/gigante_arroyito.jpg_2045344936.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/4fc4a73caa026e3c8a245df32d02328d/adjuntos/203/imagenes/103/597/0103597628/1200x675/smart/reformas-gigante-arroyito-central.png",
-     "fuente": "La Capital",
-     "credito": "Foto: @RosarioCentral",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Estadio_Gigante_de_Arroyito.jpg/1280px-Estadio_Gigante_de_Arroyito.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Pablo D. Flores / CC BY-SA 3.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "video": {
-    "url": "https://x.com/RosarioCentral/status/2136207657027649625",
-    "plataforma": "X",
-    "autor": "@RosarioCentral",
-    "credito": "Rosario Central (@RosarioCentral en X)",
-    "nota": "Post oficial del club, insertado en la nota de Rosario3. Revisar si trae video o solo fotos"
-   },
-   "carruselBajada": "Mirá cómo lo hicieron tan rápido",
-   "carrusel": [
-    {
-     "etiqueta": "La obra",
-     "titular": "Doble turno durante ocho días",
-     "texto": "Sacaron la capa vegetal, renovaron el sustrato y **nivelaron con láser**. El pasto es **Bermuda Celebration**, cultivado sobre arena para que el agua drene mejor."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Bancos y escalera mecánica",
-     "texto": "El plan incluye **bancos de suplentes** nuevos y una **escalera mecánica** en la tercera bandeja. En 2027 el Gigante vuelve a tener **Copa Libertadores**."
     }
    ]
   },
@@ -2555,63 +2595,6 @@
      "etiqueta": "Para donar",
      "titular": "No vayas en ayunas",
      "texto": "Tenés que estar sano, tener **desde 16 años** y pesar **al menos 50 kilos**. Llevá el DNI. Una donación puede ayudar a **tres personas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-tiempo-fin-de-ano-rosario",
-   "cat": "noticias-am",
-   "volanta": "EL TIEMPO",
-   "titulo": "Tormentas el miércoles y alivio el 31: cómo viene fin de año",
-   "resumen": "Rosario tendrá dos días de unos 30 grados antes del cambio. Para la despedida del año esperan buen tiempo y menos calor.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/domingo-a-pleno-sol-y-29-en-rosario-como-sigue-hacia-fin-de-ano/",
-   "fecha": "2026-12-27T09:03:00-03:00",
-   "tanda": "2026-12-27-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Festejás el 31 adentro o al aire libre?",
-    "datoLocal": "El miércoles 30 es el día con posibles tormentas en Rosario. El jueves 31 pinta estable.",
-    "ideaNota": "Preguntar en la costanera cómo planea cada uno la noche del 31"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2024/02/Campeones-34-1024x683.jpg",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/05/clima-8-1.jpg",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-tiempo-fin-de-ano-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: RahulPandit / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá el pronóstico día por día",
-   "carrusel": [
-    {
-     "etiqueta": "Lunes y martes",
-     "titular": "Más nubes y hasta 31 grados",
-     "texto": "El lunes va de **18 a 30 grados**, con viento norte. El martes sube a **31** por la tarde."
-    },
-    {
-     "etiqueta": "Miércoles y jueves",
-     "titular": "El viento gira y afloja el calor",
-     "texto": "El **miércoles 30** puede haber tormentas. El **jueves 31** baja la temperatura: la máxima sería de unos **26 grados**."
     }
    ]
   }
