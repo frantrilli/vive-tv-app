@@ -1,7 +1,462 @@
 {
- "actualizado": "2026-12-27T21:17:48-03:00",
- "tanda": "2026-12-27-2117",
+ "actualizado": "2026-12-27T22:17:48-03:00",
+ "tanda": "2026-12-27-2217",
  "items": [
+  {
+   "id": "2026-12-27-newells-juveniles-sin-debut",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Ocho pibes de Newell’s esperan su debut a las órdenes de Berizzo",
+   "resumen": "Hacen la pretemporada con el plantel profesional y todavía no jugaron en Primera. Entre ellos está Joaquín Amadio, que metió 11 goles en la reserva este año.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/los-ocho-juveniles-newells-que-hacen-la-pretemporada-y-aun-no-debutaron-primera-n10299782.html",
+   "fecha": "2026-12-27T20:16:00-03:00",
+   "tanda": "2026-12-27-2217",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué pibe de la reserva pondrías ya en Primera?",
+    "datoLocal": "Los ocho tienen entre 19 y 21 años. Tres de ellos, Boretto, Mereles y Amadio, ya fueron al banco contra Instituto.",
+    "ideaNota": "Hablar con la familia o el primer club de uno de los ocho juveniles para contar cómo llegó hasta acá"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5e5dec0123756f36648677b86d477256/adjuntos/203/imagenes/103/616/0103616112/image-2026-12-27t193012019.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/28a929c35a1853fe9726a9b9c0ce1a75/adjuntos/203/imagenes/103/614/0103614951/prete.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/f9986f227cae6cc700bdcac79b401bad/adjuntos/203/imagenes/103/289/0103289517/1200x675/smart/nob-res-00-qkw0aa9lmd.jpg",
+     "fuente": "La Capital",
+     "credito": "CANOB",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/db06ab722e75791afb3866392eab2964/adjuntos/203/imagenes/103/614/0103614935/642x0/smart/nob.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-newells-juveniles-sin-debut-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KEREM_TASER / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé a los ocho juveniles",
+   "carrusel": [
+    {
+     "etiqueta": "Los nombres",
+     "titular": "De la defensa al ataque",
+     "texto": "Atrás: **Boretto**, **Calderone** y **Melgarejo**. En el medio: Basualdo, Mereles y Viola. Arriba: **Amadio** y Montero."
+    },
+    {
+     "etiqueta": "El goleador",
+     "titular": "Amadio, 11 goles en 28 partidos",
+     "texto": "El centrodelantero de **19 años** fue suplente en la última fecha del **Clausura**, contra Instituto, pero no llegó a entrar."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-funes-corte-de-agua-lunes",
+   "cat": "ahora",
+   "volanta": "FUNES",
+   "titulo": "Funes: este lunes habrá corte de agua de 8 a 14",
+   "resumen": "Aguas Santafesinas frena el bombeo para cambiar una válvula y una bomba. Lo van a sentir quienes no tengan tanque o cisterna.",
+   "fuente": "InfoFunes",
+   "url": "https://infofunes.com.ar/ciudad/para-agendar-y-prepararse--corte-programado-de-agua-para-este-lunes-_a6b31071981a7620217532bf7",
+   "fecha": "2026-12-27T09:41:00-03:00",
+   "tanda": "2026-12-27-2217",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo viene la presión de agua en tu barrio?",
+    "datoLocal": "El corte es el lunes 28 de diciembre, de 8 a 14. La nota no detalla barrios. Consultas las 24 horas por WhatsApp: 341 695-0008.",
+    "ideaNota": "Recorrer Funes el lunes a la mañana y preguntarles a los vecinos cómo están con el agua este verano"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://flex-app.tadevel-cdn.com/hostname/infofunes.com.ar/api/v1/image/article/6b31071981a7620217532bf7/facebook?v=d2be4deb9b2e8160bd060615c9adb3ea&s=315ac73dafd4917c698eeec21126f877",
+     "fuente": "InfoFunes",
+     "credito": "InfoFunes",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/12/Funes.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-funes-corte-de-agua-lunes-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: enokenoc / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo prepararte",
+   "carrusel": [
+    {
+     "etiqueta": "El motivo",
+     "titular": "Arreglos en una perforación",
+     "texto": "El trabajo es en el **campo de captación** y obliga a parar el bombeo **seis horas**. Es una tarea de mantenimiento **programada**."
+    },
+    {
+     "etiqueta": "Qué hacer",
+     "titular": "Cuidar lo que hay en el tanque",
+     "texto": "La empresa pide usar con cuidado la **reserva** de cada casa. Si al volver sale **turbia**, hay que dejarla correr unos minutos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-catt-rosario-ley-cabotaje",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Gremios del transporte de Rosario, contra la ley de cabotaje",
+   "resumen": "La CATT regional cuestionó la norma que abre el transporte de cargas a barcos extranjeros y apuntó a los legisladores que la votaron.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/confederacion-del-transporte-de-rosario-lamento-la-aprobacion-de-la-modificacion-de-la-ley-de-cabotaje-impulsada-por-el-gobierno-nacional/",
+   "fecha": "2026-12-27T17:27:00-03:00",
+   "tanda": "2026-12-27-2217",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Barcos extranjeros para cargas internas: a favor o en contra?",
+    "datoLocal": "La CATT Rosario reúne a los gremios del transporte de la ciudad y la región. Sostiene que la ley pone en riesgo la Marina Mercante.",
+    "ideaNota": "Ir al puerto y escuchar las dos campanas: trabajadores embarcados y empresas que mueven carga"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/rosario-reforma-1.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/9b5c4d131e2a41dce56946d1af91f041/adjuntos/239/imagenes/043/851/0043851491/730x0/717x244:737x264/marina-mercante.jpg",
+     "fuente": "Ámbito",
+     "credito": "Ámbito",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.ambito.com/p/063cac931188ff5d0088d3e3ff3bff23/adjuntos/239/imagenes/043/851/0043851489/655x368/678x364:698x384/marina-mercante.jpg",
+     "fuente": "Ámbito",
+     "credito": "Ámbito",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-catt-rosario-ley-cabotaje-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: analogicus / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué cambia con la ley",
+   "carrusel": [
+    {
+     "etiqueta": "La ley",
+     "titular": "Salió con 137 votos a favor",
+     "texto": "Diputados le dio sanción definitiva con **137 a 102**. Los buques extranjeros ya no necesitarán un **permiso especial**: alcanza con avisar antes, según Ámbito."
+    },
+    {
+     "etiqueta": "El reclamo",
+     "titular": "“Un día triste para la Argentina”",
+     "texto": "Así lo definió la **CATT**. Teme que se pierda **soberanía logística** y pide recordar **quiénes votaron** a favor."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-milei-viaja-mar-a-lago-escudo",
+   "cat": "noticias",
+   "volanta": "MILEI",
+   "titulo": "Milei confirmó que viaja a la cena de Trump en Mar-a-Lago",
+   "resumen": "Sale este lunes a la noche y vuelve antes de Año Nuevo. La reunión del Escudo de las Américas es el martes, en medio de la tensión entre Estados Unidos y Cuba.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/28/en-medio-de-las-tensiones-con-cuba-javier-milei-volvera-a-viajar-a-los-estados-unidos-para-participar-de-una-cena-del-escudo-de-las-americas/",
+   "fecha": "2026-12-27T21:29:00-03:00",
+   "tanda": "2026-12-27-2217",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué te parece que Milei viaje a esta cena?",
+    "datoLocal": "El encuentro empieza el martes 29 a las 20, hora argentina. Es el viaje 21 de Milei a Estados Unidos y el segundo en quince días.",
+    "ideaNota": "Preguntar en la peatonal qué opinan los rosarinos de los viajes del Presidente"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/DDCKGZOYXBD55EQFO7UUM377RQ.jpg?auth=f7d21afc7a11f2a0b2d390f33dbf9693fb94be0d3fc0284aab3823cc16de59f3&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Evan Vucci / AP",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/51fb9224-efea-4a4e-aa76-79a944ca3e43.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TPN57RRFWNDN5KTPUYRIQXSP4Y.jpg?auth=a24eebd8d4ad6315aa5178f7ca164b7376433dfbd190e2a2e115d5ca9f4d2cea&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/5a84817c2da3cb1806c9f5b57a1893a7/adjuntos/368/imagenes/100/753/0100753491/1000x0/405x221:425x241/trump-y-milei.avif",
+     "fuente": "Los Andes",
+     "credito": "Noticias Argentinas",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-milei-viaja-mar-a-lago-escudo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: terbe_rezso / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes van y quiénes no",
+   "carrusel": [
+    {
+     "etiqueta": "La mesa",
+     "titular": "Tres presidentes más dijeron que sí",
+     "texto": "Confirmaron **Panamá**, **República Dominicana** y **Honduras**. Los mandatarios de Ecuador, Perú, Colombia, **Paraguay** y Costa Rica no van."
+    },
+    {
+     "etiqueta": "La duda",
+     "titular": "Casi va el canciller",
+     "texto": "En la Casa Rosada evaluaban mandar a **Pablo Quirno**. Al final va Milei, que ya había estado en Mar-a-Lago el **15 de diciembre**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-boca-cede-giampaoli-ruiz-zalazar",
+   "cat": "deporte",
+   "volanta": "MERCADO",
+   "titulo": "Boca achica el plantel: a dónde van Giampaoli, Ruiz y Zalazar",
+   "resumen": "Los tres se van a préstamo. Platense, Godoy Cruz y Atlético Tucumán son los destinos para la temporada 2027.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/27/boca-juniors-cerro-la-cesion-a-prestamo-de-dos-futbolistas/",
+   "fecha": "2026-12-27T17:33:00-03:00",
+   "tanda": "2026-12-27-2217",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A cuál de los tres te hubiera gustado ver en Rosario?",
+    "datoLocal": "Giampaoli suma 54 partidos en Gimnasia de La Plata en las últimas dos temporadas y llega a Platense con opción de compra.",
+    "ideaNota": "Armar una placa con los pases ya cerrados y sumar lo que buscan Newell’s y Central"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/BOPRF3GYH5BJBK6VXFAVT4YB3Q.png?auth=75c365703b93f4fdef9c8cccf303f140ced250bd6b271c00990ff644642c0cd3&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.diariopanorama.com/fotos/notas/2026/11/20/rodolfo-arruabarrena-573690-232033.jpg",
+     "fuente": "Diario Panorama",
+     "credito": "Diario Panorama",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/C5AFCMXQZ5FEHMXPUHLGAEFQFI.jpg?auth=12ce3d7ce400b53cfcf7080a4cf6ccb7766a1b319c2a0d40a5f2d4c0d411075d&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "@BocaJuniors / Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-boca-cede-giampaoli-ruiz-zalazar-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: alexis0612 / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá las condiciones de cada pase",
+   "carrusel": [
+    {
+     "etiqueta": "Los pases",
+     "titular": "Dos con opción y uno sin",
+     "texto": "**Giampaoli** a Platense y **Zalazar** a Atlético Tucumán, con opción de compra. **Joaquín Ruiz** va a Godoy Cruz sin esa cláusula."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Rey Domenech, el próximo",
+     "texto": "Está cerca de **Universidad de Chile**, pero falta acordar el pago. Boca empieza la pretemporada el **2 de enero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-posadas-mellizos-padre-detenido",
+   "cat": "noticias",
+   "volanta": "POSADAS",
+   "titulo": "Murió un bebé de un mes en Posadas: el papá está detenido",
+   "resumen": "La madre denunció que el hombre, de 24 años, agredió a sus mellizos durante una discusión. La hermana está internada, con pronóstico reservado.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/27/horror-en-posadas-arrojo-al-piso-a-sus-mellizos-prematuros-de-un-mes-mato-a-uno-y-dejo-a-la-otra-en-grave-estado/",
+   "fecha": "2026-12-27T19:39:00-03:00",
+   "tanda": "2026-12-27-2217",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué ayuda debería tener cerca una familia en crisis?",
+    "datoLocal": "La denuncia la hizo la madre, de 23 años, que recibe asistencia psicológica.",
+    "ideaNota": "Consultar en Rosario a especialistas en niñez a dónde se puede pedir ayuda ante violencia en el hogar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ZMFXV7LSMVFYTGURRFMYNSWGAY.jpg?auth=ab9b7ca0a861ea7491b1fdaf4f851a49e200421aecb5dacd60eaceffe4a1b07e&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/IQ55AKH32FDRXO5AQHWPQL6TBU.jpg?auth=026626748ae413914a649ceedf8c9020af212dd4438b446a4ccd7e2e15935978&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-posadas-mellizos-padre-detenido-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mspark0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe del caso",
+   "carrusel": [
+    {
+     "etiqueta": "La denuncia",
+     "titular": "Habían nacido prematuros",
+     "texto": "Los mellizos nacieron el **24 de noviembre**. La mamá los llevó al **Hospital Favaloro** de Posadas y contó que él no la dejaba salir de la casa."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "De qué lo acusan",
+     "texto": "**Homicidio calificado** por el vínculo y **lesiones graves** calificadas. Secuestraron los **celulares** de los dos padres."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-bitok-stephen-murio-entrenando",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Murió a los 26 mientras entrenaba: se había casado hace 15 días",
+   "resumen": "Godfrey Bitok Stephen pasó por la Sub 23 de Nigeria. Se desplomó en una práctica informal en su ciudad y no se informó la causa.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/futbol/conmocion-por-la-muerte-de-bitok-stephen-durante-un-entrenamiento-se-habia-casado-hace-dos-semanas-nid27122026/",
+   "fecha": "2026-12-27T16:54:00-03:00",
+   "tanda": "2026-12-27-2217",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿En tu club te piden un control médico para jugar?",
+    "datoLocal": "El caso está entre lo más buscado en Google Argentina. Según un excompañero, cayó a los siete minutos de empezar la práctica.",
+    "ideaNota": "Consultar a un cardiólogo deportivo de Rosario qué estudios hacerse antes de jugar, también en el fútbol amateur"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/godfrey-bitok-stephen-fallecio-este-sabado-y-WUIUUMNGEFES3IFHJ65C7SS5BI.JPG?auth=800ee2c4d03a21a5200787fe6d5ca6632e690f7fb6bc4bcb170c778a7686ec67&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Instagram @godfreystephen22",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/godfrey-bitok-stephen-con-la-casaca-de-diosgyori-HZUIBE7T75G4BKGJKDLRZ3XDDU.JPG?auth=bd71b13f1d3af5cc2bd34e0d5a151c932ded5fcccdcbe043cea65157916c32be&width=420&height=519&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Instagram @godfreystephen22",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/A2IFMIK6UZHCLDP4Q2KX4PYRHA.jpg?auth=24a59902f10941b3a371d885bd7df509dca65d0c4b0f442014dca0c964495e74&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-27/2026-12-27-bitok-stephen-murio-entrenando-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: scholty1970 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé quién era Bitok Stephen",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Estaba en Jos por las fiestas",
+     "texto": "Había vuelto de Europa a su ciudad natal. La **Federación Nigeriana** confirmó la muerte, ocurrida el **sábado** a la mañana."
+    },
+    {
+     "etiqueta": "Su carrera",
+     "titular": "Un lateral que jugó en siete países",
+     "texto": "Pasó por **Bielorrusia**, Polonia, Georgia, Rusia, Hungría, **Turquía** y Kazajistán. Había dejado su último club el **4 de diciembre**."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-messi-llamo-familia-paso-de-la-patria",
    "cat": "viral",
@@ -1091,71 +1546,6 @@
    ]
   },
   {
-   "id": "2026-12-27-feriados-marzo-cinco-dias",
-   "cat": "noticias-am",
-   "volanta": "FERIADOS 2027",
-   "titulo": "Agendá marzo: se viene un finde de cinco días",
-   "resumen": "El feriado del 24 de marzo no se mueve y cae pegado a Semana Santa. El descanso va del miércoles 24 al domingo 28, si no trabajás el jueves.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/javier-milei-mantiene-el-decreto-6142025-pero-un-feriado-que-no-se-traslada-forma-un-finde-xl-cinco-dias-n258210",
-   "fecha": "2026-12-27T18:48:00-03:00",
-   "tanda": "2026-12-27-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te vas a algún lado o te quedás en Rosario?",
-    "datoLocal": "El Jueves Santo es no laborable: en el sector privado, la decisión es de cada empleador.",
-    "ideaNota": "Consultar en agencias de viajes rosarinas qué destinos se están reservando para esa fecha"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://api.argentina.travel/files/images/40d6d578-8521-4575-bf1f-18da4de7bc66-Calendario_Argentina.jpg",
-     "fuente": "Argentina.travel",
-     "credito": "Argentina.travel",
-     "licencia": "oficial",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.contextotucuman.com/uploads/2026/12/01/12474_feriados.jpg",
-     "fuente": "Contexto Tucumán",
-     "credito": "Contexto Tucumán",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/da0b94f4cdc872281bbb838476a54841/adjuntos/326/imagenes/000/417/0000417156/javier-milei-firma-decreto.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-feriados-marzo-cinco-dias-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: gregroose / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá el calendario día por día",
-   "carrusel": [
-    {
-     "etiqueta": "Día por día",
-     "titular": "Del miércoles 24 al domingo 28",
-     "texto": "**Miércoles 24**: Día de la Memoria. **Jueves 25**: Jueves Santo, no laborable. **Viernes 26**: Viernes Santo, feriado. Después, sábado y domingo."
-    },
-    {
-     "etiqueta": "Antes de marzo",
-     "titular": "Carnaval también es fijo",
-     "texto": "El feriado de **Carnaval** cae el **8 y 9 de febrero** y no se mueve. Los que sí podrían correrse, si tocan fin de semana, son los de **junio, agosto, octubre y noviembre**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-peces-dengue-escuela-soldati",
    "cat": "viral",
    "volanta": "IDEA",
@@ -1217,71 +1607,6 @@
      "etiqueta": "Los peces",
      "titular": "Dos especies de la región",
      "texto": "Se llaman **Cnesterodon decemmaculatus** y **Jenynsia lineata**. Comen las larvas del **Aedes aegypti**, el mosquito que transmite dengue, zika y chikungunya."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-edul-oriana-barquet-novios",
-   "cat": "viral",
-   "volanta": "FAMOSOS",
-   "titulo": "Gastón Edul blanqueó: está de novio con Oriana Barquet",
-   "resumen": "El periodista que sigue a la Selección lo contó en su programa de streaming, Puerrul. Según Exitoina, es su primera pareja oficial en seis años.",
-   "fuente": "Exitoina / Perfil",
-   "url": "https://exitoina.perfil.com/noticias/corazon/gaston-edul-confirmo-esta-novio-oriana-barquet-quien-es-ella-como-comenzo-relacion.phtml",
-   "fecha": "2026-12-27T14:40:00-03:00",
-   "tanda": "2026-12-27-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te sorprendió o ya lo venías siguiendo?",
-    "datoLocal": "El tema apareció este domingo entre las búsquedas en alza de Google en la Argentina.",
-    "ideaNota": "Hacer una ronda en la peatonal: ¿dirías que estás de novio en vivo?"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/12/27/trim/1140/641/gaston-edul-y-oriana-barquet-2380955.jpg",
-     "fuente": "Exitoina / Perfil",
-     "credito": "Exitoina / Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/5e96b18066ea2a6aaa34c2f951991bc3/adjuntos/268/imagenes/003/981/0003981225/1200x675/smart/gaston-edul.png",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com//2026/12/27/900/0/oriana-barquet-la-novia-de-gaston-edul-2380963.jpg",
-     "fuente": "Exitoina / Perfil",
-     "credito": "Exitoina / Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-edul-oriana-barquet-novios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Studio_Iris / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo empezó la historia",
-   "carrusel": [
-    {
-     "etiqueta": "La historia",
-     "titular": "Se conocieron en 2024",
-     "texto": "Ya lo habían intentado antes, pero **no coincidían los tiempos**. Según Edul, el noviazgo arrancó durante **un viaje a Mendoza**."
-    },
-    {
-     "etiqueta": "Quién es ella",
-     "titular": "Bajo perfil y agencia propia",
-     "texto": "**Oriana Barquet** es cofundadora de la agencia **IRŌ MEDIA** y tiene casi **24 mil seguidores** en Instagram."
     }
    ]
   },
@@ -1497,79 +1822,6 @@
    ]
   },
   {
-   "id": "2026-12-27-ana-rosenfeld-operada-punta-del-este",
-   "cat": "noticias-am",
-   "volanta": "FAMOSOS",
-   "titulo": "Ana Rosenfeld se cayó en Punta del Este y la operaron de urgencia",
-   "resumen": "La abogada perdió el equilibrio en una rampa de su edificio. Creyó que era un esguince, pero los estudios mostraron fracturas en la pierna. La cirugía salió bien.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/ana-rosenfeld-fue-operada-de-urgencia-en-punta-del-este-tras-sufrir-una-grave-lesion_625359",
-   "fecha": "2026-12-27T17:22:00-03:00",
-   "tanda": "2026-12-27-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te arruinó alguna vez las vacaciones un accidente?",
-    "datoLocal": "No hay un vínculo con Rosario en la nota. El dato útil: lo que parecía un esguince era una fractura, y se supo recién con los estudios.",
-    "ideaNota": "Consultar a un traumatólogo rosarino cómo distinguir un esguince de una fractura"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/d460a955-d5d4-4468-9d53-ed2803c3f7e7.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Agencia NA",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/2bf570ff9dbfc230c51fccc9b0617c33/adjuntos/296/imagenes/009/869/0009869222/1200x675/smart/ana-rosenfeld-2.jpg",
-     "fuente": "A24",
-     "credito": "A24",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.a24.com/p/8daf88f53e150fd0c55a7215b8896311/adjuntos/296/imagenes/009/869/0009869221/1200x0/smart/ana-rosenfeld-operada.jpg",
-     "fuente": "A24",
-     "credito": "Instagram de Ana Rosenfeld",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.parati.com.ar/wp-content/uploads/2025/06/Ana-Rosenfeld-scaled.jpg.webp",
-     "fuente": "Para Ti",
-     "credito": "Para Ti",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-ana-rosenfeld-operada-punta-del-este-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Sunriseforever / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo sigue su recuperación",
-   "carrusel": [
-    {
-     "etiqueta": "La lesión",
-     "titular": "No era un esguince",
-     "texto": "Se fracturó **tibia y peroné** de la pierna derecha. El periodista Ángel de Brito habló de **cuatro fracturas**, con el tobillo incluido. La operaron en el **Sanatorio Cantegril**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Reposo por varias semanas",
-     "texto": "Se recuperará **en su casa** y tuvo que **suspender los compromisos** que tenía en Punta del Este. **Wanda Nara** la visitó antes de la internación, según Radiofónica."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-maradona-fiscal-ferrari-cosachov",
    "cat": "noticias",
    "volanta": "CASO MARADONA",
@@ -1639,63 +1891,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Ahora le toca a Casación",
      "texto": "Cosachov dice que la sentencia es **injusta** y quiere que se revoque. Ferrari calcula que la **Casación bonaerense** podría expedirse **en 2027**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-fifa-multas-forzar-salida",
-   "cat": "deporte",
-   "volanta": "FIFA",
-   "titulo": "No entrenar para forzar un pase tendrá multa desde el 1° de enero",
-   "resumen": "La FIFA suma una sanción de uno a seis sueldos por conductas abusivas. La regla también alcanza a los clubes, por ejemplo si dejan de pagar los salarios.",
-   "fuente": "442 / Perfil",
-   "url": "https://442.perfil.com/noticias/futbol/fifa-sancionara-economicamente-a-los-jugadores-que-intenten-forzar-una-transferencia-desde-2027.phtml",
-   "fecha": "2026-12-27T13:10:00-03:00",
-   "tanda": "2026-12-27-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Está bien multar al jugador que se quiere ir?",
-    "datoLocal": "La norma empieza a regir en pleno mercado de pases, con Newell’s y Central buscando refuerzos.",
-    "ideaNota": "Preguntar a hinchas de Newell’s y Central qué jugador se fue mal de su club"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/09/11/trim/1140/641/gianni-infantino-2324468.jpg",
-     "fuente": "442 / Perfil",
-     "credito": "442 / Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com//2026/11/26/900/0/sede-de-la-fifa-2369217.png",
-     "fuente": "442 / Perfil",
-     "credito": "442 / Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-fifa-multas-forzar-salida-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KEREM_TASER / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué conductas se castigan",
-   "carrusel": [
-    {
-     "etiqueta": "Jugadores",
-     "titular": "Qué puede costarles sueldos",
-     "texto": "Negarse a **entrenar o jugar**, no colaborar de manera reiterada o insubordinarse para irse. La multa va de **uno a seis salarios** y se suma a la indemnización."
-    },
-    {
-     "etiqueta": "Clubes",
-     "titular": "Ellos también pueden pagar",
-     "texto": "Se mira si **no pagan sueldos** de forma sistemática o usan los **atrasos como presión**. Cada caso se analiza por separado en el **Tribunal del Fútbol**."
     }
    ]
   },
@@ -2154,63 +2349,6 @@
    ]
   },
   {
-   "id": "2026-12-27-parana-san-lorenzo-538",
-   "cat": "alerta",
-   "volanta": "SAN LORENZO",
-   "titulo": "San Lorenzo: el Paraná frenó en 5,38, a 32 cm de la evacuación",
-   "resumen": "El río está por encima del nivel de alerta, pero no varió en las últimas horas. Protección Civil no registra evacuados en el departamento.",
-   "fuente": "Pregón",
-   "url": "https://pregon.me/el-parana-se-mantiene-estable-en-san-lorenzo-y-a-32-centimetros-del-nivel-de-evacuacion/",
-   "fecha": "2026-12-27T13:55:00-03:00",
-   "tanda": "2026-12-27-1518",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís cerca del río? Mandanos cómo está tu zona",
-    "datoLocal": "En el puerto de San Lorenzo el alerta arranca en 5,20 metros y la evacuación en 5,70. Emergencias: 911 y 107.",
-    "ideaNota": "Ir a la costa de San Lorenzo y mostrar hasta dónde llegó el agua"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pregon.me/wp-content/uploads/2026/12/creciente-rio-parana.png",
-     "fuente": "Pregón",
-     "credito": "Pregón",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2fa92f75b7fd7c8eab16c0428372a4ad/adjuntos/203/imagenes/103/613/0103613411/1200x675/smart/crecida-del-parana.png",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-parana-san-lorenzo-538-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: violetta / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto falta para la evacuación",
-   "carrusel": [
-    {
-     "etiqueta": "La medición",
-     "titular": "18 cm arriba del alerta",
-     "texto": "El puerto de San Lorenzo marca **5,38 metros**. El alerta empieza en **5,20** y la evacuación, en **5,70**. La tendencia es **estable**."
-    },
-    {
-     "etiqueta": "La situación",
-     "titular": "Sin familias evacuadas",
-     "texto": "El último parte provincial, el **número 13**, no reporta evacuados ni autoevacuados en el departamento. Ante una urgencia hay que llamar al **911** o al **107**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-obras-hidricas-paralizadas",
    "cat": "noticias",
    "volanta": "INUNDACIONES",
@@ -2288,63 +2426,6 @@
      "etiqueta": "Lo que piden",
      "titular": "Emergencia y obras en marcha",
      "texto": "Reclaman la **emergencia hídrica nacional**, retomar las **15 obras** y usar un crédito de **US$200 millones** del Banco Mundial. También, rendición de cuentas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-jubilados-bono-enero-calendario",
-   "cat": "ahora",
-   "volanta": "JUBILADOS",
-   "titulo": "Jubilados: la mínima con bono será de $530.694 en enero",
-   "resumen": "El refuerzo sigue en $70.000 y los haberes suben 1,52%. Los pagos van del 11 al 29 de enero, según el monto y la terminación del DNI.",
-   "fuente": "A24",
-   "url": "https://www.a24.com/previsional/javier-milei-oficializo-un-bono-70000-jubilados-enero-2027-y-el-calendario-pagos-n1629765",
-   "fecha": "2026-12-27T09:30:00-03:00",
-   "tanda": "2026-12-27-1518",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuánto se te va por mes en remedios y comida?",
-    "datoLocal": "Quienes cobran la mínima tienen fecha entre el 11 y el 22 de enero. El día exacto se consulta en Mi Anses.",
-    "ideaNota": "Preguntar a jubilados en un centro de Rosario para qué les alcanza el haber"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2025/01/31/eu3RJjsor_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/09/18/BazX6kmAq_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-jubilados-bono-enero-calendario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Icsilviu / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuándo cobra cada grupo",
-   "carrusel": [
-    {
-     "etiqueta": "Las fechas",
-     "titular": "Del 11 al 29 de enero",
-     "texto": "Hasta la mínima: del **11 al 22**. Los que cobran más: del **25 al 29**. Las pensiones no contributivas: del **11 al 15 de enero**."
-    },
-    {
-     "etiqueta": "Los montos",
-     "titular": "Cuánto queda en mano",
-     "texto": "La mínima pasa a **$460.694** y con el bono llega a **$530.694**. La PUAM, con refuerzo, queda en **$438.555**. Si superás la mínima, el bono es **parcial**."
     }
    ]
   },
@@ -2597,87 +2678,6 @@
      "etiqueta": "Miércoles y jueves",
      "titular": "El viento gira y afloja el calor",
      "texto": "El **miércoles 30** puede haber tormentas. El **jueves 31** baja la temperatura: la máxima sería de unos **26 grados**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-newells-gonzalo-rios",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Newell's, a un paso de Gonzalo Ríos: qué daría a cambio",
-   "resumen": "El volante de Independiente Rivadavia sería el segundo refuerzo de Berizzo. En la negociación entrarían Luciano Herrera y parte del pase de Sartori. Falta el anuncio.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/newells-gonzalo-rios-es-el-segundo-refuerzo-que-esta-punto-llegar-n10299685.html",
-   "fecha": "2026-12-27T06:10:00-03:00",
-   "tanda": "2026-12-27-1121",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te cierra el cambio, leproso?",
-    "datoLocal": "Sería la segunda cara nueva después de Faravelli. El club ya lo había buscado en el mercado anterior.",
-    "ideaNota": "Preguntar a hinchas en el Parque Independencia qué refuerzo falta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/780f4c969bea823be377a75c0ad0a4ab/adjuntos/203/imagenes/103/613/0103613766/1200x675/smart/image-8.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/f38896e094e5d313d754c05eaf7a38d8/adjuntos/203/imagenes/103/613/0103613880/642x0/smart/gonzalo_rios.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/8bbc61fa1b612fc19ed0e23dbf4d4989/adjuntos/203/imagenes/103/615/0103615419/image-98.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/56437-1024x577.webp",
-     "fuente": "InfoCielo",
-     "credito": "InfoCielo",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/82bc748803d4d3f4de3217591c930a31/adjuntos/203/imagenes/103/552/0103552874/642x0/smart/luciano-herrera-el-dia-que-marco-su-unico-gol-y-le-hizo-gestos-los-hinchas-pumas-la-ficha-del-jugador-sigue-siendo-newells.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-newells-gonzalo-rios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quién es y cómo sería el pase",
-   "carrusel": [
-    {
-     "etiqueta": "La negociación",
-     "titular": "Un jugador y el 30% de otro",
-     "texto": "Newell's cedería a **Luciano Herrera** y el **30%** del pase de **Fabricio Sartori**. Todavía **no está confirmado**."
-    },
-    {
-     "etiqueta": "Quién es",
-     "titular": "Volante ofensivo de 27 años",
-     "texto": "Está en **Independiente Rivadavia** desde mediados de **2024**. Según trascendió, firmaría hasta **diciembre de 2029**."
     }
    ]
   }
