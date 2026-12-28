@@ -1,7 +1,616 @@
 {
- "actualizado": "2026-12-28T13:20:00-03:00",
- "tanda": "2026-12-28-1320",
+ "actualizado": "2026-12-28T14:22:00-03:00",
+ "tanda": "2026-12-28-1422",
  "items": [
+  {
+   "id": "2026-12-28-maciel-dylan-dos-operaciones",
+   "cat": "noticias",
+   "volanta": "MACIEL",
+   "titulo": "Maciel: Dylan, de 17, sigue grave tras una segunda operación",
+   "resumen": "Lo golpearon en la cabeza durante los festejos de Navidad. Está en terapia intensiva en Baigorria y todavía no se sabe quién fue.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/sigue-grave-el-adolescente-agredido-en-maciel-fue-operado-dos-veces-y-permanece-con-asistencia-respiratoria-20261228-0032.html",
+   "fecha": "2026-12-28T12:00:00-03:00",
+   "tanda": "2026-12-28-1422",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hace falta para que los festejos no terminen así?",
+    "datoLocal": "Está internado en el Hospital Eva Perón de Granadero Baigorria, a donde llegó derivado desde San Lorenzo.",
+    "ideaNota": "Viajar a Maciel y hablar con vecinos y con la familia, que pidió una cadena de oración"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798470447821/sites/rosario3/img/2026/12/28/dylan_maciel.jpeg_982625323.jpeg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/eva-peron.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-maciel-dylan-dos-operaciones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: vitalworks / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo está y qué se investiga",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo está",
+     "titular": "Con respirador y pronóstico reservado",
+     "texto": "El parte de las **11 de este lunes** habla de un traumatismo de cráneo grave. El domingo pasó otra vez por el quirófano y sigue **con asistencia respiratoria**."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "No hay agresores identificados",
+     "texto": "Fue en la madrugada del **25 de diciembre**, en el predio del ferrocarril. Se cree que le pegaron con **una botella u otro objeto contundente**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-baigorria-incendio-casa-pirotecnia",
+   "cat": "noticias",
+   "volanta": "BAIGORRIA",
+   "titulo": "Baigorria: perdieron la casa en Navidad y piden una mano",
+   "resumen": "El fuego arrasó una vivienda de barrio San Fernando y se habría iniciado por pirotecnia. No hubo heridos, pero la familia se quedó sin nada.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/una-familia-perdio-todo-en-un-incendio-originado-por-pirotecnia-en-granadero-baigorria-20261228-0040.html",
+   "fecha": "2026-12-28T13:30:00-03:00",
+   "tanda": "2026-12-28-1422",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Habría que prohibir del todo la pirotecnia?",
+    "datoLocal": "Reciben donaciones en Los Andes 3244, barrio San Fernando de Granadero Baigorria. Contacto: 3417409876.",
+    "ideaNota": "Visitar a la familia, mostrar qué necesita y acompañar la colecta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://static.wixstatic.com/media/27dad6_d1b83e15a8fc422eb909767b1c16dcf5~mv2.jpeg/v1/fill/w_1280,h_853,al_c,q_85/27dad6_d1b83e15a8fc422eb909767b1c16dcf5~mv2.jpeg",
+     "fuente": "El Ojo Info",
+     "credito": "El Ojo Info",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-28-135752-6b3295224d768.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-baigorria-incendio-casa-pirotecnia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: fantareis / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó y cómo podés ayudar",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Casi tres horas de trabajo",
+     "texto": "Actuaron bomberos voluntarios de **Baigorria y Capitán Bermúdez**. En la casa vivían una pareja y **un nene de 7 años**, que no estaban adentro cuando empezó el fuego."
+    },
+    {
+     "etiqueta": "Cómo ayudar",
+     "titular": "Ropa, calzado y colchones",
+     "texto": "Se puede llevar todo a **Los Andes 3244**. También reciben dinero en el alias **Maria.442m** y coordinan al **3417409876**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-alcoholemia-navidad-rutas-santa-fe",
+   "cat": "noticias",
+   "volanta": "CONTROLES",
+   "titulo": "Navidad al volante: en Rosario un conductor dio 2,25 de alcohol",
+   "resumen": "Fue el valor más alto entre los 50 positivos que dejaron los controles en rutas santafesinas del 24 al 27 de diciembre.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/detectaron-50-conductores-alcoholizados-en-rutas-santafesinas-por-las-celebraciones-de-navidad-20261228-0042.html",
+   "fecha": "2026-12-28T13:00:00-03:00",
+   "tanda": "2026-12-28-1422",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Las multas alcanzan para frenar a los que manejan tomados?",
+    "datoLocal": "En Rosario rige alcohol cero al volante. En las rutas de la provincia el límite es de 0,5 gramos.",
+    "ideaNota": "Acompañar un control la noche del 31 y mostrar cómo se hace el test"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798474834102/sites/rosario3/img/2026/12/28/alcoholemia_-1-.jpg_106304338.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1775913956641/sites/rosario3/img/2026/04/11/test-alcoholemia.jpg_928314580.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798474847122/sites/rosario3/img/2026/12/28/alcoholemia_-2-.jpg_347084436.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-alcoholemia-navidad-rutas-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: miguelrd68 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números y cuándo vuelven",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "4.270 test y 50 positivos",
+     "texto": "Revisaron **6.325 vehículos** en 230 puntos de control. En Rosario también cayó un chofer profesional con **1,11**, y en Villa Ocampo un motociclista con **1,81**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Año Nuevo, con más controles",
+     "texto": "El operativo se repite del **31 de diciembre al 3 de enero**. Trabajan más de **500 policías**, unos 30 agentes civiles y cerca de 50 móviles."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-ventas-navidad-rosario-balance",
+   "cat": "noticias",
+   "volanta": "COMERCIO",
+   "titulo": "Las fiestas no salvaron el año de los comercios de Rosario",
+   "resumen": "Diciembre cerró apenas arriba, con una suba del 0,1%. El referente Miguel Rucco no descarta más locales vacíos en enero.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/juntos-rosario/ventas-navidenas-en-rosario-diciembre-fue-positivo-pero-el-balance-anual-no_625476",
+   "fecha": "2026-12-28T14:08:00-03:00",
+   "tanda": "2026-12-28-1422",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Gastaste más o menos que el año pasado en los regalos?",
+    "datoLocal": "El ticket promedio en la ciudad rondó los 60.000 pesos por compra.",
+    "ideaNota": "Recorrer calle San Luis y preguntar a los comerciantes cómo cerraron el año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/759031b8-1b4d-4eae-91a9-3947d68bc00a.jpg?width=1200&height=671",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a8c0e436c814f643723769b32a7836fe/adjuntos/203/imagenes/101/795/0101795240/2019-08-15-jugueteriajpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-ventas-navidad-rosario-balance-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: gonghuimin468 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se vendió y qué viene en enero",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se vendió",
+     "titular": "Ropa, calzado y juguetes",
+     "texto": "Fueron los rubros que mejor anduvieron, con un gasto promedio de **60.000 pesos**. El **65%** de los comercios consultados ya vende o tiene presencia en internet."
+    },
+    {
+     "etiqueta": "Lo que viene",
+     "titular": "Enero, con signos de pregunta",
+     "texto": "Para Rucco, el **0,1%** de suba no mueve la aguja y el balance de **2026 no fue bueno**. Teme que en enero aparezcan **más persianas bajas**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-barrio-martin-robos-navidad",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Barrio Martin: dos comercios atacados en siete horas de Navidad",
+   "resumen": "En Alem al 1200 quisieron entrar a un kiosco y después se llevaron mercadería de una tienda de ropa. Las cámaras grabaron todo.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/dos-comercios-de-barrio-martin-sufrieron-hechos-de-inseguridad-durante-navidad-pid2575737",
+   "fecha": "2026-12-28T10:33:00-03:00",
+   "tanda": "2026-12-28-1422",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está la seguridad en tu cuadra?",
+    "datoLocal": "Fue en Alem al 1200, entre Mendoza y 3 de Febrero.",
+    "ideaNota": "Hablar con los comerciantes de la cuadra sobre cuántas veces les robaron este año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/webp_16x9_1080/2026/12/WhatsApp-Image-2026-12-28-at-10-30-13-AM-1-6b32651d352c7.webp",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1773072435839/sites/rosario3/img/2026/03/09/tresrobos.jpg_928314581.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6ad838e0b851bd4ac97d049cccfa0c21/adjuntos/203/imagenes/103/592/0103592840/1200x675/smart/carteras-robadas-barrio-martin.png",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-barrio-martin-robos-navidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fueron los dos golpes",
+   "carrusel": [
+    {
+     "etiqueta": "Los hechos",
+     "titular": "Primero el kiosco, después la ropa",
+     "texto": "El 24, cerca de las **23:45**, dañaron la ventanilla nocturna del kiosco. A las **6:30** del 25, dos hombres patearon la vidriera del otro local hasta entrar."
+    },
+    {
+     "etiqueta": "El antecedente",
+     "titular": "Segundo robo en 15 días",
+     "texto": "La tienda de ropa ya había sufrido otro robo **dos semanas antes**. Esa vez hubo **detenidos**. Ahora se llevaron **parte de la mercadería**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-coccaro-parte-medico-newells",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Cóccaro entrena aparte y no hay fecha para su regreso",
+   "resumen": "Newell’s difundió el parte médico del delantero: sigue con secuelas del golpe en el pie que sufrió en el clásico de septiembre.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/deportes-rosario/newells-informo-que-matias-coccaro-seguira-con-trabajos-diferenciados-por-una-lesion-en-el-pie_625577",
+   "fecha": "2026-12-28T13:46:00-03:00",
+   "tanda": "2026-12-28-1422",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Newell’s tiene que salir a buscar otro 9?",
+    "datoLocal": "Es una baja para el arranque de la pretemporada de Berizzo, mientras el club busca delanteros.",
+    "ideaNota": "Consultar a un traumatólogo cuánto demora una lesión de este tipo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/56286b3e-e1a4-4aa6-b8a1-8b33910836c1.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/11/Matias-Coccaro-es-baja-ante-Instituto.webp",
+     "fuente": "El Ciudadano",
+     "credito": "Juan José García / El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-coccaro-parte-medico-newells-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué tiene en el pie",
+   "carrusel": [
+    {
+     "etiqueta": "La lesión",
+     "titular": "Un golpe que viene del clásico",
+     "texto": "Se lastimó ante Central, en la **fecha 8**: edema óseo y **pequeñas fisuras** en dos metatarsianos. Terminó el torneo infiltrado y entrenando a medias."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Tratamiento y cargas a medida",
+     "texto": "Volvió a moverse el **26 de diciembre**, pero los estudios todavía muestran **inflamación y un leve edema**. El regreso pleno depende de cómo evolucione."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-estacion-rosario-300-horarios-verano",
+   "cat": "noticias-am",
+   "volanta": "PLANAZO",
+   "titulo": "Estación Rosario 300 sigue en verano: los días y horarios",
+   "resumen": "El viaje inmersivo por la historia de la ciudad abre en enero de jueves a domingos y feriados, de 18 a 21.",
+   "fuente": "Municipalidad de Rosario",
+   "url": "https://rosarionoticias.gob.ar/page/noticias/id/761336/title/Estaci%C3%B3n-Rosario-300-contin%C3%BAa-abierta-con-nuevos-horarios-de-verano",
+   "fecha": "2026-12-28T12:00:00-03:00",
+   "tanda": "2026-12-28-1422",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ya fuiste? Contanos qué te pareció",
+    "datoLocal": "Las entradas se sacan en rosario.gob.ar. Es apta para todas las edades.",
+    "ideaNota": "Hacer el recorrido con una familia y mostrar su reacción en cámara"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/b56e67b3f155e10ecddc60aa4c7ccc38/adjuntos/203/imagenes/103/584/0103584862/1200x675/smart/estacion-rosario-300-guillermo-turin-bootello-11.jpg",
+     "fuente": "La Capital",
+     "credito": "Guillermo Turin Bootello / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosarionoticias.gob.ar/uploads/fotos/p1kau8a01g1k7eccngfp181i1s7.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Subsecretaría de Comunicación Social / Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/042a255460875983026f2667278b3eba/adjuntos/203/imagenes/103/584/0103584863/642x0/smart/estacion-rosario-300-guillermo-turin-bootello-14.jpg",
+     "fuente": "La Capital",
+     "credito": "Guillermo Turin Bootello / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-estacion-rosario-300-horarios-verano-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JESHOOTS-com / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de cómo es el recorrido",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo es",
+     "titular": "25 minutos en un simulador 4D",
+     "texto": "Cada función dura unos **25 minutos** y entran grupos de **34 personas**. El recorrido cuenta la historia de Rosario con tecnología inmersiva."
+    },
+    {
+     "etiqueta": "Lo nuevo",
+     "titular": "Más realidad virtual en el verano",
+     "texto": "Suman cambios en el **simulador** y más experiencias de **realidad virtual**. Las visitas educativas vuelven en **marzo**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-tigre-facundo-herrera-barco",
+   "cat": "ahora",
+   "volanta": "TIGRE",
+   "titulo": "Buscan a Facundo, el joven que cayó de un barco en una fiesta",
+   "resumen": "Tiene 22 años y desapareció en el río, en la zona de Tigre y San Fernando. Prefectura lo busca con buzos y helicópteros.",
+   "fuente": "A24",
+   "url": "https://www.a24.com/policiales/desesperada-busqueda-facundo-herrera-cayo-un-barco-una-fiesta-y-desaparecio-n1630047",
+   "fecha": "2026-12-28T13:30:00-03:00",
+   "tanda": "2026-12-28-1422",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se controla lo suficiente en las fiestas en barco?",
+    "datoLocal": "Si salís a navegar por el Paraná, llevá el chaleco puesto: según la información difundida, Facundo no lo tenía.",
+    "ideaNota": "Consultar qué reglas rigen para las fiestas en barco en el río frente a Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://assets.mdzol.com/social/2005051-8b066a01a8.jpg",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/ae0171be11ade2895c8ec5e0f8309a1a/adjuntos/296/imagenes/009/684/0009684580/1200x675/smart/busqueda-del-joven-cargo-la-prefectura-nacional.avif",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.a24.com/p/51e544a98424afa0d9dcb432a97e0e43/adjuntos/296/imagenes/009/869/0009869538/1200x675/smart/facundo-herrera.jpg",
+     "fuente": "A24",
+     "credito": "A24",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-tigre-facundo-herrera-barco-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Kollinger / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué se sabe hasta ahora",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se sabe",
+     "titular": "25 personas a bordo",
+     "texto": "Era una fiesta en una embarcación y nadie tiene claro cómo cayó. Su amiga **Celeste** dijo que algunos pensaron que era **una broma**. Las causas **no están confirmadas**."
+    },
+    {
+     "etiqueta": "La búsqueda",
+     "titular": "Buzos, helicópteros y cuatro barcos",
+     "texto": "El padre lo dejó en el lugar el domingo a las **17** y le avisaron a las **0:40**. Prefectura amplió el rastrillaje **hacia San Isidro**, sin resultados al mediodía."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-anses-ayuda-escolar-31-diciembre",
+   "cat": "ahora",
+   "volanta": "ANSES",
+   "titulo": "Ayuda Escolar de $85.000: el jueves vence el certificado",
+   "resumen": "Es para quienes cobran la AUH o asignaciones por hijo y todavía no presentaron el papel firmado por la escuela.",
+   "fuente": "Los Andes",
+   "url": "https://www.losandes.com.ar/economia/sandra-pettovello-confirmo-el-decreto-1152026-y-anses-pagara-85000-quienes-presenten-el-certificado-escolar-n6019394",
+   "fecha": "2026-12-28T09:34:00-03:00",
+   "tanda": "2026-12-28-1422",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ya lo presentaste o te faltaba el trámite?",
+    "datoLocal": "El trámite es gratis y se hace desde la web, en mi ANSES, sin ir a una oficina.",
+    "ideaNota": "Explicar el trámite paso a paso en un video corto"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/268b5601a4354df031520efb24be58d0/adjuntos/368/imagenes/100/601/0100601270/1000x0/smart/turnos-ansesjpg.jpg",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/390f4739d894fd8c83000e028780aacb/adjuntos/368/imagenes/100/773/0100773693/1000x0/smart/sandra-pettovello-decreto-anses.png",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-anses-ayuda-escolar-31-diciembre-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: WOKANDAPIX / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá quiénes cobran y cómo se hace",
+   "carrusel": [
+    {
+     "etiqueta": "Quiénes cobran",
+     "titular": "De 45 días a 18 años",
+     "texto": "Vale para chicos en **nivel inicial, primario o secundario**. Con discapacidad **no hay tope de edad**. En asignaciones, el ingreso familiar no puede pasar **$6.685.626**."
+    },
+    {
+     "etiqueta": "El trámite",
+     "titular": "Hasta el 31 de diciembre",
+     "texto": "El certificado va **completo y firmado** por la escuela, y se sube a **mi ANSES**. Si se presenta ahora, el pago podría llegar en **febrero o marzo**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-gaucha-mala-chamame-viral",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Corta el pasto, recita chamamé y la rompe: es la “Gaucha Mala”",
+   "resumen": "Camila Horczuk tiene 28 años, trabaja de jardinera con su mamá y se hizo conocida en redes por sus versos.",
+   "fuente": "Los Andes",
+   "url": "https://www.losandes.com.ar/por-las-redes/la-historia-la-gaucha-mala-tiene-28-anos-corta-pasto-vivir-y-es-furor-redes-recitar-versos-chamame-n6019408",
+   "fecha": "2026-12-28T13:58:00-03:00",
+   "tanda": "2026-12-28-1422",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué personaje de Rosario habría que hacer viral?",
+    "datoLocal": "Es de Santo Tomé, Corrientes, y vive en Buenos Aires. En el Litoral el chamamé es de la casa.",
+    "ideaNota": "Buscar recitadores y músicos de chamamé en los barrios de Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/01c66b37a518506d3864f739216f9781/adjuntos/368/imagenes/100/779/0100779852/1200x675/smart/camila-horczuk-la-gaucha-mala.jpg",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://elterritorio-s3.cdn.net.ar/s3i233/2025/11/elterritorio/images/02/34/70/2347057_7d89da740779f5efaddf0bb93a2636652525f97f9b4147cafecee84a8b031a78/lg.webp?_v=v3-610",
+     "fuente": "El Territorio",
+     "credito": "El Territorio",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-gaucha-mala-chamame-viral-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/reel/DgBf-fSRb-r/",
+    "plataforma": "Instagram",
+    "autor": "@gauchamala.jardines",
+    "credito": "Video: @gauchamala.jardines en Instagram",
+    "nota": "Reel de la cuenta de la protagonista, insertado en la nota de Los Andes"
+   },
+   "carruselBajada": "Conocé su historia y mirá sus versos",
+   "carrusel": [
+    {
+     "etiqueta": "Quién es",
+     "titular": "Bordeadora de día, versos después",
+     "texto": "Camila se gana la vida con el **mantenimiento de parques y jardines**, junto a su mamá. Su familia se mudó a Buenos Aires en **2011**."
+    },
+    {
+     "etiqueta": "El fenómeno",
+     "titular": "De Corrientes a todo el país",
+     "texto": "Nació en **Santo Tomé** y viaja seguido a **Corrientes, Misiones y Chaco**. En sus cuentas mezcla la ropa gaucha, el **chamamé** y el laburo de todos los días."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-centro-salud-fonavi-tercer-robo",
    "cat": "noticias",
@@ -749,63 +1358,6 @@
    ]
   },
   {
-   "id": "2026-12-28-gran-rosario-presion-laboral",
-   "cat": "noticias",
-   "volanta": "GRAN ROSARIO",
-   "titulo": "Casi se duplicó la presión por conseguir trabajo en el Gran Rosario",
-   "resumen": "El indicador suma a desocupados, a quienes buscan otro empleo y a quienes trabajan pocas horas. Pasó de 15,5% en 2023 a 29,6% este año.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/politica/economia/que-es-la-presion-sobre-el-mercado-laboral-pml-y-por-que-en-el-gran-santa-fe-aumento-un-60/12/2026/",
-   "fecha": "2026-12-28T11:00:00-03:00",
-   "tanda": "2026-12-28-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te alcanza con un solo trabajo?",
-    "datoLocal": "En el Gran Rosario hay unos 71.000 desocupados y 107.000 ocupados que buscan otro trabajo.",
-    "ideaNota": "Contar un día en la vida de un rosarino con dos trabajos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/desocupados.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/obreros-obras-construccion.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-gran-rosario-presion-laboral-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: user1505195587 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la región",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "Trabajar ya no alcanza",
-     "texto": "Hay **71.000** personas sin empleo, **107.000** ocupadas que buscan otro trabajo y **93.000** con menos de 30 horas semanales."
-    },
-    {
-     "etiqueta": "La lectura",
-     "titular": "Más un problema de ingresos",
-     "texto": "El análisis es del diputado provincial **Walter Agosto** con datos del **Indec**. Para él, este año creció sobre todo por gente ocupada que necesita ganar más."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-no-garpa-futbolistas-apuestas",
    "cat": "noticias",
    "volanta": "SANTA FE",
@@ -973,79 +1525,6 @@
      "etiqueta": "La causa",
      "titular": "Falta la declaración del acusado",
      "texto": "Lo va a indagar el juez **Miguel Mattos**. La carátula es **provisoria** y se define en los próximos días. La mamá recibe apoyo psicológico."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-avengers-doomsday-18-millones",
-   "cat": "noticias-am",
-   "volanta": "CINE",
-   "titulo": "Avengers sigue primera: 1,8 millones de entradas en Argentina",
-   "resumen": "“Doomsday” se quedó con 8 de cada 10 espectadores del fin de semana navideño, aunque metió menos gente que en su estreno.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/ocio/avengers-doomsday-ya-vendio-mas-de-18-millones-de-entradas-en-cines-argentinos-20261228-0030.html",
-   "fecha": "2026-12-28T11:34:00-03:00",
-   "tanda": "2026-12-28-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ya la viste? Contanos sin spoilers qué te pareció",
-    "datoLocal": "La película está en 231 complejos de todo el país. La segunda, “Duna: Parte tres”, quedó muy lejos.",
-    "ideaNota": "Esperar a la gente a la salida de un cine rosarino y pedirle su puntaje"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798469490356/sites/rosario3/img/2026/12/28/avengesr_doomsday_version1798469489846.jpg_54252875.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://otroscines.com/media/cache/imagen_principal/images/fotos/avengers-doomsday.jpg",
-     "fuente": "Otros Cines",
-     "credito": "Otros Cines",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/embedded_image/2118e9c562aa-avengers-doomsday-2287568.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://otroscines.com/media/cache/imagen_anteriores/images/fotos/avengers-doomsday-3-hemsworth.jpg",
-     "fuente": "Otros Cines",
-     "credito": "Otros Cines",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-avengers-doomsday-18-millones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: anncapictures / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la taquilla",
-   "carrusel": [
-    {
-     "etiqueta": "El fin de semana",
-     "titular": "Lidera, pero con menos público",
-     "texto": "Del 24 al 27 vendió **313.543** entradas, un **58%** menos que en el estreno. En total ya la vieron **1.821.008** personas en el país."
-    },
-    {
-     "etiqueta": "La comparación",
-     "titular": "¿Alcanza a Endgame?",
-     "texto": "La vara es alta: **Endgame** llegó a **3,9 millones** en 2019. Este finde, “Duna: Parte tres” sumó **33.964** entradas y quedó segunda."
     }
    ]
   },
@@ -1245,152 +1724,6 @@
    ]
   },
   {
-   "id": "2026-12-28-842-kilos-cocaina-ruta-8",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "842 kilos de cocaína: la causa que arrancó en Cayastacito",
-   "resumen": "Nación lo presentó hoy como el mayor decomiso del año. La droga cayó el 23 en el peaje de Solís, sobre la ruta 8, y hay diez detenidos.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/monteoliva-sobre-la-droga-en-el-peaje-de-ruta-8-cerramos-el-ano-con-mas-de-10-mil-kilos-de-cocaina-incautada/",
-   "fecha": "2026-12-28T09:57:00-03:00",
-   "tanda": "2026-12-28-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué falta para frenar los vuelos narco en la provincia?",
-    "datoLocal": "La causa arrancó en Cayastacito, Santa Fe, y hubo allanamientos en la provincia.",
-    "ideaNota": "Viajar a Cayastacito y reconstruir cómo apareció la avioneta que abrió la causa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/operativo-900-kilos-cocaina-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://source.diarionorte.com/content/bucket/0/486250w800h500c.jpg",
-     "fuente": "Diario Norte",
-     "credito": "Diario Norte",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/Brilloni_droga_peaje.jpg",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://source.diarionorte.com/content/bucket/3/486253w440h275c.jpg",
-     "fuente": "Diario Norte",
-     "credito": "Diario Norte",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/b4bae992-fb32-489f-8230-c0fbbc8b3653.jpg?width=1200&height=875",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-842-kilos-cocaina-ruta-8-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: InsightPhotography / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo se movía la droga",
-   "carrusel": [
-    {
-     "etiqueta": "La ruta",
-     "titular": "De Bolivia a Buenos Aires",
-     "texto": "Según la investigación, llegaba en **avionetas**, la descargaban en el campo y seguía por tierra. Hubo **19 allanamientos** en **cinco provincias**, entre ellas Santa Fe."
-    },
-    {
-     "etiqueta": "El balance",
-     "titular": "Más de 10 toneladas en el año",
-     "texto": "La ministra Monteoliva dijo que 2026 cierra con más de **10.000 kilos** de cocaína incautados. Gendarmería se atribuyó el **80%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-cristina-kirchner-ataque-cuba",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "Cristina salió a cuestionar a Trump por el ataque a Cuba",
-   "resumen": "La expresidenta sostuvo en X que Estados Unidos violó el derecho internacional. Quedó en la vereda opuesta a Milei, que apoyó la operación.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/politica/cristina-kirchner-condeno-el-ataque-de-estados-unidos-a-cuba-y-apunto-contra-trump-nid28122026/",
-   "fecha": "2026-12-28T10:35:00-03:00",
-   "tanda": "2026-12-28-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué postura debería tomar la Argentina?",
-    "datoLocal": "El tema divide a la política argentina justo cuando Milei viaja a Florida para verse con Trump.",
-    "ideaNota": "Consultar a dirigentes rosarinos de distintos espacios qué piensan del ataque"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/QLJAMHFECBG73KUHGPWSEBEC3Y.jpeg?auth=5ceb6a48a14c9ad7c83627120de0c09283f7c1b080a5cb89a7f8cb9e1088fa15&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/cristina-kirchner-se-reunio-con-diaz-YVBWXZZQNRGENN5XCG7TMW6XVE.jpg?auth=a36e9c7883f867b2f165cb7e77bf5142a828182c803b077b9407edacb47011e9&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/517be451280ed7a16b5bad563e5289f7/adjuntos/150/imagenes/042/282/0042282341/cristina-kirchner-donald-trumpjpg.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-cristina-kirchner-ataque-cuba-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jorono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los argumentos de cada lado",
-   "carrusel": [
-    {
-     "etiqueta": "Qué planteó",
-     "titular": "El bloqueo, en el centro",
-     "texto": "Culpó al **bloqueo** por la falta de energía, combustible y remedios en la isla. También rechazó que Cuba sea una **amenaza** para Estados Unidos."
-    },
-    {
-     "etiqueta": "La otra postura",
-     "titular": "Milei, alineado con Trump",
-     "texto": "El Presidente compartió un mensaje de **Santiago Caputo** a favor del ataque y sumó una palabra: **“Excelente”**. Viaja a la reunión del **Escudo de las Américas**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-rosarino-muerto-puerto-boyaca",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1578,71 +1911,6 @@
    ]
   },
   {
-   "id": "2026-12-28-autopista-cordoba-incendio-villa-maria",
-   "cat": "alerta",
-   "volanta": "AUTOPISTA",
-   "titulo": "Chocó y se incendió en la autopista a Córdoba: murió el conductor",
-   "resumen": "La camioneta chocó contra el guardarraíl cerca de Villa María y se prendió fuego. Una mujer de 70 años sufrió quemaduras graves.",
-   "fuente": "El Doce",
-   "url": "https://eldoce.tv/actualidad/2026/12/28/una-camioneta-choco-con-el-guardarrail-y-se-incendio-murio-el-conductor-y-una-mujer-sufrio-quemaduras/",
-   "fecha": "2026-12-28T09:07:00-03:00",
-   "tanda": "2026-12-28-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cada cuánto parás a descansar cuando manejás en ruta?",
-    "datoLocal": "Es la autopista que usan los rosarinos para ir a las sierras. Fue en el km 553.",
-    "ideaNota": "Hablar con Seguridad Vial sobre cansancio al volante en plena salida de vacaciones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://radiovillamaria.com.ar/archivos/img/o/190108_1798463399_776.jpeg",
-     "fuente": "Radio Villa María",
-     "credito": "Radio Villa María",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/el-accidente-ocurrio-en-la-madrugada-del-lunes-en-la-autopista-cordoba-rosario-T72EVJJIBNDJPO2J6O2RX4MY4A.jpg?auth=b74f26799efa9e4347e481d0099381ea2cb57fe9ef97633b57219758bf653b42&width=767",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/248cbe0d-3f09-4225-ac70-870d4889c914.jpg?width=1200&height=738",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-autopista-cordoba-incendio-villa-maria-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: automatic6517 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se investiga",
-   "carrusel": [
-    {
-     "etiqueta": "El choque",
-     "titular": "Lunes temprano, en el km 553",
-     "texto": "Iban en una **Ford Territory** y los dos eran de la **provincia de Buenos Aires**. Trabajaron **bomberos voluntarios** y la Policía Caminera."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Una hipótesis sin confirmar",
-     "texto": "Fuentes policiales citadas por Villa María Vivo creen que el conductor pudo haberse **quedado dormido**. Los **peritos** todavía investigan."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-mirtha-100-messi-antonela",
    "cat": "viral",
    "volanta": "ROSARINOS",
@@ -1704,136 +1972,6 @@
      "etiqueta": "Antes",
      "titular": "Año Nuevo frente al mar",
      "texto": "Mirtha viaja esta semana a **Mar del Plata**. Tendría **dos suites** reservadas hasta el **20 de enero**, con chances de quedarse más días."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-escuelas-tecnicas-fondos-rosario",
-   "cat": "noticias",
-   "volanta": "EDUCACIÓN",
-   "titulo": "Escuelas técnicas: calculan una deuda de $677 millones en Rosario",
-   "resumen": "Es la ciudad santafesina más golpeada por el recorte, según un informe del CEPA. El fondo nacional para la provincia cayó 93,9% real desde 2023.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/recorte-de-fondos-nacionales-para-escuelas-tecnicas-como-impacta-en-rosario-la-ciudad-mas-afectada-de-santa-fe-20261227-0030.html",
-   "fecha": "2026-12-27T18:15:00-03:00",
-   "tanda": "2026-12-28-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Fuiste a una técnica? Contanos qué aprendiste en el taller",
-    "datoLocal": "El informe cuenta 43 instituciones en la ciudad. En el departamento son 51, con $811,1 millones.",
-    "ideaNota": "Entrar al taller de una técnica rosarina y mostrar con qué máquinas trabajan los alumnos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5c31e38f1b83bd6607f0865a70bdb8d7/adjuntos/203/imagenes/101/930/0101930810/1200x675/smart/semafoto-inteligente-alumnos-y-docente-la-tecnica-464-ex-2jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5337e33814c9cf57fee20db3ba647953/adjuntos/203/imagenes/103/040/0103040899/1200x675/smart/escuelas-tecnicas.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-escuelas-tecnicas-fondos-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: TheOtherKev / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números del recorte",
-   "carrusel": [
-    {
-     "etiqueta": "El recorte",
-     "titular": "De $126.000 a $7.700 por alumno",
-     "texto": "Es lo que se invertía por estudiante al año en **2023** y lo que se invierte en **2026**. El fondo para Santa Fe pasó de **$11.373 millones** a **$693 millones**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "2027 no trae alivio",
-     "texto": "El presupuesto nacional prevé **$1.450 millones** y el piso legal sería de **$27.844 millones**, según el informe. La Provincia creó un fondo propio de **$3.500 millones**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-newells-palacios-choque-general-pico",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Palacios, en la mira de Newell's, imputado por un choque en La Pampa",
-   "resumen": "El volante manejaba una camioneta que chocó con una moto en General Pico. Hay dos heridos internados y la causa es por lesiones culposas.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/un-exjugador-union-quedo-imputado-protagonizar-un-accidente-general-pico-n681534",
-   "fecha": "2026-12-28T08:40:00-03:00",
-   "tanda": "2026-12-28-0921",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Newell's tiene que esperar a que avance la causa antes de cerrar el pase?",
-    "datoLocal": "Palacios quedó libre de Unión y suena para reforzar a Newell's. La nota no dice que el choque haya cambiado la negociación.",
-    "ideaNota": "Consultar en el Parque Independencia si el choque modifica los planes y preguntarles a los hinchas en la puerta del club."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/ae21462739cedbb941d6afec0eaa462b/adjuntos/268/imagenes/003/982/0003982661/1200x0/smart/se-incendio-la-casa-leandro-paredes.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.radiogol.com.ar/wp-content/uploads/2026/12/file_3883118105160288.webp",
-     "fuente": "Radio Gol",
-     "credito": "Gentileza / Radio Gol",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/fb039f0a49c4d2053dad08ee3186d178/adjuntos/204/imagenes/103/616/0103616452/julian-palaciosjpg.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/5e796ab1905e4c481358bbc6520394ca/adjuntos/268/imagenes/003/937/0003937013/1200x0/smart/julian-palacios-festejo-union-boca-15-abril.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-newells-palacios-choque-general-pico-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: joepitu / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué dijo el fiscal del caso",
-   "carrusel": [
-    {
-     "etiqueta": "El choque",
-     "titular": "Domingo a la madrugada, en 4 y 103",
-     "texto": "Los de la moto, un hombre de **31 años** y una mujer de **26**, están internados y **estables**. Falta saber qué tan graves son las lesiones."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Se fue caminando y dio negativo",
-     "texto": "El fiscal dijo que Palacios **se retiró del lugar**; él alegó estar en shock. La alcoholemia dio **negativa**, le secuestraron el celular y todavía **no hay responsabilidades definidas**."
     }
    ]
   },
@@ -1971,71 +2109,6 @@
      "etiqueta": "El viaje",
      "titular": "Será el número 21 a Estados Unidos",
      "texto": "Va a la reunión del **Escudo de las Américas**, el **martes** en Mar-a-Lago. Es su segundo viaje a ese país en unos **quince días**, después del G20."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-once-detenidos-celulares-las-flores",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Robo en una fiesta de zona sur: 11 detenidos y 14 celulares",
-   "resumen": "Dos jóvenes denunciaron que les sacaron los teléfonos en una fiesta en Muñoz al 600. La policía secuestró además seis motos y un revólver, pero los equipos denunciados no aparecieron.",
-   "fuente": "Infocielo",
-   "url": "https://www.infocielo.com/santa-fe/detuvieron-a-11-personas-por-robos-a-mano-armada-en-la-zona-sur-y-secuestraron-motos-y-celulares",
-   "fecha": "2026-12-28T07:07:00-03:00",
-   "tanda": "2026-12-28-0817",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te robaron el celular alguna vez en una fiesta? Contanos",
-    "datoLocal": "Fue en barrio Las Flores. Si te robaron el teléfono, tené a mano el IMEI para hacer la denuncia.",
-    "ideaNota": "Consultar en la comisaría 16ª si hay dueños que reconocieron alguno de los celulares"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://algoencomun.com.ar/wp-content/uploads/2026/12/6.1-2.jpg",
-     "fuente": "Algo en Común",
-     "credito": "Algo en Común",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://algoencomun.com.ar/wp-content/uploads/2026/12/6.4-1024x576.jpg",
-     "fuente": "Algo en Común",
-     "credito": "Algo en Común",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://algoencomun.com.ar/wp-content/uploads/2026/12/6.5-1024x576.jpg",
-     "fuente": "Algo en Común",
-     "credito": "Algo en Común",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-once-detenidos-celulares-las-flores-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: zerotake / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá todo lo que secuestraron",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "Seis motos y un revólver calibre 38",
-     "texto": "El Comando Radioeléctrico demoró a **11 personas**, entre ellas dos adolescentes de **15 y 16 años**. También secuestró **14 celulares**, varios de ellos iPhone."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Los teléfonos denunciados no están",
-     "texto": "Los **dos equipos** de las víctimas siguen sin aparecer. Resta definir **qué hizo cada uno** de los detenidos y de quiénes son los demás celulares."
     }
    ]
   },
@@ -2312,136 +2385,6 @@
      "etiqueta": "El antecedente",
      "titular": "En 2016 el río estuvo más alto",
      "texto": "Aquella vez marcó **5,55 metros** y no hizo falta evacuar, aunque hubo operativos. Las familias de las zonas más bajas **ya están censadas**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-chaco-buscan-mujer-dos-ninos",
-   "cat": "alerta",
-   "volanta": "INUNDACIONES",
-   "titulo": "Chaco: buscan a una mujer y dos nenes en plena crecida del río",
-   "resumen": "Son Micaela Onoraro, de 24 años, y Martín y Joaquín Ramírez, de 7 y 3. La policía los busca en la zona rural El Palmar; hasta ahora no vimos novedades de que hayan aparecido.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/28/buscan-a-una-mujer-y-dos-ninos-en-chaco-que-desaparecieron-en-medio-de-la-crecida-del-rio/",
-   "fecha": "2026-12-28T05:04:00-03:00",
-   "tanda": "2026-12-28-0718",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia en las zonas inundadas? Contanos cómo están",
-    "datoLocal": "La misma crecida viene golpeando el norte de Santa Fe. Si tenés datos de ellos, avisá al 911.",
-    "ideaNota": "Buscar en Rosario a familias chaqueñas con parientes en la zona inundada"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/3S3LHXUQHJHRTFAE6RIWI6MKWI.jpeg?auth=c30e75bca88f2df6e61471a015c88e7d17eb9f10eb7fa7c833c4dcc980f62cd8&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Prefectura Naval / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/UMSM3R2XRZEXPADZFNZE7LIAHU.jpeg?auth=46791324948b297d2f436143d19420bea07c9409bdec8f05d253c38d6a3d1367&smart=true&width=1200&height=900&quality=85",
-     "fuente": "Infobae",
-     "credito": "Prefectura Naval / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/6ce0248c5d31-paso1.jpg",
-     "fuente": "Perfil",
-     "credito": "Cedoc / Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-chaco-buscan-mujer-dos-ninos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: distelAPPArath / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo es el operativo",
-   "carrusel": [
-    {
-     "etiqueta": "La búsqueda",
-     "titular": "Caballería recorre El Palmar",
-     "texto": "Los rastrillajes están a cargo de la **División Caballería** de la policía chaqueña. En los sectores inundados ya asistieron a **otras siete personas**."
-    },
-    {
-     "etiqueta": "La ayuda",
-     "titular": "También rescatan animales en Antequera",
-     "texto": "Bomberos de **Resistencia** llevaron colchones, agua y repelente a la zona de islas. Con la fundación **Cuatro Patitas** sacaron perros y animales de granja."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-eeuu-ataque-cuba-la-habana",
-   "cat": "ahora",
-   "volanta": "URGENTE",
-   "titulo": "Estados Unidos atacó Cuba: qué se sabe del bombardeo en La Habana",
-   "resumen": "Donald Trump anunció esta madrugada un ataque contra instalaciones militares del puerto. Todavía no hay datos oficiales de víctimas ni confirmación independiente de los daños.",
-   "fuente": "El Destape",
-   "url": "https://eldestapeweb.com/internacionales/estados-unido-ataco-cuba-vivo-ultimas-noticias-bombardeo-este-lunes-28-diciembre-20261228055243",
-   "fecha": "2026-12-28T05:52:00-03:00",
-   "tanda": "2026-12-28-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familiares o amigos en Cuba? Contanos qué te dijeron",
-    "datoLocal": "La operación empezó cerca de las 4 de la mañana de Argentina, según CBS News. No encontramos información sobre argentinos afectados.",
-    "ideaNota": "Buscar cubanos que viven en Rosario y rosarinos que estén de viaje en la isla"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://cdn.vozpopuli.com/cdn/posts/4246612/uss-hershel-woody-williams-costas-cuba-2911028-1200-700.jpg",
-     "fuente": "Vozpópuli",
-     "credito": "Redes sociales / Vozpópuli",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Puerto_de_La_Habana_CF9A0684.jpg/1280px-Puerto_de_La_Habana_CF9A0684.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "Christian Pirkl / CC BY-SA 4.0",
-     "licencia": "libre",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/XS65IFPVABHD5LSCWXHUWXO5EU.png?auth=377f990b8c22cb1ea09071f77b2f9c6b12fa0b2cf304bae8e975cacbe32b2724&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-eeuu-ataque-cuba-la-habana-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 12019 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué está confirmado y qué no",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "El blanco fue el puerto de La Habana",
-     "texto": "Trump dijo que destruyó **un astillero y una instalación militar** ligados a drones y misiles. Según Pete Hegseth, actuaron **cazas F-35**. Vecinos oyeron al menos **dos explosiones**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Cuba reclama respeto a su soberanía",
-     "texto": "Trump avisó que, si hay represalia, el próximo golpe será **mucho más fuerte**. El domingo, antes del ataque, **Milei** había dicho que apoyar a los cubanos es una **obligación moral**."
     }
    ]
   },
