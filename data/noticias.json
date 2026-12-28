@@ -1,7 +1,576 @@
 {
- "actualizado": "2026-12-28T00:18:48-03:00",
- "tanda": "2026-12-28-0018",
+ "actualizado": "2026-12-28T06:20:50-03:00",
+ "tanda": "2026-12-28-0620",
  "items": [
+  {
+   "id": "2026-12-28-eeuu-ataque-cuba-la-habana",
+   "cat": "ahora",
+   "volanta": "URGENTE",
+   "titulo": "Estados Unidos atacó Cuba: qué se sabe del bombardeo en La Habana",
+   "resumen": "Donald Trump anunció esta madrugada un ataque contra instalaciones militares del puerto. Todavía no hay datos oficiales de víctimas ni confirmación independiente de los daños.",
+   "fuente": "El Destape",
+   "url": "https://eldestapeweb.com/internacionales/estados-unido-ataco-cuba-vivo-ultimas-noticias-bombardeo-este-lunes-28-diciembre-20261228055243",
+   "fecha": "2026-12-28T05:52:00-03:00",
+   "tanda": "2026-12-28-0620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familiares o amigos en Cuba? Contanos qué te dijeron",
+    "datoLocal": "La operación empezó cerca de las 4 de la mañana de Argentina, según CBS News. No encontramos información sobre argentinos afectados.",
+    "ideaNota": "Buscar cubanos que viven en Rosario y rosarinos que estén de viaje en la isla"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://cdn.vozpopuli.com/cdn/posts/4246612/uss-hershel-woody-williams-costas-cuba-2911028-1200-700.jpg",
+     "fuente": "Vozpópuli",
+     "credito": "Redes sociales / Vozpópuli",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Puerto_de_La_Habana_CF9A0684.jpg/1280px-Puerto_de_La_Habana_CF9A0684.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Christian Pirkl / CC BY-SA 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/XS65IFPVABHD5LSCWXHUWXO5EU.png?auth=377f990b8c22cb1ea09071f77b2f9c6b12fa0b2cf304bae8e975cacbe32b2724&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-eeuu-ataque-cuba-la-habana-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 12019 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué está confirmado y qué no",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "El blanco fue el puerto de La Habana",
+     "texto": "Trump dijo que destruyó **un astillero y una instalación militar** ligados a drones y misiles. Según Pete Hegseth, actuaron **cazas F-35**. Vecinos oyeron al menos **dos explosiones**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Cuba reclama respeto a su soberanía",
+     "texto": "Trump avisó que, si hay represalia, el próximo golpe será **mucho más fuerte**. El domingo, antes del ataque, **Milei** había dicho que apoyar a los cubanos es una **obligación moral**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-booking-rosario-destino-2027",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Rosario, cuarta en el mundo entre los destinos tendencia de 2027",
+   "resumen": "La lista es de Booking y ordena ciudades según cuánto crecieron sus reservas. Rosario es la única argentina entre las diez.",
+   "fuente": "ON24",
+   "url": "https://www.on24.com.ar/locales/booking-eligio-a-rosario-entre-los-destinos-destacados-de-2027/",
+   "fecha": "2026-12-27T21:30:00-03:00",
+   "tanda": "2026-12-28-0620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A dónde llevarías a alguien que visita Rosario por primera vez?",
+    "datoLocal": "La ciudad recibió más de 2,4 millones de visitantes en 2025. En la primera mitad de 2026 fueron cerca de 2 millones.",
+    "ideaNota": "Preguntar a turistas en el Monumento y la costanera por qué eligieron Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-19.01.49.jpeg",
+     "fuente": "ON24",
+     "credito": "ON24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/CMBGF6HS3FCORLOCAUCLUJADK4.JPG?auth=177e3a404e881a88e0850d5572ebcaf66829921a09838e7cb074378658b7de89&smart=true&width=1200&height=836&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/GGCJS7K4ZJFMTDEJ3UA64OF76Y.JPG?auth=07017d8472ee618aa5b651470cf81920d1b2b224ea2f159881bee581e1d209be&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-booking-rosario-destino-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 822640 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá con qué ciudades comparte la lista",
+   "carrusel": [
+    {
+     "etiqueta": "El ranking",
+     "titular": "Solo tres ciudades quedaron arriba",
+     "texto": "Son **Reims** (Francia), **Monterey** (Estados Unidos) y **Sendai** (Japón). De Sudamérica también entraron **Goiânia** y **Asunción**."
+    },
+    {
+     "etiqueta": "Cómo se hizo",
+     "titular": "Cuentan las reservas de 2026",
+     "texto": "Booking comparó **enero a junio** con el año anterior, entre sus **1.000 destinos** más reservados. Figurar en la lista **no garantiza** más turistas en 2027."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-gastronomia-rosario-ano-nuevo",
+   "cat": "noticias-am",
+   "volanta": "AÑO NUEVO",
+   "titulo": "Cenar afuera el 31 en Rosario: pocos lugares y mucha demanda",
+   "resumen": "Menos de 20 locales abrieron en Nochebuena y casi todos se llenaron. Para despedir el año suele haber más opciones, según el sector gastronómico.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/gastronomia-rosario-poca-oferta-reservas-completas-navidad-y-ano-nuevo-n10299749.html",
+   "fecha": "2026-12-28T06:10:00-03:00",
+   "tanda": "2026-12-28-0620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿El 31 cenás en casa o salís a comer afuera?",
+    "datoLocal": "Si pensás salir el 31, conviene reservar: en Navidad la oferta fue chica y casi no quedó lugar.",
+    "ideaNota": "Relevar qué restaurantes abren el 31, cuánto sale el menú y si les quedan mesas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9d554aae26283b77ee5984e01777a0ae/adjuntos/203/imagenes/103/615/0103615856/1200x675/smart/saveclipapp_958154217_1214801608166773_2812296845180909141_n.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-gastronomia-rosario-ano-nuevo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: elle_kh / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo viene el 31 en la ciudad",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo viene",
+     "titular": "Navidad a sala llena, tras un año flojo",
+     "texto": "El sector esperaba la fecha después de meses con **menos consumo**. Las **tormentas de diciembre** también frenaron salidas, sobre todo en los locales de la **costa**."
+    },
+    {
+     "etiqueta": "Los costos",
+     "titular": "Qué les aprieta el bolsillo",
+     "texto": "Carlos Mellano, de la asociación hotelero gastronómica, calcula que los medios de pago se llevan **entre 6% y 7%**. También pesan los **alquileres** y los **servicios**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-newells-julian-palacios-tarragona",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Palacios quedó libre y Newell's quiere sumarlo junto a Tarragona",
+   "resumen": "El volante de 27 años terminó su vínculo con Unión y es dueño de su pase. América de México también lo sigue.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/newells-sigue-detras-tarragona-y-palacios-la-mejor-formula-ofensiva-union-n10299779.html",
+   "fecha": "2026-12-28T06:10:00-03:00",
+   "tanda": "2026-12-28-0620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A quién preferís en Newell’s: Palacios, Tarragona o los dos?",
+    "datoLocal": "Newell’s le ofreció dos temporadas a Tarragona, que hoy se reúne con los dirigentes de Unión.",
+    "ideaNota": "Preguntar a hinchas leprosos en el Parque qué puesto reforzarían primero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/bf8b78a0b544d8e4e94f9789c8089cf9/adjuntos/203/imagenes/103/616/0103616065/image-2026-12-27t190841264.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/8899873ce420c57ee2270e9d6e7c0fb1/adjuntos/204/imagenes/103/516/0103516227/union-velez-julian-palacios.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5399ea40bcbea0c9f304927c0ac057f4/adjuntos/203/imagenes/102/496/0102496016/642x0/smart/cristian-tarragona-fue-uno-los-refuerzos-que-llegaron-al-tatengue-podria-estar-frente-central.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-newells-julian-palacios-tarragona-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: DUOTONE_ / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números de la dupla de Unión",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "19 goles de uno, seis asistencias del otro",
+     "texto": "**Tarragona** (35 años) hizo **19 goles en 35 partidos**. **Palacios** dio **6 asistencias** en el Apertura y bajó en el Clausura, con una sola."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Nada firmado todavía",
+     "texto": "UNO Santa Fe asegura que Palacios ya tiene **acuerdo con Newell’s** y resta la firma; el club **no lo anunció**. El contrato de Tarragona vence el **31 de diciembre**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-central-jugadores-posible-venta",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Ovando, Ibarra y Campaz: los tres de Central que pueden irse",
+   "resumen": "Son los futbolistas con más chances de recibir ofertas en este mercado. Por ahora no hay ninguna negociación cerrada.",
+   "fuente": "La Capital",
+   "url": "https://lacapital.com.ar/ovacion/central-los-jugadores-que-se-pusieron-el-tachito-la-cabeza-cara-una-posible-venta-n10299725.html",
+   "fecha": "2026-12-28T06:00:00-03:00",
+   "tanda": "2026-12-28-0620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Si Central tiene que vender a uno, ¿a quién dejarías ir?",
+    "datoLocal": "El club prefiere mantener el plantel para la Libertadores, pero una venta ayudaría a ordenar las cuentas.",
+    "ideaNota": "Salir por Arroyito a preguntar a quién no venderían por nada"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3890b51010f3108fee411751c7940dfa/adjuntos/203/imagenes/103/615/0103615659/642x0/smart/ovando-fue-uno-los-mejores-central-y-tambien-del-futbol-argentino-se-asento-rapidamente-al-ritmo-primera.jpg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2d7cbc935496fb1cba757c602c485923/adjuntos/203/imagenes/103/615/0103615661/642x0/smart/jaminton-campaz-estuvo-punto-emigrar-mexico-hace-algunos-meses-y-ahora-es-uno-los-mas-vendibles.jpg",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c9f497cf0dbac32fa0cea240972cc690/adjuntos/203/imagenes/103/615/0103615660/642x0/smart/ibarra-fue-uno-los-que-mas-jugo-el-central-almiron-y-siempre-mantuvo-un-rendimiento-parejo.jpg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/bd0b222704a3393d881e4e4984c8708e/adjuntos/203/imagenes/103/615/0103615672/jugador.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-central-jugadores-posible-venta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé quién sigue a cada uno",
+   "carrusel": [
+    {
+     "etiqueta": "El más buscado",
+     "titular": "Ovando, 19 años y varios pretendientes",
+     "texto": "Lo vincularon con **Boca, River, Lazio e Inter**. Un periodista turco estimó su valor entre **20 y 25 millones de dólares**. No es una cifra del club."
+    },
+    {
+     "etiqueta": "Los otros dos",
+     "titular": "Ibarra se quedó, Campaz casi se va",
+     "texto": "**Franco Ibarra** jugó casi todo el año y eligió quedarse por la Copa. **Campaz** estuvo cerca del **América de México**, y Central tiene el **100% del pase**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-pauny-navidad-fabrica-salarios",
+   "cat": "noticias",
+   "volanta": "INDUSTRIA",
+   "titulo": "Navidad en la fábrica: en Pauny reclaman tres meses de sueldo",
+   "resumen": "Los obreros de la planta de tractores de Las Varillas, Córdoba, terminaron dos unidades. Con la venta de la primera cobró una parte cada uno.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/economia/la-industria-despide-2026-fabricas-paralizadas-despidos-y-salarios-adeudados-n10299784.html",
+   "fecha": "2026-12-27T20:18:00-03:00",
+   "tanda": "2026-12-28-0620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo cerró el año en tu trabajo? Te leemos",
+    "datoLocal": "El problema también toca a la región: Vassalli, de Firmat, figura entre las fábricas de maquinaria en dificultades.",
+    "ideaNota": "Viajar a Firmat y hablar con trabajadores de Vassalli sobre cómo cierran el año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ed5baca1f45da6be7108c11fcc8add1e/adjuntos/203/imagenes/103/616/0103616102/1200x675/smart/pauny-planta.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/Z6RRWMR7ZJFELHOYS5PDDLEMUQ.png?auth=1382e6ceaf6365ce3fb9c7e897abb2896271ebc7b06e4af1f540f42496e8fdd9&smart=true&width=1200&height=670&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Captura de video / Canal 26",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/EFNCQWLOCFF57NEKSS5RUMZRKA.jpg?auth=54d4132e1f54043dfc7eb3114ba79f7de6f6ce1654d392b94f251e7420321ceb&smart=true&width=1200&height=798&quality=70",
+     "fuente": "Canal 26",
+     "credito": "Pauny / Canal 26",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-pauny-navidad-fabrica-salarios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: dendoktoor / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números detrás de la crisis",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Vendieron un tractor para poder cobrar",
+     "texto": "A cada uno de los **417 trabajadores** le tocaron **$263.500**. La empresa suma **325 cheques rechazados** y analiza vender o buscar inversores. No hubo despidos."
+    },
+    {
+     "etiqueta": "El contexto",
+     "titular": "Menos ventas y más importados",
+     "texto": "Las ventas de tractores cayeron **26,6%** en el primer semestre. Los importados pasaron del **16,3% al 28,4%** del mercado, según datos de Forbes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-flaco-lopez-saludo-palermo",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "El Flaco López le cantó a Palermo con todo su pueblo de fondo",
+   "resumen": "El delantero de Palmeiras grabó un saludo con vecinos de San Lorenzo, Corrientes, donde pasa las vacaciones. El Titán le contestó en sus redes.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/28/el-especial-homenaje-del-flaco-lopez-a-martin-palermo-desde-su-pueblo-natal-la-respuesta-del-titan/",
+   "fecha": "2026-12-28T00:21:00-03:00",
+   "tanda": "2026-12-28-0620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué ídolo le mandarías un video con tus amigos?",
+    "datoLocal": "Ojo con el nombre: es San Lorenzo de Corrientes, no la ciudad vecina a Rosario.",
+    "ideaNota": "Pedir a hinchas de Newell’s y Central que graben un saludo para su máximo ídolo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/JQQ23Q2VVVASHKAPUOEZCFY3RE.JPG?auth=c6bc13e1badb750647e6ce277fac9e53c83cd97724bff9a55723400880c85876&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.urgente24.com/p/62e71a0bc4ef2de9a33faeb636469e1f/adjuntos/319/imagenes/003/330/0003330807/1200x0/616x259:636x279/el-flaco-lopez-carta-gol-palmeiras-vs-santos.jpg",
+     "fuente": "Urgente24",
+     "credito": "Urgente24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.urgente24.com/p/7647e7e4c91cce2d07e16162109df018/adjuntos/319/imagenes/003/527/0003527751/1200x0/706x96:726x116/flaco-lopez.png",
+     "fuente": "Urgente24",
+     "credito": "Captura de Instagram @martinpalermo.ok",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-flaco-lopez-saludo-palermo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Lernestorod / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué le contestó el Titán",
+   "carrusel": [
+    {
+     "etiqueta": "El video",
+     "titular": "Un cantito para el goleador de Boca",
+     "texto": "Lo grabó con amigos y vecinos, y Palermo le respondió: **“Abrazo de gol”**. En redes ya se preguntan si es **hincha de Boca**; él **no lo dijo**."
+    },
+    {
+     "etiqueta": "En su pueblo",
+     "titular": "Un mural y un partido con su gente",
+     "texto": "San Lorenzo lo recibió con un **mural con la camiseta argentina**. También jugó un **amistoso** en el estadio municipal, que **lleva su nombre**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-gaspi-video-homenaje-24-anos",
+   "cat": "viral",
+   "volanta": "HOMENAJE",
+   "titulo": "Gaspi cumpliría 24 años y su familia lo recordó con un video",
+   "resumen": "“En memoria de Gaspar” salió hoy en el canal del youtuber, que murió en junio en un accidente de helicóptero en Río de Janeiro.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/28/el-homenaje-que-la-familia-de-gaspi-le-dedico-en-el-dia-que-cumpliria-24-anos-en-memoria-de-gaspar/",
+   "fecha": "2026-12-28T00:54:00-03:00",
+   "tanda": "2026-12-28-0620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál es el video de Gaspi que más recordás?",
+    "datoLocal": "El homenaje se puede ver en su canal de YouTube, que tenía casi 3,3 millones de suscriptores.",
+    "ideaNota": "Hablar con creadores de contenido de Rosario sobre qué les dejó Gaspi"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/el-dia-que-gaspi-peleo-en-la-velada-del-ano-y-SPP2Y4JVVVHW5PYEH77RKNQYXE.jpg?auth=77c1cc77484e03803f0905e339a2ba1568f1d13980e043d12bd898b544b0e5a6&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Archivo / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/5P2Q3PXXBRF4JNBN74XJ2DNSII.jpg?auth=b2f46babab09615a3e9c0a0176f138817e90cb2a494da6f0d039487b18f1ad4e&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "YouTube / Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/NJPH74OMRBEKVKYLU6Q7YYSCOI.png?auth=a7474f7029784a542e9ed1d7be16f56c1d38a84ae146331a358cdd4073557b4d&smart=true&width=1200&height=504&quality=85",
+     "fuente": "Infobae",
+     "credito": "Captura de YouTube / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-gaspi-video-homenaje-24-anos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AcornStudioSpain / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé quiénes participaron del homenaje",
+   "carrusel": [
+    {
+     "etiqueta": "El video",
+     "titular": "Hablan sus amigos y su familia",
+     "texto": "Participan **Ibai Llanos**, **El Rubius** y **Dillom**, además de familiares. No tiene narrador: se apoya en **fotos y videos de su infancia**."
+    },
+    {
+     "etiqueta": "La anécdota",
+     "titular": "Un asado que quedó pendiente",
+     "texto": "El Rubius le había prometido un **asado en la Argentina**. Semanas antes visitó a **Michelle**, la mamá de Gaspi, y el asado finalmente se hizo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-mastantuono-fiorentina-conflicto",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Mastantuono, incómodo en Fiorentina: podría cambiar de club",
+   "resumen": "Al argentino no le gusta el rol que le da el entrenador Paolo Vanoli. Real Madrid, dueño del pase, no planea que vuelva en enero.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/28/el-inesperado-problema-a-tres-bandas-de-franco-mastantuono-que-lo-puede-llevar-a-cambiar-de-club-el-conflicto-con-su-entrenador/",
+   "fecha": "2026-12-27T21:10:00-03:00",
+   "tanda": "2026-12-28-0620",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Se tiene que quedar a pelearla o buscar otro equipo?",
+    "datoLocal": "La nota no tiene un dato rosarino. Mastantuono tiene 19 años y su préstamo termina en junio de 2027.",
+    "ideaNota": "Consultar a formadores de inferiores de Rosario cómo se acompaña a un pibe que emigra"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=1200&height=750&quality=85",
+     "fuente": "Infobae",
+     "credito": "EPA / Alessandro Di Meo",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/I7XKNAGVFBGHTM6TBSQYZ67LWI.JPG?auth=832a9256b0694e00dcdbccd0c3b4e5101ea60618012ddfe2b33e47d511d07c75&smart=true&width=1200&height=860&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Jennifer Lorenzini",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-mastantuono-fiorentina-conflicto-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Elisabetta_Miele / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué está en duda su futuro",
+   "carrusel": [
+    {
+     "etiqueta": "El conflicto",
+     "titular": "El técnico le pide que defienda más",
+     "texto": "**Vanoli** le reclama compromiso sin la pelota. Mastantuono lleva **4 goles en 16 partidos** de la Serie A y todavía no dio **asistencias**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Hay clubes atentos para enero",
+     "texto": "Fiorentina podría **cortar el préstamo** antes de tiempo, según medios italianos. En los próximos días habría **nuevas charlas**. Nada está definido."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-lanus-hinchas-visitantes-2027",
    "cat": "deporte",
@@ -532,71 +1101,6 @@
    ]
   },
   {
-   "id": "2026-12-27-apolo-8-prueba-nuclear",
-   "cat": "viral",
-   "volanta": "CURIOSO",
-   "titulo": "Una IA halló una explosión nuclear en fotos del Apolo 8",
-   "resumen": "Las imágenes son de diciembre de 1968 y muestran un destello sobre China. Investigadores lo vinculan con una bomba de hidrógeno probada ese mismo día.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/el-mundo/una-ia-descubrio-en-fotos-del-apolo-8-la-primera-imagen-de-una-prueba-nuclear-capturada-desde-el-nid27122026/",
-   "fecha": "2026-12-27T19:17:00-03:00",
-   "tanda": "2026-12-27-2318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué otro misterio del pasado le darías a una IA para investigar?",
-    "datoLocal": "El Apolo 8 estuvo este domingo entre las búsquedas en alza de Google en Argentina. La prueba fue el 27 de diciembre de 1968, hace justo 58 años.",
-    "ideaNota": "Consultar a un astrónomo de Rosario qué se ve en las fotos y cómo se estudian hoy los archivos espaciales"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://olhardigital.com.br/wp-content/uploads/2026/12/AS08-16-2650.jpg",
-     "fuente": "NASA",
-     "credito": "NASA (AS08-16-2650) / dominio público",
-     "licencia": "libre",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.odcdn.com.br/wp-content/uploads/2026/12/nasa-apollo-8-terra-1024x640.jpg",
-     "fuente": "NASA",
-     "credito": "NASA / montaje Olhar Digital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/una-de-las-fotografias-tomadas-por-la-mision-BZ3C2RLC6VBAVDOMPC7IWVEYBQ.jpeg?auth=4a1ad07dae87db68701512062a77fe8e26c9d5c4cfa865612da1231618f42da8&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Getty Images / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-apolo-8-prueba-nuclear-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WikiImages / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las fotos y cómo la encontraron",
-   "carrusel": [
-    {
-     "etiqueta": "El hallazgo",
-     "titular": "Buscaba pruebas vistas desde el espacio",
-     "texto": "Un investigador de **Anthropic** usó un modelo de IA de esa empresa. Un especialista de **Stanford** confirmó la hora y el lugar."
-    },
-    {
-     "etiqueta": "La bomba",
-     "titular": "Tres megatones sobre Lop Nur",
-     "texto": "Un informe de la NASA de **1969** tenía mal la trayectoria: ubicaba las fotos **17 minutos** después. Por las nubes, el punto exacto no se pudo fijar."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-newells-juveniles-sin-debut",
    "cat": "deporte",
    "volanta": "NEWELL’S",
@@ -987,144 +1491,6 @@
    ]
   },
   {
-   "id": "2026-12-27-tasa-turistica-rio-de-janeiro",
-   "cat": "ahora",
-   "volanta": "VACACIONES",
-   "titulo": "Río va a cobrar una tasa a turistas: cuánto suma por semana",
-   "resumen": "Serán 20 reales por día para los extranjeros, unos 3,50 dólares. Empieza en marzo de 2027, así que enero y febrero quedan afuera.",
-   "fuente": "La Nueva",
-   "url": "https://www.lanueva.com/nota/2026-12-27-18-6-0-verano-en-brasil-cobraran-20-reales-diarios-a-extranjeros-en-2027",
-   "fecha": "2026-12-27T18:09:00-03:00",
-   "tanda": "2026-12-27-2117",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te cambia los planes pagar esta tasa en Río?",
-    "datoLocal": "Una pareja que se quede una semana pagará 256 reales, unos 45 dólares. Los menores de 12 años no pagan.",
-    "ideaNota": "Consultar en agencias de viaje de Rosario cuánto sale una semana en Río y si ya preguntan por la tasa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/01/Cristo-Redentor-y-Pan-de-Azucar_Rio-de-Janeiro_Foto-Alexandre-Macieira_Riotur-1.jpg",
-     "fuente": "El Ciudadano",
-     "credito": "Alexandre Macieira / Riotur",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/a87f362aee65de0d2f429969abcd796e/adjuntos/239/imagenes/043/827/0043827955/rio-janeiro.jpeg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxcdn.lanueva.com/122026/1798405732959.jpg?&cw=600&ch=365",
-     "fuente": "La Nueva",
-     "credito": "Agencia NA",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-tasa-turistica-rio-de-janeiro-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Poswiecie / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes pagan y quiénes no",
-   "carrusel": [
-    {
-     "etiqueta": "Cuánto",
-     "titular": "Hasta 128 reales por persona",
-     "texto": "Son **20 reales** por día los primeros cuatro, **18** el quinto y **15** el sexto y el séptimo. Desde el **octavo día** no se paga más."
-    },
-    {
-     "etiqueta": "A quiénes",
-     "titular": "También en alquileres por plataforma",
-     "texto": "Alcanza a **hoteles, hostels, posadas y alquileres temporarios**, y a cruceristas que bajen a pasear. No pagan los **menores de 12 años**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-harry-potter-guinos-argentinos",
-   "cat": "viral",
-   "volanta": "SERIES",
-   "titulo": "Maradona y la pelota Tango se colaron en Harry Potter",
-   "resumen": "El primer capítulo de la nueva serie de HBO Max esconde dos guiños argentinos. Su creadora vivió en el país y coescribió un corto sobre las Abuelas.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/27/harry-potter-rendido-ante-la-argentina-de-las-abuelas-de-plaza-de-mayo-a-diego-maradona-en-la-serie-del-momento/",
-   "fecha": "2026-12-27T18:59:00-03:00",
-   "tanda": "2026-12-27-2117",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Los habías visto o se te pasaron?",
-    "datoLocal": "Messi fue la cara de la campaña de lanzamiento de la serie.",
-    "ideaNota": "Buscar en Rosario coleccionistas que tengan la figurita de Maradona del 90 o una Tango original"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/M3SOXM3J2ZEEFILHPMZU7ECFY4.jpg?auth=db56c634cde1bcfd491df34a602baa73a407fd4849dcc30f46ed51c4546e2329&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Aidan Monaghan / HBO vía AP",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/AKPVCGJORRC2DN6XWLYP3636OE.jfif?auth=f0591dfe5b9d5031562259e1b38851e8167cac1adbbea1f6f8114d5be8dacab8&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "HBO Max / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/f4a9b17a17b5f3d7a6daf2e560f03dc0/adjuntos/326/imagenes/000/418/0000418795/790x0/smart/image.png",
-     "fuente": "C5N",
-     "credito": "HBO Max / C5N",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/YAKB5DEYZVFEXEFLEBJBOUVJVI.JPG?auth=2797987d63d4c0a85c640b3a574e0de790b6b61161770a327d8ae900f5a9258e&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Toby Melville / Reuters",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-harry-potter-guinos-argentinos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: cely_ / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí dónde aparece cada guiño",
-   "carrusel": [
-    {
-     "etiqueta": "Los guiños",
-     "titular": "Una figurita y una pelota",
-     "texto": "Harry tiene en la alacena una figurita de **Maradona** del **Mundial 90**. Y en una escena de 1981 aparece una **Adidas Tango**, la pelota del **Mundial 78**."
-    },
-    {
-     "etiqueta": "La creadora",
-     "titular": "Vivió en la Argentina",
-     "texto": "**Francesca Gardiner** dio acá sus primeros pasos profesionales y coescribió **“Abuelas”**, un corto animado de 2011 que fue nominado al **BAFTA**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-juana-viale-despedida-almuerzos",
    "cat": "noticias-am",
    "volanta": "ESPECTÁCULOS",
@@ -1275,71 +1641,6 @@
      "etiqueta": "El mapa",
      "titular": "Formosa, la más golpeada",
      "texto": "Formosa suma **11.750 damnificados**. Corrientes tiene **2.925 desplazados**; Chaco, **1.765**; Entre Ríos, **375**; y Misiones, 10 evacuados. El domingo Chaco actualizó su número a **3.057**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-milei-mensaje-cuba-socialismo",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "Milei ofreció ayuda argentina para “liberar” a Cuba",
-   "resumen": "El Presidente publicó en X un texto extenso contra el gobierno cubano, en plena tensión entre Washington y La Habana. No detalló en qué consistiría esa ayuda, según las notas consultadas.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/27/en-medio-de-la-tension-entre-eeuu-y-cuba-javier-milei-publico-un-extenso-mensaje-en-contra-del-regimen-de-la-habana/",
-   "fecha": "2026-12-27T18:45:00-03:00",
-   "tanda": "2026-12-27-2018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Argentina tiene que involucrarse en el conflicto entre Estados Unidos y Cuba?",
-    "datoLocal": "Es un posicionamiento en redes: las notas no mencionan ninguna medida concreta del Gobierno.",
-    "ideaNota": "Buscar cubanos que viven en Rosario y preguntarles cómo siguen lo que pasa en la isla"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/FZTS7S4TJZFU5G73RRBVLF64UQ.JPG?auth=e8dec0f65b98eaa38b7cc787a62845c25c16da78fe63411095333ba101fe5222&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/cc098298-c98b-4adb-ba97-113ef0e01de0.jpg?width=1200&height=798",
-     "fuente": "Cadena 3",
-     "credito": "Archivo / NA",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/4571721601176616563ec29d49a25d4e/adjuntos/326/imagenes/000/411/0000411578/1200x675/smart/javier-milei.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-milei-mensaje-cuba-socialismo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jorono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué dijo y en qué contexto",
-   "carrusel": [
-    {
-     "etiqueta": "El mensaje",
-     "titular": "La comparación con Japón",
-     "texto": "Sostuvo que en Cuba el **95%** vive en la pobreza y puso a **Japón** como ejemplo contrario. También acusó a La Habana de haber apoyado al **ERP y Montoneros**."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Crece la tensión con Trump",
-     "texto": "**Donald Trump** habló este domingo de una **oportunidad** para liberar la isla, sin aclarar si piensa en una acción militar. Hay más despliegue de EE.UU. en **Florida y el Caribe**."
     }
    ]
   },
@@ -1742,144 +2043,6 @@
    ]
   },
   {
-   "id": "2026-12-27-buques-armada-paraguaya-inundaciones",
-   "cat": "ahora",
-   "volanta": "INUNDACIONES",
-   "titulo": "Autorizan a buques militares de Paraguay a entrar por la crecida",
-   "resumen": "Cancillería y Seguridad firmaron un permiso excepcional para que la Armada Paraguaya navegue aguas argentinas y use puertos del río Paraguay en las evacuaciones.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/27/el-gobierno-autorizo-el-ingreso-de-buques-de-la-armada-paraguaya-a-territorio-argentino-por-las-inundaciones/",
-   "fecha": "2026-12-27T18:13:00-03:00",
-   "tanda": "2026-12-27-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia en la zona inundada? Contanos cómo están",
-    "datoLocal": "El río Paraguay desemboca en el Paraná, que en Rosario ya está por encima del nivel de alerta.",
-    "ideaNota": "Hablar con la comunidad paraguaya de Rosario y averiguar si organizan una colecta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/JNA2O4HWH5DU3D52SRMCUR2CCM.JPG?auth=5e734c6585b7e82d8daec2ba7e4df4670a098dca270931903a5e6c813b48eee3&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Cesar Olmedo / Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/b6818546c652d1056b67a576693b6be1/adjuntos/326/imagenes/000/418/0000418766/1200x675/smart/el-litoral-inundado.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/RPNIU3ATJVF6LOUTGSSRWHL3ZY.JPG?auth=9193803be59383e2f1f44796f714d2a5309531eebebb835283a49bdaeb9c9bdb&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ZQPOG7HBWZBYFK2YR2INXB4VP4.JPG?auth=cd5749e826d9f4093ee4632f61144e821e8b9f3acc8ca0381481d87b53555bcd&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Cesar Olmedo / Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-buques-armada-paraguaya-inundaciones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: barskefranck / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo está la zona",
-   "carrusel": [
-    {
-     "etiqueta": "Del otro lado",
-     "titular": "Alberdi se está vaciando",
-     "texto": "La ciudad paraguaya, de **7.500 habitantes**, está frente a Formosa y tiene orden de evacuación preventiva. Ahí el río llegó a **9,97 metros**, cerca del récord de **10,14** de 1992."
-    },
-    {
-     "etiqueta": "El impacto",
-     "titular": "28 muertos en Paraguay",
-     "texto": "Ese país declaró la catástrofe climática y tiene cerca de **50.000 evacuados**. En la Argentina hay **2.872** personas fuera de su casa en Chaco y unas **2.000** en Corrientes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-peces-dengue-escuela-soldati",
-   "cat": "viral",
-   "volanta": "IDEA",
-   "titulo": "Una escuela cría peces que se comen las larvas del dengue",
-   "resumen": "Alumnos de una secundaria de Villa Soldati, en Buenos Aires, trabajan con la Facultad de Agronomía de la UBA. Los peces son nativos de la región pampeana.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/estudiantes-de-buenos-aires-crian-peces-autoctonos-para-frenar-la-propagacion-del-dengue_625364",
-   "fecha": "2026-12-27T17:40:00-03:00",
-   "tanda": "2026-12-27-1919",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gustaría que se haga en las escuelas de Rosario?",
-    "datoLocal": "El mosquito Aedes aegypti deja sus larvas en agua quieta: ahí actúan estos peces.",
-    "ideaNota": "Buscar si alguna escuela o la UNR tiene un proyecto parecido en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/fa31e05a-29b5-432a-b668-7b91487133d7.jpg?width=1200&height=800",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://desarrollosostenible.uba.ar/wp-content/uploads/2025/09/control-biologico-fauba.jpg",
-     "fuente": "Facultad de Agronomía UBA",
-     "credito": "FAUBA / UBA",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/5c3e8357bba5623eeb99f664df160be2/adjuntos/239/imagenes/042/415/0042415498/peces.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-peces-dengue-escuela-soldati-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WikiImages / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí cómo funciona el proyecto",
-   "carrusel": [
-    {
-     "etiqueta": "El proyecto",
-     "titular": "Un estanque en el patio",
-     "texto": "Los crían en **un estanque y peceras** dentro de la escuela **Arturo Jauretche**. Además de controlar al mosquito, el objetivo es enseñar **educación ambiental**."
-    },
-    {
-     "etiqueta": "Los peces",
-     "titular": "Dos especies de la región",
-     "texto": "Se llaman **Cnesterodon decemmaculatus** y **Jenynsia lineata**. Comen las larvas del **Aedes aegypti**, el mosquito que transmite dengue, zika y chikungunya."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-autopista-santa-fe-arocena-colastine",
    "cat": "alerta",
    "volanta": "AUTOPISTA",
@@ -1949,79 +2112,6 @@
      "etiqueta": "También ojo acá",
      "titular": "Obras y un ingreso cerrado",
      "texto": "Entre los **km 31 y 34** se trabaja en el tercer carril. Además, en el **km 30** no se puede entrar desde la **ruta 91** hacia Santa Fe. Consultas: **0800 122 0140**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-arroyo-frias-obra-terminada",
-   "cat": "noticias",
-   "volanta": "REGIÓN",
-   "titulo": "Arroyo Frías: terminó la obra que cuatro localidades esperaban",
-   "resumen": "Limpiaron y reacondicionaron 32 kilómetros de cauce que llevaban más de 40 años sin mantenimiento. Alcanza a Coronel Domínguez, Villa Amelia, Alvear y Pueblo Esther.",
-   "fuente": "RedBoing",
-   "url": "https://redboing.com/terminaron-las-obras-en-el-arroyo-frias-como-beneficiaran-a-las-localidades-de-la-region/",
-   "fecha": "2026-12-27T17:42:00-03:00",
-   "tanda": "2026-12-27-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís en la zona? ¿Se te inundó la casa alguna vez?",
-    "datoLocal": "En algunas casas del barrio Santa Clara, en Coronel Domínguez, el agua había llegado a los 40 centímetros.",
-    "ideaNota": "Recorrer el barrio Santa Clara y preguntar a los vecinos si notan el cambio cuando llueve"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/reacondicionamiento-arroyo-Frias-1024x576-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/reacondicionamiento-arroyo-Frias-2-1024x576-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/reacondicionamiento-arroyo-Frias-4-1024x576-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.miradorprovincial.com/wp-content/uploads/2026/07/RbvmbjMJn_1300x655__1.jpg.jpg",
-     "fuente": "Mirador Provincial",
-     "credito": "Mirador Provincial",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-arroyo-frias-obra-terminada-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: baeslertraining / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué cambia en cada localidad",
-   "carrusel": [
-    {
-     "etiqueta": "La obra",
-     "titular": "32 kilómetros y 21 alcantarillas",
-     "texto": "De las **21 alcantarillas**, **10 son nuevas** y 11 fueron reacondicionadas. La Provincia puso **$8.000 millones**. También se intervino el cruce del tren y la ruta 22s."
-    },
-    {
-     "etiqueta": "A quién le sirve",
-     "titular": "Barrios, campos y una zona industrial",
-     "texto": "El agua debería escurrir mejor en unas **23.000 hectáreas** productivas. También apunta a barrios de **Coronel Domínguez** y **Pueblo Esther**, y al sector industrial de **Alvear**."
     }
    ]
   },
@@ -2156,71 +2246,6 @@
    ]
   },
   {
-   "id": "2026-12-27-muerte-joven-pileta-santa-fe",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Santa Fe: investigan la muerte de un joven de 18 años en su casa",
-   "resumen": "La madre lo encontró de madrugada al lado de la pileta, en el norte de la capital provincial. La causa de la muerte todavía no se conoce.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/santa-fe-investigan-la-muerte-un-joven-18-anos-que-fue-encontrado-muerto-al-borde-una-pileta-n681478",
-   "fecha": "2026-12-27T15:40:00-03:00",
-   "tanda": "2026-12-27-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Sabés hacer RCP? ¿Dónde aprendiste?",
-    "datoLocal": "Fue en Rivadavia al 8900, en la ciudad de Santa Fe. El dato útil: la madre empezó RCP antes de que llegara el 107.",
-    "ideaNota": "Mostrar con un instructor cómo se hace RCP y dónde se puede aprender en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/c9c38ea10a6b25dc2319c2ab5e9b7e75/adjuntos/268/imagenes/003/981/0003981445/1200x675/smart/policia-patrullero-movil-santa-fe-pdi.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/08/04/IxOi3E-vS_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lt9.com.ar/wp-content/uploads/2025/08/sirena-policia-patrullero-1-550x300-890x395_c.jpg",
-     "fuente": "LT9",
-     "credito": "LT9",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-muerte-joven-pileta-santa-fe-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlexDE / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe hasta ahora",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Lo asistieron unos 45 minutos",
-     "texto": "La mamá le hizo **RCP** hasta que llegó el **107**. Una médica siguió con la reanimación durante unos **45 minutos**, pero no hubo respuesta."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Falta conocer la causa",
-     "texto": "El caso quedó a cargo del fiscal **Andrés Marchi**, con intervención del **médico de la PDI**. Por ahora **no se informó** por qué murió."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-central-cesped-gigante",
    "cat": "deporte",
    "volanta": "CENTRAL",
@@ -2281,71 +2306,6 @@
      "etiqueta": "Lo que falta",
      "titular": "Bancos y escalera mecánica",
      "texto": "El plan incluye **bancos de suplentes** nuevos y una **escalera mecánica** en la tercera bandeja. En 2027 el Gigante vuelve a tener **Copa Libertadores**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-mpa-destruyo-6039-armas",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Más de 6.000 armas a destrucción: la cifra más alta en Santa Fe",
-   "resumen": "El Ministerio Público de la Acusación mandó a inutilizar 6.039 armas durante 2026, casi 900 más que el año anterior. También descartó 155.000 municiones.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/cifra-record-2026-el-mpa-destruyo-6039-armas-fuego-y-155000-municiones-n681485",
-   "fecha": "2026-12-27T14:51:00-03:00",
-   "tanda": "2026-12-27-1518",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés que hay menos armas en la calle que hace un año?",
-    "datoLocal": "En el trabajo participaron las cinco fiscalías regionales de la provincia, entre ellas la de Rosario.",
-    "ideaNota": "Preguntar en la Fiscalía Regional de Rosario cuántas de esas armas salieron de causas de la ciudad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/4bbf66f55c6ae2688b67e3b4cd743e18/adjuntos/268/imagenes/003/230/0003230913/armas-fuego-provincia-santa-fejpeg.jpeg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/19e4186c5e4920ba90de67fdcfa68f06/adjuntos/203/imagenes/100/003/0100003120/642x0/smart/armas2jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/94ed7a698e7d60ee4d881161366ba015/adjuntos/203/imagenes/100/003/0100003118/1200x675/smart/armasjpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-mpa-destruyo-6039-armas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto creció en un año",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "De 5.170 a 6.039 en un año",
-     "texto": "Las armas enviadas a destruir subieron **16,8%**. En municiones el salto fue mayor: de 93.000 a **155.000**, un **66,7%** más que en 2025."
-    },
-    {
-     "etiqueta": "Cómo se hace",
-     "titular": "Fiscalías, TOE y Renar",
-     "texto": "Lo ejecuta el **Departamento de Gestión de Armas** del MPA junto con las **cinco fiscalías regionales**. Colaboran la Tropa de Operaciones Especiales y el **Renar**."
     }
    ]
   },
