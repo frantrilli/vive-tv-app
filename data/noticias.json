@@ -228,7 +228,7 @@
    "angulo": {
     "pregunta": "¿Messi o Cristiano? Te leemos",
     "datoLocal": "El rosarino quedó en el centro de la charla: Ronaldo lo puso junto a él entre los que están por despedirse.",
-    "ideaNota": "Hacer la pregunta en la peatonal y en el barrio La Bajada, donde creció Messi"
+    "ideaNota": "Hacer la pregunta en la peatonal y en las canchitas de los barrios"
    },
    "media": [
     {
@@ -414,7 +414,7 @@
    "primicia": false,
    "angulo": {
     "pregunta": "¿Qué falta para prevenir la violencia de género?",
-    "datoLocal": "Si vos o alguien cercano sufre violencia de género, la línea 144 atiende gratis en todo el país.",
+    "datoLocal": "En la Argentina, dos de cada tres casos registrados este año fueron cometidos por parejas o exparejas.",
     "ideaNota": "Hablar con organizaciones de Rosario que acompañan a mujeres en situación de violencia"
    },
    "media": [
@@ -553,6 +553,14 @@
      "src": "https://www.infobae.com/resizer/v2/LQ55VJPFQFEHVGMX6TII6BWZ4E.jpg?auth=dccfec014a920de72c91ead5aee161503c78b69e3c569be33117b81526ff7994&smart=true&width=1200&height=800&quality=85",
      "fuente": "Infobae",
      "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infoplatense.com.ar/wp-content/uploads/40intendentes-e1798493023933.png",
+     "fuente": "InfoPlatense",
+     "credito": "InfoPlatense",
      "licencia": "medio",
      "relacion": "archivo"
     },
