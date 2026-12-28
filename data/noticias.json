@@ -1,7 +1,348 @@
 {
- "actualizado": "2026-12-28T10:20:52-03:00",
- "tanda": "2026-12-28-1020",
+ "actualizado": "2026-12-28T11:19:00-03:00",
+ "tanda": "2026-12-28-1119",
  "items": [
+  {
+   "id": "2026-12-28-munisim-intendente-rosario",
+   "cat": "viral",
+   "volanta": "ROSARIO",
+   "titulo": "Un videojuego gratis te sienta en el sillón del intendente de Rosario",
+   "resumen": "MuniSim usa el mapa real de la ciudad y se juega online, sin descargar nada. Lo creó Luciano Ramagnano, un ingeniero informático del conurbano.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/que-harias-si-fueras-intendente-de-rosario-un-argentino-creo-un-videojuego-para-gobernar-ciudades-y-es-furor-20261228-0025.html",
+   "fecha": "2026-12-28T10:27:00-03:00",
+   "tanda": "2026-12-28-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Si fueras intendente por un día, ¿qué arreglarías primero?",
+    "datoLocal": "Rosario es uno de los distritos jugables, con 51 barrios y distritos y una caja parecida a la real.",
+    "ideaNota": "Sentar a rosarinos a jugar en la peatonal y ver qué obra hacen primero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.munisim.com.ar/distritos/rosario.jpg",
+     "fuente": "MuniSim",
+     "credito": "MuniSim",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infoplatense.com.ar/wp-content/uploads/image-1835-1024x640.png",
+     "fuente": "InfoPlatense",
+     "credito": "InfoPlatense",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.0223.com.ar/f/122026/1798062334729.jpg?&cw=600&ch=365",
+     "fuente": "0223",
+     "credito": "0223",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infoplatense.com.ar/wp-content/uploads/munisim-1024x515.png",
+     "fuente": "InfoPlatense",
+     "credito": "InfoPlatense",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-munisim-intendente-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AndrzejRembowski / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo es gobernar Rosario",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo se juega",
+     "titular": "Reclamos, obras y un Concejo",
+     "texto": "Tenés **48 meses** hasta la elección. Hay que responder a los vecinos, cuidar la caja, armar gabinete y negociar en el Concejo. A los **dos años** hay legislativas."
+    },
+    {
+     "etiqueta": "Rosario en el juego",
+     "titular": "La ciudad, en versión pixel",
+     "texto": "Incluye **188,8 km²** de mapa y arranca con unos **$921 mil millones** por año. Se entra desde el celular o la compu en **munisim.com.ar**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-javkin-cuenta-parodia-x",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Javkin, contra la cuenta que lo parodia en X: dice que la compraron",
+   "resumen": "El intendente contó que antes se reía con “Pablo Javkin Fake” y que ahora la ve agresiva. La vinculó con Ciudad Futura; es su versión y la nota no trae la respuesta del espacio.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/politica/el-intendente-de-rosario-apunto-contra-una-cuenta-de-x-y-la-mentira-de-los-medios-financiados-por-noquis-de-la-legislatura-20261228-0027.html",
+   "fecha": "2026-12-28T10:41:00-03:00",
+   "tanda": "2026-12-28-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Dónde termina el humor político y empieza la agresión?",
+    "datoLocal": "La discusión también tocó la Costanera: Javkin dijo que circulan mentiras sobre esa obra.",
+    "ideaNota": "Pedirle su versión a Ciudad Futura y a quien maneja la cuenta parodia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798465276463/sites/rosario3/img/2026/12/28/javkin3.jpg_815021171.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798462364510/sites/rosario3/img/2026/12/28/javkincaferra.jpg_674070907.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798462449108/sites/rosario3/img/2026/12/28/javkin2.jpg_815021171.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-javkin-cuenta-parodia-x-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ignartonosbg / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué dijo el intendente",
+   "carrusel": [
+    {
+     "etiqueta": "El cruce",
+     "titular": "De la risa al enojo",
+     "texto": "En **Radio 2** dijo que la cuenta cambió de tono cuando la compró alguien ligado a **Ciudad Futura**. También acusó a portales de difundir mentiras y odio."
+    },
+    {
+     "etiqueta": "Newell’s y Central",
+     "titular": "El otro reclamo: estadios y eventos",
+     "texto": "Lamentó que la disputa por las canchas le costara a Rosario **dos Copas América** y partidos de **Eliminatorias**. Igual, elogió a las dirigencias de los **dos clubes**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cuba-rompe-relaciones-eeuu",
+   "cat": "ahora",
+   "volanta": "CUBA",
+   "titulo": "Cuba rompió relaciones con Estados Unidos después del bombardeo",
+   "resumen": "Lo anunció el canciller Bruno Rodríguez, que además negó que haya conversaciones con Washington. Trump había dicho lo contrario.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/",
+   "fecha": "2026-12-28T11:15:00-03:00",
+   "tanda": "2026-12-28-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que el conflicto puede escalar?",
+    "datoLocal": "Si tenés un vuelo que pasa por la isla, consultá: EE.UU. y la UE prohibieron a sus aerolíneas sobrevolar Cuba.",
+    "ideaNota": "Hablar con cubanos que viven en Rosario y con agencias de viaje sobre los pasajes a la isla"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://dsn.pe/wp-content/uploads/2026/12/Canciller-cubano-Bruno-Rodriguez-anuncia-la-ruptura-de-relaciones-diplomaticas-con-Estados-Unidos-tras-el-ataque-a-La-Habana.webp",
+     "fuente": "DSN",
+     "credito": "DSN",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.enfoquenoticias.com.mx/api/media/file/screenshot-2026-12-28-080255-1200x900.webp?prefix=media",
+     "fuente": "ENfoque Noticias",
+     "credito": "ENfoque Noticias",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-cuba-rompe-relaciones-eeuu-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: katyocana79 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de qué cambia desde hoy",
+   "carrusel": [
+    {
+     "etiqueta": "La ruptura",
+     "titular": "Se corta un vínculo retomado en 2015",
+     "texto": "La Habana dispuso la salida de los **diplomáticos** estadounidenses; el plazo no está definido. El lazo se había restablecido en **julio de 2015**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "La ONU y los vuelos",
+     "texto": "Cuba pidió que se reúna de urgencia el **Consejo de Seguridad**. El aviso europeo para no volar sobre la isla rige hasta el **4 de enero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-842-kilos-cocaina-ruta-8",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "842 kilos de cocaína: la causa que arrancó en Cayastacito",
+   "resumen": "Nación lo presentó hoy como el mayor decomiso del año. La droga cayó el 23 en el peaje de Solís, sobre la ruta 8, y hay diez detenidos.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/monteoliva-sobre-la-droga-en-el-peaje-de-ruta-8-cerramos-el-ano-con-mas-de-10-mil-kilos-de-cocaina-incautada/",
+   "fecha": "2026-12-28T09:57:00-03:00",
+   "tanda": "2026-12-28-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué falta para frenar los vuelos narco en la provincia?",
+    "datoLocal": "La causa arrancó en Cayastacito, Santa Fe, y hubo allanamientos en la provincia.",
+    "ideaNota": "Viajar a Cayastacito y reconstruir cómo apareció la avioneta que abrió la causa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/operativo-900-kilos-cocaina-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://source.diarionorte.com/content/bucket/0/486250w800h500c.jpg",
+     "fuente": "Diario Norte",
+     "credito": "Diario Norte",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/Brilloni_droga_peaje.jpg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://source.diarionorte.com/content/bucket/3/486253w440h275c.jpg",
+     "fuente": "Diario Norte",
+     "credito": "Diario Norte",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/b4bae992-fb32-489f-8230-c0fbbc8b3653.jpg?width=1200&height=875",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-842-kilos-cocaina-ruta-8-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: InsightPhotography / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo se movía la droga",
+   "carrusel": [
+    {
+     "etiqueta": "La ruta",
+     "titular": "De Bolivia a Buenos Aires",
+     "texto": "Según la investigación, llegaba en **avionetas**, la descargaban en el campo y seguía por tierra. Hubo **19 allanamientos** en **cinco provincias**, entre ellas Santa Fe."
+    },
+    {
+     "etiqueta": "El balance",
+     "titular": "Más de 10 toneladas en el año",
+     "texto": "La ministra Monteoliva dijo que 2026 cierra con más de **10.000 kilos** de cocaína incautados. Gendarmería se atribuyó el **80%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cristina-kirchner-ataque-cuba",
+   "cat": "noticias",
+   "volanta": "POLÍTICA",
+   "titulo": "Cristina salió a cuestionar a Trump por el ataque a Cuba",
+   "resumen": "La expresidenta sostuvo en X que Estados Unidos violó el derecho internacional. Quedó en la vereda opuesta a Milei, que apoyó la operación.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/politica/cristina-kirchner-condeno-el-ataque-de-estados-unidos-a-cuba-y-apunto-contra-trump-nid28122026/",
+   "fecha": "2026-12-28T10:35:00-03:00",
+   "tanda": "2026-12-28-1119",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué postura debería tomar la Argentina?",
+    "datoLocal": "El tema divide a la política argentina justo cuando Milei viaja a Florida para verse con Trump.",
+    "ideaNota": "Consultar a dirigentes rosarinos de distintos espacios qué piensan del ataque"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/QLJAMHFECBG73KUHGPWSEBEC3Y.jpeg?auth=5ceb6a48a14c9ad7c83627120de0c09283f7c1b080a5cb89a7f8cb9e1088fa15&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/cristina-kirchner-se-reunio-con-diaz-YVBWXZZQNRGENN5XCG7TMW6XVE.jpg?auth=a36e9c7883f867b2f165cb7e77bf5142a828182c803b077b9407edacb47011e9&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/517be451280ed7a16b5bad563e5289f7/adjuntos/150/imagenes/042/282/0042282341/cristina-kirchner-donald-trumpjpg.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-cristina-kirchner-ataque-cuba-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jorono / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los argumentos de cada lado",
+   "carrusel": [
+    {
+     "etiqueta": "Qué planteó",
+     "titular": "El bloqueo, en el centro",
+     "texto": "Culpó al **bloqueo** por la falta de energía, combustible y remedios en la isla. También rechazó que Cuba sea una **amenaza** para Estados Unidos."
+    },
+    {
+     "etiqueta": "La otra postura",
+     "titular": "Milei, alineado con Trump",
+     "texto": "El Presidente compartió un mensaje de **Santiago Caputo** a favor del ataque y sumó una palabra: **“Excelente”**. Viaja a la reunión del **Escudo de las Américas**."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-rosarino-muerto-puerto-boyaca",
    "cat": "noticias",
@@ -1040,63 +1381,6 @@
    ]
   },
   {
-   "id": "2026-12-28-neuquen-camion-salmon-saqueo",
-   "cat": "viral",
-   "volanta": "RUTA 40",
-   "titulo": "Volcó un camión con 20 toneladas de salmón y se llevaron casi todo",
-   "resumen": "Unas 500 personas fueron por la carga en Neuquén. El chofer brasileño viajaba con su esposa y su hijo de tres años.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/informacion-general/volco-un-camion-20-toneladas-salmon-y-saquearon-una-carga-valuada-191-mil-dolares-n10299775.html",
-   "fecha": "2026-12-27T19:00:00-03:00",
-   "tanda": "2026-12-28-0921",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Comprarías pescado que se ofrece así en las redes?",
-    "datoLocal": "Ojo con las ofertas por redes: los especialistas alertan por el pescado que perdió la cadena de frío.",
-    "ideaNota": "Consultar en una pescadería de Rosario cómo darse cuenta de si un salmón está en buen estado."
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/431c352523e3d45fa116aa043a9f1951/adjuntos/203/imagenes/103/616/0103616027/642x0/smart/salmon.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/ARHOSUMD75FUZBDOMALQP4ZHBY.jpg?auth=4488d804c3531019a0d760f482cafa4acf5cdc04e080b83250c835b9684301b7&height=630&width=1200&quality=70&smart=true",
-     "fuente": "Canal 26",
-     "credito": "Captura de video / Canal 26",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-neuquen-camion-salmon-saqueo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: katiklinski / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué pasó con la carga",
-   "carrusel": [
-    {
-     "etiqueta": "El vuelco",
-     "titular": "Iba de Chile a Brasil",
-     "texto": "Fue el **viernes 25** a la noche, cerca de Mariano Moreno. El conductor tiene una **fisura en un codo**; su mujer y el nene quedaron en observación."
-    },
-    {
-     "etiqueta": "El saqueo",
-     "titular": "Se llevaron hasta un juguete del nene",
-     "texto": "La carga valía unos **191 mil dólares** y la policía llegó a tirar al aire. Horas después aparecieron ofertas de salmón en redes de **Zapala** y **Centenario**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-atrapados-camilota-lattanzio-pelea",
    "cat": "viral",
    "volanta": "REALITY",
@@ -1998,71 +2282,6 @@
    ]
   },
   {
-   "id": "2026-12-28-newells-julian-palacios-tarragona",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Palacios quedó libre y Newell's quiere sumarlo junto a Tarragona",
-   "resumen": "El volante de 27 años terminó su vínculo con Unión y es dueño de su pase. América de México también lo sigue.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/newells-sigue-detras-tarragona-y-palacios-la-mejor-formula-ofensiva-union-n10299779.html",
-   "fecha": "2026-12-28T06:10:00-03:00",
-   "tanda": "2026-12-28-0620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A quién preferís en Newell’s: Palacios, Tarragona o los dos?",
-    "datoLocal": "Newell’s le ofreció dos temporadas a Tarragona, que hoy se reúne con los dirigentes de Unión.",
-    "ideaNota": "Preguntar a hinchas leprosos en el Parque qué puesto reforzarían primero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/bf8b78a0b544d8e4e94f9789c8089cf9/adjuntos/203/imagenes/103/616/0103616065/image-2026-12-27t190841264.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/8899873ce420c57ee2270e9d6e7c0fb1/adjuntos/204/imagenes/103/516/0103516227/union-velez-julian-palacios.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5399ea40bcbea0c9f304927c0ac057f4/adjuntos/203/imagenes/102/496/0102496016/642x0/smart/cristian-tarragona-fue-uno-los-refuerzos-que-llegaron-al-tatengue-podria-estar-frente-central.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-newells-julian-palacios-tarragona-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: DUOTONE_ / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la dupla de Unión",
-   "carrusel": [
-    {
-     "etiqueta": "Los números",
-     "titular": "19 goles de uno, seis asistencias del otro",
-     "texto": "**Tarragona** (35 años) hizo **19 goles en 35 partidos**. **Palacios** dio **6 asistencias** en el Apertura y bajó en el Clausura, con una sola."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Nada firmado todavía",
-     "texto": "UNO Santa Fe asegura que Palacios ya tiene **acuerdo con Newell’s** y resta la firma; el club **no lo anunció**. El contrato de Tarragona vence el **31 de diciembre**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-central-jugadores-posible-venta",
    "cat": "deporte",
    "volanta": "CENTRAL",
@@ -2132,185 +2351,6 @@
      "etiqueta": "Los otros dos",
      "titular": "Ibarra se quedó, Campaz casi se va",
      "texto": "**Franco Ibarra** jugó casi todo el año y eligió quedarse por la Copa. **Campaz** estuvo cerca del **América de México**, y Central tiene el **100% del pase**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-lanus-hinchas-visitantes-2027",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Lanús abre la visita: Newell’s y Central podrán llevar hinchas",
-   "resumen": "Nicolás Russo, presidente del club, anunció que en 2027 habrá público visitante en todos los partidos de local. Newell’s va en el Apertura y Central en el Clausura.",
-   "fuente": "Doble Amarilla",
-   "url": "https://www.dobleamarilla.com.ar/liga-/nicolas-russo-anuncio-que-lanus-recibira-visitantes-durante-el-2027--que-equipos-llevaran-a-sus-hinchas-a-la-fortaleza_a6b319ce9b6609552125d50f5",
-   "fecha": "2026-12-27T20:53:00-03:00",
-   "tanda": "2026-12-28-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajarías a Lanús para ver a tu equipo de visitante?",
-    "datoLocal": "Newell’s visita La Fortaleza en el Apertura y Central en el Clausura. Todavía no se informaron precios, cupos ni fechas de esos partidos.",
-    "ideaNota": "Preguntar a hinchas de Newell’s y Central si viajarían, y a los clubes si harían lo mismo en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/en-marzo-de-este-ano-lanus-ya-recibio-hinchas-UZNXUCIFKVHO3AFUHPYUZKDMUM.jpg?auth=e368f37980ac3e3e344c7710f5dcb274192861d3cc72dd57293ce333c181d3bf&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Manuel Cortina / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/nicolas-russo-el-presidente-de-lanus-hizo-el-MLDKBRCAIZC6PCDIU4WCLTKHQU.jpg?auth=1b9638c790d88a3780cca68b13e29055afcdd0e97e1fdf11153b85b5a5f73250&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Hernán Zenteno / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-lanus-hinchas-visitantes-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tookapic / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué hinchadas van a poder ir",
-   "carrusel": [
-    {
-     "etiqueta": "Quiénes van",
-     "titular": "Newell’s en el Apertura, Central después",
-     "texto": "En el Apertura también irían Boca, San Lorenzo y **Banfield**, el clásico rival. En el Clausura, además de **Central**, figuran River y Estudiantes."
-    },
-    {
-     "etiqueta": "Por qué",
-     "titular": "Abrir la cancha le da pérdida",
-     "texto": "Russo dijo que cada partido de local le cuesta **65 millones de pesos**, más **15 millones** de concentración. Aclaró que la venta de entradas tendrá límites."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-alerta-norte-santa-fe-lunes",
-   "cat": "alerta",
-   "volanta": "ALERTA",
-   "titulo": "Tormentas en el norte de Santa Fe: tres departamentos en alerta",
-   "resumen": "El aviso amarillo rige este lunes de 6 a 12 en General Obligado, Vera y San Javier. Rosario no está entre las zonas alcanzadas.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-vientos-fuertes-para-este-lunes-28-de-diciembre-las-provincias-nid28122026/",
-   "fecha": "2026-12-28T00:01:00-03:00",
-   "tanda": "2026-12-28-0018",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Estás en el norte de la provincia? Contanos cómo está el tiempo",
-    "datoLocal": "Rosario queda afuera del aviso. En la provincia abarca solo General Obligado, Vera y San Javier, según LT9 y Radio Sol.",
-    "ideaNota": "Hablar con vecinos de Reconquista y Vera sobre cómo esperan más lluvia en plena crecida"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.sol915.com.ar/wp-content/uploads/2026/12/smn-tiempo-alerta-amarillo-tormenta-santa-fe-e1798142711875.png",
-     "fuente": "Radio Sol 91.5",
-     "credito": "Radio Sol 91.5",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lt9.com.ar/wp-content/uploads/2026/05/1200x675-72.jpg",
-     "fuente": "LT9",
-     "credito": "LT9",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-alerta-norte-santa-fe-lunes-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Felix-Mittermeier / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué se espera y en qué zonas",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se espera",
-     "titular": "Hasta 70 milímetros y ráfagas fuertes",
-     "texto": "El pronóstico habla de **30 a 70 mm**, con posibles picos mayores. Puede haber granizo y ráfagas de hasta **90 km/h**."
-    },
-    {
-     "etiqueta": "Dónde",
-     "titular": "Seis provincias con aviso por tormentas",
-     "texto": "Además de Santa Fe, están **Corrientes, Chaco, Formosa, Misiones y Jujuy**. Por viento fuerte hay otro aviso en **cinco provincias**, entre ellas Buenos Aires."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-messi-llamo-familia-paso-de-la-patria",
-   "cat": "viral",
-   "volanta": "MESSI",
-   "titulo": "Messi contestó la carta de Antonella y va a mandar ayuda",
-   "resumen": "La familia de la nena de 11 años contó que la contactaron para coordinar el envío a Paso de la Patria, Corrientes. Todavía no se sabe qué día llega ni qué incluye.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/27/lionel-messi-respondio-a-la-conmovedora-carta-de-una-nena-que-pidio-ayuda-para-los-inundados-de-corrientes/",
-   "fecha": "2026-12-27T18:42:00-03:00",
-   "tanda": "2026-12-27-2117",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué le dirías a Messi por este gesto?",
-    "datoLocal": "El rosarino respondió tres días después de que la carta se publicara en Facebook. Pedían colchones, comida, agua mineral y pañales.",
-    "ideaNota": "Buscar en el barrio La Bajada a vecinos que cuenten qué les genera el gesto de Leo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://pxcdn.ellitoral.com.ar/litoral/122026/1798398866344.jpg?&cw=1200&ch=630",
-     "fuente": "El Litoral (Corrientes)",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/3S3LHXUQHJHRTFAE6RIWI6MKWI.jpeg?auth=c30e75bca88f2df6e61471a015c88e7d17eb9f10eb7fa7c833c4dcc980f62cd8&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Prefectura Naval / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/63MFMLAOEZBOZGUIVZCE3Y2YCQ.JPG?auth=16cc5b34f064107836c7c0780a7125840e32c64e6a75add4f287f55935b398a3&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Ignacio Rollano / Reuters",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-messi-llamo-familia-paso-de-la-patria-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: lmaresz / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo fue el contacto",
-   "carrusel": [
-    {
-     "etiqueta": "El llamado",
-     "titular": "“Ya nos llamó Messi”",
-     "texto": "Lo dijo el papá de **Antonella García**, de 11 años. Según contó, les pidieron la **dirección** para hacer el envío. La carta se había publicado el **24 de diciembre**."
-    },
-    {
-     "etiqueta": "El pueblo",
-     "titular": "El río está en 8,80 metros",
-     "texto": "En **Paso de la Patria** el Paraná superó por **1,80 metros** la marca de evacuación. Según el gobernador correntino, cerca del **80%** del territorio quedó bajo agua."
     }
    ]
   },
