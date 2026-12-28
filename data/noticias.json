@@ -1,7 +1,259 @@
 {
- "actualizado": "2026-12-28T17:20:17-03:00",
- "tanda": "2026-12-28-1720",
+ "actualizado": "2026-12-28T18:20:24-03:00",
+ "tanda": "2026-12-28-1820",
  "items": [
+  {
+   "id": "2026-12-28-milei-ascensos-fuerzas-federales",
+   "cat": "noticias",
+   "volanta": "PAÍS",
+   "titulo": "Milei a las fuerzas federales: respaldo y críticas a la Justicia",
+   "resumen": "Entregó los sables a los oficiales ascendidos y prometió apoyar a quienes actúen dentro de la ley. También cuestionó a la oposición y a sectores académicos por su mirada garantista.",
+   "fuente": "Diario Río Negro",
+   "url": "https://www.rionegro.com.ar/politica/javier-milei-encabezo-los-ascensos-de-las-fuerzas-federales-y-les-prometio-respaldo-este-gobierno-va-a-dar-la-cara-por-ustedes-4851023/",
+   "fecha": "2026-12-28T15:30:00-03:00",
+   "tanda": "2026-12-28-1820",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te sentís más seguro que hace un año?",
+    "datoLocal": "Alcanza a Gendarmería, Prefectura, Policía Federal, Policía Aeroportuaria y Servicio Penitenciario Federal.",
+    "ideaNota": "Preguntar en distintos barrios de Rosario si la gente nota cambios en la seguridad"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Javier-Milei-2026-seguridad-ascensos.jpeg?w=1200&h=630&crop=1&resize=1200,630",
+     "fuente": "Diario Río Negro",
+     "credito": "Diario Río Negro",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/milei-prometi-respaldo-a-las-fuerzas-y-apunt-contra-la-justicia.jpg",
+     "fuente": "ElArgentino.ar",
+     "credito": "ElArgentino.ar",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-milei-ascensos-fuerzas-federales-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Conocé los números que mencionó",
+   "carrusel": [
+    {
+     "etiqueta": "El acto",
+     "titular": "Fue en el Salón Blanco",
+     "texto": "La ceremonia se hizo este **lunes** en la **Casa Rosada**. Acompañaron al Presidente su hermana Karina y la ministra de Seguridad, **Alejandra Monteoliva**."
+    },
+    {
+     "etiqueta": "El dato",
+     "titular": "La tasa de homicidios, en 3,6",
+     "texto": "Milei destacó que en **2025** hubo **3,6 homicidios** cada 100.000 habitantes y dijo que es la cifra más baja registrada. En **2023** había sido de **4,4**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cgt-pettovello-martes",
+   "cat": "noticias",
+   "volanta": "GREMIOS",
+   "titulo": "La CGT y Pettovello, cara a cara este martes por los salarios",
+   "resumen": "Sería el primer encuentro oficial de la central obrera con el Gobierno en tres años. Los gremios van a pedir paritarias libres y una mesa de diálogo permanente.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/28/la-cgt-se-reune-manana-con-el-gobierno-reclamaran-paritarias-libres-y-una-mesa-de-dialogo-permanente/",
+   "fecha": "2026-12-28T15:49:00-03:00",
+   "tanda": "2026-12-28-1820",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tu sueldo le ganó a la inflación este año?",
+    "datoLocal": "Si trabajás en blanco, lo que se discute es si tu gremio puede negociar aumentos sin tope.",
+    "ideaNota": "Consultar a gremios de Rosario cómo cerraron sus paritarias de 2026"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/D2ESBBEZZNAFFGKDI5VKGOW5PE.jpg?auth=e605c0b96b349cdec08c5d8f3e42875c40d0729c14635ce1c4be3237b2834d1a&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ZARZ6SSILVD7BD3OKPG6CGZ3HA.jpg?auth=3d7bc064a8bfc83ae4b5ed86d7276533de8863556d2970b89733c1ea13d4405b&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/5AJZSAZXJZEVVIT56VN3VXE3MI.jpg?auth=7240c3f387587856129e423d31f7fc5e1ab8e3abe57ba11035e2e0e51362ad38&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.letrap.com.ar/p/de05c793d0bb8c97f898c21dbb5175ee/adjuntos/349/imagenes/100/187/0100187644/1260x0/smart/05-marcha-cgt-plaza.jpeg",
+     "fuente": "Letra P",
+     "credito": "Letra P",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-cgt-pettovello-martes-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Quanlecntt2004 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué van a reclamar",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Una lista de diez puntos",
+     "texto": "Además de **paritarias libres**, llevan temas de empleo, salud, **financiamiento universitario** y la ley de cabotaje. Va el triunvirato con otros **diez dirigentes**."
+    },
+    {
+     "etiqueta": "Los números",
+     "titular": "59.035 empleos menos, según la CGT",
+     "texto": "Es la cuenta gremial de puestos **privados en blanco** perdidos desde la reforma laboral. La central también dice que la **informalidad** pasó de 43,2% a **45%**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-del-blanco-boca-estrasburgo",
+   "cat": "deporte",
+   "volanta": "BOCA",
+   "titulo": "Del Blanco, formado en Unión, cerca de volver al país para Boca",
+   "resumen": "El club negocia con el Estrasburgo de Francia un préstamo con opción de compra por el lateral santafesino de 23 años. Todavía no hay acuerdo cerrado.",
+   "fuente": "Diario Río Negro",
+   "url": "https://www.rionegro.com.ar/deportes/mateo-del-blanco-cerca-de-ser-el-primer-refuerzo-de-boca-como-esta-la-negociacion-4851201/",
+   "fecha": "2026-12-28T17:56:00-03:00",
+   "tanda": "2026-12-28-1820",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Le conviene volver tan rápido o tendría que pelearla en Europa?",
+    "datoLocal": "Nació en la ciudad de Santa Fe y jugó en Unión hasta mitad de este año.",
+    "ideaNota": "Armar un repaso de los jugadores santafesinos que pueden cambiar de club en este mercado"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Del-Blanco.jpg?w=920&h=520&crop=1",
+     "fuente": "Diario Río Negro",
+     "credito": "Diario Río Negro",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e1dab994dcc4157a142283e666944b13/adjuntos/204/imagenes/103/439/0103439715/mateo-del-blanco.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-del-blanco-boca-estrasburgo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto pagaron por él",
+   "carrusel": [
+    {
+     "etiqueta": "El jugador",
+     "titular": "Seis meses en Francia",
+     "texto": "El Estrasburgo se lo compró a **Unión** en julio por unos **2,8 millones de dólares**. Firmó hasta **junio de 2031** y jugó **seis partidos**."
+    },
+    {
+     "etiqueta": "La negociación",
+     "titular": "Un puesto con dueño en Boca",
+     "texto": "En el lateral izquierdo el titular es **Lautaro Blanco**. Mientras se define, Del Blanco podría jugar contra el **Lille** el **3 de enero**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-pampita-martin-pepa-separados",
+   "cat": "noticias-am",
+   "volanta": "FAMOSOS",
+   "titulo": "Pampita y Martín Pepa se separaron otra vez",
+   "resumen": "Lo contó Angie Balbiani, amiga de la modelo, en el programa Puro Show. La ruptura habría sido el 6 de diciembre y, según ella, no hubo terceros.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/espectaculos/personajes/pampita-nuevamente-separada-de-martin-pepa-cuando-y-por-que-termino-la-relacion-nid28122026/",
+   "fecha": "2026-12-28T14:52:00-03:00",
+   "tanda": "2026-12-28-1820",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Funciona una pareja a la distancia?",
+    "datoLocal": "Ella vive en Argentina y él, en Estados Unidos: la distancia fue el motivo que se mencionó.",
+    "ideaNota": "Salir a la peatonal y juntar historias de amores a distancia de rosarinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/pampita-de-nuevo-separada-de-martin-XDKKU5LPPZB5PJLLELPUIF5S5Q.jpg?auth=e0387ad82d37760509d81cb02ff5939858eb7a82efb92d846c047b5741583e57&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Redes sociales / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/EO5YQDDKQJC4BGVWVXM5LQIGTU.jpg?auth=c2b7b82ade1ce3dc2cc2e3c3fbd94335fa713eae699b3d8a230a26ab5eb9e6fa&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "RSFotos / Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798484038641/sites/rosario3/img/2026/12/28/pampita_separada.png_786111822.png",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-pampita-martin-pepa-separados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: shahabaz08 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé las idas y vueltas",
+   "carrusel": [
+    {
+     "etiqueta": "El motivo",
+     "titular": "Dos agendas y dos países",
+     "texto": "Según Balbiani, los horarios y la **distancia** complicaron todo: Pampita está en **Argentina** y el polista, en **Estados Unidos**."
+    },
+    {
+     "etiqueta": "La historia",
+     "titular": "No es la primera ruptura",
+     "texto": "Ya se habían distanciado en **julio de 2025** y en **mayo de 2026**. Las dos veces **se reconciliaron**. Ahora, la separación lleva unas tres semanas."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-parana-rosario-507-ondas-crecida",
    "cat": "alerta",
@@ -477,6 +729,22 @@
     },
     {
      "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e01ba31959f3283d9bda25154d6e824e/adjuntos/203/imagenes/103/612/0103612058/whatsapp-image-2026-12-24-at-130857.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/25/GLuL23HGz_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gentileza / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
      "src": "data/media/2026-12-28/2026-12-28-extorsiones-citas-falsas-350-millones-1.jpg",
      "fuente": "Pixabay",
      "credito": "Foto: FunkyFocus / Pixabay",
@@ -650,79 +918,6 @@
      "etiqueta": "La vuelta",
      "titular": "Tres pasos para reconectar",
      "texto": "Primero tiene que **bajar el agua** y secarse el terreno. Después se revisan **postes y redes**. Por último, cada casa debe tener en condiciones el **pilar** y la instalación."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-masterchef-repechaje-sily-brodsky-susini",
-   "cat": "noticias-am",
-   "volanta": "TELE",
-   "titulo": "MasterChef: Coco Sily, Brodsky y Susini entran en el repechaje",
-   "resumen": "Los tres debutan en el programa de Telefe y se miden con participantes eliminados que buscan otra chance. Según Infobae, arranca este martes.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/28/se-vienen-cambios-en-masterchef-celebrity-quienes-son-los-3-participantes-nuevos-que-ingresaran-al-certamen/",
-   "fecha": "2026-12-28T13:47:00-03:00",
-   "tanda": "2026-12-28-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A quién querés ver de nuevo en las cocinas?",
-    "datoLocal": "Va por Telefe a las 22:15. El lunes hay gala de eliminación y el martes empezaría el repechaje.",
-    "ideaNota": "Salir a la peatonal y preguntar qué famoso rosarino debería cocinar en MasterChef"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/NHF45ULG5JBJXBMISIULHKKTHI.png?auth=2a5db96cb13dc45e2af3cfd063d0a3adc2fb56912e2b2dde4dce59dad404a508&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/QO6DS73ODBCCFFIACKSOFONQII.jpg?auth=02f833a3f728a44f8a4632e9e8111f079ba9d0bd5f8e42f2270913744781dba4&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/77LGT65DSJAWFHWE7KPI3JILSY.jpg?auth=558f61e384c8799d202fe9551230dcc8d1e0fe40936f972cfccd284da99e380d&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/T6AIDGDCNBD5XNXOX4PUMSQE6E.jpg?auth=b1d4524c3e2903a139d15d7a35f5dc04beb0a4c6b3142ca27af4ad968fa4eb4e&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-masterchef-repechaje-sily-brodsky-susini-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: guillermomuro00 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes buscan volver",
-   "carrusel": [
-    {
-     "etiqueta": "Los que vuelven",
-     "titular": "Cinco eliminados piden revancha",
-     "texto": "**Paula Trápani**, **Luciana Geuna**, Sebastián Presta, Grego Rossello y **Pablo Giralt** quieren recuperar su lugar, según Diario 13 de San Juan."
-    },
-    {
-     "etiqueta": "Los nuevos",
-     "titular": "Ocho en carrera, cuatro lugares",
-     "texto": "**Coco Sily** admitió que sabe poco de cocina y **Adriana Brodsky**, que hace platos simples. **María Susini** dice que va a competir a fondo."
     }
    ]
   },
@@ -1080,71 +1275,6 @@
      "etiqueta": "La lluvia",
      "titular": "Un diciembre casi récord",
      "texto": "Cayeron **319,2 milímetros** en el mes: es el segundo diciembre con más agua en **125 años**. En los centros hay **228 adultos y 166 menores**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-rosario-licitaciones-pavimento-veredas-plazas",
-   "cat": "noticias",
-   "volanta": "OBRAS",
-   "titulo": "Pavimento, veredas y plazas: Rosario licita $40.000 millones",
-   "resumen": "Son cuatro aperturas de sobres en la última semana del año. El jueves, además, cierra el plan para ponerse al día con la TGI y las multas.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/ecos365/noticias/agenda-del-empresario-rosario-licita-40.000-millones-y-los-bancos-cierran-el-jueves-20261228-0007.html",
-   "fecha": "2026-12-28T08:00:00-03:00",
-   "tanda": "2026-12-28-1520",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué calle o vereda de tu barrio hay que arreglar primero?",
-    "datoLocal": "El jueves 31 no abren los bancos y hay asueto municipal: el miércoles es el último día práctico para hacer trámites.",
-    "ideaNota": "Pedir el listado de calles y plazas incluidas y visitar una de cada distrito"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/3dffe2488b9f0565ff35e301a0c77c03/adjuntos/203/imagenes/102/604/0102604144/1200x675/smart/8e60406c-2e39-4664-928d-0031238568bf.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://mascomunidad.org.ar/wp-content/uploads/2026/08/Plazas-de-Bolsillo.-Rosario-Argentina-5-1024x681.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-8.29.40-PM-1-e1796946700371.jpeg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-rosario-licitaciones-pavimento-veredas-plazas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: OlinEJ / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá en qué se va a gastar",
-   "carrusel": [
-    {
-     "etiqueta": "Las obras",
-     "titular": "Calles, veredas y plazas",
-     "texto": "La agenda: pavimento por **$6.977 millones** (lunes), calzadas por **$11.422 millones** (martes), y veredas por **$9.900** y plazas por **$12.000 millones** (miércoles)."
-    },
-    {
-     "etiqueta": "Tus deudas",
-     "titular": "Hasta el jueves para adherirte",
-     "texto": "El **Plan de Alivio Fiscal** cubre TGI, DReI y multas. Da hasta **12 cuotas sin interés** a quienes se sumen al débito automático."
     }
    ]
   },
@@ -2333,79 +2463,6 @@
    ]
   },
   {
-   "id": "2026-12-28-munisim-intendente-rosario",
-   "cat": "viral",
-   "volanta": "ROSARIO",
-   "titulo": "Un videojuego gratis te sienta en el sillón del intendente de Rosario",
-   "resumen": "MuniSim usa el mapa real de la ciudad y se juega online, sin descargar nada. Lo creó Luciano Ramagnano, un ingeniero informático del conurbano.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/que-harias-si-fueras-intendente-de-rosario-un-argentino-creo-un-videojuego-para-gobernar-ciudades-y-es-furor-20261228-0025.html",
-   "fecha": "2026-12-28T10:27:00-03:00",
-   "tanda": "2026-12-28-1119",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Si fueras intendente por un día, ¿qué arreglarías primero?",
-    "datoLocal": "Rosario es uno de los distritos jugables, con 51 barrios y distritos y una caja parecida a la real.",
-    "ideaNota": "Sentar a rosarinos a jugar en la peatonal y ver qué obra hacen primero"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.munisim.com.ar/distritos/rosario.jpg",
-     "fuente": "MuniSim",
-     "credito": "MuniSim",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infoplatense.com.ar/wp-content/uploads/image-1835-1024x640.png",
-     "fuente": "InfoPlatense",
-     "credito": "InfoPlatense",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxcdn.0223.com.ar/f/122026/1798062334729.jpg?&cw=600&ch=365",
-     "fuente": "0223",
-     "credito": "0223",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infoplatense.com.ar/wp-content/uploads/munisim-1024x515.png",
-     "fuente": "InfoPlatense",
-     "credito": "InfoPlatense",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-munisim-intendente-rosario-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AndrzejRembowski / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo es gobernar Rosario",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo se juega",
-     "titular": "Reclamos, obras y un Concejo",
-     "texto": "Tenés **48 meses** hasta la elección. Hay que responder a los vecinos, cuidar la caja, armar gabinete y negociar en el Concejo. A los **dos años** hay legislativas."
-    },
-    {
-     "etiqueta": "Rosario en el juego",
-     "titular": "La ciudad, en versión pixel",
-     "texto": "Incluye **188,8 km²** de mapa y arranca con unos **$921 mil millones** por año. Se entra desde el celular o la compu en **munisim.com.ar**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-cuba-rompe-relaciones-eeuu",
    "cat": "ahora",
    "volanta": "CUBA",
@@ -2508,71 +2565,6 @@
      "etiqueta": "La investigación",
      "titular": "Un detenido y muchas dudas",
      "texto": "El ataque fue el **sábado**, cerca de la iglesia San Pedro Claver. Los vecinos hablan de un hecho de **intolerancia**, pero el motivo no está confirmado. El sospechoso es **extranjero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-baleada-plaza-santa-lucia",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Fue a cobrar una plata y la balearon en una plaza de Santa Lucía",
-   "resumen": "La víctima tiene 31 años y está internada en el Heca. El ataque fue el domingo a las 20 y no se informaron detenidos.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/policiales/una-joven-fue-baleada-en-la-plaza-del-barrio-santa-lucia-de-rosario-20261228-0005.html",
-   "fecha": "2026-12-28T07:00:00-03:00",
-   "tanda": "2026-12-28-1020",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo se vive en las plazas de tu barrio cuando cae el sol?",
-    "datoLocal": "Pasó en la zona oeste, en la plaza de pasajes 1707 y 1747.",
-    "ideaNota": "Recorrer la plaza de Santa Lucía y hablar con los vecinos sobre iluminación y patrullaje"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1796217215765/sites/rosario3/img/2026/12/02/heca.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://notife.cdnartic.ar/media/2023/04/heca-1.jpg",
-     "fuente": "Notife",
-     "credito": "Notife",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/Ataque-a-tiros-en-zona-oeste-una-mujer-de-31-anos-termino-internada-tras-ser-baleada-en-una-plaza.webp",
-     "fuente": "Rosario la Ciudad",
-     "credito": "Rosario la Ciudad",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-baleada-plaza-santa-lucia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlexDE / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué contó la víctima",
-   "carrusel": [
-    {
-     "etiqueta": "El ataque",
-     "titular": "La citaron y le dispararon",
-     "texto": "Según el parte policial, ella contó que la habían citado para **cobrar un dinero**. Un hombre llegó **caminando** y abrió fuego."
-    },
-    {
-     "etiqueta": "Cómo está",
-     "titular": "Heridas en el abdomen y una pierna",
-     "texto": "El **SIES** la trasladó al **Heca**. Las notas no precisan su estado, y todavía **no se conoce el motivo** ni quién disparó."
     }
    ]
   }
