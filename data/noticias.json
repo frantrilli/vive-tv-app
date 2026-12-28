@@ -1,7 +1,414 @@
 {
- "actualizado": "2026-12-27T23:18:43-03:00",
- "tanda": "2026-12-27-2318",
+ "actualizado": "2026-12-28T00:18:48-03:00",
+ "tanda": "2026-12-28-0018",
  "items": [
+  {
+   "id": "2026-12-28-lanus-hinchas-visitantes-2027",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Lanús abre la visita: Newell’s y Central podrán llevar hinchas",
+   "resumen": "Nicolás Russo, presidente del club, anunció que en 2027 habrá público visitante en todos los partidos de local. Newell’s va en el Apertura y Central en el Clausura.",
+   "fuente": "Doble Amarilla",
+   "url": "https://www.dobleamarilla.com.ar/liga-/nicolas-russo-anuncio-que-lanus-recibira-visitantes-durante-el-2027--que-equipos-llevaran-a-sus-hinchas-a-la-fortaleza_a6b319ce9b6609552125d50f5",
+   "fecha": "2026-12-27T20:53:00-03:00",
+   "tanda": "2026-12-28-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajarías a Lanús para ver a tu equipo de visitante?",
+    "datoLocal": "Newell’s visita La Fortaleza en el Apertura y Central en el Clausura. Todavía no se informaron precios, cupos ni fechas de esos partidos.",
+    "ideaNota": "Preguntar a hinchas de Newell’s y Central si viajarían, y a los clubes si harían lo mismo en Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/en-marzo-de-este-ano-lanus-ya-recibio-hinchas-UZNXUCIFKVHO3AFUHPYUZKDMUM.jpg?auth=e368f37980ac3e3e344c7710f5dcb274192861d3cc72dd57293ce333c181d3bf&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Manuel Cortina / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/nicolas-russo-el-presidente-de-lanus-hizo-el-MLDKBRCAIZC6PCDIU4WCLTKHQU.jpg?auth=1b9638c790d88a3780cca68b13e29055afcdd0e97e1fdf11153b85b5a5f73250&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Hernán Zenteno / La Nación",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-lanus-hinchas-visitantes-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tookapic / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué hinchadas van a poder ir",
+   "carrusel": [
+    {
+     "etiqueta": "Quiénes van",
+     "titular": "Newell’s en el Apertura, Central después",
+     "texto": "En el Apertura también irían Boca, San Lorenzo y **Banfield**, el clásico rival. En el Clausura, además de **Central**, figuran River y Estudiantes."
+    },
+    {
+     "etiqueta": "Por qué",
+     "titular": "Abrir la cancha le da pérdida",
+     "texto": "Russo dijo que cada partido de local le cuesta **65 millones de pesos**, más **15 millones** de concentración. Aclaró que la venta de entradas tendrá límites."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-alerta-norte-santa-fe-lunes",
+   "cat": "alerta",
+   "volanta": "ALERTA",
+   "titulo": "Tormentas en el norte de Santa Fe: tres departamentos en alerta",
+   "resumen": "El aviso amarillo rige este lunes de 6 a 12 en General Obligado, Vera y San Javier. Rosario no está entre las zonas alcanzadas.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-vientos-fuertes-para-este-lunes-28-de-diciembre-las-provincias-nid28122026/",
+   "fecha": "2026-12-28T00:01:00-03:00",
+   "tanda": "2026-12-28-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estás en el norte de la provincia? Contanos cómo está el tiempo",
+    "datoLocal": "Rosario queda afuera del aviso. En la provincia abarca solo General Obligado, Vera y San Javier, según LT9 y Radio Sol.",
+    "ideaNota": "Hablar con vecinos de Reconquista y Vera sobre cómo esperan más lluvia en plena crecida"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.sol915.com.ar/wp-content/uploads/2026/12/smn-tiempo-alerta-amarillo-tormenta-santa-fe-e1798142711875.png",
+     "fuente": "Radio Sol 91.5",
+     "credito": "Radio Sol 91.5",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lt9.com.ar/wp-content/uploads/2026/05/1200x675-72.jpg",
+     "fuente": "LT9",
+     "credito": "LT9",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-alerta-norte-santa-fe-lunes-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Felix-Mittermeier / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué se espera y en qué zonas",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se espera",
+     "titular": "Hasta 70 milímetros y ráfagas fuertes",
+     "texto": "El pronóstico habla de **30 a 70 mm**, con posibles picos mayores. Puede haber granizo y ráfagas de hasta **90 km/h**."
+    },
+    {
+     "etiqueta": "Dónde",
+     "titular": "Seis provincias con aviso por tormentas",
+     "texto": "Además de Santa Fe, están **Corrientes, Chaco, Formosa, Misiones y Jujuy**. Por viento fuerte hay otro aviso en **cinco provincias**, entre ellas Buenos Aires."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-policias-ciudad-balearon-auto-ezeiza",
+   "cat": "noticias",
+   "volanta": "POLICIALES",
+   "titulo": "Dos policías porteños, detenidos por balear un auto en Ezeiza",
+   "resumen": "Estaban de civil. En el otro auto iban un joven de 19 años y sus acompañantes, y nadie resultó herido. La causa es por tentativa de homicidio.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/seguridad/policias-de-la-ciudad-que-estaban-de-civil-dispararon-contra-un-auto-en-el-que-iban-tres-jovenes-nid27122026/",
+   "fecha": "2026-12-27T21:36:00-03:00",
+   "tanda": "2026-12-28-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te tocó vivir una discusión de tránsito que se fue de las manos?",
+    "datoLocal": "Pasó en Ezeiza y la nota no menciona a rosarinos. Dato útil: las cámaras del municipio detectaron el ataque y avisaron a un patrullero.",
+    "ideaNota": "Consultar a especialistas de Rosario cómo actuar ante una pelea de tránsito"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/patrulleros-de-la-policia-de-la-ciudad-de-buenos-FJAA47YM4BBCHPUHU3FVHQNEKM.jpeg?auth=e7f7dfb399cda35830d977af455943f2b98ea1a4bb458345e1dcaabfc119b54d&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Archivo / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/6OORBFYHVJH4JNQJBMWEGUVPGY.jpg?auth=2d46dbf11c67e4224ac55b40f5931c852b2f834926370dbf0ae24043ae91fa60&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-policias-ciudad-balearon-auto-ezeiza-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dicen los policías",
+   "carrusel": [
+    {
+     "etiqueta": "El ataque",
+     "titular": "Cuatro vainas y dos impactos en el auto",
+     "texto": "Los detenidos tienen **22 y 25 años**. Según el parte policial, el de 22 disparó varias veces contra un **Volkswagen Bora**."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "El motivo todavía no está confirmado",
+     "texto": "Ellos dicen que el Bora los **rozó y se fue**, y que por eso lo siguieron. Los medios difieren en cuántos acompañantes había y en sus edades."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-papa-leon-xiv-perro-max",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Max, el cachorro blanco que viviría con el papa León XIV",
+   "resumen": "Es un chow chow que le habrían regalado en su viaje a Perú. Lo contó la TV italiana y el Vaticano todavía no lo confirmó.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/mundo/el-papa-leon-xiv-tiene-un-perro-max-el-nuevo-habitante-del-vaticano_625392",
+   "fecha": "2026-12-27T21:15:00-03:00",
+   "tanda": "2026-12-28-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tu mascota también manda en casa? Mandanos su foto",
+    "datoLocal": "No hay un dato rosarino en la nota. El gancho local son las mascotas de la audiencia: sirve para pedir fotos.",
+    "ideaNota": "Armar un álbum con las mascotas de los rosarinos que se llaman Max"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/2760f880-39e5-453e-928c-94192211a242.jpg?width=1200&height=912",
+     "fuente": "Cadena 3",
+     "credito": "TG5 / Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/03/2NAfcbTUP_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Guglielmo Mangiapane / Reuters",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/28/ZCo67TPoO_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-papa-leon-xiv-perro-max-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JerOme82 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé la regla que estaría rompiendo",
+   "carrusel": [
+    {
+     "etiqueta": "Dónde vive",
+     "titular": "En el Palacio Apostólico",
+     "texto": "Según la versión italiana, comparte el departamento con el Papa, sus **dos secretarios** y las religiosas que lo asisten, desde hace **varias semanas**."
+    },
+    {
+     "etiqueta": "La regla",
+     "titular": "Una norma de Pablo VI no permite mascotas",
+     "texto": "La recordó el diario **La Stampa**. A León XIV ya le habían regalado otro animal: un **caballo árabe**, en octubre de 2025."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-palmeiras-lucas-barbosa-recopa-boca",
+   "cat": "deporte",
+   "volanta": "FÚTBOL",
+   "titulo": "Palmeiras se refuerza para la Recopa contra Boca",
+   "resumen": "Acordó la compra de Lucas Barbosa, delantero de 25 años del Bragantino. Falta el anuncio oficial, que depende de una revisión médica prevista para este lunes.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/28/la-nueva-estrella-que-compro-palmeiras-para-reforzar-su-ataque-de-cara-a-la-recopa-sudamericana-ante-boca-juniors/",
+   "fecha": "2026-12-27T22:56:00-03:00",
+   "tanda": "2026-12-28-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién llega mejor a la Recopa: Boca o Palmeiras?",
+    "datoLocal": "Para agendar: la ida es el jueves 18 de febrero a las 21.30 en La Bombonera. La revancha se juega una semana después en San Pablo.",
+    "ideaNota": "Preguntar a hinchas de Boca en Rosario cómo ven la final"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/L6WIASOJ5NDW7J3DHMYEETSSNM.JPG?auth=60401ca15ffa97858b7b935a4f8cb63cd2476d6c9ed084ca733177da8b2d54a9&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Cris Mattos / Reuters",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/3DBAERGZFJAOLB55BCYP5LDWD4.JPG?auth=2dd39dad1efad7f6d9130f08c5495bbf92aaabd1a20f9b30a3599910978b2359&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Luisa González / Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/55661683857_4ec9106e09_k.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+     "fuente": "Itatiaia",
+     "credito": "Ari Ferreira / Bragantino",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-palmeiras-lucas-barbosa-recopa-boca-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé al rival que tendrá Boca",
+   "carrusel": [
+    {
+     "etiqueta": "El refuerzo",
+     "titular": "9 goles y 10 asistencias en 2026",
+     "texto": "Los números son de **50 partidos**. Según Globo Esporte, Palmeiras paga unos **7,5 millones de dólares** por el 80% del pase."
+    },
+    {
+     "etiqueta": "La final",
+     "titular": "La Recopa se define en febrero",
+     "texto": "La ida es el **18 de febrero** en La Bombonera. Boca, por su lado, negocia con Argentinos por **Francisco Álvarez**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-quini-6-sorteo-3438-vacante",
+   "cat": "ahora",
+   "volanta": "QUINI 6",
+   "titulo": "Quini 6: 62 apostadores ganaron más de 7 millones cada uno",
+   "resumen": "Fue en el Siempre Sale del domingo. Nadie acertó los seis números en las otras modalidades y el miércoles se juegan más de 9.900 millones de pesos.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/resultados-del-quini-6-sorteo-3438-dejo-pozos-vacantes-y-62-ganadores-en-siempre-sale_625399",
+   "fecha": "2026-12-27T22:12:00-03:00",
+   "tanda": "2026-12-28-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué es lo primero que harías si ganás el Quini?",
+    "datoLocal": "Las notas no dicen de qué ciudades son los 62 ganadores. El próximo sorteo es este miércoles.",
+    "ideaNota": "Recorrer agencias de Rosario y preguntar qué números juega la gente para fin de año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/197c3a33-df02-4c55-9c56-8652de77ae2f.jpg?width=1200&height=675",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-quini-6-sorteo-3438-vacante-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: PauloDiniz / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números que salieron",
+   "carrusel": [
+    {
+     "etiqueta": "Los números",
+     "titular": "Tradicional y Segunda, sin ganadores",
+     "texto": "Tradicional: **02-20-24-28-32-39**. La Segunda: **01-09-17-31-32-37**. Ninguna tuvo seis aciertos."
+    },
+    {
+     "etiqueta": "Los otros",
+     "titular": "Revancha vacante y 62 con premio",
+     "texto": "Revancha: **11-14-15-16-34-45**. Siempre Sale: **03-09-18-26-36-44**, con 62 boletas de cinco aciertos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-blondel-argentinos-oferta-boca",
+   "cat": "deporte",
+   "volanta": "MERCADO",
+   "titulo": "Blondel no sigue en Boca y Argentinos ya hizo una oferta",
+   "resumen": "El lateral de 30 años terminó su préstamo en Huracán y el técnico Arruabarrena no lo tendría en cuenta. También lo siguen Independiente y Estudiantes.",
+   "fuente": "MDZ",
+   "url": "https://www.mdzol.com/deportes/2026/12/27/atento-boca-tres-clubes-argentinos-estan-interesados-en-blondel-y-uno-ya-hizo-su-primera-oferta-2004905.html",
+   "fecha": "2026-12-27T20:56:00-03:00",
+   "tanda": "2026-12-28-0018",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te gustaría Blondel para tu equipo?",
+    "datoLocal": "Por ahora no aparecen clubes rosarinos en la pelea. Jugó cinco años en Atlético de Rafaela, entre 2016 y 2021.",
+    "ideaNota": "Repasar qué laterales derechos tienen Newell’s y Central para 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/e6D92jicwzJQJJC_0ol5LXGycraqABprNFlSofRN-MY/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvOTk4LzAwMDE5OTg2ODYuanBn",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.diariopanorama.com/fotos/notas/2026/01/08/lucas-blondel-539923-130001.jpg",
+     "fuente": "Diario Panorama",
+     "credito": "Diario Panorama",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-blondel-argentinos-oferta-boca-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: phillipkofler / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los números de su año",
+   "carrusel": [
+    {
+     "etiqueta": "La oferta",
+     "titular": "Un año a préstamo con opción",
+     "texto": "La propuesta de Argentinos es por **12 meses**, con **opción de compra**. No se conoció cuánto pagaría."
+    },
+    {
+     "etiqueta": "Su 2026",
+     "titular": "Fue titular casi siempre en Huracán",
+     "texto": "Jugó **29 partidos**, 28 desde el arranque, con **3 goles** y una asistencia. Su contrato con Boca vence en **diciembre de 2027**."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-incendio-puente-venesia",
    "cat": "noticias",
@@ -121,79 +528,6 @@
      "etiqueta": "La reacción",
      "titular": "“Mujer que resuelve”",
      "texto": "No esperó al municipio: probó **varias veces** hasta que logró moverlo. Una seguidora la bancó, pero le aclaró que **descalza** no lo haría."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-dibu-atajada-chelsea",
-   "cat": "deporte",
-   "volanta": "DIBU",
-   "titulo": "Desde el piso y sobre la línea: la atajada del Dibu en Chelsea",
-   "resumen": "Martínez sacó con la mano izquierda una pelota que era el empate de Coventry. Su equipo terminó ganando 3 a 1 como visitante por la Premier.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/27/la-atajada-imposible-de-dibu-martinez-en-la-linea-que-fue-decisiva-para-el-triunfo-del-chelsea-en-la-premier-league/",
-   "fecha": "2026-12-27T13:27:00-03:00",
-   "tanda": "2026-12-27-2318",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Es la mejor atajada del Dibu o te quedás con otra?",
-    "datoLocal": "El arquero de la Selección vuelve a jugar el miércoles 30 a las 17.15, hora argentina, contra Ipswich y de visitante.",
-    "ideaNota": "Mostrarles la jugada a arqueros de inferiores de Rosario y que expliquen cómo se saca una pelota así"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.minutouno.com/p/5962b4420b33b6730c46791d0f83f997/adjuntos/150/imagenes/043/857/0043857720/1200x675/smart/dibu-4.jpg",
-     "fuente": "Minuto Uno",
-     "credito": "Minuto Uno",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/7Y3SV5CQQJFPFMR5GX4L6U6C4I.png?auth=a7ca69255bbc97f957185a15d009416db9c62c0a1aeeeaeedd75c7e1f4431709&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/C22SCWAMF5FVHLBNFLZ6N2JCRE.JPG?auth=8de78a52cd4ca1aacb167598dec8527bb2b61e31024047e821ff03ff01339e59&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "REUTERS/Chris Radburn",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/561ddde2-ea3f-4f86-8d6c-2a3b3ad898ca.jpg?width=1200&height=713",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-dibu-atajada-chelsea-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 7721622 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue la jugada y qué sigue",
-   "carrusel": [
-    {
-     "etiqueta": "La jugada",
-     "titular": "Un rebote que terminaba en gol",
-     "texto": "Iban **1 a 0** y recién arrancaba el segundo tiempo. **Morgan Rogers** no pudo despejar y el Dibu se estiró hacia atrás para sacarla."
-    },
-    {
-     "etiqueta": "El partido",
-     "titular": "Tres goles de João Pedro",
-     "texto": "El brasileño hizo los **tres** del Chelsea y Mason-Clark descontó. Con **26 puntos**, el equipo quedó **octavo** en la tabla."
     }
    ]
   },
@@ -531,71 +865,6 @@
    ]
   },
   {
-   "id": "2026-12-27-boca-cede-giampaoli-ruiz-zalazar",
-   "cat": "deporte",
-   "volanta": "MERCADO",
-   "titulo": "Boca achica el plantel: a dónde van Giampaoli, Ruiz y Zalazar",
-   "resumen": "Los tres se van a préstamo. Platense, Godoy Cruz y Atlético Tucumán son los destinos para la temporada 2027.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/27/boca-juniors-cerro-la-cesion-a-prestamo-de-dos-futbolistas/",
-   "fecha": "2026-12-27T17:33:00-03:00",
-   "tanda": "2026-12-27-2217",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A cuál de los tres te hubiera gustado ver en Rosario?",
-    "datoLocal": "Giampaoli suma 54 partidos en Gimnasia de La Plata en las últimas dos temporadas y llega a Platense con opción de compra.",
-    "ideaNota": "Armar una placa con los pases ya cerrados y sumar lo que buscan Newell’s y Central"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/BOPRF3GYH5BJBK6VXFAVT4YB3Q.png?auth=75c365703b93f4fdef9c8cccf303f140ced250bd6b271c00990ff644642c0cd3&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.diariopanorama.com/fotos/notas/2026/11/20/rodolfo-arruabarrena-573690-232033.jpg",
-     "fuente": "Diario Panorama",
-     "credito": "Diario Panorama",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/C5AFCMXQZ5FEHMXPUHLGAEFQFI.jpg?auth=12ce3d7ce400b53cfcf7080a4cf6ccb7766a1b319c2a0d40a5f2d4c0d411075d&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "@BocaJuniors / Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-boca-cede-giampaoli-ruiz-zalazar-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: alexis0612 / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá las condiciones de cada pase",
-   "carrusel": [
-    {
-     "etiqueta": "Los pases",
-     "titular": "Dos con opción y uno sin",
-     "texto": "**Giampaoli** a Platense y **Zalazar** a Atlético Tucumán, con opción de compra. **Joaquín Ruiz** va a Godoy Cruz sin esa cláusula."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Rey Domenech, el próximo",
-     "texto": "Está cerca de **Universidad de Chile**, pero falta acordar el pago. Boca empieza la pretemporada el **2 de enero**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-posadas-mellizos-padre-detenido",
    "cat": "noticias",
    "volanta": "POSADAS",
@@ -649,71 +918,6 @@
      "etiqueta": "La causa",
      "titular": "De qué lo acusan",
      "texto": "**Homicidio calificado** por el vínculo y **lesiones graves** calificadas. Secuestraron los **celulares** de los dos padres."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-bitok-stephen-murio-entrenando",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Murió a los 26 mientras entrenaba: se había casado hace 15 días",
-   "resumen": "Godfrey Bitok Stephen pasó por la Sub 23 de Nigeria. Se desplomó en una práctica informal en su ciudad y no se informó la causa.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/futbol/conmocion-por-la-muerte-de-bitok-stephen-durante-un-entrenamiento-se-habia-casado-hace-dos-semanas-nid27122026/",
-   "fecha": "2026-12-27T16:54:00-03:00",
-   "tanda": "2026-12-27-2217",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿En tu club te piden un control médico para jugar?",
-    "datoLocal": "El caso está entre lo más buscado en Google Argentina. Según un excompañero, cayó a los siete minutos de empezar la práctica.",
-    "ideaNota": "Consultar a un cardiólogo deportivo de Rosario qué estudios hacerse antes de jugar, también en el fútbol amateur"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/godfrey-bitok-stephen-fallecio-este-sabado-y-WUIUUMNGEFES3IFHJ65C7SS5BI.JPG?auth=800ee2c4d03a21a5200787fe6d5ca6632e690f7fb6bc4bcb170c778a7686ec67&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Instagram @godfreystephen22",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/godfrey-bitok-stephen-con-la-casaca-de-diosgyori-HZUIBE7T75G4BKGJKDLRZ3XDDU.JPG?auth=bd71b13f1d3af5cc2bd34e0d5a151c932ded5fcccdcbe043cea65157916c32be&width=420&height=519&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Instagram @godfreystephen22",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/A2IFMIK6UZHCLDP4Q2KX4PYRHA.jpg?auth=24a59902f10941b3a371d885bd7df509dca65d0c4b0f442014dca0c964495e74&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-bitok-stephen-murio-entrenando-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: scholty1970 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quién era Bitok Stephen",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Estaba en Jos por las fiestas",
-     "texto": "Había vuelto de Europa a su ciudad natal. La **Federación Nigeriana** confirmó la muerte, ocurrida el **sábado** a la mañana."
-    },
-    {
-     "etiqueta": "Su carrera",
-     "titular": "Un lateral que jugó en siete países",
-     "texto": "Pasó por **Bielorrusia**, Polonia, Georgia, Rusia, Hungría, **Turquía** y Kazajistán. Había dejado su último club el **4 de diciembre**."
     }
    ]
   },
@@ -779,71 +983,6 @@
      "etiqueta": "El pueblo",
      "titular": "El río está en 8,80 metros",
      "texto": "En **Paso de la Patria** el Paraná superó por **1,80 metros** la marca de evacuación. Según el gobernador correntino, cerca del **80%** del territorio quedó bajo agua."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-heinze-arenga-arsenal",
-   "cat": "deporte",
-   "volanta": "EX NEWELL’S",
-   "titulo": "Heinze arengó en español a la defensa del Arsenal",
-   "resumen": "El exjugador y extécnico de Newell’s les habló a los futbolistas antes del 1-1 con Crystal Palace, y un colaborador lo iba traduciendo.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/27/la-efusiva-arenga-de-heinze-a-la-defensa-del-arsenal-antes-del-empate-por-la-premier-el-detalle-en-espanol-que-llamo-la-atencion/",
-   "fecha": "2026-12-27T18:30:00-03:00",
-   "tanda": "2026-12-27-2117",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gustaría ver a Heinze otra vez en Newell’s?",
-    "datoLocal": "Heinze salió campeón con Newell’s en el Torneo Final 2013 y dirigió al equipo hasta noviembre de 2023.",
-    "ideaNota": "Preguntarles a hinchas de Newell’s qué recuerdo les dejó Heinze como jugador y como técnico"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/CREXLVP5SZDI7BASLOBR2DYSKU.png?auth=8f08cafb11da9c828abeecaa8e57fcdf5b0685002d1bb1eb605febc12d38f981&height=630&width=1200&quality=70&smart=true",
-     "fuente": "Canal 26",
-     "credito": "Arsenal / Canal 26",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ZP2LPSRHONE3HNTNHWQUGUVV5Q.JPG?auth=1c99b188341552266befaff18ea8eeba50266625678e67173f30c992f76a3b4a&smart=true&width=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "David Klein / Reuters",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.canal26.com/resizer/v2/JWE45HSXT5F7RPSQT7JZLAYABQ.jpg?auth=2af2fe8f7c88ad97a7b8a05cb73d3a4607a87d210604ddc2f1dc04717fda77b7&smart=true&width=1200&height=1500&quality=70",
-     "fuente": "Canal 26",
-     "credito": "Arsenal / Canal 26",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-heinze-arenga-arsenal-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué hace Heinze en el Arsenal",
-   "carrusel": [
-    {
-     "etiqueta": "Su trabajo",
-     "titular": "Se ocupa de la defensa",
-     "texto": "Está en el cuerpo técnico de **Mikel Arteta** desde **julio de 2025**. Su tarea específica es mejorar la **línea defensiva**."
-    },
-    {
-     "etiqueta": "El partido",
-     "titular": "Empate y punta",
-     "texto": "El Arsenal igualó **1-1** con Crystal Palace en Selhurst Park, por la fecha 17. Suma **38 puntos** y le lleva **cuatro** al Manchester City."
     }
    ]
   },
@@ -1952,79 +2091,6 @@
    ]
   },
   {
-   "id": "2026-12-27-maradona-fiscal-ferrari-cosachov",
-   "cat": "noticias",
-   "volanta": "CASO MARADONA",
-   "titulo": "Caso Maradona: el fiscal le contestó a Cosachov y defendió las penas",
-   "resumen": "Patricio Ferrari sostuvo que las condenas son justas, un día después del descargo de la psiquiatra. La revisión del fallo podría resolverse durante 2027.",
-   "fuente": "C5N",
-   "url": "https://www.c5n.com/sociedad/muerte-diego-maradona-el-fiscal-patricio-ferrari-respondio-agustina-cosachov-y-ratifico-la-condena-prision-n258202",
-   "fecha": "2026-12-27T17:17:00-03:00",
-   "tanda": "2026-12-27-1818",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parecieron justas las condenas?",
-    "datoLocal": "La nota no trae un dato rosarino. Lo útil: los condenados siguen en libertad hasta que se revise la sentencia.",
-    "ideaNota": "Pedirle a un abogado penalista de Rosario que explique qué es el dolo eventual"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/fiscal-patricio-ferrari-caso-diego-armando-maradona-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/ceeab437e4fb4f2914c2f3d14f49c1c8/adjuntos/326/imagenes/000/419/0000419041/790x0/smart/ferrari-cosachov.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.c5n.com/p/eaf2df2e74ec3425e0a220bab736646c/adjuntos/326/imagenes/000/404/0000404085/790x0/smart/la-psiquiatra-agustina-cosachov.jpg",
-     "fuente": "C5N",
-     "credito": "C5N",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/personas-fuera-del-tribunal-donde-se-lleva-el-juicio-por-la-muerte-de-Maradona-1024x576.avif",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-maradona-fiscal-ferrari-cosachov-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: qimono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué pena recibió cada uno",
-   "carrusel": [
-    {
-     "etiqueta": "Las condenas",
-     "titular": "De 3 a 10 años, según el rol",
-     "texto": "**Luque: 10 años**. **Cosachov: 9**. Nancy Forlini: 8. Carlos Díaz: 4. Mariano Perroni y Ricardo Almirón: **3 en suspenso**. El fallo es del 22 de diciembre."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Ahora le toca a Casación",
-     "texto": "Cosachov dice que la sentencia es **injusta** y quiere que se revoque. Ferrari calcula que la **Casación bonaerense** podría expedirse **en 2027**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-pami-dni-medicamentos",
    "cat": "ahora",
    "volanta": "PAMI",
@@ -2155,71 +2221,6 @@
    ]
   },
   {
-   "id": "2026-12-27-bono-nicki-nicole-monumento",
-   "cat": "viral",
-   "volanta": "ROSARIO",
-   "titulo": "¿Bono y Nicki Nicole en el Monumento? Hay charlas, nada firmado",
-   "resumen": "Productoras extranjeras exploran un show conjunto en Rosario, aprovechando la visita de U2 en marzo. No hay acuerdo, fecha ni palabra de los artistas.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/-economia-negocios-agro-/run-run-la-misteriosa-acta-278-que-complica-a-auditor-top-los-numeros-de-las-investigaciones-por-lavado-en-provincia-y-quieren-traer-a-bono-a-cantar-con-nicki-nicole-al-monumento-20261227-0016.html",
-   "fecha": "2026-12-27T12:47:00-03:00",
-   "tanda": "2026-12-27-1622",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te imaginás a Bono cantando en el Monumento? ¿Con qué tema abrirían?",
-    "datoLocal": "El escenario que se menciona es el Monumento a la Bandera, donde Nicki ya cantó en octubre de 2025 por los 300 años de la ciudad.",
-    "ideaNota": "Preguntar en la calle qué artista internacional traerían los rosarinos al Monumento"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ed26ccba1216a9dbe50026834bd94ef9/adjuntos/203/imagenes/102/730/0102730577/1200x675/smart/nicki-nicole-2.png",
-     "fuente": "La Capital",
-     "credito": "Leo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TP7SYWHB4JHTHJW5AKBPGLVNR4.JPG?auth=0473f738762599db7fc1f857d31d0fa9e65c3f4765369aee605ceeabbc27ad7c&smart=true&width=350&height=350&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a30858e197592b1e421843559ff8c64e/adjuntos/203/imagenes/102/730/0102730570/1200x675/smart/image-2.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-bono-nicki-nicole-monumento-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué hay de cierto",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se sabe",
-     "titular": "Por ahora, solo conversaciones",
-     "texto": "La versión la contó la columna **Run Run** de Rosario3. Habla de una **colaboración en vivo** con el Monumento de fondo, pero avisa que podría quedar en la nada."
-    },
-    {
-     "etiqueta": "Por qué ahora",
-     "titular": "U2 pasa por el país en marzo",
-     "texto": "La banda toca en River el **23, 25, 27 y 29 de marzo**. Además, la Legislatura aprobó un **ente provincial** para atraer grandes eventos con beneficios impositivos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-27-central-cesped-gigante",
    "cat": "deporte",
    "volanta": "CENTRAL",
@@ -2345,87 +2346,6 @@
      "etiqueta": "Cómo se hace",
      "titular": "Fiscalías, TOE y Renar",
      "texto": "Lo ejecuta el **Departamento de Gestión de Armas** del MPA junto con las **cinco fiscalías regionales**. Colaboran la Tropa de Operaciones Especiales y el **Renar**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-27-obras-hidricas-paralizadas",
-   "cat": "noticias",
-   "volanta": "INUNDACIONES",
-   "titulo": "En plena crecida, denuncian 15 obras contra inundaciones frenadas",
-   "resumen": "La organización Fuerza Suma sostiene que hay casi $340.000 millones del fondo hídrico sin usar. Apunta al ministro Luis Caputo. La nota no incluye una respuesta del Gobierno.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/fenomeno-el-nino-denuncian-15-obras-hidricas-paralizadas-y-340000-millones-ejecutar-n681484",
-   "fecha": "2026-12-27T14:37:00-03:00",
-   "tanda": "2026-12-27-1518",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué obra contra el agua hace falta en tu barrio?",
-    "datoLocal": "Las proyecciones del INA indican que Santa Fe, Paraná y La Paz podrían superar en enero la cota de evacuación.",
-    "ideaNota": "Relevar qué obras hídricas están pendientes en Rosario y la región"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/fe248840d9149e32e74abf30d848cd42/adjuntos/268/imagenes/003/982/0003982287/739x0/smart/fenomeno-el-nino-chaco2.jpeg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/d4e787f466e37468c896903410ed3a1b/adjuntos/268/imagenes/003/982/0003982608/992x0/smart/fenonemo-el-nino-corrientes2.avif",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://bichosdecampo.com/wp-content/uploads/2025/11/rio-salado.webp",
-     "fuente": "Bichos de Campo",
-     "credito": "Bichos de Campo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://bichosdecampo.com/wp-content/uploads/2026/10/caminos-rurales-inundacion-9-de-julio-1.jpeg",
-     "fuente": "Bichos de Campo",
-     "credito": "Bichos de Campo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/46619f096435ad66c8ac8b34360ba918/adjuntos/268/imagenes/003/917/0003917225/1200x675/smart/luis-caputo-dolar-2025.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-27/2026-12-27-obras-hidricas-paralizadas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jsptoa / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate dónde estaría esa plata",
-   "carrusel": [
-    {
-     "etiqueta": "El reclamo",
-     "titular": "La plata, prestada al Tesoro",
-     "texto": "El informe cita datos del **INA**: hasta junio había **$339.993 millones** acumulados y el **85,5%** estaba colocado en letras del Tesoro Nacional."
-    },
-    {
-     "etiqueta": "Lo que piden",
-     "titular": "Emergencia y obras en marcha",
-     "texto": "Reclaman la **emergencia hídrica nacional**, retomar las **15 obras** y usar un crédito de **US$200 millones** del Banco Mundial. También, rendición de cuentas."
     }
    ]
   },
