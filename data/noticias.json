@@ -1,7 +1,510 @@
 {
- "actualizado": "2026-12-29T00:18:10-03:00",
- "tanda": "2026-12-29-0018",
+ "actualizado": "2026-12-29T06:22:57-03:00",
+ "tanda": "2026-12-29-0622",
  "items": [
+  {
+   "id": "2026-12-29-messi-nueva-elda-futsal",
+   "cat": "deporte",
+   "volanta": "MESSI",
+   "titulo": "Messi ya tiene equipo de futsal: compró el Nueva Elda, de España",
+   "resumen": "El club es de Alicante, está vinculado al CD Eldense y juega en la tercera categoría del futsal español. Lo anunció la propia institución en sus redes.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/28/messi-se-convirtio-en-propietario-de-un-nuevo-club-en-europa-bienvenido-leo/",
+   "fecha": "2026-12-28T17:08:00-03:00",
+   "angulo": {
+    "pregunta": "¿Te gustaría ver a Messi invertir en un club de Rosario?",
+    "datoLocal": "El rosarino ya tiene en la Argentina a Leones FC. Está de vacaciones en Funes y el 3 de enero vuelve a Estados Unidos para sumarse al Inter Miami.",
+    "ideaNota": "Visitar clubes de futsal de Rosario y preguntar qué le pedirían a Messi como dueño"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com/2026/10/22/trim/1140/641/lionel-messi-2354459.jpg",
+     "fuente": "442 / Perfil",
+     "credito": "AFP / 442",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.baenegocios.com/files/image/364/364139/6b32d5ac0b66e_992_558!.png?s=925c14d0d233e75ae59603c3fc5c4b63&d=1798426800",
+     "fuente": "BAE Negocios",
+     "credito": "BAE Negocios",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-messi-nueva-elda-futsal-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JeppeSmedNielsen / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé todos los clubes que tiene Leo",
+   "carrusel": [
+    {
+     "etiqueta": "El club nuevo",
+     "titular": "Fundado en 1985, en Elda",
+     "texto": "El **Nueva Elda** llega de la mano del **CD Eldense**, cuya compra se aprobó en **octubre**. En dos días sumó una docena de patrocinadores, según Infobae."
+    },
+    {
+     "etiqueta": "Los otros",
+     "titular": "De España a Uruguay y Argentina",
+     "texto": "También son suyos el **Cornellà**, en España, y **Leones FC**, en la Argentina. En Uruguay está el **Deportivo LSM**, proyecto que comparte con **Luis Suárez**."
+    }
+   ],
+   "tanda": "2026-12-29-0622",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-la-roca-camiseta-boca",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "La Roca Johnson recibió la camiseta de Boca y se hizo hincha",
+   "resumen": "Se la regalaron en una entrevista para promocionar la nueva Jumanji. “Ahora soy de Boca. Este es mi equipo”, dijo el actor, y el video circuló por todos lados.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/28/el-video-en-el-que-la-roca-johnson-se-declaro-hincha-de-boca-juniors-la-confusion-que-habia-vivido-hace-ocho-anos/",
+   "fecha": "2026-12-28T18:15:00-03:00",
+   "angulo": {
+    "pregunta": "¿A qué famoso le regalarías la camiseta de tu club?",
+    "datoLocal": "La película se estrena en los cines argentinos el 1° de enero.",
+    "ideaNota": "Salir a la calle a preguntar qué estrella de Hollywood sería de Central y cuál de Newell's"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.diariopopular.com.ar/p/6ac806167a2b177bda77590829ede777/adjuntos/143/imagenes/008/271/0008271464/1200x675/smart/image.png",
+     "fuente": "Diario Popular",
+     "credito": "Captura de video / Diario Popular",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/67WGEUTJ4BEHTBWBYYPW3CD2YA.JPG?auth=db33e43ec8acc449c63e9c7fbd65108157a739505f1c2d714780249a544d87a2&smart=true&width=1200&height=775&quality=85",
+     "fuente": "Infobae",
+     "credito": "REUTERS/Mario Anzuoni / Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-la-roca-camiseta-boca-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: onkelglocke / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://x.com/OmeleteLatam/status/2137615516609265887",
+    "plataforma": "X",
+    "autor": "@OmeleteLatam",
+    "credito": "Video: @OmeleteLatam en X",
+    "nota": "Post original de la entrevista, insertado en la nota de La Gaceta. No se pudo abrir para revisarlo: chequear logos antes de usar"
+   },
+   "carruselBajada": "Mirá el antecedente con River y Boca",
+   "carrusel": [
+    {
+     "etiqueta": "El momento",
+     "titular": "Le preguntaron si era hincha",
+     "texto": "Estaba con sus compañeros de elenco cuando le dieron la **camiseta**. La recibió con una sonrisa y se sumó al juego. El clip lo difundió **Omelete Latam**."
+    },
+    {
+     "etiqueta": "El antecedente",
+     "titular": "En 2018 saludó a los dos",
+     "texto": "Mientras promocionaba **Rampage**, les deseó suerte a **River y Boca** antes de la final de la **Supercopa**. La ganó River por **2 a 0**."
+    }
+   ],
+   "tanda": "2026-12-29-0622",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-jujuy-calor-34-muertes",
+   "cat": "alerta",
+   "volanta": "JUJUY",
+   "titulo": "Calor extremo en Jujuy: murieron 34 adultos mayores en cuatro días",
+   "resumen": "Los contó el SAME entre el 24 y el 27 de diciembre. En las mismas fechas de otros años el promedio era de seis.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas/",
+   "fecha": "2026-12-28T17:32:00-03:00",
+   "angulo": {
+    "pregunta": "¿Tenés un vecino mayor que vive solo? ¿Cómo lo acompañás cuando aprieta el calor?",
+    "datoLocal": "Los cuidados sirven también acá: tomar agua seguido, evitar el sol entre las 10 y las 16 y estar atentos a los mayores. En Rosario se esperan 31 grados este martes.",
+    "ideaNota": "Hablar con un médico de Rosario sobre cómo reconocer a tiempo un golpe de calor"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.todojujuy.com/p/16d79d4b136faaa7b75da97df718b765/adjuntos/227/imagenes/003/496/0003496001/790x0/smart/same-1.jpg",
+     "fuente": "Todo Jujuy",
+     "credito": "Todo Jujuy",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/SFC6XK2WK5HBDM6IJY56IJQ4J4.jpg?auth=eff50c557e9857eacdfd8f815b4844874f415657ad47ca3dd6e2fb9e0bb91712&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Grosby / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.todojujuy.com/p/aa51d841797ec7f3a4ecdd1a9827d684/adjuntos/227/imagenes/003/495/0003495999/1200x675/smart/same-jujuy-1.jpg",
+     "fuente": "Todo Jujuy",
+     "credito": "Todo Jujuy",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-jujuy-calor-34-muertes-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: geralt / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo cuidar a los mayores",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se sabe",
+     "titular": "La mayoría tenía otras enfermedades",
+     "texto": "Según **Pablo Jure**, director del SAME, muchos tenían **diabetes, hipertensión** o desnutrición, y las altas temperaturas agravaron esos cuadros."
+    },
+    {
+     "etiqueta": "Cómo cuidarse",
+     "titular": "Agua, sombra y comidas livianas",
+     "texto": "Salud aconseja **hidratarse seguido**, no exponerse al sol **de 10 a 16**, evitar el alcohol y prestar atención a **mayores, bebés y embarazadas**."
+    }
+   ],
+   "tanda": "2026-12-29-0622",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-rio-grande-incendio-china-franco",
+   "cat": "noticias",
+   "volanta": "TIERRA DEL FUEGO",
+   "titulo": "Murieron una cantante, su hija y su nieto al incendiarse su casa",
+   "resumen": "Leticia “La China” Franco tenía 39 años y era una voz conocida de Río Grande. Con ella estaban Briana, de 11, y Julen, de 4. Los primeros peritajes apuntan a un accidente.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/29/tragedia-en-tierra-del-fuego-una-cantante-su-hija-y-su-nieta-murieron-dentro-de-una-casa-que-se-prendio-fuego/",
+   "fecha": "2026-12-28T21:34:00-03:00",
+   "angulo": {
+    "pregunta": "¿Tenés detector de humo o matafuegos en tu casa?",
+    "datoLocal": "Fue el domingo cerca de las 14, en la Margen Sur de Río Grande. No hay indicios de un delito, aunque falta el informe definitivo.",
+    "ideaNota": "Pedirles a los Bomberos de Rosario consejos para prevenir incendios en casa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/WKK7V6PVSFGOXOHDSGV2SUDOJU.jpeg?auth=5ca069dfd26bf8a7fcb7fc26249123143919e76a7ad1c23c5c1386878084d303&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/3OU4WOVS6FG3HMPMVUBJF4DBI4.jpeg?auth=955d5a79f50d7b329c84caef8b14dafed591466594c9781d8e30dce6d7d01e3f&smart=true&width=1200&height=900&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://delfuegonoticias.com.ar/wp-content/uploads/2026/12/tragedia.png",
+     "fuente": "Del Fuego Noticias",
+     "credito": "Del Fuego Noticias",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-rio-grande-incendio-china-franco-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: automatic6517 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé quién era y qué se investiga",
+   "carrusel": [
+    {
+     "etiqueta": "Quién era",
+     "titular": "Cantaba y también enseñaba",
+     "texto": "Integraba la **Orquesta Municipal Kayén** y daba **clases de canto** en dos espacios culturales. Músicos y vecinos de **Río Grande** la despidieron."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "El fuego empezó en una habitación",
+     "texto": "De forma preliminar se descartaron fallas **eléctricas y de gas**. La puerta estaba **cerrada por dentro**. El juez **Raúl Sahade** ordenó las autopsias."
+    }
+   ],
+   "tanda": "2026-12-29-0622",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-ciudadania-inversion-residencias-tarifas",
+   "cat": "noticias",
+   "volanta": "MIGRACIONES",
+   "titulo": "Ciudadanía por inversión: piden desde US$ 500 mil y cambian tasas",
+   "resumen": "El trámite se podrá empezar antes de poner la plata, con un compromiso formal. Además, sacar la residencia pasa a costar $225.000 para todos los extranjeros.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/29/que-cambia-para-obtener-la-ciudadania-argentina-por-inversion-y-cuanto-costaran-las-residencias/",
+   "fecha": "2026-12-29T04:20:00-03:00",
+   "angulo": {
+    "pregunta": "¿Qué opinás de que se pueda obtener la ciudadanía invirtiendo?",
+    "datoLocal": "Para los extranjeros que viven o estudian en Rosario, la residencia temporaria o permanente cuesta $225.000, sin diferencia para los del Mercosur.",
+    "ideaNota": "Hablar con estudiantes extranjeros de Medicina de la UNR sobre el costo de los papeles"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TC5AKM6PGRG5XNGLPWCNEBLB2Q.png?auth=6722be3a82d596a519564659d22cb83587df85c7a0777944393ab373450bdb5d&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Imagen ilustrativa / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/YTV4VU2UM5F4DCBFSI26RYSBVA.png?auth=9ed5c40bfe52a9e2649d88139931cc4c9055ff4d53241b0fc89587ea826f43b1&smart=true&width=1200&height=768&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/29/m_1798530554_62463.webp",
+     "fuente": "Elonce",
+     "credito": "Elonce",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-ciudadania-inversion-residencias-tarifas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: JoshuaWoroniecki / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los montos y los nuevos precios",
+   "carrusel": [
+    {
+     "etiqueta": "La inversión",
+     "titular": "Dos caminos para pedirla",
+     "texto": "Un aporte de **US$ 500.000** que no se devuelve al obtenerla, o comprar **US$ 1.000.000** en títulos públicos a **7 años**, sin interés, según informó Elonce."
+    },
+    {
+     "etiqueta": "Los trámites",
+     "titular": "Lo que se paga en Migraciones",
+     "texto": "La certificación de residencia sale **$50.000** y el turno preferencial, **$150.000**. Autorizar la salida de un menor cuesta de **$100.000 a $200.000**."
+    }
+   ],
+   "tanda": "2026-12-29-0622",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-empleados-publicos-cinco-anos",
+   "cat": "noticias",
+   "volanta": "EMPLEO PÚBLICO",
+   "titulo": "Quien cobre para dejar el Estado no podrá volver por cinco años",
+   "resumen": "Lo fija el decreto 1540/2026 y corre solo para los acuerdos que se firmen desde ahora en la administración nacional.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/29/el-gobierno-autorizo-la-recontratacion-de-empleados-publicos-que-hayan-sido-desvinculados-pero-impuso-estrictas-condiciones/",
+   "fecha": "2026-12-29T05:21:00-03:00",
+   "angulo": {
+    "pregunta": "¿Te parece bien que haya un plazo para volver a trabajar en el Estado?",
+    "datoLocal": "Alcanza a organismos nacionales, también a los que tienen oficinas en Rosario. No es una regla para empleados municipales ni provinciales.",
+    "ideaNota": "Consultar a gremios estatales de Rosario cuántos trabajadores nacionales aceptaron el retiro"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/NG3COYIBYNFJNBPAO5UDMXS7SQ.jpg?auth=196918fbfec488c3f8b8229f7dbe303e1b7c71105df05204001968354fe91ade&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Teresa Suarez / Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://holasalta.com/wp-content/uploads/2026/12/d681dfbf20fbcc11978e81da4fb94616a1cdfac6cc5d85a5_og.jpg",
+     "fuente": "Hola Salta",
+     "credito": "Hola Salta",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-empleados-publicos-cinco-anos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: markusspiske / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué cambia para los estatales",
+   "carrusel": [
+    {
+     "etiqueta": "La regla",
+     "titular": "Un ingreso por cada dos bajas",
+     "texto": "El esquema **se mantiene**, pero los **retiros voluntarios** y las salidas acordadas no cuentan como bajas para habilitar nuevos ingresos."
+    },
+    {
+     "etiqueta": "Las excepciones",
+     "titular": "Volver antes del año, con permiso",
+     "texto": "Quien cobró una indemnización y quiera regresar antes de los **12 meses** necesita el **aval previo** de la Secretaría de Transformación del Estado."
+    }
+   ],
+   "tanda": "2026-12-29-0622",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-masterchef-eliminada-karina-mazzocco",
+   "cat": "noticias-am",
+   "volanta": "MASTERCHEF",
+   "titulo": "Karina Mazzocco se despidió de MasterChef por un postre fallido",
+   "resumen": "Un trifle con flores comestibles la dejó afuera en la última gala de eliminación del año. Este martes empieza el repechaje.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/29/entre-lagrimas-y-aplausos-quedo-eliminado-un-inesperado-participante-de-masterchef-celebrity/",
+   "fecha": "2026-12-29T00:43:00-03:00",
+   "angulo": {
+    "pregunta": "¿A quién querés ver de vuelta en MasterChef?",
+    "datoLocal": "El repechaje arranca este martes y Mazzocco puede volver a competir.",
+    "ideaNota": "Pedirle a un pastelero rosarino que explique cómo sale bien un trifle"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/DEKCOMK2NVGTHDMUL45BHU7DOU.jpg?auth=d958a1a188f17024f81b0496ee2f7a258711df172960a5c84c19c3db7d364393&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Telefe / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/gala-de-eliminacion-de-masterchef-AVA6TKPTEBB6FPG4UNQH3TLSR4.jpeg?auth=bd40e7b582cbe41b57d0f4d65659a680bb1d811f19fddfe67ee6b67eb64acc7f&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Telefe / La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.telebajocero.com/p/f526607dca36a23c4a891f9be29505e5/adjuntos/225/imagenes/000/948/0000948833/1200x675/smart/karina-mazzocco-deslumbra-masterchef-sus-canelones-y-martitegui-advierte-sus-rivales.jpg",
+     "fuente": "Tele Bajo Cero",
+     "credito": "Telefe / Tele Bajo Cero",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-masterchef-eliminada-karina-mazzocco-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: real-napster / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué falló y quiénes vuelven",
+   "carrusel": [
+    {
+     "etiqueta": "La gala",
+     "titular": "Pocas flores y mucho chocolate",
+     "texto": "**Damián Betular** y **Germán Martitegui** marcaron errores de técnica y exceso de **ganache**. **Luck Ra** también quedó entre los peores de la noche."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Caras nuevas en la última chance",
+     "texto": "Se suman **María Susini**, **Adriana Brodsky** y **Coco Sily**. Quedaron **13 participantes** en carrera."
+    }
+   ],
+   "tanda": "2026-12-29-0622",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-wanda-nara-vende-mansion-nordelta",
+   "cat": "noticias-am",
+   "volanta": "WANDA NARA",
+   "titulo": "Wanda vende su mansión de Nordelta: pediría US$ 3,2 millones",
+   "resumen": "En la tele dicen que la había pagado cerca de 6 millones en 2025, un dato sin confirmar. Ella contó que la vende porque compró otra casa cerca.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/29/wanda-nara-puso-en-venta-su-mansion-de-nordelta-a-mitad-de-precio-la-palabra-de-la-conductora/",
+   "fecha": "2026-12-28T23:38:00-03:00",
+   "angulo": {
+    "pregunta": "¿Vivirías en un barrio cerrado si pudieras elegir?",
+    "datoLocal": "Según lo que se dijo en América TV, el precio se podría negociar hasta los 2,8 millones de dólares.",
+    "ideaNota": "Recorrer inmobiliarias de Funes y averiguar cuánto cuesta la casa más cara en venta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/BPXIJ2Z6QNAH5AEEUQTDSNICHY.png?auth=0a41f36cdb038b75f1a053e7a584dc9e6e3efa3fb113fd51154d53d21c38eb28&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.paparazzi.com.ar/wp-content/uploads/2026/12/Wanda-Nara-casa-1052x630.jpg",
+     "fuente": "Paparazzi",
+     "credito": "Paparazzi",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-wanda-nara-vende-mansion-nordelta-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Aquilatin / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí cómo es la casa por dentro",
+   "carrusel": [
+    {
+     "etiqueta": "La casa",
+     "titular": "Tres pisos con salida al río",
+     "texto": "Son **2.410 m²** sobre el **río Luján**, con amarra propia. Tiene **cinco dormitorios**, **doce baños**, dos piletas, ascensor y cava."
+    },
+    {
+     "etiqueta": "Las versiones",
+     "titular": "Por qué se muda",
+     "texto": "En **SQP**, Sabrina Rojas dijo que **se siente observada**. A **Laura Ubfal**, en cambio, Wanda le explicó que ya tiene **otra propiedad** en la zona."
+    }
+   ],
+   "tanda": "2026-12-29-0622",
+   "soloRedes": false,
+   "primicia": false
+  },
   {
    "id": "2026-12-29-microtrafico-mujer-se-presento-pdi",
    "cat": "noticias",
@@ -442,71 +945,6 @@
    ]
   },
   {
-   "id": "2026-12-28-fondo-hidrico-letras",
-   "cat": "noticias",
-   "volanta": "INUNDACIONES",
-   "titulo": "Fondo contra inundaciones: 85% está en letras del Tesoro, según CEPA",
-   "resumen": "El centro de estudios dice que 15 de las 24 obras que se pagan con ese dinero están frenadas, suspendidas o dadas de baja. Las notas consultadas no traen respuesta del Gobierno.",
-   "fuente": "Infocielo",
-   "url": "https://www.infocielo.com/santa-fe/inundaciones-en-el-litoral-denuncian-que-el-gobierno-paralizo-obras-hidricas-y-destino-el-85-del-fondo-a-letras-del-tesoro",
-   "fecha": "2026-12-28T14:53:00-03:00",
-   "tanda": "2026-12-28-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué obra contra el agua hace falta en tu zona?",
-    "datoLocal": "En Santa Fe, el informe marca frenado el acueducto San Javier-Tostado, con 90% de avance, y rescindidas las obras en los Bajos Submeridionales.",
-    "ideaNota": "Pedirle a la Provincia la lista de obras hídricas nacionales pendientes en el sur santafesino"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/nino-2026-3-1-1067x658.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://neahoy.com/wp-content/uploads/2026/12/Inundaciones-apuntan-que-hay-15-obras-hidricas-paradas-y-340-mil-millones-sin-ejecutar-por-Nacion.webp",
-     "fuente": "NEA Hoy",
-     "credito": "Prefectura Naval",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798483914654/sites/rosario3/img/2026/12/28/inundaciones_karina.jpg_795919791.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-fondo-hidrico-letras-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ziggy_306 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los números del informe",
-   "carrusel": [
-    {
-     "etiqueta": "La plata",
-     "titular": "De cada $100, $23 fueron a obras",
-     "texto": "Es lo que calcula CEPA entre **2024 y mayo de 2026**. Al 1 de junio el fondo tenía **$339.993 millones** y se nutre del **impuesto a los combustibles**."
-    },
-    {
-     "etiqueta": "Quién lo dice",
-     "titular": "Un centro ligado a la oposición",
-     "texto": "Entre quienes conducen **CEPA** está la diputada peronista **Julia Strada**. El trabajo usa **datos oficiales** de Nación."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-clasico-ascenso-localia",
    "cat": "deporte",
    "volanta": "ASCENSO",
@@ -560,144 +998,6 @@
      "etiqueta": "El antecedente",
      "titular": "El último fue goleada charrúa",
      "texto": "El **13 de septiembre**, en el Gabino Sosa, Central Córdoba le ganó **3 a 0** a Argentino. La revancha de 2027 sería en el **Olaeta**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-boca-palacios-alvarez-frenados",
-   "cat": "deporte",
-   "volanta": "BOCA",
-   "titulo": "Boca, sin refuerzos a días de arrancar: se enfrió lo de Palacios",
-   "resumen": "Estudiantes pide cerca de 5 millones de dólares y el club de la Ribera ofreció unos 4. Tampoco hay acuerdo con Argentinos por Francisco Álvarez.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/29/las-novedades-del-mercado-de-pases-de-boca-juniors-la-salida-que-puede-destrabar-un-refuerzo-y-la-negociacion-que-se-complico/",
-   "fecha": "2026-12-28T22:57:00-03:00",
-   "tanda": "2026-12-28-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A quién traerías si manejaras el mercado de Boca?",
-    "datoLocal": "La pretemporada empieza el 2 de enero. Es un mercado en el que Central y Newell’s también buscan refuerzos.",
-    "ideaNota": "Preguntarles a hinchas de Boca en Rosario qué puesto hay que reforzar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/IVFZDB5I4JHMNKFFSAVTTUVZTI.JPG?auth=c8253ce928574c8c15aa2d17140c17af6e4e71e668b38700debeb015385393a2&smart=true&width=1200&height=819&quality=85",
-     "fuente": "Infobae",
-     "credito": "REUTERS / Sergio Moraes",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/BMDWNQ34RNBWFO7B7XY3DIV7IE.jpg?auth=e0599e33c45c8d2b4bdf2798c55c8d9d19e4dbaa261ab41c98b2a69ba5adf15a&smart=true&width=1080&height=1350&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.urgente24.com/p/8a1f727023d9ef492c8aadabe2eebc9c/adjuntos/319/imagenes/003/528/0003528024/1200x0/smart/tiago-palacios-estudiantes.png",
-     "fuente": "Urgente24",
-     "credito": "X @EdelpOficial / Urgente24",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-boca-palacios-alvarez-frenados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá qué traba cada negociación",
-   "carrusel": [
-    {
-     "etiqueta": "Palacios",
-     "titular": "“Muy frío”, pero no cerrado",
-     "texto": "Así lo describió **Agustín Alayes**, de Estudiantes. El Pincha quiere incluir a **Milton Giménez** y Boca no acepta. También hay interés de **Turquía** y Grecia."
-    },
-    {
-     "etiqueta": "Álvarez",
-     "titular": "La diferencia es del doble",
-     "texto": "Boca puso algo más de **3 millones** de dólares y Argentinos pretende unos **6**. La salida de **Lucas Blondel** podría acercar a las partes."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-rochet-inter-miami",
-   "cat": "deporte",
-   "volanta": "INTER MIAMI",
-   "titulo": "Rochet, a un paso de ser el nuevo arquero del equipo de Messi",
-   "resumen": "El uruguayo de 33 años deja Internacional de Porto Alegre y llegaría libre, con contrato hasta junio de 2028. El club de Miami todavía no lo anunció, según lo publicado.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
-   "fecha": "2026-12-28T17:25:00-03:00",
-   "tanda": "2026-12-28-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gusta Rochet para cuidarle el arco a Messi?",
-    "datoLocal": "Sería compañero del rosarino Lionel Messi, que está de vacaciones en Funes.",
-    "ideaNota": "Repasar con hinchas rosarinos qué le falta al Inter Miami de Messi"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/2A4XWZ5QXAQHEUPYBI7W3BO24Y.jpg?auth=5b17660750269d99716961cbb78f76dae18ee34a74b767e2e6d600279d50a970&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "REUTERS / Carla Carniel",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/CRES7FVM3REVHEFGWIP6LB5POE.jpg?auth=b27c5d51c869c2b7176dfc6923ef48d3d57efd619fa8fcc8d173f8dd74f2c918&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Nelson Almeida / AFP",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/HaV2BIlX0AA62hq.jpg?w=1200&h=630&crop=1",
-     "fuente": "Diario Río Negro",
-     "credito": "Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.elobservador.com.uy/p/0965c018fac43e145c187859b7bf6843/adjuntos/362/imagenes/100/520/0100520701/1000x0/smart/20240713-sergio-rochet-la-seleccion-uruguay-previo-al-partido-canada-la-copa-america-2024.jpg",
-     "fuente": "El Observador",
-     "credito": "@Uruguay / El Observador",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-rochet-inter-miami-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: KeithJJ / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé su historia con River y Boca",
-   "carrusel": [
-    {
-     "etiqueta": "El recuerdo",
-     "titular": "El penal que sufrió River",
-     "texto": "En la **Libertadores 2023** metió el penal que eliminó al Millonario en octavos. Un año antes, su nombre había sonado en **Boca y River**."
-    },
-    {
-     "etiqueta": "Su presente",
-     "titular": "Pocos partidos y lesiones",
-     "texto": "En 2026 atajó **17 veces**, recibió **19 goles** y su equipo descendió en Brasil. En el **Mundial** fue suplente de Muslera y jugó 45 minutos."
     }
    ]
   },
@@ -1214,71 +1514,6 @@
    ]
   },
   {
-   "id": "2026-12-28-lautaro-teruel-domiciliaria",
-   "cat": "noticias",
-   "volanta": "JUSTICIA",
-   "titulo": "Lautaro Teruel, condenado por abuso, irá 35 días a domiciliaria",
-   "resumen": "El hijo de uno de Los Nocheros cumple 12 años de prisión en Salta. El juez la otorgó por una arteria obstruida en la pierna izquierda; la medida es provisoria.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/arresto-domiciliario-para-lautaro-teruel-por-problemas-de-salud-en-su-pierna-izquierda_625699",
-   "fecha": "2026-12-28T20:31:00-03:00",
-   "tanda": "2026-12-28-2120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué opinás de la domiciliaria por motivos de salud?",
-    "datoLocal": "El plazo es de 35 días y puede sumar otros 30 si se demora la evaluación médica.",
-    "ideaNota": "Consultar a un penalista de Rosario cuándo corresponde una domiciliaria por salud y quién la controla"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/a1cca202-680d-498f-8f96-75cd4174c5c3.jpg?width=1200&height=685",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/lautaro-teruel-cumple-condena-a-12-anos-de-prision-YZNRBI6FBNCRJNDDYUV3WRM3IU.jpg?auth=2c6dfa5845ddddaba92cbd85802b1c3f70b0c85e64bc75e43750083365211435&width=1023",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/marcos-lautaro-teruel-fue-condenado-por-abusos-sexuales-3H6YOSFP7RHCNDDSYGSWLDSPDA.jpg?auth=3e859c6b7d69ea06a374322cae657cc1580efc5f21e56bfd9b38ce465485aea8&width=767",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-lautaro-teruel-domiciliaria-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé las condiciones que le pusieron",
-   "carrusel": [
-    {
-     "etiqueta": "Las condiciones",
-     "titular": "Tobillera y custodia",
-     "texto": "Va a tener **tobillera electrónica** y, hasta que se la coloquen, **policía las 24 horas**. Una junta médica dirá si necesita una operación urgente."
-    },
-    {
-     "etiqueta": "La condena",
-     "titular": "Quedó firme en 2025",
-     "texto": "Lo sentenciaron en **octubre de 2021** por abusos sexuales contra **dos víctimas**. La **Corte Suprema** rechazó su último recurso en junio de 2025."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-lo-celso-central-visita",
    "cat": "deporte",
    "volanta": "CENTRAL",
@@ -1490,144 +1725,6 @@
    ]
   },
   {
-   "id": "2026-12-28-la-plata-femicidio-san-carlos",
-   "cat": "noticias",
-   "volanta": "LA PLATA",
-   "titulo": "Mataron a balazos a una mujer en La Plata y hallaron muerto al acusado",
-   "resumen": "Fue este lunes en el barrio San Carlos. La Justicia lo investiga como femicidio seguido de suicidio; la víctima todavía no fue identificada.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/28/brutal-femicidio-en-la-plata-mato-a-una-mujer-a-balazos-le-confeso-el-crimen-a-su-sobrino-y-se-suicido/",
-   "fecha": "2026-12-28T19:15:00-03:00",
-   "tanda": "2026-12-28-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué falta para prevenir la violencia de género?",
-    "datoLocal": "En la Argentina, dos de cada tres casos registrados este año fueron cometidos por parejas o exparejas.",
-    "ideaNota": "Hablar con organizaciones de Rosario que acompañan a mujeres en situación de violencia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.0221.com.ar/p/a1b32e57dad2bbdaf4294ad4743dbc0a/adjuntos/357/imagenes/100/309/0100309943/1400x0/smart/femicidio-san-carlos-9.jpeg",
-     "fuente": "0221",
-     "credito": "AGLP / 0221",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.0221.com.ar/p/f39094ef28fd4bb7eff9e43a2b7b4685/adjuntos/357/imagenes/100/309/0100309939/1400x0/smart/femicidio-san-carlos-5.jpeg",
-     "fuente": "0221",
-     "credito": "AGLP / 0221",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/UUZYWZTRSVFEDLKMPWJQYJWP4Q.jpeg?auth=aac6736e78ab69ccb7916e2caa5ab49f60a364d087fa7ace6bbebda36255dfd2&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-la-plata-femicidio-san-carlos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué se investiga",
-   "carrusel": [
-    {
-     "etiqueta": "La causa",
-     "titular": "Falta confirmar el vínculo",
-     "texto": "Una vecina escuchó al menos **tres disparos**. El sospechoso, de **50 años**, apareció a unas **cuatro cuadras**. Habría tenido una relación con ella, pero no está confirmado."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "281 víctimas en once meses",
-     "texto": "Es el registro del observatorio **Ahora Que Sí Nos Ven** entre enero y noviembre. En el **66,5%** de los casos, el autor fue la **pareja o la expareja**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-kicillof-intendentes-paso-reelecciones",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "Kicillof confirmó que habrá PASO y pateó el debate por reelecciones",
-   "resumen": "Se lo dijo a unos 40 intendentes de su espacio en La Plata. La discusión sobre si los jefes comunales pueden volver a presentarse queda para febrero.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/28/kicillof-les-dijo-a-sus-intendentes-que-las-reelecciones-se-discutiran-en-febrero-y-ratifico-que-habra-paso/",
-   "fecha": "2026-12-28T17:13:00-03:00",
-   "tanda": "2026-12-28-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Los intendentes deberían tener límite de mandatos?",
-    "datoLocal": "Son reglas bonaerenses y no cambian la elección en Rosario, pero marcan el armado del peronismo para 2027.",
-    "ideaNota": "Comparar las reglas de reelección de intendentes en Santa Fe y en Buenos Aires"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/LQ55VJPFQFEHVGMX6TII6BWZ4E.jpg?auth=dccfec014a920de72c91ead5aee161503c78b69e3c569be33117b81526ff7994&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infoplatense.com.ar/wp-content/uploads/40intendentes-e1798493023933.png",
-     "fuente": "InfoPlatense",
-     "credito": "InfoPlatense",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/CWLDLM2RAZFYVM7XJH6SYDZ4L4.png?auth=6ebc87ac9925acbd239d3a101d65a772343eec77c067b61673e471943d3c0972&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ZJ37JXKNJZB3XK3BZFFC4TLZK4.jpeg?auth=11bbc4a5771ce205e1a80e9b366f6584c59e64f25f00de6087487fed5b869aba&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-kicillof-intendentes-paso-reelecciones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: planet_fox / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate a cuántos les afecta",
-   "carrusel": [
-    {
-     "etiqueta": "Lo que está en juego",
-     "titular": "Más de 80 no podrían repetir",
-     "texto": "Es el número de jefes comunales que quedarían afuera si **no cambia la ley**. El espacio de **Massa** rechaza la reelección sin límite."
-    },
-    {
-     "etiqueta": "La carrera nacional",
-     "titular": "No confirmó su candidatura",
-     "texto": "Kicillof dio por empezado el año de **las candidaturas** y avisó que no cualquier peronista le gana a **Milei**. Sobre la suya **no dio precisiones**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-ficcadenti-diez-anos-di-maria",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1831,71 +1928,6 @@
    ]
   },
   {
-   "id": "2026-12-28-coronda-mulas-cocaina-pareja",
-   "cat": "noticias",
-   "volanta": "POLICIALES",
-   "titulo": "Acusan a un preso de Coronda y su pareja por entrar cocaína al penal",
-   "resumen": "La Fiscalía dice que ella les pagaba a mujeres para llevar la droga escondida en las visitas. Los dos quedaron 120 días en prisión preventiva.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/policiales/un-preso-y-su-pareja-les-pagaban-a-mulas-que-ingresaban-cocaina-al-penal-de-coronda-fueron-imputados-20261228-0058.html",
-   "fecha": "2026-12-28T16:47:00-03:00",
-   "tanda": "2026-12-28-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué controles harían falta en las cárceles?",
-    "datoLocal": "El punto de venta que investigan funcionaba en una casa de Empalme Graneros; los vecinos lo denunciaban desde marzo.",
-    "ideaNota": "Consultar a la Provincia cuántos ingresos de droga detectaron los escáneres en 2026"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798487392254/sites/rosario3/img/2023/02/10/carcel_de_coronda.jpeg_1825222445.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lt10.com.ar/multimedia/in1798489481656.jpeg",
-     "fuente": "LT10",
-     "credito": "LT10",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2023/12/04/3C61anCTh_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-coronda-mulas-cocaina-pareja-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Falkenpost / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo era la maniobra",
-   "carrusel": [
-    {
-     "etiqueta": "La maniobra",
-     "titular": "Pagaban $100 mil por viaje",
-     "texto": "Según la acusación, las mujeres simulaban vínculos con internos del **pabellón 2**. Cobraban **$100 mil** y el remís iba incluido."
-    },
-    {
-     "etiqueta": "La plata",
-     "titular": "Más de $18 millones en una cuenta",
-     "texto": "Es lo que recibió la mujer por transferencias entre **junio y octubre**. Los investigadores lo vinculan con la venta. Son **imputaciones**, no condenas."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-messi-mate-reposera-funes",
    "cat": "viral",
    "volanta": "MESSI",
@@ -2006,63 +2038,6 @@
      "etiqueta": "El norte",
      "titular": "Clorinda ya superó la marca del 83",
      "texto": "El río **Paraguay** pasó ahí los registros de **1983**. El INA pide mantener las defensas y no construir en zonas inundables."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-cancilleria-no-viajar-cuba",
-   "cat": "ahora",
-   "volanta": "PAÍS",
-   "titulo": "Cuba: el Gobierno pide a los argentinos que no viajen a la isla",
-   "resumen": "La Cancillería ratificó la recomendación por el riesgo de una escalada militar con Estados Unidos. También expresó apoyo a la libertad del pueblo cubano.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/cancilleria-cuestiono-la-dictadura-que-padecen-los-cubanos-y-pidio-a-los-argentinos-no-viajar-a-la-isla-20261228-0059.html",
-   "fecha": "2026-12-28T16:52:00-03:00",
-   "tanda": "2026-12-28-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenías un viaje a Cuba planeado?",
-    "datoLocal": "Quien tenga familiares allá puede pedir asistencia a la Sección Consular en La Habana.",
-    "ideaNota": "Consultar en agencias de Rosario qué pasa con los pasajes a Cuba ya vendidos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798488290007/sites/rosario3/img/2026/12/28/cuba.jpg_982625323.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/dN5ePxtwk8nb85O5czr5tVR856iF9NmevPv8uNKKdFU/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvODU5LzAwMDE4NTk2NzIuanBlZw",
-     "fuente": "MDZ",
-     "credito": "Presidencia / MDZ",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-cancilleria-no-viajar-cuba-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Falkenpost / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé dónde pedir ayuda",
-   "carrusel": [
-    {
-     "etiqueta": "Los contactos",
-     "titular": "Hay una guardia en La Habana",
-     "texto": "El teléfono es **+53 5 286 8055** y el correo, **consulares_ecuba@mrecic.gov.ar**. Atiende la Sección Consular de la Embajada argentina."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "Una postura distinta a la de Brasil",
-     "texto": "**Brasil**, Francia, Rusia y China condenaron el ataque. La Argentina se alineó con **Estados Unidos**. Cuba rompió relaciones con ese país."
     }
    ]
   },
