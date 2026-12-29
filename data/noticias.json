@@ -1,7 +1,560 @@
 {
- "actualizado": "2026-12-29T09:19:27-03:00",
- "tanda": "2026-12-29-0919",
+ "actualizado": "2026-12-29T10:19:25-03:00",
+ "tanda": "2026-12-29-1019",
  "items": [
+  {
+   "id": "2026-12-29-pami-residentes-paro",
+   "cat": "ahora",
+   "volanta": "PAMI",
+   "titulo": "Residentes del Pami Rosario paran 24 horas desde las 11",
+   "resumen": "Es la segunda medida en siete días por los sueldos. Alcanza a los dos policlínicos de la ciudad, con las urgencias cubiertas.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/medicos-residentes-del-pami-vuelven-al-paro-reclamo-recomposicion-salarial-n10300026.html",
+   "fecha": "2026-12-29T09:01:00-03:00",
+   "angulo": {
+    "pregunta": "¿Tenías turno hoy en el Pami? Contanos qué te dijeron",
+    "datoLocal": "Si te atendés en los policlínicos del Pami, hoy funcionan con guardias mínimas y urgencias. La concentración es en Sarmiento 455.",
+    "ideaNota": "Ir a Sarmiento 455 y preguntarles a residentes y afiliados cómo es un día en el policlínico"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/reclamo-medicos-pami-medicos-residentes.jpeg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/1e5e4aa2b79483b9b0c1215624e1a339/adjuntos/203/imagenes/101/396/0101396707/1200x675/smart/corte-luz-pami-1jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital / archivo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/824aa19e-943a-43e2-8997-671f64fd644a.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-pami-residentes-paro-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Bru-nO / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto dicen que cobran por hora",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Un solo aumento en el año",
+     "texto": "Son unos **150 residentes**. Cuentan que la última suba fue del **2% en febrero** y que cobran entre **$2.500 y $5.000** la hora."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Podría haber otra medida",
+     "texto": "Trabajan entre **50 y 100 horas** por semana y no cobran aguinaldo, según su vocero. Si no hay respuesta, plantearán **otra protesta**."
+    }
+   ],
+   "tanda": "2026-12-29-1019",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-la-reina-baigorria",
+   "cat": "noticias",
+   "volanta": "BAIGORRIA",
+   "titulo": "La Reina compró un terreno en Baigorria para un centro comercial",
+   "resumen": "El supermercado rosarino suma otra sucursal, con locales, comida y entretenimiento. No tiene fecha: la empresa habla de algunos años.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/negocios/el-supermercado-la-reina-anuncio-una-nueva-expansion-granadero-baigorria-n10300018.html",
+   "fecha": "2026-12-29T08:39:00-03:00",
+   "angulo": {
+    "pregunta": "¿Qué te gustaría que tenga el nuevo centro comercial?",
+    "datoLocal": "El predio está en San Martín y Silvestre Begnis, en Granadero Baigorria.",
+    "ideaNota": "Recorrer la esquina y preguntarles a vecinos y comerciantes de Baigorria qué esperan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/LA-REINA.jpg",
+     "fuente": "ON24",
+     "credito": "ON24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://static.wixstatic.com/media/27dad6_fbd90f2fc3554455bdc9c0ca763df294~mv2.png/v1/fill/w_980,h_551,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/27dad6_fbd90f2fc3554455bdc9c0ca763df294~mv2.png",
+     "fuente": "El Ojo Info",
+     "credito": "El Ojo Info",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/24c1b68535d1d76456b2d4bad18fbe5a/adjuntos/203/imagenes/103/618/0103618608/supermercado.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-la-reina-baigorria-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ElasticComputeFarm / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué va a tener y dónde",
+   "carrusel": [
+    {
+     "etiqueta": "El proyecto",
+     "titular": "Súper, locales y gastronomía",
+     "texto": "Va en **San Martín y Silvestre Begnis**. Suma un supermercado con estacionamiento, otros locales, **gastronomía** y un espacio de entretenimiento."
+    },
+    {
+     "etiqueta": "El empleo",
+     "titular": "Cuántos puestos calculan",
+     "texto": "Estiman cerca de **100 empleos directos** y **200 indirectos**. La cadena ya había salido de Rosario con su local de **Funes**, en 2023."
+    }
+   ],
+   "tanda": "2026-12-29-1019",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-consulta-vecinal-grandes-obras",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "¿Los vecinos podrían frenar una torre? El proyecto en el Concejo",
+   "resumen": "El concejal Leonardo Caruana impulsa una consulta obligatoria a quienes viven cerca de los grandes desarrollos. Es una iniciativa: no está aprobada.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/proponen-una-consulta-ciudadana-obligatoria-antes-de-aprobar-grandes-desarrollos-inmobiliarios-en-rosario-pid2575838",
+   "fecha": "2026-12-29T09:43:00-03:00",
+   "angulo": {
+    "pregunta": "¿Los vecinos deberían poder frenar una obra grande?",
+    "datoLocal": "Opinarían quienes viven a menos de 250 metros del terreno donde se quiere construir.",
+    "ideaNota": "Hablar con vecinos que viven al lado de una obra grande y con un desarrollador"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-29-094325-6b33ab0a492f4.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c89cb1ca-8f88-4dbc-b6f7-59144cf2a510.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-consulta-vecinal-grandes-obras-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: analogicus / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo sería la votación",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo sería",
+     "titular": "El 67% podría decir que no",
+     "texto": "Se convocaría a vecinos a menos de **250 metros**. Si el **67%** de los convocados se opone, la obra no avanza."
+    },
+    {
+     "etiqueta": "Qué obras",
+     "titular": "Solo las más grandes",
+     "texto": "Alcanzaría a terrenos de más de **5.000 m²**, o de **3.000 m²** con construcciones de **7.500 m²**. También pide presentar los planes en los distritos."
+    }
+   ],
+   "tanda": "2026-12-29-1019",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-vuelco-arroyo-seco",
+   "cat": "noticias",
+   "volanta": "ARROYO SECO",
+   "titulo": "Un auto volcó en la autopista a Buenos Aires: hay un herido",
+   "resumen": "El Peugeot 208 terminó sobre la colectora, a la altura de Arroyo Seco. Iban tres personas y el conductor quedó demorado.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/sociedad/un-peugeot-208-volco-a-la-altura-de-arroyo-seco-y-uno-de-sus-ocupantes-sufrio-heridas_625740",
+   "fecha": "2026-12-29T06:42:00-03:00",
+   "angulo": {
+    "pregunta": "¿Cómo ves la autopista a Buenos Aires de noche?",
+    "datoLocal": "Fue en el kilómetro 263, mano a Buenos Aires, un tramo que muchos rosarinos usan para ir a la Costa.",
+    "ideaNota": "Recorrer el tramo de Arroyo Seco con un especialista en seguridad vial antes del recambio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/2ef7c49a-61dc-4a39-ab0e-1b649e384a95.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/siniestro-vial-autopista-rosario-bsas-1024x472-jpeg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-vuelco-arroyo-seco-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: flo222 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo quedó el auto",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Lunes a la noche, kilómetro 263",
+     "texto": "Fue cerca de las **22:10**. Un ocupante de **31 años** sufrió un golpe en la cara y una médica sugirió llevarlo al hospital **Gamen**."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Investigan por qué volcó",
+     "texto": "El conductor, también de **31 años**, perdió el control por motivos que se investigan. Interviene la **Fiscalía de Flagrancia**."
+    }
+   ],
+   "tanda": "2026-12-29-1019",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-marcha-cuba-plaza-san-martin",
+   "cat": "ahora",
+   "volanta": "HOY 18 H",
+   "titulo": "Marcha en Rosario contra el ataque a Cuba: a qué hora y dónde",
+   "resumen": "La convoca el Comité de Solidaridad con Cuba. Sale de plaza San Martín y termina en la sede de la Fundación Libertad.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/convocan-a-movilizarse-este-martes-en-rosario-contra-el-bombardeo-de-estados-unidos-a-cuba/",
+   "fecha": "2026-12-29T09:55:00-03:00",
+   "angulo": {
+    "pregunta": "¿Qué opinás de lo que está pasando en Cuba?",
+    "datoLocal": "Si andás por el centro a las 18, tenelo en cuenta: arranca en plaza San Martín. La nota no detalla cortes de calle.",
+    "ideaNota": "Cubrir la marcha y sumar la voz de cubanos que viven en Rosario, con miradas distintas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-09.40.15.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.notaalpie.com.ar/wp-content/uploads/2026/12/Cuba-EE.UU_.webp",
+     "fuente": "Nota al Pie",
+     "credito": "Nota al Pie",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-marcha-cuba-plaza-san-martin-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Falkenpost / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate del recorrido y quiénes van",
+   "carrusel": [
+    {
+     "etiqueta": "La cita",
+     "titular": "A las 18, en plaza San Martín",
+     "texto": "La concentración es **este martes a las 18**. Desde ahí van hasta la **Fundación Libertad**."
+    },
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Qué piden los que convocan",
+     "texto": "Rechazan el **ataque de Estados Unidos** y el apoyo del gobierno argentino. Referentes del **PTS** y de Pan y Rosas llamaron a sumarse."
+    }
+   ],
+   "tanda": "2026-12-29-1019",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-ovando-mejor-sub20-cies",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Ovando, el Sub 20 mejor puntuado del mundo fuera de la elite",
+   "resumen": "El defensor de Central sacó la nota más alta en un informe del CIES que analizó 68 ligas, sin contar las cinco grandes de Europa.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/deportes-rosario/ignacio-ovando-el-sub-20-con-mejor-rendimiento-del-mundo-fuera-de-las-cinco-grandes-ligas_625747",
+   "fecha": "2026-12-29T07:28:00-03:00",
+   "angulo": {
+    "pregunta": "Canallas: ¿lo venderían ahora o lo aguantan para la Copa?",
+    "datoLocal": "Juega en Central y llegó a las inferiores del club en 2018.",
+    "ideaNota": "Buscar a quienes lo formaron en las inferiores de Central y contar su llegada desde Gualeguaychú"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/12/25/900/0/ignacio-ovando-2380571.png",
+     "fuente": "442",
+     "credito": "442 / Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/8e3cf6f7-72e6-406a-a36d-118f5a303fc2.jpg?width=1200&height=671",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e13869d91b93ae022c038e37ef558255/adjuntos/203/imagenes/102/967/0102967961/1200x675/smart/image-42.jpg",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-ovando-mejor-sub20-cies-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá a quiénes dejó atrás",
+   "carrusel": [
+    {
+     "etiqueta": "El puntaje",
+     "titular": "85,7 sobre 100",
+     "texto": "Es la nota **más alta** del informe. Se midió a nacidos **desde 2007** con al menos **900 minutos** entre enero y noviembre."
+    },
+    {
+     "etiqueta": "Los otros",
+     "titular": "También hay pibes de Boca y River",
+     "texto": "Se destacaron **Tomás Aranda** (85) y **Leonel Flores** (84,8), de Boca, y **Tobías Andrada** (83,6), de River."
+    }
+   ],
+   "tanda": "2026-12-29-1019",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-destinos-verano-rosarinos",
+   "cat": "noticias-am",
+   "volanta": "VERANO",
+   "titulo": "Mar del Plata, Carlos Paz y Merlo: a dónde van los rosarinos",
+   "resumen": "Las agencias de viaje de la ciudad notaron un repunte en diciembre y pasaron precios de referencia.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/mar-del-plata-carlos-paz-y-merlo-los-destinos-elegidos-por-los-rosarinos-para-el-verano_625746",
+   "fecha": "2026-12-29T07:16:00-03:00",
+   "angulo": {
+    "pregunta": "¿Mar, sierras o te quedás en Rosario?",
+    "datoLocal": "Los precios los dio la asociación que reúne a las agencias rosarinas (ARAV).",
+    "ideaNota": "Preguntar en la Terminal a dónde viajan y cuánto gastan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.mdphoy.com/wp-content/uploads/2026/11/y3X4CytmE3_2000x1500__2.jpg",
+     "fuente": "Mdphoy",
+     "credito": "Diego Izquierdo / Mdphoy",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/23a54d87-68ee-403e-a85a-414bcb716796.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-destinos-verano-rosarinos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: fer4001 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto sale cada paquete",
+   "carrusel": [
+    {
+     "etiqueta": "En colectivo",
+     "titular": "Cinco noches en Mar del Plata",
+     "texto": "Arranca en unos **$400 mil**, con media pensión y hotel de **2 estrellas**."
+    },
+    {
+     "etiqueta": "En avión",
+     "titular": "Una semana, con más categoría",
+     "texto": "Un paquete de **7 noches** en hotel de 3 o 4 estrellas, con vuelo, ronda los **$800 mil**."
+    }
+   ],
+   "tanda": "2026-12-29-1019",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-ritual-ayahuasca-traslasierra",
+   "cat": "noticias",
+   "volanta": "CÓRDOBA",
+   "titulo": "Irrumpieron en un ritual con ayahuasca: nueve detenidos",
+   "resumen": "Fue en Traslasierra, en el complejo que visitó en noviembre el exvoleibolista Facundo Conte. Él no está detenido ni señalado en la causa.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/sucesos/tierrasagrada-facundoconte-ayahuasca-cordoba-narcotrafico-fuerzapolicialantinarcotrafico-detenidos_0_rlPTexbhXj.html",
+   "fecha": "2026-12-29T07:26:00-03:00",
+   "angulo": {
+    "pregunta": "¿Qué pensás de los retiros espirituales con ayahuasca?",
+    "datoLocal": "Traslasierra es una zona de Córdoba muy elegida para vacacionar. El operativo incluyó La Población, Nono y Villa Dolores.",
+    "ideaNota": "Consultar a un toxicólogo de Rosario por los riesgos de estas sustancias"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/28/b4I4AovwWA_0x1000__detail.jpg",
+     "fuente": "Vía País",
+     "credito": "Vía País",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/29/fyLo03Rlt_450x680__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/11/18/WDUp6OsDt_1300x655__2.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-ritual-ayahuasca-traslasierra-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: lopezdiegog / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué encontraron",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "Quince allanamientos",
+     "texto": "La policía antinarcóticos de Córdoba investigaba a **dos organizaciones** y detuvo a **nueve personas**, por presunta venta de drogas."
+    },
+    {
+     "etiqueta": "Lo secuestrado",
+     "titular": "Plantas, hongos y armas",
+     "texto": "Se llevaron **276 gramos de ayahuasca**, **50 plantas** de cannabis, hongos alucinógenos, armas y casi **$8 millones** en efectivo."
+    }
+   ],
+   "tanda": "2026-12-29-1019",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-river-inter-miami-entradas",
+   "cat": "deporte",
+   "volanta": "MESSI",
+   "titulo": "Messi en el Monumental: desde hoy hay otra tanda de entradas",
+   "resumen": "River recibe al Inter Miami el martes 19 de enero. Esta etapa es para socios y Somos River; lo que quede irá al público general.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
+   "fecha": "2026-12-29T08:48:00-03:00",
+   "angulo": {
+    "pregunta": "¿Viajarías a Buenos Aires para ver a Messi?",
+    "datoLocal": "El rosarino, que pasa sus vacaciones en Funes, vuelve a jugar en el país. La popular más barata cuesta $70.000.",
+    "ideaNota": "Buscar rosarinos que ya tengan entrada y sacar la cuenta de cuánto sale el viaje completo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/11/02/900/0/lionel-messi-en-inter-miami-2359783.jpg",
+     "fuente": "442",
+     "credito": "442 / Perfil",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/03/20/900/0/estadio-monumental-2207207.jpg",
+     "fuente": "442",
+     "credito": "442 / Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://fotos.perfil.com//2026/10/07/900/0/lionel-messi-en-su-despedida-de-la-seleccion-argentina-2342999.jpg",
+     "fuente": "442",
+     "credito": "442 / Perfil",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-river-inter-miami-entradas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los precios y quiénes compran",
+   "carrusel": [
+    {
+     "etiqueta": "Las fechas",
+     "titular": "Hasta el domingo 3 a las 20",
+     "texto": "Los socios compran **desde las 10** y los de Somos River, **desde las 17**. La venta general todavía **no tiene fecha**."
+    },
+    {
+     "etiqueta": "Los precios",
+     "titular": "Más baratas que en su despedida",
+     "texto": "Las populares van de **$70.000 a $120.000** y las plateas altas Belgrano y San Martín, **$190.000**: hasta **41% menos** que contra Benín."
+    }
+   ],
+   "tanda": "2026-12-29-1019",
+   "soloRedes": false,
+   "primicia": false
+  },
   {
    "id": "2026-12-29-ruta-a012-ley-convenio",
    "cat": "noticias",
@@ -555,152 +1108,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-soja-retenciones-baja-enero",
-   "cat": "noticias",
-   "volanta": "EL CAMPO",
-   "titulo": "Soja: las retenciones empiezan a bajar en enero, mes a mes",
-   "resumen": "La alícuota del poroto pasa de 24% a 23,75% y termina 2027 en 21%. El cronograma sigue hasta diciembre de 2028, cuando quedaría en 15%.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/desde-2027-comienza-el-cronograma-de-baja-de-las-retenciones-agricolas-y-piden-acelerar-el-proceso-nid28122026/",
-   "fecha": "2026-12-28T17:10:00-03:00",
-   "angulo": {
-    "pregunta": "¿Creés que la baja se va a notar en los pueblos de la región?",
-    "datoLocal": "Toca de cerca al Gran Rosario, el nodo que en 2025 despachó 75,7 millones de toneladas de granos, harinas y aceites, según la Bolsa de Comercio.",
-    "ideaNota": "Preguntarles a productores de la zona si esta baja les cambia la próxima siembra"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/cocecha-de-soja-de-segunda-zona-de-monte-buey-G44HRNO53ZBBFJNF2HEXMVR4OU.jpg?auth=8cae9b1c51b96cf9797f40ba1cf4995a34fbec377ebe2d2cd0bbba2a80ae1f00&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/javier-milei-durante-una-visita-a-la-bolsa-de-YUQ5HBKBTBHUVLPVNZJJG2NQJA.jpg?auth=286746901520484f09f1b4b7fa9afef4f20aff0d68dd54c553716230bcd7424a&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Rodrigo Néspolo / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/pablo-lavigne-luis-caputo-y-sergio-iraeta-durante-47NV7FJWLZDINNPWGA3OWH4FBI.jpg?auth=6ebe31accfc9779cd8085a23aee08a72c3ce6d9e248814b02c324b266e1d7f28&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ODGKFLBCV5BWHG55FNKBQYRDTI.JPG?auth=6440489746a8559314f1218db0499195e52f405cb1c984dc202bf31fe3908a0d&smart=true&width=350&height=230&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-soja-retenciones-baja-enero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: charlesricardo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto baja cada cultivo",
-   "carrusel": [
-    {
-     "etiqueta": "Cultivo por cultivo",
-     "titular": "El maíz y el girasol también",
-     "texto": "Maíz y sorgo pasan de 8,5% a **8,25%** en enero y cierran 2027 en **7,5%**. El girasol baja de 4,5% a **4,25%**. Trigo y cebada ya habían bajado a 5,5%."
-    },
-    {
-     "etiqueta": "El costo",
-     "titular": "Lo que deja de entrar al Estado",
-     "texto": "La estimación es de **US$ 415 millones** en 2027 y **US$ 1.224 millones** en 2028. Desde el sector piden que la baja sea **más rápida**."
-    }
-   ],
-   "tanda": "2026-12-29-0819",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-racing-guillermo-primer-dia",
-   "cat": "deporte",
-   "volanta": "RACING",
-   "titulo": "Guillermo ya dirige a Racing y espera a su primer refuerzo",
-   "resumen": "Barros Schelotto encabezó el lunes su primera práctica en Ezeiza. Enzo Díaz, lateral de San Pablo, tenía la revisión médica prevista para este martes.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/deportes/futbol/racing/barros-schelotto-ya-esta-al-frente-de-racing-su-primer-dia-como-dt-de-la-academia-nid28122026/",
-   "fecha": "2026-12-28T22:54:00-03:00",
-   "angulo": {
-    "pregunta": "¿Quién armó mejor cuerpo técnico para 2027?",
-    "datoLocal": "El Mellizo firmó hasta diciembre de 2028. Lo secundan su hermano Gustavo y Federico Insúa.",
-    "ideaNota": "Comparar en una placa a los técnicos que estrenan ciclo, con Berizzo en Newell’s incluido"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/guillermo-barros-schelotto-habla-con-los-GY3DH5GL3NHTBJSO3VHADRLNAQ.jpeg?auth=475961e7ff629277ce13c9a258bc7667644b5d2cbfe118533902aca10f5839bf&width=420&height=267&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Prensa Racing",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/guillermo-barros-schelotto-y-el-escudo-de-racing-SXAKF4QWXZBGBPL4AUG7GT6BXA.jpg?auth=46f25f5f4e726824427667bb482252534a247d52e0b0c1b3b78b7536407a6870&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/guillermo-barros-schelotto-junto-con-su-hermano-ZCURL6TRPZE5PCOXS66THUGBUM.JPG?auth=4aba1c7d20bc7d7b67038f445e9dbc316fd4d2292bbeab04b063edd285b792f3&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/BQLHYAIPPVHDLHRHRZCXUKOZCM.jpg?auth=169abdb3ac90d96750b80151c617c61b29f093f30c0ea994a161e1c3c539ea7b&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "@RacingClub",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-racing-guillermo-primer-dia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los nombres que busca Racing",
-   "carrusel": [
-    {
-     "etiqueta": "El que llega",
-     "titular": "Enzo Díaz, por dos años",
-     "texto": "El lateral izquierdo, de **31 años**, firmaría por **dos temporadas** con opción a una tercera. Falta que pase la **revisión médica**."
-    },
-    {
-     "etiqueta": "Los que faltan",
-     "titular": "Cuello, trabado por la inhibición",
-     "texto": "San Lorenzo está **inhibido** y eso frena la venta de **Alexis Cuello**. También gustan **Matías Pellegrini** y el arquero Nahuel Losada, tasado en US$ 5 millones."
-    }
-   ],
-   "tanda": "2026-12-29-0819",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
    "id": "2026-12-29-rosario-barrios-costo-vida-ceso",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1059,128 +1466,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-veterano-malvinas-comedor-paso-patria",
-   "cat": "noticias",
-   "volanta": "SOLIDARIDAD",
-   "titulo": "Peleó en Malvinas y hoy cocina para 200 inundados en Corrientes",
-   "resumen": "Juan Carlos Arrieta convirtió su complejo turístico de Paso de la Patria en un comedor. El agua afectó al 80% de la localidad.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/29/es-veterano-de-malvinas-sobrevivio-al-infierno-de-monte-longdon-y-ahora-convirtio-su-complejo-turistico-en-un-comedor-para-200-inundados/",
-   "fecha": "2026-12-29T03:39:00-03:00",
-   "angulo": {
-    "pregunta": "¿Conocés a alguien que esté ayudando a los inundados? Etiquetalo",
-    "datoLocal": "Es una localidad sobre el Paraná, el mismo río que en Rosario está cerca del nivel de evacuación.",
-    "ideaNota": "Buscar en Rosario veteranos o grupos que estén juntando donaciones para el Litoral"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/FAG3K4AB6FH7XBYDSF5A7Z5Y7U.jpg?auth=f7e2d5259e3ddef9286b3ea6d5c4b3c83489c321c012b196ee89af235952595f&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/21/e_1797847516_10967.webp",
-     "fuente": "Elonce",
-     "credito": "Bomberos Voluntarios de Paso de la Patria",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://pxcdn.ellitoral.com.ar/litoral/122026/1797768865523.jpg?&cw=1200&ch=630",
-     "fuente": "El Litoral de Corrientes",
-     "credito": "Bomberos Voluntarios de Paso de la Patria",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    }
-   ],
-   "carruselBajada": "Conocé la historia de Arrieta",
-   "carrusel": [
-    {
-     "etiqueta": "Quién es",
-     "titular": "Combatió en Monte Longdon",
-     "texto": "Fue soldado del **Regimiento 7**. Vive en Paso de la Patria desde hace **siete años** y organiza la ayuda con **Julio Romero**, otro veterano."
-    },
-    {
-     "etiqueta": "El comedor",
-     "titular": "Ollas para 200 personas por día",
-     "texto": "Funciona en **Angirú**, su complejo, a unos **40 km** de la capital correntina. También se reparten **alimentos** para cocinar en ollas."
-    }
-   ],
-   "tanda": "2026-12-29-0720",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-messi-nueva-elda-futsal",
-   "cat": "deporte",
-   "volanta": "MESSI",
-   "titulo": "Messi ya tiene equipo de futsal: compró el Nueva Elda, de España",
-   "resumen": "El club es de Alicante, está vinculado al CD Eldense y juega en la tercera categoría del futsal español. Lo anunció la propia institución en sus redes.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/28/messi-se-convirtio-en-propietario-de-un-nuevo-club-en-europa-bienvenido-leo/",
-   "fecha": "2026-12-28T17:08:00-03:00",
-   "angulo": {
-    "pregunta": "¿Te gustaría ver a Messi invertir en un club de Rosario?",
-    "datoLocal": "El rosarino ya tiene en la Argentina a Leones FC. Está de vacaciones en Funes y el 3 de enero vuelve a Estados Unidos para sumarse al Inter Miami.",
-    "ideaNota": "Visitar clubes de futsal de Rosario y preguntar qué le pedirían a Messi como dueño"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com/2026/10/22/trim/1140/641/lionel-messi-2354459.jpg",
-     "fuente": "442 / Perfil",
-     "credito": "AFP / 442",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.baenegocios.com/files/image/364/364139/6b32d5ac0b66e_992_558!.png?s=925c14d0d233e75ae59603c3fc5c4b63&d=1798426800",
-     "fuente": "BAE Negocios",
-     "credito": "BAE Negocios",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-messi-nueva-elda-futsal-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: JeppeSmedNielsen / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé todos los clubes que tiene Leo",
-   "carrusel": [
-    {
-     "etiqueta": "El club nuevo",
-     "titular": "Fundado en 1985, en Elda",
-     "texto": "El **Nueva Elda** llega de la mano del **CD Eldense**, cuya compra se aprobó en **octubre**. En dos días sumó una docena de patrocinadores, según Infobae."
-    },
-    {
-     "etiqueta": "Los otros",
-     "titular": "De España a Uruguay y Argentina",
-     "texto": "También son suyos el **Cornellà**, en España, y **Leones FC**, en la Argentina. En Uruguay está el **Deportivo LSM**, proyecto que comparte con **Luis Suárez**."
-    }
-   ],
-   "tanda": "2026-12-29-0622",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
    "id": "2026-12-29-la-roca-camiseta-boca",
    "cat": "viral",
    "volanta": "VIRAL",
@@ -1306,185 +1591,6 @@
     }
    ],
    "tanda": "2026-12-29-0622",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-rio-grande-incendio-china-franco",
-   "cat": "noticias",
-   "volanta": "TIERRA DEL FUEGO",
-   "titulo": "Murieron una cantante, su hija y su nieto al incendiarse su casa",
-   "resumen": "Leticia “La China” Franco tenía 39 años y era una voz conocida de Río Grande. Con ella estaban Briana, de 11, y Julen, de 4. Los primeros peritajes apuntan a un accidente.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/29/tragedia-en-tierra-del-fuego-una-cantante-su-hija-y-su-nieta-murieron-dentro-de-una-casa-que-se-prendio-fuego/",
-   "fecha": "2026-12-28T21:34:00-03:00",
-   "angulo": {
-    "pregunta": "¿Tenés detector de humo o matafuegos en tu casa?",
-    "datoLocal": "Fue el domingo cerca de las 14, en la Margen Sur de Río Grande. No hay indicios de un delito, aunque falta el informe definitivo.",
-    "ideaNota": "Pedirles a los Bomberos de Rosario consejos para prevenir incendios en casa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/WKK7V6PVSFGOXOHDSGV2SUDOJU.jpeg?auth=5ca069dfd26bf8a7fcb7fc26249123143919e76a7ad1c23c5c1386878084d303&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/3OU4WOVS6FG3HMPMVUBJF4DBI4.jpeg?auth=955d5a79f50d7b329c84caef8b14dafed591466594c9781d8e30dce6d7d01e3f&smart=true&width=1200&height=900&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://delfuegonoticias.com.ar/wp-content/uploads/2026/12/tragedia.png",
-     "fuente": "Del Fuego Noticias",
-     "credito": "Del Fuego Noticias",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-rio-grande-incendio-china-franco-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: automatic6517 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé quién era y qué se investiga",
-   "carrusel": [
-    {
-     "etiqueta": "Quién era",
-     "titular": "Cantaba y también enseñaba",
-     "texto": "Integraba la **Orquesta Municipal Kayén** y daba **clases de canto** en dos espacios culturales. Músicos y vecinos de **Río Grande** la despidieron."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "El fuego empezó en una habitación",
-     "texto": "De forma preliminar se descartaron fallas **eléctricas y de gas**. La puerta estaba **cerrada por dentro**. El juez **Raúl Sahade** ordenó las autopsias."
-    }
-   ],
-   "tanda": "2026-12-29-0622",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-wanda-nara-vende-mansion-nordelta",
-   "cat": "noticias-am",
-   "volanta": "WANDA NARA",
-   "titulo": "Wanda vende su mansión de Nordelta: pediría US$ 3,2 millones",
-   "resumen": "En la tele dicen que la había pagado cerca de 6 millones en 2025, un dato sin confirmar. Ella contó que la vende porque compró otra casa cerca.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/29/wanda-nara-puso-en-venta-su-mansion-de-nordelta-a-mitad-de-precio-la-palabra-de-la-conductora/",
-   "fecha": "2026-12-28T23:38:00-03:00",
-   "angulo": {
-    "pregunta": "¿Vivirías en un barrio cerrado si pudieras elegir?",
-    "datoLocal": "Según lo que se dijo en América TV, el precio se podría negociar hasta los 2,8 millones de dólares.",
-    "ideaNota": "Recorrer inmobiliarias de Funes y averiguar cuánto cuesta la casa más cara en venta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/BPXIJ2Z6QNAH5AEEUQTDSNICHY.png?auth=0a41f36cdb038b75f1a053e7a584dc9e6e3efa3fb113fd51154d53d21c38eb28&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.paparazzi.com.ar/wp-content/uploads/2026/12/Wanda-Nara-casa-1052x630.jpg",
-     "fuente": "Paparazzi",
-     "credito": "Paparazzi",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-wanda-nara-vende-mansion-nordelta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Aquilatin / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí cómo es la casa por dentro",
-   "carrusel": [
-    {
-     "etiqueta": "La casa",
-     "titular": "Tres pisos con salida al río",
-     "texto": "Son **2.410 m²** sobre el **río Luján**, con amarra propia. Tiene **cinco dormitorios**, **doce baños**, dos piletas, ascensor y cava."
-    },
-    {
-     "etiqueta": "Las versiones",
-     "titular": "Por qué se muda",
-     "texto": "En **SQP**, Sabrina Rojas dijo que **se siente observada**. A **Laura Ubfal**, en cambio, Wanda le explicó que ya tiene **otra propiedad** en la zona."
-    }
-   ],
-   "tanda": "2026-12-29-0622",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-microtrafico-mujer-se-presento-pdi",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Tenía pedido de captura, fue sola a la PDI y quedó detenida",
-   "resumen": "Tiene 27 años y la investigan por venta de drogas, como partícipe secundaria. La causa ya sumaba ocho allanamientos en Rosario el 23 de diciembre.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/una-mujer-con-pedido-de-captura-se-presento-espontaneamente-y-quedo-detenida-por-microtrafico-pid2575798",
-   "fecha": "2026-12-28T19:30:00-03:00",
-   "angulo": {
-    "pregunta": "¿Se nota en tu barrio el trabajo contra la venta de drogas?",
-    "datoLocal": "Los ocho allanamientos del 23 fueron en distintos puntos de Rosario, entre ellos Casiano Casas al 1800, Casilda al 5700 y Herrera al 1200.",
-    "ideaNota": "Pedirle a la Fiscalía de Microtráfico un balance de 2026 en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/WhatsApp-Image-2026-12-28-at-19-06-07-6b32e305e0edf.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-6.08.21-PM-e1798061035459.jpeg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-microtrafico-mujer-se-presento-pdi-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: HoBoTrails12AM / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué encontraron en los operativos",
-   "carrusel": [
-    {
-     "etiqueta": "Los operativos",
-     "titular": "Cinco mujeres aprehendidas",
-     "texto": "Fue el **23 de diciembre**. La PDI se llevó **26 celulares**, una balanza de precisión y más de **un millón de pesos** en efectivo."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Empezó con ocho teléfonos",
-     "texto": "Desde **octubre** analizaron líneas vinculadas a un preso de la cárcel de **Coronda**. Investiga el fiscal **César Cabrera Molino**. La mujer sigue detenida."
-    }
-   ],
-   "tanda": "2026-12-29-0018",
    "soloRedes": false,
    "primicia": false
   },
@@ -1680,63 +1786,6 @@
      "etiqueta": "Las defensas",
      "titular": "Dos bombas más en Colastiné Norte",
      "texto": "Cada una mueve **600 m³ por hora**. Las compuertas siguen **cerradas** y hay **35 puntos de bombeo** activos en la ciudad."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-financista-herrera-acuerdo",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Caso Herrera: víctimas quieren frenar un acuerdo por seis años",
-   "resumen": "La Fiscalía había pedido 13 años para el financista rosarino acusado de estafas. Los querellantes dicen que la rebaja supera lo permitido y que no asegura que recuperen la plata.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/-economia-negocios-agro-/victimas-suman-argumentos-para-rechazar-el-acuerdo-entre-la-fiscalia-y-el-financista-herrera-20261228-0050.html",
-   "fecha": "2026-12-28T16:00:00-03:00",
-   "tanda": "2026-12-28-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece bien que una causa así se cierre sin juicio oral?",
-    "datoLocal": "Es una causa de Rosario: según La Capital, 129 casos por casi 10 millones de dólares estaban en condiciones de ir a juicio.",
-    "ideaNota": "Entrevistar a un damnificado y a un penalista que explique qué es un juicio abreviado"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1795973575446/sites/rosario3/img/2026/11/29/justicia_penal.jpg_1797588605.jpg",
-     "fuente": "Rosario3",
-     "credito": "Archivo Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/c9718139d5b435912d6f73033d15cc64/adjuntos/203/imagenes/103/455/0103455429/1200x675/smart/luis-herrera.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-financista-herrera-acuerdo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué reclaman los ahorristas",
-   "carrusel": [
-    {
-     "etiqueta": "El planteo",
-     "titular": "La cuenta que hacen las víctimas",
-     "texto": "Citan una norma de la fiscal general: la pena acordada no puede bajar de **dos tercios** de la pedida. Para Luis Herrera serían **8 años y 8 meses**, no **6**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Falta que lo mire un juez",
-     "texto": "El acuerdo incluye a los **dos hijos** del financista y todavía **no está aprobado**. Un juez ya había dicho que aquella regla “luce inconstitucional”."
     }
    ]
   },
@@ -2565,94 +2614,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Atentos a la lluvia del 30 y el 31",
      "texto": "Se esperan más precipitaciones entre el **miércoles 30** y el **jueves 31**. La ventana más delicada para Rosario va del **2 al 7 de enero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-cromanon-22-anos-fontanet-homenaje",
-   "cat": "noticias-am",
-   "volanta": "CROMAÑÓN",
-   "titulo": "A 22 años de Cromañón: homenaje con Pato Fontanet el miércoles",
-   "resumen": "Será el 30 de diciembre a las 17, al aire libre en el estadio Malvinas Argentinas de La Paternal. Lo organizan familiares y sobrevivientes.",
-   "fuente": "Conclusión",
-   "url": "https://www.conclusion.com.ar/espectaculos/pato-fontanet-tocara-en-el-acto-homenaje-a-las-victimas-y-sobrevivientes-de-cromanon/12/2026/",
-   "fecha": "2026-12-28T11:00:00-03:00",
-   "tanda": "2026-12-28-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Dónde estabas cuando te enteraste de Cromañón?",
-    "datoLocal": "Es en Gutenberg 350, Buenos Aires. Si viajás desde Rosario, la entrada solidaria se saca antes por Eden Entradas.",
-    "ideaNota": "Buscar sobrevivientes o familiares de la región que quieran contar su historia"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/FOntanet-.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/360340a250bd561b868dbd4172b30fba/adjuntos/368/imagenes/100/580/0100580503/1200x675/smart/pato-fontanet-excantante-callejeros-se-presento-este-lunes-30-diciembre-el-homenaje-los-20-anos-la-tragedia-cromanon-una-multitud-que-recordo-la-fecha-pesar-y-pedidos-justicia-las-victimas-foto-la-nacion.png",
-     "fuente": "Los Andes",
-     "credito": "La Nación / Los Andes",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.tiempoar.com.ar/wp-content/uploads/2025/12/web-frente-cromanon-telam.jpg",
-     "fuente": "Tiempo Argentino",
-     "credito": "Tiempo Argentino",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/adjuntos/368/migration/resizer/v2/WAJVLWTYM5ACLKKTMW46ZKQWXE.png?auth=847416826909b427d6fdccb297a8e4c91554cc600cebe6c4581be49b95d331de&width=1157&height=769",
-     "fuente": "Los Andes",
-     "credito": "La Nación / Los Andes",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://es.rollingstone.com/wp-content/uploads/2024/11/Cromanon-foto1-web.jpg",
-     "fuente": "Rolling Stone",
-     "credito": "Rolling Stone",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-cromanon-22-anos-fontanet-homenaje-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Myriams-Fotos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/reel/DgqV_sZPn5Q/",
-    "plataforma": "Instagram",
-    "autor": "@nonoscuenten.nncc",
-    "credito": "Video: @nonoscuenten.nncc en Instagram",
-    "nota": "Reel de los organizadores, insertado en la nota de Crónica. Revisalo antes de usar: no se pudo abrir."
-   },
-   "carruselBajada": "Conocé quiénes tocan y cómo ir",
-   "carrusel": [
-    {
-     "etiqueta": "El acto",
-     "titular": "Varias bandas, una misma memoria",
-     "texto": "Además de **Fontanet**, excantante de Callejeros, están anunciados **Ojos Locos**, Autos Robados, Inoxidables y otros grupos. Organiza **No Nos Cuenten Cromañón**."
-    },
-    {
-     "etiqueta": "Las entradas",
-     "titular": "Para qué se usa la plata",
-     "texto": "Lo recaudado va a **asistencia en salud mental** y actividades de memoria. Cada entrada suma **5 kilos de alimentos** para comedores. Desde los **7 años** se necesita ticket."
     }
    ]
   }
