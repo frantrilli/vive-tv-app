@@ -1,7 +1,412 @@
 {
- "actualizado": "2026-12-28T20:19:15-03:00",
- "tanda": "2026-12-28-2019",
+ "actualizado": "2026-12-28T21:20:39-03:00",
+ "tanda": "2026-12-28-2120",
  "items": [
+  {
+   "id": "2026-12-28-miss-monique-fans-rosario",
+   "cat": "viral",
+   "volanta": "ROSARIO",
+   "titulo": "Miss Monique terminó su show y llevó a fans en su vehículo",
+   "resumen": "La DJ ucraniana tocó el sábado en el Autódromo de Rosario. A la salida se cruzó con seguidores que esperaban para volver a casa, los subió y el video circuló en redes.",
+   "fuente": "Crónica",
+   "url": "https://www.cronica.com.ar/elcanaldelamusica/noticias/miss-monique-sorprendio-a-sus-fans-en-rosario-con-un-gesto-que-se-volvio-viral/",
+   "fecha": "2026-12-27T23:01:00-03:00",
+   "tanda": "2026-12-28-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A qué artista te gustaría cruzarte a la salida de un show?",
+    "datoLocal": "Fue después de la fiesta de cierre de temporada en el Autódromo Municipal, el 26 de diciembre.",
+    "ideaNota": "Encontrar a los rosarinos que viajaron con la DJ y que cuenten cómo fue el trayecto"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://i1.cronica.com.ar/files/image/1751/1751901/6b31bb574005f_1011_568!.jpg?s=d07c5a117c210fc7fdc8a8b71ea4cb65&d=1798423377",
+     "fuente": "Crónica",
+     "credito": "Crónica",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2024/11/Miss-Monique-2024.jpg",
+     "fuente": "Rosario en Cartel",
+     "credito": "Rosario en Cartel",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariotimes.com/wp-content/uploads/2026/10/DJ-miss-monique-17102026in2.webp",
+     "fuente": "Rosario Times",
+     "credito": "Rosario Times",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Miss_monique_tomorrowland2022_centre.jpg/1280px-Miss_monique_tomorrowland2022_centre.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "Arroser / CC BY-SA 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/reel/DhdQk6gsiZk/",
+    "plataforma": "Instagram",
+    "autor": "@mimo.ontour",
+    "credito": "Video: @mimo.ontour en Instagram",
+    "nota": "Insertado en la nota de Crónica. No se pudo abrir: revisar qué muestra y si tiene música antes de usarlo"
+   },
+   "carruselBajada": "Mirá qué más hizo en la ciudad",
+   "carrusel": [
+    {
+     "etiqueta": "El gesto",
+     "titular": "Un viaje inesperado",
+     "texto": "Varios **seguidores rosarinos** esperaban para volver después del show en el **Autódromo** cuando ella les ofreció llevarlos. La nota no precisa cuántos eran ni hasta dónde fueron."
+    },
+    {
+     "etiqueta": "Su paso por Rosario",
+     "titular": "También fue al Monumento",
+     "texto": "La artista compartió en sus redes la visita al **Monumento a la Bandera** y le dejó un **agradecimiento** al público de la ciudad."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-concejo-rosario-gasto",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "El Concejo de Rosario, el de mayor presupuesto entre 73 ciudades",
+   "resumen": "Tiene $29.328 millones para 2026, según un informe de la Fundación Libertad. Son $28.262 al año por habitante, cuando el promedio es de $19.311.",
+   "fuente": "ON24",
+   "url": "https://www.on24.com.ar/economia-politica/cada-rosarino-paga-por-su-concejo-casi-el-doble-que-un-cordobes-y-mas-del-triple-que-un-platense/",
+   "fecha": "2026-12-28T06:00:00-03:00",
+   "tanda": "2026-12-28-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece mucho, poco o razonable?",
+    "datoLocal": "Cada una de las 28 bancas cuesta unos $87,3 millones por mes, según el informe.",
+    "ideaNota": "Preguntar en la peatonal cuánto creen que cuesta el Concejo y pedir la respuesta de los bloques"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.on24.com.ar/wp-content/uploads/2024/05/Concejo1.jpg",
+     "fuente": "ON24",
+     "credito": "ON24",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Palacio_Vasallo%2C_Rosario.jpg/1280px-Palacio_Vasallo%2C_Rosario.jpg",
+     "fuente": "Wikimedia Commons",
+     "credito": "César Pérez / CC BY-SA 4.0",
+     "licencia": "libre",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-concejo-rosario-gasto-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: kevberon / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo queda frente a otras",
+   "carrusel": [
+    {
+     "etiqueta": "La comparación",
+     "titular": "Arriba de Córdoba y Tucumán",
+     "texto": "Detrás de Rosario aparecen **Córdoba**, con $22.562 millones, y **San Miguel de Tucumán**, con $21.616 millones. En costo por concejal, Rosario está **séptima**."
+    },
+    {
+     "etiqueta": "La otra cara",
+     "titular": "Pesa menos en el presupuesto",
+     "texto": "El Concejo se lleva el **2,4%** del gasto municipal, por debajo del promedio de **3,16%**. En personal usa el **71,6%** de sus fondos; la media es 86,9%."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-hackeo-ejercito-defensa",
+   "cat": "noticias",
+   "volanta": "CIBERATAQUE",
+   "titulo": "Hackearon el correo del ministro de Defensa y de jefes del Ejército",
+   "resumen": "Entraron con siete usuarios de la fuerza desde una conexión en Francia. Se habrían llevado unos 20 GB; la cifra de 144.000 registros no está confirmada de manera oficial.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/28/hackearon-los-mails-del-ministro-de-defensa-y-de-dos-generales-del-ejercito-la-sospecha-del-gobierno/",
+   "fecha": "2026-12-28T20:16:00-03:00",
+   "tanda": "2026-12-28-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alguna vez te hackearon una cuenta?",
+    "datoLocal": "La nota no menciona afectados de Rosario. Los atacantes dicen tener datos de unos 144.000 militares.",
+    "ideaNota": "Hablar con un especialista rosarino en ciberseguridad sobre cómo proteger el mail y las claves"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/WOFT2C7EBFHYHIGT5BSDTWUCUQ.jpg?auth=db0ed819b659e20215764902456e0ab725d607698fb8ea7c9e3afb17c6ae2c78&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/HK64S3A6VJGUVFDJEY5FHGDIDU.jpg?auth=0ebab0fd984be34132e46b27d1f3adf52c7e9e204c0e7ebac709b57a28256e86&smart=true&width=1200&height=675&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariodecuyo.com.ar/p/33e3d8a961a8833e58a8afc8d6a2f48f/adjuntos/380/imagenes/100/352/0100352590/1000x0/smart/image.png",
+     "fuente": "Diario de Cuyo",
+     "credito": "Diario de Cuyo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-hackeo-ejercito-defensa-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: iAmMrRob / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo entraron al sistema",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo fue",
+     "titular": "Empezó el 16 de diciembre",
+     "texto": "Primero cayó la cuenta de un alto mando y el **23 y 24** el ataque creció. Entre las casillas afectadas está la del ministro **Carlos Presti**."
+    },
+    {
+     "etiqueta": "La sospecha",
+     "titular": "La pista lleva a Francia",
+     "texto": "El Gobierno apunta a un grupo que en esas fechas habría entrado al **Ministerio del Interior francés**. Las **Fuerzas Armadas** le bajaron el tono al episodio."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-lautaro-teruel-domiciliaria",
+   "cat": "noticias",
+   "volanta": "JUSTICIA",
+   "titulo": "Lautaro Teruel, condenado por abuso, irá 35 días a domiciliaria",
+   "resumen": "El hijo de uno de Los Nocheros cumple 12 años de prisión en Salta. El juez la otorgó por una arteria obstruida en la pierna izquierda; la medida es provisoria.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/arresto-domiciliario-para-lautaro-teruel-por-problemas-de-salud-en-su-pierna-izquierda_625699",
+   "fecha": "2026-12-28T20:31:00-03:00",
+   "tanda": "2026-12-28-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué opinás de la domiciliaria por motivos de salud?",
+    "datoLocal": "El plazo es de 35 días y puede sumar otros 30 si se demora la evaluación médica.",
+    "ideaNota": "Consultar a un penalista de Rosario cuándo corresponde una domiciliaria por salud y quién la controla"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/a1cca202-680d-498f-8f96-75cd4174c5c3.jpg?width=1200&height=685",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/lautaro-teruel-cumple-condena-a-12-anos-de-prision-YZNRBI6FBNCRJNDDYUV3WRM3IU.jpg?auth=2c6dfa5845ddddaba92cbd85802b1c3f70b0c85e64bc75e43750083365211435&width=1023",
+     "fuente": "El Doce",
+     "credito": "El Doce",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/marcos-lautaro-teruel-fue-condenado-por-abusos-sexuales-3H6YOSFP7RHCNDDSYGSWLDSPDA.jpg?auth=3e859c6b7d69ea06a374322cae657cc1580efc5f21e56bfd9b38ce465485aea8&width=767",
+     "fuente": "El Doce",
+     "credito": "El Doce",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-lautaro-teruel-domiciliaria-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé las condiciones que le pusieron",
+   "carrusel": [
+    {
+     "etiqueta": "Las condiciones",
+     "titular": "Tobillera y custodia",
+     "texto": "Va a tener **tobillera electrónica** y, hasta que se la coloquen, **policía las 24 horas**. Una junta médica dirá si necesita una operación urgente."
+    },
+    {
+     "etiqueta": "La condena",
+     "titular": "Quedó firme en 2025",
+     "texto": "Lo sentenciaron en **octubre de 2021** por abusos sexuales contra **dos víctimas**. La **Corte Suprema** rechazó su último recurso en junio de 2025."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-australia-diez-argentinos",
+   "cat": "deporte",
+   "volanta": "TENIS",
+   "titulo": "Australia: diez argentinos adentro y Podoroska va por la qualy",
+   "resumen": "Francisco Cerúndolo, 20° del mundo, encabeza la lista del cuadro principal masculino. La rosarina tendrá que ganar tres partidos para meterse en el primer Grand Slam de 2027.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/tenis/el-abierto-de-australia-confirmo-a-diez-tenistas-argentinos-para-el-primer-grand-slam-del-ano_625659",
+   "fecha": "2026-12-28T17:41:00-03:00",
+   "tanda": "2026-12-28-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hasta dónde llega Podoroska en Australia?",
+    "datoLocal": "Nadia Podoroska es rosarina, está 174ª en el ranking y ya jugó cuatro veces este torneo.",
+    "ideaNota": "Ir a un club de tenis de Rosario y hablar con las chicas que entrenan sobre lo que significa Podoroska"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5bd16171b6311a2f5ff06c74fb8b5f03/adjuntos/203/imagenes/103/613/0103613399/image-94.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/36ed9ab0-2fec-43e3-93ad-bfe2e7b0108b.jpg?width=1200&height=672",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariouno.com.ar/p/4473c917359e623376b1c0e3aba3b690/adjuntos/298/imagenes/009/809/0009809028/1200x0/smart/navone-etcheverry.jpg",
+     "fuente": "Diario UNO",
+     "credito": "Diario UNO",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.diariouno.com.ar/p/341e2c8f2cfff620a5ad56b9fe66af6a/adjuntos/298/imagenes/009/869/0009869610/1200x0/smart/abierto-australia.jpg",
+     "fuente": "Diario UNO",
+     "credito": "Diario UNO",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-australia-diez-argentinos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: SoyKhaler / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá la lista y las fechas",
+   "carrusel": [
+    {
+     "etiqueta": "Los diez",
+     "titular": "Los que entran directo",
+     "texto": "**Francisco y Juan Manuel Cerúndolo**, Etcheverry, Tirante, Navone, Báez, Ugo Carabelli, Díaz Acosta, Burruchaga y **Trungelliti**."
+    },
+    {
+     "etiqueta": "Las fechas",
+     "titular": "Arranca el 17 de enero",
+     "texto": "La clasificación va del **11 al 14 de enero** y el torneo, del **17 al 31**. En la qualy femenina también están Sierra, Riera y Ortenzi."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-colastine-norte-filtracion",
+   "cat": "alerta",
+   "volanta": "SANTA FE",
+   "titulo": "Colastiné Norte: taparon de noche una filtración en la defensa",
+   "resumen": "Vecinos vieron el domingo que el agua pasaba por el terraplén, a la altura de calle Mocoví. Una cuadrilla lo reforzó con bolsas de arena y el municipio santafesino dice que está controlado.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/area-metropolitana/fenomeno-elnino-grieta-defensa-costa-colastinenorte-bolesado-respuesta-preocupacion-vecinos-costa_0_LDI7LqZwK5.html",
+   "fecha": "2026-12-28T13:34:00-03:00",
+   "tanda": "2026-12-28-2120",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo están las defensas en tu zona?",
+    "datoLocal": "Pasó en la ciudad de Santa Fe, con el Paraná por encima del nivel de evacuación. Hay lluvias previstas para el miércoles 30.",
+    "ideaNota": "Recorrer la costa de Rosario y Baigorria con un especialista y ver cómo están las barrancas y defensas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/28/1NhjaVXr-_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gentileza / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/28/mQ4qx6yWl_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gentileza / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/1fe3dbb6509395db2afe9a09c87dd4f7/adjuntos/268/imagenes/003/982/0003982687/1200x675/smart/reparacion-terraplen-garello.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/1dba7d08ea8cea71deb72a99bba3c72c/adjuntos/268/imagenes/003/982/0003982695/1200x0/smart/terraplen-colastine-norte.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-colastine-norte-filtracion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Canislupus / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dicen los vecinos",
+   "carrusel": [
+    {
+     "etiqueta": "La explicación",
+     "titular": "Apuntan a los animales",
+     "texto": "Para el funcionario **Eduardo Rudi** fue una filtración normal: **vacas y caballos** pisan el talud y dejan huellas por donde empieza a pasar el agua."
+    },
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Piden más prevención",
+     "texto": "Una vecina contó que llamó al **0800** y no le respondieron enseguida. Otros cuestionan el **tránsito** sobre el terraplén y la **falta de mantenimiento**."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-lo-celso-central-visita",
    "cat": "deporte",
@@ -1222,63 +1627,6 @@
    ]
   },
   {
-   "id": "2026-12-28-piccirillo-domiciliaria-pilar",
-   "cat": "noticias",
-   "volanta": "JUSTICIA",
-   "titulo": "Piccirillo podrá cumplir la domiciliaria en un barrio privado de Pilar",
-   "resumen": "Un juzgado porteño le aprobó la mudanza al financista. Lo investigan por presuntamente plantar un arma y droga en el auto del empresario Francisco Hauque.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/la-justicia-permite-a-elias-piccirillo-cumplir-prision-domiciliaria-en-un-barrio-de-lujo-en-pilar_625673",
-   "fecha": "2026-12-28T18:20:00-03:00",
-   "tanda": "2026-12-28-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Debería importar dónde se cumple una domiciliaria?",
-    "datoLocal": "La decisión es del Juzgado Criminal y Correccional 11 de la Ciudad de Buenos Aires.",
-    "ideaNota": "Explicar con un abogado rosarino cómo se controla una prisión domiciliaria"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/6d17f1d6-6f91-4af3-9c5c-75ef0c1c8611.jpg?width=1200&height=900",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://assets.mdzol.com/social/2001286-329c001560.jpg",
-     "fuente": "MDZ",
-     "credito": "MDZ",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-piccirillo-domiciliaria-pilar-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué se lo acusa",
-   "carrusel": [
-    {
-     "etiqueta": "La causa",
-     "titular": "Un arma y droga en un auto",
-     "texto": "La Justicia investiga si **Elías Piccirillo** armó pruebas falsas contra **Francisco Hauque**. Todavía es una **acusación**."
-    },
-    {
-     "etiqueta": "La decisión",
-     "titular": "Un pedido que venía de antes",
-     "texto": "Ya había solicitado el traslado a **Pilar** semanas atrás. Este **lunes** lo aprobó el **Juzgado 11**, según fuentes judiciales."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-milei-ascensos-fuerzas-federales",
    "cat": "noticias",
    "volanta": "PAÍS",
@@ -1405,71 +1753,6 @@
      "etiqueta": "Los números",
      "titular": "59.035 empleos menos, según la CGT",
      "texto": "Es la cuenta gremial de puestos **privados en blanco** perdidos desde la reforma laboral. La central también dice que la **informalidad** pasó de 43,2% a **45%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-pampita-martin-pepa-separados",
-   "cat": "noticias-am",
-   "volanta": "FAMOSOS",
-   "titulo": "Pampita y Martín Pepa se separaron otra vez",
-   "resumen": "Lo contó Angie Balbiani, amiga de la modelo, en el programa Puro Show. La ruptura habría sido el 6 de diciembre y, según ella, no hubo terceros.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/espectaculos/personajes/pampita-nuevamente-separada-de-martin-pepa-cuando-y-por-que-termino-la-relacion-nid28122026/",
-   "fecha": "2026-12-28T14:52:00-03:00",
-   "tanda": "2026-12-28-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Funciona una pareja a la distancia?",
-    "datoLocal": "Ella vive en Argentina y él, en Estados Unidos: la distancia fue el motivo que se mencionó.",
-    "ideaNota": "Salir a la peatonal y juntar historias de amores a distancia de rosarinos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/pampita-de-nuevo-separada-de-martin-XDKKU5LPPZB5PJLLELPUIF5S5Q.jpg?auth=e0387ad82d37760509d81cb02ff5939858eb7a82efb92d846c047b5741583e57&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Redes sociales / La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/EO5YQDDKQJC4BGVWVXM5LQIGTU.jpg?auth=c2b7b82ade1ce3dc2cc2e3c3fbd94335fa713eae699b3d8a230a26ab5eb9e6fa&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "RSFotos / Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798484038641/sites/rosario3/img/2026/12/28/pampita_separada.png_786111822.png",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-pampita-martin-pepa-separados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: shahabaz08 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé las idas y vueltas",
-   "carrusel": [
-    {
-     "etiqueta": "El motivo",
-     "titular": "Dos agendas y dos países",
-     "texto": "Según Balbiani, los horarios y la **distancia** complicaron todo: Pampita está en **Argentina** y el polista, en **Estados Unidos**."
-    },
-    {
-     "etiqueta": "La historia",
-     "titular": "No es la primera ruptura",
-     "texto": "Ya se habían distanciado en **julio de 2025** y en **mayo de 2026**. Las dos veces **se reconciliaron**. Ahora, la separación lleva unas tres semanas."
     }
    ]
   },
@@ -1742,55 +2025,6 @@
    ]
   },
   {
-   "id": "2026-12-28-supermercados-octubre-diez-meses",
-   "cat": "noticias",
-   "volanta": "CONSUMO",
-   "titulo": "Diez meses en baja: los súper vendieron 2,2% menos en octubre",
-   "resumen": "El dato del Indec compara con octubre de 2025 y descuenta la inflación. Frente a septiembre hubo una leve mejora, de 0,6%.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/economia/las-ventas-supermercados-cayeron-22-octubre-y-acumulan-diez-meses-retroceso-n10299927.html",
-   "fecha": "2026-12-28T16:54:00-03:00",
-   "tanda": "2026-12-28-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué dejaste de comprar en el súper este año?",
-    "datoLocal": "En los supermercados de Santa Fe, el ticket promedio de octubre fue de $49.232.",
-    "ideaNota": "Hacer la misma compra en un súper y en un almacén de barrio y comparar los tickets"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/bb760ea956eb53eac07a1f9cc8beb4dd/adjuntos/203/imagenes/100/629/0100629806/1200x675/524x244:544x264/2023-05-10-supermercado-by_cmutti-78814425jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-supermercados-octubre-diez-meses-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Sunriseforever / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuánto se gasta en Santa Fe",
-   "carrusel": [
-    {
-     "etiqueta": "En la provincia",
-     "titular": "$146.093 millones en un mes",
-     "texto": "Santa Fe reúne el **5,3%** de las ventas del país, con **119 locales** relevados. La facturación subió **35,8%**, sin descontar la suba de precios."
-    },
-    {
-     "etiqueta": "El año",
-     "titular": "Marzo fue el peor mes",
-     "texto": "La caída llegó al **5,1%** en marzo. En diez meses, el rojo acumulado es de **2,8%**. El empleo en el sector también bajó: **3,5%** menos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-dolar-cierre-blue-1720",
    "cat": "ahora",
    "volanta": "DÓLAR",
@@ -2035,79 +2269,6 @@
    ]
   },
   {
-   "id": "2026-12-28-toretto-condena-10-anos",
-   "cat": "ahora",
-   "volanta": "LA PLATA",
-   "titulo": "Diez años de prisión para “La Toretto”",
-   "resumen": "Felicitas Alvite fue condenada por la muerte del motociclista Walter Armand, en 2024. El tribunal habló de homicidio con dolo eventual.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/seguridad/condenaron-a-diez-anos-de-carcel-a-felicitas-alvite-la-toretto-de-la-plata-por-la-muerte-de-un-nid28122026/",
-   "fecha": "2026-12-28T14:26:00-03:00",
-   "tanda": "2026-12-28-1520",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece justa la condena?",
-    "datoLocal": "El fallo fue unánime y descartó que haya sido solo una imprudencia, como planteaba la defensa.",
-    "ideaNota": "Consultar a un penalista de Rosario qué es el dolo eventual y cómo se aplica acá en choques fatales"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/G7FDUYEUOZGF3B33OKBAMZHFGA.JPG?auth=e90846bf8957fd78a7395b0b42c3f6b01f948428f04089c9eb523f5203b81d2c&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/sentencia-juicio-a-felicitas-alvite-la-toretto-de-DDZL5O4WEVGN7MFVPLBTJ33W6Y.jpg?auth=c6c28536b7f6bef1e044f7df2aa095e8765fe3544fc1f0a41333b0e62d4fe240&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Nacho Amiconi / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.0221.com.ar/p/7353df8ca7138d911a64227b9287c76c/adjuntos/357/imagenes/100/302/0100302338/1400x0/smart/juicio-felicitas-alvite-familia-walter-armand-3.jpeg",
-     "fuente": "0221",
-     "credito": "AGLP / 0221",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.0221.com.ar/p/868426c9811467bd19cb94e9c1dff5fd/adjuntos/357/imagenes/100/156/0100156321/1400x0/smart/walter-armand-victima-felicitas-alvite-la-toretto-la-platajpeg.jpeg",
-     "fuente": "0221",
-     "credito": "0221",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-toretto-condena-10-anos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: QuinceCreative / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de qué resolvió el tribunal",
-   "carrusel": [
-    {
-     "etiqueta": "La condena",
-     "titular": "Seguirá en su casa, con tobillera",
-     "texto": "El fallo fue **unánime**: **10 años** por homicidio simple con dolo eventual. Por ahora continúa con **arresto domiciliario** y monitoreo electrónico."
-    },
-    {
-     "etiqueta": "El caso",
-     "titular": "Seis semáforos en rojo",
-     "texto": "Fue el **12 de abril de 2024**: el auto que manejaba chocó la moto de Armand, de **36 años**. Según la causa, venía de pasar **seis semáforos en rojo**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-tarragona-lanus-newells",
    "cat": "deporte",
    "volanta": "NEWELL’S",
@@ -2177,79 +2338,6 @@
      "etiqueta": "La otra campana",
      "titular": "Unión no se rinde",
      "texto": "El contrato vence el **31 de diciembre**. Este lunes el delantero **se entrenó en Santa Fe** y el club seguía buscando un acuerdo para que se quede."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-parana-santa-fe-580-pronostico-640",
-   "cat": "alerta",
-   "volanta": "SANTA FE",
-   "titulo": "Santa Fe: el Paraná tocó 5,80 y podría llegar a 6,40 en enero",
-   "resumen": "La Municipalidad santafesina espera más lluvia y más río. Ya hay 394 personas alojadas en tres centros de asistencia.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/fenomeno-el-nino-santa-fe-la-municipalidad-espera-mas-lluvias-y-que-siga-creciendo-el-rio-parana-n681561",
-   "fecha": "2026-12-28T14:13:00-03:00",
-   "tanda": "2026-12-28-1520",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia o amigos en zonas inundadas? ¿Cómo están?",
-    "datoLocal": "Es la medición del puerto de Santa Fe, no la de Rosario: acá el río marcó 5,07 metros este lunes.",
-    "ideaNota": "Averiguar qué se junta en Rosario para los evacuados y dónde se puede donar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/72923fcdabaeaf2c6eeb625657abf692/adjuntos/268/imagenes/003/982/0003982684/1200x0/smart/centro-asistencial-3-santa-fe.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/6786590da308128dc0e3f05ec91648bf/adjuntos/268/imagenes/003/982/0003982586/1200x0/smart/la-municipalidad-comenzo-trasladar-las-primeras-familias-al-tercer-centro-asistencia-ubicado-colastine-norte.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/ac3bac489ac491323ad29f7e2fabbb50/adjuntos/204/imagenes/103/607/0103607231/rio-parana-karina-moya-santa-fe-fotografas.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://santafe.mitelefe.com/media/cache/post16x9/2026/12/crecida-6b303af6893a0.jpg",
-     "fuente": "Telefe Santa Fe",
-     "credito": "Telefe Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-parana-santa-fe-580-pronostico-640-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Peggychoucair / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números de la crecida",
-   "carrusel": [
-    {
-     "etiqueta": "El pronóstico",
-     "titular": "Entre 6,30 y 6,40 metros",
-     "texto": "Es lo que calcula el municipio para los **primeros días de enero**. El río ya pasó el nivel de evacuación, de **5,70 metros**, el sábado."
-    },
-    {
-     "etiqueta": "La lluvia",
-     "titular": "Un diciembre casi récord",
-     "texto": "Cayeron **319,2 milímetros** en el mes: es el segundo diciembre con más agua en **125 años**. En los centros hay **228 adultos y 166 menores**."
     }
    ]
   },
@@ -2516,63 +2604,6 @@
      "etiqueta": "Las entradas",
      "titular": "Para qué se usa la plata",
      "texto": "Lo recaudado va a **asistencia en salud mental** y actividades de memoria. Cada entrada suma **5 kilos de alimentos** para comedores. Desde los **7 años** se necesita ticket."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-inmobiliario-santa-fe-descuento-2027",
-   "cat": "ahora",
-   "volanta": "SANTA FE",
-   "titulo": "Inmobiliario: hasta el jueves para ganarte un 33% menos en 2027",
-   "resumen": "El beneficio provincial es para quienes cierren 2026 sin deuda. Se puede sumar otro 35% si después pagás todo el año junto.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/economia-y-negocios/impuesto-inmobiliario--vence-el-plazo-para-acceder-a-descuentos-de-hasta-68-_a6b3277f981a76202176f8a33",
-   "fecha": "2026-12-28T11:54:00-03:00",
-   "tanda": "2026-12-28-1220",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Llegás a fin de año con los impuestos al día?",
-    "datoLocal": "Se consulta y se paga online en santafe.gob.ar/misimpuestos, con boleta, Link, PlusPagos o QR.",
-    "ideaNota": "Mostrar paso a paso, desde el celular, cómo ver si tenés deuda"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/Impuesto-Inmobiliario-1024x632.jpg",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/040789427c5b71470b6ebf9f403ce4b6/adjuntos/203/imagenes/102/579/0102579977/1200x675/smart/api3.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-inmobiliario-santa-fe-descuento-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo se aplica el descuento",
-   "carrusel": [
-    {
-     "etiqueta": "El beneficio",
-     "titular": "Cinco cuotas con rebaja y una gratis",
-     "texto": "Si estás al día el **31 de diciembre**, las primeras cinco cuotas bajan **20%** y la sexta no se paga. Equivale a un **33%** en el año."
-    },
-    {
-     "etiqueta": "El extra",
-     "titular": "Otro 35% por pago anual",
-     "texto": "Quien pague 2027 de una vez suma **35%**. Se podrá hacer desde principios de febrero y hasta el **22 de febrero**, el primer vencimiento."
     }
    ]
   }
