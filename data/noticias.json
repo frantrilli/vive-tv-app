@@ -1,7 +1,772 @@
 {
- "actualizado": "2026-12-29T13:20:56-03:00",
- "tanda": "2026-12-29-1320",
+ "actualizado": "2026-12-29T14:23:16-03:00",
+ "tanda": "2026-12-29-1423",
  "items": [
+  {
+   "id": "2026-12-29-colonias-verano-rosario",
+   "cat": "ahora",
+   "volanta": "VERANO",
+   "titulo": "Arrancaron las colonias de Rosario: 24 sedes y 5.000 chicos",
+   "resumen": "Funcionan en los 15 polideportivos municipales y en nueve clubes, hasta que empiecen las clases. También hay propuestas para jóvenes y adultos mayores.",
+   "fuente": "Rosario la Ciudad",
+   "url": "https://rosariolaciudad.com.ar/rosario-inauguro-las-colonias-de-verano-en-24-espacios-y-javkin-hizo-su-balance-de-fin-de-ano-la-prioridad-es-generar-trabajo/",
+   "fecha": "2026-12-29T13:13:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tus hijos van a la colonia este verano? Contanos en cuál",
+    "datoLocal": "Las piletas recreativas cobran $2.000 a los mayores de 15 y $1.600 de 10 a 14; los menores de 10 y los jubilados entran gratis",
+    "ideaNota": "Pasar una mañana en el Polideportivo Deliot, en Seguí 5462, con chicos y profes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/Rosario-inauguro-las-colonias-de-verano-en-24-espacios.webp",
+     "fuente": "Rosario la Ciudad",
+     "credito": "Rosario la Ciudad",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1k87d579j1p18m0ia4f2ic3q9.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Secretaría de Deporte y Turismo / Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1k87d579i17opo7tc1ikj9col7.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Secretaría de Deporte y Turismo / Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-colonias-verano-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Aquilatin / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto sale la pileta",
+   "carrusel": [
+    {
+     "etiqueta": "Qué hay",
+     "titular": "Más de 15.000 anotados",
+     "texto": "Entre todas las actividades participan **más de 15.000 personas**. Las colonias suman **5.000 chicos** y duran hasta el comienzo de las clases."
+    },
+    {
+     "etiqueta": "La pileta",
+     "titular": "Hasta el 28 de febrero",
+     "texto": "La entrada cuesta **$2.000** para mayores de 15 y **$1.600** de 10 a 14 años. La revisación médica sale $4.000. **Gratis** para menores de 10 y jubilados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-parana-ina-525-enero",
+   "cat": "alerta",
+   "volanta": "CRECIDA",
+   "titulo": "El Paraná llegaría a 5,25 en Rosario en los primeros días de enero",
+   "resumen": "El Instituto Nacional del Agua ve muy probable que alcance o pase esa marca entre el 2 y el 7 de enero. El hidrólogo Juan Borús anticipó un verano con el río alto.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/el-parana-no-da-respiro-y-ya-supero-el-alerta-en-rosario-los-niveles-altos-se-van-a-mantener-todo-el-verano/",
+   "fecha": "2026-12-29T13:28:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hasta dónde llegó el agua en tu zona? Mandanos una foto",
+    "datoLocal": "El río ya está por encima de los 5 metros, el nivel de alerta para Rosario. Este martes a las 6 medía 5,10",
+    "ideaNota": "Entrevistar a un especialista del INA y recorrer la costa central con el dato en la mano"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/crecidarioparana.webp",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-25-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-11-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-parana-ina-525-enero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Peggychoucair / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se espera para enero",
+   "carrusel": [
+    {
+     "etiqueta": "El pronóstico",
+     "titular": "La fecha a mirar: del 2 al 7",
+     "texto": "El INA calcula una probabilidad alta de **5,25 metros o más** frente a Rosario. Este martes la marca era de **5,10**, con una suba de un centímetro."
+    },
+    {
+     "etiqueta": "Por qué sube",
+     "titular": "Itaipú y más lluvia",
+     "texto": "La represa de Itaipú tuvo un pico de descarga de **32.400 m³ por segundo** en Nochebuena. Además se esperan lluvias entre el **miércoles y el jueves**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-messi-nueva-elda-era-broma",
+   "cat": "viral",
+   "volanta": "ERA BROMA",
+   "titulo": "Messi no compró el Nueva Elda: fue una broma de Inocentes",
+   "resumen": "El club español de futsal inventó el anuncio por el 28 de diciembre y lo aclaró al día siguiente. Muchos medios lo habían dado por cierto.",
+   "fuente": "Minuto Uno",
+   "url": "https://www.minutouno.com/deportes/lionel-messi-compro-un-club-futbol-sala-espana-la-verdad-detras-del-anuncio-n6360559",
+   "fecha": "2026-12-29T11:34:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vos también te lo creíste? ¿Cuál fue la mejor broma que te hicieron?",
+    "datoLocal": "Messi sí tiene un club en la región: Leones de Rosario",
+    "ideaNota": "Preguntar en la calle quién cayó con la noticia y cuál fue su peor inocentada"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.minutouno.com/p/d6b928171cea35296525bb6cd0177584/adjuntos/150/imagenes/043/724/0043724915/610x0/1270x628:1290x648/messi-asturias-1.jpg",
+     "fuente": "Minuto Uno",
+     "credito": "Minuto Uno",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.reduno.com.bo/reduno/122026/1798562278968.webp?extw=jpg&cw=600&ch=365",
+     "fuente": "Red Uno",
+     "credito": "Foto: redes sociales / Red Uno",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-messi-nueva-elda-era-broma-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: code-dirk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí por qué tantos lo creyeron",
+   "carrusel": [
+    {
+     "etiqueta": "Por qué engañó",
+     "titular": "Había un dato real detrás",
+     "texto": "Messi compró en **octubre** el **CD Eldense**, de la misma ciudad. El comunicado falso usó ese antecedente y cerraba dándole la bienvenida."
+    },
+    {
+     "etiqueta": "La aclaración",
+     "titular": "“Nuevo dueño” por un día",
+     "texto": "El Nueva Elda juega en la **Tercera División** del futsal español. El **29 de diciembre** contó que era una inocentada y agradeció la repercusión."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-coppola-hablo-internacion",
+   "cat": "noticias-am",
+   "volanta": "COPPOLA",
+   "titulo": "Coppola habló desde el sanatorio: “Yerba mala nunca muere”",
+   "resumen": "El exmánager de Maradona contó que una infección le afectó el corazón y los pulmones. Dice que lo más grave ya pasó y espera el alta.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/29/guillermo-coppola-hablo-desde-el-hospital-luego-de-ser-internado-de-urgencia-fue-delicado/",
+   "fecha": "2026-12-29T11:49:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué anécdota de Coppola con Maradona es tu preferida?",
+    "datoLocal": "Está internado en el Finochietto, en Buenos Aires. Todavía no hay fecha de alta",
+    "ideaNota": "Juntar recuerdos de rosarinos que conocieron a Coppola y a Diego en su paso por Newell’s"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://eldoce.tv/resizer/v2/guillermo-coppola-XK2TLWHMDFBLPNKA23W5NIV36M.jpeg?auth=b56ad292ce8aadd99df9c5eee099372fb1962fcd65136479af156f8fda706edc&width=767",
+     "fuente": "ElDoce",
+     "credito": "ElDoce",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/cf87035f2948fbd2c960cf03b499a686/adjuntos/368/imagenes/100/628/0100628212/1200x675/smart/guillermo-coppola.png",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-coppola-hablo-internacion-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Myriams-Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo empezó todo",
+   "carrusel": [
+    {
+     "etiqueta": "Qué le pasó",
+     "titular": "Todo empezó con una lastimadura",
+     "texto": "Tenía una **herida en la piel** que se infectó. El **26 de diciembre** amaneció con un dolor fuerte en la pierna y el cuadro se extendió."
+    },
+    {
+     "etiqueta": "Cómo está",
+     "titular": "Las horas más difíciles",
+     "texto": "Contó que las **primeras 24 a 36 horas** fueron delicadas. Tiene problemas pulmonares desde que pasó un **Covid severo** y necesita oxígeno."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-sotelo-juventud-las-piedras",
+   "cat": "deporte",
+   "volanta": "NEWELL’S",
+   "titulo": "Sotelo se va de Newell’s: jugará un año en Uruguay",
+   "resumen": "El volante de 23 años pasa a préstamo y sin cargo a Juventud de Las Piedras, hasta el 31 de diciembre de 2027. El club uruguayo tendrá opción de compra.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/newells-confirmo-la-salida-de-david-sotelo-se-va-a-prestamo-al-futbol-uruguayo/",
+   "fecha": "2026-12-29T10:58:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Hizo bien Newell’s en prestarlo o tenía que quedarse?",
+    "datoLocal": "Es otra salida del plantel que arma Eduardo Berizzo para 2027",
+    "ideaNota": "Repasar con hinchas leprosos qué juveniles del club deberían tener más minutos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/sotelo-deja-newells.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/sotelo-newells.jpg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://vive.click/wp-content/uploads/2026/12/1911825-david-sotelo-fue-cedido-a-prestamo-1024x683.jpg",
+     "fuente": "Vive Click",
+     "credito": "Vive Click",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-sotelo-juventud-las-piedras-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los detalles del préstamo",
+   "carrusel": [
+    {
+     "etiqueta": "El acuerdo",
+     "titular": "Se puede quedar allá",
+     "texto": "La opción de compra incluye el **75% de los derechos económicos**. Juventud juega en **Primera** y fue subcampeón de la última Copa Uruguay."
+    },
+    {
+     "etiqueta": "Su historia",
+     "titular": "Dos lesiones en el camino",
+     "texto": "Debutó en **mayo de 2023**. Sufrió una rotura de **ligamento cruzado** y una fractura de **tobillo**, y no tenía los minutos asegurados con Berizzo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-cena-31-precios-rosario",
+   "cat": "noticias",
+   "volanta": "FIN DE AÑO",
+   "titulo": "Cenar afuera el 31 en Rosario: de $105.000 a $210.000 por persona",
+   "resumen": "Son valores de restaurantes y hoteles reconocidos de la ciudad para la noche del jueves. Las reservas rondaban el 80%.",
+   "fuente": "RedBoing",
+   "url": "https://redboing.com/cuanto-cuesta-despedir-el-ano-en-los-restaurantes-y-hoteles-top-de-rosario/",
+   "fecha": "2026-12-29T10:22:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto gastás vos en la cena de fin de año?",
+    "datoLocal": "En varios lugares pagar en efectivo baja la cuenta",
+    "ideaNota": "Comparar lo que cuesta la mesa en casa con la cena afuera para una familia de cuatro"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/ano-nuevo-brindis-cena-fin-de-ano-1024x576.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/cena-de-fin-de-ano1.jpeg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.puntobiz.com.ar/puntobiz/122026/1797957494926.jpg?&cw=600&ch=365",
+     "fuente": "Punto Biz",
+     "credito": "Punto Biz",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-cena-31-precios-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: OleksandrPidvalnyi / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los precios lugar por lugar",
+   "carrusel": [
+    {
+     "etiqueta": "Restaurantes",
+     "titular": "Del Abasto a la costa",
+     "texto": "El León, **$105.000**. Viejo Balcón, **$120.000** en efectivo. Río Mío, desde $160.000. Sunderland, $185.000 en efectivo. Trattoria Abruzzesa, desde **$190.000**."
+    },
+    {
+     "etiqueta": "Hoteles",
+     "titular": "Con menú para chicos",
+     "texto": "Ovo Bar, **$175.000**. Avida, $177.000. Holiday Inn, **$195.000** y $60.000 los menores. Solans Presidente, **$210.000** y $100.000 de 4 a 12 años."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-mcdonalds-funes-65-puestos",
+   "cat": "ahora",
+   "volanta": "TRABAJO",
+   "titulo": "McDonald’s busca 65 personas para su primer local en Funes",
+   "resumen": "Abrirá en el Faustina Funes Mall durante el primer trimestre de 2027. Pueden anotarse mayores de 18 años.",
+   "fuente": "Uno Santa Fe",
+   "url": "https://www.unosantafe.com.ar/informacion-general/mcdonalds-abre-65-vacantes-la-ciudad-funes-como-sumarse-al-equipo-n10300027.html",
+   "fecha": "2026-12-29T11:47:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuál fue tu primer trabajo? Etiquetá a alguien que esté buscando",
+    "datoLocal": "La postulación es con currículum, por mail o con el código QR de la convocatoria",
+    "ideaNota": "Hablar con jóvenes de Funes que buscan su primer empleo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3a6fd317105679b9f1506b6a77387bb8/adjuntos/204/imagenes/103/618/0103618730/mcdonalds.jpg",
+     "fuente": "Uno Santa Fe",
+     "credito": "Gentileza / Uno Santa Fe",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/mcdonalds-funes-1024x683-jpg.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-mcdonalds-funes-65-puestos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: RobertoCardona / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué perfil buscan",
+   "carrusel": [
+    {
+     "etiqueta": "Qué piden",
+     "titular": "Mayores de 18 años",
+     "texto": "Buscan gente con **compromiso**, buena comunicación y ganas de trabajar en **equipo**. Son **65 puestos** para la apertura."
+    },
+    {
+     "etiqueta": "El local",
+     "titular": "AutoMac y cargador eléctrico",
+     "texto": "Tendrá **300 m²** cubiertos y lugar para **más de 100 personas**, con McCafé, juegos y cargadores para **autos eléctricos**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-choque-repartidora-corrientes-cochabamba",
+   "cat": "noticias",
+   "volanta": "TRÁNSITO",
+   "titulo": "Un auto y una repartidora en bici chocaron en pleno centro",
+   "resumen": "Fue en Corrientes y Cochabamba, en hora pico. La joven, que trabaja para una app de delivery, tuvo heridas leves y la llevaron a un policlínico.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/rosario-y-la-region/chocaron-un-auto-y-una-bicicleta-en-el-centro-de-rosario-pid2575890",
+   "fecha": "2026-12-29T13:24:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te sentís seguro andando en bici por el centro?",
+    "datoLocal": "Por Corrientes pasa una bicisenda y en Cochabamba hay un cartel de Pare",
+    "ideaNota": "Pararse una hora en esa esquina y contar cuántos autos respetan el Pare"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-29-132042-6b33deb299237.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-choque-repartidora-corrientes-cochabamba-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo es esa esquina",
+   "carrusel": [
+    {
+     "etiqueta": "El cruce",
+     "titular": "Quién tiene la prioridad",
+     "texto": "La esquina tiene un **Pare en Cochabamba**, así que la prioridad es de **Corrientes**. Las pericias dirán por qué calle venía cada una."
+    },
+    {
+     "etiqueta": "Después",
+     "titular": "El tránsito ya se normalizó",
+     "texto": "La conductora **se quedó en el lugar** hasta que llegó la policía. La calle estuvo **cortada** un rato y ya se puede circular."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-dario-vgg-operacion-ojo",
+   "cat": "noticias",
+   "volanta": "SOLIDARIDAD",
+   "titulo": "Darío puede quedar ciego y necesita $7 millones para operarse",
+   "resumen": "Es de Villa Gobernador Gálvez, tiene 58 años y solo ve con el ojo derecho, donde sufrió un desprendimiento de retina. No tiene obra social.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/informacion-general/dario-necesita-ayuda-para-una-operacion-importante-de-ojo-pid2575886",
+   "fecha": "2026-12-29T13:03:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a alguien que pueda ayudar a Darío? Compartilo",
+    "datoLocal": "Pidió atención en el Centenario, el Provincial y el Cemafe y no consiguió turno inmediato para operarse, según contó",
+    "ideaNota": "Visitar a Darío y consultar a los hospitales qué respuesta le pueden dar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-29-130033-6b33d9bb1a5c5.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-dario-vgg-operacion-ojo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jasongillman / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé su historia y cómo ayudar",
+   "carrusel": [
+    {
+     "etiqueta": "La urgencia",
+     "titular": "Cada día que pasa cuenta",
+     "texto": "Ya perdió la vista del ojo izquierdo por el **mismo problema en 2021**. Un especialista le avisó que con **cada día de demora** la cirugía es menos efectiva."
+    },
+    {
+     "etiqueta": "Cómo ayudar",
+     "titular": "Los datos están en la nota",
+     "texto": "Da clases de **artes marciales** y vive de eso. El presupuesto es de **$7 millones**. El contacto para colaborar está publicado en la nota de **Telefe Rosario**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-detenido-padre-zona-norte",
+   "cat": "noticias",
+   "volanta": "ZONA NORTE",
+   "titulo": "Detuvieron a un hombre acusado de golpear a su hija de 14 años",
+   "resumen": "Fue el lunes a la noche en Rosario. La chica quedó en observación en el Hospital de Niños Zona Norte y la causa está en manos de la Fiscalía.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/detuvieron-a-un-hombre-acusado-de-golpear-a-su-hija-de-14-anos-con-trompadas-y-una-manguera/",
+   "fecha": "2026-12-29T13:36:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Sabías que la Línea 102 atiende denuncias por chicos en riesgo?",
+    "datoLocal": "La Línea 102 es gratuita y confidencial. Ante una emergencia, 911",
+    "ideaNota": "Explicar con especialistas cómo detectar y denunciar el maltrato infantil"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://radiofonica.com/wp-content/uploads/2026/12/2021-02-26NID_270097O_1.jpeg",
+     "fuente": "Radiofónica",
+     "credito": "Radiofónica",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/42a183ed-d3d0-43ba-943c-2f84a9ca4a31.jpg?width=1200&height=671",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-detenido-padre-zona-norte-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate dónde pedir ayuda",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se sabe",
+     "titular": "Quiso escapar corriendo",
+     "texto": "El hombre tiene **35 años**. Según el acta policial, **admitió la agresión** e intentó huir a pie. Quedó a disposición del **Ministerio Público de la Acusación**."
+    },
+    {
+     "etiqueta": "Pedir ayuda",
+     "titular": "Línea 102, gratis",
+     "texto": "Si sabés de un chico o una chica en riesgo, llamá al **102**: es gratuito y **confidencial**. Si es una emergencia, al **911**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-guadalupe-doble-crimen-posadas",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Cayó en Posadas un sospechoso del doble crimen de Guadalupe",
+   "resumen": "Tiene 20 años y lo detuvieron este martes en Misiones. Lo buscaban por el asesinato de Luis Ojeda y su hijo Lucas; su hermano sigue prófugo.",
+   "fuente": "El Litoral",
+   "url": "https://www.ellitoral.com/sucesos/cayo-misiones-sospechosos-doble-crimen-barrio-guadalupe_0_b8ATIVSIwY.html",
+   "fecha": "2026-12-29T10:43:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que se resuelven más rápido estos casos que antes?",
+    "datoLocal": "El crimen fue el 17 de noviembre en barrio Guadalupe, en la capital provincial",
+    "ideaNota": "Pedir a Fiscalía el estado de la causa y cuándo trasladan al detenido"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/29/t0rqe-k0R_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Gentileza El Territorio / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/3a7d7463d7f0b5da062d02112cc4736d/adjuntos/268/imagenes/003/977/0003977760/1200x0/smart/doble-homicidio-barrio-guadalupe-santa-fe-4-17-11-26.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-guadalupe-doble-crimen-posadas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: lechenie-narkomanii / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué investiga la Fiscalía",
+   "carrusel": [
+    {
+     "etiqueta": "El operativo",
+     "titular": "Allanaron a las 7 de la mañana",
+     "texto": "La **PDI de Santa Fe** y la policía misionera entraron a una casa del **barrio A-4** de Posadas. El detenido será **trasladado** a Santa Fe."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "Dos hipótesis abiertas",
+     "texto": "Se investiga si fue un **robo de dinero** o un **ajuste de cuentas** ligado al narcotráfico. Los atacantes huyeron en un auto que después abandonaron."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-fleitas-homicidio-vias-santa-fe",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Asesinaron a un hombre de 44 años junto a las vías en Santa Fe",
+   "resumen": "Trabajadores ferroviarios encontraron el cuerpo de Diego Fleitas este martes, en el oeste de la capital provincial. Tenía varios disparos.",
+   "fuente": "Radio EME",
+   "url": "https://www.radioeme.com/2026/12/identificaron-al-hombre-hallado-junto-a-las-vias-en-santa-fe-y-confirmaron-que-fue-asesinado-a-balazos/",
+   "fecha": "2026-12-29T13:10:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué medida de seguridad hace falta en tu barrio?",
+    "datoLocal": "Pasó en Santa Fe capital, entre los barrios Santa Rosa de Lima y Roma",
+    "ideaNota": "Contrastar los homicidios de 2026 en la capital provincial con los de Rosario"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/29/ZEGSLeFkv_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/29/1hilABXpU_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-fleitas-homicidio-vias-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Bru-nO / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué encontró la policía",
+   "carrusel": [
+    {
+     "etiqueta": "El hallazgo",
+     "titular": "El llamado fue antes de las 8",
+     "texto": "Personal del **Belgrano Cargas** avisó al 911. En el lugar levantaron **dos vainas 9 milímetros** y muestras de **sangre**."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Sin móvil ni sospechosos",
+     "texto": "El fiscal pidió revisar las **cámaras** de la zona y se hará la **autopsia**. Todavía **no se sabe** quién lo mató ni por qué."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-yate-incendio-punta-del-este",
+   "cat": "viral",
+   "volanta": "PUNTA DEL ESTE",
+   "titulo": "Ardió un barco en Punta del Este y los tripulantes saltaron al agua",
+   "resumen": "El Malbek III iba a cargar combustible dentro del puerto cuando empezó el fuego. Las dos personas que iban a bordo salieron ilesas.",
+   "fuente": "El Observador",
+   "url": "https://www.elobservador.com.uy/nacional/incendio-un-barco-frente-al-puerto-punta-del-este-no-se-registraron-heridos-n6068583",
+   "fecha": "2026-12-29T12:47:00-03:00",
+   "tanda": "2026-12-29-1423",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estás en Punta del Este? Contanos si viste el humo",
+    "datoLocal": "No hubo heridos. La Prefectura uruguaya y la Fiscalía investigan la causa",
+    "ideaNota": "Buscar rosarinos que estén de vacaciones en Punta del Este y hayan filmado el fuego"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.elobservador.com.uy/p/655735d38afb09a71b006f70ebac11c0/adjuntos/362/imagenes/100/797/0100797880/1200x675/smart/image-2026-12-29t130307907.jpg",
+     "fuente": "El Observador",
+     "credito": "El Observador",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.elobservador.com.uy/p/55a1ebfc14a98bdfc5720aa7e5054c1d/adjuntos/362/imagenes/100/797/0100797876/1000x0/smart/incendio-barco-frente-al-puerto-punta-del-este.png",
+     "fuente": "El Observador",
+     "credito": "Armada Nacional de Uruguay",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/29/rrFWa1gpa_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-yate-incendio-punta-del-este-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: strikers / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá las fotos del incendio",
+   "carrusel": [
+    {
+     "etiqueta": "Cómo fue",
+     "titular": "Una explosión y después el fuego",
+     "texto": "Pasó cerca del **mediodía** del martes. La nave, deportiva y de **bandera polaca**, se movía dentro del puerto y se oyó una **explosión**."
+    },
+    {
+     "etiqueta": "El rescate",
+     "titular": "Lo llevaron lejos de los demás",
+     "texto": "Remolcaron el barco hacia la **escollera** mientras ardía. **Bomberos y Prefectura** controlaron las llamas y nadie resultó **herido**."
+    }
+   ]
+  },
   {
    "id": "2026-12-29-yarara-capitan-bermudez",
    "cat": "alerta",
@@ -304,63 +1069,6 @@
    ]
   },
   {
-   "id": "2026-12-29-palleiro-casa-jimena-baron",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "El novio de Jimena Barón cumplió: compró la casa de campo",
-   "resumen": "Matías Palleiro había prometido comprarla si llegaba al millón de seguidores. La vio en noviembre, en las afueras de Rosario.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/zoom/la-pareja-jimena-baron-cumplio-una-promesa-despues-del-trasplante-n10300077.html",
-   "fecha": "2026-12-29T11:46:00-03:00",
-   "tanda": "2026-12-29-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué promesa cumplirías si llegaras al millón de seguidores?",
-    "datoLocal": "Según La Capital, la casa del desafío queda en las afueras de Rosario",
-    "ideaNota": "Preguntar en la calle cuál fue la promesa más loca que cumplieron por amor"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/3dfe64c0e97e1a912062d976f6152512/adjuntos/203/imagenes/103/619/0103619295/1200x675/smart/image-2026-12-29t121727375.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.paparazzi.com.ar/wp-content/uploads/2026/12/jimena-baron-y-matias-palleiro-1052x630.jpg",
-     "fuente": "Paparazzi",
-     "credito": "Revista Paparazzi",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-palleiro-casa-jimena-baron-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: 3282700 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo fue el desafío",
-   "carrusel": [
-    {
-     "etiqueta": "El desafío",
-     "titular": "De 600 mil a un millón en un día",
-     "texto": "Tenía unos **600.000** seguidores en Instagram y llegó al **millón** en menos de **24 horas**. Ahora mostró la casa con un mensaje: “Para todos los que no me tenían fe”."
-    },
-    {
-     "etiqueta": "Cómo está ella",
-     "titular": "El trasplante fue el 21 de diciembre",
-     "texto": "Jimena recibió un riñón de **Mari López**, la mujer que la cuidó de chica. Después de un control, Jimena contó que las dos están **muy bien**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-29-oca-camioneros-santa-fe",
    "cat": "noticias",
    "volanta": "OCA",
@@ -422,71 +1130,6 @@
      "etiqueta": "La interna",
      "titular": "Cruce entre camioneros",
      "texto": "La Federación dice que el gremio santafesino de **Sergio Aladio** le debería más de **$40 millones** a OCA por servicios. Es la versión de un sector: no está verificada."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-obras-carceles-estaciones-policiales-2027",
-   "cat": "noticias",
-   "volanta": "OBRAS 2027",
-   "titulo": "Tres cárceles en Piñero y seis estaciones policiales para Rosario",
-   "resumen": "Son 5.000 plazas para presos que la Provincia promete terminar en 2027. Lo contó Diego Leone, a cargo de esas obras.",
-   "fuente": "ON24",
-   "url": "https://www.on24.com.ar/locales/carceles-estaciones-policiales-y-una-nueva-usina-las-obras-que-santa-fe-proyecta-terminar-en-rosario-durante-2027/",
-   "fecha": "2026-12-28T22:00:00-03:00",
-   "tanda": "2026-12-29-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué harías con las comisarías que queden vacías?",
-    "datoLocal": "Una de las estaciones está en Suipacha y Pellegrini: tendrá unos 8.000 m²",
-    "ideaNota": "Mostrar por dentro una de las estaciones policiales en obra"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/estacion-policial.jpeg",
-     "fuente": "ON24",
-     "credito": "ON24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/carcel-el-inferno-2.jpeg",
-     "fuente": "ON24",
-     "credito": "ON24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/bajo.png",
-     "fuente": "ON24",
-     "credito": "ON24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-obras-carceles-estaciones-policiales-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: HoBoTrails12AM / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá en qué zonas van las obras",
-   "carrusel": [
-    {
-     "etiqueta": "Las estaciones",
-     "titular": "Dos listas y tres en obra",
-     "texto": "La sexta, en el **oeste**, no tiene lugar definido. Hay una en **Granaderos y Circunvalación** y otra en **Newbery y García del Cossio**, de unos 5.000 m² cada una."
-    },
-    {
-     "etiqueta": "Bajo Catamarca",
-     "titular": "Mercado y torre junto al río",
-     "texto": "En **Catamarca y San Martín** planean una estación de la **EPE**, un mercado gastronómico y vender una parte para un edificio de unos **80 metros**. Llevaría **cuatro años**."
     }
    ]
   },
@@ -601,71 +1244,6 @@
      "etiqueta": "Las últimas horas",
      "titular": "Viajó el lunes a la mañana",
      "texto": "Britos fue a **Deán Funes** por trámites y dejó de contestar cerca del **mediodía**. Unos vecinos avisaron por un **Audi TT** con un vidrio roto."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-puente-belgrano-barcaza-cerrado",
-   "cat": "noticias",
-   "volanta": "RÍO PARANÁ",
-   "titulo": "Seis días sin paso de barcos bajo el puente Chaco-Corrientes",
-   "resumen": "Una barcaza boliviana chocó una defensa el 23 de diciembre. Había unas 20 embarcaciones esperando para seguir viaje.",
-   "fuente": "LT7 Noticias",
-   "url": "https://www.lt7noticias.com/82262-se-mantiene-cerrado-el-paso-fluvial-bajo-el-puente-general-belgrano-y-unas-20-embarcaciones-esperan-la-reapertura",
-   "fecha": "2026-12-29T08:00:00-03:00",
-   "tanda": "2026-12-29-1320",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tendría que haber más controles para los barcos en el Paraná?",
-    "datoLocal": "El puente cruza el mismo Paraná que pasa por Rosario, aguas arriba",
-    "ideaNota": "Preguntar en los puertos de la región si ya notan la demora"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://source.diarionorte.com/content/bucket/9/486269.jpg",
-     "fuente": "Diario Norte",
-     "credito": "Diario Norte",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://source.diarionorte.com/content/bucket/0/486270w800h450c.jpg",
-     "fuente": "Diario Norte",
-     "credito": "Diario Norte",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.urgente24.com/p/03be5d7cfccd7c89bbadd6e17e8ee81b/adjuntos/319/imagenes/003/527/0003527384/1200x675/smart/prefectura.jpg",
-     "fuente": "Urgente24",
-     "credito": "Urgente24",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-puente-belgrano-barcaza-cerrado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Didgeman / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cuándo podría reabrir",
-   "carrusel": [
-    {
-     "etiqueta": "El choque",
-     "titular": "Contra la defensa y el pilote 5",
-     "texto": "La barcaza era parte de un convoy que llevaba el remolcador **Gamarra**. La navegación se frenó por **prevención** desde el **miércoles 23**."
-    },
-    {
-     "etiqueta": "Qué falta",
-     "titular": "Inspección y permiso judicial",
-     "texto": "La vuelta depende de los **estudios técnicos** en el puente y de la **Justicia de Corrientes**. No hay una fecha confirmada para la reapertura."
     }
    ]
   },
@@ -1329,128 +1907,6 @@
    ]
   },
   {
-   "id": "2026-12-29-balance-cultural-2026",
-   "cat": "noticias-am",
-   "volanta": "BALANCE",
-   "titulo": "Fito, la Feria del Libro y FARO: los números de un año en la calle",
-   "resumen": "La Municipalidad repasó la agenda cultural de 2026. La Feria del Libro juntó 350 mil personas y Fito en el Monumento, más de 300 mil.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/rosario-volvio-a-encontrarse-en-las-calles-la-agenda-cultural-convoco-a-millones-de-personas-a-lo-largo-del-2026/",
-   "fecha": "2026-12-29T11:25:00-03:00",
-   "tanda": "2026-12-29-1223",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cuál fue el mejor plan que hiciste en Rosario este año?",
-    "datoLocal": "Las cifras son de la Municipalidad, que organizó buena parte de los eventos",
-    "ideaNota": "Preguntar en la calle cuál fue la mejor noche del año en Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/Fito-en-el-Monumento-1.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.pagina12.com.ar/resizer/v2/B2NKGF27LNDWNFHSEHMBHPA2HA.jpg?smart=true&auth=e17ba8c5acf55f62ce480ca4451445ce11e9336f28ce1a4b56d65ca40df37227&width=1200&height=630",
-     "fuente": "Página 12",
-     "credito": "Prensa Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://mascomunidad.org.ar/wp-content/uploads/2026/08/Plazas-de-Bolsillo.-Rosario-Argentina-5-1024x681.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://mascomunidad.org.ar/wp-content/uploads/2026/08/Plazas-de-Bolsillo.-Rosario-Argentina-2-1024x681.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá qué convocó más",
-   "carrusel": [
-    {
-     "etiqueta": "Los masivos",
-     "titular": "Libros, rock y carnaval",
-     "texto": "Feria del Libro: **350 mil** personas en once jornadas. Fito: más de **300 mil**. FARO: más de **120 mil** en el Urquiza. Carnaval: más de **60 mil**."
-    },
-    {
-     "etiqueta": "Además",
-     "titular": "Invierno y escuelas",
-     "texto": "Las vacaciones de invierno sumaron más de **150 mil** participantes en **400 actividades**. Y más de **100 mil** estudiantes visitaron museos, teatros y bibliotecas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-tarragona-sin-novedad",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Tarragona habló y no cerró ninguna puerta: “Todo tranquilo”",
-   "resumen": "El goleador, que interesó a Newell’s, dijo que no tiene novedades sobre su futuro. En Buenos Aires daban por hecho su pase a Lanús.",
-   "fuente": "Uno Santa Fe",
-   "url": "https://www.unosantafe.com.ar/union/tarragona-hablo-su-futuro-union-de-mi-parte-no-hay-ninguna-novedad-n10300028.html",
-   "fecha": "2026-12-29T09:09:00-03:00",
-   "tanda": "2026-12-29-1223",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Newell’s tiene que volver a la carga por Tarragona?",
-    "datoLocal": "Newell’s aparece entre los clubes que preguntaron por él",
-    "ideaNota": "Preguntarles a hinchas de Newell’s qué nueve quieren para Berizzo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/2408977543c2acda08f5b2ca1fb9d66c/adjuntos/204/imagenes/103/618/0103618815/tarragonajpg.jpg",
-     "fuente": "Uno Santa Fe",
-     "credito": "Prensa Unión",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.unosantafe.com.ar/p/cb0e55fb925f55292d6336f00365cfe9/adjuntos/204/imagenes/103/599/0103599000/tarragonajpg.jpg?2026-12-18-08-54-34",
-     "fuente": "Uno Santa Fe",
-     "credito": "Uno Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-tarragona-sin-novedad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los números del goleador",
-   "carrusel": [
-    {
-     "etiqueta": "Su año",
-     "titular": "19 goles en 2026",
-     "texto": "Hizo **17** en la Liga, **8** en el Apertura y **9** en el Clausura, y otros **2** en la Copa Argentina."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "El contrato vence el 31",
-     "texto": "**Unión** mejoró su oferta y espera retenerlo. Lo de **Lanús** no está confirmado y el jugador todavía no comunicó qué va a hacer."
-    }
-   ]
-  },
-  {
    "id": "2026-12-29-facundo-herrera-rio-lujan",
    "cat": "noticias",
    "volanta": "BÚSQUEDA",
@@ -1524,71 +1980,6 @@
    ]
   },
   {
-   "id": "2026-12-29-coccaro-nacional-reclamo",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Cóccaro confirmó que Nacional lo sondeó y reclama un pago a Newell’s",
-   "resumen": "El delantero habló con un canal uruguayo mientras entrena aparte por la molestia en el pie. Dice que buena parte de su contrato depende de objetivos.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/deportes/newell-s-renovo-a-jeronimo-gomez-mattar-y-matias-coccaro-rompio-el-silencio-sobre-su-futuro-en-el-club-pid2575856",
-   "fecha": "2026-12-29T11:01:00-03:00",
-   "tanda": "2026-12-29-1123",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Hincha de Newell’s: ¿te quedarías con Cóccaro o lo dejarías ir?",
-    "datoLocal": "Es uno de los delanteros del plantel de Berizzo, que arrancó la pretemporada en Bella Vista",
-    "ideaNota": "Preguntarles a los hinchas en el Parque qué harían con el Zorro"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/08/coccaro-vs-banfield-declaraciones-1024x675.jpg",
-     "fuente": "RedBoing",
-     "credito": "Fotobaires",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/10/coccaro-vs-gimnasia-de-mendoza-1024x918.jpg",
-     "fuente": "RedBoing",
-     "credito": "Fotobaires",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/93ae99e7c2f59c35d0e79026f0118de5/adjuntos/203/imagenes/103/523/0103523374/lobosss1.jpeg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-coccaro-nacional-reclamo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: derJani / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dijo sobre su futuro",
-   "carrusel": [
-    {
-     "etiqueta": "Lo que dijo",
-     "titular": "Hincha de Nacional",
-     "texto": "Confirmó el sondeo de **Nacional de Uruguay**, el club del que es hincha. También dijo que en su país saben lo que representa **Newell’s**."
-    },
-    {
-     "etiqueta": "El reclamo",
-     "titular": "Un pago pendiente",
-     "texto": "Reconoce que el club **arrastra problemas económicos**, pero defiende lo que reclama. Su futuro sigue **sin definirse**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-29-homicidios-santa-fe-159",
    "cat": "noticias",
    "volanta": "SEGURIDAD",
@@ -1642,71 +2033,6 @@
      "etiqueta": "En Rosario",
      "titular": "69 casos en la ciudad",
      "texto": "En **2022** Rosario había llegado a **290** homicidios. El ministro atribuye la baja a los cambios en las leyes. El año todavía no terminó y el número puede moverse."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-ovando-posteo-gigante",
-   "cat": "deporte",
-   "volanta": "CENTRAL",
-   "titulo": "Ovando subió fotos en el Gigante y algunos hinchas temen un adiós",
-   "resumen": "El juvenil posó con su familia en Arroyito y algunos creyeron que se iba. Por ahora Central no recibió ofertas formales ni informó novedades.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/deportes/el-futuro-de-ignacio-ovando-en-rosario-central-pid2575851",
-   "fecha": "2026-12-29T10:36:00-03:00",
-   "tanda": "2026-12-29-1123",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Hincha canalla: ¿lo vendés ahora o esperás una temporada más?",
-    "datoLocal": "Tiene contrato con Central hasta diciembre de 2029",
-    "ideaNota": "Salir por Arroyito a preguntar por cuánto venderían a Ovando"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-29-103636-6b33b773e766d.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/3890b51010f3108fee411751c7940dfa/adjuntos/203/imagenes/103/615/0103615659/642x0/smart/ovando-fue-uno-los-mejores-central-y-tambien-del-futbol-argentino-se-asento-rapidamente-al-ritmo-primera.jpg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/20cdad730d364687c5a1b126d0750368/adjuntos/368/imagenes/100/773/0100773336/1000x0/smart/el-defensor-rosario-pidio-el-cambio-los-12-minutos-del-segundo-tiempo-frente-barracas-y-encendio-las-alarmas.png",
-     "fuente": "Los Andes",
-     "credito": "@RosarioCentral",
-     "licencia": "oficial",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-ovando-posteo-gigante-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué hay de cierto",
-   "carrusel": [
-    {
-     "etiqueta": "El posteo",
-     "titular": "Fotos en familia en Arroyito",
-     "texto": "Las publicó en **Instagram** durante las vacaciones. Una parte de los hinchas lo tomó como un **adiós**, aunque él no anunció nada."
-    },
-    {
-     "etiqueta": "Lo concreto",
-     "titular": "Contrato hasta 2029",
-     "texto": "Renovó en **septiembre** y está atado hasta **diciembre de 2029**. Su nombre suena en clubes grandes del país, pero **no hay oferta formal**."
     }
    ]
   },
@@ -1914,87 +2240,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-espinillo-islenos-resisten",
-   "cat": "noticias",
-   "volanta": "LA ISLA",
-   "titulo": "Frente a Rosario, unas 25 a 30 familias viven con el río bajo el piso",
-   "resumen": "En El Espinillo el agua tapó la isla y las casas quedaron sobre los pilotes. Los vecinos calculan que aguantan si el Paraná no pasa de 5,30 o 5,50 metros.",
-   "fuente": "Rosario la Ciudad",
-   "url": "https://rosariolaciudad.com.ar/crecida-del-parana-con-mas-de-un-metro-de-agua-bajo-las-casas-islenos-de-el-espinillo-resisten-en-la-isla/",
-   "fecha": "2026-12-29T09:54:00-03:00",
-   "tanda": "2026-12-29-1123",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te quedarías en tu casa con el río debajo del piso?",
-    "datoLocal": "El Espinillo está justo enfrente de la ciudad: el Paraná marcaba 5,09 metros",
-    "ideaNota": "Cruzar en lancha a El Espinillo y mostrar cómo es un día en una casa sobre pilotes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/Crecida-del-Parana-con-mas-de-un-metro-de-agua-bajo-las-casas-islenos-de-El-Espinillo-resisten-en-la-isla.webp",
-     "fuente": "Rosario la Ciudad",
-     "credito": "Rosario la Ciudad",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/68fe6c80cae12c2d9726bce2dad7e884/adjuntos/203/imagenes/103/545/0103545891/1200x675/smart/82889351jpegthumb.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/360faf08951de6f8d38f68bbdbad8fb8/adjuntos/203/imagenes/103/545/0103545892/642x0/smart/82889197jpegthumb.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/b0b1059a326c597ad15828abef71593b/adjuntos/203/imagenes/103/545/0103545893/642x0/smart/82889059jpegthumb.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1795542049252/sites/rosario3/img/2026/11/24/islas_crecida.jpg_506286608.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-espinillo-islenos-resisten-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ashwinmandloi / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo se arreglan cada día",
-   "carrusel": [
-    {
-     "etiqueta": "El día a día",
-     "titular": "La lancha, atada a la escalera",
-     "texto": "Alejandro es pescador y tiene **más de un metro** de agua bajo su casa. Lo que más teme son las **tormentas**, porque el viento empuja el río contra las viviendas."
-    },
-    {
-     "etiqueta": "Los cuidados",
-     "titular": "Víboras y camalotes",
-     "texto": "Las víboras buscan lugares secos y hay **especial cuidado con los chicos**. Pescar también cuesta más. Las donaciones se reparten **en partes iguales**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-29-pami-residentes-paro",
    "cat": "ahora",
    "volanta": "PAMI",
@@ -2053,71 +2298,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Podría haber otra medida",
      "texto": "Trabajan entre **50 y 100 horas** por semana y no cobran aguinaldo, según su vocero. Si no hay respuesta, plantearán **otra protesta**."
-    }
-   ],
-   "tanda": "2026-12-29-1019",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-river-inter-miami-entradas",
-   "cat": "deporte",
-   "volanta": "MESSI",
-   "titulo": "Messi en el Monumental: desde hoy hay otra tanda de entradas",
-   "resumen": "River recibe al Inter Miami el martes 19 de enero. Esta etapa es para socios y Somos River; lo que quede irá al público general.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
-   "fecha": "2026-12-29T08:48:00-03:00",
-   "angulo": {
-    "pregunta": "¿Viajarías a Buenos Aires para ver a Messi?",
-    "datoLocal": "El rosarino, que pasa sus vacaciones en Funes, vuelve a jugar en el país. La popular más barata cuesta $70.000.",
-    "ideaNota": "Buscar rosarinos que ya tengan entrada y sacar la cuenta de cuánto sale el viaje completo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com//2026/11/02/900/0/lionel-messi-en-inter-miami-2359783.jpg",
-     "fuente": "442",
-     "credito": "442 / Perfil",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com//2026/03/20/900/0/estadio-monumental-2207207.jpg",
-     "fuente": "442",
-     "credito": "442 / Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://fotos.perfil.com//2026/10/07/900/0/lionel-messi-en-su-despedida-de-la-seleccion-argentina-2342999.jpg",
-     "fuente": "442",
-     "credito": "442 / Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-river-inter-miami-entradas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los precios y quiénes compran",
-   "carrusel": [
-    {
-     "etiqueta": "Las fechas",
-     "titular": "Hasta el domingo 3 a las 20",
-     "texto": "Los socios compran **desde las 10** y los de Somos River, **desde las 17**. La venta general todavía **no tiene fecha**."
-    },
-    {
-     "etiqueta": "Los precios",
-     "titular": "Más baratas que en su despedida",
-     "texto": "Las populares van de **$70.000 a $120.000** y las plateas altas Belgrano y San Martín, **$190.000**: hasta **41% menos** que contra Benín."
     }
    ],
    "tanda": "2026-12-29-1019",
@@ -2204,290 +2384,6 @@
      "texto": "El primer derribo fue el **11 de enero de 2024**. Desde entonces van **172 en Santa Fe** y **100 en Rosario**."
     }
    ]
-  },
-  {
-   "id": "2026-12-29-la-reina-baigorria",
-   "cat": "noticias",
-   "volanta": "BAIGORRIA",
-   "titulo": "La Reina compró un terreno en Baigorria para un centro comercial",
-   "resumen": "El supermercado rosarino suma otra sucursal, con locales, comida y entretenimiento. No tiene fecha: la empresa habla de algunos años.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/negocios/el-supermercado-la-reina-anuncio-una-nueva-expansion-granadero-baigorria-n10300018.html",
-   "fecha": "2026-12-29T08:39:00-03:00",
-   "angulo": {
-    "pregunta": "¿Qué te gustaría que tenga el nuevo centro comercial?",
-    "datoLocal": "El predio está en San Martín y Silvestre Begnis, en Granadero Baigorria.",
-    "ideaNota": "Recorrer la esquina y preguntarles a vecinos y comerciantes de Baigorria qué esperan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/LA-REINA.jpg",
-     "fuente": "ON24",
-     "credito": "ON24",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://static.wixstatic.com/media/27dad6_fbd90f2fc3554455bdc9c0ca763df294~mv2.png/v1/fill/w_980,h_551,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/27dad6_fbd90f2fc3554455bdc9c0ca763df294~mv2.png",
-     "fuente": "El Ojo Info",
-     "credito": "El Ojo Info",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/24c1b68535d1d76456b2d4bad18fbe5a/adjuntos/203/imagenes/103/618/0103618608/supermercado.jpg",
-     "fuente": "La Capital",
-     "credito": "Sebastián Suárez Meccia / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-la-reina-baigorria-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ElasticComputeFarm / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué va a tener y dónde",
-   "carrusel": [
-    {
-     "etiqueta": "El proyecto",
-     "titular": "Súper, locales y gastronomía",
-     "texto": "Va en **San Martín y Silvestre Begnis**. Suma un supermercado con estacionamiento, otros locales, **gastronomía** y un espacio de entretenimiento."
-    },
-    {
-     "etiqueta": "El empleo",
-     "titular": "Cuántos puestos calculan",
-     "texto": "Estiman cerca de **100 empleos directos** y **200 indirectos**. La cadena ya había salido de Rosario con su local de **Funes**, en 2023."
-    }
-   ],
-   "tanda": "2026-12-29-1019",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-ruta-a012-ley-convenio",
-   "cat": "noticias",
-   "volanta": "A012",
-   "titulo": "Ya es ley: Santa Fe queda a cargo de la A012, el anillo de Rosario",
-   "resumen": "Salió publicada la norma 14.508, que respalda el acuerdo con Nación para que la Provincia maneje, repare y mantenga la ruta que rodea el Gran Rosario.",
-   "fuente": "Mirador Provincial",
-   "url": "https://www.miradorprovincial.com/2026/12/29/santa-fe-oficializo-la-ley-que-avala-el-convenio-para-obras-y-gestion-de-la-ruta-a012/",
-   "fecha": "2026-12-29T08:25:00-03:00",
-   "angulo": {
-    "pregunta": "¿Cómo está hoy el tramo de la A012 que usás?",
-    "datoLocal": "La ruta tiene 67 kilómetros: une la 9 con la 11, cruza la 33 y la 34, y pasa por Roldán y San Lorenzo.",
-    "ideaNota": "Recorrer la A012 con un camionero y mostrar qué tramos ya se arreglaron"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/10/05/k5oJKMw9i_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7bc5257c9c90bd9bcea730784672c6db/adjuntos/203/imagenes/103/560/0103560443/ruta-a012-2.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.unosantafe.com.ar/p/2fa13465899e7fcf80d0e085c5626a21/adjuntos/204/imagenes/103/285/0103285789/ruta-ao12-3.jpg?2026-07-22-08-21-37",
-     "fuente": "Uno Santa Fe",
-     "credito": "Gentileza / Uno Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6a897fc2539d597aabc5c015b1612566/adjuntos/204/imagenes/103/285/0103285768/ruta-ao12-2.jpg",
-     "fuente": "Uno Santa Fe",
-     "credito": "Gentileza / Uno Santa Fe",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-ruta-a012-ley-convenio-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Schwoaze / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué cambia en la ruta",
-   "carrusel": [
-    {
-     "etiqueta": "La ley",
-     "titular": "El respaldo que faltaba",
-     "texto": "Se publicó el **lunes 28** en el Boletín Oficial. Avala el convenio firmado en julio, por el que la Provincia administra la ruta durante **20 años** con fondos propios."
-    },
-    {
-     "etiqueta": "Las obras",
-     "titular": "También se viene la 17s",
-     "texto": "La Provincia anunció arreglos en la ruta **17s**, entre **Fuentes y la A012**. La reparación de la A012 ya había empezado, con frentes en Roldán y San Lorenzo."
-    }
-   ],
-   "tanda": "2026-12-29-0919",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-parque-del-sur-adolescente-detenido",
-   "cat": "noticias",
-   "volanta": "SANTA FE",
-   "titulo": "Quedó detenido un chico de 14 por el golpe a un nene de 12",
-   "resumen": "Se presentó el lunes a la noche con su abogado. La víctima sigue en terapia intensiva, con respirador y pronóstico reservado, tras el ataque en el Parque del Sur.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/policiales/quedo-detenido-el-adolescente-14-anos-senalado-la-agresion-al-nene-que-sufrio-una-fractura-craneo-el-parque-del-sur-n681657",
-   "fecha": "2026-12-29T08:21:00-03:00",
-   "angulo": {
-    "pregunta": "¿Qué hace falta para que un picado no termine en violencia?",
-    "datoLocal": "Fue el domingo a la tarde en una cancha pública de la ciudad de Santa Fe. La audiencia está prevista para este miércoles.",
-    "ideaNota": "Hablar con profes de clubes de barrio de Rosario sobre cómo frenan las peleas entre chicos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.unosantafe.com.ar/p/49a8b4c62abeb79aa548bc266c72c896/adjuntos/204/imagenes/103/618/0103618459/playon-parque-del-sur.jpg?2026-12-29-06-57-24",
-     "fuente": "Uno Santa Fe",
-     "credito": "Gentileza / Uno Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/edf15bb442815c48d794c3b8df4f2f81/adjuntos/268/imagenes/003/798/0003798614/1200x675/smart/comisaria-n-11-santa-fe.jpeg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Maiquel Torcatt / Aire Digital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/8d7a6361fe99465130ad6bb7baf3eebe/adjuntos/268/imagenes/003/917/0003917401/1200x675/426x359:446x379/parque-del-sur-lago-el-quilla_dsc01465_mth_1200.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Maiquel Torcatt / Aire Digital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/189ec679c2a3ae39b31d54e756e286a1/adjuntos/268/imagenes/003/982/0003982049/1200x0/735x252:755x272/hospital-ninos-alassia.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire Digital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-parque-del-sur-adolescente-detenido-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mspark0 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué dice la defensa",
-   "carrusel": [
-    {
-     "etiqueta": "El nene",
-     "titular": "Lo operaron de la cabeza",
-     "texto": "Tiene **12 años** y sufrió una **fractura de cráneo** mientras jugaba al fútbol. Está internado en el **Hospital Alassia** de Santa Fe."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "La defensa niega que fuera planeado",
-     "texto": "El abogado dijo a **LT10** que el chico está arrepentido, que no se conocían y que él también fue golpeado. La causa es, por ahora, **tentativa de homicidio**."
-    }
-   ],
-   "tanda": "2026-12-29-0919",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-parana-segundo-pico-10-enero",
-   "cat": "alerta",
-   "volanta": "CRECIDA",
-   "titulo": "El Paraná tendría otro pico cerca del 10 de enero, según la Provincia",
-   "resumen": "El dato salió de la última reunión de gabinete del año, que Pullaro encabezó en Rosario. A la altura de Corrientes el río empezó a estabilizarse.",
-   "fuente": "Mirador Provincial",
-   "url": "https://www.miradorprovincial.com/2026/12/29/el-gabinete-santafesino-evaluo-el-impacto-de-el-nino-y-preve-un-nuevo-pico-del-parana-para-el-10-de-enero/",
-   "fecha": "2026-12-29T08:08:00-03:00",
-   "angulo": {
-    "pregunta": "¿Cómo se ve el río en tu zona? Mandanos tu foto",
-    "datoLocal": "En Rosario el Paraná estaba el lunes en 5,07 metros, a 18 centímetros del nivel de evacuación. La fecha del pico es para la zona de Santa Fe capital.",
-    "ideaNota": "Ir a la costa de Rosario y Villa Gobernador Gálvez a ver cómo se preparan los vecinos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/28/d73lMVChf_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Fernando Nicola / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/bastia-y-pullarojpg-1024x576.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/09/super-nino-1-rio-parana-1024x576.jpeg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/images-51-1.jpeg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-parana-segundo-pico-10-enero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Peggychoucair / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué rutas piden precaución",
-   "carrusel": [
-    {
-     "etiqueta": "Las rutas",
-     "titular": "Ojo si viajás a Santa Fe",
-     "texto": "Piden manejar con cuidado en el puente del **arroyo Colastiné**, en la autopista, y en la **ruta 1** cerca de Saladero Cabal. En la 11 y la 34 el agua ya se retiró."
-    },
-    {
-     "etiqueta": "La luz",
-     "titular": "Por qué cortan el servicio",
-     "texto": "La **EPE** corta de forma preventiva cuando el agua se acerca al nivel de evacuación, para evitar **electrocuciones**. Se esperan lluvias **por encima de lo normal**."
-    }
-   ],
-   "tanda": "2026-12-29-0919",
-   "soloRedes": false,
-   "primicia": false
   },
   {
    "id": "2026-12-29-peajes-sin-efectivo-1-enero",
