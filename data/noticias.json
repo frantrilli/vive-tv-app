@@ -1,7 +1,666 @@
 {
- "actualizado": "2026-12-29T06:22:57-03:00",
- "tanda": "2026-12-29-0622",
+ "actualizado": "2026-12-29T07:20:22-03:00",
+ "tanda": "2026-12-29-0720",
  "items": [
+  {
+   "id": "2026-12-29-rosario-barrios-costo-vida-ceso",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Vivir en un barrio de Rosario ya cuesta $2,69 millones por mes",
+   "resumen": "Es lo que necesitó una familia en diciembre, según el Ceso: 53,3% más que hace un año. El Indec marcó 31,9% interanual en noviembre.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/inflacion-en-rosario-advierten-que-vivir-en-los-barrios-es-un-67-mas-caro-que-lo-que-dice-el-indice-oficial/",
+   "fecha": "2026-12-28T20:36:00-03:00",
+   "angulo": {
+    "pregunta": "¿Qué producto dejaste de comprar este año?",
+    "datoLocal": "Solo en comida, una familia de los barrios rosarinos gasta $938.903 por mes. En septiembre el costo total era de $2.465.882.",
+    "ideaNota": "Hacer la misma compra básica en un almacén de barrio y en un súper, y comparar los tickets"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/barrios-rosarinos-1.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/cf898e2b4dba4e7dabbd787819b139f7/adjuntos/203/imagenes/101/846/0101846782/1200x675/smart/empalmejpg.jpg",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-rosario-barrios-costo-vida-ceso-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Kuznetsov_Peter / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué alimentos subieron más",
+   "carrusel": [
+    {
+     "etiqueta": "Los alimentos",
+     "titular": "La cebolla, arriba de todo",
+     "texto": "En un año subieron la cebolla **163%**, la leche **106%**, los fideos guiseros **76%** y el pollo **60%**, según el relevamiento."
+    },
+    {
+     "etiqueta": "Los sueldos",
+     "titular": "Ninguno llega a cubrirlo",
+     "texto": "Un salario de la construcción paga el **67%** del costo; uno docente o de comercio, el **56%**; uno municipal, el **54%**. La jubilación mínima, apenas el **19%**."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-venado-tuerto-lagarto-overo-cocina",
+   "cat": "viral",
+   "volanta": "VENADO TUERTO",
+   "titulo": "Fue a la cocina y había un lagarto overo: lo sacaron en una caja",
+   "resumen": "Pasó el lunes a la tarde en barrio Iturbide, en Venado Tuerto. Los bomberos lo atraparon sin que nadie saliera lastimado y lo soltaron lejos de la ciudad.",
+   "fuente": "Mirador Provincial",
+   "url": "https://www.miradorprovincial.com/2026/12/28/venado-tuerto-bomberos-rescataron-a-un-lagarto-overo-que-ingreso-a-una-vivienda/",
+   "fecha": "2026-12-28T19:41:00-03:00",
+   "angulo": {
+    "pregunta": "¿Qué es lo más raro que se te metió en casa?",
+    "datoLocal": "En Rosario también aparecen: a principios de noviembre dos lagartos overos sorprendieron a vecinos de La Florida.",
+    "ideaNota": "Consultar a un especialista en fauna qué hacer si aparece un lagarto en el patio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/28/CHwTUuKYl_1300x655__2.jpg",
+     "fuente": "El Litoral",
+     "credito": "Bomberos de Venado Tuerto",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/28/hTU15SBRn_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Bomberos de Venado Tuerto",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/9ac337a9-e6a8-4579-b143-03816cba9490.jpg?width=1200&height=740",
+     "fuente": "Cadena 3 Rosario",
+     "credito": "Captura de video / Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-venado-tuerto-lagarto-overo-cocina-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: joelfotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé al visitante inesperado",
+   "carrusel": [
+    {
+     "etiqueta": "El rescate",
+     "titular": "Entró a una casa del pasaje Anderson",
+     "texto": "El aviso llegó a las **15.18**. Los bomberos encontraron un ejemplar **grande** en la cocina y usaron una **caja** para capturarlo."
+    },
+    {
+     "etiqueta": "El animal",
+     "titular": "Es una especie de la región",
+     "texto": "El lagarto overo es **autóctono** de Sudamérica. Suele medir cerca de **un metro** y puede llegar a **1,5**, según Cadena 3."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-villa-constitucion-mutual-arroyos",
+   "cat": "noticias",
+   "volanta": "LA REGIÓN",
+   "titulo": "Villa Constitución: 11 ahorristas denunciaron por una mutual",
+   "resumen": "La fiscalía tomó medidas tras dos presentaciones por un presunto retiro millonario en la sucursal de la Mutual de los Arroyos. Por ahora no confirmó que haya delito.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/mutual-de-los-arroyos-investigan-denuncias-de-ahorristas-en-villa-constitucion/",
+   "fecha": "2026-12-28T19:04:00-03:00",
+   "angulo": {
+    "pregunta": "¿Dónde guardás tus ahorros: banco, mutual o en casa?",
+    "datoLocal": "La mutual nació en Santa Teresa, tiene 11 puntos de atención en el sur santafesino y el norte bonaerense, y uno está en Rosario.",
+    "ideaNota": "Hablar con ahorristas de Villa Constitución y Godoy, y pedir la palabra de la mutual"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/fiscalia-villa-constitucion.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/6905_1798152061.png",
+     "fuente": "ON24",
+     "credito": "ON24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-villa-constitucion-mutual-arroyos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: nattanan23 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dice la mutual",
+   "carrusel": [
+    {
+     "etiqueta": "La investigación",
+     "titular": "Dos denuncias en la fiscalía",
+     "texto": "El caso lo tiene el fiscal **Ramiro Martínez**. Además, un abogado contó que recibió consultas de unos **25 asociados** que evalúan qué hacer."
+    },
+    {
+     "etiqueta": "La respuesta",
+     "titular": "La entidad abrió auditorías",
+     "texto": "El **24 de diciembre** la mutual anunció controles contables, financieros e informáticos. Todavía **no hay conclusiones**. Al cierre de junio tenía **14.357** asociados."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-peajes-sin-efectivo-1-enero",
+   "cat": "ahora",
+   "volanta": "PEAJES",
+   "titulo": "Chau efectivo: desde el viernes cambian los peajes nacionales",
+   "resumen": "Desde el 1° de enero habrá que pagar con TelePASE u otro medio electrónico en rutas y autopistas nacionales. Los caminos bonaerenses a la Costa siguen aceptando billetes.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/29/cuenta-regresiva-final-ya-se-termina-la-opcion-de-pagar-peajes-en-efectivo-pero-habra-un-esquema-especial-para-ir-a-la-costa/",
+   "fecha": "2026-12-29T02:57:00-03:00",
+   "angulo": {
+    "pregunta": "¿Ya tenés TelePASE o seguís pagando en efectivo?",
+    "datoLocal": "En la autopista Rosario-Santa Fe hay tres peajes que ya funcionan solo con TelePASE desde el 1° de diciembre: km 16 (San Lorenzo), km 30 y km 143 (Sauce Viejo).",
+    "ideaNota": "Ir a un peaje de la región y mostrar cuánta gente todavía paga con billetes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/WANYJT3SYFFLXPZ2WGER6A3QIM.jpg?auth=3d35c04dae7da92bd0514cf166f8c91e20d33ec131fa8c4e38814e2b68e0ca56&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Autopistas del Oeste / Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/09/625709_landscape.jpg",
+     "fuente": "iProfesional",
+     "credito": "iProfesional",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/b271446184cc4184ca762d2d6aee1236/adjuntos/204/imagenes/021/782/0021782081/1200x675/smart/telepasejpg.jpg",
+     "fuente": "UNO Santa Fe",
+     "credito": "UNO Santa Fe",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-peajes-sin-efectivo-1-enero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: tomwieden / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá dónde todavía sirve el efectivo",
+   "carrusel": [
+    {
+     "etiqueta": "Qué cambia",
+     "titular": "Sin TelePASE, pagás el doble",
+     "texto": "En las concesiones nacionales, el pago con **tarjeta o QR** cuesta **dos veces** la tarifa base. Conseguir el TAG es gratis y la habilitación tarda de **72 a 96 horas** hábiles."
+    },
+    {
+     "etiqueta": "Las excepciones",
+     "titular": "Las rutas a la Costa, con billetes",
+     "texto": "Seguirán con cobro manual, al menos en el verano, la **Buenos Aires-La Plata** y las rutas **2, 11, 56, 63 y 74**. También el **Camino del Buen Ayre**."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-luz-gas-descuento-25-2027",
+   "cat": "noticias",
+   "volanta": "TARIFAS",
+   "titulo": "Luz y gas: habilitan hasta 25% extra de descuento durante 2027",
+   "resumen": "Es para hogares que ya reciben subsidio y corre sobre el consumo base, no sobre toda la boleta. No es automático: Energía definirá cuándo y cuánto.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/29/el-gobierno-anuncio-que-aplicara-descuentos-de-hasta-25-en-luz-y-gas-para-2027-quienes-podran-acceder/",
+   "fecha": "2026-12-29T04:17:00-03:00",
+   "angulo": {
+    "pregunta": "¿Cuánto te vino de luz y gas este mes?",
+    "datoLocal": "Es una medida nacional: alcanza a los hogares rosarinos anotados en Subsidios Energéticos Focalizados. Los clubes de barrio conservan el beneficio sobre todo el consumo.",
+    "ideaNota": "Leer una boleta de la EPE con un especialista y explicar cuál es el consumo base"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://i1.cronica.com.ar/files/image/1752/1752493/6b3368ef29308_1011_568!.jpg?s=f5826bcf10dc7e3379eb748e71e8bf36&d=1798513200",
+     "fuente": "Crónica",
+     "credito": "Imagen ilustrativa / Crónica",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.elentrerios.com/galeria/fotos/2021/09/28/l_1632866047.jpg",
+     "fuente": "El Entre Ríos",
+     "credito": "El Entre Ríos",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-luz-gas-descuento-25-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Magnascan / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate a quiénes alcanza",
+   "carrusel": [
+    {
+     "etiqueta": "La letra chica",
+     "titular": "El 25% es un techo",
+     "texto": "El **Decreto 1541/2026** permite fijar porcentajes distintos para luz y gas, y cambiarlos. Rige hasta **diciembre de 2027**. Las **garrafas** quedan afuera."
+    },
+    {
+     "etiqueta": "Casos especiales",
+     "titular": "Clubes y electrodependientes",
+     "texto": "Los **clubes de barrio** y entidades de bien público tienen beneficio sobre **todo su consumo**. Los **electrodependientes** siguen con el régimen gratuito."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-prefectura-archivo-alturas-rios",
+   "cat": "noticias",
+   "volanta": "EL PARANÁ",
+   "titulo": "En plena crecida, falta el archivo del río en la web de Prefectura",
+   "resumen": "La serie de alturas del puerto de Santa Fe se corta el 18 de diciembre. El organismo dijo que trabaja en la página para restablecerla.",
+   "fuente": "Mirador Provincial",
+   "url": "https://www.miradorprovincial.com/2026/12/28/prefectura-dejo-de-publicar-los-archivos-historicos-de-las-alturas-de-los-rios-que-paso-con-los-registros/",
+   "fecha": "2026-12-28T17:46:00-03:00",
+   "angulo": {
+    "pregunta": "¿Dónde mirás vos la altura del río?",
+    "datoLocal": "El faltante se detectó en los datos de Santa Fe. En Rosario, el lunes el Paraná marcaba 5,07 metros, a 18 centímetros del nivel de evacuación.",
+    "ideaNota": "Mostrar cómo se mide el río en el puerto de Rosario y quién toma el dato"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/28/88hHLN9bQ_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Manuel Fabatía / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/28/NljVDtu9v_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Manuel Fabatía / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/11/crecida-rio-parana-rosario-2026-4.jpeg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-prefectura-archivo-alturas-rios-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Peggychoucair / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé dónde más buscar el dato",
+   "carrusel": [
+    {
+     "etiqueta": "Qué falta",
+     "titular": "Diez días sin historial",
+     "texto": "Lo posterior al **18 de diciembre** no se puede **ver ni descargar**. La nota no precisa por qué dejó de actualizarse."
+    },
+    {
+     "etiqueta": "La alternativa",
+     "titular": "El INA también lleva registros",
+     "texto": "El **Instituto Nacional del Agua** publica la altura media diaria en su sistema de alerta. Para Santa Fe, la serie consultada llegaba al **19 de diciembre**."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-colegios-privados-contribuciones-2027",
+   "cat": "noticias",
+   "volanta": "EDUCACIÓN",
+   "titulo": "Colegios privados: siguen con cargas más bajas hasta fines de 2027",
+   "resumen": "El Gobierno prorrogó un año el régimen especial de contribuciones patronales. Argumentó que sacarlo podía terminar en aumentos de cuota.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/29/el-gobierno-extendio-el-regimen-que-exime-a-los-colegios-privados-de-pagar-contribuciones-patronales/",
+   "fecha": "2026-12-29T04:34:00-03:00",
+   "angulo": {
+    "pregunta": "¿Cuánto pesa la cuota del colegio en tu casa?",
+    "datoLocal": "La norma vale para todo el país, así que incluye a los privados de Rosario incorporados a la enseñanza oficial. No fija ni congela cuotas.",
+    "ideaNota": "Preguntar en colegios de Rosario con qué cuota arrancan el ciclo 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/NAGUDFR4RZBOHD5RVD2EDM3GKU.png?auth=5d22775e898c2c04a925e09c9d6bb459f1a8704c7cac4b7a8c96f47c182788d9&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Imagen ilustrativa / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/1add9e9e479b2f39e1409c6ad8408350/adjuntos/203/imagenes/030/697/0030697133/1200x675/smart/colegios-privadosjpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital / Archivo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-colegios-privados-contribuciones-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: klimkin / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué dice el decreto",
+   "carrusel": [
+    {
+     "etiqueta": "La medida",
+     "titular": "Un año más, desde el 1° de enero",
+     "texto": "El **Decreto 1533/2026** mantiene las alícuotas anteriores a la **Ley 27.541** hasta el **31 de diciembre de 2027**."
+    },
+    {
+     "etiqueta": "El motivo",
+     "titular": "El temor: que lo paguen las familias",
+     "texto": "Según el Gobierno, volver al régimen general subiría los **costos laborales**. El traslado a la **cuota** golpearía a escuelas **sin subsidio** o con aporte parcial."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-inflacion-diciembre-alphacast",
+   "cat": "noticias",
+   "volanta": "PRECIOS",
+   "titulo": "Diciembre apunta a la inflación más baja en 13 años, según Alphacast",
+   "resumen": "La consultora sigue precios de supermercados a diario y todavía no dio un número final. Analytica proyecta 1,5% para el mes, igual que en noviembre.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/29/un-indice-privado-que-mide-precios-semana-a-semana-marco-en-diciembre-la-inflacion-mas-baja-en-13-anos/",
+   "fecha": "2026-12-29T02:58:00-03:00",
+   "angulo": {
+    "pregunta": "¿Notaste que los precios aflojaron en diciembre?",
+    "datoLocal": "Son estimaciones privadas, no el dato oficial del Indec. Los relevamientos citados miden promedios y no detallan precios de Rosario.",
+    "ideaNota": "Recorrer una verdulería de Rosario y chequear si bajaron las verduras"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ZXX6R2MSNFDPBMZPEJHMFODBFI.JPG?auth=da3a0ab61f24c0f0ff6b3596a9eb183b16ca2ab0357d817e9087363e0231be9e&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Reuters / Infobae",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2025/04/inflacion-supermercados-indec-5.jpg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-inflacion-diciembre-alphacast-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Alexas_Fotos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué bajó y qué subió",
+   "carrusel": [
+    {
+     "etiqueta": "Lo que bajó",
+     "titular": "Verduras, aceites y frutas",
+     "texto": "En cuatro semanas, LCG midió bajas en verduras (**5,9%**), aceites (**4,1%**), frutas (**2,3%**) y carnes (**1,1%**)."
+    },
+    {
+     "etiqueta": "Lo que subió",
+     "titular": "Las bebidas, contra la corriente",
+     "texto": "Bebidas e infusiones treparon **4,8%**. El promedio de alimentos aumentó **0,3%**. El piso que registró Alphacast desde **2013** es **1,4%** mensual."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-villa-constitucion-cuota-alimentaria-dolares",
+   "cat": "noticias",
+   "volanta": "FALLO",
+   "titulo": "Villa Constitución: un juez fijó una cuota alimentaria en dólares",
+   "resumen": "Serán US$ 615 por mes para la hija de un hombre despedido. La plata sale de su indemnización, que ya estaba retenida.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/la-justicia-fijo-una-cuota-alimentaria-en-dolares-y-explico-los-motivos/",
+   "fecha": "2026-12-28T19:38:00-03:00",
+   "angulo": {
+    "pregunta": "¿Te parece bien que una cuota alimentaria se fije en dólares?",
+    "datoLocal": "Lo resolvió el Juzgado de Familia de Villa Constitución. El fallo menciona la ola de despidos y un desempleo local superior al 10,4%.",
+    "ideaNota": "Consultar a abogados de familia de Rosario si este criterio puede repetirse"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/dolares-cuota-1.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/fiscalia-villa-constitucion.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-villa-constitucion-cuota-alimentaria-dolares-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: pasja1000 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo se va a pagar",
+   "carrusel": [
+    {
+     "etiqueta": "Los pagos",
+     "titular": "De febrero de 2027 a febrero de 2028",
+     "texto": "La cuota se cobra el día **10** de cada mes. Se suman **US$ 307,50** por aguinaldo en **junio y diciembre** de 2027."
+    },
+    {
+     "etiqueta": "El dinero",
+     "titular": "Una parte en pesos, el resto en dólares",
+     "texto": "La madre recibe **$6,5 millones** de forma directa. Otros **$14,8 millones** se pasan a dólares y quedan en una **cuenta judicial**."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-veterano-malvinas-comedor-paso-patria",
+   "cat": "noticias",
+   "volanta": "SOLIDARIDAD",
+   "titulo": "Peleó en Malvinas y hoy cocina para 200 inundados en Corrientes",
+   "resumen": "Juan Carlos Arrieta convirtió su complejo turístico de Paso de la Patria en un comedor. El agua afectó al 80% de la localidad.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/29/es-veterano-de-malvinas-sobrevivio-al-infierno-de-monte-longdon-y-ahora-convirtio-su-complejo-turistico-en-un-comedor-para-200-inundados/",
+   "fecha": "2026-12-29T03:39:00-03:00",
+   "angulo": {
+    "pregunta": "¿Conocés a alguien que esté ayudando a los inundados? Etiquetalo",
+    "datoLocal": "Es una localidad sobre el Paraná, el mismo río que en Rosario está cerca del nivel de evacuación.",
+    "ideaNota": "Buscar en Rosario veteranos o grupos que estén juntando donaciones para el Litoral"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/FAG3K4AB6FH7XBYDSF5A7Z5Y7U.jpg?auth=f7e2d5259e3ddef9286b3ea6d5c4b3c83489c321c012b196ee89af235952595f&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elonce-media.elonce.com/fotos/2026/12/21/e_1797847516_10967.webp",
+     "fuente": "Elonce",
+     "credito": "Bomberos Voluntarios de Paso de la Patria",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://pxcdn.ellitoral.com.ar/litoral/122026/1797768865523.jpg?&cw=1200&ch=630",
+     "fuente": "El Litoral de Corrientes",
+     "credito": "Bomberos Voluntarios de Paso de la Patria",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    }
+   ],
+   "carruselBajada": "Conocé la historia de Arrieta",
+   "carrusel": [
+    {
+     "etiqueta": "Quién es",
+     "titular": "Combatió en Monte Longdon",
+     "texto": "Fue soldado del **Regimiento 7**. Vive en Paso de la Patria desde hace **siete años** y organiza la ayuda con **Julio Romero**, otro veterano."
+    },
+    {
+     "etiqueta": "El comedor",
+     "titular": "Ollas para 200 personas por día",
+     "texto": "Funciona en **Angirú**, su complejo, a unos **40 km** de la capital correntina. También se reparten **alimentos** para cocinar en ollas."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-aguero-ciudad-deportiva-independiente",
+   "cat": "deporte",
+   "volanta": "INDEPENDIENTE",
+   "titulo": "El Kun Agüero quiere bancar una Ciudad Deportiva para el Rojo",
+   "resumen": "La idea es ampliar el predio de Villa Domínico con un edificio de unos 3.600 m². Pondría dinero propio y buscaría un sponsor. Aún no hay montos ni fecha.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/29/los-detalles-de-la-ciudad-deportiva-de-independiente-que-financiara-el-kun-aguero-en-villa-dominico/",
+   "fecha": "2026-12-29T03:56:00-03:00",
+   "angulo": {
+    "pregunta": "¿Qué ídolo debería poner plata en tu club?",
+    "datoLocal": "No hay vínculo directo con Rosario en la nota. Sirve para comparar con los predios de Central y Newell’s.",
+    "ideaNota": "Preguntar a hinchas de Central y Newell’s qué obra le pedirían a un ídolo del club"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/6ZM5QHLARRCG5EWWTUGHUEWAJI.jpg?auth=5e4ff3016cf98754c080451446add3f2157d9f4cbfa62f43eda2f05be592a7bd&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "@Independiente",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/Z2BRW6RYMBFMJEFCKJ26K6BWPY.jpg?auth=9d7b54a0d457cdf775a7d6b80c54e8d44fb13fe67bf032a6ddd329a6941af38e&smart=true&width=1200&height=800&quality=85",
+     "fuente": "Infobae",
+     "credito": "@Independiente",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/21140422/aguero-1200x740.webp",
+     "fuente": "Bolavip",
+     "credito": "Getty / Bolavip",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-aguero-ciudad-deportiva-independiente-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué incluye el proyecto",
+   "carrusel": [
+    {
+     "etiqueta": "El plan",
+     "titular": "Restaurante y cuatro canchas",
+     "texto": "La primera etapa suma un edificio de **dos plantas**, tres canchas para el **plantel profesional** y una para la **Reserva**. Hoy hay **1.100 m²** construidos."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Estudios de suelo y números",
+     "texto": "En otra etapa iría la **concentración** y quizás una **tribuna**. Agüero ya había aportado con **Gabriel Milito** a la obra de **2014 a 2016**."
+    }
+   ],
+   "tanda": "2026-12-29-0720",
+   "soloRedes": false,
+   "primicia": false
+  },
   {
    "id": "2026-12-29-messi-nueva-elda-futsal",
    "cat": "deporte",
@@ -685,71 +1344,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-28-pj-rosario-brindis-unidad",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "El PJ rosarino brindó por la unidad y ya piensa en el Concejo",
-   "resumen": "Al menos seis sectores del peronismo se juntaron en la sede partidaria. Buscan una lista común de concejales detrás de Juan Monteverde como candidato a intendente.",
-   "fuente": "Rosario Plus",
-   "url": "https://www.rosarioplus.com/actualidad/politica/el-peronismo-rosarino-se-despierta-y-mueve-sus-piezas_a6b32dd1681a76202178111b4",
-   "fecha": "2026-12-28T20:06:00-03:00",
-   "tanda": "2026-12-28-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué tema tendría que tratar primero el próximo Concejo?",
-    "datoLocal": "En 2027 Rosario renueva 15 concejales y elige 28 convencionales municipales. Las primarias son el 18 de abril y las generales, el 13 de junio.",
-    "ideaNota": "Armar una guía simple con las fechas y los cargos que se votan en Rosario en 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.letrap.com.ar/p/eebf93f7c1bb7a443dc5f1b6fe3e686a/adjuntos/349/imagenes/100/166/0100166397/1260x0/smart/eduardo-toniolli-del-movimiento-evita-junto-juan-monteverde-ciudad-futura.jpg",
-     "fuente": "Letra P",
-     "credito": "Letra P",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.letrap.com.ar/p/f942ee517dc42766eb4ac9d542e30b37/adjuntos/349/imagenes/100/162/0100162793/1260x0/smart/juan-monteverde-post-elecciones-junio-2jpg.jpg",
-     "fuente": "Letra P",
-     "credito": "Letra P",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lapoliticaonline.com/files/image/282/282153/69b419753b22c_1200_630!.jpg?s=da3f2ceeaf69faff831dbd865c50e130&d=1798143564",
-     "fuente": "La Política Online",
-     "credito": "La Política Online",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-pj-rosario-brindis-unidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: DariuszSankowski / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé las fechas y quiénes negocian",
-   "carrusel": [
-    {
-     "etiqueta": "Quiénes estuvieron",
-     "titular": "Seis sectores, una sola consigna",
-     "texto": "Convocaron, entre otros, el **Movimiento Evita**, **La Cámpora** y el espacio de **Marcelo Lewandowski**. Falta definir si se suma La Corriente, de Rossi y Germán Martínez."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El reloj corre desde febrero",
-     "texto": "Las alianzas se anotan hasta el **7 de febrero** y las precandidaturas, hasta el **12**. Todavía negocian con **Ciudad Futura** y no hay acuerdo cerrado."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-santa-fe-398-evacuados",
    "cat": "alerta",
    "volanta": "CRECIDA",
@@ -945,63 +1539,6 @@
    ]
   },
   {
-   "id": "2026-12-28-clasico-ascenso-localia",
-   "cat": "deporte",
-   "volanta": "ASCENSO",
-   "titulo": "Clásico rosarino: AFA cambió la localía por un error de fixture",
-   "resumen": "Central Córdoba tenía ocho salidas en las primeras diez fechas y pidió revisarlo. Ahora recibirá a Argentino en el Gabino Sosa en la primera rueda.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/ovacion/central-cordoba-la-primera-c-el-increible-motivo-el-que-la-afa-modifico-las-localias-contra-argentino-n10299923.html",
-   "fecha": "2026-12-28T15:58:00-03:00",
-   "tanda": "2026-12-28-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Charrúa o Salaíto? ¿Quién llega mejor al 2027?",
-    "datoLocal": "Se cruzan dos equipos de Rosario en la Primera C. El partido está programado para la octava fecha y el torneo no tiene día de inicio.",
-    "ideaNota": "Visitar los dos clubes en la pretemporada y anticipar el clásico con sus hinchas"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/04bddc838a26aaecd7ae855c9f0648f8/adjuntos/203/imagenes/103/376/0103376975/image-61.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/44f2d0cfddea60dc0a0675ed73850527/adjuntos/203/imagenes/103/400/0103400503/1200x675/smart/image-90.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-clasico-ascenso-localia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo quedó el calendario",
-   "carrusel": [
-    {
-     "etiqueta": "El error",
-     "titular": "Casi todo de visitante",
-     "texto": "El calendario original mandaba al Charrúa afuera **ocho veces en diez fechas**, clásico incluido. El club reclamó y **AFA** dio vuelta la localía."
-    },
-    {
-     "etiqueta": "El antecedente",
-     "titular": "El último fue goleada charrúa",
-     "texto": "El **13 de septiembre**, en el Gabino Sosa, Central Córdoba le ganó **3 a 0** a Argentino. La revancha de 2027 sería en el **Olaeta**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-vgg-la-vigil-rodeados-agua",
    "cat": "noticias",
    "volanta": "CRECIDA",
@@ -1140,63 +1677,6 @@
    ]
   },
   {
-   "id": "2026-12-28-video-auto-casa-zona-sur",
-   "cat": "viral",
-   "volanta": "ZONA SUR",
-   "titulo": "El video del auto que se metió en una casa y el conductor que se fue",
-   "resumen": "Se difundió la grabación del choque de Navidad en Estado de Israel y Omar Carrasco. La dueña cree que la reja y una mesa de mármol le salvaron la vida.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/se-conocio-el-video-del-auto-que-se-incrusto-en-una-casa-de-zona-sur-si-estaba-ahi-me-mataba-20261228-0048.html",
-   "fecha": "2026-12-28T12:33:00-03:00",
-   "tanda": "2026-12-28-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Quién tendría que pagar el arreglo?",
-    "datoLocal": "Fue en Estado de Israel y Omar Carrasco, en zona sur. El auto quedó a disposición de la Comisaría 21ª.",
-    "ideaNota": "Visitar a Mari, mostrar cómo quedó el frente y preguntar en la comisaría por el conductor"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798206912665/sites/rosario3/img/2026/12/25/whatsapp_image_2026-12-25_at_10_38_37.jpeg_982625323.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/cb3289c6d6762f3996b002643eb4ec8a/adjuntos/268/imagenes/003/982/0003982460/1200x0/smart/accidente-rosario-1.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-video-auto-casa-zona-sur-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: rotekirsche20 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué frenó al auto",
-   "carrusel": [
-    {
-     "etiqueta": "El video",
-     "titular": "Quiso irse marcha atrás",
-     "texto": "El **Renault Mégane** pegó contra la galería cerca de las **8 del 25**. El conductor intentó sacarlo, no pudo, salió por la puerta del acompañante y **se fue caminando**."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Nadie se hizo cargo todavía",
-     "texto": "Mari estaba acostada. Dice que la salvó una mesa de mármol de **100 años**. El conductor **no fue identificado** y el arreglo lo va a pagar la familia."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-gomez-mattar-newells-2028",
    "cat": "deporte",
    "volanta": "NEWELL'S",
@@ -1323,193 +1803,6 @@
      "etiqueta": "Lo que falta",
      "titular": "Sin parte médico",
      "texto": "**No está confirmado** de manera oficial el diagnóstico ni el lugar de internación. Se espera un **comunicado** de su entorno."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-arca-multas-umbrales-2027",
-   "cat": "noticias",
-   "volanta": "IMPUESTOS",
-   "titulo": "ARCA sube 32,5% las multas: cuánto costará no presentar la declaración",
-   "resumen": "Los montos nuevos corren desde el 1° de enero. También se actualiza el piso a partir del cual la evasión pasa a ser delito.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/-economia-negocios-agro-/arca-aumenta-mas-de-un-30-las-multas-impositivas-y-los-umbrales-para-delitos-tributarios-20261228-0065.html",
-   "fecha": "2026-12-28T18:35:00-03:00",
-   "tanda": "2026-12-28-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece bien que las multas se ajusten todos los años?",
-    "datoLocal": "Alcanza a cualquier contribuyente de Rosario. Se cobra el monto vigente el día del pago, no el del día de la falta.",
-    "ideaNota": "Consultar a un contador rosarino qué conviene dejar al día antes del jueves"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798493756895/sites/rosario3/img/2026/12/28/arca.jpg_982625323.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/b6f2e65f5de585eef32148569417fb40/adjuntos/368/imagenes/100/626/0100626973/1200x675/smart/arca.png",
-     "fuente": "Los Andes",
-     "credito": "Los Andes",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-arca-multas-umbrales-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los montos que rigen desde enero",
-   "carrusel": [
-    {
-     "etiqueta": "Las multas",
-     "titular": "De $220.000 a $291.575",
-     "texto": "Es lo que pagará una **persona** que no presente la declaración determinativa. Para las **sociedades** sube de $440.000 a **$583.151**."
-    },
-    {
-     "etiqueta": "El delito",
-     "titular": "Nuevo piso para la evasión",
-     "texto": "La evasión simple pasa de $100 millones a **$132,5 millones** y la agravada, de $1.000 millones a **$1.325 millones**. El ajuste es anual y sigue a la **UVA**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-hantavirus-neuquen-segundo-caso",
-   "cat": "noticias",
-   "volanta": "SALUD",
-   "titulo": "Neuquén: segundo caso de hantavirus, sin vínculo con el primero",
-   "resumen": "Es un hombre de 45 años que vive en Moquehue. Se investiga si se contagió mientras limpiaba cabañas donde aparecieron roedores.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/informacion-general/confirmaron-un-segundo-caso-de-hantavirus-en-neuquen-se-trata-de-un-hombre-de-45-anos-pid2575788",
-   "fecha": "2026-12-28T19:12:00-03:00",
-   "tanda": "2026-12-28-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Viajás al sur este verano? ¿Qué cuidados tomás?",
-    "datoLocal": "Le sirve a quien viaje a la cordillera: los dos casos son de zonas turísticas, Villa Pehuenia y San Martín de los Andes.",
-    "ideaNota": "Hablar con un infectólogo rosarino sobre cómo prevenir antes de ir a una cabaña o de campamento"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Screenshot-2026-12-28-182236-6b32d34b4db05.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/06/23/1D8PxPcsz_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/06/22/c6WhNKdjk_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-hantavirus-neuquen-segundo-caso-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Kost9n4 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate dónde se habría contagiado",
-   "carrusel": [
-    {
-     "etiqueta": "El caso",
-     "titular": "Empezó con síntomas el 20",
-     "texto": "Consultó el **24 de diciembre** en Villa Pehuenia, pasó por Aluminé y terminó en **Zapala**. En las cabañas había roedores compatibles con el **colilargo**."
-    },
-    {
-     "etiqueta": "El primero",
-     "titular": "Un joven, en terapia",
-     "texto": "Es de **San Martín de los Andes** y lo trasladaron a Neuquén capital. Hay **tres contactos** aislados y **15 trabajadores** de salud en evaluación."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-hackeo-ejercito-defensa",
-   "cat": "noticias",
-   "volanta": "CIBERATAQUE",
-   "titulo": "Hackearon el correo del ministro de Defensa y de jefes del Ejército",
-   "resumen": "Entraron con siete usuarios de la fuerza desde una conexión en Francia. Se habrían llevado unos 20 GB; la cifra de 144.000 registros no está confirmada de manera oficial.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/28/hackearon-los-mails-del-ministro-de-defensa-y-de-dos-generales-del-ejercito-la-sospecha-del-gobierno/",
-   "fecha": "2026-12-28T20:16:00-03:00",
-   "tanda": "2026-12-28-2120",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alguna vez te hackearon una cuenta?",
-    "datoLocal": "La nota no menciona afectados de Rosario. Los atacantes dicen tener datos de unos 144.000 militares.",
-    "ideaNota": "Hablar con un especialista rosarino en ciberseguridad sobre cómo proteger el mail y las claves"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/WOFT2C7EBFHYHIGT5BSDTWUCUQ.jpg?auth=db0ed819b659e20215764902456e0ab725d607698fb8ea7c9e3afb17c6ae2c78&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/HK64S3A6VJGUVFDJEY5FHGDIDU.jpg?auth=0ebab0fd984be34132e46b27d1f3adf52c7e9e204c0e7ebac709b57a28256e86&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.diariodecuyo.com.ar/p/33e3d8a961a8833e58a8afc8d6a2f48f/adjuntos/380/imagenes/100/352/0100352590/1000x0/smart/image.png",
-     "fuente": "Diario de Cuyo",
-     "credito": "Diario de Cuyo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-hackeo-ejercito-defensa-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: iAmMrRob / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo entraron al sistema",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo fue",
-     "titular": "Empezó el 16 de diciembre",
-     "texto": "Primero cayó la cuenta de un alto mando y el **23 y 24** el ataque creció. Entre las casillas afectadas está la del ministro **Carlos Presti**."
-    },
-    {
-     "etiqueta": "La sospecha",
-     "titular": "La pista lleva a Francia",
-     "texto": "El Gobierno apunta a un grupo que en esas fechas habría entrado al **Ministerio del Interior francés**. Las **Fuerzas Armadas** le bajaron el tono al episodio."
     }
    ]
   },
@@ -1656,71 +1949,6 @@
      "etiqueta": "A tener en cuenta",
      "titular": "El río se comió playas",
      "texto": "Una pasajera que iba a **Colón** contó que, por la crecida del **río Uruguay**, allá casi no queda playa. Conviene averiguar antes de viajar."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-villarruel-milei-reeleccion",
-   "cat": "noticias",
-   "volanta": "POLÍTICA",
-   "titulo": "Villarruel rompió el silencio: “No sé si Milei puede reelegir”",
-   "resumen": "La vicepresidenta aseguró que no volverá a compartir fórmula con él y evitó decir si será candidata en 2027. Habló en el streaming de Crónica.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/28/victoria-villarruel-no-adelanto-si-sera-candidata-en-2027-pero-advirtio-no-se-si-milei-puede-reelegir/",
-   "fecha": "2026-12-28T19:02:00-03:00",
-   "tanda": "2026-12-28-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué te pareció lo que dijo?",
-    "datoLocal": "Habló de dificultades en el trabajo y la industria, dos temas que pesan en el Gran Rosario.",
-    "ideaNota": "Preguntar en la peatonal qué esperan los rosarinos del año electoral"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/pl8tTdBGeUWs_Mzvl5mpQNf-x3zyUs8uR6_7Lt-6ykA/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4NDk2NTE0MDkxLXk5YjZrai5wbmc",
-     "fuente": "MDZ",
-     "credito": "Captura de Crónica / MDZ",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-vicepresidenta-y-titular-del-senado-victoria-U5LYJNOEUBBYLNCW7IVCRS4H2I.JPG?auth=d4a5742f80d5d59fd1a1a3f2ec968fe2a9a94ab07a96f0ecd864166781cad588&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Hernán Zenteno / La Nación",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/2DYVXUWTHZCVRASQOBPO4GVJ6I.JPG?auth=90c11d7361470ac9de428e8c4368551ac812ee6fd2c910d05c94ae7086c0bdfb&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Comunicación Senado / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-villarruel-milei-reeleccion-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GabrielGC / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué más dijo",
-   "carrusel": [
-    {
-     "etiqueta": "El diagnóstico",
-     "titular": "“Desesperanza”, la palabra que eligió",
-     "texto": "Es lo que más le duele del país actual. Para ella, el ánimo cambió solo por un rato, con la visita de **León XIV**. Reconoció problemas de **trabajo** e **industria**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Sin definir su futuro",
-     "texto": "Dijo que **es temprano** para hablar de candidaturas y que puede dialogar con **todo el arco político**. También criticó las alianzas **“serviles”** con Estados Unidos."
     }
    ]
   },
@@ -1985,63 +2213,6 @@
    ]
   },
   {
-   "id": "2026-12-28-crecida-litoral-escala-1983-ina",
-   "cat": "alerta",
-   "volanta": "EL NIÑO",
-   "titulo": "La crecida del Litoral ya se compara con la gran inundación de 1983",
-   "resumen": "Lo dijo Juan Borús, del Instituto Nacional del Agua. Espera lluvias persistentes todo el verano y no hay fecha cierta para el final.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/super-nino-en-argentina-en-vivo/advierten-que-la-crecida-en-el-litoral-ya-esta-en-la-misma-escala-que-la-historica-inundacion-del-83_625680",
-   "fecha": "2026-12-28T18:58:00-03:00",
-   "tanda": "2026-12-28-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te acordás de la inundación del 83?",
-    "datoLocal": "Entre los ríos que siguen de cerca están el Paraná, el Salado y el Carcarañá.",
-    "ideaNota": "Buscar vecinos de la costa que vivieron la crecida de 1983 y comparar fotos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/0dea0ea1-20de-43c9-bd74-df0ea16b4008.jpg?width=1200&height=719",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/3RO6OXRYC5H3JP7YEVMFJVNC2U.jpg?auth=6cd803886b504523eaeb9f2225333b3c7518d1d1a2a4cb93ca7d03e73da55f88&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-crecida-litoral-escala-1983-ina-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Schwoaze / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate por qué cuesta que baje",
-   "carrusel": [
-    {
-     "etiqueta": "El motivo",
-     "titular": "El Paraná está lleno",
-     "texto": "Funciona como un **embalse**: con cada lluvia nueva, a los ríos de las provincias les cuesta más desagotar. Hay **siete provincias** del Litoral afectadas."
-    },
-    {
-     "etiqueta": "El norte",
-     "titular": "Clorinda ya superó la marca del 83",
-     "texto": "El río **Paraguay** pasó ahí los registros de **1983**. El INA pide mantener las defensas y no construir en zonas inundables."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-cgt-pettovello-martes",
    "cat": "noticias",
    "volanta": "GREMIOS",
@@ -2253,71 +2424,6 @@
    ]
   },
   {
-   "id": "2026-12-28-banda-avionetas-diez-preventiva",
-   "cat": "noticias",
-   "volanta": "NARCOTRÁFICO",
-   "titulo": "Prisión preventiva para diez acusados por los 842 kilos de cocaína",
-   "resumen": "El juez federal Walter Rodríguez decidió que sigan presos. Entre los imputados hay un exjefe comunal de Villa Saralegui, un abogado de Esperanza y un policía santafesino en disponibilidad.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/tras-los-balazos-un-peaje-imputaron-una-banda-narco-que-movia-cocaina-avionetas-n10299902.html",
-   "fecha": "2026-12-28T14:55:00-03:00",
-   "tanda": "2026-12-28-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué controles hacen falta en los campos y las rutas de la provincia?",
-    "datoLocal": "La pesquisa nació en Santa Fe, por una avioneta abandonada en Cayastacito en junio.",
-    "ideaNota": "Contar en un mapa el recorrido de la causa, de Cayastacito al peaje de Solís"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/30e4481cf454650ede7025e6a57f894c/adjuntos/203/imagenes/103/617/0103617665/1200x675/smart/whatsapp-image-2026-12-28-at-101026.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/tiroteo-ruta-8-droga-.jpeg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/operativo-900-kilos-cocaina-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-banda-avionetas-diez-preventiva-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: markus53 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo se movía la droga",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "Tiros en el peaje de Solís",
-     "texto": "Fue el **23 de diciembre**, sobre la **ruta 8**, en Buenos Aires. Gendarmería detuvo a **cinco personas** en el lugar y a otras cinco en allanamientos."
-    },
-    {
-     "etiqueta": "La hipótesis",
-     "titular": "Vuelos clandestinos desde Bolivia",
-     "texto": "Los fiscales creen que la red funcionaba desde **mayo de 2022**. Uno de los presuntos cabecillas, Marcos Godoy Sarasua, sigue **prófugo**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-rosario-costanera-norte-playas-rio-alto",
    "cat": "noticias",
    "volanta": "COSTANERA NORTE",
@@ -2387,120 +2493,6 @@
      "etiqueta": "Lo que viene",
      "titular": "Un verano con el agua alta",
      "texto": "El INA calcula que seguirá subiendo en **enero** y que estará cerca o por encima de los **5 metros** casi toda la temporada, por el agua que llega de Brasil y Paraguay."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-maciel-dylan-dos-operaciones",
-   "cat": "noticias",
-   "volanta": "MACIEL",
-   "titulo": "Maciel: Dylan, de 17, sigue grave tras una segunda operación",
-   "resumen": "Lo golpearon en la cabeza durante los festejos de Navidad. Está en terapia intensiva en Baigorria y todavía no se sabe quién fue.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/sigue-grave-el-adolescente-agredido-en-maciel-fue-operado-dos-veces-y-permanece-con-asistencia-respiratoria-20261228-0032.html",
-   "fecha": "2026-12-28T12:00:00-03:00",
-   "tanda": "2026-12-28-1422",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué hace falta para que los festejos no terminen así?",
-    "datoLocal": "Está internado en el Hospital Eva Perón de Granadero Baigorria, a donde llegó derivado desde San Lorenzo.",
-    "ideaNota": "Viajar a Maciel y hablar con vecinos y con la familia, que pidió una cadena de oración"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798470447821/sites/rosario3/img/2026/12/28/dylan_maciel.jpeg_982625323.jpeg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/eva-peron.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-maciel-dylan-dos-operaciones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: vitalworks / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo está y qué se investiga",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo está",
-     "titular": "Con respirador y pronóstico reservado",
-     "texto": "El parte de las **11 de este lunes** habla de un traumatismo de cráneo grave. El domingo pasó otra vez por el quirófano y sigue **con asistencia respiratoria**."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "No hay agresores identificados",
-     "texto": "Fue en la madrugada del **25 de diciembre**, en el predio del ferrocarril. Se cree que le pegaron con **una botella u otro objeto contundente**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-baigorria-incendio-casa-pirotecnia",
-   "cat": "noticias",
-   "volanta": "BAIGORRIA",
-   "titulo": "Baigorria: perdieron la casa en Navidad y piden una mano",
-   "resumen": "El fuego arrasó una vivienda de barrio San Fernando y se habría iniciado por pirotecnia. No hubo heridos, pero la familia se quedó sin nada.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/una-familia-perdio-todo-en-un-incendio-originado-por-pirotecnia-en-granadero-baigorria-20261228-0040.html",
-   "fecha": "2026-12-28T13:30:00-03:00",
-   "tanda": "2026-12-28-1422",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Habría que prohibir del todo la pirotecnia?",
-    "datoLocal": "Reciben donaciones en Los Andes 3244, barrio San Fernando de Granadero Baigorria. Contacto: 3417409876.",
-    "ideaNota": "Visitar a la familia, mostrar qué necesita y acompañar la colecta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://static.wixstatic.com/media/27dad6_d1b83e15a8fc422eb909767b1c16dcf5~mv2.jpeg/v1/fill/w_1280,h_853,al_c,q_85/27dad6_d1b83e15a8fc422eb909767b1c16dcf5~mv2.jpeg",
-     "fuente": "El Ojo Info",
-     "credito": "El Ojo Info",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-28-135752-6b3295224d768.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-baigorria-incendio-casa-pirotecnia-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: fantareis / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo quedó y cómo podés ayudar",
-   "carrusel": [
-    {
-     "etiqueta": "Qué pasó",
-     "titular": "Casi tres horas de trabajo",
-     "texto": "Actuaron bomberos voluntarios de **Baigorria y Capitán Bermúdez**. En la casa vivían una pareja y **un nene de 7 años**, que no estaban adentro cuando empezó el fuego."
-    },
-    {
-     "etiqueta": "Cómo ayudar",
-     "titular": "Ropa, calzado y colchones",
-     "texto": "Se puede llevar todo a **Los Andes 3244**. También reciben dinero en el alias **Maria.442m** y coordinan al **3417409876**."
     }
    ]
   },
