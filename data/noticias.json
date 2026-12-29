@@ -1,7 +1,292 @@
 {
- "actualizado": "2026-12-29T15:21:19-03:00",
- "tanda": "2026-12-29-1521",
+ "actualizado": "2026-12-29T16:19:46-03:00",
+ "tanda": "2026-12-29-1619",
  "items": [
+  {
+   "id": "2026-12-29-concesionaria-mitre-detenido",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Rompió la vidriera de una concesionaria y las cámaras lo siguieron",
+   "resumen": "Fue en Mitre al 500, a menos de una hora del brindis de Navidad. Lo frenaron en la peatonal Córdoba: tiene 32 años y la causa es por daño.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/camaras-del-911-y-policias-caminantes-asi-detuvieron-al-hombre-que-dano-una-concesionaria-en-el-centro/",
+   "fecha": "2026-12-29T16:07:00-03:00",
+   "tanda": "2026-12-29-1619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ves más policías caminando por el centro? Contanos",
+    "datoLocal": "El recorrido fue de Mitre y Urquiza hasta la peatonal Córdoba, casi Entre Ríos, pleno centro de Rosario",
+    "ideaNota": "Hablar con comerciantes de Mitre y Urquiza sobre la seguridad de noche en el centro"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/detenido-hombre-rompe-vidrio-concesionaria-1024x693.jpeg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-concesionaria-mitre-detenido-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: diegoparra / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo lo encontraron",
+   "carrusel": [
+    {
+     "etiqueta": "Navidad, 0:54",
+     "titular": "Lo vieron pegándole a la vidriera",
+     "texto": "Una cámara de **Mitre y Urquiza** lo registró golpeando el vidrio con un objeto contundente. Iba con el **torso desnudo** y se fue hacia la peatonal Córdoba."
+    },
+    {
+     "etiqueta": "La detención",
+     "titular": "Lo cruzaron dos policías a pie",
+     "texto": "Eran de la **Brigada de Orden Urbano**. Los refuerzos llegaron en **menos de tres minutos** y el hombre, Raúl C., terminó en la **Comisaría 2ª**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-adorni-inhibicion-bienes",
+   "cat": "noticias",
+   "volanta": "JUSTICIA",
+   "titulo": "Adorni y su esposa no pueden vender bienes ni salir del país",
+   "resumen": "Lo dispuso el juez López Biscayart en una causa por presunta evasión. La fiscal pidió indagarlos, pero todavía no hay fecha de citación.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/judiciales/2026/12/29/pidieron-la-indagatoria-y-le-prohibieron-salir-del-pais-a-manuel-adorni-en-la-causa-por-evasion-tributaria/",
+   "fecha": "2026-12-29T16:08:00-03:00",
+   "tanda": "2026-12-29-1619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué te parece la decisión del juez? Te leemos",
+    "datoLocal": "La causa no se frena por el verano: el juzgado habilitó la feria de enero para seguir investigando",
+    "ideaNota": "Consultar a un tributarista rosarino qué diferencia una deuda con ARCA de un delito de evasión"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.canal26.com/resizer/v2/TF3TUAG7PZHIJMUVLPONWEK7AY.jpg?auth=417627f3f5115baf0a9a7f1fc876e7a9ab32cb807ec1c507d4c2e172b56e4e45&smart=true&width=1200&height=891&quality=70",
+     "fuente": "Canal 26",
+     "credito": "NA / Canal 26",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.cronista.com/resizer/v2/CLJD7AEO7ZHJTMIHGAMQJXXO2E.jpeg?auth=517080bd4df8458f39479be6f8c6e3f8670ed8fdb46ea8a02e5d0893032e0b50&height=630&width=1200&quality=70&smart=true",
+     "fuente": "El Cronista",
+     "credito": "El Cronista",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/06/el-jefe-de-gabinete-manuel-adorni-y-su-esposa-JRIS3WFJFZCSXBWGOBOBSV5KQ4.avif",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-adorni-inhibicion-bienes-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: QuinceCreative / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué falta definir en la causa",
+   "carrusel": [
+    {
+     "etiqueta": "La medida",
+     "titular": "Inhibición de bienes y prohibición de salida",
+     "texto": "Alcanza a **Manuel Adorni**, exjefe de Gabinete, y a **Bettina Angeletti**. No pueden vender ni transferir propiedades o vehículos mientras avanza la causa."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "La DGI tiene que calcular el monto",
+     "texto": "El juez pidió saber **cuántos impuestos** se habrían omitido. Con ese número definirá **si hubo delito**. La causa por enriquecimiento ilícito se había cerrado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-universidades-amparo-abstracto",
+   "cat": "noticias",
+   "volanta": "UNIVERSIDADES",
+   "titulo": "La Cámara cerró el amparo de las universidades por los fondos",
+   "resumen": "Los jueces entendieron que el Presupuesto 2027 ya resolvió el reclamo de los rectores. No se expidieron sobre las deudas salariales anteriores.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/29/universidades-se-declaro-abstracto-el-amparo-de-los-rectores-por-mas-fondos-tras-la-sancion-del-presupuesto/",
+   "fecha": "2026-12-29T15:59:00-03:00",
+   "tanda": "2026-12-29-1619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estudiás o trabajás en la UNR? ¿Cómo viviste este año?",
+    "datoLocal": "A la UNR le tocarían cerca de 460 mil millones de pesos en 2027, según publicó La Capital",
+    "ideaNota": "Preguntarle a la UNR y a los gremios docentes qué cambia con el fallo y con los fondos de 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/95619e3cdae6e8d698c6faa7414cc06e/adjuntos/203/imagenes/103/610/0103610164/1200x675/smart/barto.png",
+     "fuente": "La Capital",
+     "credito": "Celina Mutti Lovera / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/RCIXCN6RHJATFA6JVT2UAH266E.jpg?auth=59dc5e6f834fa2a30dbb5018536cc6df843c53838cb844c8177dfd65f11c83ce&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/V6HKMYTD5VCYRK564R52UA246A.jpeg?auth=686813c6ad8c03f590936faab31f0525863986535d88e3bdfe2c8403099355fa&smart=true&width=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-universidades-amparo-abstracto-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: nikolayhg / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los números para 2027",
+   "carrusel": [
+    {
+     "etiqueta": "El fallo",
+     "titular": "El reclamo quedó “abstracto”",
+     "texto": "Así lo resolvió la **Sala III** del fuero Contencioso. La demanda era del **CIN y la UBA**, que pedían aplicar la ley de financiamiento universitario."
+    },
+    {
+     "etiqueta": "La plata",
+     "titular": "$9,3 billones para todo el sistema",
+     "texto": "Es lo que fija el **Presupuesto 2027**; **$1,95 billones** salen de reasignar fondos. La UNR recibiría unos **460 mil millones**, según La Capital."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-gordo-lauty-imputado-via-honda",
+   "cat": "noticias",
+   "volanta": "VÍA HONDA",
+   "titulo": "Crimen de Vía Honda: preventiva para el “Gordo Lauty”",
+   "resumen": "Tiene 25 años y lo acusan de matar a Daniel Espíndola, de 26, el 23 de diciembre. El hombre que manejaba la moto todavía no fue identificado.",
+   "fuente": "Radiofónica",
+   "url": "https://radiofonica.com/imputaron-al-gordo-lauty-por-el-crimen-de-daniel-espindola-en-barrio-via-honda/",
+   "fecha": "2026-12-29T14:41:00-03:00",
+   "tanda": "2026-12-29-1619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué hace falta para que tu barrio sea más seguro?",
+    "datoLocal": "El ataque fue en Espinosa y Cerrillos. Si alguien aporta datos, puede llamar al 911",
+    "ideaNota": "Recorrer Vía Honda y hablar con vecinos sobre cómo se vive en el barrio después del crimen"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/2cca8bd09ba78d7e558617627a43b988/adjuntos/203/imagenes/103/614/0103614074/gordo-lauty.jpg",
+     "fuente": "La Capital",
+     "credito": "Policía de Santa Fe",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-gordo-lauty-imputado-via-honda-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: KlausHausmann / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dice la acusación",
+   "carrusel": [
+    {
+     "etiqueta": "La acusación",
+     "titular": "Un forcejeo y un disparo",
+     "texto": "Según la fiscal **Marina Vigo**, la víctima iba en moto con su pareja cerca de las **22:15** cuando la interceptaron. El tiro le dio en la **zona lumbar**."
+    },
+    {
+     "etiqueta": "La Justicia",
+     "titular": "Seguirá preso mientras se investiga",
+     "texto": "La jueza **Mariana Prunotto** dictó la preventiva por el plazo de ley. También le atribuyen **amenazas a un familiar** de la víctima, unos 20 minutos antes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-mar-del-plata-chofer-cajero",
+   "cat": "noticias",
+   "volanta": "MAR DEL PLATA",
+   "titulo": "Mataron a un chofer municipal en un cajero de Mar del Plata",
+   "resumen": "Carlos Migliaccio tenía 58 años y manejaba una grúa de la comuna. Buscan a dos hombres que escaparon en moto; el móvil no está confirmado.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/29/el-video-del-momento-en-el-que-le-dispararon-al-chofer-en-mar-del-plata-a-la-salida-de-un-cajero-automatico-hay-dos-profugos/",
+   "fecha": "2026-12-29T15:01:00-03:00",
+   "tanda": "2026-12-29-1619",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Evitás algunos cajeros por seguridad? Contanos cuáles",
+    "datoLocal": "Mar del Plata es uno de los destinos que más eligen los rosarinos para este verano",
+    "ideaNota": "Consultar en la peatonal qué cuidados toma la gente al sacar plata de un cajero"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/Q0W76x7YkmDQM9RRDCqrXcJcdUd0zsQ3wkuTddZJ25o/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4NTY5NTM1NjY3LW5kODcyMS5qcGc",
+     "fuente": "MDZ",
+     "credito": "NA / MDZ",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/policia-de-Mar-del-Plata-1024x683.jpg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-mar-del-plata-chofer-cajero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Peggy_Marco / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe hasta ahora",
+   "carrusel": [
+    {
+     "etiqueta": "El hecho",
+     "titular": "Fue al mediodía, en la zona sur",
+     "texto": "Pasó en un cajero móvil del **Banco Provincia**, sobre **Mario Bravo** cerca de Rondeau. Uno de los atacantes bajó de la moto, le disparó y se fueron."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "No está claro si fue un robo",
+     "texto": "Investiga la fiscal **Constanza Mandagarán**. Fuentes policiales dicen que **no le habrían robado nada**. Una sobrina descartó un **ajuste de cuentas**."
+    }
+   ]
+  },
   {
    "id": "2026-12-29-aeropuerto-rosario-cese-30",
    "cat": "ahora",
@@ -300,136 +585,6 @@
      "etiqueta": "Para qué",
      "titular": "De la poda a los cuidados diarios",
      "texto": "Ayudan a **identificar especies**, a saber cómo y cuándo **podar** y a prevenir problemas. Está abierto a toda la comunidad."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-aeropuerto-rosario-618-mil",
-   "cat": "noticias",
-   "volanta": "AEROPUERTO",
-   "titulo": "El aeropuerto de Rosario sumó 618 mil pasajeros en once meses",
-   "resumen": "Los vuelos internacionales crecieron 85% y Panamá fue el destino más elegido en noviembre. La comparación es con un 2025 en el que estuvo cerrado desde septiembre.",
-   "fuente": "InfoFunes",
-   "url": "https://infofunes.com.ar/fisherton/el-2026-del-aeropuerto-de-rosario-en-numeros--cuantos-pasajeros-viajaron-y-que-destinos-fueron-mas-elegidos_a6b3255fd81a762021768685f",
-   "fecha": "2026-12-28T17:21:00-03:00",
-   "tanda": "2026-12-29-1521",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A dónde volarías directo desde Rosario?",
-    "datoLocal": "De los 618 mil pasajeros, unos 388 mil hicieron vuelos internacionales: es el tercer aeropuerto del interior en ese rubro, detrás de Córdoba y Mendoza",
-    "ideaNota": "Recorrer el aeropuerto y preguntarles a los pasajeros a dónde viajan este verano"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7ca300c15573112a8cce03a1821bf684/adjuntos/203/imagenes/103/046/0103046420/642x0/smart/aeropuerto-213.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e3912239cc2c47336d101f36af17c6cc/adjuntos/203/imagenes/102/893/0102893686/1200x675/smart/aeropuerto-inauguracion.png",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5f477fa194110252f8e7a67c5207722f/adjuntos/203/imagenes/103/005/0103005637/642x0/smart/el-aeropuerto-internacional-rosario-busca-posicionarse-las-companias-aereas-mas-importantes-la-region.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-aeropuerto-rosario-618-mil-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: garten-gg / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí los destinos más elegidos",
-   "carrusel": [
-    {
-     "etiqueta": "Los destinos",
-     "titular": "Panamá, San Pablo y Punta Cana",
-     "texto": "Fueron los más usados en noviembre: **14.964**, **6.592** y **4.581** pasajeros. Después quedaron Río de Janeiro (4.055) y **Madrid** (3.934)."
-    },
-    {
-     "etiqueta": "El año",
-     "titular": "Enero fue el mes más fuerte",
-     "texto": "Pasaron **71 mil** personas, contra **36 mil** en junio, el más flojo. Para llegar a **700 mil** en el año harían falta unas 82 mil en diciembre."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-astronomo-funes-antartida",
-   "cat": "noticias",
-   "volanta": "FUNES",
-   "titulo": "Un astrónomo de Funes pasará enero estudiando el cielo antártico",
-   "resumen": "Adrián Arquiola dirige el Observatorio Municipal y lo eligieron entre casi 40 profesionales del país. Trabajará en la Base Marambio.",
-   "fuente": "InfoFunes",
-   "url": "https://infofunes.com.ar/historias/adrian-arquiola--el-astronomo-de-funes-que-viaja-a-la-antartida---es-como-si-me-convocaran-a-jugar-un-mundial-_a6b32b03781a76202177aa2df",
-   "fecha": "2026-12-28T15:53:00-03:00",
-   "tanda": "2026-12-29-1521",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te animarías a pasar un mes en la Antártida?",
-    "datoLocal": "El Observatorio Municipal de Funes va a estar cerrado durante todo enero",
-    "ideaNota": "Entrevistarlo antes del viaje y mostrar qué lleva en la valija"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.argentina.gob.ar/sites/default/files/2026/12/fwd_marambio_principal.jpeg",
-     "fuente": "Argentina.gob.ar",
-     "credito": "Argentina.gob.ar",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.argentina.gob.ar/sites/default/files/fwd_marambio_1.jpeg",
-     "fuente": "Argentina.gob.ar",
-     "credito": "Argentina.gob.ar",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://flex-app.tadevel-cdn.com/hostname/infofunes.com.ar/api/v1/image/article/6b32b03781a76202177aa2df/facebook?v=c67fd5662ffdb9df053e1f7a25932693&s=1ba6afdcd400204214770a34a140d000",
-     "fuente": "InfoFunes",
-     "credito": "InfoFunes",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-astronomo-funes-antartida-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mariya_m / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué va a investigar allá",
-   "carrusel": [
-    {
-     "etiqueta": "La misión",
-     "titular": "Una hora de penumbra para observar",
-     "texto": "En el verano polar casi no oscurece: el crepúsculo dura **cerca de una hora**. Arquiola va a aprovechar ese rato para **investigar astros**."
-    },
-    {
-     "etiqueta": "El viaje",
-     "titular": "Del 2 al 30 de enero",
-     "texto": "Lo convocó la **Fuerza Aérea** en septiembre, después de una charla sobre defensa planetaria. Va con **Carolina Melia**, santafesina y personal civil de esa fuerza."
     }
    ]
   },
@@ -1130,71 +1285,6 @@
      "etiqueta": "Lo que falta",
      "titular": "Sin móvil ni sospechosos",
      "texto": "El fiscal pidió revisar las **cámaras** de la zona y se hará la **autopsia**. Todavía **no se sabe** quién lo mató ni por qué."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-yate-incendio-punta-del-este",
-   "cat": "viral",
-   "volanta": "PUNTA DEL ESTE",
-   "titulo": "Ardió un barco en Punta del Este y los tripulantes saltaron al agua",
-   "resumen": "El Malbek III iba a cargar combustible dentro del puerto cuando empezó el fuego. Las dos personas que iban a bordo salieron ilesas.",
-   "fuente": "El Observador",
-   "url": "https://www.elobservador.com.uy/nacional/incendio-un-barco-frente-al-puerto-punta-del-este-no-se-registraron-heridos-n6068583",
-   "fecha": "2026-12-29T12:47:00-03:00",
-   "tanda": "2026-12-29-1423",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Estás en Punta del Este? Contanos si viste el humo",
-    "datoLocal": "No hubo heridos. La Prefectura uruguaya y la Fiscalía investigan la causa",
-    "ideaNota": "Buscar rosarinos que estén de vacaciones en Punta del Este y hayan filmado el fuego"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.elobservador.com.uy/p/655735d38afb09a71b006f70ebac11c0/adjuntos/362/imagenes/100/797/0100797880/1200x675/smart/image-2026-12-29t130307907.jpg",
-     "fuente": "El Observador",
-     "credito": "El Observador",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.elobservador.com.uy/p/55a1ebfc14a98bdfc5720aa7e5054c1d/adjuntos/362/imagenes/100/797/0100797876/1000x0/smart/incendio-barco-frente-al-puerto-punta-del-este.png",
-     "fuente": "El Observador",
-     "credito": "Armada Nacional de Uruguay",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/29/rrFWa1gpa_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-yate-incendio-punta-del-este-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: strikers / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá las fotos del incendio",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo fue",
-     "titular": "Una explosión y después el fuego",
-     "texto": "Pasó cerca del **mediodía** del martes. La nave, deportiva y de **bandera polaca**, se movía dentro del puerto y se oyó una **explosión**."
-    },
-    {
-     "etiqueta": "El rescate",
-     "titular": "Lo llevaron lejos de los demás",
-     "texto": "Remolcaron el barco hacia la **escollera** mientras ardía. **Bomberos y Prefectura** controlaron las llamas y nadie resultó **herido**."
     }
    ]
   },
@@ -2131,128 +2221,6 @@
      "etiqueta": "Su otro rol",
      "titular": "Dirigente empresario",
      "texto": "Integró la mesa directiva de **Fesafe** y la **CGE**. El Atlas informó que falleció el **28 de diciembre**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-retrato-jorge-messi-saladillo",
-   "cat": "viral",
-   "volanta": "SALADILLO",
-   "titulo": "Pintó a Jorge Messi y sueña con darle el cuadro a Leo",
-   "resumen": "Javier Giménez es de Saladillo y agarró los pinceles después de una pérdida familiar. Ahora quiere que el retrato llegue a manos del capitán.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/del-dolor-por-una-perdida-propia-a-un-homenaje-a-jorge-messi-la-historia-del-artista-de-zona-sur-que-quiere-emocionar-a-leo-20261229-0006.html",
-   "fecha": "2026-12-29T08:52:00-03:00",
-   "tanda": "2026-12-29-1223",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ayudamos a que el cuadro le llegue a Messi?",
-    "datoLocal": "El artista es vecino de barrio Saladillo, en la zona sur",
-    "ideaNota": "Visitar el taller de Giménez y grabar su mensaje para Messi"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798540602729/sites/rosario3/img/2026/12/29/javier_gimenez_rosario3_encuadrada.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798545123001/sites/rosario3/img/2026/12/29/javier_gimenez_rosario3_04.jpg_674070907.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2026_Lionel_Messi_%28cropped%29.jpg",
-     "fuente": "Wikimedia Commons",
-     "credito": "The White House / Dominio público",
-     "licencia": "libre",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-retrato-jorge-messi-saladillo-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ClickerHappy / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé la historia del cuadro",
-   "carrusel": [
-    {
-     "etiqueta": "El homenaje",
-     "titular": "Un retrato del papá de Leo",
-     "texto": "Jorge Messi murió el **8 de agosto**. Giménez pinta desde hace unos **diez años** y quiere regalarle la obra a **Lionel**."
-    },
-    {
-     "etiqueta": "El antecedente",
-     "titular": "Ya le firmó un cuadro",
-     "texto": "Hace unos **dos años** conoció a la familia en un torneo infantil en **Newell’s** y una obra suya volvió firmada. En 2025 otra se vio en un festival de **Doha**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-cine-lumiere-enero-gratis",
-   "cat": "noticias-am",
-   "volanta": "CINE GRATIS",
-   "titulo": "El Lumière arranca enero con cine gratis de jueves a domingo",
-   "resumen": "Hay thrillers de los 70, historias de cuerpos alterados, películas argentinas, clásicos franceses y funciones para chicos los sábados.",
-   "fuente": "Municipalidad de Rosario",
-   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761404/title/El-Cine-Lumi%C3%A8re-presenta-su-programaci%C3%B3n-de-enero-con-entrada-gratuita",
-   "fecha": "2026-12-28T18:00:00-03:00",
-   "tanda": "2026-12-29-1223",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Con quién irías al Lumière una noche de enero?",
-    "datoLocal": "La sala está en Vélez Sarsfield 1027 y abre la boletería media hora antes",
-    "ideaNota": "Recorrer la cabina del Lumière con el proyectorista antes de la primera función"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1h8hpniuk1m401ek71p1b1g061c777.jpg",
-     "fuente": "Municipalidad de Rosario",
-     "credito": "Secretaría de Cultura y Educación / Municipalidad de Rosario",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/01/Cine-Lumiere.jpg",
-     "fuente": "Conclusión",
-     "credito": "Darío Soldani / Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-cine-lumiere-enero-gratis-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mermyhh / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué dan cada día",
-   "carrusel": [
-    {
-     "etiqueta": "Jueves y viernes",
-     "titular": "Suspenso y cuerpos raros",
-     "texto": "A las **20**. Jueves: **Hermanas diabólicas** (7 y 21) y **Venecia rojo shocking** (14 y 28). Viernes: Los bobos (8 y 22) y Alpha (15 y 29)."
-    },
-    {
-     "etiqueta": "Fin de semana",
-     "titular": "Para chicos y cinéfilos",
-     "texto": "Sábados: **Masha y los osos** y Entre plumas y picos, a las **18**; a las 20, cine argentino. Domingos a las **20**, clásicos franceses desde el 3."
     }
    ]
   },
