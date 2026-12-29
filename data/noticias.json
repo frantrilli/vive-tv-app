@@ -1,7 +1,674 @@
 {
- "actualizado": "2026-12-29T12:23:40-03:00",
- "tanda": "2026-12-29-1223",
+ "actualizado": "2026-12-29T13:20:56-03:00",
+ "tanda": "2026-12-29-1320",
  "items": [
+  {
+   "id": "2026-12-29-yarara-capitan-bermudez",
+   "cat": "alerta",
+   "volanta": "CAPITÁN BERMÚDEZ",
+   "titulo": "Una yarará mordió a una nena de 3 años en la costa de Bermúdez",
+   "resumen": "Fue en la zona de la bajada Celulosa. Le dieron suero antiofídico en el Eva Perón de Baigorria y, según la familia, evoluciona bien.",
+   "fuente": "Pregón",
+   "url": "https://pregon.me/capitan-bermudez-una-nena-de-3-anos-fue-mordida-por-una-yarara-en-la-costa-y-crece-la-alerta-por-la-creciente/",
+   "fecha": "2026-12-29T12:30:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste víboras cerca de tu casa desde que creció el río?",
+    "datoLocal": "El suero lo aplicaron en el Hospital Eva Perón de Granadero Baigorria",
+    "ideaNota": "Recorrer la bajada Celulosa con un especialista que explique cómo cuidarse"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://pregon.me/wp-content/uploads/2026/12/yarara.jpg",
+     "fuente": "Pregón",
+     "credito": "Pregón (imagen de archivo)",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/yarara.png",
+     "fuente": "Conclusión",
+     "credito": "Conclusión (foto ilustrativa)",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-yarara-capitan-bermudez-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: wal_172619 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué hacer si te pica una",
+   "carrusel": [
+    {
+     "etiqueta": "Por qué aparecen",
+     "titular": "El río las corre de su lugar",
+     "texto": "La **crecida del Paraná** empuja a las víboras hacia barrancas y zonas habitadas. A la nena la mordió en un **dedo**, en un pasillo de la barranca, el **domingo** a la tarde."
+    },
+    {
+     "etiqueta": "Qué hacer",
+     "titular": "Ni torniquete ni cortes",
+     "texto": "Quedarse **quieto**, sacarse anillos o ropa ajustada e ir **ya** a un centro de salud con suero. No hay que succionar la herida ni tratar de atrapar al animal."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-pronostico-ano-nuevo-rosario",
+   "cat": "ahora",
+   "volanta": "AÑO NUEVO",
+   "titulo": "Mesa afuera el 31: Rosario despide el año fresco y sin lluvia",
+   "resumen": "Antes hay que pasar las tormentas del miércoles. Para el jueves se esperan entre 15 y 26 grados, con cero chance de lluvia.",
+   "fuente": "Municipalidad de Rosario",
+   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761580/title/%C2%BFMesa-afuera-o-adentro--Cu%C3%A1l-es-el-pron%C3%B3stico-para-despedir-el-2026-en-la-ciudad",
+   "fecha": "2026-12-29T12:30:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Ya definiste dónde cenás el 31: patio, terraza o adentro?",
+    "datoLocal": "Para el almuerzo del viernes 1 se espera una máxima de unos 30 grados",
+    "ideaNota": "Salir a preguntar cómo arma la mesa del 31 cada barrio"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1g0ervbco88vvm71aokaj51k0e7.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/Gente-con-calor-7-1.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-pronostico-ano-nuevo-rosario-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ClickerHappy / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo viene cada día",
+   "carrusel": [
+    {
+     "etiqueta": "Primero, la tormenta",
+     "titular": "Miércoles con alerta amarilla",
+     "texto": "El SMN avisa por tormentas a la **mañana**, con ráfagas de hasta **90 km/h** y posible granizo. Conviene atar o guardar lo que quede en balcones y patios."
+    },
+    {
+     "etiqueta": "Después, el alivio",
+     "titular": "Jueves fresco y viernes de calor",
+     "texto": "El **31**: mínima de **15** y máxima de **26**, con viento suave. El **1° de enero** sube a **30**, y el fin de semana ronda los **31** grados."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-jardin-rayuela-cinco-robos",
+   "cat": "noticias",
+   "volanta": "BARRIO BELGRANO",
+   "titulo": "Cinco robos en un año: el jardín Rayuela no tiene respiro",
+   "resumen": "El último fue el domingo: se llevaron cables, un reflector y hasta la alarma. Diez días antes habían entrado a plena luz del día.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/zona-oeste-un-historico-jardin-infantes-cierra-el-2026-cinco-robos-el-ano-n10300038.html",
+   "fecha": "2026-12-29T10:35:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A la escuela o al jardín de tu barrio también le robaron?",
+    "datoLocal": "Queda en Fraga al 1600, y comparte predio con la escuela especial Teresa de Calcuta",
+    "ideaNota": "Ir al jardín y mostrar qué falta para arrancar las clases"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/4d2123934d1b418a3348a2a8d31c6a7d/adjuntos/203/imagenes/103/619/0103619071/1200x675/smart/robo-jardin-infantes.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e19d69b1e71e069427cfbae3742a7432/adjuntos/203/imagenes/103/619/0103619069/642x0/smart/robo-jardin-infantes01.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e270bf3e89a795533179209cd0afd9c5/adjuntos/203/imagenes/103/619/0103619070/642x0/smart/robo-jardin-infantes02.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-jardin-rayuela-cinco-robos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ponce_photography / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá todo lo que se llevaron",
+   "carrusel": [
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Aires, cables y herramientas",
+     "texto": "El golpe más grande fue en **febrero**: arrancaron **dos aires acondicionados** y rompieron otros dos. También desaparecieron luces, una escalera y herramientas."
+    },
+    {
+     "etiqueta": "Qué dicen",
+     "titular": "“Se siguen perdiendo cosas”",
+     "texto": "Pusieron **cámaras** y pagan un servicio de **alarma**. El personal sospecha que los ladrones conocen los horarios: los **fines de semana** no hay nadie."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-hantavirus-caso-santa-fe",
+   "cat": "alerta",
+   "volanta": "HANTAVIRUS",
+   "titulo": "Hantavirus: un caso en Santa Fe y 11 contactos aislados",
+   "resumen": "La paciente vive en Chubut y está internada en la provincia. Nación emitió una alerta por tres casos de virus Andes, que puede pasar entre personas.",
+   "fuente": "APF Digital",
+   "url": "https://www.apfdigital.com.ar/noticias/2026/12/29/484458-hantavirus-emiten-alerta-epidemiologica-tras-confirmar-tres-casos-de-virus-andes",
+   "fecha": "2026-12-29T06:55:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajás a la cordillera este verano? ¿Qué cuidados tomás?",
+    "datoLocal": "Los otros dos casos son de Neuquén. Las notas no mencionan contagios en Rosario",
+    "ideaNota": "Consultar a un infectólogo rosarino qué mirar al volver de la Patagonia"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://apfdigital-s3.cdn.net.ar/s3i233/2025/12/apfdigital/images/02/39/75/2397549_b55a89ff8d77f181418cd7e96a7172cdf1d34846dad65d898a9e26d0fce16ecd/lg.webp",
+     "fuente": "APF Digital",
+     "credito": "APF Digital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/raton-colilargo.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-hantavirus-caso-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Kost9n4 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo se previene",
+   "carrusel": [
+    {
+     "etiqueta": "La temporada",
+     "titular": "20 casos y siete muertes",
+     "texto": "Es el total del país en **2026-2027**. Los otros dos casos nuevos son un joven de **19 años** que viajó a San Martín de los Andes y un hombre de **45** de Moquehue."
+    },
+    {
+     "etiqueta": "Cómo cuidarse",
+     "titular": "Ventilar antes de entrar",
+     "texto": "Abrí y **ventilá** los lugares cerrados, hacé limpieza **húmeda** y guardá bien la comida. Consultá si tenés **fiebre** y dolores musculares tras un viaje a zonas de riesgo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-assales-messi-grandoli",
+   "cat": "noticias-am",
+   "volanta": "GRANDOLI",
+   "titulo": "Jugó con Messi de chico, le puso Lionel al hijo y quiere una foto",
+   "resumen": "Ezequiel Assales era el 5 del equipo de Grandoli en el que empezó el 10. Hoy trabaja en un laboratorio y sus dos nenes juegan en el mismo club.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/ovacion/tuvo-el-privilegio-jugar-messi-grandoli-le-puso-lionel-su-hijo-y-suena-volver-verlo-n10298308.html",
+   "fecha": "2026-12-29T09:45:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Con qué famoso compartiste cancha o escuela de chico?",
+    "datoLocal": "El club Abanderado Grandoli está en la zona sur de Rosario",
+    "ideaNota": "Juntar a los compañeros de aquel equipo en la canchita de Grandoli"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/c85f40ec2545b12312fd59eca4c7d076/adjuntos/203/imagenes/103/618/0103618620/1200x675/smart/ezequiel-assales-messi.jpg",
+     "fuente": "La Capital",
+     "credito": "Andrés Mancini / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/12bd2c9f22c3a39056ac91aa21892cd0/adjuntos/203/imagenes/103/618/0103618630/642x0/smart/ezequiel-assales-messi.jpg",
+     "fuente": "La Capital",
+     "credito": "Andrés Mancini / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/53021949c894ac55f1b1fe1d8bb27bd9/adjuntos/203/imagenes/103/618/0103618624/642x0/smart/ezequiel-assales-messi.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-assales-messi-grandoli-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé la historia del 5 de Grandoli",
+   "carrusel": [
+    {
+     "etiqueta": "Aquel equipo",
+     "titular": "“Salió campeón de todo”",
+     "texto": "Jugaron juntos entre los **4 y los 7 años**. Según Ezequiel, la receta era simple: darle la pelota al 10. La abuela **Celia** fue quien convenció al técnico **Aparicio**."
+    },
+    {
+     "etiqueta": "Hoy",
+     "titular": "Dos hijos con la misma camiseta",
+     "texto": "**Lionel**, de 5 años, y **Bastian**, de 12, juegan en Grandoli y son más fanáticos de Messi que el papá. El sueño es una **foto** todos juntos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-palleiro-casa-jimena-baron",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "El novio de Jimena Barón cumplió: compró la casa de campo",
+   "resumen": "Matías Palleiro había prometido comprarla si llegaba al millón de seguidores. La vio en noviembre, en las afueras de Rosario.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/zoom/la-pareja-jimena-baron-cumplio-una-promesa-despues-del-trasplante-n10300077.html",
+   "fecha": "2026-12-29T11:46:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué promesa cumplirías si llegaras al millón de seguidores?",
+    "datoLocal": "Según La Capital, la casa del desafío queda en las afueras de Rosario",
+    "ideaNota": "Preguntar en la calle cuál fue la promesa más loca que cumplieron por amor"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3dfe64c0e97e1a912062d976f6152512/adjuntos/203/imagenes/103/619/0103619295/1200x675/smart/image-2026-12-29t121727375.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.paparazzi.com.ar/wp-content/uploads/2026/12/jimena-baron-y-matias-palleiro-1052x630.jpg",
+     "fuente": "Paparazzi",
+     "credito": "Revista Paparazzi",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-palleiro-casa-jimena-baron-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 3282700 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo fue el desafío",
+   "carrusel": [
+    {
+     "etiqueta": "El desafío",
+     "titular": "De 600 mil a un millón en un día",
+     "texto": "Tenía unos **600.000** seguidores en Instagram y llegó al **millón** en menos de **24 horas**. Ahora mostró la casa con un mensaje: “Para todos los que no me tenían fe”."
+    },
+    {
+     "etiqueta": "Cómo está ella",
+     "titular": "El trasplante fue el 21 de diciembre",
+     "texto": "Jimena recibió un riñón de **Mari López**, la mujer que la cuidó de chica. Después de un control, Jimena contó que las dos están **muy bien**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-oca-camioneros-santa-fe",
+   "cat": "noticias",
+   "volanta": "OCA",
+   "titulo": "OCA debe noviembre y aguinaldo: hay 400 empleados en Santa Fe",
+   "resumen": "La Federación de Camioneros se declaró en alerta y pidió una audiencia en Trabajo. En todo el país son unos 5.000 trabajadores.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/crisis-oca-la-federacion-camioneros-advierte-una-deuda-millonaria-santa-fe-n10300039.html",
+   "fecha": "2026-12-29T09:36:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estás esperando un paquete de OCA? ¿Cuánto hace?",
+    "datoLocal": "La semana pasada el gremio santafesino pidió que intervenga el Ministerio de Trabajo provincial",
+    "ideaNota": "Hablar con empleados de OCA en Rosario sobre cómo pasan las fiestas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/036344728a62c43832dd2831252dc8b9/adjuntos/203/imagenes/103/618/0103618950/1200x675/smart/oca-camioneros.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infogremiales.com.ar/wp-content/uploads/2023/10/ALADIO.jpg",
+     "fuente": "InfoGremiales",
+     "credito": "InfoGremiales",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lapoliticaonline.com/files/image/218/218063/65dd205d7644c_1200_630!.jpg?s=46543e3b81d82fec260a4ba0e6f9d3b7&d=1788771223",
+     "fuente": "La Política Online",
+     "credito": "La Política Online",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-oca-camioneros-santa-fe-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: anaterate / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué reclaman los gremios",
+   "carrusel": [
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Sueldo y medio aguinaldo",
+     "texto": "Falta cobrar **noviembre** y el **aguinaldo**. La Federación, que conduce **Hugo Moyano**, también presentó una denuncia laboral contra la empresa."
+    },
+    {
+     "etiqueta": "La interna",
+     "titular": "Cruce entre camioneros",
+     "texto": "La Federación dice que el gremio santafesino de **Sergio Aladio** le debería más de **$40 millones** a OCA por servicios. Es la versión de un sector: no está verificada."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-obras-carceles-estaciones-policiales-2027",
+   "cat": "noticias",
+   "volanta": "OBRAS 2027",
+   "titulo": "Tres cárceles en Piñero y seis estaciones policiales para Rosario",
+   "resumen": "Son 5.000 plazas para presos que la Provincia promete terminar en 2027. Lo contó Diego Leone, a cargo de esas obras.",
+   "fuente": "ON24",
+   "url": "https://www.on24.com.ar/locales/carceles-estaciones-policiales-y-una-nueva-usina-las-obras-que-santa-fe-proyecta-terminar-en-rosario-durante-2027/",
+   "fecha": "2026-12-28T22:00:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué harías con las comisarías que queden vacías?",
+    "datoLocal": "Una de las estaciones está en Suipacha y Pellegrini: tendrá unos 8.000 m²",
+    "ideaNota": "Mostrar por dentro una de las estaciones policiales en obra"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/estacion-policial.jpeg",
+     "fuente": "ON24",
+     "credito": "ON24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/carcel-el-inferno-2.jpeg",
+     "fuente": "ON24",
+     "credito": "ON24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/bajo.png",
+     "fuente": "ON24",
+     "credito": "ON24",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-obras-carceles-estaciones-policiales-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: HoBoTrails12AM / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá en qué zonas van las obras",
+   "carrusel": [
+    {
+     "etiqueta": "Las estaciones",
+     "titular": "Dos listas y tres en obra",
+     "texto": "La sexta, en el **oeste**, no tiene lugar definido. Hay una en **Granaderos y Circunvalación** y otra en **Newbery y García del Cossio**, de unos 5.000 m² cada una."
+    },
+    {
+     "etiqueta": "Bajo Catamarca",
+     "titular": "Mercado y torre junto al río",
+     "texto": "En **Catamarca y San Martín** planean una estación de la **EPE**, un mercado gastronómico y vender una parte para un edificio de unos **80 metros**. Llevaría **cuatro años**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-uatre-tiros-herido-bala",
+   "cat": "noticias",
+   "volanta": "BUENOS AIRES",
+   "titulo": "Tiros en la sede del gremio de los peones rurales: un herido",
+   "resumen": "Fue este martes en Reconquista al 600, en pleno centro porteño. Dos sectores de la UATRE se disputan la conducción y se culpan entre sí.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/politica/tiros-y-un-herido-en-la-puerta-de-la-uatre-por-una-interna-sindical-nid29122026/",
+   "fecha": "2026-12-29T12:56:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué tendría que pasar cuando una interna gremial termina a los tiros?",
+    "datoLocal": "La UATRE representa a los trabajadores rurales de todo el país: tiene unos 400.000 afiliados",
+    "ideaNota": "Consultar a trabajadores rurales de la región cómo los afecta la pelea"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infogremiales.com.ar/wp-content/uploads/2026/12/uatre-necochea-peger.jpg",
+     "fuente": "InfoGremiales",
+     "credito": "InfoGremiales",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infogremiales.com.ar/wp-content/uploads/2026/12/56b9de61-c8ec-4588-8ec4-0629a9d64adc-576x1024.jpg",
+     "fuente": "InfoGremiales",
+     "credito": "InfoGremiales",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-uatre-tiros-herido-bala-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: aamiraimer / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué hay detrás de la pelea",
+   "carrusel": [
+    {
+     "etiqueta": "Las dos versiones",
+     "titular": "¿Quién disparó? No se sabe",
+     "texto": "El sector de **Pedro Peger** dice que tiraron **desde adentro**. El de **José Voytenco** habla de un grupo que quiso entrar por la fuerza. Al herido lo atendió el **SAME**."
+    },
+    {
+     "etiqueta": "El origen",
+     "titular": "Un fallo que corrió al jefe",
+     "texto": "La Justicia Federal de Tucumán **apartó a Voytenco** en diciembre y él apeló. El sector opositor convocó a otra movilización para este **miércoles a las 11**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-cordoba-policia-detenido-britos",
+   "cat": "noticias",
+   "volanta": "CÓRDOBA",
+   "titulo": "Crimen del abogado del Audi: detuvieron a un policía",
+   "resumen": "Investigan si lo mataron por una deuda de 50 mil dólares. El cabo habría sido el último en contacto con Diego Britos, de 40 años.",
+   "fuente": "Vía País",
+   "url": "https://viapais.com.ar/cordoba/diegobritos-crimendelabogado-cordoba-policiadetenido-homicidio_0_gG8UH45NBe.html",
+   "fecha": "2026-12-29T12:15:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Seguís este caso? ¿Qué es lo que más te llama la atención?",
+    "datoLocal": "El cuerpo apareció en un barrio de Córdoba capital y creen que el crimen fue en Deán Funes",
+    "ideaNota": "Hablar con un abogado rosarino sobre los riesgos de ejecutar deudas"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://viapais.com.ar/images/2026/12/28/ROFrQuExBc_1200x675.jpg",
+     "fuente": "Vía País",
+     "credito": "Gentileza / Vía País",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.perfil.com/prod/images/hero/79aa75aca29f-nxhipgxfvm924x520.jpg",
+     "fuente": "Perfil Córdoba",
+     "credito": "Perfil Córdoba",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-cordoba-policia-detenido-britos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Life-Of-Pix / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo se llegó al detenido",
+   "carrusel": [
+    {
+     "etiqueta": "La hipótesis",
+     "titular": "Una casa a punto de rematarse",
+     "texto": "El policía le **debería** plata a Britos y a su padre, también abogado, y podía **perder la vivienda**. Es la principal línea de la fiscalía, todavía **sin confirmar**."
+    },
+    {
+     "etiqueta": "Las últimas horas",
+     "titular": "Viajó el lunes a la mañana",
+     "texto": "Britos fue a **Deán Funes** por trámites y dejó de contestar cerca del **mediodía**. Unos vecinos avisaron por un **Audi TT** con un vidrio roto."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-puente-belgrano-barcaza-cerrado",
+   "cat": "noticias",
+   "volanta": "RÍO PARANÁ",
+   "titulo": "Seis días sin paso de barcos bajo el puente Chaco-Corrientes",
+   "resumen": "Una barcaza boliviana chocó una defensa el 23 de diciembre. Había unas 20 embarcaciones esperando para seguir viaje.",
+   "fuente": "LT7 Noticias",
+   "url": "https://www.lt7noticias.com/82262-se-mantiene-cerrado-el-paso-fluvial-bajo-el-puente-general-belgrano-y-unas-20-embarcaciones-esperan-la-reapertura",
+   "fecha": "2026-12-29T08:00:00-03:00",
+   "tanda": "2026-12-29-1320",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tendría que haber más controles para los barcos en el Paraná?",
+    "datoLocal": "El puente cruza el mismo Paraná que pasa por Rosario, aguas arriba",
+    "ideaNota": "Preguntar en los puertos de la región si ya notan la demora"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://source.diarionorte.com/content/bucket/9/486269.jpg",
+     "fuente": "Diario Norte",
+     "credito": "Diario Norte",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://source.diarionorte.com/content/bucket/0/486270w800h450c.jpg",
+     "fuente": "Diario Norte",
+     "credito": "Diario Norte",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.urgente24.com/p/03be5d7cfccd7c89bbadd6e17e8ee81b/adjuntos/319/imagenes/003/527/0003527384/1200x675/smart/prefectura.jpg",
+     "fuente": "Urgente24",
+     "credito": "Urgente24",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-puente-belgrano-barcaza-cerrado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Didgeman / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cuándo podría reabrir",
+   "carrusel": [
+    {
+     "etiqueta": "El choque",
+     "titular": "Contra la defensa y el pilote 5",
+     "texto": "La barcaza era parte de un convoy que llevaba el remolcador **Gamarra**. La navegación se frenó por **prevención** desde el **miércoles 23**."
+    },
+    {
+     "etiqueta": "Qué falta",
+     "titular": "Inspección y permiso judicial",
+     "texto": "La vuelta depende de los **estudios técnicos** en el puente y de la **Justicia de Corrientes**. No hay una fecha confirmada para la reapertura."
+    }
+   ]
+  },
   {
    "id": "2026-12-29-sorteo-pasajes-rosarinos",
    "cat": "ahora",
@@ -551,6 +1218,14 @@
     },
     {
      "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/01/Cine-Lumiere.jpg",
+     "fuente": "Conclusión",
+     "credito": "Darío Soldani / Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
      "src": "data/media/2026-12-29/2026-12-29-cine-lumiere-enero-gratis-1.jpg",
      "fuente": "Pixabay",
      "credito": "Foto: mermyhh / Pixabay",
@@ -845,63 +1520,6 @@
      "etiqueta": "Lo que no cierra",
      "titular": "Cuántos iban a bordo",
      "texto": "Un amigo habló de **28 pasajeros** y dijo que faltaban chalecos. En la causa estiman entre **18 y más de 20**, con **25 chalecos**. Nadie declaró una pelea."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-drones-ruta-2-postergados",
-   "cat": "noticias",
-   "volanta": "RUTA 2",
-   "titulo": "Los drones de la Ruta 2 no arrancaron: pasan al 4 de enero",
-   "resumen": "Los controles camino a la Costa iban a empezar este lunes, pero faltó completar el entrenamiento. La fecha podría adelantarse.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/28/postergan-los-controles-con-drones-en-la-ruta-2-cuando-empezaran-a-funcionar/",
-   "fecha": "2026-12-28T16:26:00-03:00",
-   "tanda": "2026-12-29-1223",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te parece bien que controlen con drones en la ruta?",
-    "datoLocal": "Si viajás a la Costa por la Ruta 2, los 32 radares fijos siguen funcionando",
-    "ideaNota": "Preguntar en la Terminal y en los peajes quién sabía de los drones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/B47TA2U3BRDQXIZVASNORSZSCU.jpg?auth=5dd2b916b80d0628f5e76fd3147c99745243046302ee25e02f205631cce99732&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Nicolás Stulberg / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/KYPKJOTRORCXBL7HHNNOUARLFQ.JPG?auth=62e448ed4e4036a7c9a8dd6ccd65acae67c40fd5c24e22fae86ec36ae7349c33&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Luisa González / Reuters",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-drones-ruta-2-postergados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: hpgruesen / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué van a mirar",
-   "carrusel": [
-    {
-     "etiqueta": "Qué detectan",
-     "titular": "Banquina, cinturón y celular",
-     "texto": "Serán **seis drones**. Por ahora, tomar **mate** o comer al volante no lleva multa, aunque puede haber una advertencia."
-    },
-    {
-     "etiqueta": "Lo que ya rige",
-     "titular": "32 radares en la ruta",
-     "texto": "Están entre **Berazategui y Mar Chiquita**. Pasarse de velocidad cuesta de **$117.000 a $2.340.000**. El máximo general en autovía es **120 km/h**."
     }
    ]
   },
@@ -1377,120 +1995,6 @@
    ]
   },
   {
-   "id": "2026-12-29-consulta-vecinal-grandes-obras",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "¿Los vecinos podrían frenar una torre? El proyecto en el Concejo",
-   "resumen": "El concejal Leonardo Caruana impulsa una consulta obligatoria a quienes viven cerca de los grandes desarrollos. Es una iniciativa: no está aprobada.",
-   "fuente": "Telefe Rosario",
-   "url": "https://rosario.mitelefe.com/rosario-y-la-region/proponen-una-consulta-ciudadana-obligatoria-antes-de-aprobar-grandes-desarrollos-inmobiliarios-en-rosario-pid2575838",
-   "fecha": "2026-12-29T09:43:00-03:00",
-   "angulo": {
-    "pregunta": "¿Los vecinos deberían poder frenar una obra grande?",
-    "datoLocal": "Opinarían quienes viven a menos de 250 metros del terreno donde se quiere construir.",
-    "ideaNota": "Hablar con vecinos que viven al lado de una obra grande y con un desarrollador"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-29-094325-6b33ab0a492f4.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c89cb1ca-8f88-4dbc-b6f7-59144cf2a510.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-consulta-vecinal-grandes-obras-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: analogicus / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo sería la votación",
-   "carrusel": [
-    {
-     "etiqueta": "Cómo sería",
-     "titular": "El 67% podría decir que no",
-     "texto": "Se convocaría a vecinos a menos de **250 metros**. Si el **67%** de los convocados se opone, la obra no avanza."
-    },
-    {
-     "etiqueta": "Qué obras",
-     "titular": "Solo las más grandes",
-     "texto": "Alcanzaría a terrenos de más de **5.000 m²**, o de **3.000 m²** con construcciones de **7.500 m²**. También pide presentar los planes en los distritos."
-    }
-   ],
-   "tanda": "2026-12-29-1019",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-hidratate-rosario-bebederos",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "En los bares podés pedir una jarra de agua gratis: la campaña",
-   "resumen": "La Municipalidad y Aguas Santafesinas lanzaron \"Hidratate Rosario\" en la peatonal. Recuerdan la ordenanza de la jarra y suman bebederos públicos.",
-   "fuente": "Infocielo",
-   "url": "https://www.infocielo.com/santa-fe/agua-si-gaseosas-no-rosario-lanzo-una-campana-para-promover-el-consumo-de-agua-potable",
-   "fecha": "2026-12-29T09:09:00-03:00",
-   "tanda": "2026-12-29-1123",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Alguna vez te negaron la jarra de agua en un bar?",
-    "datoLocal": "La ordenanza vale para los bares de Rosario, pidas lo que pidas para tomar",
-    "ideaNota": "Recorrer bares del centro, pedir la jarra de agua y contar qué responden"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-12.38.37-PM-2-1536x864-1.webp",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-12.38.36-PM-1-edited.webp",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-hidratate-rosario-bebederos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Arcaion / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate dónde cargar agua gratis",
-   "carrusel": [
-    {
-     "etiqueta": "Los bebederos",
-     "titular": "Unos 100 en la ciudad",
-     "texto": "Ya hay cerca de **100 bebederos públicos** y van a sumar más en el verano, también en las **peatonales**. Van a recuperar el primero, frente al **Monumento**."
-    },
-    {
-     "etiqueta": "El consejo",
-     "titular": "La gaseosa no reemplaza al agua",
-     "texto": "La nutricionista **María Eugenia Hulten** advierte que ni las gaseosas ni la **cerveza** sirven para hidratarse, y que las **\"cero\"** no son recomendables para chicos."
-    }
-   ]
-  },
-  {
    "id": "2026-12-29-pami-residentes-paro",
    "cat": "ahora",
    "volanta": "PAMI",
@@ -1913,71 +2417,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-rosario-a-pie-4000-personas",
-   "cat": "noticias-am",
-   "volanta": "PASEOS",
-   "titulo": "Más de 4.000 personas salieron a conocer Rosario a pie en 2026",
-   "resumen": "Hubo 102 recorridos guiados y gratuitos, con un 62% más de público que el año pasado. El Parque Independencia fue el favorito.",
-   "fuente": "Rosario la Ciudad",
-   "url": "https://rosariolaciudad.com.ar/mas-de-4-000-personas-participaron-de-los-recorridos-guiados-a-pie-por-rosario-este-ano-153177/",
-   "fecha": "2026-12-29T08:16:00-03:00",
-   "tanda": "2026-12-29-1123",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué rincón de Rosario le mostrarías a alguien que viene por primera vez?",
-    "datoLocal": "Los recorridos son gratuitos y pasan por parques y edificios históricos de la ciudad",
-    "ideaNota": "Sumarse a una caminata guiada y elegir los cinco datos que casi nadie conoce"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/Mas-de-4.000-personas-recorrieron-Rosario-a-pie-este-ano.webp",
-     "fuente": "Rosario la Ciudad",
-     "credito": "Rosario la Ciudad",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/14aef263f29505294cb7785af932925b/adjuntos/203/imagenes/101/791/0101791936/1200x675/smart/visitentes2jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital (Palacio de los Leones)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/1d90d85b44f077d4ad86d8c3fe43d5df/adjuntos/203/imagenes/102/641/0102641119/1200x675/smart/53db436e-bb3b-45ab-a092-7044dd733c69.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital (Casa Suiza)",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-rosario-a-pie-4000-personas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: eignatik17 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí los paseos más elegidos",
-   "carrusel": [
-    {
-     "etiqueta": "El ranking",
-     "titular": "Los tres más elegidos",
-     "texto": "Primero, el **Parque Independencia**, con 1.084 personas. Después, el **Parque Héroes de Malvinas**, con 726. Tercero, el circuito de **Art Nouveau y Art Déco**."
-    },
-    {
-     "etiqueta": "El salto",
-     "titular": "De 2.500 a más de 4.000",
-     "texto": "En **2025** habían participado unas **2.500** personas. Este año, además, hubo **29 visitas** durante los Juegos Suramericanos de septiembre."
-    }
-   ]
-  },
-  {
    "id": "2026-12-29-parana-segundo-pico-10-enero",
    "cat": "alerta",
    "volanta": "CRECIDA",
@@ -2051,144 +2490,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-rosario-cestos-papeleros",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Casi 600 cestos nuevos en las veredas: por qué calles pasaron",
-   "resumen": "El municipio los colocó durante 2026 en avenidas y corredores comerciales, y prevé sumar otros 18 antes de que termine diciembre.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/basura-instalaron-600-cestos-papeleros-las-esquinas-la-ciudad-2026-n10299255.html",
-   "fecha": "2026-12-29T06:50:00-03:00",
-   "angulo": {
-    "pregunta": "¿En qué esquina de tu barrio hace falta un cesto?",
-    "datoLocal": "En diciembre llegaron a Presidente Perón y a Juan José Paso. Sigue calle Junín, entre Provincias Unidas y Caseros.",
-    "ideaNota": "Recorrer Pellegrini y Junín para ver cómo están los cestos y quién los usa"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/6882e56377e05cfe15c79ccdad3a8ae4/adjuntos/203/imagenes/103/610/0103610075/1200x675/smart/cesto_1.png",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/471132c96576c492f025a6fcbb8691a7/adjuntos/203/imagenes/103/343/0103343644/642x0/smart/image-2026-08-19t162245443.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/timthumb-4-e1798233340113.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-rosario-cestos-papeleros-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Vladvictoria / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá si pusieron alguno en tu cuadra",
-   "carrusel": [
-    {
-     "etiqueta": "El recorrido",
-     "titular": "Del centro a los barrios",
-     "texto": "Empezaron en enero por **Pellegrini** y **Oroño**. Después siguieron Eva Perón, Mendoza, San Martín, Alberdi, Ovidio Lagos y **27 de Febrero**, entre otras."
-    },
-    {
-     "etiqueta": "El plan",
-     "titular": "La meta era de 1.300 en dos años",
-     "texto": "El programa arrancó en **septiembre de 2024**: hubo **197** cestos el primer año y **646** en 2025. Con los de este año ya se pasó el número previsto."
-    }
-   ],
-   "tanda": "2026-12-29-0819",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-rosario-comedores-demanda",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Tablada: 105 chicos anotados y lugar para 25 en un comedor",
-   "resumen": "El merendero Sheikinah se está ampliando porque no le alcanza el espacio. En la ciudad, los pedidos de asistencia social subieron 60% en un año, según el municipio.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/los-comedores-no-dan-abasto-el-crecimiento-la-demanda-alimentaria-n10299889.html",
-   "fecha": "2026-12-29T06:10:00-03:00",
-   "angulo": {
-    "pregunta": "¿Conocés un comedor de tu barrio que necesite una mano?",
-    "datoLocal": "El merendero está en Esmeralda al 3700. En barrio Godoy, El Refugio cocina los jueves una olla de 100 litros para 150 anotados.",
-    "ideaNota": "Pasar una tarde en Sheikinah y contar qué les falta para terminar la obra"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/23d2dbe081a121928aa76d0d925d812b/adjuntos/203/imagenes/103/618/0103618025/1200x675/smart/4.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/bafb3b662aaee043a427e70c0e3240f1/adjuntos/203/imagenes/103/618/0103618026/642x0/smart/6.jpg",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/0db80dd203dabdf159acd020019c2e13/adjuntos/203/imagenes/103/618/0103618027/642x0/smart/7.jpg",
-     "fuente": "La Capital",
-     "credito": "Marcelo Bustamante / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/efe5300af1080f3d5f1845ea1e249bb1/adjuntos/203/imagenes/101/744/0101744005/1200x675/smart/ofrijpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-rosario-comedores-demanda-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: stevepb / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé a las que sostienen la olla",
-   "carrusel": [
-    {
-     "etiqueta": "El merendero",
-     "titular": "Una madre y su hija, al frente",
-     "texto": "Caren Luna y su mamá, Sonia, arrancaron hace **siete años** con **25 chicos**. Las familias pasan a buscar comida de **martes a viernes**."
-    },
-    {
-     "etiqueta": "Los números",
-     "titular": "Cada vez más hogares al límite",
-     "texto": "En el Gran Rosario la indigencia pasó de **3,9% a 6,2%** en el primer semestre, según el Indec. Cáritas asiste a unas **20 mil familias** en Rosario."
-    }
-   ],
-   "tanda": "2026-12-29-0819",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
    "id": "2026-12-29-peajes-sin-efectivo-1-enero",
    "cat": "ahora",
    "volanta": "PEAJES",
@@ -2252,347 +2553,6 @@
    "tanda": "2026-12-29-0720",
    "soloRedes": false,
    "primicia": false
-  },
-  {
-   "id": "2026-12-28-coppola-internado",
-   "cat": "ahora",
-   "volanta": "SALUD",
-   "titulo": "Internaron de urgencia a Guillermo Coppola",
-   "resumen": "La periodista Laura Ubfal contó que el exmánager de Maradona tiene una insuficiencia cardíaca y está controlado. No hay parte médico oficial.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/espectaculos/preocupacion-por-la-salud-de-guillermo-coppola-tras-su-internacion-de-urgencia_625708",
-   "fecha": "2026-12-28T21:25:00-03:00",
-   "tanda": "2026-12-28-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué anécdota de Coppola con Diego recordás?",
-    "datoLocal": "No se informó en qué sanatorio está ni hay un diagnóstico confirmado por su entorno.",
-    "ideaNota": "Reunir recuerdos de rosarinos que lo conocieron en la época de Maradona"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/50dd6507-0eb2-4fd1-ab92-a5787a10a9ad.jpg?width=1200&height=1200",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/cf87035f2948fbd2c960cf03b499a686/adjuntos/368/imagenes/100/628/0100628212/1200x675/smart/guillermo-coppola.png",
-     "fuente": "Los Andes",
-     "credito": "Los Andes",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2022/03/14/uXrhQ9YwQ_1300x655__2.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-coppola-internado-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: mspark0 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe hasta ahora",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se sabe",
-     "titular": "La noticia salió en redes",
-     "texto": "**Laura Ubfal** escribió que estaba internado desde la mañana del lunes y después aclaró que está **“controlado”**. **Anamá Ferreira** también lo publicó."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Sin parte médico",
-     "texto": "**No está confirmado** de manera oficial el diagnóstico ni el lugar de internación. Se espera un **comunicado** de su entorno."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-vgg-la-vigil-rodeados-agua",
-   "cat": "noticias",
-   "volanta": "CRECIDA",
-   "titulo": "Villa Gobernador Gálvez: viven en la planta alta, rodeados de agua",
-   "resumen": "El Paraná entró a casas de la bajada La Vigil. Hay familias que se fueron y otras que resisten arriba, entre ellas una con nenas de 4 años y 10 meses.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/la-crecida-del-parana-golpea-a-vecinos-de-villa-gobernador-galvez-familias-permanecen-rodeadas-de-agua-20261228-0074.html",
-   "fecha": "2026-12-28T20:29:00-03:00",
-   "tanda": "2026-12-28-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cómo está el agua en tu barrio? Contanos",
-    "datoLocal": "La zona afectada es la bajada La Vigil, en Villa Gobernador Gálvez. El río marcó 5,09 metros en Rosario, según El Tres.",
-    "ideaNota": "Ir a La Vigil, hablar con las familias y armar una lista de lo que necesitan"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798506697097/sites/rosario3/img/2026/12/28/vgg1.png_1825222445.png",
-     "fuente": "Rosario3",
-     "credito": "El Tres / Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-45-1024x684.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a633715a05f2a47a8233f31a17f90d83/adjuntos/203/imagenes/103/617/0103617812/1200x675/smart/imageonda.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-vgg-la-vigil-rodeados-agua-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: lmaresz / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué necesitan las familias",
-   "carrusel": [
-    {
-     "etiqueta": "La familia",
-     "titular": "Con dos nenas y sin poder bajar",
-     "texto": "Jorge, albañil **sin trabajo**, vive arriba con su pareja y sus hijas. Abajo está tapado de agua desde hace unos **tres días**. Pide **leche** y cosas básicas para las chicas."
-    },
-    {
-     "etiqueta": "El vecino",
-     "titular": "José perdió casi todo",
-     "texto": "Tiene **68 años**, vive solo y el agua se llevó casi todas sus cosas. El Paraná llegó a **5,09 metros** en Rosario, por encima del nivel de alerta."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-terminal-rosario-costa-agotados",
-   "cat": "ahora",
-   "volanta": "ROSARIO",
-   "titulo": "Terminal: ya no hay pasajes a la Costa para el 30 y el 31",
-   "resumen": "Los colectivos a Mar del Plata, Pinamar, Villa Gesell y San Bernardo están completos esos dos días. Para el 1° sumaron refuerzos y quedan pocos asientos.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/viva-la-radio-rosario/la-terminal-se-mueve-por-el-final-del-ano-es-mucho-mas-bravo-que-los-dias-comunes_625685",
-   "fecha": "2026-12-28T20:11:00-03:00",
-   "tanda": "2026-12-28-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Dónde recibís el Año Nuevo?",
-    "datoLocal": "Si salís desde la Mariano Moreno, la demanda recién aflojaría a partir del 2 de enero.",
-    "ideaNota": "Pasar una mañana en la Terminal y contar a dónde viaja cada uno para el 31"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/b6504f2b-824b-4985-8b1d-1c31f9e1f25e.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/e652b94a-7b68-4b48-b4c2-4f12009508fb.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/62effc4e-a64f-4f65-ab20-ed2063a0a738.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798055503358/sites/rosario3/img/2025/10/28/viajeros_terminal.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-terminal-rosario-costa-agotados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Counselling / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé los destinos más pedidos",
-   "carrusel": [
-    {
-     "etiqueta": "Los destinos",
-     "titular": "Las sierras y Entre Ríos, también",
-     "texto": "Hay mucha demanda a **Carlos Paz**, Villa General Belgrano y Santa Rosa de Calamuchita. En Entre Ríos, a **Colón** y Concepción del Uruguay."
-    },
-    {
-     "etiqueta": "A tener en cuenta",
-     "titular": "El río se comió playas",
-     "texto": "Una pasajera que iba a **Colón** contó que, por la crecida del **río Uruguay**, allá casi no queda playa. Conviene averiguar antes de viajar."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-alerta-amarilla-tormentas-miercoles",
-   "cat": "alerta",
-   "volanta": "CLIMA",
-   "titulo": "Alerta amarilla en Rosario: tormentas fuertes el miércoles temprano",
-   "resumen": "El Servicio Meteorológico prevé ráfagas de hasta 90 km/h y posible granizo en el departamento Rosario. El 31 volvería el sol, con menos calor.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/otra-vez-alerta-por-tormentas-fuertes-en-rosario-cuando-llegan-las-ultimas-lluvias-del-ano-20261228-0061.html",
-   "fecha": "2026-12-28T17:34:00-03:00",
-   "tanda": "2026-12-28-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se inunda tu cuadra cuando llueve fuerte?",
-    "datoLocal": "El aviso alcanza al departamento Rosario durante la mañana del miércoles 30.",
-    "ideaNota": "Recorrer las zonas que más se anegan y consultar cómo están los desagües"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798490577501/sites/rosario3/img/2026/12/28/lluvia.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c841fc3c-2ca1-4762-93c1-645aa39f8832.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.sumario.com.ar/media/ext/f4c49f50b0dbd8575236.jpg@1200.jpg",
-     "fuente": "Sumario",
-     "credito": "Sumario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-alerta-amarilla-tormentas-miercoles-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ELG21 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo sigue el tiempo hasta el 31",
-   "carrusel": [
-    {
-     "etiqueta": "El pronóstico",
-     "titular": "Pueden caer de 30 a 70 mm",
-     "texto": "Se esperan lluvias intensas en poco tiempo, con **ráfagas de hasta 90 km/h** y mucha actividad eléctrica. En algunos puntos podría superar los **70 mm**."
-    },
-    {
-     "etiqueta": "Día por día",
-     "titular": "El 31 llega con alivio",
-     "texto": "El **martes** suman nubes con viento norte. El **miércoles** a la mañana, tormentas. El **jueves 31** mejora, con sol y menos temperatura."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-cgt-pettovello-martes",
-   "cat": "noticias",
-   "volanta": "GREMIOS",
-   "titulo": "La CGT y Pettovello, cara a cara este martes por los salarios",
-   "resumen": "Sería el primer encuentro oficial de la central obrera con el Gobierno en tres años. Los gremios van a pedir paritarias libres y una mesa de diálogo permanente.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/28/la-cgt-se-reune-manana-con-el-gobierno-reclamaran-paritarias-libres-y-una-mesa-de-dialogo-permanente/",
-   "fecha": "2026-12-28T15:49:00-03:00",
-   "tanda": "2026-12-28-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tu sueldo le ganó a la inflación este año?",
-    "datoLocal": "Si trabajás en blanco, lo que se discute es si tu gremio puede negociar aumentos sin tope.",
-    "ideaNota": "Consultar a gremios de Rosario cómo cerraron sus paritarias de 2026"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/D2ESBBEZZNAFFGKDI5VKGOW5PE.jpg?auth=e605c0b96b349cdec08c5d8f3e42875c40d0729c14635ce1c4be3237b2834d1a&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ZARZ6SSILVD7BD3OKPG6CGZ3HA.jpg?auth=3d7bc064a8bfc83ae4b5ed86d7276533de8863556d2970b89733c1ea13d4405b&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/5AJZSAZXJZEVVIT56VN3VXE3MI.jpg?auth=7240c3f387587856129e423d31f7fc5e1ab8e3abe57ba11035e2e0e51362ad38&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.letrap.com.ar/p/de05c793d0bb8c97f898c21dbb5175ee/adjuntos/349/imagenes/100/187/0100187644/1260x0/smart/05-marcha-cgt-plaza.jpeg",
-     "fuente": "Letra P",
-     "credito": "Letra P",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-cgt-pettovello-martes-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Quanlecntt2004 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué van a reclamar",
-   "carrusel": [
-    {
-     "etiqueta": "El reclamo",
-     "titular": "Una lista de diez puntos",
-     "texto": "Además de **paritarias libres**, llevan temas de empleo, salud, **financiamiento universitario** y la ley de cabotaje. Va el triunvirato con otros **diez dirigentes**."
-    },
-    {
-     "etiqueta": "Los números",
-     "titular": "59.035 empleos menos, según la CGT",
-     "texto": "Es la cuenta gremial de puestos **privados en blanco** perdidos desde la reforma laboral. La central también dice que la **informalidad** pasó de 43,2% a **45%**."
-    }
-   ]
   }
  ]
 }
