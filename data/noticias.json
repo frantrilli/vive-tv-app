@@ -1,7 +1,486 @@
 {
- "actualizado": "2026-12-29T07:20:22-03:00",
- "tanda": "2026-12-29-0720",
+ "actualizado": "2026-12-29T08:19:08-03:00",
+ "tanda": "2026-12-29-0819",
  "items": [
+  {
+   "id": "2026-12-29-rosario-comedores-demanda",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Tablada: 105 chicos anotados y lugar para 25 en un comedor",
+   "resumen": "El merendero Sheikinah se está ampliando porque no le alcanza el espacio. En la ciudad, los pedidos de asistencia social subieron 60% en un año, según el municipio.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/los-comedores-no-dan-abasto-el-crecimiento-la-demanda-alimentaria-n10299889.html",
+   "fecha": "2026-12-29T06:10:00-03:00",
+   "angulo": {
+    "pregunta": "¿Conocés un comedor de tu barrio que necesite una mano?",
+    "datoLocal": "El merendero está en Esmeralda al 3700. En barrio Godoy, El Refugio cocina los jueves una olla de 100 litros para 150 anotados.",
+    "ideaNota": "Pasar una tarde en Sheikinah y contar qué les falta para terminar la obra"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/23d2dbe081a121928aa76d0d925d812b/adjuntos/203/imagenes/103/618/0103618025/1200x675/smart/4.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/bafb3b662aaee043a427e70c0e3240f1/adjuntos/203/imagenes/103/618/0103618026/642x0/smart/6.jpg",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/0db80dd203dabdf159acd020019c2e13/adjuntos/203/imagenes/103/618/0103618027/642x0/smart/7.jpg",
+     "fuente": "La Capital",
+     "credito": "Marcelo Bustamante / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/efe5300af1080f3d5f1845ea1e249bb1/adjuntos/203/imagenes/101/744/0101744005/1200x675/smart/ofrijpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-rosario-comedores-demanda-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé a las que sostienen la olla",
+   "carrusel": [
+    {
+     "etiqueta": "El merendero",
+     "titular": "Una madre y su hija, al frente",
+     "texto": "Caren Luna y su mamá, Sonia, arrancaron hace **siete años** con **25 chicos**. Las familias pasan a buscar comida de **martes a viernes**."
+    },
+    {
+     "etiqueta": "Los números",
+     "titular": "Cada vez más hogares al límite",
+     "texto": "En el Gran Rosario la indigencia pasó de **3,9% a 6,2%** en el primer semestre, según el Indec. Cáritas asiste a unas **20 mil familias** en Rosario."
+    }
+   ],
+   "tanda": "2026-12-29-0819",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-rosario-cestos-papeleros",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Casi 600 cestos nuevos en las veredas: por qué calles pasaron",
+   "resumen": "El municipio los colocó durante 2026 en avenidas y corredores comerciales, y prevé sumar otros 18 antes de que termine diciembre.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/basura-instalaron-600-cestos-papeleros-las-esquinas-la-ciudad-2026-n10299255.html",
+   "fecha": "2026-12-29T06:50:00-03:00",
+   "angulo": {
+    "pregunta": "¿En qué esquina de tu barrio hace falta un cesto?",
+    "datoLocal": "En diciembre llegaron a Presidente Perón y a Juan José Paso. Sigue calle Junín, entre Provincias Unidas y Caseros.",
+    "ideaNota": "Recorrer Pellegrini y Junín para ver cómo están los cestos y quién los usa"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6882e56377e05cfe15c79ccdad3a8ae4/adjuntos/203/imagenes/103/610/0103610075/1200x675/smart/cesto_1.png",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/471132c96576c492f025a6fcbb8691a7/adjuntos/203/imagenes/103/343/0103343644/642x0/smart/image-2026-08-19t162245443.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/timthumb-4-e1798233340113.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-rosario-cestos-papeleros-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Vladvictoria / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá si pusieron alguno en tu cuadra",
+   "carrusel": [
+    {
+     "etiqueta": "El recorrido",
+     "titular": "Del centro a los barrios",
+     "texto": "Empezaron en enero por **Pellegrini** y **Oroño**. Después siguieron Eva Perón, Mendoza, San Martín, Alberdi, Ovidio Lagos y **27 de Febrero**, entre otras."
+    },
+    {
+     "etiqueta": "El plan",
+     "titular": "La meta era de 1.300 en dos años",
+     "texto": "El programa arrancó en **septiembre de 2024**: hubo **197** cestos el primer año y **646** en 2025. Con los de este año ya se pasó el número previsto."
+    }
+   ],
+   "tanda": "2026-12-29-0819",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-rosario-emergencias-proteccion-civil",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Rosario tuvo 31% menos de intervenciones por incendios en 2026",
+   "resumen": "Protección Civil contó 18.470 salidas entre enero y octubre, 11,2% menos que en igual período de 2025. También bajaron las de siniestros viales.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/la-ciudad/emergencias-se-redujeron-las-intervenciones-incendios-y-siniestros-viales-rosario-n10299933.html",
+   "fecha": "2026-12-29T06:30:00-03:00",
+   "angulo": {
+    "pregunta": "¿Hay un árbol o un cable peligroso en tu cuadra?",
+    "datoLocal": "En octubre el Centro fue el distrito con más intervenciones: 506. Los cables y columnas en riesgo se concentraron en el Noroeste (124) y el Sur (119).",
+    "ideaNota": "Acompañar una guardia de Protección Civil y mostrar cómo responde a los llamados"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a6eb518d20e73e09b087ce3f9991137d/adjuntos/203/imagenes/103/617/0103617820/1200x675/smart/accidente-circunvalacionjpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5877b8f069f0425bb9ebdac43733ba5d/adjuntos/203/imagenes/103/589/0103589927/1200x675/smart/arbolado.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/02/HAUYfPyWcAAP1xm.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-rosario-emergencias-proteccion-civil-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Matthias_Groeneveld / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué emergencias se repiten más",
+   "carrusel": [
+    {
+     "etiqueta": "El balance",
+     "titular": "Menos incendios y menos siniestros",
+     "texto": "Hubo **1.728** intervenciones por incendios en diez meses. Las de siniestros viales cayeron cerca de **11,5%**, y **77** fueron choques que pidieron asistencia especial."
+    },
+    {
+     "etiqueta": "El dato",
+     "titular": "Octubre rompió la tendencia",
+     "texto": "Ese mes sumó **2.297** salidas, **24,4%** arriba del promedio. Lo más frecuente: cables o columnas en riesgo (**26%**) y árboles (23,2%)."
+    }
+   ],
+   "tanda": "2026-12-29-0819",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-soja-retenciones-baja-enero",
+   "cat": "noticias",
+   "volanta": "EL CAMPO",
+   "titulo": "Soja: las retenciones empiezan a bajar en enero, mes a mes",
+   "resumen": "La alícuota del poroto pasa de 24% a 23,75% y termina 2027 en 21%. El cronograma sigue hasta diciembre de 2028, cuando quedaría en 15%.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/desde-2027-comienza-el-cronograma-de-baja-de-las-retenciones-agricolas-y-piden-acelerar-el-proceso-nid28122026/",
+   "fecha": "2026-12-28T17:10:00-03:00",
+   "angulo": {
+    "pregunta": "¿Creés que la baja se va a notar en los pueblos de la región?",
+    "datoLocal": "Toca de cerca al Gran Rosario, el nodo que en 2025 despachó 75,7 millones de toneladas de granos, harinas y aceites, según la Bolsa de Comercio.",
+    "ideaNota": "Preguntarles a productores de la zona si esta baja les cambia la próxima siembra"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/cocecha-de-soja-de-segunda-zona-de-monte-buey-G44HRNO53ZBBFJNF2HEXMVR4OU.jpg?auth=8cae9b1c51b96cf9797f40ba1cf4995a34fbec377ebe2d2cd0bbba2a80ae1f00&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/javier-milei-durante-una-visita-a-la-bolsa-de-YUQ5HBKBTBHUVLPVNZJJG2NQJA.jpg?auth=286746901520484f09f1b4b7fa9afef4f20aff0d68dd54c553716230bcd7424a&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Rodrigo Néspolo / La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/pablo-lavigne-luis-caputo-y-sergio-iraeta-durante-47NV7FJWLZDINNPWGA3OWH4FBI.jpg?auth=6ebe31accfc9779cd8085a23aee08a72c3ce6d9e248814b02c324b266e1d7f28&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ODGKFLBCV5BWHG55FNKBQYRDTI.JPG?auth=6440489746a8559314f1218db0499195e52f405cb1c984dc202bf31fe3908a0d&smart=true&width=350&height=230&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-soja-retenciones-baja-enero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: charlesricardo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuánto baja cada cultivo",
+   "carrusel": [
+    {
+     "etiqueta": "Cultivo por cultivo",
+     "titular": "El maíz y el girasol también",
+     "texto": "Maíz y sorgo pasan de 8,5% a **8,25%** en enero y cierran 2027 en **7,5%**. El girasol baja de 4,5% a **4,25%**. Trigo y cebada ya habían bajado a 5,5%."
+    },
+    {
+     "etiqueta": "El costo",
+     "titular": "Lo que deja de entrar al Estado",
+     "texto": "La estimación es de **US$ 415 millones** en 2027 y **US$ 1.224 millones** en 2028. Desde el sector piden que la baja sea **más rápida**."
+    }
+   ],
+   "tanda": "2026-12-29-0819",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-exportaciones-petroleo-supera-soja",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "El petróleo le ganó a la harina de soja como producto exportado",
+   "resumen": "Entre enero y octubre el crudo sumó US$ 8.922 millones y dejó atrás a la harina y los pellets, con US$ 8.816 millones, según un estudio de la Universidad Austral.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/agro/agro-energia-y-mineria-el-nuevo-mapa-exportador-las-provincias-n10299696.html",
+   "fecha": "2026-12-29T06:15:00-03:00",
+   "angulo": {
+    "pregunta": "¿De qué va a vivir la región en diez años?",
+    "datoLocal": "La región pampeana pasó de aportar 78,3% a 69,3% de las exportaciones en once años. El agro sigue primero, con 57,3% del total del país.",
+    "ideaNota": "Hablar con trabajadores del cordón industrial sobre cómo ven el futuro de los puertos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/57b342096b9aa6ae444fc04dda4ae1c4/adjuntos/203/imagenes/103/617/0103617920/1200x675/smart/barco-rio-parana-barco-cargado.jpg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/SYGBAMY3HVFYLO3FOZPI6ZTNOY.JPG?auth=26400c6fbe3091ec9d2f74dbbdf70e7fb624b7bc40760169d4e3bed10aa481d1&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/ODGKFLBCV5BWHG55FNKBQYRDTI.JPG?auth=6440489746a8559314f1218db0499195e52f405cb1c984dc202bf31fe3908a0d&smart=true&width=350&height=230&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-exportaciones-petroleo-supera-soja-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: analogicus / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí qué región crece más rápido",
+   "carrusel": [
+    {
+     "etiqueta": "El salto",
+     "titular": "La Patagonia duplicó su peso",
+     "texto": "Pasó del **8,1%** al **18%** de lo que exportan las regiones entre 2015 y 2026, con Neuquén a la cabeza. Las ventas de crudo crecieron **64,7%** en un año."
+    },
+    {
+     "etiqueta": "El total",
+     "titular": "Más ventas y menos compras afuera",
+     "texto": "El país exportó **US$ 87.328 millones** en diez meses, **22,1%** más. Las importaciones cayeron 2,9% y el saldo a favor fue de **US$ 24.567 millones**."
+    }
+   ],
+   "tanda": "2026-12-29-0819",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-fonplata-prestamo-250-millones",
+   "cat": "noticias",
+   "volanta": "ECONOMÍA",
+   "titulo": "Otros US$ 250 millones para llegar al vencimiento del 9 de enero",
+   "resumen": "Los aprobó Fonplata y entrarían el 6 de enero. Tres días después, el Gobierno tiene que pagar unos US$ 4.500 millones a los bonistas.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/caputo-suma-otros-us250-millones-de-un-organismo-regional-para-pagar-la-deuda-nid28122026/",
+   "fecha": "2026-12-28T18:48:00-03:00",
+   "angulo": {
+    "pregunta": "¿Te preocupa la deuda o ya ni la seguís?",
+    "datoLocal": "El pago a los bonistas es el sábado 9 de enero, en plena temporada de vacaciones: es la fecha a mirar para quien siga el dólar.",
+    "ideaNota": "Pedirle a un economista rosarino que explique en un minuto qué es un vencimiento"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/files-argentinas-minister-of-economy-luis-caputo-YTHAWBKL25BBVJOV77VIB4I5AY.jpg?auth=c051e5625e254fdb426b63715c3b9967c2dbd6cee653eb6d339ee458307c8b2d&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Emiliano Lasalvia / AFP",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/5SUH3DN7MJC4RMXQDFSHSU7DDE.JPG?auth=2459b3f103c4373591800c25e02287b77dc03ea79794a3970684ebb9929f8fee&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Agustín Marcarian / Reuters",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.argentina.gob.ar/sites/default/files/mf_el_ministro_luis_caputo_2017_08_28.jpg",
+     "fuente": "Argentina.gob.ar",
+     "credito": "Ministerio de Finanzas (2017)",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-fonplata-prestamo-250-millones-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: PublicDomainPictures / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate de dónde salen los dólares",
+   "carrusel": [
+    {
+     "etiqueta": "El préstamo",
+     "titular": "Reemplaza a una garantía",
+     "texto": "Fonplata había aprobado en septiembre una **garantía** por el mismo monto. Ahora será un **crédito directo**, atado al programa de apoyo al **RIGI**."
+    },
+    {
+     "etiqueta": "La cuenta",
+     "titular": "Lo que ya se juntó",
+     "texto": "Con este giro, los organismos habrán aportado unos **US$ 1.550 millones**. El Tesoro tenía **US$ 2.243 millones** depositados en el Banco Central al 23 de diciembre."
+    }
+   ],
+   "tanda": "2026-12-29-0819",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-racing-guillermo-primer-dia",
+   "cat": "deporte",
+   "volanta": "RACING",
+   "titulo": "Guillermo ya dirige a Racing y espera a su primer refuerzo",
+   "resumen": "Barros Schelotto encabezó el lunes su primera práctica en Ezeiza. Enzo Díaz, lateral de San Pablo, tenía la revisión médica prevista para este martes.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/deportes/futbol/racing/barros-schelotto-ya-esta-al-frente-de-racing-su-primer-dia-como-dt-de-la-academia-nid28122026/",
+   "fecha": "2026-12-28T22:54:00-03:00",
+   "angulo": {
+    "pregunta": "¿Quién armó mejor cuerpo técnico para 2027?",
+    "datoLocal": "El Mellizo firmó hasta diciembre de 2028. Lo secundan su hermano Gustavo y Federico Insúa.",
+    "ideaNota": "Comparar en una placa a los técnicos que estrenan ciclo, con Berizzo en Newell’s incluido"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/guillermo-barros-schelotto-habla-con-los-GY3DH5GL3NHTBJSO3VHADRLNAQ.jpeg?auth=475961e7ff629277ce13c9a258bc7667644b5d2cbfe118533902aca10f5839bf&width=420&height=267&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "Prensa Racing",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/guillermo-barros-schelotto-y-el-escudo-de-racing-SXAKF4QWXZBGBPL4AUG7GT6BXA.jpg?auth=46f25f5f4e726824427667bb482252534a247d52e0b0c1b3b78b7536407a6870&width=1200&height=800&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.lanacion.com.ar/resizer/v2/guillermo-barros-schelotto-junto-con-su-hermano-ZCURL6TRPZE5PCOXS66THUGBUM.JPG?auth=4aba1c7d20bc7d7b67038f445e9dbc316fd4d2292bbeab04b063edd285b792f3&width=420&height=280&quality=70&smart=true",
+     "fuente": "La Nación",
+     "credito": "La Nación",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/BQLHYAIPPVHDLHRHRZCXUKOZCM.jpg?auth=169abdb3ac90d96750b80151c617c61b29f093f30c0ea994a161e1c3c539ea7b&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "@RacingClub",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-racing-guillermo-primer-dia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé los nombres que busca Racing",
+   "carrusel": [
+    {
+     "etiqueta": "El que llega",
+     "titular": "Enzo Díaz, por dos años",
+     "texto": "El lateral izquierdo, de **31 años**, firmaría por **dos temporadas** con opción a una tercera. Falta que pase la **revisión médica**."
+    },
+    {
+     "etiqueta": "Los que faltan",
+     "titular": "Cuello, trabado por la inhibición",
+     "texto": "San Lorenzo está **inhibido** y eso frena la venta de **Alexis Cuello**. También gustan **Matías Pellegrini** y el arquero Nahuel Losada, tasado en US$ 5 millones."
+    }
+   ],
+   "tanda": "2026-12-29-0819",
+   "soloRedes": false,
+   "primicia": false
+  },
   {
    "id": "2026-12-29-rosario-barrios-costo-vida-ceso",
    "cat": "noticias",
@@ -597,71 +1076,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-aguero-ciudad-deportiva-independiente",
-   "cat": "deporte",
-   "volanta": "INDEPENDIENTE",
-   "titulo": "El Kun Agüero quiere bancar una Ciudad Deportiva para el Rojo",
-   "resumen": "La idea es ampliar el predio de Villa Domínico con un edificio de unos 3.600 m². Pondría dinero propio y buscaría un sponsor. Aún no hay montos ni fecha.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/29/los-detalles-de-la-ciudad-deportiva-de-independiente-que-financiara-el-kun-aguero-en-villa-dominico/",
-   "fecha": "2026-12-29T03:56:00-03:00",
-   "angulo": {
-    "pregunta": "¿Qué ídolo debería poner plata en tu club?",
-    "datoLocal": "No hay vínculo directo con Rosario en la nota. Sirve para comparar con los predios de Central y Newell’s.",
-    "ideaNota": "Preguntar a hinchas de Central y Newell’s qué obra le pedirían a un ídolo del club"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/6ZM5QHLARRCG5EWWTUGHUEWAJI.jpg?auth=5e4ff3016cf98754c080451446add3f2157d9f4cbfa62f43eda2f05be592a7bd&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "@Independiente",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/Z2BRW6RYMBFMJEFCKJ26K6BWPY.jpg?auth=9d7b54a0d457cdf775a7d6b80c54e8d44fb13fe67bf032a6ddd329a6941af38e&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "@Independiente",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/21140422/aguero-1200x740.webp",
-     "fuente": "Bolavip",
-     "credito": "Getty / Bolavip",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-aguero-ciudad-deportiva-independiente-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué incluye el proyecto",
-   "carrusel": [
-    {
-     "etiqueta": "El plan",
-     "titular": "Restaurante y cuatro canchas",
-     "texto": "La primera etapa suma un edificio de **dos plantas**, tres canchas para el **plantel profesional** y una para la **Reserva**. Hoy hay **1.100 m²** construidos."
-    },
-    {
-     "etiqueta": "Lo que falta",
-     "titular": "Estudios de suelo y números",
-     "texto": "En otra etapa iría la **concentración** y quizás una **tribuna**. Agüero ya había aportado con **Gabriel Milito** a la obra de **2014 a 2016**."
-    }
-   ],
-   "tanda": "2026-12-29-0720",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
    "id": "2026-12-29-messi-nueva-elda-futsal",
    "cat": "deporte",
    "volanta": "MESSI",
@@ -914,193 +1328,6 @@
      "etiqueta": "La investigación",
      "titular": "El fuego empezó en una habitación",
      "texto": "De forma preliminar se descartaron fallas **eléctricas y de gas**. La puerta estaba **cerrada por dentro**. El juez **Raúl Sahade** ordenó las autopsias."
-    }
-   ],
-   "tanda": "2026-12-29-0622",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-ciudadania-inversion-residencias-tarifas",
-   "cat": "noticias",
-   "volanta": "MIGRACIONES",
-   "titulo": "Ciudadanía por inversión: piden desde US$ 500 mil y cambian tasas",
-   "resumen": "El trámite se podrá empezar antes de poner la plata, con un compromiso formal. Además, sacar la residencia pasa a costar $225.000 para todos los extranjeros.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/29/que-cambia-para-obtener-la-ciudadania-argentina-por-inversion-y-cuanto-costaran-las-residencias/",
-   "fecha": "2026-12-29T04:20:00-03:00",
-   "angulo": {
-    "pregunta": "¿Qué opinás de que se pueda obtener la ciudadanía invirtiendo?",
-    "datoLocal": "Para los extranjeros que viven o estudian en Rosario, la residencia temporaria o permanente cuesta $225.000, sin diferencia para los del Mercosur.",
-    "ideaNota": "Hablar con estudiantes extranjeros de Medicina de la UNR sobre el costo de los papeles"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TC5AKM6PGRG5XNGLPWCNEBLB2Q.png?auth=6722be3a82d596a519564659d22cb83587df85c7a0777944393ab373450bdb5d&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Imagen ilustrativa / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/YTV4VU2UM5F4DCBFSI26RYSBVA.png?auth=9ed5c40bfe52a9e2649d88139931cc4c9055ff4d53241b0fc89587ea826f43b1&smart=true&width=1200&height=768&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://elonce-media.elonce.com/fotos/2026/12/29/m_1798530554_62463.webp",
-     "fuente": "Elonce",
-     "credito": "Elonce",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-ciudadania-inversion-residencias-tarifas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: JoshuaWoroniecki / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá los montos y los nuevos precios",
-   "carrusel": [
-    {
-     "etiqueta": "La inversión",
-     "titular": "Dos caminos para pedirla",
-     "texto": "Un aporte de **US$ 500.000** que no se devuelve al obtenerla, o comprar **US$ 1.000.000** en títulos públicos a **7 años**, sin interés, según informó Elonce."
-    },
-    {
-     "etiqueta": "Los trámites",
-     "titular": "Lo que se paga en Migraciones",
-     "texto": "La certificación de residencia sale **$50.000** y el turno preferencial, **$150.000**. Autorizar la salida de un menor cuesta de **$100.000 a $200.000**."
-    }
-   ],
-   "tanda": "2026-12-29-0622",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-empleados-publicos-cinco-anos",
-   "cat": "noticias",
-   "volanta": "EMPLEO PÚBLICO",
-   "titulo": "Quien cobre para dejar el Estado no podrá volver por cinco años",
-   "resumen": "Lo fija el decreto 1540/2026 y corre solo para los acuerdos que se firmen desde ahora en la administración nacional.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/29/el-gobierno-autorizo-la-recontratacion-de-empleados-publicos-que-hayan-sido-desvinculados-pero-impuso-estrictas-condiciones/",
-   "fecha": "2026-12-29T05:21:00-03:00",
-   "angulo": {
-    "pregunta": "¿Te parece bien que haya un plazo para volver a trabajar en el Estado?",
-    "datoLocal": "Alcanza a organismos nacionales, también a los que tienen oficinas en Rosario. No es una regla para empleados municipales ni provinciales.",
-    "ideaNota": "Consultar a gremios estatales de Rosario cuántos trabajadores nacionales aceptaron el retiro"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/NG3COYIBYNFJNBPAO5UDMXS7SQ.jpg?auth=196918fbfec488c3f8b8229f7dbe303e1b7c71105df05204001968354fe91ade&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Teresa Suarez / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://holasalta.com/wp-content/uploads/2026/12/d681dfbf20fbcc11978e81da4fb94616a1cdfac6cc5d85a5_og.jpg",
-     "fuente": "Hola Salta",
-     "credito": "Hola Salta",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-empleados-publicos-cinco-anos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: markusspiske / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué cambia para los estatales",
-   "carrusel": [
-    {
-     "etiqueta": "La regla",
-     "titular": "Un ingreso por cada dos bajas",
-     "texto": "El esquema **se mantiene**, pero los **retiros voluntarios** y las salidas acordadas no cuentan como bajas para habilitar nuevos ingresos."
-    },
-    {
-     "etiqueta": "Las excepciones",
-     "titular": "Volver antes del año, con permiso",
-     "texto": "Quien cobró una indemnización y quiera regresar antes de los **12 meses** necesita el **aval previo** de la Secretaría de Transformación del Estado."
-    }
-   ],
-   "tanda": "2026-12-29-0622",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-masterchef-eliminada-karina-mazzocco",
-   "cat": "noticias-am",
-   "volanta": "MASTERCHEF",
-   "titulo": "Karina Mazzocco se despidió de MasterChef por un postre fallido",
-   "resumen": "Un trifle con flores comestibles la dejó afuera en la última gala de eliminación del año. Este martes empieza el repechaje.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/teleshow/2026/12/29/entre-lagrimas-y-aplausos-quedo-eliminado-un-inesperado-participante-de-masterchef-celebrity/",
-   "fecha": "2026-12-29T00:43:00-03:00",
-   "angulo": {
-    "pregunta": "¿A quién querés ver de vuelta en MasterChef?",
-    "datoLocal": "El repechaje arranca este martes y Mazzocco puede volver a competir.",
-    "ideaNota": "Pedirle a un pastelero rosarino que explique cómo sale bien un trifle"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/DEKCOMK2NVGTHDMUL45BHU7DOU.jpg?auth=d958a1a188f17024f81b0496ee2f7a258711df172960a5c84c19c3db7d364393&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Telefe / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/gala-de-eliminacion-de-masterchef-AVA6TKPTEBB6FPG4UNQH3TLSR4.jpeg?auth=bd40e7b582cbe41b57d0f4d65659a680bb1d811f19fddfe67ee6b67eb64acc7f&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Telefe / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.telebajocero.com/p/f526607dca36a23c4a891f9be29505e5/adjuntos/225/imagenes/000/948/0000948833/1200x675/smart/karina-mazzocco-deslumbra-masterchef-sus-canelones-y-martitegui-advierte-sus-rivales.jpg",
-     "fuente": "Tele Bajo Cero",
-     "credito": "Telefe / Tele Bajo Cero",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-masterchef-eliminada-karina-mazzocco-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: real-napster / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué falló y quiénes vuelven",
-   "carrusel": [
-    {
-     "etiqueta": "La gala",
-     "titular": "Pocas flores y mucho chocolate",
-     "texto": "**Damián Betular** y **Germán Martitegui** marcaron errores de técnica y exceso de **ganache**. **Luck Ra** también quedó entre los peores de la noche."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Caras nuevas en la última chance",
-     "texto": "Se suman **María Susini**, **Adriana Brodsky** y **Coco Sily**. Quedaron **13 participantes** en carrera."
     }
    ],
    "tanda": "2026-12-29-0622",
@@ -2156,63 +2383,6 @@
    ]
   },
   {
-   "id": "2026-12-28-messi-mate-reposera-funes",
-   "cat": "viral",
-   "volanta": "MESSI",
-   "titulo": "Mate, pileta y reposera: el descanso de Messi en su casa de Funes",
-   "resumen": "El capitán subió a sus historias de Instagram una foto en cuero y con el mate en la mano. Se queda en la zona hasta el 3 de enero.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/deportes/mate-y-reposera-la-foto-que-compartio-messi-durante-sus-vacaciones-20261228-0064.html",
-   "fecha": "2026-12-28T18:09:00-03:00",
-   "tanda": "2026-12-28-1920",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te lo cruzaste alguna vez por Funes o Rosario?",
-    "datoLocal": "Pasa el cambio de año en Funes con Antonela y sus tres hijos.",
-    "ideaNota": "Preguntar en los comercios de Funes cómo se vive la ciudad con Messi de vacaciones"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798492414645/sites/rosario3/img/2026/12/28/messi.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "Instagram de Lionel Messi / Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://eldoce.tv/resizer/v2/messi-Q7GLS5PYXFHGJKIJOKKODHE2XY.jpeg?auth=2c9f2e154f633f1adaa9851c8597d71e31551508dbe7608b4ac9668c38448ce0&width=1023",
-     "fuente": "El Doce",
-     "credito": "El Doce",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-messi-mate-reposera-funes-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ihor_konst / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí hasta cuándo se queda",
-   "carrusel": [
-    {
-     "etiqueta": "La foto",
-     "titular": "Pura calma en Funes",
-     "texto": "La publicó este **lunes** en sus **historias de Instagram**. Aparece recostado al sol, después de la boda de De Paul y Tini y de la despedida de Tevez."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "El 5 vuelve a entrenar",
-     "texto": "Los chicos arrancan el colegio el **4 de enero** y él empieza la pretemporada con **Inter Miami** el **5**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-cgt-pettovello-martes",
    "cat": "noticias",
    "volanta": "GREMIOS",
@@ -2355,144 +2525,6 @@
      "etiqueta": "Lo que sigue",
      "titular": "Atentos a la lluvia del 30 y el 31",
      "texto": "Se esperan más precipitaciones entre el **miércoles 30** y el **jueves 31**. La ventana más delicada para Rosario va del **2 al 7 de enero**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-gazzani-preventiva-un-ano",
-   "cat": "noticias",
-   "volanta": "JUDICIALES",
-   "titulo": "Un año de prisión preventiva para Matías Gazzani",
-   "resumen": "La jueza Vallarella aceptó la acusación por el triple crimen de la familia Caminos y por liderar una asociación ilícita. Es la hipótesis de la Fiscalía: todavía no hubo juicio.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/gazzani-imputado-por-un-triple-crimen-familiar-y-otros-delitos-en-asociacion-ilicita_624470",
-   "fecha": "2026-12-28T16:40:00-03:00",
-   "tanda": "2026-12-28-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Creés que esta causa cambia algo en los barrios de Rosario?",
-    "datoLocal": "El triple crimen fue en barrio 7 de Septiembre. La acusación suma a Funes y Roldán en el mapa de la banda.",
-    "ideaNota": "Repasar con un periodista de judiciales qué etapas faltan hasta el juicio"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/8dc32fe5-a4d8-430b-9fd8-475b38b84dee.jpg?width=1200&height=900",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/matias-Gazzani-lider-los-menores-1024x683-jpeg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/12/Gazzani-preso-Ezeiza-jpg.webp",
-     "fuente": "RedBoing",
-     "credito": "RedBoing",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-gazzani-preventiva-un-ano-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: timokefoto / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé de qué lo acusan",
-   "carrusel": [
-    {
-     "etiqueta": "El caso",
-     "titular": "Una pareja y su bebé de un año",
-     "texto": "El ataque fue el **23 de abril de 2022**. Murieron Marcos Caminos, de **28**, Micaela Bravo, de **26**, y su hijo Ciro. Para los fiscales, Gazzani lo planificó."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Barrios, apuestas y la barra",
-     "texto": "La Fiscalía lo ubica como presunto jefe de **Los Menores** y habla de casinos virtuales, lavado y la barra de **Central**. La audiencia había empezado el **23 de diciembre**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-rosario-costanera-norte-playas-rio-alto",
-   "cat": "noticias",
-   "volanta": "COSTANERA NORTE",
-   "titulo": "El río se comió la playa: así están La Florida y la Rambla",
-   "resumen": "Con el Paraná en 5,07 metros queda poca arena en la costanera norte. Además, avisan por lagartos y víboras que llegan con la crecida.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/el-rio-en-nivel-de-alerta-como-estan-las-playas-de-la-costanera-norte-de-rosario-20261228-0043.html",
-   "fecha": "2026-12-28T14:15:00-03:00",
-   "tanda": "2026-12-28-1520",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Fuiste a la playa en estos días? Contanos cómo la viste",
-    "datoLocal": "Afecta a La Florida y a la Rambla Catalunya. El alerta en Rosario es a los 5 metros y la evacuación, a los 5,30.",
-    "ideaNota": "Recorrer la Rambla y La Florida con guardavidas y bañistas, y comparar cuánta arena quedó"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798478416173/sites/rosario3/img/2026/12/28/playa_crecida.jpg_2106848869.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798475659264/sites/rosario3/img/2026/12/28/image_12.png_695311890.png",
-     "fuente": "Rosario3",
-     "credito": "Rosario3 / El Tres",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798475957443/sites/rosario3/img/2026/12/28/rambla.jpg_815021172.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e4696ffe8eff5913fd608565d6367987/adjuntos/203/imagenes/103/550/0103550408/1200x675/smart/crecida-rio-parana.png",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c318dbfc-cda3-4226-b8a1-17eb87932043.jpg?width=1200&height=892",
-     "fuente": "Wikimedia Commons",
-     "credito": "Pablo D. Flores / CC BY-SA 2.5",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá cuánta arena queda",
-   "carrusel": [
-    {
-     "etiqueta": "El río",
-     "titular": "A pocos centímetros de la evacuación",
-     "texto": "El Paraná marcó **5,07 metros** este lunes en Rosario. El nivel de evacuación es de **5,30**. En la Rambla hay barreras para frenar los **camalotes**."
-    },
-    {
-     "etiqueta": "Lo que viene",
-     "titular": "Un verano con el agua alta",
-     "texto": "El INA calcula que seguirá subiendo en **enero** y que estará cerca o por encima de los **5 metros** casi toda la temporada, por el agua que llega de Brasil y Paraguay."
     }
    ]
   },
