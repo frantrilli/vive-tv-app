@@ -1,7 +1,786 @@
 {
- "actualizado": "2026-12-29T10:19:25-03:00",
- "tanda": "2026-12-29-1019",
+ "actualizado": "2026-12-29T11:23:04-03:00",
+ "tanda": "2026-12-29-1123",
  "items": [
+  {
+   "id": "2026-12-29-100-bunkeres-villa-banana",
+   "cat": "ahora",
+   "volanta": "VILLA BANANA",
+   "titulo": "Rosario llegó a los 100 búnkeres derribados: cayeron cuatro hoy",
+   "resumen": "Voltearon cuatro construcciones en Pascual Rosas, entre Gálvez y Virasoro. En toda la provincia ya son 172 desde que se aplica la Ley de Microtráfico.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/juntos-rosario/rosario-llego-a-los-100-bunkers-derribados-el-estado-organizado-puede-recuperar-territorio_625778",
+   "fecha": "2026-12-29T08:44:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cambió algo en tu barrio después de que tiraron un búnker?",
+    "datoLocal": "El operativo fue en zona oeste: Pascual Rosas, entre Gálvez y Virasoro",
+    "ideaNota": "Volver a los terrenos de los primeros derribos y ver qué hay hoy en cada lugar"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/c255047a-bb66-4089-8c46-51572d878a86.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261229-WA0024.jpg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/57042-1024x682.jpg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/57044-1024x682.jpg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/WhatsApp-Image-2026-12-29-at-10-06-26-AM-6b33b1cdafeb8.jpg",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-100-bunkeres-villa-banana-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Photomat / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué investigan en ese lugar",
+   "carrusel": [
+    {
+     "etiqueta": "La causa",
+     "titular": "Todo arrancó con un crimen",
+     "texto": "Los cuatro puntos estarían ligados al **clan Saravia Muñoz**. La causa se abrió en junio, tras el asesinato del policía federal **Rodolfo Manfredi**, y suma unos **15 detenidos**."
+    },
+    {
+     "etiqueta": "Los números",
+     "titular": "De enero de 2024 a hoy",
+     "texto": "El primer derribo fue el **11 de enero de 2024**. Desde entonces van **172 en Santa Fe** y **100 en Rosario**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-homicidios-santa-fe-159",
+   "cat": "noticias",
+   "volanta": "SEGURIDAD",
+   "titulo": "Santa Fe suma 159 homicidios en 2026, el número más bajo desde 2014",
+   "resumen": "El ministro Pablo Cococcioni dio el dato a dos días del cierre del año: 69 fueron en la ciudad de Rosario. En 2014 la provincia había tenido 463.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/policiales/santa-fe-cierra-el-ano-menos-homicidios-el-cambio-sistema-procesal-penal-n10300024.html",
+   "fecha": "2026-12-29T10:39:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vos te sentís más seguro que hace unos años en Rosario?",
+    "datoLocal": "En la ciudad de Rosario se contaron 69 homicidios en lo que va del año",
+    "ideaNota": "Preguntar en distintos barrios si la baja de los números se nota en la calle"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/53a6bf5287fcf9756fe1edc3c697ba4d/adjuntos/203/imagenes/103/618/0103618914/cococcioni-y-olivares-2.png",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/Derribo-bunkeres-droga.jpeg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-homicidios-santa-fe-159-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cómo cambió la cifra con los años",
+   "carrusel": [
+    {
+     "etiqueta": "La comparación",
+     "titular": "De 463 a 159",
+     "texto": "El pico provincial fue en **2014, con 463** casos. El piso anterior era el de **2024, con 180**, y después la cifra había vuelto a subir a **210**."
+    },
+    {
+     "etiqueta": "En Rosario",
+     "titular": "69 casos en la ciudad",
+     "texto": "En **2022** Rosario había llegado a **290** homicidios. El ministro atribuye la baja a los cambios en las leyes. El año todavía no terminó y el número puede moverse."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-camara-baja-imputabilidad",
+   "cat": "noticias",
+   "volanta": "JUSTICIA",
+   "titulo": "Rosario: la Cámara Penal avaló juzgar a adolescentes desde los 14",
+   "resumen": "La camarista Bibiana Alonso dio vuelta un fallo que había declarado inconstitucional la baja de la edad de punibilidad de 16 a 14 años.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/reves-judicial-en-rosario-la-camara-avalo-la-baja-de-la-edad-de-imputabilidad-y-ordeno-seguir-investigando-un-caso-de-abuso/",
+   "fecha": "2026-12-29T10:17:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Estás de acuerdo con que se pueda juzgar a chicos desde los 14?",
+    "datoLocal": "La decisión es de la Cámara Penal de Rosario y revoca un fallo de Villa Constitución",
+    "ideaNota": "Consultar a un penalista y a un especialista en niñez qué cambia con el nuevo régimen"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/justicia-tribunales-rosario-PAMI-1.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/47bb5631-add3-49ad-97c5-a1103439bc18.jpg?width=1200&height=740",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3 Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-29-101729-6b33b3e8a7392.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-camara-baja-imputabilidad-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: succo / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué argumentó la jueza",
+   "carrusel": [
+    {
+     "etiqueta": "El argumento",
+     "titular": "La edad la define el Congreso",
+     "texto": "Para la Cámara, el juez **Gabriel Fajardo** no mostró qué daño concreto causaba la **Ley 27.801**. Que un juez prefiera otra edad no alcanza para anular la norma."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "La causa continúa",
+     "texto": "Sigue la investigación a un chico de **15 años**, que está **en libertad** y con prohibición de acercamiento. El fallo no lo condena. La pena máxima del régimen es de **15 años**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-el-nino-20359-desplazados",
+   "cat": "alerta",
+   "volanta": "INUNDACIONES",
+   "titulo": "El Niño ya sacó de su casa a más de 20.000 personas en el Litoral",
+   "resumen": "Son 20.359 en seis provincias, según el parte de la Agencia Federal de Emergencias con datos hasta el lunes a las 11. Formosa es la más golpeada.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/29/el-impacto-de-el-nino-ya-hay-mas-de-20000-personas-evacuadas-por-las-inundaciones/",
+   "fecha": "2026-12-29T10:03:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés familia en las zonas inundadas? Contanos cómo están",
+    "datoLocal": "En Santa Fe hay 1.352 personas desplazadas en siete puntos",
+    "ideaNota": "Relevar qué instituciones de Rosario juntan donaciones para el Litoral y qué hace falta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TDCA7QZRMJGOTHKXKGKNJL55RY.jpg?auth=cc10c231e6f5c8540592e69af9ad916ee7778ec63994cd3066fd1069b92247f9&smart=true&width=1200&height=630&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/X2VAXQARF5CJTB55PGFLPIYQRY.jpg?auth=d89ceea5551ab9f3af91558b4bb7b09605b02def8cc17333efbbee34b98675cd&smart=true&width=350&height=197&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/PO3DQLU4DBFJFBHCUCZ6QAIKWQ.jpg?auth=3e11e2286f2244f4433d194bda607904f1cadfb4348ab821e8819b96fe883815&smart=true&width=350&height=197&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/TIPOXIAFL5E7BHS4SGHO7TLRCI.jpg?auth=25accf56931e33234a9269e37292f3b4bc9c05f23eff2d7221e4c2ef28edfcf7&smart=true&width=350&height=197&quality=85",
+     "fuente": "Infobae",
+     "credito": "Infobae",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/Crecidas-por-El-Nino-superan-los-20.300-evacuados-en-seis-provincias-y-rige-alerta-amarillo.webp",
+     "fuente": "Rosario la Ciudad",
+     "credito": "Rosario la Ciudad",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-el-nino-20359-desplazados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ziggy_306 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá cuántos son en cada provincia",
+   "carrusel": [
+    {
+     "etiqueta": "Provincia por provincia",
+     "titular": "Formosa concentra dos de cada tres",
+     "texto": "**Formosa: 13.895**. Corrientes: 2.925. Chaco: 1.765. **Santa Fe: 1.352**. Entre Ríos: 412. Misiones: 10. La mitad se fue por sus propios medios."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Puede durar hasta el otoño",
+     "texto": "En Clorinda, el río Paraguay marcó **9,55 metros**, 33 cm más que el récord de 1982/83. La emergencia podría extenderse hasta **marzo o abril**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-espinillo-islenos-resisten",
+   "cat": "noticias",
+   "volanta": "LA ISLA",
+   "titulo": "Frente a Rosario, unas 25 a 30 familias viven con el río bajo el piso",
+   "resumen": "En El Espinillo el agua tapó la isla y las casas quedaron sobre los pilotes. Los vecinos calculan que aguantan si el Paraná no pasa de 5,30 o 5,50 metros.",
+   "fuente": "Rosario la Ciudad",
+   "url": "https://rosariolaciudad.com.ar/crecida-del-parana-con-mas-de-un-metro-de-agua-bajo-las-casas-islenos-de-el-espinillo-resisten-en-la-isla/",
+   "fecha": "2026-12-29T09:54:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te quedarías en tu casa con el río debajo del piso?",
+    "datoLocal": "El Espinillo está justo enfrente de la ciudad: el Paraná marcaba 5,09 metros",
+    "ideaNota": "Cruzar en lancha a El Espinillo y mostrar cómo es un día en una casa sobre pilotes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/Crecida-del-Parana-con-mas-de-un-metro-de-agua-bajo-las-casas-islenos-de-El-Espinillo-resisten-en-la-isla.webp",
+     "fuente": "Rosario la Ciudad",
+     "credito": "Rosario la Ciudad",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/68fe6c80cae12c2d9726bce2dad7e884/adjuntos/203/imagenes/103/545/0103545891/1200x675/smart/82889351jpegthumb.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/360faf08951de6f8d38f68bbdbad8fb8/adjuntos/203/imagenes/103/545/0103545892/642x0/smart/82889197jpegthumb.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/b0b1059a326c597ad15828abef71593b/adjuntos/203/imagenes/103/545/0103545893/642x0/smart/82889059jpegthumb.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1795542049252/sites/rosario3/img/2026/11/24/islas_crecida.jpg_506286608.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-espinillo-islenos-resisten-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ashwinmandloi / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé cómo se arreglan cada día",
+   "carrusel": [
+    {
+     "etiqueta": "El día a día",
+     "titular": "La lancha, atada a la escalera",
+     "texto": "Alejandro es pescador y tiene **más de un metro** de agua bajo su casa. Lo que más teme son las **tormentas**, porque el viento empuja el río contra las viviendas."
+    },
+    {
+     "etiqueta": "Los cuidados",
+     "titular": "Víboras y camalotes",
+     "texto": "Las víboras buscan lugares secos y hay **especial cuidado con los chicos**. Pescar también cuesta más. Las donaciones se reparten **en partes iguales**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-hidratate-rosario-bebederos",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "En los bares podés pedir una jarra de agua gratis: la campaña",
+   "resumen": "La Municipalidad y Aguas Santafesinas lanzaron \"Hidratate Rosario\" en la peatonal. Recuerdan la ordenanza de la jarra y suman bebederos públicos.",
+   "fuente": "Infocielo",
+   "url": "https://www.infocielo.com/santa-fe/agua-si-gaseosas-no-rosario-lanzo-una-campana-para-promover-el-consumo-de-agua-potable",
+   "fecha": "2026-12-29T09:09:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Alguna vez te negaron la jarra de agua en un bar?",
+    "datoLocal": "La ordenanza vale para los bares de Rosario, pidas lo que pidas para tomar",
+    "ideaNota": "Recorrer bares del centro, pedir la jarra de agua y contar qué responden"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-12.38.37-PM-2-1536x864-1.webp",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-12.38.36-PM-1-edited.webp",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-hidratate-rosario-bebederos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Arcaion / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate dónde cargar agua gratis",
+   "carrusel": [
+    {
+     "etiqueta": "Los bebederos",
+     "titular": "Unos 100 en la ciudad",
+     "texto": "Ya hay cerca de **100 bebederos públicos** y van a sumar más en el verano, también en las **peatonales**. Van a recuperar el primero, frente al **Monumento**."
+    },
+    {
+     "etiqueta": "El consejo",
+     "titular": "La gaseosa no reemplaza al agua",
+     "texto": "La nutricionista **María Eugenia Hulten** advierte que ni las gaseosas ni la **cerveza** sirven para hidratarse, y que las **\"cero\"** no son recomendables para chicos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-maciel-adolescente-abrio-los-ojos",
+   "cat": "noticias",
+   "volanta": "MACIEL",
+   "titulo": "Abrió los ojos el adolescente atacado en Navidad en Maciel",
+   "resumen": "Su abuelo contó que tuvo una leve mejoría y que la tomografía dio bien. Sigue grave, en terapia intensiva, y todavía no hay detenidos.",
+   "fuente": "Cadena 3 Rosario",
+   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/el-adolescente-atacado-en-navidad-en-maciel-mostro-una-leve-mejoria-abrio-los-ojos_625772",
+   "fecha": "2026-12-29T08:24:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viste algo esa madrugada en Maciel? Un testigo puede ser clave",
+    "datoLocal": "Está internado en el Hospital Eva Perón de Granadero Baigorria",
+    "ideaNota": "Hablar con la familia y con los vecinos de Maciel sobre el pedido de testigos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/eva-peron.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-maciel-adolescente-abrio-los-ojos-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: 1662222 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué complica la investigación",
+   "carrusel": [
+    {
+     "etiqueta": "La salud",
+     "titular": "Dos operaciones en tres días",
+     "texto": "Lo operaron el **viernes** y otra vez el **domingo**, de un lado y del otro de la cabeza. También le trataron un **virus hospitalario**, según su abuelo."
+    },
+    {
+     "etiqueta": "La investigación",
+     "titular": "Faltan testigos",
+     "texto": "La familia dice saber quién fue, pero **no hay detenidos**. Las cámaras tomaron una parte y la **lluvia** hace difícil identificar al agresor."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-rosario-a-pie-4000-personas",
+   "cat": "noticias-am",
+   "volanta": "PASEOS",
+   "titulo": "Más de 4.000 personas salieron a conocer Rosario a pie en 2026",
+   "resumen": "Hubo 102 recorridos guiados y gratuitos, con un 62% más de público que el año pasado. El Parque Independencia fue el favorito.",
+   "fuente": "Rosario la Ciudad",
+   "url": "https://rosariolaciudad.com.ar/mas-de-4-000-personas-participaron-de-los-recorridos-guiados-a-pie-por-rosario-este-ano-153177/",
+   "fecha": "2026-12-29T08:16:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué rincón de Rosario le mostrarías a alguien que viene por primera vez?",
+    "datoLocal": "Los recorridos son gratuitos y pasan por parques y edificios históricos de la ciudad",
+    "ideaNota": "Sumarse a una caminata guiada y elegir los cinco datos que casi nadie conoce"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/Mas-de-4.000-personas-recorrieron-Rosario-a-pie-este-ano.webp",
+     "fuente": "Rosario la Ciudad",
+     "credito": "Rosario la Ciudad",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/14aef263f29505294cb7785af932925b/adjuntos/203/imagenes/101/791/0101791936/1200x675/smart/visitentes2jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital (Palacio de los Leones)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/1d90d85b44f077d4ad86d8c3fe43d5df/adjuntos/203/imagenes/102/641/0102641119/1200x675/smart/53db436e-bb3b-45ab-a092-7044dd733c69.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital (Casa Suiza)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-rosario-a-pie-4000-personas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: eignatik17 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí los paseos más elegidos",
+   "carrusel": [
+    {
+     "etiqueta": "El ranking",
+     "titular": "Los tres más elegidos",
+     "texto": "Primero, el **Parque Independencia**, con 1.084 personas. Después, el **Parque Héroes de Malvinas**, con 726. Tercero, el circuito de **Art Nouveau y Art Déco**."
+    },
+    {
+     "etiqueta": "El salto",
+     "titular": "De 2.500 a más de 4.000",
+     "texto": "En **2025** habían participado unas **2.500** personas. Este año, además, hubo **29 visitas** durante los Juegos Suramericanos de septiembre."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-coccaro-nacional-reclamo",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Cóccaro confirmó que Nacional lo sondeó y reclama un pago a Newell’s",
+   "resumen": "El delantero habló con un canal uruguayo mientras entrena aparte por la molestia en el pie. Dice que buena parte de su contrato depende de objetivos.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/deportes/newell-s-renovo-a-jeronimo-gomez-mattar-y-matias-coccaro-rompio-el-silencio-sobre-su-futuro-en-el-club-pid2575856",
+   "fecha": "2026-12-29T11:01:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Hincha de Newell’s: ¿te quedarías con Cóccaro o lo dejarías ir?",
+    "datoLocal": "Es uno de los delanteros del plantel de Berizzo, que arrancó la pretemporada en Bella Vista",
+    "ideaNota": "Preguntarles a los hinchas en el Parque qué harían con el Zorro"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/08/coccaro-vs-banfield-declaraciones-1024x675.jpg",
+     "fuente": "RedBoing",
+     "credito": "Fotobaires",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/10/coccaro-vs-gimnasia-de-mendoza-1024x918.jpg",
+     "fuente": "RedBoing",
+     "credito": "Fotobaires",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/93ae99e7c2f59c35d0e79026f0118de5/adjuntos/203/imagenes/103/523/0103523374/lobosss1.jpeg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-coccaro-nacional-reclamo-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: derJani / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué dijo sobre su futuro",
+   "carrusel": [
+    {
+     "etiqueta": "Lo que dijo",
+     "titular": "Hincha de Nacional",
+     "texto": "Confirmó el sondeo de **Nacional de Uruguay**, el club del que es hincha. También dijo que en su país saben lo que representa **Newell’s**."
+    },
+    {
+     "etiqueta": "El reclamo",
+     "titular": "Un pago pendiente",
+     "texto": "Reconoce que el club **arrastra problemas económicos**, pero defiende lo que reclama. Su futuro sigue **sin definirse**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-ovando-posteo-gigante",
+   "cat": "deporte",
+   "volanta": "CENTRAL",
+   "titulo": "Ovando subió fotos en el Gigante y algunos hinchas temen un adiós",
+   "resumen": "El juvenil posó con su familia en Arroyito y algunos creyeron que se iba. Por ahora Central no recibió ofertas formales ni informó novedades.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/deportes/el-futuro-de-ignacio-ovando-en-rosario-central-pid2575851",
+   "fecha": "2026-12-29T10:36:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Hincha canalla: ¿lo vendés ahora o esperás una temporada más?",
+    "datoLocal": "Tiene contrato con Central hasta diciembre de 2029",
+    "ideaNota": "Salir por Arroyito a preguntar por cuánto venderían a Ovando"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-29-103636-6b33b773e766d.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/3890b51010f3108fee411751c7940dfa/adjuntos/203/imagenes/103/615/0103615659/642x0/smart/ovando-fue-uno-los-mejores-central-y-tambien-del-futbol-argentino-se-asento-rapidamente-al-ritmo-primera.jpg",
+     "fuente": "La Capital",
+     "credito": "Leonardo Vincenti / La Capital",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/20cdad730d364687c5a1b126d0750368/adjuntos/368/imagenes/100/773/0100773336/1000x0/smart/el-defensor-rosario-pidio-el-cambio-los-12-minutos-del-segundo-tiempo-frente-barracas-y-encendio-las-alarmas.png",
+     "fuente": "Los Andes",
+     "credito": "@RosarioCentral",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-ovando-posteo-gigante-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Pexels / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué hay de cierto",
+   "carrusel": [
+    {
+     "etiqueta": "El posteo",
+     "titular": "Fotos en familia en Arroyito",
+     "texto": "Las publicó en **Instagram** durante las vacaciones. Una parte de los hinchas lo tomó como un **adiós**, aunque él no anunció nada."
+    },
+    {
+     "etiqueta": "Lo concreto",
+     "titular": "Contrato hasta 2029",
+     "texto": "Renovó en **septiembre** y está atado hasta **diciembre de 2029**. Su nombre suena en clubes grandes del país, pero **no hay oferta formal**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-fontana-di-trevi-video-ia",
+   "cat": "viral",
+   "volanta": "ES FALSO",
+   "titulo": "El video de las monedas en la Fontana di Trevi está hecho con IA",
+   "resumen": "Lo hizo un creador que se dedica a eso y lo avisó. Otras cuentas lo compartieron sin aclararlo y hasta hubo medios que lo dieron por real.",
+   "fuente": "Rosario la Ciudad",
+   "url": "https://rosariolaciudad.com.ar/video-monedas-fontana-di-trevi-ia/",
+   "fecha": "2026-12-29T08:27:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Vos también lo creíste? Contanos la verdad",
+    "datoLocal": "Si te llega por WhatsApp, mirá la espalda del operario: las letras no dicen nada",
+    "ideaNota": "Mostrarle el video a la gente en la peatonal y ver cuántos se dan cuenta"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosariolaciudad.com.ar/assets/fontana-di-trevi-limpieza-real-monedas.jpg",
+     "fuente": "Rosario la Ciudad",
+     "credito": "Giovanni Dall’Orto / Wikimedia Commons, vía Rosario la Ciudad (limpieza de 2005)",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-fontana-di-trevi-video-ia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: vlad_ropotica / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "video": {
+    "url": "https://www.instagram.com/p/DhWIh7dR5K0/",
+    "plataforma": "Instagram",
+    "autor": "@maxescu",
+    "credito": "Video hecho con IA: @maxescu en Instagram",
+    "nota": "Publicación original del creador, enlazada en la nota. Aclarar siempre que es IA. No se pudo abrir para revisarla"
+   },
+   "carruselBajada": "Mirá las pistas para darte cuenta",
+   "carrusel": [
+    {
+     "etiqueta": "Las pistas",
+     "titular": "Fijate en las monedas",
+     "texto": "No son redondas ni tienen dibujos: parecen **láminas rotas**. Y la fuente se limpia **dos veces por semana**, así que nunca se junta una montaña."
+    },
+    {
+     "etiqueta": "Lo que sí es real",
+     "titular": "Una fortuna para ayudar",
+     "texto": "En **2025** los turistas tiraron **1,86 millones de euros**. La plata va a **Cáritas de Roma**, que la usa en comedores y asistencia social."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-confianza-gobierno-di-tella",
+   "cat": "noticias",
+   "volanta": "ENCUESTA",
+   "titulo": "La confianza en el Gobierno cerró el año en 1,94 puntos sobre 5",
+   "resumen": "El índice de la Universidad Di Tella bajó 4,7% en diciembre y 21,3% en un año. Está casi igual que el de Macri a la misma altura del mandato.",
+   "fuente": "Infocielo",
+   "url": "https://www.infocielo.com/politica-y-economia/la-confianza-en-el-gobierno-cayo-47-en-diciembre-y-milei-cierra-su-tercer-ano-en-los-niveles-que-tuvo-macri-en-2018",
+   "fecha": "2026-12-28T13:01:00-03:00",
+   "tanda": "2026-12-29-1123",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo terminás el año: con más o con menos confianza que en enero?",
+    "datoLocal": "En el interior del país el índice da 2,09, más que en CABA y el Gran Buenos Aires",
+    "ideaNota": "Preguntar en la peatonal Córdoba qué nota le ponen al año"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/HZmX4fJWIAAJyD1-1024x683.jpeg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/W1mKDOYrMxiidsX9GnLA4I0XwCTmTAKeN1qxj0ofgtQ/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk2NTg0NzE4MzY5LTNhaGZwbS5qcGc",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-confianza-gobierno-di-tella-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Julianza / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá la comparación con otros gobiernos",
+   "carrusel": [
+    {
+     "etiqueta": "La comparación",
+     "titular": "Al mismo tiempo de mandato",
+     "texto": "Néstor Kirchner: **2,50**. Cristina, primer mandato: **2,34**; segundo: **1,64**. Macri: **1,92**. Alberto Fernández: **1,25**."
+    },
+    {
+     "etiqueta": "Quiénes confían",
+     "titular": "Los jóvenes, los que más suben",
+     "texto": "Entre los de **18 a 29 años** subió a **2,39**. Entre los mayores de 50 cayó a **1,92**. En el **interior** bajó 7,7%, a **2,09**."
+    }
+   ]
+  },
   {
    "id": "2026-12-29-pami-residentes-paro",
    "cat": "ahora",
@@ -426,71 +1205,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-ritual-ayahuasca-traslasierra",
-   "cat": "noticias",
-   "volanta": "CÓRDOBA",
-   "titulo": "Irrumpieron en un ritual con ayahuasca: nueve detenidos",
-   "resumen": "Fue en Traslasierra, en el complejo que visitó en noviembre el exvoleibolista Facundo Conte. Él no está detenido ni señalado en la causa.",
-   "fuente": "El Litoral",
-   "url": "https://www.ellitoral.com/sucesos/tierrasagrada-facundoconte-ayahuasca-cordoba-narcotrafico-fuerzapolicialantinarcotrafico-detenidos_0_rlPTexbhXj.html",
-   "fecha": "2026-12-29T07:26:00-03:00",
-   "angulo": {
-    "pregunta": "¿Qué pensás de los retiros espirituales con ayahuasca?",
-    "datoLocal": "Traslasierra es una zona de Córdoba muy elegida para vacacionar. El operativo incluyó La Población, Nono y Villa Dolores.",
-    "ideaNota": "Consultar a un toxicólogo de Rosario por los riesgos de estas sustancias"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://viapais.com.ar/images/2026/12/28/b4I4AovwWA_0x1000__detail.jpg",
-     "fuente": "Vía País",
-     "credito": "Vía País",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/29/fyLo03Rlt_450x680__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/11/18/WDUp6OsDt_1300x655__2.jpg",
-     "fuente": "El Litoral",
-     "credito": "El Litoral",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-ritual-ayahuasca-traslasierra-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: lopezdiegog / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué encontraron",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "Quince allanamientos",
-     "texto": "La policía antinarcóticos de Córdoba investigaba a **dos organizaciones** y detuvo a **nueve personas**, por presunta venta de drogas."
-    },
-    {
-     "etiqueta": "Lo secuestrado",
-     "titular": "Plantas, hongos y armas",
-     "texto": "Se llevaron **276 gramos de ayahuasca**, **50 plantas** de cannabis, hongos alucinógenos, armas y casi **$8 millones** en efectivo."
-    }
-   ],
-   "tanda": "2026-12-29-1019",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
    "id": "2026-12-29-river-inter-miami-entradas",
    "cat": "deporte",
    "volanta": "MESSI",
@@ -775,136 +1489,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-shoppings-ventas-octubre",
-   "cat": "noticias",
-   "volanta": "CONSUMO",
-   "titulo": "Los shoppings venden más: cuarto mes seguido en alza",
-   "resumen": "En octubre crecieron 8,2% contra un año atrás, descontada la inflación, según el Indec. Los supermercados, en cambio, siguen en baja.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/economia/los-shoppings-recuperan-terreno-y-se-acercan-revertir-perdidas-del-ano-n10299969.html",
-   "fecha": "2026-12-28T20:28:00-03:00",
-   "angulo": {
-    "pregunta": "¿Comprás en el shopping, en el centro o en tu barrio?",
-    "datoLocal": "La región Pampeana, que incluye a Santa Fe, facturó $159.063 millones en octubre: 25% más que un año antes, sin descontar inflación.",
-    "ideaNota": "Comparar el movimiento de un shopping y de una peatonal de Rosario en la semana de Año Nuevo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/82f95f980dd55aa0afe041279906e95a/adjuntos/203/imagenes/102/386/0102386369/1200x675/smart/shopping-2jpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798495084205/sites/rosario3/img/2026/12/28/inflacixn_compras_canasta_bxsica-3566.jpg_1825222445.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://statics.forbesargentina.com/2026/11/6b0746b06f614.jpg",
-     "fuente": "Forbes Argentina",
-     "credito": "Taras Chaban / Pexels",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-shoppings-ventas-octubre-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AntiM_photography / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué rubros empujaron la suba",
-   "carrusel": [
-    {
-     "etiqueta": "Los rubros",
-     "titular": "Salidas y ropa deportiva, arriba",
-     "texto": "La facturación de **diversión** subió **53%** y la de **ropa deportiva, 49,6%**, sin descontar inflación. Solo cayeron los electrónicos y electrodomésticos."
-    },
-    {
-     "etiqueta": "El año",
-     "titular": "Casi empatados con 2025",
-     "texto": "Entre enero y octubre los shoppings quedaron apenas **0,1% abajo** del año pasado. Los supermercados acumulan una caída de **2,8%**."
-    }
-   ],
-   "tanda": "2026-12-29-0919",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-tagliafico-album-hinchas",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Tagliafico subió fotos y tres hinchadas se lo empezaron a disputar",
-   "resumen": "El defensor compartió un álbum de sus vacaciones sin decir nada de su futuro. Los comentarios se llenaron de pedidos de Independiente, River y Boca.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/29/el-album-de-tagliafico-que-hizo-furor-el-pedido-de-los-hinchas-de-river-e-independiente-paredes-en-el-gta-6-y-el-detalle-indiscreto/",
-   "fecha": "2026-12-28T21:02:00-03:00",
-   "angulo": {
-    "pregunta": "¿En qué club argentino te gustaría verlo?",
-    "datoLocal": "Son pedidos de hinchas: en la publicación no hay ningún anuncio ni pista sobre un pase.",
-    "ideaNota": "Preguntar en la peatonal a qué jugador de la Selección traerían a Central o a Newell’s"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/QRG3C4ZCS5EBPJ7CPGLVCI64K4.png?auth=59c1ec94f63cbf7e63cf6bcebbb147e788c308dd67b85ea5a3d2d90187b2f459&smart=true&width=900&height=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "@tagliafico3 en Instagram",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/K54HETSWBVAORKYSDRANNSCKKY.png?auth=7c7b4caff47cdc77c4c76d581e793db8c37d1290781473ad6a276f359cf91574&smart=true&width=900&height=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "@tagliafico3 en Instagram",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/VVDGCXAHBJBVTCYT2OIKAK2JLQ.jpg?auth=e9d2842df5e792ea9adf57bc32755e895b3b21448fc6b515240238e2d641ade1&smart=true&width=900&height=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "@tagliafico3 en Instagram",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-tagliafico-album-hinchas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí el chiste con Paredes",
-   "carrusel": [
-    {
-     "etiqueta": "El posteo",
-     "titular": "Diez fotos y ni una pista",
-     "texto": "Mostró sus vacaciones con su pareja, **Carolina Calvagni**. Los del Rojo le reclamaron **lealtad** y los de River lo tentaron con la **Copa Libertadores**."
-    },
-    {
-     "etiqueta": "Las bromas",
-     "titular": "¿Paredes está en el GTA 6?",
-     "texto": "Una de las imágenes es una captura del **GTA 6**. Muchos le encontraron parecido a un personaje con **Leandro Paredes**, el capitán de Boca."
-    }
-   ],
-   "tanda": "2026-12-29-0919",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
    "id": "2026-12-29-rosario-comedores-demanda",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1043,71 +1627,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-rosario-emergencias-proteccion-civil",
-   "cat": "noticias",
-   "volanta": "ROSARIO",
-   "titulo": "Rosario tuvo 31% menos de intervenciones por incendios en 2026",
-   "resumen": "Protección Civil contó 18.470 salidas entre enero y octubre, 11,2% menos que en igual período de 2025. También bajaron las de siniestros viales.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/emergencias-se-redujeron-las-intervenciones-incendios-y-siniestros-viales-rosario-n10299933.html",
-   "fecha": "2026-12-29T06:30:00-03:00",
-   "angulo": {
-    "pregunta": "¿Hay un árbol o un cable peligroso en tu cuadra?",
-    "datoLocal": "En octubre el Centro fue el distrito con más intervenciones: 506. Los cables y columnas en riesgo se concentraron en el Noroeste (124) y el Sur (119).",
-    "ideaNota": "Acompañar una guardia de Protección Civil y mostrar cómo responde a los llamados"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a6eb518d20e73e09b087ce3f9991137d/adjuntos/203/imagenes/103/617/0103617820/1200x675/smart/accidente-circunvalacionjpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5877b8f069f0425bb9ebdac43733ba5d/adjuntos/203/imagenes/103/589/0103589927/1200x675/smart/arbolado.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/02/HAUYfPyWcAAP1xm.jpg",
-     "fuente": "Conclusión",
-     "credito": "Conclusión",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-rosario-emergencias-proteccion-civil-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Matthias_Groeneveld / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué emergencias se repiten más",
-   "carrusel": [
-    {
-     "etiqueta": "El balance",
-     "titular": "Menos incendios y menos siniestros",
-     "texto": "Hubo **1.728** intervenciones por incendios en diez meses. Las de siniestros viales cayeron cerca de **11,5%**, y **77** fueron choques que pidieron asistencia especial."
-    },
-    {
-     "etiqueta": "El dato",
-     "titular": "Octubre rompió la tendencia",
-     "texto": "Ese mes sumó **2.297** salidas, **24,4%** arriba del promedio. Lo más frecuente: cables o columnas en riesgo (**26%**) y árboles (23,2%)."
-    }
-   ],
-   "tanda": "2026-12-29-0819",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
    "id": "2026-12-29-rosario-barrios-costo-vida-ceso",
    "cat": "noticias",
    "volanta": "ROSARIO",
@@ -1223,63 +1742,6 @@
      "etiqueta": "El animal",
      "titular": "Es una especie de la región",
      "texto": "El lagarto overo es **autóctono** de Sudamérica. Suele medir cerca de **un metro** y puede llegar a **1,5**, según Cadena 3."
-    }
-   ],
-   "tanda": "2026-12-29-0720",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-villa-constitucion-mutual-arroyos",
-   "cat": "noticias",
-   "volanta": "LA REGIÓN",
-   "titulo": "Villa Constitución: 11 ahorristas denunciaron por una mutual",
-   "resumen": "La fiscalía tomó medidas tras dos presentaciones por un presunto retiro millonario en la sucursal de la Mutual de los Arroyos. Por ahora no confirmó que haya delito.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/mutual-de-los-arroyos-investigan-denuncias-de-ahorristas-en-villa-constitucion/",
-   "fecha": "2026-12-28T19:04:00-03:00",
-   "angulo": {
-    "pregunta": "¿Dónde guardás tus ahorros: banco, mutual o en casa?",
-    "datoLocal": "La mutual nació en Santa Teresa, tiene 11 puntos de atención en el sur santafesino y el norte bonaerense, y uno está en Rosario.",
-    "ideaNota": "Hablar con ahorristas de Villa Constitución y Godoy, y pedir la palabra de la mutual"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/fiscalia-villa-constitucion.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.on24.com.ar/wp-content/uploads/2026/12/6905_1798152061.png",
-     "fuente": "ON24",
-     "credito": "ON24",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-villa-constitucion-mutual-arroyos-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: nattanan23 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué dice la mutual",
-   "carrusel": [
-    {
-     "etiqueta": "La investigación",
-     "titular": "Dos denuncias en la fiscalía",
-     "texto": "El caso lo tiene el fiscal **Ramiro Martínez**. Además, un abogado contó que recibió consultas de unos **25 asociados** que evalúan qué hacer."
-    },
-    {
-     "etiqueta": "La respuesta",
-     "titular": "La entidad abrió auditorías",
-     "texto": "El **24 de diciembre** la mutual anunció controles contables, financieros e informáticos. Todavía **no hay conclusiones**. Al cierre de junio tenía **14.357** asociados."
     }
    ],
    "tanda": "2026-12-29-0720",
@@ -1409,63 +1871,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-inflacion-diciembre-alphacast",
-   "cat": "noticias",
-   "volanta": "PRECIOS",
-   "titulo": "Diciembre apunta a la inflación más baja en 13 años, según Alphacast",
-   "resumen": "La consultora sigue precios de supermercados a diario y todavía no dio un número final. Analytica proyecta 1,5% para el mes, igual que en noviembre.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/29/un-indice-privado-que-mide-precios-semana-a-semana-marco-en-diciembre-la-inflacion-mas-baja-en-13-anos/",
-   "fecha": "2026-12-29T02:58:00-03:00",
-   "angulo": {
-    "pregunta": "¿Notaste que los precios aflojaron en diciembre?",
-    "datoLocal": "Son estimaciones privadas, no el dato oficial del Indec. Los relevamientos citados miden promedios y no detallan precios de Rosario.",
-    "ideaNota": "Recorrer una verdulería de Rosario y chequear si bajaron las verduras"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ZXX6R2MSNFDPBMZPEJHMFODBFI.JPG?auth=da3a0ab61f24c0f0ff6b3596a9eb183b16ca2ab0357d817e9087363e0231be9e&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Reuters / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2025/04/inflacion-supermercados-indec-5.jpg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-inflacion-diciembre-alphacast-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Alexas_Fotos / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué bajó y qué subió",
-   "carrusel": [
-    {
-     "etiqueta": "Lo que bajó",
-     "titular": "Verduras, aceites y frutas",
-     "texto": "En cuatro semanas, LCG midió bajas en verduras (**5,9%**), aceites (**4,1%**), frutas (**2,3%**) y carnes (**1,1%**)."
-    },
-    {
-     "etiqueta": "Lo que subió",
-     "titular": "Las bebidas, contra la corriente",
-     "texto": "Bebidas e infusiones treparon **4,8%**. El promedio de alimentos aumentó **0,3%**. El piso que registró Alphacast desde **2013** es **1,4%** mensual."
-    }
-   ],
-   "tanda": "2026-12-29-0720",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
    "id": "2026-12-29-la-roca-camiseta-boca",
    "cat": "viral",
    "volanta": "VIRAL",
@@ -1530,71 +1935,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-jujuy-calor-34-muertes",
-   "cat": "alerta",
-   "volanta": "JUJUY",
-   "titulo": "Calor extremo en Jujuy: murieron 34 adultos mayores en cuatro días",
-   "resumen": "Los contó el SAME entre el 24 y el 27 de diciembre. En las mismas fechas de otros años el promedio era de seis.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas/",
-   "fecha": "2026-12-28T17:32:00-03:00",
-   "angulo": {
-    "pregunta": "¿Tenés un vecino mayor que vive solo? ¿Cómo lo acompañás cuando aprieta el calor?",
-    "datoLocal": "Los cuidados sirven también acá: tomar agua seguido, evitar el sol entre las 10 y las 16 y estar atentos a los mayores. En Rosario se esperan 31 grados este martes.",
-    "ideaNota": "Hablar con un médico de Rosario sobre cómo reconocer a tiempo un golpe de calor"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.todojujuy.com/p/16d79d4b136faaa7b75da97df718b765/adjuntos/227/imagenes/003/496/0003496001/790x0/smart/same-1.jpg",
-     "fuente": "Todo Jujuy",
-     "credito": "Todo Jujuy",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/SFC6XK2WK5HBDM6IJY56IJQ4J4.jpg?auth=eff50c557e9857eacdfd8f815b4844874f415657ad47ca3dd6e2fb9e0bb91712&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Grosby / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.todojujuy.com/p/aa51d841797ec7f3a4ecdd1a9827d684/adjuntos/227/imagenes/003/495/0003495999/1200x675/smart/same-jujuy-1.jpg",
-     "fuente": "Todo Jujuy",
-     "credito": "Todo Jujuy",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-jujuy-calor-34-muertes-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: geralt / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo cuidar a los mayores",
-   "carrusel": [
-    {
-     "etiqueta": "Qué se sabe",
-     "titular": "La mayoría tenía otras enfermedades",
-     "texto": "Según **Pablo Jure**, director del SAME, muchos tenían **diabetes, hipertensión** o desnutrición, y las altas temperaturas agravaron esos cuadros."
-    },
-    {
-     "etiqueta": "Cómo cuidarse",
-     "titular": "Agua, sombra y comidas livianas",
-     "texto": "Salud aconseja **hidratarse seguido**, no exponerse al sol **de 10 a 16**, evitar el alcohol y prestar atención a **mayores, bebés y embarazadas**."
-    }
-   ],
-   "tanda": "2026-12-29-0622",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
    "id": "2026-12-29-clima-rosario-martes-31-grados",
    "cat": "ahora",
    "volanta": "CLIMA",
@@ -1650,209 +1990,6 @@
    "tanda": "2026-12-29-0018",
    "soloRedes": false,
    "primicia": false
-  },
-  {
-   "id": "2026-12-29-cordoba-abogado-baul-audi",
-   "cat": "noticias",
-   "volanta": "CÓRDOBA",
-   "titulo": "Hallaron a un abogado asesinado en el baúl de un Audi en Córdoba",
-   "resumen": "El auto estaba abandonado, con una ventanilla rota, en la zona norte de la capital cordobesa. La víctima tenía al menos un tiro en la cabeza y no hay detenidos.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/conmocion-en-cordoba-encontraron-a-un-abogado-ejecutado-de-un-balazo-en-el-baul-de-un-audi_625716",
-   "fecha": "2026-12-28T22:45:00-03:00",
-   "angulo": {
-    "pregunta": "¿Qué te genera un caso como este?",
-    "datoLocal": "Fue el lunes en Unquillo al 700, casi Urquiza, en la ciudad de Córdoba. La identidad de la víctima no se había informado.",
-    "ideaNota": "Consultar al Colegio de Abogados de Rosario por las amenazas y riesgos de la profesión"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/b7813c8e-e763-4f01-9346-980b60d4d177.jpg?width=1200&height=705",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://viapais.com.ar/images/2026/12/28/ZPZqZA27le_1200x675.jpg",
-     "fuente": "Vía País",
-     "credito": "Vía País",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://viapais.com.ar/images/2026/01/29/a35Chmgp46_0x1000__detail.jpg",
-     "fuente": "Vía País",
-     "credito": "Vía País",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-cordoba-abogado-baul-audi-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ValynPi14 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé qué se sabe hasta ahora",
-   "carrusel": [
-    {
-     "etiqueta": "La escena",
-     "titular": "Un Audi TT blanco con el vidrio roto",
-     "texto": "El cuerpo estaba en el **baúl** y también tenía **signos de golpes**. El disparo habría sido a **corta distancia**, según medios cordobeses."
-    },
-    {
-     "etiqueta": "La investigación",
-     "titular": "Miran cámaras y hablan con vecinos",
-     "texto": "Trascendió que ese día había hecho trámites por un **desalojo**, pero **no está confirmado** que tenga relación. La fiscalía evalúa **varias hipótesis**."
-    }
-   ],
-   "tanda": "2026-12-29-0018",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-28-santa-fe-398-evacuados",
-   "cat": "alerta",
-   "volanta": "CRECIDA",
-   "titulo": "Santa Fe: 398 evacuados, y 172 son chicos y adolescentes",
-   "resumen": "La capital provincial los aloja en tres centros. El Paraná marcó 5,81 metros a las 18, once centímetros arriba del nivel de evacuación.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/por-el-fenomeno-el-nino-ya-son-casi-400-las-personas-evacuadas-la-ciudad-santa-fe-n681598",
-   "fecha": "2026-12-28T20:09:00-03:00",
-   "tanda": "2026-12-28-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Conocés a alguien que haya tenido que dejar su casa por el agua?",
-    "datoLocal": "La medición es del puerto de Santa Fe. Para pedir ayuda en esa ciudad, la línea gratuita es 0800 777 5000.",
-    "ideaNota": "Averiguar qué lugares tiene previstos Rosario si el río llega al nivel de evacuación"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/16baab49a7200227dcb8dfde92254189/adjuntos/204/imagenes/103/618/0103618078/642x0/smart/3aacae2f-75a8-4bb8-bd44-be0520673b62.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/eb9ea74cc580671a0d57e638e1984a35/adjuntos/268/imagenes/003/977/0003977749/1200x675/smart/colastine-sur-centro-evacuados-crecida-rio-parana-2026.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7e06a70af0ec465636ef3a1bc8f885fe/adjuntos/204/imagenes/103/618/0103618080/642x0/smart/bd851a48-f82b-4f38-9dc8-f05114447213.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/6786590da308128dc0e3f05ec91648bf/adjuntos/268/imagenes/003/982/0003982586/1200x0/smart/la-municipalidad-comenzo-trasladar-las-primeras-familias-al-tercer-centro-asistencia-ubicado-colastine-norte.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/27/QC9F4gEEA_870x580__1.jpg",
-     "fuente": "Municipalidad de Santa Fe",
-     "credito": "Municipalidad de Santa Fe (MCSF)",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    }
-   ],
-   "carruselBajada": "Mirá dónde están y cómo los asisten",
-   "carrusel": [
-    {
-     "etiqueta": "Los centros",
-     "titular": "Alto Verde recibe a la mayoría",
-     "texto": "Ahí hay **284 personas**. Otras **67** están en Colastiné Norte y **47** en Colastiné Sur, donde este lunes sumaron una familia más."
-    },
-    {
-     "etiqueta": "Las defensas",
-     "titular": "Dos bombas más en Colastiné Norte",
-     "texto": "Cada una mueve **600 m³ por hora**. Las compuertas siguen **cerradas** y hay **35 puntos de bombeo** activos en la ciudad."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-milei-mar-a-lago-horarios",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Milei, otra vez con Trump: 21 viajes a EE.UU. y cena este martes",
-   "resumen": "La salida estaba prevista para las 23 del lunes, con el canciller Pablo Quirno. Por ahora no hay reuniones a solas confirmadas.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/politica/milei-rumbo-a-estados-unidos-y-atado-a-la-agenda-de-trump-una-vez-mas-aA2Wk9T0qZJR",
-   "fecha": "2026-12-28T20:56:00-03:00",
-   "tanda": "2026-12-28-2321",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué debería traerse la Argentina de este viaje?",
-    "datoLocal": "Viaja un día después del ataque de Estados Unidos a Cuba. Vuelve el miércoles: llegaría a Buenos Aires a las 19.45.",
-    "ideaNota": "Salir a la peatonal a preguntar qué opinan los rosarinos del viaje"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.perfil.com/prod/images/hero/262cbb263a41-javier-milei-avion-presidencial-2323316.jpg",
-     "fuente": "Perfil",
-     "credito": "Perfil",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/WSH76AQ2ZBHCHLWRKH2VMH52RY.jpg?auth=a3fb8ccd663761e1f38eb244e5df4931de58535e60d53b4274935d0025f8bb91&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Captura de video / Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/OUDJNTSN3RGZRGU7AZQKG3OJEI.jpg?auth=7c734385e1863d6cbee7c7f304638e3bbc5b4e0595a8a52e5f3b652ef421fd1a&smart=true&width=1200&height=1200&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-milei-mar-a-lago-horarios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: terbe_rezso / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá la agenda hora por hora",
-   "carrusel": [
-    {
-     "etiqueta": "El martes",
-     "titular": "Recepción, foto y cena",
-     "texto": "Llega a Palm Beach a las **8**. En Mar-a-Lago lo esperan a las **20**, la foto grupal es a las **20.30** y la cena arranca a las **20.45**, hora argentina."
-    },
-    {
-     "etiqueta": "El contexto",
-     "titular": "La segunda visita en dos semanas",
-     "texto": "Ya había estado ahí el **15 de diciembre**. La cena reúne al **Escudo de las Américas**; Panamá y República Dominicana también confirmaron presidentes."
-    }
-   ]
   },
   {
    "id": "2026-12-28-vgg-la-vigil-rodeados-agua",
@@ -1989,71 +2126,6 @@
      "etiqueta": "Qué pasó",
      "titular": "Una fuga de gas y mucho daño",
      "texto": "El fuego empezó el **lunes 21** por una fuga. **No hubo heridos**, pero un departamento de planta baja perdió todo. El vallado complica entrar a las cocheras."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-gomez-mattar-newells-2028",
-   "cat": "deporte",
-   "volanta": "NEWELL'S",
-   "titulo": "Newell’s estiró el contrato de Gómez Mattar hasta fines de 2028",
-   "resumen": "El volante rosarino de 18 años firmó por una temporada más en el Centro Griffa. Ya jugó 35 partidos en Primera y metió un gol.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/deportes-rosario/newells-extendio-el-contrato-de-jeronimo-gomez-mattar-hasta-diciembre-de-2028_625707",
-   "fecha": "2026-12-28T21:40:00-03:00",
-   "tanda": "2026-12-28-2219",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "Leprosos, ¿lo ponen de titular en 2027?",
-    "datoLocal": "Nació en Rosario el 7 de agosto de 2008 y su contrato anterior terminaba en diciembre de 2027.",
-    "ideaNota": "Buscar a sus primeros entrenadores y contar cómo llegó a Primera"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/0304f7d5-497d-476b-9067-2a0ff0611c64.jpg?width=1200&height=798",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/12/GomezMattar-Newells-PrensaNOB.webp",
-     "fuente": "El Ciudadano",
-     "credito": "Prensa Newell's",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/5e5e95e2b87be1db154ac0020507d1c8/adjuntos/203/imagenes/102/893/0102893405/1200x675/smart/gomez_mattar.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-gomez-mattar-newells-2028-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jarmoluk / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé el récord que ya tiene en el club",
-   "carrusel": [
-    {
-     "etiqueta": "El récord",
-     "titular": "El capitán más joven del club",
-     "texto": "Llevó la cinta el **17 de agosto de 2025**, en el empate con **Defensa y Justicia**. Tenía recién cumplidos los **17 años**."
-    },
-    {
-     "etiqueta": "Sus números",
-     "titular": "Un año y medio en Primera",
-     "texto": "Debutó de manera oficial en **julio de 2025**. Desde entonces sumó **35 partidos** y **un gol** con la camiseta rojinegra."
     }
    ]
   },
@@ -2541,79 +2613,6 @@
      "etiqueta": "Los números",
      "titular": "59.035 empleos menos, según la CGT",
      "texto": "Es la cuenta gremial de puestos **privados en blanco** perdidos desde la reforma laboral. La central también dice que la **informalidad** pasó de 43,2% a **45%**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-parana-rosario-507-ondas-crecida",
-   "cat": "alerta",
-   "volanta": "PARANÁ",
-   "titulo": "El Paraná llegó a 5,07 en Rosario: a 18 cm de la evacuación",
-   "resumen": "El río ya pasó por 7 centímetros el nivel de alerta. Dos ondas de crecida vienen bajando y el INA ve probable que supere los 5,25 metros entre el 2 y el 7 de enero.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/la-ciudad/dos-grandes-ondas-crecida-bajan-el-parana-y-amenazan-superar-el-nivel-evacuacion-rosario-n10299925.html",
-   "fecha": "2026-12-28T16:01:00-03:00",
-   "tanda": "2026-12-28-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vivís cerca del río? Mostranos cómo está hoy en tu zona",
-    "datoLocal": "La marca es la del puerto de Rosario. El nivel de evacuación se alcanza con 18 centímetros más.",
-    "ideaNota": "Recorrer la costa rosarina con el equipo y registrar hasta dónde llega el agua antes de Año Nuevo"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/a633715a05f2a47a8233f31a17f90d83/adjuntos/203/imagenes/103/617/0103617812/1200x675/smart/imageonda.jpg",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Screenshot-2026-12-28-163210-6b32b9a85e43a.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-58-1024x684.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-45-1024x684.webp",
-     "fuente": "RedBoing",
-     "credito": "Farid Dumat Kelzi / RedBoing",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-parana-rosario-507-ondas-crecida-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: AlarconAudiovisual / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Mirá qué se espera para enero",
-   "carrusel": [
-    {
-     "etiqueta": "De dónde viene",
-     "titular": "Itaipú tuvo su pico en Nochebuena",
-     "texto": "La represa largó hasta **32.400 m³ por segundo**. Yacyretá, más abajo, empezó a aflojar el **25 de diciembre**, pero esa agua todavía tiene que pasar por Rosario."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Atentos a la lluvia del 30 y el 31",
-     "texto": "Se esperan más precipitaciones entre el **miércoles 30** y el **jueves 31**. La ventana más delicada para Rosario va del **2 al 7 de enero**."
     }
    ]
   }
