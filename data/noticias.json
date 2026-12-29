@@ -1,7 +1,560 @@
 {
- "actualizado": "2026-12-28T21:20:39-03:00",
- "tanda": "2026-12-28-2120",
+ "actualizado": "2026-12-28T22:19:05-03:00",
+ "tanda": "2026-12-28-2219",
  "items": [
+  {
+   "id": "2026-12-28-vgg-la-vigil-rodeados-agua",
+   "cat": "noticias",
+   "volanta": "CRECIDA",
+   "titulo": "Villa Gobernador Gálvez: viven en la planta alta, rodeados de agua",
+   "resumen": "El Paraná entró a casas de la bajada La Vigil. Hay familias que se fueron y otras que resisten arriba, entre ellas una con nenas de 4 años y 10 meses.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/la-crecida-del-parana-golpea-a-vecinos-de-villa-gobernador-galvez-familias-permanecen-rodeadas-de-agua-20261228-0074.html",
+   "fecha": "2026-12-28T20:29:00-03:00",
+   "tanda": "2026-12-28-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cómo está el agua en tu barrio? Contanos",
+    "datoLocal": "La zona afectada es la bajada La Vigil, en Villa Gobernador Gálvez. El río marcó 5,09 metros en Rosario, según El Tres.",
+    "ideaNota": "Ir a La Vigil, hablar con las familias y armar una lista de lo que necesitan"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798506697097/sites/rosario3/img/2026/12/28/vgg1.png_1825222445.png",
+     "fuente": "Rosario3",
+     "credito": "El Tres / Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/11/Crecida-Rio-Parana-45-1024x684.webp",
+     "fuente": "RedBoing",
+     "credito": "Farid Dumat Kelzi / RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/a633715a05f2a47a8233f31a17f90d83/adjuntos/203/imagenes/103/617/0103617812/1200x675/smart/imageonda.jpg",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-vgg-la-vigil-rodeados-agua-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: lmaresz / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué necesitan las familias",
+   "carrusel": [
+    {
+     "etiqueta": "La familia",
+     "titular": "Con dos nenas y sin poder bajar",
+     "texto": "Jorge, albañil **sin trabajo**, vive arriba con su pareja y sus hijas. Abajo está tapado de agua desde hace unos **tres días**. Pide **leche** y cosas básicas para las chicas."
+    },
+    {
+     "etiqueta": "El vecino",
+     "titular": "José perdió casi todo",
+     "texto": "Tiene **68 años**, vive solo y el agua se llevó casi todas sus cosas. El Paraná llegó a **5,09 metros** en Rosario, por encima del nivel de alerta."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-incendio-italia-9-de-julio-sin-luz-gas",
+   "cat": "noticias",
+   "volanta": "ROSARIO",
+   "titulo": "Italia y 9 de Julio: una semana sin luz y el gas tardaría meses",
+   "resumen": "Los vecinos del edificio que se incendió el 21 de diciembre solo tienen agua. Para recuperar la electricidad falta un tablero nuevo.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/a-una-semana-del-incendio-vecinos-del-edificio-de-9-de-julio-e-italia-siguen-sin-luz-y-esperan-pasar-meses-sin-gas-20261228-0073.html",
+   "fecha": "2026-12-28T20:16:00-03:00",
+   "tanda": "2026-12-28-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Cuánto tiempo estuviste sin luz o sin gas en tu edificio?",
+    "datoLocal": "El edificio está en pleno centro, en 9 de Julio e Italia. Los accesos por Italia siguen inhabilitados.",
+    "ideaNota": "Hablar con los vecinos y con un gasista matriculado sobre por qué demora tanto la reconexión"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1797944850779/sites/rosario3/img/2026/12/22/incendio_gas_italia_y_9_de_julio_-3-.jpg_506286608.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/Incendio-edificio-9-de-Julio-e-Italia.jpeg",
+     "fuente": "Versión Rosario",
+     "credito": "Versión Rosario",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/b0375b14043e619e199f336f2114a441/adjuntos/203/imagenes/103/606/0103606641/1200x675/smart/fuga-gas.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/76a0951829bb5d4dc5b38f6ef7a6f882/adjuntos/203/imagenes/103/606/0103606642/642x0/smart/fuga-gas01.jpg",
+     "fuente": "La Capital",
+     "credito": "Sebastián Suárez Meccia / La Capital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-incendio-italia-9-de-julio-sin-luz-gas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Magnascan / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cuánto falta para que vuelvan",
+   "carrusel": [
+    {
+     "etiqueta": "Los plazos",
+     "titular": "La luz, primero; el gas, sin fecha",
+     "texto": "El tablero eléctrico demoraría entre **20 y 30 días**. Para el gas **no hay fecha** confirmada y los vecinos calculan que serán **meses**."
+    },
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Una fuga de gas y mucho daño",
+     "texto": "El fuego empezó el **lunes 21** por una fuga. **No hubo heridos**, pero un departamento de planta baja perdió todo. El vallado complica entrar a las cocheras."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-video-auto-casa-zona-sur",
+   "cat": "viral",
+   "volanta": "ZONA SUR",
+   "titulo": "El video del auto que se metió en una casa y el conductor que se fue",
+   "resumen": "Se difundió la grabación del choque de Navidad en Estado de Israel y Omar Carrasco. La dueña cree que la reja y una mesa de mármol le salvaron la vida.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/informaciongeneral/se-conocio-el-video-del-auto-que-se-incrusto-en-una-casa-de-zona-sur-si-estaba-ahi-me-mataba-20261228-0048.html",
+   "fecha": "2026-12-28T12:33:00-03:00",
+   "tanda": "2026-12-28-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Quién tendría que pagar el arreglo?",
+    "datoLocal": "Fue en Estado de Israel y Omar Carrasco, en zona sur. El auto quedó a disposición de la Comisaría 21ª.",
+    "ideaNota": "Visitar a Mari, mostrar cómo quedó el frente y preguntar en la comisaría por el conductor"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798206912665/sites/rosario3/img/2026/12/25/whatsapp_image_2026-12-25_at_10_38_37.jpeg_982625323.jpeg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/cb3289c6d6762f3996b002643eb4ec8a/adjuntos/268/imagenes/003/982/0003982460/1200x0/smart/accidente-rosario-1.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire de Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-video-auto-casa-zona-sur-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: rotekirsche20 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué frenó al auto",
+   "carrusel": [
+    {
+     "etiqueta": "El video",
+     "titular": "Quiso irse marcha atrás",
+     "texto": "El **Renault Mégane** pegó contra la galería cerca de las **8 del 25**. El conductor intentó sacarlo, no pudo, salió por la puerta del acompañante y **se fue caminando**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "Nadie se hizo cargo todavía",
+     "texto": "Mari estaba acostada. Dice que la salvó una mesa de mármol de **100 años**. El conductor **no fue identificado** y el arreglo lo va a pagar la familia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-gomez-mattar-newells-2028",
+   "cat": "deporte",
+   "volanta": "NEWELL'S",
+   "titulo": "Newell’s estiró el contrato de Gómez Mattar hasta fines de 2028",
+   "resumen": "El volante rosarino de 18 años firmó por una temporada más en el Centro Griffa. Ya jugó 35 partidos en Primera y metió un gol.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/deportes-rosario/newells-extendio-el-contrato-de-jeronimo-gomez-mattar-hasta-diciembre-de-2028_625707",
+   "fecha": "2026-12-28T21:40:00-03:00",
+   "tanda": "2026-12-28-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "Leprosos, ¿lo ponen de titular en 2027?",
+    "datoLocal": "Nació en Rosario el 7 de agosto de 2008 y su contrato anterior terminaba en diciembre de 2027.",
+    "ideaNota": "Buscar a sus primeros entrenadores y contar cómo llegó a Primera"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/0304f7d5-497d-476b-9067-2a0ff0611c64.jpg?width=1200&height=798",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2025/12/GomezMattar-Newells-PrensaNOB.webp",
+     "fuente": "El Ciudadano",
+     "credito": "Prensa Newell's",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5e5e95e2b87be1db154ac0020507d1c8/adjuntos/203/imagenes/102/893/0102893405/1200x675/smart/gomez_mattar.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-gomez-mattar-newells-2028-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé el récord que ya tiene en el club",
+   "carrusel": [
+    {
+     "etiqueta": "El récord",
+     "titular": "El capitán más joven del club",
+     "texto": "Llevó la cinta el **17 de agosto de 2025**, en el empate con **Defensa y Justicia**. Tenía recién cumplidos los **17 años**."
+    },
+    {
+     "etiqueta": "Sus números",
+     "titular": "Un año y medio en Primera",
+     "texto": "Debutó de manera oficial en **julio de 2025**. Desde entonces sumó **35 partidos** y **un gol** con la camiseta rojinegra."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-coppola-internado",
+   "cat": "ahora",
+   "volanta": "SALUD",
+   "titulo": "Internaron de urgencia a Guillermo Coppola",
+   "resumen": "La periodista Laura Ubfal contó que el exmánager de Maradona tiene una insuficiencia cardíaca y está controlado. No hay parte médico oficial.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/espectaculos/preocupacion-por-la-salud-de-guillermo-coppola-tras-su-internacion-de-urgencia_625708",
+   "fecha": "2026-12-28T21:25:00-03:00",
+   "tanda": "2026-12-28-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué anécdota de Coppola con Diego recordás?",
+    "datoLocal": "No se informó en qué sanatorio está ni hay un diagnóstico confirmado por su entorno.",
+    "ideaNota": "Reunir recuerdos de rosarinos que lo conocieron en la época de Maradona"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/50dd6507-0eb2-4fd1-ab92-a5787a10a9ad.jpg?width=1200&height=1200",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/cf87035f2948fbd2c960cf03b499a686/adjuntos/368/imagenes/100/628/0100628212/1200x675/smart/guillermo-coppola.png",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2022/03/14/uXrhQ9YwQ_1300x655__2.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-coppola-internado-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mspark0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué se sabe hasta ahora",
+   "carrusel": [
+    {
+     "etiqueta": "Qué se sabe",
+     "titular": "La noticia salió en redes",
+     "texto": "**Laura Ubfal** escribió que estaba internado desde la mañana del lunes y después aclaró que está **“controlado”**. **Anamá Ferreira** también lo publicó."
+    },
+    {
+     "etiqueta": "Lo que falta",
+     "titular": "Sin parte médico",
+     "texto": "**No está confirmado** de manera oficial el diagnóstico ni el lugar de internación. Se espera un **comunicado** de su entorno."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-arca-multas-umbrales-2027",
+   "cat": "noticias",
+   "volanta": "IMPUESTOS",
+   "titulo": "ARCA sube 32,5% las multas: cuánto costará no presentar la declaración",
+   "resumen": "Los montos nuevos corren desde el 1° de enero. También se actualiza el piso a partir del cual la evasión pasa a ser delito.",
+   "fuente": "Rosario3",
+   "url": "https://www.rosario3.com/-economia-negocios-agro-/arca-aumenta-mas-de-un-30-las-multas-impositivas-y-los-umbrales-para-delitos-tributarios-20261228-0065.html",
+   "fecha": "2026-12-28T18:35:00-03:00",
+   "tanda": "2026-12-28-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te parece bien que las multas se ajusten todos los años?",
+    "datoLocal": "Alcanza a cualquier contribuyente de Rosario. Se cobra el monto vigente el día del pago, no el del día de la falta.",
+    "ideaNota": "Consultar a un contador rosarino qué conviene dejar al día antes del jueves"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798493756895/sites/rosario3/img/2026/12/28/arca.jpg_982625323.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.losandes.com.ar/p/b6f2e65f5de585eef32148569417fb40/adjuntos/368/imagenes/100/626/0100626973/1200x675/smart/arca.png",
+     "fuente": "Los Andes",
+     "credito": "Los Andes",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-arca-multas-umbrales-2027-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stevepb / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los montos que rigen desde enero",
+   "carrusel": [
+    {
+     "etiqueta": "Las multas",
+     "titular": "De $220.000 a $291.575",
+     "texto": "Es lo que pagará una **persona** que no presente la declaración determinativa. Para las **sociedades** sube de $440.000 a **$583.151**."
+    },
+    {
+     "etiqueta": "El delito",
+     "titular": "Nuevo piso para la evasión",
+     "texto": "La evasión simple pasa de $100 millones a **$132,5 millones** y la agravada, de $1.000 millones a **$1.325 millones**. El ajuste es anual y sigue a la **UVA**."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-hantavirus-neuquen-segundo-caso",
+   "cat": "noticias",
+   "volanta": "SALUD",
+   "titulo": "Neuquén: segundo caso de hantavirus, sin vínculo con el primero",
+   "resumen": "Es un hombre de 45 años que vive en Moquehue. Se investiga si se contagió mientras limpiaba cabañas donde aparecieron roedores.",
+   "fuente": "Telefe Rosario",
+   "url": "https://rosario.mitelefe.com/informacion-general/confirmaron-un-segundo-caso-de-hantavirus-en-neuquen-se-trata-de-un-hombre-de-45-anos-pid2575788",
+   "fecha": "2026-12-28T19:12:00-03:00",
+   "tanda": "2026-12-28-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajás al sur este verano? ¿Qué cuidados tomás?",
+    "datoLocal": "Le sirve a quien viaje a la cordillera: los dos casos son de zonas turísticas, Villa Pehuenia y San Martín de los Andes.",
+    "ideaNota": "Hablar con un infectólogo rosarino sobre cómo prevenir antes de ir a una cabaña o de campamento"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Screenshot-2026-12-28-182236-6b32d34b4db05.png",
+     "fuente": "Telefe Rosario",
+     "credito": "Telefe Rosario",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/06/23/1D8PxPcsz_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/06/22/c6WhNKdjk_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-hantavirus-neuquen-segundo-caso-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Kost9n4 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate dónde se habría contagiado",
+   "carrusel": [
+    {
+     "etiqueta": "El caso",
+     "titular": "Empezó con síntomas el 20",
+     "texto": "Consultó el **24 de diciembre** en Villa Pehuenia, pasó por Aluminé y terminó en **Zapala**. En las cabañas había roedores compatibles con el **colilargo**."
+    },
+    {
+     "etiqueta": "El primero",
+     "titular": "Un joven, en terapia",
+     "texto": "Es de **San Martín de los Andes** y lo trasladaron a Neuquén capital. Hay **tres contactos** aislados y **15 trabajadores** de salud en evaluación."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-iglesia-mesa-ludopatia",
+   "cat": "noticias",
+   "volanta": "APUESTAS",
+   "titulo": "Apuestas online: la Iglesia sigue de cerca la letra chica de la ley",
+   "resumen": "Armó una mesa técnica con especialistas y referentes del deporte para acompañar la reglamentación. El Gobierno tiene 120 días para definirla.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/28/la-iglesia-conformo-una-mesa-tecnica-para-avanzar-en-la-reglamentacion-de-la-ley-de-ludopatia/",
+   "fecha": "2026-12-28T20:34:00-03:00",
+   "tanda": "2026-12-28-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Conocés a algún chico que apueste desde el celular?",
+    "datoLocal": "La nota no trae datos de Rosario. Acá, futbolistas de Central y Newell’s participan de una campaña contra las apuestas en chicos.",
+    "ideaNota": "Preguntar en clubes y escuelas de Rosario cómo trabajan el tema con los adolescentes"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/zpgZgGsE1InDbuug5sG0-SKiszThFht0MD4KC2Q7Baw/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzkxMjIyNjc5NzczLTJydXRpNC5qZmlm",
+     "fuente": "MDZ",
+     "credito": "Conferencia Episcopal Argentina",
+     "licencia": "oficial",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/9f2c89b0123a7c624daf13f188edf0a4/adjuntos/203/imagenes/102/842/0102842413/1200x675/smart/apuestas.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-iglesia-mesa-ludopatia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: stux / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué prohíbe la ley",
+   "carrusel": [
+    {
+     "etiqueta": "La ley",
+     "titular": "Sin publicidad ni bonos",
+     "texto": "Prohíbe la **publicidad** de apuestas online en varios medios, los **bonos de bienvenida** y los patrocinios. Tampoco se podrá apostar con **tarjeta de crédito**."
+    },
+    {
+     "etiqueta": "Los controles",
+     "titular": "Verificación facial y multas",
+     "texto": "Habrá que **validar la identidad** con la cara en varios momentos. Las multas suben **50%** si hay menores y operar sin permiso puede dar de **3 a 8 años** de cárcel."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-broker-fantasma-falsa-academia",
+   "cat": "noticias",
+   "volanta": "ESTAFAS",
+   "titulo": "Falsa academia de inversiones: 11 detenidos y víctimas en Santa Fe",
+   "resumen": "Mostraban videos de famosos hechos con inteligencia artificial para captar ahorristas. Hubo 40 allanamientos entre el 22 y el 24 de diciembre.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/sociedad/como-operaba-la-banda-del-broker-fantasma-la-mayor-organizacion-descubierta-en-el-pais_625526",
+   "fecha": "2026-12-28T11:44:00-03:00",
+   "tanda": "2026-12-28-2219",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te apareció alguna vez un famoso ofreciendo inversiones?",
+    "datoLocal": "Hay víctimas en la provincia y la fiscalía de Cibercrimen de Santa Fe integra el equipo que investiga. No se mencionan casos de Rosario.",
+    "ideaNota": "Armar una guía con un especialista para reconocer un video falso de un famoso"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://images-tools.cadena3.com/tools/r/ab4cba38-1abc-40ba-b2d7-39d5e5b3750c.jpg?width=1200&height=900",
+     "fuente": "Cadena 3",
+     "credito": "Cadena 3",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-28/2026-12-28-broker-fantasma-falsa-academia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: sergeitokmakov / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate cómo captaban a las víctimas",
+   "carrusel": [
+    {
+     "etiqueta": "El engaño",
+     "titular": "Famosos que nunca hablaron",
+     "texto": "La banda usaba una supuesta **academia de negocios** y videos creados con **IA** para convencer a la gente de invertir."
+    },
+    {
+     "etiqueta": "La plata",
+     "titular": "Más de $2.000 millones",
+     "texto": "Es lo que habrían lavado con **empresas de fachada**, **criptoactivos** y cambio ilegal de divisas. Los allanamientos fueron en Buenos Aires, Mendoza y Córdoba."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-miss-monique-fans-rosario",
    "cat": "viral",
@@ -619,136 +1172,6 @@
    ]
   },
   {
-   "id": "2026-12-28-cristiano-mejor-historia-globe-soccer",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Premiaron a Cristiano como el mejor de la historia y nombró a Messi",
-   "resumen": "Fue en los Globe Soccer Awards, en Dubái. El portugués dijo que su generación, con el rosarino incluido, se retirará pronto.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/28/el-polemico-premio-que-gano-cristiano-ronaldo-y-su-llamativa-reflexion-sobre-su-retiro-y-el-de-lionel-messi/",
-   "fecha": "2026-12-28T16:06:00-03:00",
-   "tanda": "2026-12-28-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Messi o Cristiano? Te leemos",
-    "datoLocal": "El rosarino quedó en el centro de la charla: Ronaldo lo puso junto a él entre los que están por despedirse.",
-    "ideaNota": "Hacer la pregunta en la peatonal y en las canchitas de los barrios"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/6Q54UIWTSREKDKNIGXSLXK3NPM.jpg?auth=212add709fc6d1bdfecace5d7ab2ea62e270f00f0781f15511a6fd54fe6d02f3&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/2VBCS5UVUVD77KJ75HCCHTRKGY.jpg?auth=644063dd25aa99eb3da71e4150b7d1c974b98a8239e30ab9dabb5bff37f0fc7f&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e5cdd5899677177b6b720f2d204cb78b/adjuntos/204/imagenes/103/617/0103617828/1200x675/smart/818079-6.png",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-16.34.51.jpeg?w=1200&h=630&crop=1&resize=1200,630",
-     "fuente": "Diario Río Negro",
-     "credito": "AP / Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-cristiano-mejor-historia-globe-soccer-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tookapic / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá quiénes más ganaron",
-   "carrusel": [
-    {
-     "etiqueta": "El trofeo",
-     "titular": "Un diamante por cada gol",
-     "texto": "La pieza lleva **992 diamantes**, uno por gol. Cristiano cumple **42 años** en febrero y su meta es llegar a los **1.000**."
-    },
-    {
-     "etiqueta": "Los ganadores",
-     "titular": "Mbappé, el jugador del año",
-     "texto": "**Kylian Mbappé** fue el mejor de 2026 y **Lamine Yamal**, el MVP de la temporada. **Luis Enrique** ganó como entrenador y el PSG, como equipo."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-icardi-gaziantep-oferta",
-   "cat": "deporte",
-   "volanta": "FÚTBOL",
-   "titulo": "Icardi tiene una oferta para volver a jugar en Turquía",
-   "resumen": "El Gaziantep negocia con su representante para salir del fondo de la tabla. El dato es del periodista turco Güvenç Kurtar y todavía no hay acuerdo.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/deportes/2026/12/28/la-inesperada-oferta-que-recibio-mauro-icardi-para-volver-a-jugar-el-club-hace-un-esfuerzo-grande/",
-   "fecha": "2026-12-28T15:34:00-03:00",
-   "tanda": "2026-12-28-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te gustaría verlo en el fútbol argentino?",
-    "datoLocal": "Es rosarino, tiene 33 años y está sin club desde el 30 de junio.",
-    "ideaNota": "Repasar con hinchas rosarinos qué club local debería tentar a Icardi"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://img.mdzol.com/JB3kkPiGoJFZpqAoj3BcQahbwdjcTfidRUOpqdtFsPk/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2FkanVudG9zLzM3My9pbWFnZW5lcy8wMDEvODgxLzAwMDE4ODE0MzUuanBn",
-     "fuente": "MDZ",
-     "credito": "@GalatasaraySK / MDZ",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/APQJ6WSZUJD6HDFXE3NNWHMCT4.jpg?auth=0eb0fc6050ad9a699ae4e04b4f5b9e59769b92715b50712efc2b0840fab50a40&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-icardi-gaziantep-oferta-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: jorono / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo está el club que lo quiere",
-   "carrusel": [
-    {
-     "etiqueta": "El interesado",
-     "titular": "Pelea por no descender",
-     "texto": "El Gaziantep está **17°** en la liga turca, con **nueve puntos**. Lo dirige **Volkan Demirel**, que pidió **tres refuerzos**."
-    },
-    {
-     "etiqueta": "Su situación",
-     "titular": "Más de siete meses sin jugar",
-     "texto": "Su último partido oficial fue el **17 de mayo**. Después terminó su contrato con el **Galatasaray** y quedó **libre**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-hacker-cordoba-amigos-allanados",
    "cat": "noticias",
    "volanta": "CÓRDOBA",
@@ -867,71 +1290,6 @@
      "etiqueta": "El contexto",
      "titular": "281 víctimas en once meses",
      "texto": "Es el registro del observatorio **Ahora Que Sí Nos Ven** entre enero y noviembre. En el **66,5%** de los casos, el autor fue la **pareja o la expareja**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-secundaria-bonaerense-cuatro-previas",
-   "cat": "noticias",
-   "volanta": "EDUCACIÓN",
-   "titulo": "Buenos Aires vota un tope de cuatro previas en la secundaria",
-   "resumen": "El Consejo de Educación bonaerense lo trataría este martes. Quien deba más de cuatro materias tendría que recursar las que no aprobó.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/sociedad/la-reforma-de-secundaria-en-buenos-aires-se-vota-el-limite-de-materias-para-no-recursar_625686",
-   "fecha": "2026-12-28T19:33:00-03:00",
-   "tanda": "2026-12-28-2019",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Con cuántas previas se debería recursar?",
-    "datoLocal": "El cambio es solo para la provincia de Buenos Aires: no modifica las reglas de las escuelas de Rosario.",
-    "ideaNota": "Consultar a docentes y alumnos rosarinos cómo funciona acá el sistema de materias pendientes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/4a057d9d-d0ee-4caa-b2d0-c84263a12d11.jpg?width=1200&height=802",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/MC5HN32R6JCJNAOVUV5GAJKCV4.jpg?auth=de0e7aaf0288e1bf7c9eb7721efdf4c636b01672d3b0265660200af557cfa23e&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/W3JD5KEBRBF5ZJVLUFVSDH2SOA.jpg?auth=e3a4cffdb946cea8a1deb6cf48c8583722cfd43c2bf419cc1a383528847129fb&smart=true&width=1200&height=675&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-secundaria-bonaerense-cuatro-previas-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: WOKANDAPIX / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué cambia y qué no",
-   "carrusel": [
-    {
-     "etiqueta": "La propuesta",
-     "titular": "Lo aprobado no se vuelve a cursar",
-     "texto": "Ese principio se mantiene. Con **hasta cuatro** pendientes, el alumno iría a **comisiones evaluadoras** en lugar de las mesas de examen."
-    },
-    {
-     "etiqueta": "Los plazos",
-     "titular": "Puede pasar a febrero",
-     "texto": "Si los consejeros piden más tiempo, el voto se corre a **febrero**. De aprobarse, arrancaría en **2027** y regiría completo desde **2028**."
     }
    ]
   },
@@ -1627,63 +1985,6 @@
    ]
   },
   {
-   "id": "2026-12-28-milei-ascensos-fuerzas-federales",
-   "cat": "noticias",
-   "volanta": "PAÍS",
-   "titulo": "Milei a las fuerzas federales: respaldo y críticas a la Justicia",
-   "resumen": "Entregó los sables a los oficiales ascendidos y prometió apoyar a quienes actúen dentro de la ley. También cuestionó a la oposición y a sectores académicos por su mirada garantista.",
-   "fuente": "Diario Río Negro",
-   "url": "https://www.rionegro.com.ar/politica/javier-milei-encabezo-los-ascensos-de-las-fuerzas-federales-y-les-prometio-respaldo-este-gobierno-va-a-dar-la-cara-por-ustedes-4851023/",
-   "fecha": "2026-12-28T15:30:00-03:00",
-   "tanda": "2026-12-28-1820",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te sentís más seguro que hace un año?",
-    "datoLocal": "Alcanza a Gendarmería, Prefectura, Policía Federal, Policía Aeroportuaria y Servicio Penitenciario Federal.",
-    "ideaNota": "Preguntar en distintos barrios de Rosario si la gente nota cambios en la seguridad"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Javier-Milei-2026-seguridad-ascensos.jpeg?w=1200&h=630&crop=1&resize=1200,630",
-     "fuente": "Diario Río Negro",
-     "credito": "Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://elargentino.com.ar/wp-content/uploads/2026/12/milei-prometi-respaldo-a-las-fuerzas-y-apunt-contra-la-justicia.jpg",
-     "fuente": "ElArgentino.ar",
-     "credito": "ElArgentino.ar",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-milei-ascensos-fuerzas-federales-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: GRAPHICALBRAIN / Pixabay",
-     "licencia": "libre",
-     "relacion": "archivo"
-    }
-   ],
-   "carruselBajada": "Conocé los números que mencionó",
-   "carrusel": [
-    {
-     "etiqueta": "El acto",
-     "titular": "Fue en el Salón Blanco",
-     "texto": "La ceremonia se hizo este **lunes** en la **Casa Rosada**. Acompañaron al Presidente su hermana Karina y la ministra de Seguridad, **Alejandra Monteoliva**."
-    },
-    {
-     "etiqueta": "El dato",
-     "titular": "La tasa de homicidios, en 3,6",
-     "texto": "Milei destacó que en **2025** hubo **3,6 homicidios** cada 100.000 habitantes y dijo que es la cifra más baja registrada. En **2023** había sido de **4,4**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-cgt-pettovello-martes",
    "cat": "noticias",
    "volanta": "GREMIOS",
@@ -2025,177 +2326,6 @@
    ]
   },
   {
-   "id": "2026-12-28-dolar-cierre-blue-1720",
-   "cat": "ahora",
-   "volanta": "DÓLAR",
-   "titulo": "Así cerró el dólar este lunes: el blue quedó en $1.720",
-   "resumen": "En el primer día de mercado tras el ataque de Estados Unidos a Cuba, el mayorista terminó en $1.630 y el tarjeta, en $2.151,50.",
-   "fuente": "Ámbito",
-   "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-lunes-28-diciembre-n6360379",
-   "fecha": "2026-12-28T16:18:00-03:00",
-   "tanda": "2026-12-28-1720",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Ahorrás en dólares o hoy no te alcanza?",
-    "datoLocal": "Si pagás un viaje o una suscripción del exterior con tarjeta, el valor de referencia es $2.151,50.",
-    "ideaNota": "Preguntar en la peatonal Córdoba quién pudo ahorrar este año y en qué moneda"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.ambito.com/p/9dc6ef35a1f5f1b47947609dd433594b/adjuntos/239/imagenes/042/747/0042747608/dolar-blue.jpg",
-     "fuente": "Ámbito",
-     "credito": "Ámbito",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.rionegro.com.ar/wp-content/uploads/2026/11/Riesgo-pais-2.jpg",
-     "fuente": "Diario Río Negro",
-     "credito": "Diario Río Negro",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-dolar-cierre-blue-1720-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Maklay62 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá todas las cotizaciones",
-   "carrusel": [
-    {
-     "etiqueta": "Los valores",
-     "titular": "Del blue al cripto",
-     "texto": "El **blue** cerró a $1.700 para la compra y **$1.720** para la venta. El **MEP** quedó en $1.650,74, el **contado con liqui** en $1.746,41 y el cripto en $1.750,41."
-    },
-    {
-     "etiqueta": "La tarjeta",
-     "titular": "Un 30% que se puede recuperar",
-     "texto": "El dólar **tarjeta** es el oficial minorista más un recargo del **30%**. Ese extra se puede descontar del impuesto a las **Ganancias**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-extorsiones-citas-falsas-350-millones",
-   "cat": "noticias",
-   "volanta": "EXTORSIONES",
-   "titulo": "Citas falsas y amenazas: calculan que juntaron $350 millones",
-   "resumen": "Una banda atraía a hombres con perfiles truchos en páginas de contactos y después les exigía plata. Hay unas 106 denuncias; los medios hablan de 14 o 15 detenidos.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/una-banda-extorsionaba-a-hombres-que-buscaban-encuentros-sexuales-recaudaron-350-millones_625468",
-   "fecha": "2026-12-28T08:45:00-03:00",
-   "tanda": "2026-12-28-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Qué harías si te llega un mensaje así? ¿Denunciarías?",
-    "datoLocal": "Las citas se prometían en domicilios de Rosario. La investigación es de la Unidad Fiscal de Cibercrimen local.",
-    "ideaNota": "Entrevistar al fiscal Matías Ocariz sobre cómo guardar pruebas y dónde denunciar una extorsión"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/b1c51013-a2d6-4e57-ab74-d7ce68522e66.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/e01ba31959f3283d9bda25154d6e824e/adjuntos/203/imagenes/103/612/0103612058/whatsapp-image-2026-12-24-at-130857.jpeg",
-     "fuente": "La Capital",
-     "credito": "La Capital",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/25/GLuL23HGz_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Gentileza / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-extorsiones-citas-falsas-350-millones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: FunkyFocus / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé cómo operaba la banda",
-   "carrusel": [
-    {
-     "etiqueta": "La maniobra",
-     "titular": "Decían ser de Los Monos",
-     "texto": "Usaban **datos personales** y fotos de las casas sacadas de internet para asustar. El pedido habitual era de **$400 mil**, con la amenaza de contarle todo a la **familia** o al trabajo."
-    },
-    {
-     "etiqueta": "La causa",
-     "titular": "Este martes, audiencia en Rosario",
-     "texto": "La Fiscalía apuntaría a unos **45 hechos** en el arranque. Entre los señalados hay **presos** y ex convictos. El consejo oficial: **no pagar** y hacer la denuncia."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-banda-la-empresa-13-imputados",
-   "cat": "noticias",
-   "volanta": "JUDICIALES",
-   "titulo": "Imputaron a 13 personas por fraudes con tarjetas en Rosario",
-   "resumen": "La Fiscalía las acusa de asociación ilícita. Según la investigación, compraban datos de tarjetas ajenas por Telegram; la causa también incluye un homicidio de 2020.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/sociedad/imputaron-a-13-personas-por-integrar-una-banda-vinculada-a-fraudes-homicidios-y-narcotrafico_625574",
-   "fecha": "2026-12-28T13:47:00-03:00",
-   "tanda": "2026-12-28-1620",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Te usaron la tarjeta alguna vez para una compra que no hiciste?",
-    "datoLocal": "La investigación abarca Rosario, Funes y Roldán. Los comercios que vendían con link de pago terminaban con la pérdida.",
-    "ideaNota": "Consultar a comerciantes de Rosario cómo verifican una venta con link de pago"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/5a982f4b-f507-4226-b557-edcb5e28a232.jpg?width=1200&height=740",
-     "fuente": "Cadena 3 Rosario",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-banda-la-empresa-13-imputados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Mohamed_hassan / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo era la maniobra",
-   "carrusel": [
-    {
-     "etiqueta": "La acusación",
-     "titular": "Compras con tarjetas de otros",
-     "texto": "Hacían pedidos con **identidades falsas** y pagaban por **link**, mientras el titular no se enteraba. A dos de los acusados les atribuyen **47 hechos**."
-    },
-    {
-     "etiqueta": "Cómo sigue",
-     "titular": "Seis, presos hasta mayo",
-     "texto": "Quedaron en **prisión preventiva** hasta el **31 de mayo de 2027**. Otra acusada está en domiciliaria y varios siguen en libertad con reglas. Todavía **no hay condena** en esta causa."
-    }
-   ]
-  },
-  {
    "id": "2026-12-28-rosario-costanera-norte-playas-rio-alto",
    "cat": "noticias",
    "volanta": "COSTANERA NORTE",
@@ -2265,79 +2395,6 @@
      "etiqueta": "Lo que viene",
      "titular": "Un verano con el agua alta",
      "texto": "El INA calcula que seguirá subiendo en **enero** y que estará cerca o por encima de los **5 metros** casi toda la temporada, por el agua que llega de Brasil y Paraguay."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-tarragona-lanus-newells",
-   "cat": "deporte",
-   "volanta": "NEWELL’S",
-   "titulo": "Tarragona se aleja de Newell’s: Lanús lo tendría casi cerrado",
-   "resumen": "El goleador de Unión, que estaba en la mira leprosa, habría acordado por dos años con Lanús. Falta la firma y en Santa Fe todavía quieren retenerlo.",
-   "fuente": "Aire de Santa Fe",
-   "url": "https://www.airedesantafe.com.ar/deportes/se-despide-union-cristian-tarragona-tiene-casi-todo-acordado-jugar-lanus-n681553",
-   "fecha": "2026-12-28T10:35:00-03:00",
-   "tanda": "2026-12-28-1520",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A qué delantero traerías a Newell’s?",
-    "datoLocal": "Newell’s lo seguía para el equipo de Berizzo, pero Lanús se adelantó en la negociación.",
-    "ideaNota": "Preguntarles a hinchas en el Parque qué nueve quieren para el Apertura"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/3950961923b2121eb6c701283125ac68/adjuntos/268/imagenes/003/981/0003981399/1200x0/smart/tarragonajpg.jpeg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/514793aa2410204cf5684eb03d542878/adjuntos/268/imagenes/003/975/0003975997/1200x675/smart/gol-tarragona-penal-union-vs-velez-2.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/91af5ab94e99a0ebdfa0d06f9ed4716f/adjuntos/204/imagenes/103/462/0103462920/tarragonajpg.png",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lt10.com.ar/multimedia/in1798468746230.jpeg",
-     "fuente": "LT10",
-     "credito": "LT10",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-tarragona-lanus-newells-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: derJani / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de cómo quedó la negociación",
-   "carrusel": [
-    {
-     "etiqueta": "El pase",
-     "titular": "Libre y por dos años",
-     "texto": "Lo adelantó el periodista **Nicolás Bozza**: llegaría a Lanús **con el pase en su poder** y con contrato por **dos años**. Todavía no es oficial."
-    },
-    {
-     "etiqueta": "La otra campana",
-     "titular": "Unión no se rinde",
-     "texto": "El contrato vence el **31 de diciembre**. Este lunes el delantero **se entrenó en Santa Fe** y el club seguía buscando un acuerdo para que se quede."
     }
    ]
   },
@@ -2452,70 +2509,6 @@
      "etiqueta": "Cómo ayudar",
      "titular": "Ropa, calzado y colchones",
      "texto": "Se puede llevar todo a **Los Andes 3244**. También reciben dinero en el alias **Maria.442m** y coordinan al **3417409876**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28-gaucha-mala-chamame-viral",
-   "cat": "viral",
-   "volanta": "VIRAL",
-   "titulo": "Corta el pasto, recita chamamé y la rompe: es la “Gaucha Mala”",
-   "resumen": "Camila Horczuk tiene 28 años, trabaja de jardinera con su mamá y se hizo conocida en redes por sus versos.",
-   "fuente": "Los Andes",
-   "url": "https://www.losandes.com.ar/por-las-redes/la-historia-la-gaucha-mala-tiene-28-anos-corta-pasto-vivir-y-es-furor-redes-recitar-versos-chamame-n6019408",
-   "fecha": "2026-12-28T13:58:00-03:00",
-   "tanda": "2026-12-28-1422",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿A qué personaje de Rosario habría que hacer viral?",
-    "datoLocal": "Es de Santo Tomé, Corrientes, y vive en Buenos Aires. En el Litoral el chamamé es de la casa.",
-    "ideaNota": "Buscar recitadores y músicos de chamamé en los barrios de Rosario"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.losandes.com.ar/p/01c66b37a518506d3864f739216f9781/adjuntos/368/imagenes/100/779/0100779852/1200x675/smart/camila-horczuk-la-gaucha-mala.jpg",
-     "fuente": "Los Andes",
-     "credito": "Los Andes",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://elterritorio-s3.cdn.net.ar/s3i233/2025/11/elterritorio/images/02/34/70/2347057_7d89da740779f5efaddf0bb93a2636652525f97f9b4147cafecee84a8b031a78/lg.webp?_v=v3-610",
-     "fuente": "El Territorio",
-     "credito": "El Territorio",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-28/2026-12-28-gaucha-mala-chamame-viral-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "video": {
-    "url": "https://www.instagram.com/reel/DgBf-fSRb-r/",
-    "plataforma": "Instagram",
-    "autor": "@gauchamala.jardines",
-    "credito": "Video: @gauchamala.jardines en Instagram",
-    "nota": "Reel de la cuenta de la protagonista, insertado en la nota de Los Andes"
-   },
-   "carruselBajada": "Conocé su historia y mirá sus versos",
-   "carrusel": [
-    {
-     "etiqueta": "Quién es",
-     "titular": "Bordeadora de día, versos después",
-     "texto": "Camila se gana la vida con el **mantenimiento de parques y jardines**, junto a su mamá. Su familia se mudó a Buenos Aires en **2011**."
-    },
-    {
-     "etiqueta": "El fenómeno",
-     "titular": "De Corrientes a todo el país",
-     "texto": "Nació en **Santo Tomé** y viaja seguido a **Corrientes, Misiones y Chaco**. En sus cuentas mezcla la ropa gaucha, el **chamamé** y el laburo de todos los días."
     }
    ]
   },
