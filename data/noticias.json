@@ -1,7 +1,356 @@
 {
- "actualizado": "2026-12-29T08:19:08-03:00",
- "tanda": "2026-12-29-0819",
+ "actualizado": "2026-12-29T09:19:27-03:00",
+ "tanda": "2026-12-29-0919",
  "items": [
+  {
+   "id": "2026-12-29-ruta-a012-ley-convenio",
+   "cat": "noticias",
+   "volanta": "A012",
+   "titulo": "Ya es ley: Santa Fe queda a cargo de la A012, el anillo de Rosario",
+   "resumen": "Salió publicada la norma 14.508, que respalda el acuerdo con Nación para que la Provincia maneje, repare y mantenga la ruta que rodea el Gran Rosario.",
+   "fuente": "Mirador Provincial",
+   "url": "https://www.miradorprovincial.com/2026/12/29/santa-fe-oficializo-la-ley-que-avala-el-convenio-para-obras-y-gestion-de-la-ruta-a012/",
+   "fecha": "2026-12-29T08:25:00-03:00",
+   "angulo": {
+    "pregunta": "¿Cómo está hoy el tramo de la A012 que usás?",
+    "datoLocal": "La ruta tiene 67 kilómetros: une la 9 con la 11, cruza la 33 y la 34, y pasa por Roldán y San Lorenzo.",
+    "ideaNota": "Recorrer la A012 con un camionero y mostrar qué tramos ya se arreglaron"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/10/05/k5oJKMw9i_1300x655__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "El Litoral",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/7bc5257c9c90bd9bcea730784672c6db/adjuntos/203/imagenes/103/560/0103560443/ruta-a012-2.jpeg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.unosantafe.com.ar/p/2fa13465899e7fcf80d0e085c5626a21/adjuntos/204/imagenes/103/285/0103285789/ruta-ao12-3.jpg?2026-07-22-08-21-37",
+     "fuente": "Uno Santa Fe",
+     "credito": "Gentileza / Uno Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/6a897fc2539d597aabc5c015b1612566/adjuntos/204/imagenes/103/285/0103285768/ruta-ao12-2.jpg",
+     "fuente": "Uno Santa Fe",
+     "credito": "Gentileza / Uno Santa Fe",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-ruta-a012-ley-convenio-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Schwoaze / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué cambia en la ruta",
+   "carrusel": [
+    {
+     "etiqueta": "La ley",
+     "titular": "El respaldo que faltaba",
+     "texto": "Se publicó el **lunes 28** en el Boletín Oficial. Avala el convenio firmado en julio, por el que la Provincia administra la ruta durante **20 años** con fondos propios."
+    },
+    {
+     "etiqueta": "Las obras",
+     "titular": "También se viene la 17s",
+     "texto": "La Provincia anunció arreglos en la ruta **17s**, entre **Fuentes y la A012**. La reparación de la A012 ya había empezado, con frentes en Roldán y San Lorenzo."
+    }
+   ],
+   "tanda": "2026-12-29-0919",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-parana-segundo-pico-10-enero",
+   "cat": "alerta",
+   "volanta": "CRECIDA",
+   "titulo": "El Paraná tendría otro pico cerca del 10 de enero, según la Provincia",
+   "resumen": "El dato salió de la última reunión de gabinete del año, que Pullaro encabezó en Rosario. A la altura de Corrientes el río empezó a estabilizarse.",
+   "fuente": "Mirador Provincial",
+   "url": "https://www.miradorprovincial.com/2026/12/29/el-gabinete-santafesino-evaluo-el-impacto-de-el-nino-y-preve-un-nuevo-pico-del-parana-para-el-10-de-enero/",
+   "fecha": "2026-12-29T08:08:00-03:00",
+   "angulo": {
+    "pregunta": "¿Cómo se ve el río en tu zona? Mandanos tu foto",
+    "datoLocal": "En Rosario el Paraná estaba el lunes en 5,07 metros, a 18 centímetros del nivel de evacuación. La fecha del pico es para la zona de Santa Fe capital.",
+    "ideaNota": "Ir a la costa de Rosario y Villa Gobernador Gálvez a ver cómo se preparan los vecinos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.ellitoral.com/images/2026/12/28/d73lMVChf_870x580__1.jpg",
+     "fuente": "El Litoral",
+     "credito": "Fernando Nicola / El Litoral",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/bastia-y-pullarojpg-1024x576.jpg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/09/super-nino-1-rio-parana-1024x576.jpeg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/images-51-1.jpeg",
+     "fuente": "Infocielo",
+     "credito": "Infocielo",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-parana-segundo-pico-10-enero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Peggychoucair / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué rutas piden precaución",
+   "carrusel": [
+    {
+     "etiqueta": "Las rutas",
+     "titular": "Ojo si viajás a Santa Fe",
+     "texto": "Piden manejar con cuidado en el puente del **arroyo Colastiné**, en la autopista, y en la **ruta 1** cerca de Saladero Cabal. En la 11 y la 34 el agua ya se retiró."
+    },
+    {
+     "etiqueta": "La luz",
+     "titular": "Por qué cortan el servicio",
+     "texto": "La **EPE** corta de forma preventiva cuando el agua se acerca al nivel de evacuación, para evitar **electrocuciones**. Se esperan lluvias **por encima de lo normal**."
+    }
+   ],
+   "tanda": "2026-12-29-0919",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-parque-del-sur-adolescente-detenido",
+   "cat": "noticias",
+   "volanta": "SANTA FE",
+   "titulo": "Quedó detenido un chico de 14 por el golpe a un nene de 12",
+   "resumen": "Se presentó el lunes a la noche con su abogado. La víctima sigue en terapia intensiva, con respirador y pronóstico reservado, tras el ataque en el Parque del Sur.",
+   "fuente": "Aire de Santa Fe",
+   "url": "https://www.airedesantafe.com.ar/policiales/quedo-detenido-el-adolescente-14-anos-senalado-la-agresion-al-nene-que-sufrio-una-fractura-craneo-el-parque-del-sur-n681657",
+   "fecha": "2026-12-29T08:21:00-03:00",
+   "angulo": {
+    "pregunta": "¿Qué hace falta para que un picado no termine en violencia?",
+    "datoLocal": "Fue el domingo a la tarde en una cancha pública de la ciudad de Santa Fe. La audiencia está prevista para este miércoles.",
+    "ideaNota": "Hablar con profes de clubes de barrio de Rosario sobre cómo frenan las peleas entre chicos"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.unosantafe.com.ar/p/49a8b4c62abeb79aa548bc266c72c896/adjuntos/204/imagenes/103/618/0103618459/playon-parque-del-sur.jpg?2026-12-29-06-57-24",
+     "fuente": "Uno Santa Fe",
+     "credito": "Gentileza / Uno Santa Fe",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/edf15bb442815c48d794c3b8df4f2f81/adjuntos/268/imagenes/003/798/0003798614/1200x675/smart/comisaria-n-11-santa-fe.jpeg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Maiquel Torcatt / Aire Digital",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/8d7a6361fe99465130ad6bb7baf3eebe/adjuntos/268/imagenes/003/917/0003917401/1200x675/426x359:446x379/parque-del-sur-lago-el-quilla_dsc01465_mth_1200.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Maiquel Torcatt / Aire Digital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.airedesantafe.com.ar/p/189ec679c2a3ae39b31d54e756e286a1/adjuntos/268/imagenes/003/982/0003982049/1200x0/735x252:755x272/hospital-ninos-alassia.jpg",
+     "fuente": "Aire de Santa Fe",
+     "credito": "Aire Digital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-parque-del-sur-adolescente-detenido-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mspark0 / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué dice la defensa",
+   "carrusel": [
+    {
+     "etiqueta": "El nene",
+     "titular": "Lo operaron de la cabeza",
+     "texto": "Tiene **12 años** y sufrió una **fractura de cráneo** mientras jugaba al fútbol. Está internado en el **Hospital Alassia** de Santa Fe."
+    },
+    {
+     "etiqueta": "La causa",
+     "titular": "La defensa niega que fuera planeado",
+     "texto": "El abogado dijo a **LT10** que el chico está arrepentido, que no se conocían y que él también fue golpeado. La causa es, por ahora, **tentativa de homicidio**."
+    }
+   ],
+   "tanda": "2026-12-29-0919",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-shoppings-ventas-octubre",
+   "cat": "noticias",
+   "volanta": "CONSUMO",
+   "titulo": "Los shoppings venden más: cuarto mes seguido en alza",
+   "resumen": "En octubre crecieron 8,2% contra un año atrás, descontada la inflación, según el Indec. Los supermercados, en cambio, siguen en baja.",
+   "fuente": "La Capital",
+   "url": "https://www.lacapital.com.ar/economia/los-shoppings-recuperan-terreno-y-se-acercan-revertir-perdidas-del-ano-n10299969.html",
+   "fecha": "2026-12-28T20:28:00-03:00",
+   "angulo": {
+    "pregunta": "¿Comprás en el shopping, en el centro o en tu barrio?",
+    "datoLocal": "La región Pampeana, que incluye a Santa Fe, facturó $159.063 millones en octubre: 25% más que un año antes, sin descontar inflación.",
+    "ideaNota": "Comparar el movimiento de un shopping y de una peatonal de Rosario en la semana de Año Nuevo"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/82f95f980dd55aa0afe041279906e95a/adjuntos/203/imagenes/102/386/0102386369/1200x675/smart/shopping-2jpg.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosario3.com/__export/1798495084205/sites/rosario3/img/2026/12/28/inflacixn_compras_canasta_bxsica-3566.jpg_1825222445.jpg",
+     "fuente": "Rosario3",
+     "credito": "Rosario3",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://statics.forbesargentina.com/2026/11/6b0746b06f614.jpg",
+     "fuente": "Forbes Argentina",
+     "credito": "Taras Chaban / Pexels",
+     "licencia": "medio",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-shoppings-ventas-octubre-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: AntiM_photography / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá qué rubros empujaron la suba",
+   "carrusel": [
+    {
+     "etiqueta": "Los rubros",
+     "titular": "Salidas y ropa deportiva, arriba",
+     "texto": "La facturación de **diversión** subió **53%** y la de **ropa deportiva, 49,6%**, sin descontar inflación. Solo cayeron los electrónicos y electrodomésticos."
+    },
+    {
+     "etiqueta": "El año",
+     "titular": "Casi empatados con 2025",
+     "texto": "Entre enero y octubre los shoppings quedaron apenas **0,1% abajo** del año pasado. Los supermercados acumulan una caída de **2,8%**."
+    }
+   ],
+   "tanda": "2026-12-29-0919",
+   "soloRedes": false,
+   "primicia": false
+  },
+  {
+   "id": "2026-12-29-tagliafico-album-hinchas",
+   "cat": "viral",
+   "volanta": "VIRAL",
+   "titulo": "Tagliafico subió fotos y tres hinchadas se lo empezaron a disputar",
+   "resumen": "El defensor compartió un álbum de sus vacaciones sin decir nada de su futuro. Los comentarios se llenaron de pedidos de Independiente, River y Boca.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/29/el-album-de-tagliafico-que-hizo-furor-el-pedido-de-los-hinchas-de-river-e-independiente-paredes-en-el-gta-6-y-el-detalle-indiscreto/",
+   "fecha": "2026-12-28T21:02:00-03:00",
+   "angulo": {
+    "pregunta": "¿En qué club argentino te gustaría verlo?",
+    "datoLocal": "Son pedidos de hinchas: en la publicación no hay ningún anuncio ni pista sobre un pase.",
+    "ideaNota": "Preguntar en la peatonal a qué jugador de la Selección traerían a Central o a Newell’s"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/QRG3C4ZCS5EBPJ7CPGLVCI64K4.png?auth=59c1ec94f63cbf7e63cf6bcebbb147e788c308dd67b85ea5a3d2d90187b2f459&smart=true&width=900&height=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "@tagliafico3 en Instagram",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/K54HETSWBVAORKYSDRANNSCKKY.png?auth=7c7b4caff47cdc77c4c76d581e793db8c37d1290781473ad6a276f359cf91574&smart=true&width=900&height=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "@tagliafico3 en Instagram",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.infobae.com/resizer/v2/VVDGCXAHBJBVTCYT2OIKAK2JLQ.jpg?auth=e9d2842df5e792ea9adf57bc32755e895b3b21448fc6b515240238e2d641ade1&smart=true&width=900&height=1200&quality=85",
+     "fuente": "Infobae",
+     "credito": "@tagliafico3 en Instagram",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-tagliafico-album-hinchas-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: jarmoluk / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí el chiste con Paredes",
+   "carrusel": [
+    {
+     "etiqueta": "El posteo",
+     "titular": "Diez fotos y ni una pista",
+     "texto": "Mostró sus vacaciones con su pareja, **Carolina Calvagni**. Los del Rojo le reclamaron **lealtad** y los de River lo tentaron con la **Copa Libertadores**."
+    },
+    {
+     "etiqueta": "Las bromas",
+     "titular": "¿Paredes está en el GTA 6?",
+     "texto": "Una de las imágenes es una captura del **GTA 6**. Muchos le encontraron parecido a un personaje con **Leandro Paredes**, el capitán de Boca."
+    }
+   ],
+   "tanda": "2026-12-29-0919",
+   "soloRedes": false,
+   "primicia": false
+  },
   {
    "id": "2026-12-29-rosario-comedores-demanda",
    "cat": "noticias",
@@ -272,136 +621,6 @@
      "etiqueta": "El costo",
      "titular": "Lo que deja de entrar al Estado",
      "texto": "La estimación es de **US$ 415 millones** en 2027 y **US$ 1.224 millones** en 2028. Desde el sector piden que la baja sea **más rápida**."
-    }
-   ],
-   "tanda": "2026-12-29-0819",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-exportaciones-petroleo-supera-soja",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "El petróleo le ganó a la harina de soja como producto exportado",
-   "resumen": "Entre enero y octubre el crudo sumó US$ 8.922 millones y dejó atrás a la harina y los pellets, con US$ 8.816 millones, según un estudio de la Universidad Austral.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/agro/agro-energia-y-mineria-el-nuevo-mapa-exportador-las-provincias-n10299696.html",
-   "fecha": "2026-12-29T06:15:00-03:00",
-   "angulo": {
-    "pregunta": "¿De qué va a vivir la región en diez años?",
-    "datoLocal": "La región pampeana pasó de aportar 78,3% a 69,3% de las exportaciones en once años. El agro sigue primero, con 57,3% del total del país.",
-    "ideaNota": "Hablar con trabajadores del cordón industrial sobre cómo ven el futuro de los puertos"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/57b342096b9aa6ae444fc04dda4ae1c4/adjuntos/203/imagenes/103/617/0103617920/1200x675/smart/barco-rio-parana-barco-cargado.jpg",
-     "fuente": "La Capital",
-     "credito": "Leonardo Vincenti / La Capital",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/SYGBAMY3HVFYLO3FOZPI6ZTNOY.JPG?auth=26400c6fbe3091ec9d2f74dbbdf70e7fb624b7bc40760169d4e3bed10aa481d1&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/ODGKFLBCV5BWHG55FNKBQYRDTI.JPG?auth=6440489746a8559314f1218db0499195e52f405cb1c984dc202bf31fe3908a0d&smart=true&width=350&height=230&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-exportaciones-petroleo-supera-soja-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: analogicus / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Descubrí qué región crece más rápido",
-   "carrusel": [
-    {
-     "etiqueta": "El salto",
-     "titular": "La Patagonia duplicó su peso",
-     "texto": "Pasó del **8,1%** al **18%** de lo que exportan las regiones entre 2015 y 2026, con Neuquén a la cabeza. Las ventas de crudo crecieron **64,7%** en un año."
-    },
-    {
-     "etiqueta": "El total",
-     "titular": "Más ventas y menos compras afuera",
-     "texto": "El país exportó **US$ 87.328 millones** en diez meses, **22,1%** más. Las importaciones cayeron 2,9% y el saldo a favor fue de **US$ 24.567 millones**."
-    }
-   ],
-   "tanda": "2026-12-29-0819",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-fonplata-prestamo-250-millones",
-   "cat": "noticias",
-   "volanta": "ECONOMÍA",
-   "titulo": "Otros US$ 250 millones para llegar al vencimiento del 9 de enero",
-   "resumen": "Los aprobó Fonplata y entrarían el 6 de enero. Tres días después, el Gobierno tiene que pagar unos US$ 4.500 millones a los bonistas.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/caputo-suma-otros-us250-millones-de-un-organismo-regional-para-pagar-la-deuda-nid28122026/",
-   "fecha": "2026-12-28T18:48:00-03:00",
-   "angulo": {
-    "pregunta": "¿Te preocupa la deuda o ya ni la seguís?",
-    "datoLocal": "El pago a los bonistas es el sábado 9 de enero, en plena temporada de vacaciones: es la fecha a mirar para quien siga el dólar.",
-    "ideaNota": "Pedirle a un economista rosarino que explique en un minuto qué es un vencimiento"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/files-argentinas-minister-of-economy-luis-caputo-YTHAWBKL25BBVJOV77VIB4I5AY.jpg?auth=c051e5625e254fdb426b63715c3b9967c2dbd6cee653eb6d339ee458307c8b2d&width=1200&height=800&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Emiliano Lasalvia / AFP",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/5SUH3DN7MJC4RMXQDFSHSU7DDE.JPG?auth=2459b3f103c4373591800c25e02287b77dc03ea79794a3970684ebb9929f8fee&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Agustín Marcarian / Reuters",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.argentina.gob.ar/sites/default/files/mf_el_ministro_luis_caputo_2017_08_28.jpg",
-     "fuente": "Argentina.gob.ar",
-     "credito": "Ministerio de Finanzas (2017)",
-     "licencia": "oficial",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-fonplata-prestamo-250-millones-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: PublicDomainPictures / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate de dónde salen los dólares",
-   "carrusel": [
-    {
-     "etiqueta": "El préstamo",
-     "titular": "Reemplaza a una garantía",
-     "texto": "Fonplata había aprobado en septiembre una **garantía** por el mismo monto. Ahora será un **crédito directo**, atado al programa de apoyo al **RIGI**."
-    },
-    {
-     "etiqueta": "La cuenta",
-     "titular": "Lo que ya se juntó",
-     "texto": "Con este giro, los organismos habrán aportado unos **US$ 1.550 millones**. El Tesoro tenía **US$ 2.243 millones** depositados en el Banco Central al 23 de diciembre."
     }
    ],
    "tanda": "2026-12-29-0819",
@@ -783,128 +1002,6 @@
    "primicia": false
   },
   {
-   "id": "2026-12-29-prefectura-archivo-alturas-rios",
-   "cat": "noticias",
-   "volanta": "EL PARANÁ",
-   "titulo": "En plena crecida, falta el archivo del río en la web de Prefectura",
-   "resumen": "La serie de alturas del puerto de Santa Fe se corta el 18 de diciembre. El organismo dijo que trabaja en la página para restablecerla.",
-   "fuente": "Mirador Provincial",
-   "url": "https://www.miradorprovincial.com/2026/12/28/prefectura-dejo-de-publicar-los-archivos-historicos-de-las-alturas-de-los-rios-que-paso-con-los-registros/",
-   "fecha": "2026-12-28T17:46:00-03:00",
-   "angulo": {
-    "pregunta": "¿Dónde mirás vos la altura del río?",
-    "datoLocal": "El faltante se detectó en los datos de Santa Fe. En Rosario, el lunes el Paraná marcaba 5,07 metros, a 18 centímetros del nivel de evacuación.",
-    "ideaNota": "Mostrar cómo se mide el río en el puerto de Rosario y quién toma el dato"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/28/88hHLN9bQ_1300x655__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Manuel Fabatía / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/28/NljVDtu9v_870x580__1.jpg",
-     "fuente": "El Litoral",
-     "credito": "Manuel Fabatía / El Litoral",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/11/crecida-rio-parana-rosario-2026-4.jpeg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-prefectura-archivo-alturas-rios-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Peggychoucair / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Conocé dónde más buscar el dato",
-   "carrusel": [
-    {
-     "etiqueta": "Qué falta",
-     "titular": "Diez días sin historial",
-     "texto": "Lo posterior al **18 de diciembre** no se puede **ver ni descargar**. La nota no precisa por qué dejó de actualizarse."
-    },
-    {
-     "etiqueta": "La alternativa",
-     "titular": "El INA también lleva registros",
-     "texto": "El **Instituto Nacional del Agua** publica la altura media diaria en su sistema de alerta. Para Santa Fe, la serie consultada llegaba al **19 de diciembre**."
-    }
-   ],
-   "tanda": "2026-12-29-0720",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-colegios-privados-contribuciones-2027",
-   "cat": "noticias",
-   "volanta": "EDUCACIÓN",
-   "titulo": "Colegios privados: siguen con cargas más bajas hasta fines de 2027",
-   "resumen": "El Gobierno prorrogó un año el régimen especial de contribuciones patronales. Argumentó que sacarlo podía terminar en aumentos de cuota.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/29/el-gobierno-extendio-el-regimen-que-exime-a-los-colegios-privados-de-pagar-contribuciones-patronales/",
-   "fecha": "2026-12-29T04:34:00-03:00",
-   "angulo": {
-    "pregunta": "¿Cuánto pesa la cuota del colegio en tu casa?",
-    "datoLocal": "La norma vale para todo el país, así que incluye a los privados de Rosario incorporados a la enseñanza oficial. No fija ni congela cuotas.",
-    "ideaNota": "Preguntar en colegios de Rosario con qué cuota arrancan el ciclo 2027"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/NAGUDFR4RZBOHD5RVD2EDM3GKU.png?auth=5d22775e898c2c04a925e09c9d6bb459f1a8704c7cac4b7a8c96f47c182788d9&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Imagen ilustrativa / Infobae",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/1add9e9e479b2f39e1409c6ad8408350/adjuntos/203/imagenes/030/697/0030697133/1200x675/smart/colegios-privadosjpg.jpg",
-     "fuente": "La Capital",
-     "credito": "La Capital / Archivo",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-colegios-privados-contribuciones-2027-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: klimkin / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué dice el decreto",
-   "carrusel": [
-    {
-     "etiqueta": "La medida",
-     "titular": "Un año más, desde el 1° de enero",
-     "texto": "El **Decreto 1533/2026** mantiene las alícuotas anteriores a la **Ley 27.541** hasta el **31 de diciembre de 2027**."
-    },
-    {
-     "etiqueta": "El motivo",
-     "titular": "El temor: que lo paguen las familias",
-     "texto": "Según el Gobierno, volver al régimen general subiría los **costos laborales**. El traslado a la **cuota** golpearía a escuelas **sin subsidio** o con aporte parcial."
-    }
-   ],
-   "tanda": "2026-12-29-0720",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
    "id": "2026-12-29-inflacion-diciembre-alphacast",
    "cat": "noticias",
    "volanta": "PRECIOS",
@@ -955,63 +1052,6 @@
      "etiqueta": "Lo que subió",
      "titular": "Las bebidas, contra la corriente",
      "texto": "Bebidas e infusiones treparon **4,8%**. El promedio de alimentos aumentó **0,3%**. El piso que registró Alphacast desde **2013** es **1,4%** mensual."
-    }
-   ],
-   "tanda": "2026-12-29-0720",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-villa-constitucion-cuota-alimentaria-dolares",
-   "cat": "noticias",
-   "volanta": "FALLO",
-   "titulo": "Villa Constitución: un juez fijó una cuota alimentaria en dólares",
-   "resumen": "Serán US$ 615 por mes para la hija de un hombre despedido. La plata sale de su indemnización, que ya estaba retenida.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/la-justicia-fijo-una-cuota-alimentaria-en-dolares-y-explico-los-motivos/",
-   "fecha": "2026-12-28T19:38:00-03:00",
-   "angulo": {
-    "pregunta": "¿Te parece bien que una cuota alimentaria se fije en dólares?",
-    "datoLocal": "Lo resolvió el Juzgado de Familia de Villa Constitución. El fallo menciona la ola de despidos y un desempleo local superior al 10,4%.",
-    "ideaNota": "Consultar a abogados de familia de Rosario si este criterio puede repetirse"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/dolares-cuota-1.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/fiscalia-villa-constitucion.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-villa-constitucion-cuota-alimentaria-dolares-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: pasja1000 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate cómo se va a pagar",
-   "carrusel": [
-    {
-     "etiqueta": "Los pagos",
-     "titular": "De febrero de 2027 a febrero de 2028",
-     "texto": "La cuota se cobra el día **10** de cada mes. Se suman **US$ 307,50** por aguinaldo en **junio y diciembre** de 2027."
-    },
-    {
-     "etiqueta": "El dinero",
-     "titular": "Una parte en pesos, el resto en dólares",
-     "texto": "La madre recibe **$6,5 millones** de forma directa. Otros **$14,8 millones** se pasan a dólares y quedan en una **cuenta judicial**."
     }
    ],
    "tanda": "2026-12-29-0720",
