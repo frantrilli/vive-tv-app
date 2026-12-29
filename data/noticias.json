@@ -1,7 +1,438 @@
 {
- "actualizado": "2026-12-29T14:23:16-03:00",
- "tanda": "2026-12-29-1423",
+ "actualizado": "2026-12-29T15:21:19-03:00",
+ "tanda": "2026-12-29-1521",
  "items": [
+  {
+   "id": "2026-12-29-aeropuerto-rosario-cese-30",
+   "cat": "ahora",
+   "volanta": "AEROPUERTO",
+   "titulo": "Aeropuerto de Rosario: trabajadores van al cese este miércoles",
+   "resumen": "También para el de Sauce Viejo. ATE le reclama a la Provincia por contratos vencidos y horas extras impagas. La nota no aclara si habrá vuelos afectados.",
+   "fuente": "La Voz de Rosario",
+   "url": "https://lavozderosario.com/aeropuertos-de-rosario-y-sauce-viejo-trabajadores-resolvieron-declararse-en-asamblea-permanente-y-convocar-a-una-jornada-de-protesta/",
+   "fecha": "2026-12-29T13:50:00-03:00",
+   "tanda": "2026-12-29-1521",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Viajás en estos días desde Rosario? Contanos si te cambiaron algo",
+    "datoLocal": "Si volás el miércoles 30 desde Rosario, consultá antes con la aerolínea: a las 10 hay asamblea y conferencia de prensa en el aeropuerto",
+    "ideaNota": "Ir a la asamblea de las 10 en el aeropuerto y hablar con trabajadores y pasajeros"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://lavozderosario.com/wp-content/uploads/2026/12/aeropuerto-sauce-viejo-compressed.jpg",
+     "fuente": "La Voz de Rosario",
+     "credito": "La Voz de Rosario",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/ff47b048e4f00f6f5a981ce9818c1362/adjuntos/203/imagenes/103/466/0103466357/1200x675/smart/a7117d82-0f74-4df4-acfa-dc4a095d975a.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e5e8a8cec3034f834fd6f2c12828d5f6/adjuntos/203/imagenes/103/055/0103055627/80607100.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-aeropuerto-rosario-cese-30-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: ClickerHappy / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate qué reclaman y a qué hora",
+   "carrusel": [
+    {
+     "etiqueta": "Qué piden",
+     "titular": "Más de 1.600 horas extras sin cobrar",
+     "texto": "Es lo que ATE dice que se adeuda de **2026**. Suma contratos vencidos en **Sauce Viejo**, un suplemento por tarea y **siete pedidos de traslado** sin avances."
+    },
+    {
+     "etiqueta": "Miércoles 30",
+     "titular": "Asamblea a las 10 en Rosario",
+     "texto": "Será en el aeropuerto **Islas Malvinas**, con conferencia de prensa. El personal quedó en **asamblea permanente** y dice que la Provincia no le respondió."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-cgt-pettovello-mesa-trabajo",
+   "cat": "noticias",
+   "volanta": "GREMIOS",
+   "titulo": "La CGT y Pettovello armarán una mesa de trabajo tras la reunión",
+   "resumen": "Fue el primer encuentro de este tipo en tres años. Quedaron en volver a hablar en febrero, sin medidas concretas por ahora.",
+   "fuente": "El Ciudadano",
+   "url": "https://elciudadanoweb.com/pettovello-recibio-a-la-cupula-de-la-cgt-y-acordo-una-mesa-de-trabajo/",
+   "fecha": "2026-12-29T14:49:00-03:00",
+   "tanda": "2026-12-29-1521",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Creés que esta mesa puede mejorar los sueldos? Te leemos",
+    "datoLocal": "En la agenda están las paritarias, el empleo registrado y las obras sociales, temas que alcanzan a cualquier trabajador en blanco de Rosario",
+    "ideaNota": "Preguntarles a gremios rosarinos qué esperan de la mesa y qué piden para 2027"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/JC6HrMj3x_8PHKsNvDA3d8E14dZZwirxWZ6oEkbu104/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4NTY2MTI4MDA3LXkwY2FqYS5qcGVn",
+     "fuente": "MDZ",
+     "credito": "Gentileza Prensa / MDZ",
+     "licencia": "oficial",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://img.mdzol.com/3m1yzHmbYYdctaD9QnN_Tw4rDl_Q8iyRTdL_eor4FTM/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMubWR6b2wuY29tL2ltZy8xNzk4NTY2MzU0MDcwLWJnanRyOS5qcGVn",
+     "fuente": "MDZ",
+     "credito": "MDZ",
+     "licencia": "medio",
+     "relacion": "hecho"
+    },
+    {
+     "kind": "image",
+     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/cgt-3.webp",
+     "fuente": "El Ciudadano",
+     "credito": "El Ciudadano",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    }
+   ],
+   "carruselBajada": "Mirá qué pidió la CGT",
+   "carrusel": [
+    {
+     "etiqueta": "Los reclamos",
+     "titular": "Que se levante el techo a las paritarias",
+     "texto": "La CGT planteó además la caída del **empleo registrado**, el avance del trabajo informal y la situación de las **obras sociales**."
+    },
+    {
+     "etiqueta": "Lo que sigue",
+     "titular": "La próxima cita sería en febrero",
+     "texto": "Todavía **no hay día fijado**. Jorge Sola, uno de los jefes de la central, no confirmó si se frenan las protestas. La reunión llegó **ocho días** después de un paro de cuatro horas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-ripio-retiros-frenados",
+   "cat": "noticias",
+   "volanta": "CRIPTO",
+   "titulo": "Ripio frenó los retiros por un acceso no autorizado",
+   "resumen": "La billetera cripto primero habló de mantenimiento. Su CEO asegura que no se perdió plata ni se vieron datos de usuarios, algo que por ahora solo afirma la empresa.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/29/posible-hackeo-una-de-las-principales-billeteras-cripto-de-la-argentina-lleva-38-horas-sin-permitir-retiros-de-sus-usuarios/",
+   "fecha": "2026-12-29T12:18:00-03:00",
+   "tanda": "2026-12-29-1521",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Tenés plata en una billetera virtual? ¿Te da confianza?",
+    "datoLocal": "Si usás Ripio, la compra y venta ya funcionaba este martes; la empresa prometió reactivar los retiros antes de que termine el día",
+    "ideaNota": "Consultar a un especialista en seguridad digital cómo cuidar los ahorros en apps"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://culturageek.com.ar/wp-content/uploads/2026/12/Ripio-www.culturageek.com_.ar_-scaled.webp",
+     "fuente": "Cultura Geek",
+     "credito": "Cultura Geek",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://culturageek.com.ar/wp-content/uploads/2026/12/Ripio-card-www.culturageek.com_.ar_-scaled.webp",
+     "fuente": "Cultura Geek",
+     "credito": "Cultura Geek",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-ripio-retiros-frenados-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: MichaelWuensch / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué pasó y qué sigue frenado",
+   "carrusel": [
+    {
+     "etiqueta": "Qué pasó",
+     "titular": "Entraron al equipo de un desarrollador",
+     "texto": "La empresa lo detectó el **domingo**. El mantenimiento arrancó el **lunes a las 0.19**, iba a durar seis horas y los retiros pasaron más de **38 horas** cortados."
+    },
+    {
+     "etiqueta": "Qué falta saber",
+     "titular": "Cómo entraron, sin respuesta",
+     "texto": "El freno alcanzó a clientes de **seis países**, entre ellos Argentina. La empresa **no explicó** cómo fue el acceso ni si publicará un informe técnico."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-libra-camara-rechazo-pia",
+   "cat": "noticias",
+   "volanta": "CASO $LIBRA",
+   "titulo": "$LIBRA: la Cámara volvió a frenar a la fiscalía anticorrupción",
+   "resumen": "Rechazó que la Procuraduría de Investigaciones Administrativas intervenga por su cuenta y apele los sobreseimientos de Milei y otros diez imputados.",
+   "fuente": "Conclusión",
+   "url": "https://www.conclusion.com.ar/policiales/judiciales/caso-libra-la-camara-federal-volvio-a-blindar-los-sobreseimientos-y-le-cerro-la-puerta-a-la-fiscalia-anticorrupcion/12/2026/",
+   "fecha": "2026-12-29T13:27:00-03:00",
+   "tanda": "2026-12-29-1521",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Seguiste el caso $LIBRA? ¿Qué te parece la decisión?",
+    "datoLocal": "El expediente no está terminado del todo: querellantes llevaron su reclamo a la Corte Suprema",
+    "ideaNota": "Explicar con un abogado penalista rosarino qué puede pasar ahora en la Corte"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/12/Hayden-Davis-y-Javier-Milei-caso-LIBRA.webp",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://redboing.com/wp-content/uploads/2026/09/karina-milei.jpg",
+     "fuente": "RedBoing",
+     "credito": "RedBoing",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-libra-camara-rechazo-pia-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Daniel_B_photos / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Enterate por qué lo rechazaron",
+   "carrusel": [
+    {
+     "etiqueta": "El argumento",
+     "titular": "No alcanza con que haya funcionarios",
+     "texto": "Para la **Sala I**, ese organismo puede actuar por su cuenta únicamente si la conducta de funcionarios es el **objeto principal** de la causa. Es el **segundo rechazo** en once días."
+    },
+    {
+     "etiqueta": "Lo que queda",
+     "titular": "El reclamo que espera en la Corte",
+     "texto": "Los sobreseimientos son del **23 de octubre**. Tres querellantes fueron a la **Corte Suprema** porque Casación no quiso revisar su salida del expediente."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-jardineria-consultas-enero",
+   "cat": "noticias-am",
+   "volanta": "AGENDA",
+   "titulo": "¿Se te mueren las plantas? En enero te asesoran en Rosario",
+   "resumen": "La Escuela Municipal de Jardinería atenderá consultas cuatro viernes de enero en Moreno 2450. No hace falta sacar turno.",
+   "fuente": "Municipalidad de Rosario",
+   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761629/title/La-Escuela-Municipal-de-Jardiner%C3%ADa-brindar%C3%A1-asesoramiento-sobre-el-cuidado-de-las-plantas",
+   "fecha": "2026-12-29T14:59:00-03:00",
+   "tanda": "2026-12-29-1521",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Qué planta no lográs mantener viva? Contanos",
+    "datoLocal": "Viernes 8, 15, 22 y 29 de enero, de 14 a 16, en Moreno 2450, por orden de llegada",
+    "ideaNota": "Llevar una planta en mal estado a la escuela y grabar el diagnóstico paso a paso"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kb14gbs81hqvi1k169810k81af47.png",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "ilustrativa"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1hbgpegtg1i5661jkehgeh16g57.jpg",
+     "fuente": "Municipalidad de Rosario",
+     "credito": "Juan Pablo Allegue / Municipalidad de Rosario",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.conclusion.com.ar/wp-content/uploads/2026/06/Rosedal-7.jpg",
+     "fuente": "Conclusión",
+     "credito": "Conclusión",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-jardineria-consultas-enero-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: Ray_Shrewsberry / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Mirá los días y qué podés consultar",
+   "carrusel": [
+    {
+     "etiqueta": "Cuándo",
+     "titular": "Cuatro viernes de enero, de 14 a 16",
+     "texto": "Las fechas son **8, 15, 22 y 29 de enero**. Se atiende por **orden de llegada** en la escuela Juan A. Domínguez, **Moreno 2450**."
+    },
+    {
+     "etiqueta": "Para qué",
+     "titular": "De la poda a los cuidados diarios",
+     "texto": "Ayudan a **identificar especies**, a saber cómo y cuándo **podar** y a prevenir problemas. Está abierto a toda la comunidad."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-aeropuerto-rosario-618-mil",
+   "cat": "noticias",
+   "volanta": "AEROPUERTO",
+   "titulo": "El aeropuerto de Rosario sumó 618 mil pasajeros en once meses",
+   "resumen": "Los vuelos internacionales crecieron 85% y Panamá fue el destino más elegido en noviembre. La comparación es con un 2025 en el que estuvo cerrado desde septiembre.",
+   "fuente": "InfoFunes",
+   "url": "https://infofunes.com.ar/fisherton/el-2026-del-aeropuerto-de-rosario-en-numeros--cuantos-pasajeros-viajaron-y-que-destinos-fueron-mas-elegidos_a6b3255fd81a762021768685f",
+   "fecha": "2026-12-28T17:21:00-03:00",
+   "tanda": "2026-12-29-1521",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿A dónde volarías directo desde Rosario?",
+    "datoLocal": "De los 618 mil pasajeros, unos 388 mil hicieron vuelos internacionales: es el tercer aeropuerto del interior en ese rubro, detrás de Córdoba y Mendoza",
+    "ideaNota": "Recorrer el aeropuerto y preguntarles a los pasajeros a dónde viajan este verano"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/7ca300c15573112a8cce03a1821bf684/adjuntos/203/imagenes/103/046/0103046420/642x0/smart/aeropuerto-213.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/e3912239cc2c47336d101f36af17c6cc/adjuntos/203/imagenes/102/893/0102893686/1200x675/smart/aeropuerto-inauguracion.png",
+     "fuente": "La Capital",
+     "credito": "Virginia Benedetto / La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://media.lacapital.com.ar/p/5f477fa194110252f8e7a67c5207722f/adjuntos/203/imagenes/103/005/0103005637/642x0/smart/el-aeropuerto-internacional-rosario-busca-posicionarse-las-companias-aereas-mas-importantes-la-region.jpg",
+     "fuente": "La Capital",
+     "credito": "La Capital",
+     "licencia": "medio",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-aeropuerto-rosario-618-mil-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: garten-gg / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Descubrí los destinos más elegidos",
+   "carrusel": [
+    {
+     "etiqueta": "Los destinos",
+     "titular": "Panamá, San Pablo y Punta Cana",
+     "texto": "Fueron los más usados en noviembre: **14.964**, **6.592** y **4.581** pasajeros. Después quedaron Río de Janeiro (4.055) y **Madrid** (3.934)."
+    },
+    {
+     "etiqueta": "El año",
+     "titular": "Enero fue el mes más fuerte",
+     "texto": "Pasaron **71 mil** personas, contra **36 mil** en junio, el más flojo. Para llegar a **700 mil** en el año harían falta unas 82 mil en diciembre."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-astronomo-funes-antartida",
+   "cat": "noticias",
+   "volanta": "FUNES",
+   "titulo": "Un astrónomo de Funes pasará enero estudiando el cielo antártico",
+   "resumen": "Adrián Arquiola dirige el Observatorio Municipal y lo eligieron entre casi 40 profesionales del país. Trabajará en la Base Marambio.",
+   "fuente": "InfoFunes",
+   "url": "https://infofunes.com.ar/historias/adrian-arquiola--el-astronomo-de-funes-que-viaja-a-la-antartida---es-como-si-me-convocaran-a-jugar-un-mundial-_a6b32b03781a76202177aa2df",
+   "fecha": "2026-12-28T15:53:00-03:00",
+   "tanda": "2026-12-29-1521",
+   "soloRedes": false,
+   "primicia": false,
+   "angulo": {
+    "pregunta": "¿Te animarías a pasar un mes en la Antártida?",
+    "datoLocal": "El Observatorio Municipal de Funes va a estar cerrado durante todo enero",
+    "ideaNota": "Entrevistarlo antes del viaje y mostrar qué lleva en la valija"
+   },
+   "media": [
+    {
+     "kind": "image",
+     "src": "https://www.argentina.gob.ar/sites/default/files/2026/12/fwd_marambio_principal.jpeg",
+     "fuente": "Argentina.gob.ar",
+     "credito": "Argentina.gob.ar",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://www.argentina.gob.ar/sites/default/files/fwd_marambio_1.jpeg",
+     "fuente": "Argentina.gob.ar",
+     "credito": "Argentina.gob.ar",
+     "licencia": "oficial",
+     "relacion": "archivo"
+    },
+    {
+     "kind": "image",
+     "src": "https://flex-app.tadevel-cdn.com/hostname/infofunes.com.ar/api/v1/image/article/6b32b03781a76202177aa2df/facebook?v=c67fd5662ffdb9df053e1f7a25932693&s=1ba6afdcd400204214770a34a140d000",
+     "fuente": "InfoFunes",
+     "credito": "InfoFunes",
+     "licencia": "medio",
+     "relacion": "protagonista"
+    },
+    {
+     "kind": "image",
+     "src": "data/media/2026-12-29/2026-12-29-astronomo-funes-antartida-1.jpg",
+     "fuente": "Pixabay",
+     "credito": "Foto: mariya_m / Pixabay",
+     "licencia": "libre",
+     "relacion": "ilustrativa"
+    }
+   ],
+   "carruselBajada": "Conocé qué va a investigar allá",
+   "carrusel": [
+    {
+     "etiqueta": "La misión",
+     "titular": "Una hora de penumbra para observar",
+     "texto": "En el verano polar casi no oscurece: el crepúsculo dura **cerca de una hora**. Arquiola va a aprovechar ese rato para **investigar astros**."
+    },
+    {
+     "etiqueta": "El viaje",
+     "titular": "Del 2 al 30 de enero",
+     "texto": "Lo convocó la **Fuerza Aérea** en septiembre, después de una charla sobre defensa planetaria. Va con **Carolina Melia**, santafesina y personal civil de esa fuerza."
+    }
+   ]
+  },
   {
    "id": "2026-12-29-colonias-verano-rosario",
    "cat": "ahora",
@@ -1826,363 +2257,6 @@
    ]
   },
   {
-   "id": "2026-12-29-santa-fe-autoevacuados",
-   "cat": "alerta",
-   "volanta": "CRECIDA",
-   "titulo": "Santa Fe: son más los que se fueron por su cuenta que los evacuados",
-   "resumen": "La provincia cuenta 755 personas que se autoevacuaron y 632 en centros oficiales. En la capital hay 335 asistidas.",
-   "fuente": "Rosario3",
-   "url": "https://www.rosario3.com/informaciongeneral/inundaciones-en-santa-fe-el-numero-de-autoevacuados-supera-al-de-evacuados-20261229-0018.html",
-   "fecha": "2026-12-29T09:11:00-03:00",
-   "tanda": "2026-12-29-1223",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Dejarías tu casa antes de que te lo pidan?",
-    "datoLocal": "En total son 1.387 personas fuera de su casa en la provincia",
-    "ideaNota": "Contar cómo se organizan las familias que se fueron a lo de un pariente"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.rosario3.com/__export/1798546262615/sites/rosario3/img/2026/12/29/altoverdesantafe.jpg_815021171.jpg",
-     "fuente": "Rosario3",
-     "credito": "Rosario3",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/16baab49a7200227dcb8dfde92254189/adjuntos/204/imagenes/103/618/0103618078/642x0/smart/3aacae2f-75a8-4bb8-bd44-be0520673b62.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/eb9ea74cc580671a0d57e638e1984a35/adjuntos/268/imagenes/003/977/0003977749/1200x675/smart/colastine-sur-centro-evacuados-crecida-rio-parana-2026.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/7e06a70af0ec465636ef3a1bc8f885fe/adjuntos/204/imagenes/103/618/0103618080/642x0/smart/bd851a48-f82b-4f38-9dc8-f05114447213.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.airedesantafe.com.ar/p/6786590da308128dc0e3f05ec91648bf/adjuntos/268/imagenes/003/982/0003982586/1200x0/smart/la-municipalidad-comenzo-trasladar-las-primeras-familias-al-tercer-centro-asistencia-ubicado-colastine-norte.jpg",
-     "fuente": "Aire de Santa Fe",
-     "credito": "Aire de Santa Fe",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.ellitoral.com/images/2026/12/27/QC9F4gEEA_870x580__1.jpg",
-     "fuente": "Municipalidad de Santa Fe",
-     "credito": "Municipalidad de Santa Fe (MCSF)",
-     "licencia": "oficial",
-     "relacion": "hecho"
-    }
-   ],
-   "carruselBajada": "Mirá las localidades más golpeadas",
-   "carrusel": [
-    {
-     "etiqueta": "Dónde",
-     "titular": "Las Toscas y Arroyo Leyes",
-     "texto": "En **Las Toscas** se fueron por su cuenta **257** personas y en **Arroyo Leyes**, **250**. En Santa Rosa de Calchines fueron 115."
-    },
-    {
-     "etiqueta": "En los centros",
-     "titular": "La capital y Rincón",
-     "texto": "Santa Fe capital tiene **335** evacuados y San José del Rincón, **177**. Más cerca de Rosario, **Coronda** suma 7 evacuados y 50 autoevacuados."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-facundo-herrera-rio-lujan",
-   "cat": "noticias",
-   "volanta": "BÚSQUEDA",
-   "titulo": "Buscan a Facundo Herrera, que cayó de un yate al río Luján",
-   "resumen": "Tiene 22 años y festejaba el fin de año con compañeros de trabajo. Cayó en la madrugada del lunes, entre San Fernando y Tigre.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/seguridad/que-se-sabe-de-la-busqueda-de-facundo-herrera-en-san-fernando-el-joven-cayo-al-agua-en-el-rio-lujan-nid29122026/",
-   "fecha": "2026-12-29T11:42:00-03:00",
-   "tanda": "2026-12-29-1223",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Se controla lo suficiente la seguridad en las fiestas en barco?",
-    "datoLocal": "Para quien sale a navegar: su papá dijo que no sabía nadar y no tenía chaleco",
-    "ideaNota": "Consultar a Prefectura Rosario qué se exige en los paseos y fiestas en el Paraná"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-prefectura-naval-argentina-desplego-DYBPXB7GY5HIFBUGPFTM6Z2U24.jpg?auth=5323977ee4e3e72c0477796eddf01012855b0e7329d162889dd964cd5688a042&width=420&height=236&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "La Nación",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/B3T66XRQYREBPMKUMTVQAFSRH4.jpg?auth=63ae8138a9c73722b6364c0828f9e4df7ebb0c87694afa48c89256feda48c47f&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.lanacion.com.ar/resizer/v2/la-angustia-de-jose-luis-herrera-papa-de-facundo-VRBBGKMJLJAVPPFSRKZ6PURWVU.jpg?auth=e52ac29192f0c31e6fe523d76cbb941665e77ad419c16905b969b1912c884e88&width=420&height=280&quality=70&smart=true",
-     "fuente": "La Nación",
-     "credito": "Rodrigo Néspolo / La Nación",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/GJQ63J7CWRATTFDOIJMSRLVKUA.png?auth=8ae83a7ad1542a07bae30daacb103e0640244c5a429c726e616bbb2e77746b66&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-facundo-herrera-rio-lujan-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Elsemargriet / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué se sabe hasta ahora",
-   "carrusel": [
-    {
-     "etiqueta": "El operativo",
-     "titular": "Lanchas, buzos y aeronaves",
-     "texto": "El timonel avisó a **Prefectura** cerca de las **0.30**. El rastrillaje empezó a la **1** y hasta ahora no dio resultados. El caso lo lleva el fiscal **Fitipaldi**."
-    },
-    {
-     "etiqueta": "Lo que no cierra",
-     "titular": "Cuántos iban a bordo",
-     "texto": "Un amigo habló de **28 pasajeros** y dijo que faltaban chalecos. En la causa estiman entre **18 y más de 20**, con **25 chalecos**. Nadie declaró una pelea."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-homicidios-santa-fe-159",
-   "cat": "noticias",
-   "volanta": "SEGURIDAD",
-   "titulo": "Santa Fe suma 159 homicidios en 2026, el número más bajo desde 2014",
-   "resumen": "El ministro Pablo Cococcioni dio el dato a dos días del cierre del año: 69 fueron en la ciudad de Rosario. En 2014 la provincia había tenido 463.",
-   "fuente": "La Capital",
-   "url": "https://www.lacapital.com.ar/policiales/santa-fe-cierra-el-ano-menos-homicidios-el-cambio-sistema-procesal-penal-n10300024.html",
-   "fecha": "2026-12-29T10:39:00-03:00",
-   "tanda": "2026-12-29-1123",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Vos te sentís más seguro que hace unos años en Rosario?",
-    "datoLocal": "En la ciudad de Rosario se contaron 69 homicidios en lo que va del año",
-    "ideaNota": "Preguntar en distintos barrios si la baja de los números se nota en la calle"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/53a6bf5287fcf9756fe1edc3c697ba4d/adjuntos/203/imagenes/103/618/0103618914/cococcioni-y-olivares-2.png",
-     "fuente": "La Capital",
-     "credito": "Virginia Benedetto / La Capital",
-     "licencia": "medio",
-     "relacion": "protagonista"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.versionrosario.com.ar/wp-content/uploads/2026/12/Derribo-bunkeres-droga.jpeg",
-     "fuente": "Versión Rosario",
-     "credito": "Versión Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-homicidios-santa-fe-159-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Pexels / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cómo cambió la cifra con los años",
-   "carrusel": [
-    {
-     "etiqueta": "La comparación",
-     "titular": "De 463 a 159",
-     "texto": "El pico provincial fue en **2014, con 463** casos. El piso anterior era el de **2024, con 180**, y después la cifra había vuelto a subir a **210**."
-    },
-    {
-     "etiqueta": "En Rosario",
-     "titular": "69 casos en la ciudad",
-     "texto": "En **2022** Rosario había llegado a **290** homicidios. El ministro atribuye la baja a los cambios en las leyes. El año todavía no terminó y el número puede moverse."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-camara-baja-imputabilidad",
-   "cat": "noticias",
-   "volanta": "JUSTICIA",
-   "titulo": "Rosario: la Cámara Penal avaló juzgar a adolescentes desde los 14",
-   "resumen": "La camarista Bibiana Alonso dio vuelta un fallo que había declarado inconstitucional la baja de la edad de punibilidad de 16 a 14 años.",
-   "fuente": "El Ciudadano",
-   "url": "https://elciudadanoweb.com/reves-judicial-en-rosario-la-camara-avalo-la-baja-de-la-edad-de-imputabilidad-y-ordeno-seguir-investigando-un-caso-de-abuso/",
-   "fecha": "2026-12-29T10:17:00-03:00",
-   "tanda": "2026-12-29-1123",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Estás de acuerdo con que se pueda juzgar a chicos desde los 14?",
-    "datoLocal": "La decisión es de la Cámara Penal de Rosario y revoca un fallo de Villa Constitución",
-    "ideaNota": "Consultar a un penalista y a un especialista en niñez qué cambia con el nuevo régimen"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://elciudadanoweb.com/wp-content/uploads/2026/12/justicia-tribunales-rosario-PAMI-1.webp",
-     "fuente": "El Ciudadano",
-     "credito": "El Ciudadano",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/47bb5631-add3-49ad-97c5-a1103439bc18.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/Captura-de-pantalla-2026-12-29-101729-6b33b3e8a7392.png",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "archivo"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-camara-baja-imputabilidad-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: succo / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Enterate qué argumentó la jueza",
-   "carrusel": [
-    {
-     "etiqueta": "El argumento",
-     "titular": "La edad la define el Congreso",
-     "texto": "Para la Cámara, el juez **Gabriel Fajardo** no mostró qué daño concreto causaba la **Ley 27.801**. Que un juez prefiera otra edad no alcanza para anular la norma."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "La causa continúa",
-     "texto": "Sigue la investigación a un chico de **15 años**, que está **en libertad** y con prohibición de acercamiento. El fallo no lo condena. La pena máxima del régimen es de **15 años**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-el-nino-20359-desplazados",
-   "cat": "alerta",
-   "volanta": "INUNDACIONES",
-   "titulo": "El Niño ya sacó de su casa a más de 20.000 personas en el Litoral",
-   "resumen": "Son 20.359 en seis provincias, según el parte de la Agencia Federal de Emergencias con datos hasta el lunes a las 11. Formosa es la más golpeada.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/29/el-impacto-de-el-nino-ya-hay-mas-de-20000-personas-evacuadas-por-las-inundaciones/",
-   "fecha": "2026-12-29T10:03:00-03:00",
-   "tanda": "2026-12-29-1123",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Tenés familia en las zonas inundadas? Contanos cómo están",
-    "datoLocal": "En Santa Fe hay 1.352 personas desplazadas en siete puntos",
-    "ideaNota": "Relevar qué instituciones de Rosario juntan donaciones para el Litoral y qué hace falta"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TDCA7QZRMJGOTHKXKGKNJL55RY.jpg?auth=cc10c231e6f5c8540592e69af9ad916ee7778ec63994cd3066fd1069b92247f9&smart=true&width=1200&height=630&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/X2VAXQARF5CJTB55PGFLPIYQRY.jpg?auth=d89ceea5551ab9f3af91558b4bb7b09605b02def8cc17333efbbee34b98675cd&smart=true&width=350&height=197&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/PO3DQLU4DBFJFBHCUCZ6QAIKWQ.jpg?auth=3e11e2286f2244f4433d194bda607904f1cadfb4348ab821e8819b96fe883815&smart=true&width=350&height=197&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/TIPOXIAFL5E7BHS4SGHO7TLRCI.jpg?auth=25accf56931e33234a9269e37292f3b4bc9c05f23eff2d7221e4c2ef28edfcf7&smart=true&width=350&height=197&quality=85",
-     "fuente": "Infobae",
-     "credito": "Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosariolaciudad.com.ar/assets/Crecidas-por-El-Nino-superan-los-20.300-evacuados-en-seis-provincias-y-rige-alerta-amarillo.webp",
-     "fuente": "Rosario la Ciudad",
-     "credito": "Rosario la Ciudad",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-el-nino-20359-desplazados-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: ziggy_306 / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá cuántos son en cada provincia",
-   "carrusel": [
-    {
-     "etiqueta": "Provincia por provincia",
-     "titular": "Formosa concentra dos de cada tres",
-     "texto": "**Formosa: 13.895**. Corrientes: 2.925. Chaco: 1.765. **Santa Fe: 1.352**. Entre Ríos: 412. Misiones: 10. La mitad se fue por sus propios medios."
-    },
-    {
-     "etiqueta": "Lo que sigue",
-     "titular": "Puede durar hasta el otoño",
-     "texto": "En Clorinda, el río Paraguay marcó **9,55 metros**, 33 cm más que el récord de 1982/83. La emergencia podría extenderse hasta **marzo o abril**."
-    }
-   ]
-  },
-  {
    "id": "2026-12-29-marcha-cuba-plaza-san-martin",
    "cat": "ahora",
    "volanta": "HOY 18 H",
@@ -2301,152 +2375,6 @@
     }
    ],
    "tanda": "2026-12-29-1019",
-   "soloRedes": false,
-   "primicia": false
-  },
-  {
-   "id": "2026-12-29-100-bunkeres-villa-banana",
-   "cat": "ahora",
-   "volanta": "VILLA BANANA",
-   "titulo": "Rosario llegó a los 100 búnkeres derribados: cayeron cuatro hoy",
-   "resumen": "Voltearon cuatro construcciones en Pascual Rosas, entre Gálvez y Virasoro. En toda la provincia ya son 172 desde que se aplica la Ley de Microtráfico.",
-   "fuente": "Cadena 3 Rosario",
-   "url": "https://www.cadena3.com/noticia/juntos-rosario/rosario-llego-a-los-100-bunkers-derribados-el-estado-organizado-puede-recuperar-territorio_625778",
-   "fecha": "2026-12-29T08:44:00-03:00",
-   "tanda": "2026-12-29-1123",
-   "soloRedes": false,
-   "primicia": false,
-   "angulo": {
-    "pregunta": "¿Cambió algo en tu barrio después de que tiraron un búnker?",
-    "datoLocal": "El operativo fue en zona oeste: Pascual Rosas, entre Gálvez y Virasoro",
-    "ideaNota": "Volver a los terrenos de los primeros derribos y ver qué hay hoy en cada lugar"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://images-tools.cadena3.com/tools/r/c255047a-bb66-4089-8c46-51572d878a86.jpg?width=1200&height=740",
-     "fuente": "Cadena 3",
-     "credito": "Cadena 3 Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/IMG-20261229-WA0024.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/57042-1024x682.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://www.infocielo.com/wp-content/uploads/2026/12/57044-1024x682.jpg",
-     "fuente": "Infocielo",
-     "credito": "Infocielo",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://rosario.mitelefe.com/media/cache/post16x9/2026/12/WhatsApp-Image-2026-12-29-at-10-06-26-AM-6b33b1cdafeb8.jpg",
-     "fuente": "Telefe Rosario",
-     "credito": "Telefe Rosario",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-100-bunkeres-villa-banana-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: Photomat / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá qué investigan en ese lugar",
-   "carrusel": [
-    {
-     "etiqueta": "La causa",
-     "titular": "Todo arrancó con un crimen",
-     "texto": "Los cuatro puntos estarían ligados al **clan Saravia Muñoz**. La causa se abrió en junio, tras el asesinato del policía federal **Rodolfo Manfredi**, y suma unos **15 detenidos**."
-    },
-    {
-     "etiqueta": "Los números",
-     "titular": "De enero de 2024 a hoy",
-     "texto": "El primer derribo fue el **11 de enero de 2024**. Desde entonces van **172 en Santa Fe** y **100 en Rosario**."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-29-peajes-sin-efectivo-1-enero",
-   "cat": "ahora",
-   "volanta": "PEAJES",
-   "titulo": "Chau efectivo: desde el viernes cambian los peajes nacionales",
-   "resumen": "Desde el 1° de enero habrá que pagar con TelePASE u otro medio electrónico en rutas y autopistas nacionales. Los caminos bonaerenses a la Costa siguen aceptando billetes.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/29/cuenta-regresiva-final-ya-se-termina-la-opcion-de-pagar-peajes-en-efectivo-pero-habra-un-esquema-especial-para-ir-a-la-costa/",
-   "fecha": "2026-12-29T02:57:00-03:00",
-   "angulo": {
-    "pregunta": "¿Ya tenés TelePASE o seguís pagando en efectivo?",
-    "datoLocal": "En la autopista Rosario-Santa Fe hay tres peajes que ya funcionan solo con TelePASE desde el 1° de diciembre: km 16 (San Lorenzo), km 30 y km 143 (Sauce Viejo).",
-    "ideaNota": "Ir a un peaje de la región y mostrar cuánta gente todavía paga con billetes"
-   },
-   "media": [
-    {
-     "kind": "image",
-     "src": "https://www.infobae.com/resizer/v2/WANYJT3SYFFLXPZ2WGER6A3QIM.jpg?auth=3d35c04dae7da92bd0514cf166f8c91e20d33ec131fa8c4e38814e2b68e0ca56&smart=true&width=1200&height=800&quality=85",
-     "fuente": "Infobae",
-     "credito": "Autopistas del Oeste / Infobae",
-     "licencia": "medio",
-     "relacion": "hecho"
-    },
-    {
-     "kind": "image",
-     "src": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2026/09/625709_landscape.jpg",
-     "fuente": "iProfesional",
-     "credito": "iProfesional",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "https://media.lacapital.com.ar/p/b271446184cc4184ca762d2d6aee1236/adjuntos/204/imagenes/021/782/0021782081/1200x675/smart/telepasejpg.jpg",
-     "fuente": "UNO Santa Fe",
-     "credito": "UNO Santa Fe",
-     "licencia": "medio",
-     "relacion": "ilustrativa"
-    },
-    {
-     "kind": "image",
-     "src": "data/media/2026-12-29/2026-12-29-peajes-sin-efectivo-1-enero-1.jpg",
-     "fuente": "Pixabay",
-     "credito": "Foto: tomwieden / Pixabay",
-     "licencia": "libre",
-     "relacion": "ilustrativa"
-    }
-   ],
-   "carruselBajada": "Mirá dónde todavía sirve el efectivo",
-   "carrusel": [
-    {
-     "etiqueta": "Qué cambia",
-     "titular": "Sin TelePASE, pagás el doble",
-     "texto": "En las concesiones nacionales, el pago con **tarjeta o QR** cuesta **dos veces** la tarifa base. Conseguir el TAG es gratis y la habilitación tarda de **72 a 96 horas** hábiles."
-    },
-    {
-     "etiqueta": "Las excepciones",
-     "titular": "Las rutas a la Costa, con billetes",
-     "texto": "Seguirán con cobro manual, al menos en el verano, la **Buenos Aires-La Plata** y las rutas **2, 11, 56, 63 y 74**. También el **Camino del Buen Ayre**."
-    }
-   ],
-   "tanda": "2026-12-29-0720",
    "soloRedes": false,
    "primicia": false
   }
